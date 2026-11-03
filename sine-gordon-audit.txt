@@ -52,7 +52,7 @@ This is an exposition/source-consistency audit, not a formal proof checker.
    Preserved conditional-expectation bars, repaired an imported outer L2
    norm, and replaced undefined lhook/joinrel tags by the native embedding
    arrow. Checked all reference targets and both relative corpus links.
-   Final PDF is 50 pages with resolved references and checked margins.
+   The initial PDF was 50 pages with resolved references and checked margins.
 
 Scope retained throughout:
 - Fixed positive Gaussian mass, arbitrary real coupling, 0<beta^2<8*pi.
@@ -62,3 +62,134 @@ Scope retained throughout:
   at small rescaled coupling; finite control energy alone is insufficient.
 - Weighted second moments for interacting full-space fields, and stronger
   exponential-square estimates only where explicitly proved.
+
+Follow-up audit after the README update — 3 November 2026
+-------------------------------------------------------
+Scope: the new README entries, the digest's theorem statements and common
+notation, the exact flow and bridge score, the explicit multipole rules,
+the fixed-torus convergence argument, and the selected-class uniqueness
+and terminal identification. This was a direct follow-up review, not a
+second independent review or a fresh certification of every analytic bound.
+
+The scope statements agree: arbitrary-coupling full-space existence is
+subsequential; uniqueness requires small rescaled coupling and terminal
+selection. The endpoint pairing retains the dimension-two square-root
+scale factor and the choice (N+1)*delta > 3/2. The score and forecast use
+the finite remaining covariance before the terminal limit. No additional
+blocking mathematical inconsistency was identified in these checks.
+
+A remaining notation collision was repaired in Section 18, equation
+(18.1), page 47: C_t^2 denoted a normalized function norm although C_t
+elsewhere denotes remaining covariance. It is now calligraphic C_t^2,
+with the explicit definition
+  ||h||_{cal C_t^2} = sum_{j=0}^2 tau^{-j/2} ||nabla^j h||_infinity,
+  tau = max(1,t).
+The estimate and its powers are unchanged.
+
+The README now identifies both digests, their theorem scopes, the shared
+skill, and the separate review records. It distinguishes the LaTeX source's
+external algebra input from the digest's explicit development. All newly
+linked local files exist and are tracked; the recorded construction and
+lecture source hashes still match. Unrelated manuscript status entries
+were preserved.
+
+Three TeXmacs exports produced stable final text and a 51-page PDF. The
+added definition moves the bibliography to page 51. Pages 46-51 were
+rendered and inspected; the first 45 pages retain the prior layout apart from the updated contents
+page reference to the bibliography.
+All 96 labels are unique, all 95 internal references resolve, both corpus
+links resolve, and no unresolved-reference placeholder or horizontal
+text overflow was found. The tag scan reports only built-in primitives.
+The earlier finite algebra checks were not rerun for this notation-only
+change. Updated deliverable hashes are in sine-gordon-verification.txt.
+
+Independent mathematical audit — 3 November 2026
+------------------------------------------------
+Two separate agent reviewers examined the account without using the prior
+audit verdicts as evidence. Reviewer A covered Parts I-IV through Section
+12, then separately examined Sections 15-16 in detail. Reviewer B covered
+Section 13 and Sections 14-21, with particular attention to limiting
+processes, terminal selection, synchronous coupling and endpoint bounds.
+Neither reviewer edited the files. The authoring agent made the repairs;
+the reviewers then checked the corrected material independently.
+
+Audited input (51-page edition):
+5849e812979bcf516d4488faad729bbdcb31d681186719be676886cd27d09af9  sine-gordon-full-space.tm
+8959d28c8c0255bf366186bc99c412c25acbcf38521f25408ea5211c92ce66d4  sine-gordon-full-space.pdf
+
+Finding 1 — minor notation defect; repaired.
+Section 11, page 25, identified the abstract polynomial-growth exponent
+with the sentence "K=M". The abstract hypothesis names this exponent M_0;
+K denotes the kinetic operator. Changed the sentence to "M_0=M".
+Reviewer B checked the corrected native sentence and rendered page 25.
+The mathematical estimate and its assumptions are unchanged.
+
+Finding 2 — missing analytic proof; repaired.
+The original weighted-forms proof in Section 16, page 46, inferred
+exponential-weight Sobolev estimates for C_t^{1/2} and C_{t,T} merely
+from strip analyticity. It did not give uniform symbol estimates or
+prove the required weighted multiplier statement. This was a gap in
+the promised self-contained account, supporting both (16.4) and the
+nonlinear inverse in Section 17; no counterexample to the estimates
+was found.
+
+Added Lemma 16.3, "Weighted Gaussian multipliers", pages 46-47. Its proof:
+- establishes a fixed zero-free complex tube and uniform order-minus-two
+  bounds for the square-root remainder;
+- converts shifted Fourier L2 bounds into radial exponential L1 kernel
+  bounds using four shift directions and Cauchy-Schwarz;
+- proves exponential-weight Bessel-potential Sobolev gains by diagonal
+  cancellation in the conjugation kernel, Schur bounds, adjoints and
+  interpolation, including negative Sobolev orders;
+- factors the finite covariance into a Bessel potential and Gaussian
+  mixtures, with constants uniform in the heat cutoff;
+- proves the low-scale bounds by mass damping and the periodic bounds
+  by periodization, uniformly in spatial volume.
+The weighted-forms proof is now Lemma 16.4 and explicitly invokes the
+new lemma. Equation numbers (16.3)-(16.4) are unchanged.
+Reviewer A checked the proposed proof, then the full written proof, then
+the native conversion and rendered pages 46-48. The reviewer explicitly
+closed the completeness finding in the delivered format.
+
+Other independently checked arguments
+-------------------------------------
+Reviewer A: degree raising and irrelevance; exact Laplacian single/double
+removals and the bilinear charge-conjugation cancellation; periodic
+closest-pair screening; root-preserving coefficient powers; local Sobolev
+and cutoff-derivative bounds; entropy absorption and exponential moments;
+fixed-torus reference-law and terminal convergence; bridge-score identities.
+The focused second pass checked Legendre bridge removal, matching/neutral
+atom projections, nested-cut screening, simultaneous analytic division,
+sector Jacobians, every collision margin, the neutral-root moment threshold,
+large-distance moments, and derivation of the weighted Hessian estimate.
+
+Reviewer B: weak-control compactness with Brownian past information;
+backward martingale identification; finite-horizon and limiting bridge
+covariance proxies and weighted noise moments; noncommuting resolvent
+ordering; coupled-difference drift and commutator signs; curvature
+absorption and the t^(3/2-(N+1)*delta) endpoint estimate; compatibility of
+the conditional-product coupling; joint retention of stochastic convolution;
+passing terminal selection through time-integrated tests and controlled
+future tails; terminal Gaussian correction in H^alpha for alpha<2*delta.
+
+Verdict after repairs: no further confirmed mathematical blocker was found
+in these reviewed arguments. The scope remains the stated massive model,
+with subsequential arbitrary-coupling full-space existence and uniqueness
+only in the small-coupling terminally selected stationary class. These are
+independent agent reviews, not external peer review or formal verification.
+
+Fresh checks and delivery
+--------------------------
+All three finite algebra checkers were rerun and passed: bridge screening,
+neutral atoms (including 561232 atom identities), and 50 exact resolvent-tail
+identities, of which 49 are noncommuting. Their role remains finite algebra,
+not proof of analytic uniformity or convergence.
+
+The final export has 52 pages. Three TeXmacs passes stabilized pagination;
+the last two have identical extracted text. All 97 labels are unique and
+all 96 internal references resolve. Both local corpus links remain valid.
+The tag scan reports only built-in primitives. There are no question-mark
+reference placeholders or words outside the checked horizontal bounds.
+The corrected page 25 and new proof pages 46-48 were independently inspected;
+reflowed pages 49-52 were also inspected. Current deliverable hashes are
+recorded in sine-gordon-verification.txt.

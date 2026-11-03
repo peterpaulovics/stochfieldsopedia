@@ -2106,8 +2106,8 @@
   </equation*>
 
   Thus the abstract closure hypotheses hold with
-  <math|\<sigma\>=2*\<delta\><rsub|0>>, <math|K=M>, and <math|c<rsub|0>=1>:
-  in particular <math|2*\<delta\><rsub|0>-\<varepsilon\>*<around|(|M-2|)>\<gtr\>0>.
+  <math|\<sigma\>=2*\<delta\><rsub|0>>, <math|M<rsub|0>=M>, and
+  <math|c<rsub|0>=1>: in particular <math|2*\<delta\><rsub|0>-\<varepsilon\>*<around|(|M-2|)>\<gtr\>0>.
   The low-time bounds, finite-horizon Girsanov condition and terminal
   matching were verified above. The closure and quadratic-source propositions
   prove the two uniform assertions of Theorem<nbsp><reference|ex:thm:main>.
@@ -3833,6 +3833,171 @@
   fixed <math|a\<gtr\>0>.
 
   <\lemma>
+    <dueto|Weighted Gaussian multipliers><label|un:lem:gaussian> Fix finite
+    sets of real Sobolev orders <math|q> and weight powers <math|c>. For
+    sufficiently small <math|a\<gtr\>0>, the weights <math|w=w<rsub|t,x>>
+    above satisfy, uniformly in the center,
+    <math|T\<geqslant\>t\<geqslant\>1>, and the periodic volume,
+
+    <\equation*>
+      <around|\<\|\|\>|w<rsup|c>*C<rsub|t><rsup|1/2>*w<rsup|-c>*h|\<\|\|\>><rsub|H<rsub|t><rsup|q+1>>\<leqslant\>C*t<rsup|-1/2><around|\<\|\|\>|h|\<\|\|\>><rsub|H<rsub|t><rsup|q>>,<space|2em><around|\<\|\|\>|w<rsup|c>*C<rsub|t,T>*w<rsup|-c>*h|\<\|\|\>><rsub|H<rsub|t><rsup|q+2>>\<leqslant\>C*t<rsup|-1><around|\<\|\|\>|h|\<\|\|\>><rsub|H<rsub|t><rsup|q>>.
+    </equation*>
+
+    For <math|0\<less\>t\<leqslant\>1>, use <math|H<rsup|q>> and the
+    mass-scale weight <math|w<rsub|t,x><around|(|z|)>=e<rsup|-a*<sqrt|1+<around|\||z-x|\|><rsup|2>>>>;
+    the same bounds hold with the powers of <math|t> replaced by constants.
+    Periodic weights are the square root of the periodization of
+    <math|w<rsup|2>>.
+  </lemma>
+
+  <\proof>
+    We give the multiplier argument, including the behavior at short spatial
+    distances. Rescale space by <math|<sqrt|t>> and translate the center to
+    zero. Write <math|\<epsilon\>=t<rsup|-1>\<in\><around|[|0,1|]>>,
+    <math|\<rho\>=t/T\<in\><around|[|0,1|]>>, and
+    <math|\<Lambda\>=<around|(|1-\<Delta\>|)><rsup|1/2>> in these unit
+    coordinates. Apart from the factors <math|t<rsup|-1/2>> and
+    <math|t<rsup|-1>>, the two multipliers have symbols
+
+    <\equation*>
+      s<rsub|\<epsilon\>><around|(|\<xi\>|)>=<around*|(|<frac|1-e<rsup|-z>|z>|)><rsup|1/2>,<space|2em>c<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>=<big|int><rsub|\<rho\>><rsup|1>e<rsup|-u*z>*<space|0.17em>d*u,<space|2em>z=\<epsilon\>+\<xi\>\<cdot\>\<xi\>.
+    </equation*>
+
+    The value at <math|z=0> is defined by continuity. Here
+    <math|\<xi\>\<cdot\>\<xi\>> is the holomorphic quadratic polynomial when
+    <math|\<xi\>> is complex.
+
+    First, a convolution kernel <math|k> with
+    <math|<big|int>e<rsup|b<around|\||z|\|>><around|\||k<around|(|z|)>|\|>*<space|0.17em>d*z\<less\>\<infty\>>
+    gives a bounded conjugated operator on every <math|H<rsup|q>>, provided
+    the weight rate times <math|<around|\||c|\|>> is sufficiently smaller
+    than <math|b>. Indeed, for <math|v=w<rsup|c>>, all derivatives of
+    <math|log v> are bounded and
+
+    <\equation*>
+      <around|\||\<partial\><rsub|x><rsup|\<alpha\>>*<around|{|v<around|(|x|)>/v*<around|(|x-z|)>|}>|\|>\<leqslant\>C<rsub|\<alpha\>>*e<rsup|<around|\||c|\|>*a<around|\||z|\|>>.
+    </equation*>
+
+    Leibniz and Young inequalities applied to
+    <math|<big|int>k<around|(|z|)>*v<around|(|x|)>*v*<around|(|x-z|)><rsup|-1>*h*<around|(|x-z|)>*<space|0.17em>d*z>
+    prove the estimate for nonnegative integer orders. The adjoint uses
+    <math|v<rsup|-1>> and the reflected conjugate kernel, giving negative
+    integer orders; interpolation gives every real order. The same proof
+    applies to finite measures, including the identity kernel.
+
+    We next prove that <math|v*\<Lambda\><rsup|-m>*v<rsup|-1>:H<rsup|q>\<to\>H<rsup|q+m>>
+    for <math|m=1,2>. Its unweighted Bessel kernel is given by
+
+    <\equation*>
+      k<rsub|m><around|(|z|)>=<frac|1|\<Gamma\>*<around|(|m/2|)>>*<big|int><rsub|0><rsup|\<infty\>>u<rsup|m/2-1>*e<rsup|-u>*<around|(|4*\<pi\>*u|)><rsup|-1>*e<rsup|-<around|\||z|\|><rsup|2>/<around|(|4*u|)>>*<space|0.17em>d*u.
+    </equation*>
+
+    Differentiation of the Gaussian and substitution
+    <math|u=<around|\||z|\|><rsup|2>*s> give
+    <math|<around|\||\<partial\><rsup|j>*k<rsub|m><around|(|z|)>|\|>\<leqslant\>C<rsub|j><around|\||z|\|><rsup|m-2-j>>
+    for <math|0\<less\><around|\||z|\|>\<leqslant\>1>, except that
+    <math|k<rsub|2>> has the bound <math|C*<around|(|1+<around|\||log|\|>*z<around|\|||\|>|)>>.
+    For <math|<around|\||z|\|>\<geqslant\>1>, these derivatives decay
+    exponentially: split the integral at <math|u=<around|\||z|\|>> and use
+    <math|u+<around|\||z|\|><rsup|2>/<around|(|4*u|)>\<geqslant\><around|\||z|\|>>.
+
+    Subtract the unweighted operator. The difference kernel is
+    <math|k<rsub|m>*<around|(|x-y|)>*<around|(|v<around|(|x|)>/v<around|(|y|)>-1|)>>.
+    The ratio minus one vanishes on the diagonal and is
+    <math|O<around|(|<around|\||x-y|\|>|)>> near it. Every diagonal
+    derivative <math|<around|(|\<partial\><rsub|x>+\<partial\><rsub|y>|)><rsup|\<alpha\>>>
+    retains this property, since it also vanishes when <math|x=y>. After at
+    most <math|m> output derivatives all resulting kernels are locally
+    integrable, with uniform Schur bounds; at infinity the weight rate is
+    chosen smaller than the kernel decay rate. Thus the difference maps
+    <math|L<rsup|2>> into <math|H<rsup|m>>. The same bounds for diagonal
+    derivatives control every commutator with a spatial derivative, and hence
+    give <math|H<rsup|j>\<to\>H<rsup|j+m>> for all nonnegative integers
+    <math|j>. The adjoint argument with reciprocal weight gives input orders
+    at most <math|-m>; interpolation also fills <math|<around|[|-m,0|]>>.
+    Adding back <math|\<Lambda\><rsup|-m>> proves the assertion for all real
+    orders.
+
+    For the square-root covariance, factor
+
+    <\equation*>
+      s<rsub|\<epsilon\>><around|(|\<xi\>|)>=<around|(|1+\<xi\>\<cdot\>\<xi\>|)><rsup|-1/2>*<around|(|1+r<rsub|\<epsilon\>><around|(|\<xi\>|)>|)>,<space|1em>r<rsub|\<epsilon\>><around|(|\<xi\>|)>=<around|(|1+\<xi\>\<cdot\>\<xi\>|)><rsup|1/2><around*|(|<frac|1-e<rsup|-<around|(|\<epsilon\>+\<xi\>\<cdot\>\<xi\>|)>>|\<epsilon\>+\<xi\>\<cdot\>\<xi\>>|)><rsup|1/2>-1.
+    </equation*>
+
+    There is a fixed tube <math|<around|\||<math-up|Im>\<xi\>|\|>\<less\>b<rsub|0>\<less\>1/4>
+    in which the square-root branches agree with the positive square roots on
+    real frequencies. To see that the second factor has no zero, its possible
+    zeros require <math|\<epsilon\>+\<xi\>\<cdot\>\<xi\>=2*\<pi\>*i*n>,
+    <math|n\<ne\>0>. With <math|\<xi\>=u+i*v>, the real part gives
+    <math|<around|\||u|\|><rsup|2>=<around|\||v|\|><rsup|2>-\<epsilon\>> and
+    the imaginary part gives <math|\<pi\><around|\||n|\|>=<around|\||u\<cdot\>v|\|>\<leqslant\><around|\||v|\|><rsup|2>>.
+    Such a zero is outside the tube. The first factor is zero-free there as
+    well. The tube is simply connected, so analytic square-root branches
+    exist.
+
+    Uniformly on every smaller tube, expansion at large
+    <math|<around|\||u|\|>> gives
+
+    <\equation*>
+      <around|\||\<partial\><rsub|\<xi\>><rsup|\<alpha\>>*r<rsub|\<epsilon\>>*<around|(|u+i*v|)>|\|>\<leqslant\>C<rsub|\<alpha\>>*<around|(|1+<around|\||u|\|>|)><rsup|-2-<around|\||\<alpha\>|\|>>.
+    </equation*>
+
+    Indeed the exponential is rapidly decreasing there, and the quotient
+    <math|<around|(|1+\<xi\>\<cdot\>\<xi\>|)>/<around|(|\<epsilon\>+\<xi\>\<cdot\>\<xi\>|)>>
+    differs from one by <math|O<around|(|<around|\||u|\|><rsup|-2>|)>>. On
+    bounded <math|u> the uniform bounds follow from compactness, the
+    removable value at zero and the zero-free property. In dimension two the
+    shifted symbols therefore have uniformly bounded <math|L<rsup|2>> norms.
+    Cauchy's contour shift and Plancherel give
+    <math|<around|\<\|\|\>|e<rsup|v\<cdot\>z>*<wide|r|\<check\>><rsub|\<epsilon\>><around|(|z|)>|\<\|\|\>><rsub|2>\<leqslant\>C>
+    for fixed small shift vectors <math|v>. Take the four sign choices
+    <math|v=<around|(|\<pm\>b,\<pm\>b|)>> inside the tube. Summing over
+    quadrants controls a radial exponential <math|L<rsup|2>> norm.
+    Cauchy\USchwarz, with a smaller exponential rate, then gives
+    <math|<big|int>e<rsup|b<rprime|'><around|\||z|\|>><around|\||<wide|r|\<check\>><rsub|\<epsilon\>><around|(|z|)>|\|>*<space|0.17em>d*z\<leqslant\>C>.
+    The convolution observation above and the <math|m=1> Bessel estimate
+    prove the first mapping bound.
+
+    For the finite remaining covariance, the exact factorization is
+
+    <\equation*>
+      c<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>=<around|(|1+<around|\||\<xi\>|\|><rsup|2>|)><rsup|-1>*a<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>,<space|2em>a<rsub|\<epsilon\>,\<rho\>>=e<rsup|-\<rho\>*z>-e<rsup|-z>+<around|(|1-\<epsilon\>|)>*<big|int><rsub|\<rho\>><rsup|1>e<rsup|-u*z>*<space|0.17em>d*u.
+    </equation*>
+
+    Its second factor is a finite signed mixture of Gaussian kernels at times
+    between zero and one, with uniformly bounded exponential total variation.
+    The time-zero term is the identity measure. The convolution observation
+    and the <math|m=2> Bessel estimate prove the second mapping bound.
+    Returning to the original coordinates restores exactly
+    <math|t<rsup|-1/2>> and <math|t<rsup|-1>>.
+
+    At low scales no spatial rescaling is needed. Factor
+    <math|C<rsub|t><rsup|1/2>=\<Lambda\><rsup|-1>*<around|(|I+R<rsub|t><rsup|<math-up|G>>|)>>,
+    where the remainder symbol is <math|<sqrt|1-e<rsup|-<around|(|1+\<xi\>\<cdot\>\<xi\>|)>/t>>-1>.
+    On the same tube <math|<math-up|Re><around|(|1+\<xi\>\<cdot\>\<xi\>|)>\<gtr\>0>;
+    this symbol and its derivatives decay rapidly at large real frequency,
+    uniformly for <math|0\<less\>t\<leqslant\>1>. The preceding contour
+    argument again gives a uniform exponential <math|L<rsup|1>> kernel bound.
+    Likewise <math|C<rsub|t,T>=\<Lambda\><rsup|-2>*<around|(|e<rsup|-\<Lambda\><rsup|2>/T>-e<rsup|-\<Lambda\><rsup|2>/t>|)>>.
+    For any <math|u\<geqslant\>0> the Gaussian kernel at time <math|u>,
+    multiplied by <math|e<rsup|-u>>, has uniformly bounded exponential total
+    variation if the weight rate is small, since its exponential moment is at
+    most <math|C*e<rsup|C*b<rsup|2>*u>>. This proves the low-scale
+    statements.
+
+    Finally, periodize the kernels. Summing their exponentially weighted
+    absolute integrals over images bounds the corresponding torus integrals
+    with the same constants. The periodic weight has uniformly bounded
+    logarithmic derivatives and <math|v<around|(|x|)>/v<around|(|y|)>\<leqslant\>e<rsup|<around|\||c|\|>*a*<space|0.17em>d*<around|(|x,y|)>>>:
+    these facts follow by differentiating the positive sum defining
+    <math|w<rsup|2>> and using the corresponding bounds for each summand. The
+    diagonal vanishing, Schur and Young arguments therefore apply on the
+    torus as well. Its scaled side is at least <math|16>, so the constants
+    above are independent of volume. Choose <math|a> once for the largest
+    absolute weight power under consideration.
+  </proof>
+
+  <\lemma>
     <dueto|Weighted forms><label|un:lem:weights> For each fixed finite set of
     orders and weight powers,
 
@@ -3863,14 +4028,12 @@
     coordinate and<nbsp><eqref|un:eq:moment> give the bound, including both
     neutral increments. The field phase has modulus one.
 
-    Conjugated Gaussian bounds give <math|C<rsub|t><rsup|1/2>:H<rsub|t><rsup|q>\<to\>H<rsub|t><rsup|q+1>>
-    with norm <math|C*t<rsup|-1/2>>, and <math|C<rsub|t,T>:H<rsub|t><rsup|q>\<to\>H<rsub|t><rsup|q+2>>
-    with norm <math|C*t<rsup|-1>>. Their rescaled symbols are analytic on a
-    fixed narrow complex strip; kernel conjugation by these small exponential
-    weights preserves their Sobolev orders.
-    Sandwiching<nbsp><eqref|un:eq:weightedH> costs <math|t<rsup|-1>> and
-    proves<nbsp><eqref|un:eq:weightedB>. The periodic weights can be formed
-    by taking the square root of the periodization of <math|w<rsup|2>>.
+    Lemma<nbsp><reference|un:lem:gaussian> supplies both covariance mapping
+    estimates, including their low-scale and periodic versions. Applying its
+    square-root estimate on both sides of <eqref|un:eq:weightedH> costs
+    <math|t<rsup|-1>>, since <math|\<upsilon\>\<less\>1>. The finitely many
+    weight powers are covered by the same choice of the rate. This proves
+    <eqref|un:eq:weightedB>.
   </proof>
 
   <section|Reconstruction and the actual defect>
@@ -3977,10 +4140,16 @@
   Selection gives
 
   <\equation>
-    <label|un:eq:R><around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsub|\<cal-A\><rsub|t><rsup|\<ast\>>>\<leqslant\><frac|C*\<frak-G\><rsub|N><around|\||g|\|><rsup|L>|L*\<delta\>-1>*t<rsup|1-L*\<delta\>>,<space|2em><around|\<\|\|\>|\<Gamma\><rsub|t>*R<rsub|t>|\<\|\|\>><rsub|C<rsub|t><rsup|2>>\<leqslant\><frac|C*\<frak-G\><rsub|N><around|\||g|\|><rsup|L>|L*\<delta\>-1>*t<rsup|-1-L*\<delta\>>.
+    <label|un:eq:R><around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsub|\<cal-A\><rsub|t><rsup|\<ast\>>>\<leqslant\><frac|C*\<frak-G\><rsub|N><around|\||g|\|><rsup|L>|L*\<delta\>-1>*t<rsup|1-L*\<delta\>>,<space|2em><around|\<\|\|\>|\<Gamma\><rsub|t>*R<rsub|t>|\<\|\|\>><rsub|\<cal-C\><rsub|t><rsup|2>>\<leqslant\><frac|C*\<frak-G\><rsub|N><around|\||g|\|><rsup|L>|L*\<delta\>-1>*t<rsup|-1-L*\<delta\>>.
   </equation>
 
-  Here <math|C<rsub|t><rsup|2>> uses normalized derivatives. A
+  Here the scale-normalized norm is
+
+  <\equation*>
+    <around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-C\><rsub|t><rsup|2>>=<big|sum><rsub|j=0><rsup|2>\<tau\><rsup|-j/2>*<around|\<\|\|\>|\<nabla\><rsup|j>*h|\<\|\|\>><rsub|\<infty\>>,<space|2em>\<tau\>=max<around|(|1,t|)>.
+  </equation*>
+
+  This function norm is distinct from the covariance <math|C<rsub|t>>. A
   <math|\<Gamma\><rsub|t>> column has <math|\<cal-A\><rsub|t>> norm
   <math|C*t<rsup|-2>>, which explains the second power. The low-scale dual
   bound is finite and its heat-smoothed version decays exponentially at zero.
@@ -4339,16 +4508,16 @@
     <associate|auto-68|<tuple|15.1|42>>
     <associate|auto-69|<tuple|16|44>>
     <associate|auto-7|<tuple|3|6>>
-    <associate|auto-70|<tuple|17|46>>
-    <associate|auto-71|<tuple|18|47>>
-    <associate|auto-72|<tuple|19|48>>
-    <associate|auto-73|<tuple|20|49>>
-    <associate|auto-74|<tuple|21|50>>
-    <associate|auto-75|<tuple|21|50>>
+    <associate|auto-70|<tuple|17|48>>
+    <associate|auto-71|<tuple|18|49>>
+    <associate|auto-72|<tuple|19|50>>
+    <associate|auto-73|<tuple|20|51>>
+    <associate|auto-74|<tuple|21|52>>
+    <associate|auto-75|<tuple|21|52>>
     <associate|auto-8|<tuple|4|7>>
     <associate|auto-9|<tuple|II|8>>
-    <associate|bib-GM|<tuple|GM|50>>
-    <associate|bib-Meyer|<tuple|Meyer|50>>
+    <associate|bib-GM|<tuple|GM|52>>
+    <associate|bib-Meyer|<tuple|Meyer|52>>
     <associate|ex:eq:bilinear-rooted-power|<tuple|8.5|18>>
     <associate|ex:eq:clipped-force-candidate|<tuple|8.8|20>>
     <associate|ex:eq:clipping-commutator|<tuple|8.3|17>>
@@ -4422,11 +4591,11 @@
     <associate|sec:overview|<tuple|1|4>>
     <associate|sec:proof-map|<tuple|4|7>>
     <associate|thm:consolidated|<tuple|1.1|4>>
-    <associate|un:eq:R|<tuple|18.1|47>>
-    <associate|un:eq:absorb|<tuple|18.2|48>>
+    <associate|un:eq:R|<tuple|18.1|49>>
+    <associate|un:eq:absorb|<tuple|18.2|50>>
     <associate|un:eq:block|<tuple|15.4|43>>
     <associate|un:eq:coeff|<tuple|15.2|41>>
-    <associate|un:eq:curvature|<tuple|17.2|47>>
+    <associate|un:eq:curvature|<tuple|17.2|49>>
     <associate|un:eq:edge|<tuple|16.2|44>>
     <associate|un:eq:fbsde|<tuple|14.2|40>>
     <associate|un:eq:kernel|<tuple|15.1|41>>
@@ -4434,14 +4603,15 @@
     <associate|un:eq:moment|<tuple|16.1|44>>
     <associate|un:eq:order|<tuple|14.1|40>>
     <associate|un:eq:selected|<tuple|14.3|41>>
-    <associate|un:eq:tail|<tuple|17.1|46>>
-    <associate|un:eq:terminal|<tuple|20.1|49>>
-    <associate|un:eq:weightedB|<tuple|16.4|46>>
-    <associate|un:eq:weightedH|<tuple|16.3|46>>
+    <associate|un:eq:tail|<tuple|17.1|48>>
+    <associate|un:eq:terminal|<tuple|20.1|51>>
+    <associate|un:eq:weightedB|<tuple|16.4|47>>
+    <associate|un:eq:weightedH|<tuple|16.3|47>>
     <associate|un:lem:atoms|<tuple|15.1|43>>
+    <associate|un:lem:gaussian|<tuple|16.3|46>>
     <associate|un:lem:moments|<tuple|16.2|44>>
     <associate|un:lem:sectors|<tuple|16.1|44>>
-    <associate|un:lem:weights|<tuple|16.3|46>>
+    <associate|un:lem:weights|<tuple|16.4|47>>
     <associate|un:thm:main|<tuple|14.1|41>>
   </collection>
 </references>

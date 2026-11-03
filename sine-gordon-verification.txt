@@ -4,7 +4,7 @@ Massive sine-Gordon field in full space — verification record
 Deliverables
 ------------
 sine-gordon-full-space.tm is the editable native TeXmacs document.
-sine-gordon-full-space.pdf is its 50-page TeXmacs 2.1.4 export.
+sine-gordon-full-space.pdf is its 52-page TeXmacs 2.1.4 export.
 The account has five parts and 21 numbered sections:
 1. Construction statement, common notation, exact flow, and proof strategy.
 2. Finite multipole renormalization, explicit algebra, kernel bounds,
@@ -32,11 +32,18 @@ The finite multipole input has been expanded into explicit label,
 derivative, pairing, raising, Laplacian, and coefficient rules, with
 weight margins, power counting, and a first neutral-pair example.
 The Legendre flow and bridge-tree cancellation have been derived in the text.
-An independent reviewer checked the added arguments and notation changes;
-all identified transcription and exposition issues were addressed.
-See sine-gordon-audit.txt for the findings and repairs.
+An initial independent review checked the added arguments and notation.
+The subsequently requested independent mathematical audit used two separate
+agent reviewers across the construction, full-space limits and uniqueness,
+with a focused follow-up on the small-coupling screening proof. It found
+a leftover growth-exponent symbol and a missing weighted-multiplier proof.
+Both are repaired: Section 11 now uses M_0=M, and new Lemma 16.3 proves
+the covariance bounds used by Lemma 16.4 and Section 17. Both repairs were
+independently rechecked, including their native/PDF rendering. No further
+confirmed blocker was found in the reviewed arguments.
+See sine-gordon-audit.txt for exact scope, findings, repairs and input hashes.
 
-Finite algebra checks passed:
+Finite algebra checks rerun during the independent audit and passed:
 - check_sine_gordon_bridge_screening.py: exact deletion/contraction,
   bridge inclusion/exclusion, block intersections, and screening bounds.
 - check_sine_gordon_neutral_atoms.py: 561232 atom identities, plus remainder,
@@ -48,18 +55,21 @@ analytic estimates or infinite-dimensional limit arguments.
 
 Rendering and structure
 -----------------------
-Three separate final TeXmacs typesetting runs resolved contents pagination.
-All 50 pages were rendered and inspected as contact sheets. An independent
-reviewer examined pages 9-10, 16, 19, 35, 42, and 47-48 at 96 dpi.
-No blocking layout or mathematical-transcription issue was found.
-Final PDF text: zero question marks, zero unresolved reference placeholders,
+The initial 50-page edition was inspected throughout and at selected pages
+by an independent reviewer. A notation follow-up produced 51 pages; the
+independent mathematical audit then added the weighted-multiplier lemma.
+Three final TeXmacs exports stabilized the current 52-page edition; the
+last two have identical extracted text. The corrected page 25 and the new
+proof and its use on pages 46-48 were independently inspected. Reflowed
+pages 49-52 were also visually checked.
+Final PDF text: zero question marks or unresolved-reference placeholders,
 zero stray lhook/joinrel tags, and no text outside checked horizontal bounds.
-Native tree: 96 unique labels, all internal references resolve, and both
-relative corpus links point to existing files. Undefined-tag scan reports
-only TeXmacs primitives after repairing the compact-embedding arrow.
-Conditional expectation separators and the large control norm were checked
-explicitly after bracket conversion. Native serialization is Cork-compatible.
-The skill now documents the delimiter and math-span pitfalls found here.
+Native tree: 97 unique labels, all 96 internal references resolve, and both
+relative corpus links point to existing files. The undefined-tag scan
+reports only TeXmacs primitives. Native serialization is Cork-compatible.
+The skill documents the delimiter and math-span pitfalls found earlier.
+The README has the current page count and independent-review status.
+The consolidated construction and lecture-source hashes remain unchanged.
 
 Source SHA256
 -------------
@@ -72,5 +82,5 @@ the narrower existence theorem of that paper.
 
 Deliverable SHA256
 ------------------
-fcb9dd856107151a243d50186982bc19779eb03b1d592c4996dca37deae41ce4  sine-gordon-full-space.tm
-8ec60cc4c27b88ca8d49219690d4406aab1a754f8dc80bf1d8e502009e253b43  sine-gordon-full-space.pdf
+88ae539138189c0cb3dbb0240957c1f4b91f0846f88f6ab8116d6d5e435048eb  sine-gordon-full-space.tm
+044edf2eac4716e570c8999878e3ceeda7e2291439f895d69a0faead45858c30  sine-gordon-full-space.pdf
