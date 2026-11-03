@@ -86,3 +86,7 @@ clickable references. 49 pages, all references resolved.
 Revised hashes:
 23b98b7d419435ffb75261941e9e0f3c2d3c304ec2314dcb4a8b66c6b80e96db  fractional-phi4-full-space.tm
 9e612d9cf64faa120412050012db791b0f4e548ee002488a2a75f6f8185f3756  fractional-phi4-full-space.pdf (not committed)
+
+Sketch-level verification, 3 November 2026 (see audit.txt). Revised hashes:
+ded467e4628b2439d905c682138a14b5c1fb2036eb1a870018a0711ac6b834eb  fractional-phi4-full-space.tm
+262b4b497b5386427e7d5d325155c95da95eccaad7aaa851a4d3d3372841a752  fractional-phi4-full-space.pdf (not committed)

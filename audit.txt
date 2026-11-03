@@ -221,3 +221,30 @@ processes; the text is identical between the second and third passes.
 It remains 49 pages, with 166 unique labels (prop:tested-eom is new) and
 all references resolved. Pages 11, 23 and 35 were inspected. The file
 header now reads TeXmacs 2.1.5 (the installed version).
+
+Verification of the sketch-level steps — 3 November 2026
+--------------------------------------------------------
+A read-only reviewer reconstructed in full the steps the second audit had
+checked only for scaling. No mathematical error was found.
+
+ - Lemmas 5.2-5.3 (kernel algebra, transport): trace factor, gradient and
+   bilinear bounds, tree counting, minimizer identification and the
+   four-input gain (q/t)^2 verified. The transport lemma now states the
+   needed condition rho <= rho_0; the trace bound names the
+   positive-definiteness of Qdot used in Cauchy-Schwarz.
+ - Lemma 5.1 (free kernels): small-time lattice details, the diagonal atom
+   and both subordination formulas verified; the weight prefactor
+   q^{zeta/s} of the second Laplace integral is now stated.
+ - Proposition 14.2 (restarted-law closure): correct, now written out:
+   convex domination of the restarted noise (transitivity), the coercive
+   bound with the extra linear term C_1 c_0, the order of choices
+   (c_0, then d and q_*), and the unchanged Duhamel formula. The scalar
+   step notes that frak b_q is deterministic.
+ - Hairer-Steele: checked against arXiv:2102.11685 and the journal record.
+   The text now says their quartic exponential bound concerns smeared
+   fields (their Theorem 1.1) and that the Sobolev statement is their
+   Theorem 1.2, on the unit torus, without separate proof. DOI and arXiv
+   number added to the bibliography.
+
+Typeset in three passes; the last two agree. 49 pages, 171 unique labels,
+all references resolved. Page 25 rendered and inspected.

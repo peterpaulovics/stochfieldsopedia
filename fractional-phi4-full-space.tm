@@ -734,7 +734,8 @@
     <around|(|1,b|)>\<leqslant\>b<rsup|\<zeta\>/2>> before subordination, and
     the uniform weighted estimate after subordination. The two Laplace
     integrals are <math|C<around|\||z|\|><rsup|\<zeta\>>*q<rsup|-1+\<zeta\>/s>>
-    and <math|C<around|\||z|\|><rsup|\<zeta\>>*q<rsup|-1>>, respectively.
+    and <math|C<around|\||z|\|><rsup|\<zeta\>>*q<rsup|-1>>, respectively; the
+    latter is multiplied by the weight prefactor <math|q<rsup|\<zeta\>/s>>.
 
     Finally evenness gives <math|C<rsub|q>*<around|(|D<rsub|t>-b<rsub|t>*I|)>=<frac|1|2>*<big|int>D<rsub|t><around|(|z|)>*\<delta\><rsub|z><rsup|2>*C<rsub|q>*<space|0.17em>d*z>.
     Integrating<nbsp><eqref|eq:free-difference> costs
@@ -792,7 +793,9 @@
   <\proof>
     For<nbsp><eqref|eq:trace>, root at a surviving argument; the two removed
     slots are still integrated, and <math|<around|\||<wide|Q|\<dot\>><rsub|q>*<around|(|x,x<rprime|'>|)>|\|>\<leqslant\>a<rsub|2><around|(|q|)>>.
-    Discard their nonnegative weight terms. Differentiation costs at most
+    Here <math|<wide|Q|\<dot\>><rsub|q>> is a positive-definite kernel, so
+    Cauchy\USchwarz bounds it by its diagonal value. Discard their
+    nonnegative weight terms. Differentiation costs at most
     <math|d*<around|(|d-1|)>> on a degree-<math|d> coefficient. For the
     gradient, convolve its root by <math|C<rsub|q>> and
     use<nbsp><eqref|eq:free>. A root chosen among inputs instead is handled
@@ -821,7 +824,8 @@
     expansions in these norms for <math|\<rho\>\<less\>\<rho\><rsub|0>>, with
     <math|<around|\||U<rsub|q><rsup|0>|\|><rsub|q,\<rho\>>\<leqslant\>C*q<rsup|2>/\<lambda\>>.
     For <math|t\<geqslant\>q> put <math|\<theta\><rsub|q,t><around|(|\<phi\>|)>=y<rsub|q><around|(|\<phi\>|)>+C<rsub|t>*p<around|(|y<rsub|q><around|(|\<phi\>|)>|)>>.
-    If <math|P<rsub|t>> starts at degree four, then for a sufficiently small
+    If <math|P<rsub|t>> starts at degree four and
+    <math|\<rho\>\<leqslant\>\<rho\><rsub|0>>, then for a sufficiently small
     fixed ratio <math|\<rho\><rprime|'>/\<rho\>>,
 
     <\equation>
@@ -2134,20 +2138,50 @@
   </proposition>
 
   <\proof>
-    In<nbsp><eqref|eq:posterior-cubic>, <math|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>\<leqslant\>c<rsub|0>>
-    for every <math|t\<geqslant\>q>. At a maximum of
-    <math|<around|\||v<rsub|t>|\|>>, its contribution to the shifted cubic
-    costs <math|C*c<rsub|0><rsup|3>> in normalized variables. Choose
-    <math|c<rsub|0>> small enough that this contribution, the deterministic
-    coefficient error, and the corresponding cube-root terms are below the
-    fixed cap threshold. The maximum principle for <math|K<rsub|q>> has at
-    least the positivity used for <math|K<rsub|q<rsub|0>>>, and
-    <math|t-q\<leqslant\>t>. The proof of<nbsp><eqref|eq:outer-reduction>
-    therefore gives the same outer-field reduction under every such restarted
-    law. The noise covariance is no larger than the one in
-    Lemma<nbsp><reference|lem:noise>. The drift, approximate coefficients and
-    propagator have not changed. The Volterra argument on
-    <math|<around|[|q,\<infty\>|)>> consequently proves
+    Normalize at the running scale: <math|z<rsub|t>=<around|\<\|\|\>|\<zeta\><rsub|t>|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>>,
+    <math|u<rsub|t>=<around|\<\|\|\>|Z<rsub|t>|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>>
+    and <math|\<cal-X\><rsub|t>=<around|\<\|\|\>|X<rsub|t>|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>>.
+    By<nbsp><eqref|eq:posterior-field>, <math|\<zeta\><rsub|t>/r<rsub|t>> is
+    convexly dominated by the centered Gaussian with covariance
+    <math|<around|(|t-q|)>*C<rsub|t><rsup|2>/r<rsub|t><rsup|2>>. Since
+    <math|0\<leqslant\>t-q\<leqslant\>\<cal-R\><rsub|t>>, this Gaussian is
+    <math|a*G> with <math|a\<leqslant\>1> and <math|G> the comparison field
+    of Lemma<nbsp><reference|lem:noise>; by symmetry and Jensen <math|a*G> is
+    convexly dominated by <math|G>. Convex domination is transitive, and the
+    proof of Lemma<nbsp><reference|lem:noise> uses only a convex function of
+    the noise, so<nbsp><eqref|eq:noise-tail> holds for <math|z<rsub|t>>
+    uniformly in <math|x> and <math|t\<geqslant\>q>.
+
+    At a site maximizing <math|<around|\||v<rsub|t>|\|>>, the jump
+    representation gives <math|u\<cdot\>K<rsub|q>*v<rsub|t>\<geqslant\>0>,
+    and the radial cubic inequality with <math|\<zeta\>> replaced by
+    <math|x+\<zeta\><rsub|t>> applies. Divide by
+    <math|\<lambda\>*r<rsub|t><rsup|3>=t*r<rsub|t>/3> and use
+    <math|t-q\<leqslant\>t> and <math|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|0>*r<rsub|q>\<leqslant\>c<rsub|0>*r<rsub|t>>.
+    Treating <math|C<rsub|t>*h<rsub|t><rsup|c>> as
+    in<nbsp><eqref|eq:coercive-bound>, with
+    <math|X<rsub|t>=Y<rsub|t><rsup|0>+C<rsub|t>*p<around|(|Y<rsub|t><rsup|0>|)>>
+    and <math|Y<rsub|t><rsup|0>=v<rsub|t>+x+\<zeta\><rsub|t>>, gives for
+    <math|c<rsub|0>\<leqslant\>1>
+
+    <\equation*>
+      \<cal-X\><rsub|t>\<leqslant\>C*<around|{|z<rsub|t>+z<rsub|t><rsup|3>+<around|(|z<rsub|t>+u<rsub|t>+b<rsub|t>|)><rsup|1/3>+u<rsub|t>+b<rsub|t>|}>+C<rsub|1>*c<rsub|0>,
+    </equation*>
+
+    with <math|C,C<rsub|1>> independent of <math|q,t,N,x>. Choose
+    <math|c<rsub|0>> with <math|C<rsub|1>*c<rsub|0>\<leqslant\>\<delta\>/2>,
+    then <math|d> and <math|q<rsub|\<ast\>>> as before with
+    <math|\<delta\>/2> in place of <math|\<delta\>>. On
+    <math|<around|{|\<cal-X\><rsub|t>\<gtr\>\<delta\>|}>> one of
+    <math|z<rsub|t>\<gtr\>d>, <math|u<rsub|t>\<gtr\>d> holds,
+    so<nbsp><eqref|eq:outer-reduction> and<nbsp><eqref|eq:outer-square> hold
+    for <math|\<cal-X\><rsub|t>,z<rsub|t>,u<rsub|t>> with constants
+    independent of <math|x>. The SDE, the force
+    defect<nbsp><eqref|eq:force-defect>, which holds for every field, and the
+    pathwise bound<nbsp><eqref|eq:propagator> are unchanged;
+    hence<nbsp><eqref|eq:bsde-new> and its Duhamel formula hold on
+    <math|<around|[|q,\<infty\>|)>> with the restarted innovation. The
+    Volterra argument on <math|<around|[|q,\<infty\>|)>> consequently proves
 
     <\equation*>
       <around|\<\|\|\>|Z<rsub|t>/r<rsub|t>|\<\|\|\>><rsub|L<rsup|p><around|(|L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*\<omega\><rsub|t>,<space|2em>t\<geqslant\>q,
@@ -2159,7 +2193,10 @@
     argument applies to it.
 
     Apply<nbsp><eqref|eq:scalar-ito> under this law, starting from <math|x>.
-    The squared outer-field reduction and the bounds at <math|p=2> give
+    Here <math|\<frak-b\><rsub|q>=V<rsub|q><around|(|x|)>-U<rsub|q><rsup|c><around|(|x|)>>
+    is deterministic, and fixed-cutoff moments make the stochastic integral a
+    martingale. The squared outer-field reduction and the bounds at
+    <math|p=2> give
 
     <\equation*>
       \<bbb-E\><around|\||\<cal-H\><rsub|t><around|(|U<rsub|t><rsup|c>|)><around|(|X<rsub|t>|)>|\|>+<tfrac|1|2>\<bbb-E\><around|\<\|\|\>|Z<rsub|t>|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>C<math-up|Vol>r<rsub|t><rsup|2>*\<omega\><rsub|t>.
@@ -2859,12 +2896,13 @@
   <subsection|The Hairer\USteele bounded-tilt argument>
 
   Hairer\USteele<nbsp><cite|HS> obtain fourth-power exponential integrability
-  by controlling bounded positive quartic tilts and then recovering their
-  normalizations from tightness. We use that normalization argument here. Its
-  a priori input is supplied by the source field equation, rather than by a
-  stochastic-quantization equation. The following verification also specifies
-  how the bounded quartic tilts are controlled without changing the
-  renormalization.
+  of smeared fields <math|<around|\<langle\>|\<Phi\>,\<psi\>|\<rangle\>>>
+  (Theorem<nbsp>1.1 there) by controlling bounded positive quartic tilts and
+  then recovering their normalizations from tightness. We use that
+  normalization argument here. Its a priori input is supplied by the source
+  field equation, rather than by a stochastic-quantization equation. The
+  following verification also specifies how the bounded quartic tilts are
+  controlled without changing the renormalization.
 
   <\lemma>
     <dueto|Bounded-tilt normalization><label|lem:HS-normalization> Let
@@ -3218,8 +3256,9 @@
     Section<nbsp><reference|sec:elliptic-norm-tilt> improves the Sobolev
     index using a quadratic norm tilt and the averaged elliptic covariance;
     it does not rely only on this pointwise source bound. Hairer\USteele's
-    Sobolev assertion<nbsp><cite|HS> reaches <math|H<rsup|-1/2-\<kappa\>>>
-    for the ordinary model <math|\<sigma\>=1>, the same index that
+    Sobolev assertion (<cite|HS>, Theorem<nbsp>1.2, stated on the unit torus
+    without separate proof) reaches <math|H<rsup|-1/2-\<kappa\>>> for the
+    ordinary model <math|\<sigma\>=1>, the same index that
     Theorem<nbsp><reference|thm:quartic-sharp-sobolev> gives there. That
     assertion is not imported into the present fractional construction.
   </remark>
@@ -4259,7 +4298,8 @@
   <\bib-list|9>
     <bibitem*|HS><label|bib-HS> M. Hairer and R. Steele, <em|The
     <math|\<Phi\><rsup|4><rsub|3>> measure has sub-Gaussian tails>, Journal
-    of Statistical Physics 186, 38 (2022).
+    of Statistical Physics 186, 38 (2022), doi:10.1007/s10955-021-02866-3,
+    arXiv:2102.11685.
   </bib-list>
 </body>
 
@@ -4301,7 +4341,7 @@
     <associate|auto-25|<tuple|16.1|33>>
     <associate|auto-26|<tuple|17|35>>
     <associate|auto-27|<tuple|18|37>>
-    <associate|auto-28|<tuple|19|38>>
+    <associate|auto-28|<tuple|19|39>>
     <associate|auto-29|<tuple|20|43>>
     <associate|auto-3|<tuple|2|3>>
     <associate|auto-30|<tuple|20.1|43>>
@@ -4360,9 +4400,9 @@
     <associate|eq:hierarchy|<tuple|6.13|11>>
     <associate|eq:holder-propagator|<tuple|19.9|41>>
     <associate|eq:induction|<tuple|6.9|11>>
-    <associate|eq:innovation-centered|<tuple|18.1|37>>
+    <associate|eq:innovation-centered|<tuple|18.1|38>>
     <associate|eq:innovation-correction-form|<tuple|18.4|38>>
-    <associate|eq:innovation-covariance|<tuple|18.3|37>>
+    <associate|eq:innovation-covariance|<tuple|18.3|38>>
     <associate|eq:innovation-missing-hessian|<tuple|18.5|38>>
     <associate|eq:localized-coercivity|<tuple|12.1|22>>
     <associate|eq:localized-noise|<tuple|12.3|22>>
@@ -4468,7 +4508,7 @@
     <associate|sec:clipping|<tuple|7|12>>
     <associate|sec:coercivity|<tuple|9|16>>
     <associate|sec:elliptic-innovation|<tuple|18|37>>
-    <associate|sec:elliptic-norm-tilt|<tuple|19|38>>
+    <associate|sec:elliptic-norm-tilt|<tuple|19|39>>
     <associate|sec:finite-uniqueness|<tuple|14|25>>
     <associate|sec:full-space-limit|<tuple|15|28>>
     <associate|sec:kernels|<tuple|5|8>>

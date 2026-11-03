@@ -455,7 +455,8 @@
   construction. The final part gives a separate finite Legendre construction
   and its uniqueness proof. The full-subcritical arbitrary-coupling existence
   conclusion is not being attributed to the narrower construction theorem in
-  Meyer's preprint.
+  Meyer's preprint (its Theorem<nbsp>1.2: finite volume,
+  <math|\<beta\><rsup|2>\<less\><around|(|6/7|)>*8*\<pi\>>).
 
   <section|A common language for the field-equation
   corpus><label|sec:dictionary>
@@ -1008,11 +1009,12 @@
   For completeness the rooted integration uses
   <math|<math-up|St><around|(|P<rsub|1>\<cup\>P<rsub|2>|)>\<leqslant\><math-up|St><around|(|P<rsub|1>|)>+<math-up|St><around|(|P<rsub|2>|)>+<around|\||x-y|\|>>
   for connector points <math|x\<in\>P<rsub|1>>, <math|y\<in\>P<rsub|2>>. Fix
-  any output root, integrate the other input at its connector, integrate the
-  heat connector, and finally integrate the input containing the fixed root.
-  For a deleted root keep it until this last operation. The exponential
-  margins above absorb the Taylor segments and all raising factors.
-  Consequently, with <math|<around|[|a|]>=\<delta\>*L<around|(|a|)>+\<kappa\><around|(|a|)>/2-1>,
+  any output root, integrate the other input with a vertex of its connector
+  block as root (a Taylor segment point lies within that block's diameter),
+  integrate the heat connector, and finally integrate the input containing
+  the fixed root. For a deleted root keep it until this last operation. The
+  exponential margins above absorb the Taylor segments and all raising
+  factors. Consequently, with <math|<around|[|a|]>=\<delta\>*L<around|(|a|)>+\<kappa\><around|(|a|)>/2-1>,
 
   <align*|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<bbb-A\><rsub|a><rsup|b><around|(|v<rsub|b>|)>|\<\|\|\>><rsub|a,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|b|]>-<around|[|a|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|b,t>,>>|<row|<cell|<around|\<\|\|\>|\<bbb-B\><rsub|a><rsup|b,c><around|(|v<rsub|b>,v<rsub|c>|)>|\<\|\|\>><rsub|a,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|b|]>+<around|[|c|]>-<around|[|a|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|b,t><around|\<\|\|\>|v<rsub|c>|\<\|\|\>><rsub|c,t>.>>>>>
 
@@ -2735,11 +2737,11 @@
   the rooted connector integral have constants independent of <math|L>.
   Indeed, the Gaussian lattice sums are bounded uniformly when
   <math|t*L<rsup|2>\<geqslant\>1>. The nearest-image screening argument has a
-  uniform bounded image correction: every non-nearest image has distance
-  bounded below by a fixed positive constant, and enlarging <math|L> only
-  improves the summable image bounds. Also <math|Q<rsub|1,L><around|(|0|)>>
-  is bounded uniformly in <math|L> because <math|m\<gtr\>0> controls the
-  integral at small heat time.
+  uniform bounded image correction: every non-nearest image has length at
+  least <math|L/2\<geqslant\>4>, so for <math|u\<geqslant\>1> the image sum
+  is at most <math|C*e<rsup|-c*u*L<rsup|2>>> with <math|C,c> independent of
+  <math|L>. Also <math|Q<rsub|1,L><around|(|0|)>> is bounded uniformly in
+  <math|L> because <math|m\<gtr\>0> controls the integral at small heat time.
 
   Consequently the rooted norms of all nonconstant coefficients, the rooted
   clipping estimates, and the pointwise smoothed-force bound have uniform
@@ -3040,9 +3042,14 @@
   compact heat-time interval in <math|<around|(|0,\<infty\>|)>>, the
   nonconstant coefficient kernels converge as <math|L,T\<to\>\<infty\>> to
   the planar infinite-terminal kernels. To check this, root a configuration
-  in a fixed compact set and truncate its Steiner length. On this truncated
-  set periodic heat kernels and propagators converge to their planar
-  counterparts. The complementary configurations have uniformly small
+  in a fixed compact set and truncate its Steiner length. For Steiner length
+  below <math|L/4> nearest lifts identify torus and plane configurations.
+  There the image corrections to <math|<wide|Q|\<dot\>><rsub|u,L>> are
+  <math|O<around|(|e<rsup|-c*u*L<rsup|2>>|)>> for <math|u\<geqslant\>t>, and
+  the propagators satisfy <math|0\<leqslant\>\<Gamma\>\<leqslant\>1> and
+  converge pointwise. Since the vertex kernels are only integrable,
+  convergence holds in rooted <math|L<rsup|1>> by dominated convergence in
+  the induction. The complementary configurations have uniformly small
   weighted rooted integrals by the spare exponential margin. The backward
   time tails are uniformly small by the strictly positive denominators in the
   coefficient induction. Induction over its finite triangular order now
@@ -3464,12 +3471,22 @@
     <eqsplit|<tformat|<table|<row|<cell|d*\<Phi\><rsub|t>>|<cell|=<around|(|-\<Gamma\><rsub|t>*D*U<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<Gamma\><rsub|t>*R<rsub|t>|)>*d*t+\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t>,>>|<row|<cell|d*R<rsub|t>>|<cell|=<around|(|D*\<cal-D\><rsub|t><around|(|\<Phi\><rsub|t>|)>+D<rsup|2>*U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Gamma\><rsub|t>*R<rsub|t>|)>*d*t+d*M<rsub|t>.>>>>>
   </equation>
 
-  The equations are tested against smooth compact spatial functions. For
-  every <math|0\<less\>t<rsub|1>\<less\>t<rsub|2>\<less\>\<infty\>> the field
+  The equations are tested against smooth compact spatial functions. The
+  field <math|\<Phi\>> is progressively measurable with paths in
+  <math|L<rsup|2><rsub|<math-up|loc>><around|(|<around|(|0,\<infty\>|)>;H<rsup|1><around|(|w|)>|)>>,
+  <math|w> as below; this fixes its standard Borel record space. For every
+  <math|0\<less\>t<rsub|1>\<less\>t<rsub|2>\<less\>\<infty\>> the field
   <math|\<Phi\><rsub|t>> has bounded stationary (per unit volume) second
-  moments in <math|H<rsup|4>> for <math|t\<in\><around|[|t<rsub|1>,t<rsub|2>|]>>,
-  and the same holds with the weights <math|<around|(|1+<around|\||x|\|><rsup|2>|)><rsup|-p>>,
-  <math|p\<gtr\>1>. The class depends on the depth <math|N>
+  moments in <math|H<rsup|4>> for <math|t\<in\><around|[|t<rsub|1>,t<rsub|2>|]>>.
+  By stationarity this is equivalent to the same bound with the weights
+  <math|<around|(|1+<around|\||x|\|><rsup|2>|)><rsup|-p>>, <math|p\<gtr\>1>;
+  it is not an additional condition. Only second moments are imposed, nothing
+  is required as <math|t\<to\>\<infty\>>, and near <math|t=0> only the energy
+  trace below is used. The index <math|4> is a convenience: the coefficients
+  need only <math|H<rsup|1><around|(|w|)>>, the higher norms used in
+  Section<nbsp><reference|un:sec:coupling> are derived for differences of
+  solutions, and the embedding into <math|C<rsup|2>> holds for any index
+  above <math|3>. The class depends on the depth <math|N>
   of<nbsp><eqref|un:eq:order>, through <math|U=U<rsup|N,\<infty\>>>, and on
   the weight rate <math|a> below; both are fixed. Its initial trace is in
   weighted energy:
@@ -3856,16 +3873,24 @@
     At a neutral root the extra moment gives margin
     <math|2*n*\<delta\>-2+2*\<upsilon\>\<gtr\>0>; a charged root already has
     positive margin. Polynomial logarithms are harmless. At finite cutoff use
-    diameters capped at the UV length. Capped ratios are larger and all
-    exponent lower bounds used here are nonpositive, giving the same uncapped
-    upper majorant.
+    diameters capped at the UV length. Capped ratios are larger but at most
+    one. Lowering each exponent to its tabulated lower bound therefore only
+    increases the integrand; these lower bounds are nonpositive, so the
+    capped ratios may then be replaced by the true ones, giving the same
+    uncapped majorant.
 
     For diameter <math|D\<geqslant\>1>, remove a longest edge of a metric
     minimum spanning tree. Across its cut every distance is at least
     <math|D/<around|(|n-1|)>>. Short components formed at a fixed linking
-    length much smaller than <math|n<rsup|-2>> lie on one side and contain
+    length <math|\<lambda\>\<ll\>n<rsup|-2>> lie on one side and contain
     every possible collision. Apply the same atom construction within those
-    components. Across the long cut, covariance derivatives are bounded by
+    components, counting each component <math|P> itself as a proper node with
+    ratio <math|\<alpha\><rsub|P>=<math-up|diam><around|(|P|)>/\<lambda\>>:
+    its distances to all other points are at least <math|\<lambda\>>,
+    so<nbsp><eqref|un:eq:edge> and the margin table apply to it. Without
+    this, a neutral component would have scale exponent
+    <math|2*<around|\||P|\|>*\<delta\>-2>, which can be negative. Across the
+    long cut, covariance derivatives are bounded by
     <math|C*e<rsup|-c*D<rsup|2>>>. Factoring this parameter as well gives
     simultaneously its square and all selected ratio squares. Extract
     exponentials only within atoms and short components. The preceding
@@ -4287,10 +4312,16 @@
 
   There is no quadratic variation since <math|h> has finite variation. On a
   compact positive scale interval the commutators have bounds <math|C/R> per
-  unit volume. A neutral Hessian commutator replaces one test increment by a
-  cutoff increment, gaining <math|r<rsup|1+\<upsilon\>>> rather than
-  <math|r<rsup|2*\<upsilon\>>>; <math|\<upsilon\>\<less\>1> makes this
-  integrable. Exponential moments control the tails. The resolvent commutator
+  unit volume. For a neutral cluster with base point <math|z<rsub|0>>, the
+  commutator of <math|\<zeta\><rsub|R>> with the Hessian form equals
+  <math|<around|(|<big|sum><rsub|i>\<sigma\><rsub|i>*<around|(|\<zeta\><rsub|R><around|(|z<rsub|i>|)>-\<zeta\><rsub|R><around|(|z<rsub|0>|)>|)>*h<around|(|z<rsub|i>|)>|)>*<big|sum><rsub|l>\<sigma\><rsub|l>*k<around|(|z<rsub|l>|)>>
+  minus the same expression with <math|h,k> exchanged. One test increment
+  remains, and the other factor is <math|O<around|(|r/R|)>>. This gives
+  <math|r<rsup|1+\<upsilon\>>/R> instead of <math|r<rsup|2*\<upsilon\>>>;
+  since <math|\<upsilon\>\<less\>1>, <math|min
+  <around|(|1,r<rsup|1+\<upsilon\>>|)>\<leqslant\>min
+  <around|(|1,r<rsup|2*\<upsilon\>>|)>>, so<nbsp><eqref|un:eq:moment>
+  applies. Exponential moments control the tails. The resolvent commutator
   identity transfers this bound through <math|J<rsup|-1>>. Pair with the
   deterministic dual bound on <math|r>.
 
@@ -4386,7 +4417,11 @@
   polynomial weights and compact embeddings give tightness on the plane. On
   compact positive scale intervals the outer heat kernels supply arbitrary
   fixed spatial regularity, and the drift bounds and Gaussian increments give
-  temporal compactness.
+  temporal compactness. By lower semicontinuity of weighted norms under weak
+  convergence, every limit inherits these uniform bounds, hence the
+  <math|H<rsup|4>> moment bound of the selected class on compact positive
+  intervals; the uniform low-scale bounds pass to the limit in the same way
+  and give its energy trace condition.
 
   Here are the identification steps that must accompany tightness. Choose
   <math|max <around|(|0,1-2*\<delta\>|)>\<less\>\<upsilon\><rsub|->\<less\>\<upsilon\>>.
@@ -4402,11 +4437,26 @@
   </equation*>
 
   and the uniform contraction prove convergence of the nonlinear inverse. For
-  varying volumes use compact comparison fields and a slower weight, not
-  global operator-norm convergence of periodic lifts. Duhamel gives
-  convergence of test transports; the localized trace bounds give convergence
-  of finite-window source integrals. The full future tail is bounded by
-  <math|C*b<rsup|1-L*\<delta\>>>, uniformly in the approximations.
+  varying volumes let <math|\<varphi\><rsub|n>> be
+  <math|\<ell\><rsub|n>>-periodic, converge to <math|\<varphi\>> in
+  <math|H<rsup|1><around|(|w|)>>, and stay bounded in
+  <math|H<rsup|1><around|(|w<rsup|1/2>|)>>. Let
+  <math|<wide|\<varphi\>|~><rsub|n>> periodize
+  <math|\<zeta\><rsub|\<ell\><rsub|n>/8>*\<varphi\>>. The uniform torus
+  contraction and the slower weight compare
+  <math|\<chi\><rsup|n><around|(|\<varphi\><rsub|n>|)>> with
+  <math|\<chi\><rsup|n><around|(|<wide|\<varphi\>|~><rsub|n>|)>> up to
+  <math|o<around|(|1|)>>. Periodic convolution of a lift is plane
+  convolution, and the coefficient forms differ by
+  <math|O<around|(|e<rsup|-c*t*\<ell\><rsub|n><rsup|2>>|)>> on diameters
+  below <math|\<ell\><rsub|n>/4> and by uniform exponential tails, for every
+  background. So the lift solves the plane fixed-point equation up to
+  <math|o<around|(|1|)>> in <math|H<rsup|1><around|(|w|)>>, and the plane
+  contraction concludes. No global operator-norm convergence of periodic
+  lifts is used. Duhamel gives convergence of test transports; the localized
+  trace bounds give convergence of finite-window source integrals. The full
+  future tail is bounded by <math|C*b<rsup|1-L*\<delta\>>>, uniformly in the
+  approximations.
 
   We also retain the joint identity <math|\<cal-W\>=<big|int>\<Sigma\>*<space|0.17em>d*B>
   in this compactness argument. Record Brownian evaluations on a countable
@@ -4556,27 +4606,27 @@
     <associate|auto-43|<tuple|11|24>>
     <associate|auto-44|<tuple|1|26>>
     <associate|auto-45|<tuple|12|26>>
-    <associate|auto-46|<tuple|12.1|26>>
-    <associate|auto-47|<tuple|12.2|27>>
+    <associate|auto-46|<tuple|12.1|27>>
+    <associate|auto-47|<tuple|12.2|28>>
     <associate|auto-48|<tuple|1|28>>
-    <associate|auto-49|<tuple|12.3|28>>
+    <associate|auto-49|<tuple|12.3|29>>
     <associate|auto-5|<tuple|3|5>>
     <associate|auto-50|<tuple|1|29>>
     <associate|auto-51|<tuple|13|29>>
-    <associate|auto-52|<tuple|13.1|29>>
+    <associate|auto-52|<tuple|13.1|30>>
     <associate|auto-53|<tuple|1|31>>
-    <associate|auto-54|<tuple|13.2|31>>
+    <associate|auto-54|<tuple|13.2|32>>
     <associate|auto-55|<tuple|13.3|32>>
     <associate|auto-56|<tuple|13.4|33>>
     <associate|auto-57|<tuple|13.5|34>>
     <associate|auto-58|<tuple|13.6|35>>
     <associate|auto-59|<tuple|1|35>>
     <associate|auto-6|<tuple|2|5>>
-    <associate|auto-60|<tuple|2|35>>
+    <associate|auto-60|<tuple|2|36>>
     <associate|auto-61|<tuple|3|36>>
     <associate|auto-62|<tuple|4|37>>
-    <associate|auto-63|<tuple|13.7|37>>
-    <associate|auto-64|<tuple|1|38>>
+    <associate|auto-63|<tuple|13.7|38>>
+    <associate|auto-64|<tuple|1|39>>
     <associate|auto-65|<tuple|V|40>>
     <associate|auto-66|<tuple|14|40>>
     <associate|auto-67|<tuple|15|41>>
@@ -4588,11 +4638,11 @@
     <associate|auto-72|<tuple|19|50>>
     <associate|auto-73|<tuple|20|51>>
     <associate|auto-74|<tuple|21|52>>
-    <associate|auto-75|<tuple|21|52>>
+    <associate|auto-75|<tuple|21|53>>
     <associate|auto-8|<tuple|4|7>>
     <associate|auto-9|<tuple|II|8>>
-    <associate|bib-GM|<tuple|GM|52>>
-    <associate|bib-Meyer|<tuple|Meyer|52>>
+    <associate|bib-GM|<tuple|GM|53>>
+    <associate|bib-Meyer|<tuple|Meyer|53>>
     <associate|ex:eq:bilinear-rooted-power|<tuple|8.3|19>>
     <associate|ex:eq:clipped-force-candidate|<tuple|8.6|20>>
     <associate|ex:eq:clipping-commutator|<tuple|8.1|17>>
@@ -4612,25 +4662,25 @@
     <associate|ex:eq:local-gaussian|<tuple|7.4|15>>
     <associate|ex:eq:periodic-almost-monotone|<tuple|6.1|13>>
     <associate|ex:eq:periodic-screening|<tuple|6.2|14>>
-    <associate|ex:eq:plane-backward|<tuple|13.8|30>>
+    <associate|ex:eq:plane-backward|<tuple|13.8|31>>
     <associate|ex:eq:plane-backward-finite|<tuple|13.2|30>>
     <associate|ex:eq:plane-bridge-mgf|<tuple|13.31|38>>
     <associate|ex:eq:plane-compact-embedding|<tuple|13.26|35>>
     <associate|ex:eq:plane-control-derivatives|<tuple|13.20|33>>
-    <associate|ex:eq:plane-control-tail|<tuple|13.22|33>>
+    <associate|ex:eq:plane-control-tail|<tuple|13.22|34>>
     <associate|ex:eq:plane-control-zero|<tuple|13.19|33>>
     <associate|ex:eq:plane-coupling|<tuple|13.9|31>>
     <associate|ex:eq:plane-defect|<tuple|13.15|32>>
     <associate|ex:eq:plane-ds|<tuple|13.11|31>>
     <associate|ex:eq:plane-elliptic-coercivity|<tuple|13.34|39>>
-    <associate|ex:eq:plane-endpoint-tail|<tuple|13.25|34>>
+    <associate|ex:eq:plane-endpoint-tail|<tuple|13.25|35>>
     <associate|ex:eq:plane-energy-density|<tuple|13.17|32>>
     <associate|ex:eq:plane-eta-gaussian|<tuple|13.12|31>>
     <associate|ex:eq:plane-extensive|<tuple|13.3|30>>
     <associate|ex:eq:plane-extensive-absorption|<tuple|13.16|32>>
     <associate|ex:eq:plane-field-bound|<tuple|13.6|30>>
     <associate|ex:eq:plane-field-equation|<tuple|13.10|31>>
-    <associate|ex:eq:plane-forward|<tuple|13.7|30>>
+    <associate|ex:eq:plane-forward|<tuple|13.7|31>>
     <associate|ex:eq:plane-forward-finite|<tuple|13.1|30>>
     <associate|ex:eq:plane-local-gaussian-trace|<tuple|13.24|34>>
     <associate|ex:eq:plane-noise-smoothing|<tuple|13.32|38>>
@@ -4638,7 +4688,7 @@
     <associate|ex:eq:plane-remainder-raw|<tuple|13.28|37>>
     <associate|ex:eq:plane-remainder-smoothed|<tuple|13.29|37>>
     <associate|ex:eq:plane-smooth-noise|<tuple|13.13|31>>
-    <associate|ex:eq:plane-tail-absorption|<tuple|13.18|32>>
+    <associate|ex:eq:plane-tail-absorption|<tuple|13.18|33>>
     <associate|ex:eq:plane-transversality|<tuple|13.30|37>>
     <associate|ex:eq:plane-weak-martingale|<tuple|13.27|36>>
     <associate|ex:eq:plane-weighted-bad-set|<tuple|13.23|34>>
@@ -4671,11 +4721,11 @@
     <associate|un:eq:R|<tuple|18.1|49>>
     <associate|un:eq:absorb|<tuple|18.2|50>>
     <associate|un:eq:block|<tuple|15.4|43>>
-    <associate|un:eq:coeff|<tuple|15.2|41>>
+    <associate|un:eq:coeff|<tuple|15.2|42>>
     <associate|un:eq:curvature|<tuple|17.2|49>>
     <associate|un:eq:edge|<tuple|16.2|44>>
     <associate|un:eq:fbsde|<tuple|14.2|40>>
-    <associate|un:eq:kernel|<tuple|15.1|41>>
+    <associate|un:eq:kernel|<tuple|15.1|42>>
     <associate|un:eq:legendre-flow|<tuple|15.3|42>>
     <associate|un:eq:moment|<tuple|16.1|44>>
     <associate|un:eq:order|<tuple|14.1|40>>

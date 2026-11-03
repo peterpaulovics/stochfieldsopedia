@@ -281,7 +281,7 @@ and the letter i, and the remaining masks a, c of Section 8. Each is
 locally unambiguous, and renaming would touch most of the document.
 Sketch-level steps the reviewers found plausible but did not reconstruct
 in full: the analytic division and maximum principle in Lemma 16.2, the
-large-diameter tail, the neutral Hessian commutator in Section 18, and
+large-diameter tail, the neutral Hessian commutator in Section 19, and
 the mask and Hessian convergence in Section 13.
 
 Verification: three TeXmacs passes; the second and third give identical
@@ -289,3 +289,43 @@ text. 52 pages, 100 unique labels, all references resolved, no
 placeholders. Pages 40 and 48 were rendered and inspected;
 the edited passages on pages 12 and 50 were checked in the extracted text. The file header now
 reads TeXmacs 2.1.5 (the installed version).
+
+Verification of the sketch-level steps — 3 November 2026
+--------------------------------------------------------
+Three further read-only reviewers reconstructed in full the steps listed
+above as checked only at sketch level, and a fourth derived what the
+uniqueness proof actually uses from members of the selected class. No
+mathematical error was found. The following repairs were made.
+
+ - Large-diameter tail (Section 16): genuine but local gap. A short neutral
+   component P left by the minimum-spanning-tree cut must itself be counted
+   as a proper node with ratio diam(P)/lambda; otherwise its scale integral
+   has exponent 2|P|delta-2, which can be negative. Now stated.
+ - Capped ratios (Section 16): the two-step argument (lower the exponents
+   to the tabulated bounds, then replace capped by true ratios) is written
+   out.
+ - Lemma 16.2 (analytic division, maximum principle) and the Section 6
+   Steiner integration order: verified correct; the integration order now
+   names the root vertex of the connector block.
+ - Section 13: coefficient convergence on tori (nearest-lift
+   identification, image corrections O(exp(-c u L^2)), 0<=Gamma<=1, rooted
+   L^1 dominated convergence) and the volume-uniform image sum (length at
+   least L/2, bound C exp(-c u L^2)) are written out.
+ - Section 19: the neutral Hessian commutator identity with a base point,
+   giving r^{1+upsilon}/R, is written out.
+ - Section 20: the nonlinear inverse across varying tori is written out
+   (periodized cutoff comparison field, uniform contraction, plane
+   fixed-point equation up to o(1)); limits are stated to inherit the class
+   moment bound and energy trace by lower semicontinuity.
+ - Selected class (Section 14): the reviewer found that the proof uses only
+   a measurable H^1(w)-valued field with locally bounded second moments and
+   the energy trace; the H^4 bound is sufficient and kept as a convenience.
+   The class now fixes the record space (progressively measurable, paths in
+   L^2_loc((0,infinity);H^1(w))), states that weighted versions are
+   equivalent under stationarity, and says which conditions are used.
+ - Meyer's preprint: the narrower theorem is identified (Theorem 1.2:
+   finite volume, beta^2 < (6/7) 8 pi). Bibliographic data of Meyer and
+   Gubinelli-Meyer verified against arXiv.
+
+Typeset in three passes; the last two agree. 53 pages, 100 unique labels,
+all references resolved. Pages 41 and 45 rendered and inspected.
