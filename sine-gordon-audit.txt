@@ -329,3 +329,30 @@ mathematical error was found. The following repairs were made.
 
 Typeset in three passes; the last two agree. 53 pages, 100 unique labels,
 all references resolved. Pages 41 and 45 rendered and inspected.
+
+Endpoint condition relaxed - 4 November 2026
+---------------------------------------------
+The item left open above (Section 19 endpoint estimate) is settled: the
+factor sqrt(tau) was an overcount, and the depth condition (14.1) is now
+L delta > 1.
+ - Rescaling the unit-ball embedding H^4 -> C^2 to a ball B of radius
+   rho = tau^(-1/2) gives a prefactor rho^(-1) = sqrt(tau) in front of the
+   local L^2(B) norms. For a stationary field the expected square of each
+   local norm is pi rho^2 times the energy density, so the factor cancels:
+   the expected normalized C^2 envelope on B is at most
+   C ||h_t||_{stat,H^4_tau}, uniformly in tau. The exponential weight of
+   the A_t norm is at most exp(-a k) on the shell k <= sqrt(tau)|z| < k+1,
+   which needs C (k+1)^2 balls; the sum converges.
+ - Hence |b(t)| <= C ||R_t||_{A_t^*} J^(1/2) <= C t^(1 - L delta), which
+   tends to zero when L delta > 1.
+ - The earlier factor came from the deterministic whole-plane embedding,
+   which does not apply to per-unit-volume norms. The consolidated-source
+   audit of 3 November had added it; the README now records the correction.
+ - L delta > 1 is the limit of this method: the selected remainder (eq.
+   un:eq:R) is the integral over u >= t of a source of size u^(-L delta),
+   which diverges at L delta = 1. Since delta > 0, the condition fixes only
+   the depth N and does not restrict beta.
+Edits: eq. (14.1) and the paragraph after it; Section 19 endpoint
+paragraph (embedding argument written out, sqrt(tau) removed, rate
+t^(1-L delta)). Typeset in three passes; the last two agree. 53 pages, all
+references resolved. Page 50 rendered and inspected.

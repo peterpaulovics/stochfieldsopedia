@@ -3428,14 +3428,13 @@
   <math|N> such that
 
   <\equation>
-    <label|un:eq:order>L*\<delta\>\<gtr\><tfrac|3|2>,<space|2em>L=N+1,<space|2em>max
+    <label|un:eq:order>L*\<delta\>\<gtr\>1,<space|2em>L=N+1,<space|2em>max
     <around|(|0,1-2*\<delta\>|)>\<less\>\<upsilon\>\<less\>1.
   </equation>
 
-  The source and curvature integrals only require <math|L*\<delta\>\<gtr\>1>.
-  We choose the slightly larger finite depth so that the endpoint pairing
-  below closes even with a crude two-dimensional Sobolev factor; it is a
-  sufficient, not necessarily optimal, choice. Since
+  This is the threshold at which the selection integral defining the
+  remainder converges; the curvature integral and the endpoint pairing of
+  Section<nbsp><reference|un:sec:coupling> need nothing more. Since
   <math|\<delta\>\<gtr\>0>, this imposes no additional restriction on
   <math|\<beta\>>. For finite-terminal approximations the reference
   <math|U<rsub|t><rsup|N,T>> is reconstructed from the finite Legendre
@@ -4343,26 +4342,36 @@
 
   Selection implies <math|<around|\||\<Sigma\>*R<rsub|t>|\|>\<leqslant\>C*t<rsup|-L*\<delta\>>>
   at high scales and massive decay at zero, so
-  <math|\<cal-J\>\<less\>\<infty\>>. The local embedding
-  <math|H<rsup|4>\<hookrightarrow\>C<rsup|2>> on balls of radius
-  <math|\<tau\><rsup|-1/2>> costs at most <math|<sqrt|\<tau\>>> in dimension
-  two, where <math|\<tau\>=max <around|(|1,t|)>>. More precisely,
-  stationarity, this embedding and Cauchy\USchwarz bound the expected
-  normalized <math|C<rsup|2>> envelope of <math|h<rsub|t>> by
-  <math|C*<sqrt|\<tau\>><around|\<\|\|\>|h<rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|\<tau\>><rsup|4>>>.
-  Integration of the exponential envelope in <math|\<cal-A\><rsub|t>> and the
-  response bound just proved therefore give, uniformly after division by the
-  spatial cutoff volume,
+  <math|\<cal-J\>\<less\>\<infty\>>. Let <math|\<tau\>=max <around|(|1,t|)>>
+  and let <math|B> be a ball of radius <math|\<rho\>=\<tau\><rsup|-1/2>>. The
+  embedding <math|H<rsup|4>\<hookrightarrow\>C<rsup|2>> on the unit ball,
+  rescaled to <math|B>, gives
 
   <\equation*>
-    <around|\||\<frak-b\><around|(|t|)>|\|>\<leqslant\>C*<sqrt|\<tau\>><around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsub|\<cal-A\><rsub|t><rsup|\<ast\>>><around*|(|<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*d*u|)><rsup|1/2>.
+    sup<rsub|B> <big|sum><rsub|j\<leqslant\>2>\<tau\><rsup|-j/2><around|\||\<nabla\><rsup|j>*f|\|>\<leqslant\>C*\<rho\><rsup|-1>*<big|sum><rsub|i\<leqslant\>4>\<tau\><rsup|-i/2><around|\<\|\|\>|\<nabla\><rsup|i>*f|\<\|\|\>><rsub|L<rsup|2><around|(|B|)>>.
   </equation*>
 
-  It tends to zero at infinity at rate at most
-  <math|C*t<rsup|3/2-L*\<delta\>>> and at zero by the vanishing response
-  energy and bounded low-scale dual norm. The choice
-  <math|L*\<delta\>\<gtr\>3/2> is a convenient sufficient condition for this
-  step. Thus <math|0=\<cal-J\>+<big|int>\<kappa\>>,
+  The prefactor <math|\<rho\><rsup|-1>=<sqrt|\<tau\>>> is compensated by
+  stationarity: <math|\<bbb-E\><around|\<\|\|\>|\<nabla\><rsup|i>*h<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|B|)>><rsup|2>>
+  is <math|\<pi\>*\<rho\><rsup|2>> times the energy density. By
+  Cauchy\USchwarz the expected normalized <math|C<rsup|2>> envelope of
+  <math|h<rsub|t>> on <math|B> is therefore at most
+  <math|C<around|\<\|\|\>|h<rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|\<tau\>><rsup|4>>>,
+  uniformly in <math|\<tau\>>. The weight in <math|\<cal-A\><rsub|t>> is at
+  most <math|e<rsup|-a*k>> on the shell <math|k\<leqslant\><sqrt|\<tau\>>*<around|\||z|\|>\<less\>k+1>,
+  which is covered by <math|C*<around|(|k+1|)><rsup|2>> such balls, and the
+  sum over <math|k> converges. This envelope bound and the response bound
+  just proved therefore give, uniformly after division by the spatial cutoff
+  volume,
+
+  <\equation*>
+    <around|\||\<frak-b\><around|(|t|)>|\|>\<leqslant\>C<around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsub|\<cal-A\><rsub|t><rsup|\<ast\>>><around*|(|<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*d*u|)><rsup|1/2>.
+  </equation*>
+
+  By<nbsp><eqref|un:eq:R> and <math|\<cal-J\>\<less\>\<infty\>> it tends to
+  zero at infinity at rate at most <math|C*t<rsup|1-L*\<delta\>>>, since
+  <math|L*\<delta\>\<gtr\>1>, and at zero by the vanishing response energy
+  and bounded low-scale dual norm. Thus <math|0=\<cal-J\>+<big|int>\<kappa\>>,
   and<nbsp><eqref|un:eq:absorb> gives <math|\<cal-J\>=0> when
   <math|\<theta\><rsub|N>\<less\>1>. The forward equation gives <math|h=0>;
   the nonvanishing Gaussian multiplier then gives <math|r=0>

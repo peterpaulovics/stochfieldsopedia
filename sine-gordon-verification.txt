@@ -96,3 +96,8 @@ Sketch-level verification, 3 November 2026 (see sine-gordon-audit.txt).
 53 pages. Revised hashes:
 86bbe88545905182f54401e26d1abaf5741d93dc66a4c74ac46817a3f1886cfb  sine-gordon-full-space.tm
 0b30e3d40a7d706a1453f047ee4fbae8f250e0a668d48115f297f3fe7a234851  sine-gordon-full-space.pdf (not committed)
+
+Endpoint condition relaxed to L delta > 1, 4 November 2026 (see
+sine-gordon-audit.txt). 53 pages. Revised hashes:
+5ac7bd708f734ce5e5f0dca1b95960dfb7aa7aa625bb524a43124ab9606d5380  sine-gordon-full-space.tm
+6633b8f7df697abc1cfb16e6863bc76b47e3f723d0a139966379471c65048e46  sine-gordon-full-space.pdf (not committed)
