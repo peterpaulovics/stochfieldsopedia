@@ -1,0 +1,64 @@
+Mathematical and notation audit — massive sine-Gordon field
+3 November 2026
+
+The new account was checked against the consolidated repository manuscript
+and the finite multipole construction, followed by an independent review.
+All actionable findings below were repaired before delivery. No further
+blocking algebraic or transcription issue was identified in these passes.
+This is an exposition/source-consistency audit, not a formal proof checker.
+
+1. External finite algebra made explicit.
+   Replaced the stated deterministic input by a concrete finite algorithm:
+   admissible labels, pairing, minimal raising, lowering/removal derivative
+   branches, diagonal and off-diagonal Laplacian terms, rooted weight
+   budgets, and triangular coefficient integration. Retained the distinction
+   between the vanishing odd bilinear removal and the nonzero linear vacuum.
+   Added the first neutral-pair calculation and the sharp non-strict bound
+   on its raised degree. Auxiliary exponents avoid finite resonant choices.
+
+2. Exact and reference force conventions.
+   Distinguished the force discrepancy, smoothed control, and forecast
+   error. The overview's limiting theorem now uses u-u^0(Phi), which is
+   actually obtained in the weak full-space construction. The notation
+   section explicitly confines unsmoothed-force identities to finite cutoff.
+
+3. Scoped notation repairs.
+   K is the kinetic operator; total localization degree is kappa, including
+   the rooted clipping estimates. The clipping-growth exponent is M_0.
+   Legendre coefficients are calligraphic A; neutral atoms are I_C;
+   common-noise Hessian/curvature operators are calligraphic B/K.
+   Corrected D A(0), the response operators, and the Gronwall constant.
+   Distinguished finite C_{t,T} from C_t in the noncommuting resolvent.
+   Bridge covariance is fraktur C; Brownian motion remains B.
+   The observation copy Phi^obs is distinct from forecast Y; the Gaussian
+   coupling correction Xi is distinct from forecast error Z.
+   Corrected two temporary prose substitutions caused by title line-break
+   parsing, and used P_1/P_2 for finite point sets in the Steiner estimate.
+
+4. Neutral-atom projection.
+   Specified that the atom product runs only over selected C in S.
+   The exterior atom I_0 need not be neutral and is explicitly excluded.
+
+5. Legendre cancellation made checkable.
+   Derived DV=D A, D^2V=H_A(I+C H_A)^{-1}, and the fixed-field time
+   derivative. Substitution gives the exact scalar Legendre flow.
+   Explained the unique tree decomposition of single-propagator bridges,
+   the symmetry factors, and the support-edge weights exp(x)-1 and
+   exp(x)-1-x. This establishes finite-degree cancellation before applying
+   the exact noncommuting resolvent-tail identity. Corrected a temporary
+   tab escape in the half-trace term; final equation (15.3) displays 1/2.
+
+6. Native conversion checks.
+   Preserved conditional-expectation bars, repaired an imported outer L2
+   norm, and replaced undefined lhook/joinrel tags by the native embedding
+   arrow. Checked all reference targets and both relative corpus links.
+   Final PDF is 50 pages with resolved references and checked margins.
+
+Scope retained throughout:
+- Fixed positive Gaussian mass, arbitrary real coupling, 0<beta^2<8*pi.
+- Whole ultraviolet convergence on a fixed torus.
+- Full-space subsequential existence at arbitrary coupling.
+- Full-family convergence and uniqueness in the terminally selected class
+  at small rescaled coupling; finite control energy alone is insufficient.
+- Weighted second moments for interacting full-space fields, and stronger
+  exponential-square estimates only where explicitly proved.

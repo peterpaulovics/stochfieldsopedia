@@ -1,0 +1,76 @@
+Massive sine-Gordon field in full space — verification record
+3 November 2026
+
+Deliverables
+------------
+sine-gordon-full-space.tm is the editable native TeXmacs document.
+sine-gordon-full-space.pdf is its 50-page TeXmacs 2.1.4 export.
+The account has five parts and 21 numbered sections:
+1. Construction statement, common notation, exact flow, and proof strategy.
+2. Finite multipole renormalization, explicit algebra, kernel bounds,
+   charge screening, and vacuum normalization.
+3. Local clipping, a priori estimates, and entropy closure.
+4. Ultraviolet convergence, weighted full-space limits, and field equations.
+5. Small-coupling uniqueness, terminal selection, and Gaussian coupling.
+
+Corpus notation
+---------------
+K=m^2-Delta; C=K^{-1}; revealed covariance Q_t=K^{-1}exp(-K/t);
+remaining covariance C_t=C-Q_t; noise operator Sigma_t=t^{-1}exp(-K/(2t)).
+Phi is the revealed field, F the exact force, f the reference force,
+frak e their discrepancy, v=Sigma frak e its control, and Z=C_t frak e
+its forecast contribution. The heat scale t is kept distinct from the
+quartic account's decreasing mass scale q. A dedicated section explains
+the common roles and links to the companion digest and Lecture 4.
+The full-space theorem retains the constructed smoothed force, without
+claiming an inverse-heat reconstruction of an unsmoothed force.
+
+Mathematical and editorial checks
+--------------------------------
+The consolidated repository manuscript is the primary construction source.
+The finite multipole input has been expanded into explicit label,
+derivative, pairing, raising, Laplacian, and coefficient rules, with
+weight margins, power counting, and a first neutral-pair example.
+The Legendre flow and bridge-tree cancellation have been derived in the text.
+An independent reviewer checked the added arguments and notation changes;
+all identified transcription and exposition issues were addressed.
+See sine-gordon-audit.txt for the findings and repairs.
+
+Finite algebra checks passed:
+- check_sine_gordon_bridge_screening.py: exact deletion/contraction,
+  bridge inclusion/exclusion, block intersections, and screening bounds.
+- check_sine_gordon_neutral_atoms.py: 561232 atom identities, plus remainder,
+  matching, and refinement/charge checks at six through eight labels.
+- check_sine_gordon_defect_remainder.py: 50 exact resolvent-tail identities,
+  including 49 noncommuting cases, through order five.
+These checks are finite identity tests, not formal verification of the
+analytic estimates or infinite-dimensional limit arguments.
+
+Rendering and structure
+-----------------------
+Three separate final TeXmacs typesetting runs resolved contents pagination.
+All 50 pages were rendered and inspected as contact sheets. An independent
+reviewer examined pages 9-10, 16, 19, 35, 42, and 47-48 at 96 dpi.
+No blocking layout or mathematical-transcription issue was found.
+Final PDF text: zero question marks, zero unresolved reference placeholders,
+zero stray lhook/joinrel tags, and no text outside checked horizontal bounds.
+Native tree: 96 unique labels, all internal references resolve, and both
+relative corpus links point to existing files. Undefined-tag scan reports
+only TeXmacs primitives after repairing the compact-embedding arrow.
+Conditional expectation separators and the large control norm were checked
+explicitly after bracket conversion. Native serialization is Cork-compatible.
+The skill now documents the delimiter and math-span pitfalls found here.
+
+Source SHA256
+-------------
+a044662a56b1690dbf8cb3c38bd7ebdbe9a628f381df76d82abf16a8467d4af5  field-equations/sine_gordon_full_space_consolidated.tex
+
+External finite-algebra provenance: S.-J. Meyer, arXiv:2607.20632v1,
+Sections 3.3-3.4 and 4, https://arxiv.org/abs/2607.20632v1.
+The all-subcritical arbitrary-coupling construction is not attributed to
+the narrower existence theorem of that paper.
+
+Deliverable SHA256
+------------------
+fcb9dd856107151a243d50186982bc19779eb03b1d592c4996dca37deae41ce4  sine-gordon-full-space.tm
+8ec60cc4c27b88ca8d49219690d4406aab1a754f8dc80bf1d8e502009e253b43  sine-gordon-full-space.pdf
