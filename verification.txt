@@ -69,3 +69,12 @@ Subsequent mathematical audit, 3 November 2026:
   resolved references, and checked layout on all five changed pages.
 - Three finite-dimensional identity-check scripts pass.
 - No further blocking analytical gap was identified in this internal pass.
+
+Second audit, 3 November 2026 (see audit.txt, "Second audit and repairs"):
+SHA256 of revised deliverables:
+4b4c39d9035e65f93c0d20ffe01f616c65e1af05bad7ec7e72d836e30e4fb0ff  fractional-phi4-full-space.tm
+d3557de2514fa973e51ab26b3593bd949525a39852ee058ab90cec8ea7cb0085  fractional-phi4-full-space.pdf (not committed; rebuild from the .tm)
+- 49 pages, 166 unique labels, all references resolve, text stable
+  between the second and third typesetting passes.
+- The three check scripts were rerun and pass. Numpy may print spurious
+  matmul RuntimeWarnings; all reported errors are finite and <= 7e-10.

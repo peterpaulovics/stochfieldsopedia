@@ -149,3 +149,75 @@ were rendered and inspected; extracted page bounds are clear throughout.
 The native file retains Cork-compatible Latin-1 serialization.
 
 Deliverable hashes are recorded in verification.txt.
+
+Second audit and repairs — 3 November 2026
+-------------------------------------------
+An independent pass recomputed each Part's identities, signs and exponent
+conditions without relying on the first audit. It found no error that
+breaks an argument and confirmed the five repairs above. The following
+gaps, overstatements and notation defects were repaired in the native file.
+This is still an internal review, not a formal verification.
+
+Gaps closed by stating or citing what the proofs already give:
+ a. Section 6 (eq:counterterms): the Theta_j integral converges as a kernel
+    only at fixed cutoff (Lemma 8.1); for j epsilon<=1 only C_q Theta_j is
+    uniform in N. This is now said, and the "verified below" remark cites
+    Lemma 8.1.
+ b. Proposition 6.1 now states the bound on the source T_j that Lemma 7.1
+    quotes from its proof.
+ c. Lemma 14.3 (reference consistency): ||T_{N,q}||_op<=1/2 for every
+    q>=q_* now cites the centered Fourier estimate of Section 11, instead of
+    "at high q"; the remark on the scalar constants now says they play no
+    role, since the reference law is normalized.
+ d. Theorem 14.4 (fixed-torus uniqueness): the cell/Fourier embedding and
+    sampled-test comparison needed to pass the exponential bounds is cited.
+ e. Theorem 15.1 (full space): the embedding into D'(R^3) is specified and
+    the diagonal argument is replaced by Prokhorov in H^{-rho}_loc.
+ f. Proposition 16.2: the source response is stated for all p (the proof
+    already gives it); the tail bound and the Laplace step (p=1) cite it.
+ g. Section 20: the continuum clipped-force proposition used "the theta=0
+    case" of lemmas stated for theta>0 and q>=q_theta. The proof now says
+    the theta=0 case holds for q>=q_*+C_0 and raises q_* once.
+ h. Section 11 scalar Ito step now cites Lemma 9.1 for the outer term and
+    says "integrable on [q_*,infinity), uniformly in N".
+ i. Section 12: one sentence explains why the recursion and free bounds are
+    uniform in the volume.
+
+Statements corrected:
+ - Introduction: the torus partition functions have uniform two-sided
+   bounds at finite cutoff; no limiting partition function is claimed.
+ - Section 13: the dominated noise is R_q^{-1} eta_q, by R_q^{-1/2} times
+   white noise.
+ - Section 20.5: "the two orders of limits agree" now reads "lead to the
+   same tested identity".
+ - Closing remark of Section 17: Hairer-Steele's H^{-1/2-kappa} Sobolev index
+   at sigma=1 and its non-use are restored from the LaTeX source.
+
+Typos, markup and notation:
+ - eq:source-test-norms brackets: C[A_f|h| + A_f D_f^{1/3}|h|^{4/3}].
+ - e^{-(q)t} -> e^{-qt} (two places); ||Phi||_q -> ||Phi_q|| (two places);
+   duplicate z_q in eq:coercive-bound; empty |.| pair in Prop. 12.4;
+   ||C||_2 -> ||C_q||_2 (Lemma 5.1); ||C||_q -> ||C_q||_{infty->infty};
+   missing component factor n in the vacuum trace bound; M_{p,N} defined;
+   the missing case z>d, u>d in eq:outer-reduction added; "canonical
+   Gaussian metric" made explicit in Lemma 9.1; "subsection" -> "section".
+ - C_N is defined in Theorem 3.1; mu_{N,L} and the test-pairing convention
+   are defined in the tested equation of motion, now labelled
+   prop:tested-eom and referenced from the introduction with Section 20.
+ - Renamings to remove clashes: the scalar process b_q of Section 11 ->
+   frak b_q (b_q=Cg_q of Section 9 is unchanged and is what Section 16
+   refers to); the baseline measure in Lemma 11.1 vartheta -> varpi; in
+   Prop. 12.4 the regular force r(phi) -> varrho(phi), the auxiliary cap
+   sigma_q -> frak c_q, and the duplicate definition of B(phi) removed; in
+   Lemma 19.4 the normalized sup X -> frak x.
+
+Not changed: the global overloads of h, C, D, P, zeta, chi and C_f. Each
+is locally unambiguous, and renaming would touch most of the document.
+Proposition 14.2 (restarted-law closure) was left as it is: its proof
+already explains the choice of c_0.
+
+Verification: the edited file was typeset in three separate TeXmacs
+processes; the text is identical between the second and third passes.
+It remains 49 pages, with 166 unique labels (prop:tested-eom is new) and
+all references resolved. Pages 11, 23 and 35 were inspected. The file
+header now reads TeXmacs 2.1.5 (the installed version).
