@@ -1,0 +1,94 @@
+Scalar Wilson-Fisher digest — independent audit and pruning record
+3 November 2026
+
+Current scope
+-------------
+Native TeXmacs account of the scalar three-dimensional fractional quartic
+model at sufficiently small positive epsilon, based on
+field-equations/continuous_rg_scalar_proof.tex. The seven-part paper retains
+all six main conclusions and their proofs. It proceeds from the result and
+stochastic mechanism to the construction, then supplies the reference,
+physical tensor and moving-core estimates used by that construction.
+
+The FBSDE has three connected roles: exact finite field/forecast identities,
+stochastic characteristics for physical tensor estimates, and convergence
+of actual posterior systems to the massless field-force FBSDE. Critical
+closure uses the physical estimates and mixed boundary comparison. It does
+not follow from decay of a generic approximate-error backward propagator.
+
+Dependency audit and removals
+-----------------------------
+The user requested removal of unused material with focus on this construction.
+Three independent reviewers traced the dependencies in Parts I-IV, Parts
+V-VI, and Part VII/approximate-coordinate equations, respectively.
+
+Removed 31 statement/proof pairs, together with their unused definitions,
+roadmaps and duplicate exposition:
+- Standalone entrance-amplitude, regulated fourth-sign, full-sequence and
+  local Hilbert-Schmidt corollaries, and the three-atom scope counterexample.
+- Generic backward-error representation and the two auxiliary stochastic
+  appendices, whose conditional forward bounds do not close the construction.
+- Smooth-action agreement/charge consequences and random-reference noise
+  estimates used only by those discarded alternatives.
+- The ordinary weak-force Gaussian semigroup, stability theorem and backward
+  inverse. The weak norm, reconstruction, reception and relevant projector
+  remain because they measure and decompose the actual reference defect.
+- Coarse-path/noise corollaries, the scalar multiplier precursor and the
+  redundant fifth-residual summary. The spatial contraction estimates and
+  full-radius proof derive their required bounds directly.
+- The continuum-only causal matching construction, duplicated by the retained
+  construction on actual moving cores, and an unused prehistory corollary.
+- A duplicate main-theorem assembly section and repeated introductory list.
+
+Kept the exact approximate-forecast FBSDE and innovation proof, full reference
+forcing, physical covariance comparison, mass selection, continuum rigidity,
+connection comparison, infrared removal, actual posterior noise-row limits,
+endpoint control and posterior covariance non-Gaussianity witness. Matching
+on moving cores includes its own definitions and contraction proof.
+
+Every retained theorem/lemma/proposition/corollary and every retained proof
+is structurally identical to its pre-pruning native counterpart. In
+particular the six-clause main theorem and its assembly proof are unchanged.
+The edit changes selection, transitions and headings, not retained formulas.
+All 606 labels are unique and all 915 surviving references have targets.
+
+Independent follow-up
+---------------------
+The reviewers compared the pruned native tree with its pre-pruning version,
+checking implicit dependencies as well as explicit references. No missing
+proof dependency was identified in their assigned scopes. They identified
+stale prose about the discarded scalar multiplier precursor, a smooth-field
+approximation bound, and prehistory forgetting in a subsection title. These
+were repaired, along with a leftover Gaussian-inverse sentence. Roadmaps now
+point directly to physical transport and actual moving-core matching.
+
+Rendered review used /private/tmp/wf-prune/pass2.pdf before these small
+transition/heading repairs. Parts I-IV and the FBSDE joins were inspected
+on pages 50, 53, 56-57, 59, 61-62 and 66. Parts V-VI were inspected on pages 81-82, 112,
+115, 128-130; moving-core matching and the final comparison on pages 142-146
+and 167-168. These checks found no clipping, overlap, missing references or
+mathematical transcription blocker. Final pagination and final-page checks
+are recorded in scalar-wilson-fisher-verification.txt.
+
+Earlier mathematical and conversion audit
+----------------------------------------
+Before pruning, three independent reviewers covered the original digest's
+construction/limits, reference/physical transport, and moving-core/comparison
+arguments. Two stale references to a conditional fourth-cumulant extension
+were repaired. That optional extension and its Ising input are not used.
+The native conversion preserved all statement/proof pairs, repaired bracket
+extents, protected norm delimiters, and restored script letters as distinct
+from calligraphic letters. Those repairs survive in the retained material.
+Earlier rendered checks also covered scalar covariance induction, posterior
+rows and endpoints, response positivity, polynomial reception and startup.
+The associated finite identity diagnostics passed 261 checks; they do not
+verify analytic continuum limits. They were not rerun for this pruning edit.
+
+These are independent agent mathematical/expository reviews and rendered
+checks, not formal verification or a claim that every analytic estimate has
+been independently established from first principles.
+
+Primary source SHA256 (unchanged)
+--------------------------------
+e4a4e7142ff90a9ee0e3e5fa833ed5b85b479e511e4de533c03e8ab3b156ee96
+field-equations/continuous_rg_scalar_proof.tex

@@ -1,0 +1,68 @@
+Scalar Wilson-Fisher field at small epsilon — verification record
+3 November 2026
+
+Deliverables and scope
+----------------------
+scalar-wilson-fisher.tm is the native editable TeXmacs document (Cork).
+scalar-wilson-fisher.pdf is its local 168-page TeXmacs 2.1.4 export.
+The dependency audit reduced the original 188-page digest by 20 pages,
+removing 31 unused statement/proof pairs and duplicate exposition.
+
+The seven parts contain 50 numbered sections, 87 numbered subsections and
+164 statement/proof pairs:
+I. Results, admitted class, proof architecture and stochastic mechanism.
+II. Finite Polchinski/forecast equations and scalar covariance comparison.
+III. Critical mass selection, continuum construction, fixed point and connection.
+IV. Massless laws, actual heat-precision FBSDE and quantitative non-Gaussianity.
+V. Completed reference interaction, response and cubic defect estimates.
+VI. Physical tensor transport, spatial bounds, Gaussian stability and feedback.
+VII. Moving cores, actual causal matching, entry/startup and weak comparison.
+
+All six main conclusions and their assembly proof are unchanged. Uniqueness
+remains in the admitted class. The posterior FBSDE is obtained from actual
+physical laws and convergence of full noise rows. The construction does not
+rely on the discarded conditional forward bounds or generic backward bound.
+The stronger signed massless fourth-cumulant extension remains outside scope.
+
+Structural and conversion checks
+--------------------------------
+- 606 unique labels; all 915 internal references resolve.
+- 164 theorem/lemma/proposition/corollary statements and 164 proofs.
+  Every retained statement and proof is structurally identical to its
+  pre-pruning native counterpart, including the main theorem and assembly.
+- 339 native double-bar norms and 217 distinct-font script letters remain.
+  Pruning preserved the earlier delimiter and alphabet repairs.
+- No new tag kinds, conversion placeholders or dangling corpus links.
+- The primary mathematical source SHA256 is unchanged.
+- README and audit record describe the current scope and page count.
+
+PDF verification
+----------------
+- Last two actual TeXmacs exports ran in separate processes and have identical
+  extracted text and pagination: 168 pages. Contents and references stabilized.
+- Extracted text contains no question marks or unresolved-reference markers.
+- All 168 pages passed horizontal text-bound checks (60 to 535 points on A4).
+- Three independent reviewers rechecked deletion dependencies and rendered
+  joins. Their page coverage and the repaired prose findings are recorded
+  in scalar-wilson-fisher-audit.txt. No missing dependency or rendering
+  blocker remained in the reviewed scopes.
+- The primary agent inspected the final front matter, corrected spatial-
+  contraction transition, residual/Gaussian-stability join, causal-inversion
+  heading and final comparison page (pages 1, 112, 116, 145 and 168).
+  Final contents and completion transition were also inspected.
+
+Earlier checks preserved by this edit
+------------------------------------
+The finite FBSDE/Wetterich diagnostics previously exited successfully with
+261 PASS lines and no FAIL lines. The shared importer was syntax-checked and
+its script-font repair validated. Those tests were not rerun for this
+selection/prose edit; all retained mathematical statement and proof trees
+were compared directly instead. These checks and the independent reviews
+are not formal verification of the analytic continuum limits.
+
+SHA256
+------
+e4a4e7142ff90a9ee0e3e5fa833ed5b85b479e511e4de533c03e8ab3b156ee96  field-equations/continuous_rg_scalar_proof.tex
+f14e3b9f8071d4ee3124e35ddcd07a518ee62d7fda52ba3d52088b51b189fbd1  digest/scalar-wilson-fisher.tm
+279184f87f669c5f9a023bed5fb256e3dc6acfde29c0dd51da2362667ceac7f1  digest/scalar-wilson-fisher.pdf
+015a5d7dd6a95826d64b9a876bfc40a850928302fa5e3bcc82c16e7043c5d535  digest/scalar-wilson-fisher-audit.txt
