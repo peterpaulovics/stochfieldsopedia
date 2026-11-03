@@ -193,3 +193,139 @@ reference placeholders or words outside the checked horizontal bounds.
 The corrected page 25 and new proof pages 46-48 were independently inspected;
 reflowed pages 49-52 were also inspected. Current deliverable hashes are
 recorded in sine-gordon-verification.txt.
+
+Second independent audit and repairs — 3 November 2026
+------------------------------------------------------
+Four fresh read-only reviewers, one per Part, recomputed identities, signs,
+power counting and limit arguments without using the verdicts above. No
+error that breaks an argument was found. The three finite-algebra checkers
+were rerun and pass (561232 atom identities; 50 resolvent-tail identities,
+49 noncommuting). The following repairs were made in the native file.
+This remains an internal review, not external refereeing or formal proof.
+
+Gap in the definition of the uniqueness class (Section 14):
+ 1. The class only required "adapted records with B cylindrical Brownian
+    motion". The coupling of laws (Section 19) uses Brownian compatibility:
+    given all of B, an own-past variable depends only on B's past. That is
+    equivalent to B being an (F_t)-Brownian motion for the joint record
+    filtration, which adaptedness alone does not give. The class now
+    requires an (F_t)-cylindrical Brownian motion, i.e. future increments
+    independent of F_t. Section 20 already proves this property for the
+    constructed limits, so the theorem's conclusions are unchanged.
+ 2. "Every local Sobolev second moment needed below" is replaced by an
+    explicit condition: bounded stationary second moments in H^4 on every
+    compact positive scale interval, also with the weights (1+|x|^2)^{-p},
+    p>1. The class is stated for the fixed depth N and weight rate a.
+
+Other gaps closed by stating or citing what the text already provides:
+ - Section 11: T->infinity convergence of the coefficients now cites the
+   dominated-convergence argument at the end of Section 6, including the
+   [0,1] interpolation and T-independent masks; the vague alternative
+   ("differentiate the coefficient flow") was removed.
+ - Section 13: the limiting filtration is defined (Phi, W and the time
+   integrals of the control against a countable test family); energy norms
+   may be extracted but are not part of the recorded past; the almost-sure
+   representation in the weak topology uses Jakubowski's theorem or
+   compact metrizable energy balls.
+ - Theorem 13.1: the joint law of (Phi,B,v) is stated to be stationary,
+   with B Brownian in the recorded filtration. The tail bound is stated
+   for all S>=1. The remark on uniqueness now says that the coincidence
+   concerns terminal measures; the joint limits of Part IV use the clipped
+   reference and are not shown to lie in the selected class of Part V.
+ - Section 17: D is not bounded by Lemma 16.3 directly; the text now
+   expands (I+BD)^{-1} in its Neumann series, so each D appears as
+   B_j D B_k = C_t^{1/2} D^2A_j C_{t,T} D^2A_k C_t^{1/2}, covered by
+   Lemmas 16.3-16.4. The curvature bound now cites (17.2).
+ - Section 9: on [1/2,1] the rooted estimates bound the trace norm of
+   Sigma_1 D^2 U~_1 Sigma_1, and Sigma_t = A_t Sigma_1 with ||A_t||<=2.
+ - Section 8: the switch from delta to delta_0 is now explained
+   (t^{-delta L} <= t^{-delta_0 L} for t>=1), and r=r_t is introduced
+   before its first use.
+
+Statements corrected:
+ - Section 6.4 (first neutral pair): raising follows the minimal rule of
+   Section 6.2; the kernel dimension 2(delta - delta^) applies when the
+   maximal degree alpha_2 is selected, and no raising occurs for an
+   already irrelevant label (e.g. delta>1/2).
+ - Proposition 6.1: delta = 1 - beta^2/(8 pi). The auxiliary loss is
+   chosen first, with p*delta^ not in {1/2,1} for all p>=2, and then L*;
+   this removes a circular order. delta_0 (with delta^ < delta_0 < delta)
+   is introduced as used only from Section 8 on.
+ - Section 19 endpoint estimate: one reviewer computed that the factor
+   sqrt(tau) may be an overcount, in which case L delta > 1 would suffice.
+   This was not settled. The condition L delta > 3/2 is retained and is
+   now described as a sufficient, not necessarily optimal, choice.
+ - Theorem 1.1(3): u_t and u_t^0 are now defined as limits of smoothed
+   exact and reference forces (Section 13); f_t^0 was undefined.
+
+Cross-references, typos and notation:
+ - New labels sec:clipping (Section 8), sec:coercive (Section 10) and
+   un:sec:coupling (Section 19). The "abstract closure theorem", the
+   Girsanov construction "above" (actually in Section 10) and the
+   "periodic coefficient estimates stated above" now cite their sections.
+   The clipping identity carries one equation number (8.1) and is cited
+   in Section 11. Lemma 16.4 and (14.2) are now cited where used.
+ - ||.||_{2,q} in (ex:eq:plane-control-tail); "translation-invariant" and
+   "translation-covariant"; the range of the second sum in G_N; the tau
+   convention at low scales; the forward reference to the cumulant sum;
+   the drift b_t and nu_infinity are identified where first used.
+ - Renamed to remove clashes: in Section 10 the drift bound M -> M_frak-a
+   and the defect exponent kappa -> kappa_H (also in Sections 11 and 13);
+   in Sections 12-13 the defect integral J_{S,T} -> frak J and the
+   density martingale R -> frak R; the exponent d -> varsigma; the bridge
+   covariance proxy Sigma_{t,T,L} -> cal R_{t,T,L}; in Section 19 the
+   relative-energy density b(t) is now defined as frak b(t).
+
+Not changed: the global overloads of D, C, r, R, L, nu, q, alpha, Gamma
+and the letter i, and the remaining masks a, c of Section 8. Each is
+locally unambiguous, and renaming would touch most of the document.
+Sketch-level steps the reviewers found plausible but did not reconstruct
+in full: the analytic division and maximum principle in Lemma 16.2, the
+large-diameter tail, the neutral Hessian commutator in Section 19, and
+the mask and Hessian convergence in Section 13.
+
+Verification: three TeXmacs passes; the second and third give identical
+text. 52 pages, 100 unique labels, all references resolved, no
+placeholders. Pages 40 and 48 were rendered and inspected;
+the edited passages on pages 12 and 50 were checked in the extracted text. The file header now
+reads TeXmacs 2.1.5 (the installed version).
+
+Verification of the sketch-level steps — 3 November 2026
+--------------------------------------------------------
+Three further read-only reviewers reconstructed in full the steps listed
+above as checked only at sketch level, and a fourth derived what the
+uniqueness proof actually uses from members of the selected class. No
+mathematical error was found. The following repairs were made.
+
+ - Large-diameter tail (Section 16): genuine but local gap. A short neutral
+   component P left by the minimum-spanning-tree cut must itself be counted
+   as a proper node with ratio diam(P)/lambda; otherwise its scale integral
+   has exponent 2|P|delta-2, which can be negative. Now stated.
+ - Capped ratios (Section 16): the two-step argument (lower the exponents
+   to the tabulated bounds, then replace capped by true ratios) is written
+   out.
+ - Lemma 16.2 (analytic division, maximum principle) and the Section 6
+   Steiner integration order: verified correct; the integration order now
+   names the root vertex of the connector block.
+ - Section 13: coefficient convergence on tori (nearest-lift
+   identification, image corrections O(exp(-c u L^2)), 0<=Gamma<=1, rooted
+   L^1 dominated convergence) and the volume-uniform image sum (length at
+   least L/2, bound C exp(-c u L^2)) are written out.
+ - Section 19: the neutral Hessian commutator identity with a base point,
+   giving r^{1+upsilon}/R, is written out.
+ - Section 20: the nonlinear inverse across varying tori is written out
+   (periodized cutoff comparison field, uniform contraction, plane
+   fixed-point equation up to o(1)); limits are stated to inherit the class
+   moment bound and energy trace by lower semicontinuity.
+ - Selected class (Section 14): the reviewer found that the proof uses only
+   a measurable H^1(w)-valued field with locally bounded second moments and
+   the energy trace; the H^4 bound is sufficient and kept as a convenience.
+   The class now fixes the record space (progressively measurable, paths in
+   L^2_loc((0,infinity);H^1(w))), states that weighted versions are
+   equivalent under stationarity, and says which conditions are used.
+ - Meyer's preprint: the narrower theorem is identified (Theorem 1.2:
+   finite volume, beta^2 < (6/7) 8 pi). Bibliographic data of Meyer and
+   Gubinelli-Meyer verified against arXiv.
+
+Typeset in three passes; the last two agree. 53 pages, 100 unique labels,
+all references resolved. Pages 41 and 45 rendered and inspected.

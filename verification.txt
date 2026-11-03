@@ -69,3 +69,24 @@ Subsequent mathematical audit, 3 November 2026:
   resolved references, and checked layout on all five changed pages.
 - Three finite-dimensional identity-check scripts pass.
 - No further blocking analytical gap was identified in this internal pass.
+
+Second audit, 3 November 2026 (see audit.txt, "Second audit and repairs"):
+SHA256 of revised deliverables:
+4b4c39d9035e65f93c0d20ffe01f616c65e1af05bad7ec7e72d836e30e4fb0ff  fractional-phi4-full-space.tm
+d3557de2514fa973e51ab26b3593bd949525a39852ee058ab90cec8ea7cb0085  fractional-phi4-full-space.pdf (not committed; rebuild from the .tm)
+- 49 pages, 166 unique labels, all references resolve, text stable
+  between the second and third typesetting passes.
+- The three check scripts were rerun and pass. Numpy may print spurious
+  matmul RuntimeWarnings; all reported errors are finite and <= 7e-10.
+
+Part cross-references, 3 November 2026: the five parts now carry labels
+(part:strategy, part:model, part:estimates, part:convergence,
+part:integrability), and the overview's "Part II-V" mentions are
+clickable references. 49 pages, all references resolved.
+Revised hashes:
+23b98b7d419435ffb75261941e9e0f3c2d3c304ec2314dcb4a8b66c6b80e96db  fractional-phi4-full-space.tm
+9e612d9cf64faa120412050012db791b0f4e548ee002488a2a75f6f8185f3756  fractional-phi4-full-space.pdf (not committed)
+
+Sketch-level verification, 3 November 2026 (see audit.txt). Revised hashes:
+ded467e4628b2439d905c682138a14b5c1fb2036eb1a870018a0711ac6b834eb  fractional-phi4-full-space.tm
+262b4b497b5386427e7d5d325155c95da95eccaad7aaa851a4d3d3372841a752  fractional-phi4-full-space.pdf (not committed)
