@@ -84,3 +84,10 @@ Deliverable SHA256
 ------------------
 88ae539138189c0cb3dbb0240957c1f4b91f0846f88f6ab8116d6d5e435048eb  sine-gordon-full-space.tm
 044edf2eac4716e570c8999878e3ceeda7e2291439f895d69a0faead45858c30  sine-gordon-full-space.pdf
+
+Second independent audit, 3 November 2026 (see sine-gordon-audit.txt):
+SHA256 of revised deliverables:
+cf3e4f187373309cc1f724a28e042dba14643a76f30402dddd87176d4c248b62  sine-gordon-full-space.tm
+7f6319c1a670dbaa9527a427e4426a37ce925161103862f8763a04ede0db83eb  sine-gordon-full-space.pdf (not committed; rebuild from the .tm)
+- 52 pages, 100 unique labels, all references resolve; text stable
+  between the second and third typesetting passes.

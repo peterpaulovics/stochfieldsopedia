@@ -182,7 +182,7 @@
     <no-break><pageref|auto-36><vspace|0.5fn>
   </table-of-contents>>
 
-  <part|The construction: statement and proof strategy>
+  <part|The construction: statement and proof strategy><label|part:strategy>
 
   <section|What is being constructed><label|intro:construction>
 
@@ -282,13 +282,16 @@
   same argument give estimates on each bounded region with constants
   independent of total volume.
 
-  Parts II and III provide these deterministic and probabilistic estimates,
-  including the finite-dimensional terminal boundary used in the backward
-  argument. Part IV uses them to prove convergence on a fixed torus and
-  subsequential convergence in full space. Part V proves the stronger
-  integrability and scale identities appearing in the construction theorem.
-  Forward references are internal: in particular the final regularity
-  improvements in Part IV use the estimates proved in Part V.
+  Parts<nbsp><reference|part:model> and<nbsp><reference|part:estimates>
+  provide these deterministic and probabilistic estimates, including the
+  finite-dimensional terminal boundary used in the backward argument.
+  Part<nbsp><reference|part:convergence> uses them to prove convergence on a
+  fixed torus and subsequential convergence in full space.
+  Part<nbsp><reference|part:integrability> proves the stronger integrability
+  and scale identities appearing in the construction theorem. Forward
+  references are internal: in particular the final regularity improvements in
+  Part<nbsp><reference|part:convergence> use the estimates proved in
+  Part<nbsp><reference|part:integrability>.
 
   There are three strict scale margins. If <math|s=2*\<sigma\>>,
   <math|\<vartheta\>=3/s> and <math|\<epsilon\>=2-\<vartheta\>>, centered
@@ -318,7 +321,7 @@
 
   <new-page>
 
-  <part|The model and its renormalization>
+  <part|The model and its renormalization><label|part:model>
 
   <section|Conventions and the result>
 
@@ -1153,7 +1156,7 @@
 
   <new-page>
 
-  <part|A priori estimates and closure>
+  <part|A priori estimates and closure><label|part:estimates>
 
   <section|Terminal matching at a fixed cutoff><label|sec:terminal>
 
@@ -2046,7 +2049,7 @@
 
   <new-page>
 
-  <part|Convergence and the full-space limit>
+  <part|Convergence and the full-space limit><label|part:convergence>
 
   <section|Reconstruction and initial compactness>
 
@@ -2697,7 +2700,8 @@
   established here. Likewise these arguments do not assert pathwise
   uniqueness of a continuum scale FBSDE or regulator independence.<new-page>
 
-  <part|Integrability, reconstruction, and field equations>
+  <part|Integrability, reconstruction, and field
+  equations><label|part:integrability>
 
   <section|Linear sources and quartic exponential
   integrability><label|sec:source-extension>
@@ -4446,6 +4450,11 @@
     <associate|lem:transport|<tuple|5.3|10>>
     <associate|lem:uniform-test-tails|<tuple|15.3|30>>
     <associate|lem:weighted-resolvents|<tuple|12.1|21>>
+    <associate|part:convergence|<tuple|IV|25>>
+    <associate|part:estimates|<tuple|III|15>>
+    <associate|part:integrability|<tuple|V|32>>
+    <associate|part:model|<tuple|II|5>>
+    <associate|part:strategy|<tuple|I|3>>
     <associate|prop:defects|<tuple|7.2|13>>
     <associate|prop:elliptic-innovation|<tuple|18.1|37>>
     <associate|prop:induction|<tuple|6.1|11>>
