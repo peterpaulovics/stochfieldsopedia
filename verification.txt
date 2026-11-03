@@ -1,0 +1,71 @@
+Massive fractional quartic field — validation record
+3 November 2026
+
+Scope and organization:
+- Self-contained exposition of the massive model, with 3/4 < sigma <= 1,
+  finite component number, lambda > 0, m > 0, and finite mass input r.
+- 49 pages, 5 parts, 20 numbered sections. The construction theorem and
+  proof strategy come first, followed by renormalization, a priori estimates,
+  convergence, and further integrability and field-equation results.
+- Includes the full proofs from the seven construction modules, with added
+  derivations of the exact flow, observation/forecast identities, tree
+  contractions, Gaussian chaining tails, and Fourier-block estimates.
+- The separate small-epsilon critical trajectory is outside this account.
+
+Lecture notation:
+- Total scale q >= q0 = m^2; regulator R_q (calligraphic) = q-q0.
+- K_q = q + (-Delta)^sigma, C_q = K_q^{-1}; physical quartic coupling lambda.
+- gamma = 3 lambda, r_q = sqrt(q/gamma), g_q = gamma q^{-epsilon}.
+- Exact forecast psi_q, tree field Y_q^0, corrected forecast Y_q,
+  error Z_q = psi_q-Y_q, filtered noise zeta_q.
+- Retained centered quadratic kernels Theta_j and mass operators M_j.
+- Source-free and sourced bridge factors and the quadratic-tilt identities
+  were checked with the elapsed regulator, including the final corrections
+  to equations in the quadratic-tilt section.
+
+Rendering and structural checks:
+- Native TeXmacs 2.1.4 export, with separate typesetting processes until
+  contents pagination stabilized. Parts start on pages 3, 5, 15, 25, 32.
+- All 49 pages rendered and visually inspected as contact sheets; selected
+  notation, recursion, and quadratic-tilt pages inspected at larger size.
+- Final PDF: no question marks or unresolved reference placeholders, and no
+  extracted text outside the checked page bounds.
+- 165 unique native labels (164 internal labels and one bibliography label);
+  every internal reference resolves. The bibliography citation resolves.
+- Undefined-tag scan reports only built-in TeXmacs primitives.
+- Bracket repair reviewed; remaining bare bars are conditional/entropy
+  separators. Slanted inequalities retained. Native file uses TeXmacs'
+  Cork-compatible Latin-1 serialization.
+- Fixed-torus uniqueness, full-space subsequential existence, local versus
+  fixed-volume regularity, and correlation insertions remain distinguished.
+
+These checks concern exposition, notation, source consistency, and rendering;
+they are not formal verification of the mathematical proofs.
+
+Repository skill:
+- AGENTS.md registers skills/texmacs/SKILL.md and the companion scripts.
+- The previously repaired sibling import in restructure/rwlib.py is retained.
+
+SHA256 of construction and notation sources:
+c01bfbc1303e8e1bec32c61d32d16aacd432db582fdc2e9597a69307aba740e2  field-equations/fractional_phi4_uv_stability_proof.tex
+0101f0313bef19ff5786301585f12df79312f0e8816e7f48f561b2000c49e409  field-equations/fractional_uv_kernel_induction.tex
+952bd663f115e80fbce0b5f148107d2ae59b167287fdf6f4de3f3f41721da6ea  field-equations/fractional_uv_closure_proof.tex
+b483dceba741bcb34e0acdf5640b935ad887da404fe67b063fc7fb50b4d8270e  field-equations/fractional_uv_extensions.tex
+97fea991e140e888e7052f29ca4300d8b23f52f6e84b795f0925f0c3ed08c32c  field-equations/fractional_uv_elliptic_norms.tex
+fb0f17ad04321a1c8d1dfe160fda623fca044ca8dff3296df90a70b133196651  field-equations/fractional_uv_localization.tex
+dcec13367e985430f71e661e9be96aed7b53a8e27a75cccdb82ded3602548ca0  field-equations/fractional_uv_dyson_schwinger.tex
+fad4e9a27e324314337474778464ad21b0fb1e535848571b78e5301bb2802612  field-equations/lectures-L4-L6/cqft_lecture4.tm
+f21df19dabcd70137a6dab33757c26081608fc98b2816bd630e821f1dffe165f  field-equations/lectures-L4-L6/cqft_lecture5.tm
+350a3b9934f1a01c7dd4c784858817bd2fef463d73555eea2688251c5531cedb  field-equations/lectures-L4-L6/cqft_lecture6.tm
+
+SHA256 of deliverables:
+6b98ef058f8c5690e7c720832d46deded244a2903a3eea8093fed4b4ea61ab54  fractional-phi4-full-space.tm
+d2db0186380b783d4266c93fae9b685fb72d342241362ce26d3e00fb54e3d7a5  fractional-phi4-full-space.pdf
+
+Subsequent mathematical audit, 3 November 2026:
+- See audit.txt for five corrected notation defects and the argument review.
+- The entropy estimate now uses the force discrepancy, not the regulator.
+- Rebuilt in two separate TeXmacs processes; stable 49-page output,
+  resolved references, and checked layout on all five changed pages.
+- Three finite-dimensional identity-check scripts pass.
+- No further blocking analytical gap was identified in this internal pass.

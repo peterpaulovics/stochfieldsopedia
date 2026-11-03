@@ -1,0 +1,151 @@
+Mathematical and notation audit — massive fractional quartic field
+3 November 2026
+
+Verdict
+-------
+Five notation defects were found in the delivered 49-page account and
+corrected, affecting seven occurrences. The most consequential was the
+entropy estimate: it used the scalar regulator in place of the force
+discrepancy. The corrected argument uses the already established error
+bound. No further blocking analytical gap was identified in this pass.
+
+This was a direct internal audit of the construction and its extensions,
+not an independent review or a formal verification. The numerical checks
+below test finite-dimensional identities; they do not prove uniform
+kernel estimates or convergence.
+
+Findings and repairs
+--------------------
+1. Entropy comparison, Lemma 11.1, equation (11.7), page 20.
+   The first right-hand side contained Q^(1/2) R_{q_*}, where R is
+   calligraphic and denotes q_*-q_0. The logarithmic-gradient identity
+   in its proof also incorrectly used R.
+
+   Both now use the force discrepancy frak e_{q_*}=F_{q_*}-f^c_{q_*}.
+   Indeed D log(d nu_V/d nu_U)=-D(V-U^c)=frak e. The entropy inequality
+   therefore gives E ||Q^(1/2) frak e||_2^2. Spectral calculus yields
+   Q <= (R_{q_*} q_*/q_0) C_{q_*}^2, and Z=C frak e then gives the
+   stated final bound. This repairs an invalid printed formula without
+   adding an assumption to the partition-function argument.
+
+2. Volterra absorption, Section 10, page 19.
+   The last absorption step still used the undefined old symbol a_{q_*}
+   twice. Both occurrences are now g_{q_*}. This is the dimensionless
+   coupling that tends to zero and controls the second Volterra integral.
+
+3. Source-response proof, Proposition 16.2, page 33.
+   The bound for the first three terms in endpoint reconstruction used
+   R_{q_h}, the old field-radius notation. It now uses r_{q_h}, consistent
+   with r_q=sqrt(q/(3 lambda)) and the following source-growth estimate.
+
+4. Local block estimate, proof of Proposition 15.2, page 30.
+   The Littlewood–Paley kernel was written Theta_j^B, colliding with the
+   centered quadratic counterterms. It now reads calligraphic K_j^B,
+   consistently with the block kernels defined and used in Section 17.
+
+5. Posterior covariance correction, Section 18, page 38.
+   The proof that the centered quadratic correction commutes with C_q
+   referred to an undefined K. It now names Theta, the actual centered
+   convolution kernel. The following operator norm estimate then has
+   the same operator on both sides of the explanation.
+
+Intermediate-source discrepancy
+-------------------------------
+The temporary LaTeX authoring file contained three malformed resolvent
+indices and one malformed L_q index in the quadratic-tilt section. These
+were already correct in the delivered native TeXmacs document and PDF.
+They are not findings against the delivered account. The temporary file
+was synchronized so that a later rebuild does not reintroduce them.
+The corrected deliverable was produced from the native file, preserving
+its existing formulas, layout, and reference data.
+
+Argument checks
+---------------
+The audit followed the dependencies from the exact finite-cutoff law to
+the full-space limit, and then checked the additional norm and hierarchy
+results. In particular:
+
+* Exact flow and tree: checked the sign of the Doob drift, posterior mean,
+  elapsed regulator q-q_0, the order Dy=G_q K_q, and the noncommuting
+  identity C_q+C_q Df_q^0 C_q=G_q. The tree diffusion retains the combined
+  killed-resolvent contraction; its factors are not estimated separately.
+
+* Renormalization: checked the triangular recursion, the first mass
+  subtraction, relevant versus irrelevant integration directions, the
+  weighted centered-kernel integral, and the four-input transport gain.
+  The centered integral requires j epsilon+zeta/s>1. The regular transport
+  tail requires j epsilon>0. Both hold in the stated subcritical range.
+
+* Closure and normalization: checked linear outer-force growth, quadratic
+  outer scalar growth, cancellation of the vacuum traces, and the adapted
+  right-ordered propagator. The force and scalar tails respectively require
+  ell epsilon>3/2 and >2. The chosen smallest ell satisfies
+  2<ell epsilon<=5/2, consistent with fixed-cutoff terminal decay.
+  The terminal estimate establishes finiteness before absorption; it is
+  not used as a cutoff-uniform estimate.
+
+* Localization: checked the distinct weight powers for the cubic field
+  and the original field, the weighted killed-resolvent estimates, the
+  marked-input derivative of the combined tree defect, and product
+  differences evaluated at the capped comparison field. The same-center
+  envelope estimate closes the volume-uniform Volterra inequality.
+
+* Convergence: checked that reference-law consistency uses compact or
+  equicontinuous continuous-field sets, rather than all bounded sets.
+  The centered quadratic energy is passed through Gaussian second chaos
+  and Hilbert–Schmidt convergence, not continuity on all continuous fields.
+  Soft conditioning and the endpoint/scale bridge supply the fixed-torus
+  uniqueness argument. Full-space testing uses the explicit uniform
+  nonlocal-test tail lemma, not temperedness alone.
+
+* Quartic norms: checked source cancellation in reconstruction, the signed
+  posterior-mean response, block scaling, grid summation, and the two cell/
+  Fourier comparisons. In the sharp Sobolev proof the quadratic tilt keeps
+  the original force; its averaged remainder-trace identity does not assume
+  a pointwise remainder-Hessian bound. The conditions
+  0<upsilon_0<upsilon<s-3/2 and 2 rho+upsilon_0>3/2 are compatible precisely
+  with the stated strict Sobolev threshold.
+
+* Scale hierarchy: checked the contact operator J_q, Brownian-bridge
+  sufficiency, elapsed-time covariances, and conditional projection in the
+  separable little Holder space. Force insertions are identified through
+  contact and kinetic terms, without passing conditional expectations
+  directly through weak convergence.
+
+The theorem's scope remains unchanged: uniqueness of the prescribed UV
+limit on a fixed torus; subsequential existence in full space; the sharper
+quartic Sobolev estimate only at fixed volume; and an endpoint combined
+renormalized correlation insertion rather than a separately constructed
+distributional cubic. Infinite-volume uniqueness and regulator independence
+are not conclusions of this account.
+
+Verification
+------------
+The following existing finite-dimensional checks were rerun successfully:
+
+check_fractional_uv_extensions.py
+  Source heat transform: maximum absolute error 4.441e-16.
+  Noncommuting tree-defect derivative: maximum relative error 6.714e-10.
+  Restarted bridge covariance: maximum absolute error 9.535e-17.
+
+check_fractional_quadratic_tilt.py
+  Source normalization: maximum relative error 2.076e-14.
+  Posterior second moment: maximum relative error 2.220e-16.
+  Averaged remainder trace: maximum absolute error 2.805e-17.
+
+check_fractional_scale_ds.py
+  Bridge normalization: maximum absolute error 2.054e-14.
+  Mean-zero noise: maximum absolute error 1.943e-16.
+  Single-scale cubic test: maximum absolute error 8.882e-16.
+  Two-scale hierarchy: maximum absolute error 2.220e-16.
+  Source-independent effective force: maximum absolute error 2.070e-15.
+
+The PDF was regenerated in two separate TeXmacs processes. It remains
+49 pages; the extracted text is identical between the two passes.
+All 165 native labels are unique, all internal references resolve, and
+there are no unresolved-reference placeholders. The tag scan reports
+only built-in primitives. The five changed pages (19, 20, 30, 33, 38)
+were rendered and inspected; extracted page bounds are clear throughout.
+The native file retains Cork-compatible Latin-1 serialization.
+
+Deliverable hashes are recorded in verification.txt.
