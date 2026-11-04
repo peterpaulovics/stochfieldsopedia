@@ -115,3 +115,8 @@ non-primitive tags; sample pages rendered and inspected.
 200 symbols (93 \<mathd\>, 107 \<mathD\>); 49 pages.
 5d0255e744ca15e0e9b6a27451fff11f284fac99270c7787a67e862b13579f9c  fractional-phi4-full-space.tm
 a53c65832193ef948f7b5b6d4b24d237b9cd8b5ede5d76a7c20ac60eecba615e  fractional-phi4-full-space.pdf (not committed)
+
+Layout check, 4 November 2026: text bounds on all 49 pages (mutool stext)
+within 72-523 pt horizontally (text block 73.7-521.3 pt) and between the
+running head and the bottom margin; every page inspected on contact sheets:
+no blank, clipped or overflowing page.

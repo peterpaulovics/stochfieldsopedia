@@ -131,3 +131,8 @@ non-primitive tags; sample pages rendered and inspected.
 324 symbols (218 \<mathd\>, 106 \<mathD\>); 53 pages.
 db2a21a15e6a1eb261a037f4e07be7e746723cbee3858c31d2476761ca6fa917  sine-gordon-full-space.tm
 9c121ec55e5963f1fc2d087da9c5e7a2e030c3802a5161dcd568af17f2d1d900  sine-gordon-full-space.pdf (not committed)
+
+Layout check, 4 November 2026: text bounds on all 53 pages (mutool stext)
+within 72-523 pt horizontally (text block 73.7-521.3 pt) and between the
+running head and the bottom margin; every page inspected on contact sheets:
+no blank, clipped or overflowing page.

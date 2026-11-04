@@ -103,3 +103,17 @@ non-primitive tags; sample pages rendered and inspected.
 690 symbols (403 \<mathd\>, 287 \<mathD\>); 171 pages.
 072edda5138b34d5c5693184219dbf0fae903b2624194093a3e2c4619b6a7303  scalar-wilson-fisher.tm
 f43d82226af8a530f969ed5b2c350e663211b3af6ae7c70e1744de4530039c93  scalar-wilson-fisher.pdf (not committed)
+
+Checks rerun after the repairs, 4 November 2026:
+- field-equations/check_fbsde_wetterich_identities.py: 261 PASS, 0 FAIL
+  (the finite FBSDE/Wetterich identities of the source; not a check of the
+  analytic estimates).
+- Equation numbering against continuous_rg_scalar_proof.tex, all display
+  kinds (equation, align, align*, gather*, and the converted eqnarray*):
+  381 labelled displays carry the same number of equation numbers as in the
+  source; neither file has unlabelled numbered displays. The source has no
+  multline or eqnarray.
+- Text bounds on all 171 pages (mutool stext): every text line within
+  72-523 pt horizontally (text block 73.7-521.3 pt) and between the running
+  head and the bottom margin. Every page inspected on contact sheets: no
+  blank, clipped or overflowing page.
