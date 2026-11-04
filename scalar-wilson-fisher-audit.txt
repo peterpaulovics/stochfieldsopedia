@@ -175,3 +175,27 @@ Result: 171 pages, 606 unique labels, all 1025 references resolve, text
 stable between the second and third typesetting passes; pages 76, 87 and
 171 rendered and inspected. Statements: 50 theorems, 66 lemmas, 28
 propositions, 18 corollaries, 7 remarks, 1 definition, 161 proofs.
+
+Review of the repairs - 4 November 2026
+----------------------------------------
+A further independent reviewer, not involved in the repairs, checked the
+new or rewritten passages: the phase-crossing dichotomy in
+thm:physical-connection-uniqueness, the admitted-class completion of
+thm:physical-law-compactness and the assembly, Corollary
+cor:physical-functional-comparison and the window smallness condition, the
+weighted loop-kernel bound of lem:moving-reference-kernels, the linear
+decomposition in thm:physical-averaged-scalar-comparison with its use in
+lem:physical-relative-quartic, and the identification eta = eta_* in Part VI.
+No gap or error was found. The reviewer confirmed that the "provisional
+width" is eta_c itself, that cor:physical-selected-future is not circular,
+and that the barrier constants K, b-bar do not depend on the final eta_*.
+Applied clarifications: c_* is fixed explicitly in the dichotomy (as the
+constant of the main theorem (ii), below the fixed-point lower bound); the
+assembly now cites thm:physical-nonlinear-mild-limit for the mild equation
+and cor:physical-entire-critical-flow / thm:physical-connection-existence
+for 0 < k_t <= C_* eps; the heat-leg derivative argument is stated for
+each external leg; the order of choices of K, b-bar is made explicit.
+Checked in outline only: the limit passage for the heat-leg derivatives
+and the moment bounds behind |E_ij| <= C gamma^2.
+Also: "Holder" corrected to "H\"older" (20 places).
+171 pages, 606 labels, all 1030 references resolved, stable text.

@@ -101,3 +101,8 @@ Endpoint condition relaxed to L delta > 1, 4 November 2026 (see
 sine-gordon-audit.txt). 53 pages. Revised hashes:
 5ac7bd708f734ce5e5f0dca1b95960dfb7aa7aa625bb524a43124ab9606d5380  sine-gordon-full-space.tm
 6633b8f7df697abc1cfb16e6863bc76b47e3f723d0a139966379471c65048e46  sine-gordon-full-space.pdf (not committed)
+
+Non-breaking spaces before two references, 4 November 2026. 53 pages,
+all references resolved, text stable between the second and third passes.
+d432c3c8b94008d542572eeb446ee716c5b3bc46301273add4ddef4b88c44af3  sine-gordon-full-space.tm
+71da103d603cc9c33cc5b313db9db18105135e8f3c4a2e96768457518712d70f  sine-gordon-full-space.pdf (not committed)

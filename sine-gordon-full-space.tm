@@ -4113,10 +4113,10 @@
 
     Lemma<nbsp><reference|un:lem:gaussian> supplies both covariance mapping
     estimates, including their low-scale and periodic versions. Applying its
-    square-root estimate on both sides of <eqref|un:eq:weightedH> costs
+    square-root estimate on both sides of<nbsp><eqref|un:eq:weightedH> costs
     <math|t<rsup|-1>>, since <math|\<upsilon\>\<less\>1>. The finitely many
-    weight powers are covered by the same choice of the rate. This proves
-    <eqref|un:eq:weightedB>.
+    weight powers are covered by the same choice of the rate. This
+    proves<nbsp><eqref|un:eq:weightedB>.
   </proof>
 
   <section|Reconstruction and the actual defect>
@@ -4646,7 +4646,7 @@
     <associate|auto-71|<tuple|18|49>>
     <associate|auto-72|<tuple|19|50>>
     <associate|auto-73|<tuple|20|51>>
-    <associate|auto-74|<tuple|21|52>>
+    <associate|auto-74|<tuple|21|53>>
     <associate|auto-75|<tuple|21|53>>
     <associate|auto-8|<tuple|4|7>>
     <associate|auto-9|<tuple|II|8>>

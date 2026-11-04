@@ -1151,9 +1151,15 @@
     selected histories: it checks <math|a<rsub|<math-up|bg>>\<leqslant\>a<rsub|\<ast\>>>
     and their individual weak bounds. Theorem<nbsp><reference|thm:physical-law-compactness>
     verifies property<nbsp>(i) of Definition<nbsp><reference|def:main-admitted-class>
-    for the limits, and Lemma<nbsp><reference|lem:physical-direct-limit-bounds>
-    verifies the remainder budget of property<nbsp>(ii), so these are
-    admitted flows. Critical rigidity and time translation give (ii) in
+    for the limits. In property<nbsp>(ii),
+    Theorem<nbsp><reference|thm:physical-nonlinear-mild-limit> gives the mild
+    equation and its tested jets, Lemma<nbsp><reference|lem:physical-direct-limit-bounds>
+    gives the decomposition, the remainder budget and its continuity, and the
+    bounds <math|0\<less\>\<frak-k\><rsub|t>\<leqslant\>C<rsub|\<ast\>>*\<varepsilon\>>
+    are proved for each constructed limit in
+    Corollary<nbsp><reference|cor:physical-entire-critical-flow> and
+    Theorem<nbsp><reference|thm:physical-connection-existence>. Hence these
+    are admitted flows. Critical rigidity and time translation give (ii) in
     Corollary<nbsp><reference|cor:continuum-wilson-fisher-fixed-point>.
 
     For (iii), the vanishing-coupling phase centers of
@@ -1256,7 +1262,7 @@
   <subsection|Two norms and a continuous stability argument>
 
   The individual norm stores five compatible derivatives together with an
-  averaged Hessian. The comparison norm stores four derivatives and a Holder
+  averaged Hessian. The comparison norm stores four derivatives and a Hölder
   modulus of the fourth. It is weaker because a difference of two nonlinear
   evolutions cannot be estimated by spending an extra derivative at every
   comparison. The precise norms appear in
@@ -1267,7 +1273,7 @@
   quadratic spatial compensation, quartic spatial compensation, and the
   negative engineering exponent at the highest retained derivative. Their
   rates are controlled away from zero as <math|\<varepsilon\>*\<downarrow\>*0>,
-  after the Holder exponent is fixed. Rooted spatial norms and polynomial
+  after the Hölder exponent is fixed. Rooted spatial norms and polynomial
   field weights allow these estimates to hold uniformly over the physical
   mean field and the number of sites.
 
@@ -2131,7 +2137,7 @@
     partition formula is the sum, over partitions <math|\<pi\>> of
     <math|<around|{|1,\<ldots\>,m|}>>, of
     <math|<around|(|<around|\||\<pi\>|\|>-1|)>!<around|(|-1|)><rsup|<around|\||\<pi\>|\|>-1>*<big|prod><rsub|A\<in\>\<pi\>>\<bbb-E\>*<big|prod><rsub|i\<in\>A><around|\<langle\>|h<rsub|i>,X-y|\<rangle\>>>.
-    Holder's inequality and the moment bound estimate each factor. The finite
+    Hölder's inequality and the moment bound estimate each factor. The finite
     number of partitions is absorbed in <math|c<rsub|m>>.
   </proof>
 
@@ -2229,7 +2235,7 @@
       <around|\<langle\>|Z<rsub|2>*h<rsub|1>,<math-ss|J><rsub|t>Z<rsub|2>*h<rsub|2>|\<rangle\>><rsub|t>+<around|\<langle\>|Z<rsub|1>,<math-ss|J><rsub|t>Z<rsub|3>*<around|[|h<rsub|1>,h<rsub|2>|]>|\<rangle\>><rsub|t>.
     </equation*>
 
-    Root the actual spatial joining integral and use Holder's inequality at
+    Root the actual spatial joining integral and use Hölder's inequality at
     the same Gaussian coordinate. The exponential row of
     <math|<math-ss|J><rsub|t>> bounds the connector. This gives
     <math|C*<around|(|g+A|)><rsup|2>>, before taking the final total charge,
@@ -3159,8 +3165,9 @@
     The tensors with external heat age <math|\<delta\>/2> are obtained by the
     same extraction from the reserves at heat ages
     <math|\<delta\>,\<delta\>/2> fixed at the start of this section. A
-    normalized spatial difference of order at most two on one leg then falls
-    on the remaining cell kernel <math|\<cal-H\><rsub|\<delta\>/2,j>>. By
+    normalized spatial difference of order at most two on each external leg
+    then falls on the corresponding remaining cell kernel
+    <math|\<cal-H\><rsub|\<delta\>/2,j>>. By
     Lemma<nbsp><reference|lem:physical-cell-heat>, these differences converge
     in the exponentially weighted <math|L<rsup|1>> row to the corresponding
     derivatives of <math|p<rsub|\<delta\>/2>>. The age-<math|\<delta\>/2>
@@ -3773,7 +3780,7 @@
     Thus the exceptional term <math|F<rsub|5><math-ss|J>V<rsub|1>> has the
     same linear bound by the fourth modulus and
     <math|\<cal-M\><around|(|V|)>>. Every other term uses the stored lower
-    amplitudes and Gaussian Holder. All internal integrals are absolutely
+    amplitudes and Gaussian Hölder. All internal integrals are absolutely
     convergent, so spatial truncation followed by dominated convergence
     proves the rooted estimate.
 
@@ -3848,7 +3855,7 @@
     Lemma<nbsp><reference|lem:physical-enlarged-principal> and
     Lemma<nbsp><reference|lem:physical-weak-forcing> now apply with
     integrals: their operations are positive leaf reception, the segment
-    identity, Holder in rooted rows, and field/spatial truncations. Every one
+    identity, Hölder in rooted rows, and field/spatial truncations. Every one
     has just been justified for these kernels. In particular the amplitude
     forcing coefficient is bounded by
 
@@ -4564,10 +4571,16 @@
     Integrating from <math|-\<infty\>> gives
     <math|u<around|(|t|)>=L*e<rsup|-\<varepsilon\>*t>+<around|(|a+O<around|(|\<varepsilon\>|)>|)>/\<varepsilon\>>.
     If <math|L=0>, then <math|\<frak-k\><rsub|t>\<geqslant\>\<varepsilon\>/<around|(|a+C*\<varepsilon\>|)>\<geqslant\>c<rsub|\<ast\>>*\<varepsilon\>>
-    for all <math|t>. Theorem<nbsp><reference|thm:continuum-critical-rigidity>
-    and Corollary<nbsp><reference|cor:continuum-wilson-fisher-fixed-point>
-    then give <math|\<mu\><rsub|t>=\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>>
-    for every <math|t>. If <math|L\<gtr\>0>, then
+    for all <math|t>, where <math|c<rsub|\<ast\>>\<leqslant\>1/<around|(|2*sup
+    a|)>> is the fixed constant of Theorem<nbsp><reference|thm:main-continuous-trajectory>(ii)
+    and <math|\<varepsilon\>> is so small that
+    <math|C*\<varepsilon\>\<leqslant\>a>. This <math|c<rsub|\<ast\>>> also
+    lies below the lower bound of the constructed fixed point, as required in
+    Corollary<nbsp><reference|cor:continuum-wilson-fisher-fixed-point>.
+    Theorem<nbsp><reference|thm:continuum-critical-rigidity> and
+    Corollary<nbsp><reference|cor:continuum-wilson-fisher-fixed-point> then
+    give <math|\<mu\><rsub|t>=\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>> for
+    every <math|t>. If <math|L\<gtr\>0>, then
     <math|\<frak-k\><rsub|t>\<to\>0> as <math|t\<to\>-\<infty\>>, while
     <math|L*e<rsup|-\<varepsilon\>*t>\<to\>0> as <math|t\<to\>\<infty\>>
     gives <math|liminf<rsub|t\<to\>\<infty\>>
@@ -4973,7 +4986,7 @@
     space of tempered distributions.
 
     For finitely many Schwartz tests the uniform subGaussian bound controls
-    the exponential moment of every real linear combination. Holder's
+    the exponential moment of every real linear combination. Hölder's
     inequality consequently controls exponentials of the sum of the absolute
     tested coordinates. This gives uniform integrability of every fixed
     polynomial and real exponential, with a strictly larger exponential
@@ -5574,7 +5587,7 @@
       \<bbb-E\>*sup<rsub|k\<leqslant\>b><around|\||\<psi\><rsub|n,k>*<around|(|f-h|)>|\|><rsup|2>\<leqslant\>4*\<bbb-E\>*<around|\||\<Phi\><rsub|n>*<around|(|f-h|)>|\|><rsup|2>\<leqslant\>C<around*|\<\|\|\>|f-h|\<\|\|\>><rsub|<math-up|abs>,\<beta\>><rsup|2>.
     </equation*>
 
-    The same argument applies to a product of two tested fields: Holder and
+    The same argument applies to a product of two tested fields: Hölder and
     the uniform prior moments bound its approximation error in
     <math|L<rsup|p>>. This passes the second conditional moments as well.
     Larger prior moments give uniform integrability and the asserted
@@ -9143,10 +9156,13 @@
     The linear coefficient is at most <math|-d<rsub|\<beta\>>/2>. These two
     conditions persist when <math|\<eta\><rsub|\<ast\>>> is decreased.
     Theorem<nbsp><reference|thm:intrinsic-fifth-stability> decreases it once
-    more; <math|K> and <math|<wide|b|\<bar\>>> are chosen below for that
-    final value. Choose <math|K\<gtr\>K<rsub|0>>,
-    <math|K\<geqslant\>16*C<rsub|J>/d<rsub|\<beta\>>>, and then decrease
-    <math|<wide|b|\<bar\>>> so that <math|sup<rsub|b\<leqslant\><wide|b|\<bar\>>>
+    more, by a condition depending only on <math|\<varepsilon\><rsub|0>> and
+    the <math|\<beta\>> interval. The conditions below on <math|K> and
+    <math|<wide|b|\<bar\>>> use only <math|1+\<eta\><rsub|\<ast\>>\<leqslant\>2>,
+    so they are chosen once and hold for that final value. Choose
+    <math|K\<gtr\>K<rsub|0>>, <math|K\<geqslant\>16*C<rsub|J>/d<rsub|\<beta\>>>,
+    and then decrease <math|<wide|b|\<bar\>>> so that
+    <math|sup<rsub|b\<leqslant\><wide|b|\<bar\>>>
     <wide|j|\<bar\>><around|(|b|)>*<wide|b|\<bar\>><rsup|2>*K\<leqslant\>d<rsub|\<beta\>>/8>.
     At <math|E<rsub|j>=K> the right side of<nbsp><eqref|eq:intrinsic-cosh-barrier>
     is at most <math|-d<rsub|\<beta\>>*K/2+d<rsub|\<beta\>>*K/8+4*C<rsub|J>\<leqslant\>-d<rsub|\<beta\>>*K/8>.
@@ -11148,7 +11164,7 @@
     </align*>
 
     For any <math|k\<leqslant\>2> and arbitrary positions
-    <math|x,y<rsub|1>,\<ldots\>,y<rsub|k>>, Holder's inequality and Gaussian
+    <math|x,y<rsub|1>,\<ldots\>,y<rsub|k>>, Hölder's inequality and Gaussian
     stationarity give
 
     <\equation*>
@@ -11180,7 +11196,7 @@
       \<theta\><rsub|2>*<around|(|N+1|)>=N,<space|2em>\<theta\><rsub|1>*<around|(|N+2|)>+<around|(|1-\<theta\><rsub|1>|)>=N.
     </equation*>
 
-    Holder's inequality in the rooted row gives the same powers. For the
+    Hölder's inequality in the rooted row gives the same powers. For the
     second tensor its interpolated spatial rate is at least <math|b> when
     <math|N*\<rho\>\<leqslant\>b<rprime|'><rsub|c>-b>; the first tensor needs
     no output relative-position weight. The terms <math|Q<rsub|0>> and
@@ -11335,7 +11351,7 @@
 
     once <math|\<rho\><rsub|\<ast\>>> is sufficiently small, uniformly for
     <math|T<rsub|0>\<geqslant\>1>. It pays the extra position before the
-    rooted row integration. Holder's inequality uses only fixed moments of
+    rooted row integration. Hölder's inequality uses only fixed moments of
     the common noise. This gives <math|C<rsub|N,T<rsub|0>,R>*a<rsub|0>*D<rsub|m+1>>.
 
     Next retain <math|F<rsub|m><around|(|Z<rsub|T<rsub|0>><rsup|G>|)>> and
@@ -11693,7 +11709,7 @@
     five. The moment bounds of Lemma<nbsp><reference|lem:intrinsic-lower-recovery>
     give <math|C<rsub|N>*A> for every residual factor, including its first
     two tensors; Lemma<nbsp><reference|lem:intrinsic-reference-fine> gives
-    <math|C<rsub|N>*g> for every reference factor. Holder's inequality at
+    <math|C<rsub|N>*g> for every reference factor. Hölder's inequality at
     exponent two bounds their product at the same Gaussian coordinate. Their
     expectations are not factorized.
 
@@ -13808,7 +13824,7 @@
 
     Replace each response edge by its deterministic bound
     in<nbsp><eqref|eq:unit-entry-response> before taking expectation.
-    Holder's inequality and<nbsp><eqref|eq:unit-entry-local-moments> bound
+    Hölder's inequality and<nbsp><eqref|eq:unit-entry-local-moments> bound
     every retained field factor at its original vertex. With <math|q=T*z>,
     heat and Green row moments give
 
@@ -14456,7 +14472,7 @@
     segment weight is bounded by a constant times the sum of the endpoint
     weights. Interpolate this Lipschitz envelope with the amplitude envelope
     for <math|F<rsub|4><around|(|z|)>-F<rsub|4><around|(|z<rprime|'>|)>>.
-    Holder in the rooted spatial sum gives
+    Hölder in the rooted spatial sum gives
 
     <\equation*>
       <around|[|F<rsub|4>|]><rsub|\<theta\>,b><rsup|<around|(|t|)>>\<leqslant\>C<rsub|N><around*|(|\<cal-A\><rsub|4,b<rsub|s>><rsup|<around|(|t|)>><around|(|F|)>|)><rsup|1-\<theta\>><around*|(|\<cal-A\><rsub|5,b<rsub|s>><rsup|<around|(|t|)>><around|(|F|)>|)><rsup|\<theta\>>.
@@ -14475,7 +14491,7 @@
     <math|F<rsub|2><around|(|\<zeta\><rsub|t>|)>>. Evenness gives
     <math|F<rsub|1><around|(|0|)>=0>; one further segment integral recovers
     <math|F<rsub|1><around|(|\<zeta\><rsub|t>|)>>. Rooted Fubini and Gaussian
-    Holder use only the averaged Hessian and the third amplitude. The third
+    Hölder use only the averaged Hessian and the third amplitude. The third
     and fourth moment rows follow directly from their amplitudes and the
     uniform moments of <math|w<rsub|N,x><around|(|\<zeta\><rsub|t>|)>>. These
     are the finite-core arguments of Lemma<nbsp><reference|lem:intrinsic-lower-recovery>,
@@ -14656,7 +14672,7 @@
     All product-rule terms through order four use at most four derivatives of
     <math|F>, except the term <math|F<rsub|5><math-ss|J><rsub|t>V<rsub|1>>.
     The others are bounded by Lemma<nbsp><reference|lem:physical-weak-recovery>,
-    Gaussian Holder and rooted joining of the actual kernel rows. The
+    Gaussian Hölder and rooted joining of the actual kernel rows. The
     order-one term of <math|F> can multiply the individual fifth derivative
     of <math|V>; this explains the definition of
     <math|\<cal-M\><rsub|t><around|(|V|)>>.
@@ -14935,7 +14951,7 @@
       \<cal-C\><rsub|t>*<around|(|\<frak-q\>*H<rsub|2>-\<frak-k\>*H<rsub|4>,\<cal-R\>|)>+<tfrac|1|2>\<cal-C\><rsub|t>*<around|(|\<cal-R\>,\<cal-R\>|)>,
     </equation*>
 
-    with the fourth sign reversed. Gaussian Holder and the individual moment
+    with the fourth sign reversed. Gaussian Hölder and the individual moment
     bounds through five give <math|C*g<rsup|3>>. The future thermal
     bound<nbsp><eqref|eq:physical-selected-future> of
     Corollary<nbsp><reference|cor:physical-selected-future>,
@@ -15067,7 +15083,7 @@
     Use the segment formula for the <math|m>th derivative. The additional
     direction costs <math|\<upsilon\>/2> along its enlarged tree, paid by
     <math|b<rsub|<math-up|a>>-b<rsub|<math-up|p>>>. Interpolate this envelope
-    with the amplitude envelope and apply Holder in the rooted physical sum.
+    with the amplitude envelope and apply Hölder in the rooted physical sum.
     Both factors contain the same difference <math|F>, so their interpolation
     is linear in its size. Gaussian moments bound the two charges by the
     stored second and fourth amplitudes. The Wick modes have bounded
@@ -15428,7 +15444,7 @@
     At order four replace the next-derivative argument by the fourth modulus
     and<nbsp><eqref|eq:physical-two-rate-coordinate>. First restrict the
     outgoing field budget to at most <math|R>. Polynomial reception of both
-    sampled fields and Holder in their common noise give
+    sampled fields and Hölder in their common noise give
     <math|C<rsub|N,T,R>*a<rsub|<math-up|bg>><rsup|\<theta\>>*\<frak-H\><around|(|F|)>>.
     The output tree at <math|b<rsub|<math-up|a>>> is paid by the incoming
     modulus at <math|b<rsub|<math-up|p>>> because
@@ -15695,7 +15711,7 @@
     </equation*>
 
     The common factor <math|<around|\||c|\|>> remains outside this
-    inequality. Holder in the rooted sum gives amplitude
+    inequality. Hölder in the rooted sum gives amplitude
     <math|C<around|\||c|\|>*a<rsub|<math-up|bg>><rsup|1-3/N>>. The fifth
     derivative of this particular forcing has a bounded coarse row of degree
     at most three: its highest background derivative is
@@ -15810,13 +15826,13 @@
     <associate|auto-10|<tuple|3.4|12>>
     <associate|auto-100|<tuple|40|118>>
     <associate|auto-101|<tuple|40.1|118>>
-    <associate|auto-102|<tuple|40.2|119>>
-    <associate|auto-103|<tuple|40.3|120>>
+    <associate|auto-102|<tuple|40.2|120>>
+    <associate|auto-103|<tuple|40.3|121>>
     <associate|auto-104|<tuple|40.4|122>>
     <associate|auto-105|<tuple|41|123>>
     <associate|auto-106|<tuple|42|125>>
     <associate|auto-107|<tuple|42.1|125>>
-    <associate|auto-108|<tuple|42.2|126>>
+    <associate|auto-108|<tuple|42.2|127>>
     <associate|auto-109|<tuple|42.3|127>>
     <associate|auto-11|<tuple|3.5|13>>
     <associate|auto-110|<tuple|42.4|128>>
@@ -15834,7 +15850,7 @@
     <associate|auto-121|<tuple|45.2|141>>
     <associate|auto-122|<tuple|45.3|143>>
     <associate|auto-123|<tuple|46|144>>
-    <associate|auto-124|<tuple|46.1|145>>
+    <associate|auto-124|<tuple|46.1|144>>
     <associate|auto-125|<tuple|46.2|147>>
     <associate|auto-126|<tuple|46.3|148>>
     <associate|auto-127|<tuple|47|149>>
@@ -15850,12 +15866,12 @@
     <associate|auto-136|<tuple|49.2|159>>
     <associate|auto-137|<tuple|49.3|160>>
     <associate|auto-138|<tuple|49.4|162>>
-    <associate|auto-139|<tuple|50|164>>
+    <associate|auto-139|<tuple|50|163>>
     <associate|auto-14|<tuple|4.1|13>>
     <associate|auto-140|<tuple|50.1|164>>
     <associate|auto-141|<tuple|50.2|165>>
     <associate|auto-142|<tuple|50.3|166>>
-    <associate|auto-143|<tuple|50.4|168>>
+    <associate|auto-143|<tuple|50.4|167>>
     <associate|auto-144|<tuple|50.5|168>>
     <associate|auto-145|<tuple|50.6|170>>
     <associate|auto-15|<tuple|4.2|14>>
@@ -16016,9 +16032,9 @@
     <associate|eq:intrinsic-averaged-evolution|<tuple|40.8|120>>
     <associate|eq:intrinsic-averaged-feedback|<tuple|42.10|128>>
     <associate|eq:intrinsic-averaged-residual-mild|<tuple|42.9|127>>
-    <associate|eq:intrinsic-charge-error|<tuple|42.13|128>>
-    <associate|eq:intrinsic-charge-velocity|<tuple|42.12|128>>
-    <associate|eq:intrinsic-coarse-fine-gluing|<tuple|39.4|115>>
+    <associate|eq:intrinsic-charge-error|<tuple|42.13|129>>
+    <associate|eq:intrinsic-charge-velocity|<tuple|42.12|129>>
+    <associate|eq:intrinsic-coarse-fine-gluing|<tuple|39.4|116>>
     <associate|eq:intrinsic-coarse-kernels|<tuple|35.7|102>>
     <associate|eq:intrinsic-coordinate-comparison|<tuple|41.3|123>>
     <associate|eq:intrinsic-coordinate-contraction|<tuple|37.3|107>>
@@ -16034,9 +16050,9 @@
     <associate|eq:intrinsic-force-third|<tuple|34.4|96>>
     <associate|eq:intrinsic-fourth-comparison|<tuple|34.11|97>>
     <associate|eq:intrinsic-frame|<tuple|34.1|95>>
-    <associate|eq:intrinsic-free-compensation|<tuple|40.9|120>>
+    <associate|eq:intrinsic-free-compensation|<tuple|40.9|121>>
     <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|120>>
-    <associate|eq:intrinsic-free-response|<tuple|40.1|118>>
+    <associate|eq:intrinsic-free-response|<tuple|40.1|119>>
     <associate|eq:intrinsic-full-lower-bounds|<tuple|43.2|130>>
     <associate|eq:intrinsic-full-radius|<tuple|43.1|130>>
     <associate|eq:intrinsic-gaussian-background|<tuple|41.1|123>>
@@ -16048,13 +16064,13 @@
     <associate|eq:intrinsic-heat-chart|<tuple|36.2|103>>
     <associate|eq:intrinsic-heated-carrier|<tuple|36.6|105>>
     <associate|eq:intrinsic-heated-duhamel|<tuple|36.5|104>>
-    <associate|eq:intrinsic-heated-forecast|<tuple|36.3|103>>
+    <associate|eq:intrinsic-heated-forecast|<tuple|36.3|104>>
     <associate|eq:intrinsic-heated-response|<tuple|36.4|104>>
     <associate|eq:intrinsic-hessian-feedback|<tuple|42.15|129>>
     <associate|eq:intrinsic-interpolation|<tuple|35.6|102>>
     <associate|eq:intrinsic-jet-hierarchy|<tuple|34.5|96>>
     <associate|eq:intrinsic-kernel-gluing|<tuple|39.3|115>>
-    <associate|eq:intrinsic-leading-velocities|<tuple|42.11|128>>
+    <associate|eq:intrinsic-leading-velocities|<tuple|42.11|129>>
     <associate|eq:intrinsic-low-forcing|<tuple|34.6|96>>
     <associate|eq:intrinsic-moving-affine|<tuple|44.1|133>>
     <associate|eq:intrinsic-moving-averaging|<tuple|44.4|134>>
@@ -16072,35 +16088,35 @@
     <associate|eq:intrinsic-pair-duhamel|<tuple|34.12|98>>
     <associate|eq:intrinsic-pair-generator|<tuple|34.9|97>>
     <associate|eq:intrinsic-pair-hierarchy|<tuple|34.10|97>>
-    <associate|eq:intrinsic-parameter-matrix|<tuple|42.3|125>>
+    <associate|eq:intrinsic-parameter-matrix|<tuple|42.3|126>>
     <associate|eq:intrinsic-parameter-modes|<tuple|42.2|125>>
     <associate|eq:intrinsic-physical-residual|<tuple|39.8|117>>
-    <associate|eq:intrinsic-poly-large|<tuple|37.6|107>>
-    <associate|eq:intrinsic-poly-u|<tuple|37.5|107>>
+    <associate|eq:intrinsic-poly-large|<tuple|37.6|108>>
+    <associate|eq:intrinsic-poly-u|<tuple|37.5|108>>
     <associate|eq:intrinsic-poly-weight|<tuple|37.1|107>>
     <associate|eq:intrinsic-polynomial-lower|<tuple|40.12|122>>
     <associate|eq:intrinsic-principal-bound|<tuple|36.8|106>>
-    <associate|eq:intrinsic-reference-coarse|<tuple|39.1|114>>
+    <associate|eq:intrinsic-reference-coarse|<tuple|39.1|115>>
     <associate|eq:intrinsic-reference-comparison|<tuple|34.13|98>>
     <associate|eq:intrinsic-reference-fine|<tuple|42.1|125>>
-    <associate|eq:intrinsic-reference-gaussian-difference|<tuple|42.4|125>>
-    <associate|eq:intrinsic-reference-killed-vertex|<tuple|39.2|114>>
+    <associate|eq:intrinsic-reference-gaussian-difference|<tuple|42.4|126>>
+    <associate|eq:intrinsic-reference-killed-vertex|<tuple|39.2|115>>
     <associate|eq:intrinsic-relevant-projection|<tuple|40.7|120>>
     <associate|eq:intrinsic-residual-nonlinearity|<tuple|42.7|127>>
     <associate|eq:intrinsic-response-background-insertion|<tuple|41.5|124>>
     <associate|eq:intrinsic-response-carrier|<tuple|34.8|97>>
     <associate|eq:intrinsic-root-moderation|<tuple|37.2|107>>
     <associate|eq:intrinsic-spatial-multiplier|<tuple|39.7|116>>
-    <associate|eq:intrinsic-stationary-covariance|<tuple|40.2|118>>
-    <associate|eq:intrinsic-stationary-split|<tuple|40.3|118>>
-    <associate|eq:intrinsic-strong-norm|<tuple|40.4|119>>
-    <associate|eq:intrinsic-susceptibility-margin|<tuple|43.6|131>>
+    <associate|eq:intrinsic-stationary-covariance|<tuple|40.2|119>>
+    <associate|eq:intrinsic-stationary-split|<tuple|40.3|119>>
+    <associate|eq:intrinsic-strong-norm|<tuple|40.4|120>>
+    <associate|eq:intrinsic-susceptibility-margin|<tuple|43.6|132>>
     <associate|eq:intrinsic-susceptibility-recovery|<tuple|43.5|131>>
     <associate|eq:intrinsic-susceptibility-strip|<tuple|35.2|100>>
     <associate|eq:intrinsic-tensor-duhamel|<tuple|34.7|96>>
     <associate|eq:intrinsic-tensor-gaussian-comparison|<tuple|41.4|124>>
-    <associate|eq:intrinsic-unmatched-forcing|<tuple|42.5|126>>
-    <associate|eq:intrinsic-velocity-free-bounds|<tuple|42.6|126>>
+    <associate|eq:intrinsic-unmatched-forcing|<tuple|42.5|127>>
+    <associate|eq:intrinsic-velocity-free-bounds|<tuple|42.6|127>>
     <associate|eq:intrinsic-weighted-large|<tuple|37.10|109>>
     <associate|eq:intrinsic-weighted-principal|<tuple|37.9|109>>
     <associate|eq:intrinsic-weighted-tensor-norm|<tuple|37.8|109>>
@@ -16119,20 +16135,20 @@
     <associate|eq:main-connection-bounds|<tuple|2.4|10>>
     <associate|eq:main-direct-budget|<tuple|2.2|9>>
     <associate|eq:moreau|<tuple|6.5|17>>
-    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|146>>
+    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|145>>
     <associate|eq:moving-causal-charges|<tuple|46.1|144>>
     <associate|eq:moving-causal-matching|<tuple|46.9|147>>
     <associate|eq:moving-core-cutoff-identity|<tuple|45.14|143>>
     <associate|eq:moving-cubic-profile-charge|<tuple|46.7|146>>
     <associate|eq:moving-field-covariance-bounds|<tuple|45.2|139>>
-    <associate|eq:moving-field-evolution|<tuple|45.3|140>>
+    <associate|eq:moving-field-evolution|<tuple|45.3|139>>
     <associate|eq:moving-local-chart|<tuple|46.4|145>>
-    <associate|eq:moving-loop-coefficients|<tuple|45.1|139>>
+    <associate|eq:moving-loop-coefficients|<tuple|45.1|138>>
     <associate|eq:moving-matched-feedback|<tuple|46.12|148>>
     <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|148>>
     <associate|eq:moving-matching-comparison|<tuple|46.10|147>>
     <associate|eq:moving-matching-derivative|<tuple|46.11|147>>
-    <associate|eq:moving-memory-comparison|<tuple|46.2|145>>
+    <associate|eq:moving-memory-comparison|<tuple|46.2|144>>
     <associate|eq:moving-profile-charge-time|<tuple|46.8|146>>
     <associate|eq:moving-profile-measures|<tuple|45.5|140>>
     <associate|eq:moving-profile-memory|<tuple|45.8|141>>
@@ -16142,7 +16158,7 @@
     <associate|eq:moving-reference-intrinsic-forcing|<tuple|45.13|143>>
     <associate|eq:moving-reference-matrix|<tuple|46.3|145>>
     <associate|eq:moving-reference-profile|<tuple|45.4|140>>
-    <associate|eq:moving-reference-reception|<tuple|45.10|142>>
+    <associate|eq:moving-reference-reception|<tuple|45.10|141>>
     <associate|eq:moving-reference-response|<tuple|45.9|141>>
     <associate|eq:moving-reference-scalars|<tuple|45.11|143>>
     <associate|eq:moving-reference-time-mean|<tuple|46.6|146>>
@@ -16153,13 +16169,13 @@
     <associate|eq:one-jump-loop|<tuple|32.5|90>>
     <associate|eq:pair-weak-jets|<tuple|29.1|84>>
     <associate|eq:pair-weak-tail|<tuple|29.2|84>>
-    <associate|eq:physical-average-coordinate|<tuple|50.3|165>>
+    <associate|eq:physical-average-coordinate|<tuple|50.3|164>>
     <associate|eq:physical-averaged-beta|<tuple|49.13|162>>
     <associate|eq:physical-averaged-coordinates|<tuple|49.9|160>>
     <associate|eq:physical-averaged-difference-bound|<tuple|49.15|162>>
     <associate|eq:physical-averaged-differences|<tuple|49.14|162>>
-    <associate|eq:physical-averaged-size|<tuple|49.10|161>>
-    <associate|eq:physical-averaged-stable-difference|<tuple|49.16|163>>
+    <associate|eq:physical-averaged-size|<tuple|49.10|160>>
+    <associate|eq:physical-averaged-stable-difference|<tuple|49.16|162>>
     <associate|eq:physical-boundary-intermediate|<tuple|11.9|29>>
     <associate|eq:physical-boundary-three-rows|<tuple|11.8|29>>
     <associate|eq:physical-cell-heat|<tuple|12.2|31>>
@@ -16241,7 +16257,7 @@
     <associate|eq:physical-massless-phase-scaling|<tuple|16.2|55>>
     <associate|eq:physical-massless-weak-fourth|<tuple|16.7|57>>
     <associate|eq:physical-mean-increment|<tuple|9.2|20>>
-    <associate|eq:physical-moving-loop-conversion|<tuple|49.12|162>>
+    <associate|eq:physical-moving-loop-conversion|<tuple|49.12|161>>
     <associate|eq:physical-moving-wick-table|<tuple|49.11|161>>
     <associate|eq:physical-nonlinear-mild-limit|<tuple|12.9|36>>
     <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|169>>
@@ -16262,7 +16278,7 @@
     <associate|eq:physical-thermal-evolution|<tuple|10.2|23>>
     <associate|eq:physical-thermal-forcing|<tuple|10.3|23>>
     <associate|eq:physical-thermal-outward|<tuple|10.5|24>>
-    <associate|eq:physical-two-rate-coordinate|<tuple|50.10|168>>
+    <associate|eq:physical-two-rate-coordinate|<tuple|50.10|167>>
     <associate|eq:physical-uniform-ir-jets|<tuple|16.4|56>>
     <associate|eq:physical-weak-background|<tuple|50.2|164>>
     <associate|eq:physical-weak-embedding|<tuple|49.2|158>>
@@ -16270,7 +16286,7 @@
     <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|158>>
     <associate|eq:physical-weak-green|<tuple|50.15|169>>
     <associate|eq:physical-weak-moments|<tuple|49.3|158>>
-    <associate|eq:physical-weak-norm|<tuple|49.1|158>>
+    <associate|eq:physical-weak-norm|<tuple|49.1|157>>
     <associate|eq:physical-weak-relevant-forcing|<tuple|50.17|170>>
     <associate|eq:physical-weak-scalar-projection|<tuple|49.7|160>>
     <associate|eq:physical-weak-short-interval|<tuple|50.14|169>>
@@ -16299,9 +16315,9 @@
     <associate|eq:quartic-kernel-transport|<tuple|29.5|85>>
     <associate|eq:quartic-profile|<tuple|20.3|70>>
     <associate|eq:reference-charge-conditions|<tuple|32.9|92>>
-    <associate|eq:reference-composed-defect|<tuple|38.9|112>>
+    <associate|eq:reference-composed-defect|<tuple|38.9|113>>
     <associate|eq:reference-decomposition|<tuple|20.2|70>>
-    <associate|eq:reference-defect-density|<tuple|38.12|113>>
+    <associate|eq:reference-defect-density|<tuple|38.12|114>>
     <associate|eq:reference-defect-partitions|<tuple|38.11|113>>
     <associate|eq:reference-defect-raw-jets|<tuple|38.8|112>>
     <associate|eq:reference-fine-norm|<tuple|29.3|85>>
@@ -16329,7 +16345,7 @@
     <associate|eq:smooth-relative-hessian|<tuple|26.3|81>>
     <associate|eq:startup-entry-time|<tuple|48.8|156>>
     <associate|eq:startup-initial-window|<tuple|48.5|155>>
-    <associate|eq:startup-linear-window|<tuple|48.9|157>>
+    <associate|eq:startup-linear-window|<tuple|48.9|156>>
     <associate|eq:startup-physical-family|<tuple|48.1|153>>
     <associate|eq:startup-quadratic|<tuple|48.4|155>>
     <associate|eq:startup-quartic-error|<tuple|48.6|155>>
@@ -16339,14 +16355,14 @@
     <associate|eq:stationary-increments|<tuple|22.1|72>>
     <associate|eq:translation-resolvent-jets|<tuple|32.3|89>>
     <associate|eq:unit-entry-charges|<tuple|47.9|152>>
-    <associate|eq:unit-entry-coordinates|<tuple|47.7|152>>
+    <associate|eq:unit-entry-coordinates|<tuple|47.7|151>>
     <associate|eq:unit-entry-law|<tuple|47.1|149>>
     <associate|eq:unit-entry-local-moments|<tuple|47.4|150>>
-    <associate|eq:unit-entry-quadratic|<tuple|47.6|152>>
+    <associate|eq:unit-entry-quadratic|<tuple|47.6|151>>
     <associate|eq:unit-entry-response|<tuple|47.3|150>>
     <associate|eq:unit-entry-second-parameter|<tuple|47.2|150>>
     <associate|eq:unit-entry-susceptibility|<tuple|47.8|152>>
-    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|151>>
+    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|150>>
     <associate|eq:weak-force-norm|<tuple|28.2|83>>
     <associate|eq:weak-test-norm|<tuple|27.1|82>>
     <associate|eq:wetterich|<tuple|6.6|17>>
@@ -16359,31 +16375,31 @@
     <associate|lem:continuum-score-comparison|<tuple|13.2|40>>
     <associate|lem:field-reception|<tuple|28.1|82>>
     <associate|lem:innovation|<tuple|19.1|68>>
-    <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|115>>
+    <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|116>>
     <associate|lem:intrinsic-coordinate-comparison|<tuple|41.1|123>>
     <associate|lem:intrinsic-covariance-evolution|<tuple|35.1|99>>
-    <associate|lem:intrinsic-free-compensation|<tuple|40.3|120>>
-    <associate|lem:intrinsic-free-gaussian|<tuple|40.1|118>>
+    <associate|lem:intrinsic-free-compensation|<tuple|40.3|121>>
+    <associate|lem:intrinsic-free-gaussian|<tuple|40.1|119>>
     <associate|lem:intrinsic-heat-interpolation|<tuple|35.4|102>>
     <associate|lem:intrinsic-initial-moment|<tuple|35.3|101>>
     <associate|lem:intrinsic-lower-recovery|<tuple|40.5|122>>
     <associate|lem:intrinsic-moving-averaging|<tuple|44.2|134>>
     <associate|lem:intrinsic-moving-leaves|<tuple|44.3|135>>
     <associate|lem:intrinsic-poly-reception|<tuple|37.1|107>>
-    <associate|lem:intrinsic-reference-coarse|<tuple|39.1|114>>
+    <associate|lem:intrinsic-reference-coarse|<tuple|39.1|115>>
     <associate|lem:intrinsic-reference-fine|<tuple|42.1|125>>
-    <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|126>>
+    <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|127>>
     <associate|lem:local-resolvent-jets|<tuple|30.1|86>>
     <associate|lem:logistic|<tuple|33.1|93>>
     <associate|lem:loops|<tuple|20.1|69>>
     <associate|lem:moving-cubic-profile-charge|<tuple|46.3|146>>
-    <associate|lem:moving-memory-comparison|<tuple|46.1|145>>
-    <associate|lem:moving-reference-calculus|<tuple|45.3|142>>
+    <associate|lem:moving-memory-comparison|<tuple|46.1|144>>
+    <associate|lem:moving-reference-calculus|<tuple|45.3|141>>
     <associate|lem:moving-reference-fine|<tuple|46.2|145>>
     <associate|lem:moving-reference-kernels|<tuple|45.1|139>>
     <associate|lem:one-jump-loop|<tuple|32.2|90>>
     <associate|lem:pair-weak-jets|<tuple|29.1|84>>
-    <associate|lem:physical-averaged-size|<tuple|49.5|161>>
+    <associate|lem:physical-averaged-size|<tuple|49.5|160>>
     <associate|lem:physical-cell-heat|<tuple|12.1|31>>
     <associate|lem:physical-common-coupling|<tuple|11.2|27>>
     <associate|lem:physical-connection-centers|<tuple|14.2|44>>
@@ -16434,7 +16450,7 @@
     <associate|prop:intrinsic-averaged-feedback|<tuple|42.4|128>>
     <associate|prop:intrinsic-forecast-calculus|<tuple|34.1|95>>
     <associate|prop:intrinsic-gaussian-residual|<tuple|42.3|127>>
-    <associate|prop:intrinsic-heated-equations|<tuple|36.1|103>>
+    <associate|prop:intrinsic-heated-equations|<tuple|36.1|104>>
     <associate|prop:intrinsic-moving-affine|<tuple|44.1|133>>
     <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|137>>
     <associate|prop:intrinsic-moving-residual-mild|<tuple|44.6|137>>
@@ -16491,7 +16507,7 @@
     <associate|sec:physical-mass-selection|<tuple|10|23>>
     <associate|sec:physical-massless-connection|<tuple|16|55>>
     <associate|sec:physical-nonlinear-limits|<tuple|12|30>>
-    <associate|sec:physical-nonlinear-weak|<tuple|50|164>>
+    <associate|sec:physical-nonlinear-weak|<tuple|50|163>>
     <associate|sec:physical-spatial|<tuple|35|99>>
     <associate|sec:physical-startup|<tuple|48|153>>
     <associate|sec:physical-unit-entry|<tuple|47|149>>
@@ -16512,7 +16528,7 @@
     <associate|thm:continuum-physical-comparison|<tuple|13.3|41>>
     <associate|thm:error-fbsde|<tuple|19.2|69>>
     <associate|thm:forecast-force|<tuple|6.2|17>>
-    <associate|thm:intrinsic-charge-velocity|<tuple|42.5|128>>
+    <associate|thm:intrinsic-charge-velocity|<tuple|42.5|129>>
     <associate|thm:intrinsic-coarse-kernels|<tuple|35.5|102>>
     <associate|thm:intrinsic-covariance-moments|<tuple|35.2|100>>
     <associate|thm:intrinsic-fifth-stability|<tuple|36.3|106>>

@@ -73,3 +73,8 @@ scalar-wilson-fisher-audit.txt). Saved with TeXmacs 2.1.5. 171 pages,
 passes, the last two with identical text. Revised hashes:
 191192e2d7664c1bc2dfcf9add037e3d3e226c46cd2d5591b8381c9ec7c3990c  digest/scalar-wilson-fisher.tm
 6b0ac52d907aa25ac8407780d23b92928f3f2e8e81b7faf363610ca39bc4e086  digest/scalar-wilson-fisher.pdf (not committed; rebuild from the .tm)
+
+Review of the repairs, 4 November 2026: clarifications applied; 171 pages,
+606 labels, 1030 references resolved, text stable over the last two passes.
+839380af31e47e987a2b4007b3c27ea65c9926f0b111b513811924df3a5327a0  digest/scalar-wilson-fisher.tm
+8cbec7f7f2be598d0f4d2f3a770ea526562689d127cecb99489a5fd4bf97185c  digest/scalar-wilson-fisher.pdf (not committed)
