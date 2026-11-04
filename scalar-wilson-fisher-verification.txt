@@ -117,3 +117,8 @@ Checks rerun after the repairs, 4 November 2026:
   72-523 pt horizontally (text block 73.7-521.3 pt) and between the running
   head and the bottom margin. Every page inspected on contact sheets: no
   blank, clipped or overflowing page.
+
+BGL14 DOI added, 4 November 2026. 171 pages, no unresolved references or
+citations, text stable over the last two passes.
+2ccb34d2c07c21831e52fee96aefc32fe06e2b414f2715872f98b985c240bd3f  digest/scalar-wilson-fisher.tm
+810b2f2943116dee0378cd1cd6c50922c444d7fac5f33c4156eec69f65799175  digest/scalar-wilson-fisher.pdf (not committed)

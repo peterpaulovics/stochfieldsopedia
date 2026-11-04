@@ -15982,6 +15982,7 @@
     <bibitem*|BGL14><label|bib-BGL14> D. Bakry, I. Gentil and M. Ledoux,
     <em|Analysis and Geometry of Markov Diffusion Operators>, Grundlehren der
     mathematischen Wissenschaften 348, Springer, 2014.
+    <slink|https://doi.org/10.1007/978-3-319-00227-9>
 
     <bibitem*|RY99><label|bib-RY99> D. Revuz and M. Yor, <em|Continuous
     Martingales and Brownian Motion>, third edition, Springer, 1999.

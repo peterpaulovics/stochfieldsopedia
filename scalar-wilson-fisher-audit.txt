@@ -237,3 +237,8 @@ redundant thin space before each converted differential was dropped. Labels,
 references and equation numbers are unchanged. Three genuine typesetting
 passes, text stable, no unresolved references or citations, no undefined
 non-primitive tags; sample pages rendered and inspected.
+
+Bakry-Gentil-Ledoux reference checked, 4 November 2026: Grundlehren der
+mathematischen Wissenschaften 348, Springer 2014, DOI
+10.1007/978-3-319-00227-9 (added to the entry). All 27 references are now
+checked against arXiv, publishers or library records.
