@@ -92,3 +92,86 @@ Primary source SHA256 (unchanged)
 --------------------------------
 e4a4e7142ff90a9ee0e3e5fa833ed5b85b479e511e4de533c03e8ab3b156ee96
 field-equations/continuous_rg_scalar_proof.tex
+
+Mathematical audit and repairs - 4 November 2026
+================================================
+Seven independent reviewers checked the mathematics part by part (Parts
+I-II, III, IV, V, VI, VII first and second half), recomputing identities by
+hand and with sympy/numerical spot checks; an eighth traced the dependency
+structure of the main theorem. No blocker and no wrong sign, exponent or
+constant was found in the material checked in full. Heavier analytic
+estimates (degree counts, spatial/rooted bookkeeping, compactness and Ito
+localization) were followed at sketch level only.
+
+Checked in full (selection): regulator algebra (J_k, K_k scaling, tau, c_beta);
+Polchinski/Wetterich/forecast equations and the field-force FBSDE with its
+Ito terms and convex-order noise bound; the scalar covariance comparison
+(Thm 9.1); mass selection, boundary comparison, rigidity, fixed point,
+connection attraction and uniqueness; infrared removal and the posterior
+FBSDE; the non-Gaussianity witness; one-loop, Wick, biquartic and resolvent
+identities; tensor transport and cosh barriers; moving projection, reference
+forcing and causal matching; unit-mesh entry, startup, the averaged scalar
+comparison and the weak window theorem. Constant choices are non-circular.
+
+Repairs (mathematical):
+ - Conversion error: the 2.1.4 importer numbered the \notag rows of 66
+   multi-row displays (82 extra numbers), so numbering drifted from the
+   source and "the second equation in (34.5)" pointed to the wrong row.
+   The extra numbers were removed; every label already sat on its
+   source-numbered row.
+ - Susceptibility width (Part VI): the recovered strip |chi-1| <= eta_*/2
+   did not reproduce the transport hypothesis chi <= 1+eta if eta had been
+   reduced. The widths are now identified, eta = eta_* (the barrier
+   conditions are monotone in the width).
+ - Averaged scalar comparison (Sec. 49): the O(g^3) quartic equation needs
+   |q| <= C g^2, which comes from Corollary cor:physical-selected-future,
+   not the strip |q| < c g; now cited. The linear decomposition
+   xi_i = E_i2 dq + E_i4 dk + L_i(F) used by Part III is now in the
+   theorem's statement.
+ - Window theorem (Sec. 50): the implicit condition 2 eps + 4 beta eta_c <
+   theta Delta (and eps + 4 beta eta_c < theta delta_upsilon) is stated.
+ - Conditional bootstrap (Sec. 43): hypothesis list completed (Gaussian
+   projection/stability/lower recovery, charge feedback and preservation on
+   the same tower and norms).
+ - Loop kernel (Sec. 45): the weighted bound sup e^{c r} L <= C used in
+   Sec. 46 is now stated and proved.
+ - Posterior source P_{n,k} (Sec. 17) defined; the omitted pure-noise piece
+   is O(k_n^alpha). Irrational-time filtration identification written out.
+ - Connection uniqueness (Sec. 14): the phase-crossing step is replaced by a
+   scalar dichotomy for u = 1/k (rigidity or a crossing of k_ph).
+ - Admitted class: thm:physical-law-compactness now includes the
+   susceptibility bound and the two heat-leg derivatives, with proofs; the
+   assembly proof cites prop:physical-weak-admission.
+
+Dependency structure. Of 164 statements, 149 were reachable from the main
+theorem by explicit references. Of the other 15 (plus a 3-step chain):
+ - 12 were used without citation; explicit references were added
+   (including cor:physical-selected-future, prop:physical-weak-admission,
+   the Gaussian-gap theorems, lem:physical-heat-quadratic-noise).
+ - The prose derivation of eq:physical-functional-comparison, on which the
+   uniqueness in clause (i) rests, is now Corollary
+   cor:physical-functional-comparison with a proof citing its four inputs.
+ - prop:profile-response-obstruction and cor:physical-heat-field-identity
+   (context only) are now remarks; cor:intrinsic-local-charge-matching
+   (superseded by eq:moving-local-chart) is replaced by a short remark.
+   prop:field is kept and cited where its bound is reused.
+ - eq:force-loop-split now precedes the lemma that uses it (the only
+   near-cycle). No circular argument was found.
+
+Exposition: undefined symbols defined where first used (filtration of psi,
+X, alpha, V-field, K^{a,L}, Sigma^[theta], K(q), j(q)); local symbol
+clashes renamed (e.g. R_s -> Pi_s, bridge B_s -> Sigma^br, the variance
+functional -> W, Gaussian B -> Xi, carrier K_r -> cal-K_r, Upsilon_t for
+the insertion density, c_out, cal-B, a_av), others disambiguated by a
+sentence where the notation is shared across parts; N >= 64 fixed once;
+wording slips (lecture resolution, maximum of |Y|, factor 1/2).
+
+Formatting: <nbsp> before 453 references; remaining bare delimiters and
+evaluation bars converted to around/around*; a bracket split across rows
+uses a <nobracket> half pair. skills/texmacs/scripts/restructure/
+around_pairs.py now accepts tree delimiters such as <nobracket>.
+
+Result: 171 pages, 606 unique labels, all 1025 references resolve, text
+stable between the second and third typesetting passes; pages 76, 87 and
+171 rendered and inspected. Statements: 50 theorems, 66 lemmas, 28
+propositions, 18 corollaries, 7 remarks, 1 definition, 161 proofs.

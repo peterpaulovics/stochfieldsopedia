@@ -66,3 +66,10 @@ e4a4e7142ff90a9ee0e3e5fa833ed5b85b479e511e4de533c03e8ab3b156ee96  field-equation
 f14e3b9f8071d4ee3124e35ddcd07a518ee62d7fda52ba3d52088b51b189fbd1  digest/scalar-wilson-fisher.tm
 279184f87f669c5f9a023bed5fb256e3dc6acfde29c0dd51da2362667ceac7f1  digest/scalar-wilson-fisher.pdf
 015a5d7dd6a95826d64b9a876bfc40a850928302fa5e3bcc82c16e7043c5d535  digest/scalar-wilson-fisher-audit.txt
+
+Mathematical audit and repairs, 4 November 2026 (see
+scalar-wilson-fisher-audit.txt). Saved with TeXmacs 2.1.5. 171 pages,
+606 unique labels, 1025 references, all resolved; three typesetting
+passes, the last two with identical text. Revised hashes:
+191192e2d7664c1bc2dfcf9add037e3d3e226c46cd2d5591b8381c9ec7c3990c  digest/scalar-wilson-fisher.tm
+6b0ac52d907aa25ac8407780d23b92928f3f2e8e81b7faf363610ca39bc4e086  digest/scalar-wilson-fisher.pdf (not committed; rebuild from the .tm)
