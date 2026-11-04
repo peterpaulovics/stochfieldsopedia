@@ -226,3 +226,14 @@ and their aux data were correct). The export routine now removes the target
 first; the build below was rerun genuinely, its PDF timestamp changing at
 every pass and its text stable from the second pass on.
 171 pages.
+
+Upright differentials and derivative operators, 4 November 2026: integration,
+stochastic and total differentials are now \<mathd\> and field/Malliavin/
+directional derivative operators \<mathD\> (the user's style rule, see
+skills/texmacs/SKILL.md). Each d and D was classified from its definition;
+genuine variables and names (dimensions, distances, degrees, coefficients,
+matrices, kernels, difference processes, diameters) keep the letters. The
+redundant thin space before each converted differential was dropped. Labels,
+references and equation numbers are unchanged. Three genuine typesetting
+passes, text stable, no unresolved references or citations, no undefined
+non-primitive tags; sample pages rendered and inspected.

@@ -347,7 +347,7 @@
 
   <\equation*>
     <big|int><rsub|\<bbb-R\><rsup|2>><around*|{|<tfrac|1|2><around|\||\<nabla\>*\<phi\>|\|><rsup|2>+<tfrac|1|2>m<rsup|2>*\<phi\><rsup|2>-\<lambda\>:<space|-0.17em>cos
-    <around|(|\<beta\>*\<phi\>|)><space|-0.17em>:|}>*d*x.
+    <around|(|\<beta\>*\<phi\>|)><space|-0.17em>:|}>*\<mathd\>x.
   </equation*>
 
   The theorem is formulated by finite heat and volume cutoffs; it does not
@@ -401,7 +401,7 @@
       <math|\<gamma\>\<gtr\>0>,
 
       <\equation*>
-        \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*d*t\<less\>\<infty\>,<space|2em>\<bbb-E\>*<big|int><rsub|S><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*d*t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.
+        \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*\<mathd\>t\<less\>\<infty\>,<space|2em>\<bbb-E\>*<big|int><rsub|S><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*\<mathd\>t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.
       </equation*>
 
       The scale field converges to a terminal field of law <math|\<nu\>>. Its
@@ -481,20 +481,20 @@
   roles, not on identifying the two parameters.
 
   We use <math|<around|\<langle\>|x|\<rangle\>>=<around|(|1+<around|\||x|\|><rsup|2>|)><rsup|1/2>>
-  and the real spatial pairing <math|<around|\<langle\>|f,h|\<rangle\>>=<big|int>f<around|(|x|)>*h<around|(|x|)>*d*x>.
-  The Fourier transform is <math|<wide|f|^><around|(|k|)>=<big|int>e<rsup|-i*k*x>*f<around|(|x|)>*d*x>,
-  with inverse measure <math|d*k/<around|(|2*\<pi\>|)><rsup|2>>. Thus
-  <math|<around|\<\|\|\>|f|\<\|\|\>><rsub|H<rsup|r>><rsup|2>=<big|int><around|(|1+<around|\||k|\|><rsup|2>|)><rsup|r><around|\||<wide|f|^><around|(|k|)>|\|><rsup|2>*d*k/<around|(|2*\<pi\>|)><rsup|2>>.
+  and the real spatial pairing <math|<around|\<langle\>|f,h|\<rangle\>>=<big|int>f<around|(|x|)>*h<around|(|x|)>*\<mathd\>x>.
+  The Fourier transform is <math|<wide|f|^><around|(|k|)>=<big|int>e<rsup|-i*k*x>*f<around|(|x|)>*\<mathd\>x>,
+  with inverse measure <math|\<mathd\>k/<around|(|2*\<pi\>|)><rsup|2>>. Thus
+  <math|<around|\<\|\|\>|f|\<\|\|\>><rsub|H<rsup|r>><rsup|2>=<big|int><around|(|1+<around|\||k|\|><rsup|2>|)><rsup|r><around|\||<wide|f|^><around|(|k|)>|\|><rsup|2>*\<mathd\>k/<around|(|2*\<pi\>|)><rsup|2>>.
   On a torus use the corresponding Fourier sum with factor <math|L<rsup|-2>>,
-  including the constant mode. Derivatives <math|D> are derivatives with
-  respect to the field; <math|\<nabla\>> always differentiates its spatial
-  argument. A cylindrical test is a smooth function of finitely many pairings
-  with smooth compactly supported spatial functions. Relative entropy is
-  <math|\<bbb-H\><around|(|P\<mid\>Q|)>=<big|int>log
-  <around|(|d*P/d*Q|)>*d*P>, with value <math|+\<infty\>> when absolute
-  continuity or integrability fails. A centered random distribution is
-  sub-Gaussian with covariance proxy <math|H> when
-  <math|\<bbb-E\>*e<rsup|\<theta\>*<around|\<langle\>|h,\<eta\>|\<rangle\>>>\<leqslant\>e<rsup|\<theta\><rsup|2>*<around|\<langle\>|h,H*h|\<rangle\>>/2>>
+  including the constant mode. Derivatives <math|\<mathD\>> are derivatives
+  with respect to the field; <math|\<nabla\>> always differentiates its
+  spatial argument. A cylindrical test is a smooth function of finitely many
+  pairings with smooth compactly supported spatial functions. Relative
+  entropy is <math|\<bbb-H\><around|(|P\<mid\>Q|)>=<big|int>log
+  <around|(|\<mathd\>P/\<mathd\>Q|)>*\<mathd\>P>, with value
+  <math|+\<infty\>> when absolute continuity or integrability fails. A
+  centered random distribution is sub-Gaussian with covariance proxy <math|H>
+  when <math|\<bbb-E\>*e<rsup|\<theta\>*<around|\<langle\>|h,\<eta\>|\<rangle\>>>\<leqslant\>e<rsup|\<theta\><rsup|2>*<around|\<langle\>|h,H*h|\<rangle\>>/2>>
   for every real <math|\<theta\>> and test <math|h>. These conventions also
   fix the meaning of all tested full-space identities below.
 
@@ -558,7 +558,7 @@
 
   <\equation*>
     V<rsub|t><around|(|\<varphi\>|)>=-log
-    <big|int>e<rsup|-V<rsub|T>*<around|(|\<varphi\>+\<zeta\>|)>>*\<mu\><rsup|C<rsub|t,T>>*<around|(|d*\<zeta\>|)>.
+    <big|int>e<rsup|-V<rsub|T>*<around|(|\<varphi\>+\<zeta\>|)>>*\<mu\><rsup|C<rsub|t,T>>*<around|(|\<mathd\>\<zeta\>|)>.
   </equation*>
 
   All derivatives are legitimate at this cutoff; the cosine is bounded and
@@ -567,19 +567,19 @@
   differentiating the Gaussian integral gives
 
   <\equation*>
-    \<partial\><rsub|t>*V<rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*V<rsub|t>-<tfrac|1|2><around|\<\|\|\>|\<Sigma\><rsub|t>*D*V<rsub|t>|\<\|\|\>><rsub|2><rsup|2>=0.
+    \<partial\><rsub|t>*V<rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*V<rsub|t>-<tfrac|1|2><around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>V<rsub|t>|\<\|\|\>><rsub|2><rsup|2>=0.
   </equation*>
 
-  Here <math|\<Delta\><rsub|H>*V=<math-up|Tr><around|(|H*D<rsup|2>*V|)>>. The
-  Gaussian reference process is <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*<space|0.17em>d*B<rsub|s>>.
+  Here <math|\<Delta\><rsub|H>*V=<math-up|Tr><around|(|H*\<mathD\><rsup|2>V|)>>.
+  The Gaussian reference process is <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>.
   Tilt its whole path by <math|e<rsup|-V<rsub|T><around|(|\<cal-W\><rsub|T>|)>>/\<cal-Z\><rsub|T>>.
   The conditional density is <math|e<rsup|-V<rsub|t><around|(|\<cal-W\><rsub|t>|)>>/\<cal-Z\><rsub|T>>.
   Itô's formula and the displayed equation identify its stochastic logarithm
-  as <math|<around|\<langle\>|\<Sigma\><rsub|t>*F<rsub|t><around|(|\<cal-W\><rsub|t>|)>,d*B<rsub|t>|\<rangle\>>>.
+  as <math|<around|\<langle\>|\<Sigma\><rsub|t>*F<rsub|t><around|(|\<cal-W\><rsub|t>|)>,\<mathd\>B<rsub|t>|\<rangle\>>>.
   Girsanov's formula therefore gives, under the tilted law,
 
   <\equation*>
-    d*\<Phi\><rsub|t>=<wide|Q|\<dot\>><rsub|t>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>*<space|0.17em>d*t+\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t>,<space|2em>\<Phi\><rsub|0>=0.
+    \<mathd\>\<Phi\><rsub|t>=<wide|Q|\<dot\>><rsub|t>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,<space|2em>\<Phi\><rsub|0>=0.
   </equation*>
 
   Its terminal law is precisely the finite-cutoff Gibbs measure.
@@ -600,7 +600,7 @@
   <around|{|\<beta\><rsup|2>*Q<rsub|T><around|(|0|)>/2|}>>. On the plane
 
   <\equation*>
-    Q<rsub|T><around|(|0|)>=<frac|1|4*\<pi\>>*<big|int><rsub|0><rsup|T>u<rsup|-1>*e<rsup|-m<rsup|2>/u>*<space|0.17em>d*u=<frac|1|4*\<pi\>>*log
+    Q<rsub|T><around|(|0|)>=<frac|1|4*\<pi\>>*<big|int><rsub|0><rsup|T>u<rsup|-1>*e<rsup|-m<rsup|2>/u>*\<mathd\>u=<frac|1|4*\<pi\>>*log
     T+O<rsub|m><around|(|1|)>,<space|2em>a<rsub|T>\<asymp\>T<rsup|1-\<delta\>>,<space|1em>\<delta\>=1-<frac|\<beta\><rsup|2>|8*\<pi\>>.
   </equation*>
 
@@ -620,7 +620,7 @@
   finitely many renormalized coefficients. Its scalar defect is
 
   <\equation*>
-    \<cal-H\><rsub|t><around|(|U|)>=\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*U<rsub|t>-<tfrac|1|2><around|\<\|\|\>|\<Sigma\><rsub|t>*D*U<rsub|t>|\<\|\|\>><rsub|2><rsup|2>.
+    \<cal-H\><rsub|t><around|(|U|)>=\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*U<rsub|t>-<tfrac|1|2><around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>U<rsub|t>|\<\|\|\>><rsub|2><rsup|2>.
   </equation*>
 
   The coefficients alone have polynomial dependence on local derivatives of
@@ -632,11 +632,11 @@
 
   For a controlled reference path with extra drift
   <math|\<Sigma\><rsub|t>*v<rsub|t>>, write
-  <math|\<cal-E\>=<big|int><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*d*t>.
+  <math|\<cal-E\>=<big|int><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t>.
   The central estimate is
 
   <\equation*>
-    \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t\<leqslant\>C<rsub|\<eta\>><math-up|vol><around|(|\<bbb-T\><rsub|L><rsup|2>|)>+\<eta\>*<space|0.17em>\<bbb-E\>*\<cal-E\>*<space|1em><text|for
+    \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t\<leqslant\>C<rsub|\<eta\>><math-up|vol><around|(|\<bbb-T\><rsub|L><rsup|2>|)>+\<eta\>*<space|0.17em>\<bbb-E\>*\<cal-E\>*<space|1em><text|for
     every >\<eta\>\<gtr\>0.
   </equation*>
 
@@ -682,24 +682,24 @@
 
   <\equation*>
     V<rsub|T><around|(|\<varphi\>|)>=-\<lambda\>*e<rsup|\<beta\><rsup|2>*Q<rsub|T><around|(|0|)>/2>*<big|int><rsub|\<bbb-T\><rsup|2>>cos
-    <around|(|\<beta\>*\<varphi\><around|(|x|)>|)>*d*x+c<rsub|T>.
+    <around|(|\<beta\>*\<varphi\><around|(|x|)>|)>*\<mathd\>x+c<rsub|T>.
   </equation*>
 
   Here <math|c<rsub|T>> is the finite sum of vacuum coefficients defined by
   the triangular flow below, normalized at heat time one. Set
   <math|\<cal-Z\><rsub|T>=\<bbb-E\><rsub|\<mu\><rsub|Q<rsub|T>>>*e<rsup|-V<rsub|T>>>
-  and <math|d*\<nu\><rsub|T>=\<cal-Z\><rsub|T><rsup|-1>*e<rsup|-V<rsub|T>>*d*\<mu\><rsub|Q<rsub|T>>>.
+  and <math|\<mathd\>\<nu\><rsub|T>=\<cal-Z\><rsub|T><rsup|-1>*e<rsup|-V<rsub|T>>*\<mathd\>\<mu\><rsub|Q<rsub|T>>>.
   For <math|s\<gtr\>0> write <math|<around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|-s,K><rsup|2>=<around|\<\|\|\>|K<rsup|-s/2>*\<varphi\>|\<\|\|\>><rsub|2><rsup|2>>.
   For a time-dependent potential <math|U> define its scalar flow defect by
 
   <\equation*>
-    \<cal-H\><rsub|t><around|(|U|)>=\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*U<rsub|t>-<tfrac|1|2><around|\<\|\|\>|\<Sigma\><rsub|t>*D*U<rsub|t>|\<\|\|\>><rsub|2><rsup|2>.
+    \<cal-H\><rsub|t><around|(|U|)>=\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*U<rsub|t>-<tfrac|1|2><around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>U<rsub|t>|\<\|\|\>><rsub|2><rsup|2>.
   </equation*>
 
   The reference scale equation has force <math|-D*U<rsub|t>> and drift
-  <math|-<wide|Q|\<dot\>><rsub|t>*D*U<rsub|t>>. The change of measure below
-  relates its law exactly to the terminal Gibbs law; it does not identify a
-  truncated force with the exact effective force.
+  <math|-<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t>>. The change of measure
+  below relates its law exactly to the terminal Gibbs law; it does not
+  identify a truncated force with the exact effective force.
 
   <\theorem>
     <label|ex:thm:main>With the preceding vacuum normalization,
@@ -740,7 +740,7 @@
   <\equation*>
     <around|\<\|\|\>|k|\<\|\|\>><rsub|r,t>=max<rsub|1\<leqslant\>j\<leqslant\>n>
     sup<rsub|x<rsub|j>> <big|sum><rsub|<text|charge
-    labels>><big|int><around|\||k<around|(|\<xi\>|)>|\|>*e<rsup|r*<sqrt|t><math-up|St><around|(|\<xi\>|)>>*<big|prod><rsub|i\<ne\>j>d*x<rsub|i>.
+    labels>><big|int><around|\||k<around|(|\<xi\>|)>|\|>*e<rsup|r*<sqrt|t><math-up|St><around|(|\<xi\>|)>>*<big|prod><rsub|i\<ne\>j>\<mathd\>x<rsub|i>.
   </equation*>
 
   Finite multiplicities are absorbed into constants. Vacuum sources retain an
@@ -794,7 +794,7 @@
       satisfies
 
       <\equation*>
-        <around|(|\<partial\><rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>|)>*V<rsub|t>=<big|sum><rsub|b+c\<less\>L<rsub|\<ast\>>><tfrac|1|2><around|\<langle\>|D*V<rsub|t><rsup|<around|[|b|]>>,<wide|Q|\<dot\>><rsub|t>*D*V<rsub|t><rsup|<around|[|c|]>>|\<rangle\>>.
+        <around|(|\<partial\><rsub|t>+<tfrac|1|2>\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>|)>*V<rsub|t>=<big|sum><rsub|b+c\<less\>L<rsub|\<ast\>>><tfrac|1|2><around|\<langle\>|\<mathD\>V<rsub|t><rsup|<around|[|b|]>>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>V<rsub|t><rsup|<around|[|c|]>>|\<rangle\>>.
       </equation*>
 
       Its first order is the Wick cosine. Higher nonconstant terms vanish at
@@ -839,7 +839,7 @@
   where those limits exist; the diagonals have zero integration measure. Let
   <math|\<kappa\><around|(|\<frak-a\>|)>=<big|sum><rsub|I>\<nu\><rsub|I>> and
   <math|\<frak-q\><around|(|\<frak-a\>|)>=<big|sum><rsub|i\<in\>C>\<sigma\><rsub|i>>.
-  An indexed kernel is reconstructed as <math|<big|sum><rsub|\<sigma\>><big|int>v<rsup|\<frak-a\>><around|(|\<xi\>|)>*\<Psi\><rsup|\<frak-a\>><around|(|\<xi\>|)>*<space|0.17em>d*x>,
+  An indexed kernel is reconstructed as <math|<big|sum><rsub|\<sigma\>><big|int>v<rsup|\<frak-a\>><around|(|\<xi\>|)>*\<Psi\><rsup|\<frak-a\>><around|(|\<xi\>|)>*\<mathd\>x>,
   with all label multiplicities included in <math|v>. Fixing ordered lists
   makes this convention unambiguous. Symmetrize by averaging over
   permutations of identical blocks and over simultaneous charge reversal.
@@ -898,7 +898,7 @@
   <math|<wide|\<nu\>|\<bar\>><rsub|I>=0> otherwise. Differentiation gives
   exactly
 
-  <align*|<tformat|<table|<row|<cell|D*E<rsub|C><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|C>*h|)>*E<rsub|C>,>>|<row|<cell|D*N<rsub|I><rsup|\<nu\><rsub|I>><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-<around|(|\<nu\><rsub|I>-<wide|\<nu\>|\<bar\>><rsub|I>|)>>*N<rsub|I><rsup|<wide|\<nu\>|\<bar\>><rsub|I>>+i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-\<nu\><rsub|I>>.>>>>>
+  <align*|<tformat|<table|<row|<cell|\<mathD\>E<rsub|C><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|C>*h|)>*E<rsub|C>,>>|<row|<cell|\<mathD\>N<rsub|I><rsup|\<nu\><rsub|I>><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-<around|(|\<nu\><rsub|I>-<wide|\<nu\>|\<bar\>><rsub|I>|)>>*N<rsub|I><rsup|<wide|\<nu\>|\<bar\>><rsub|I>>+i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-\<nu\><rsub|I>>.>>>>>
 
   Use the product rule. There is one branch differentiating the charged part,
   and two branches for every neutral block: lower it or remove it. The
@@ -917,7 +917,7 @@
   coefficient of each output label is <math|\<bbb-B\><rsub|a><rsup|b,c>>. The
   factor <math|1/2> is part of this definition; the subsequent sum over
   <math|b,c> is ordered. The reconstruction is therefore exactly
-  <math|<frac|1|2>*<around|\<langle\>|D*V<rsup|<around|[|b|]>>,<wide|Q|\<dot\>><rsub|t>*D*V<rsup|<around|[|c|]>>|\<rangle\>>>.
+  <math|<frac|1|2>*<around|\<langle\>|\<mathD\>V<rsup|<around|[|b|]>>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>V<rsup|<around|[|c|]>>|\<rangle\>>>.
 
   <paragraph|The Laplacian branches.> For any two lists set
   <math|c<rsub|t>*<around|(|I,J|)>=-\<beta\><rsup|2>*<big|sum><rsub|i\<in\>I,j\<in\>J>\<sigma\><rsub|i>*\<sigma\><rsub|j>*<wide|Q|\<dot\>><rsub|t>*<around|(|x<rsub|i>-x<rsub|j>|)>>
@@ -991,7 +991,7 @@
   <math|I> is neutral. Together with
 
   <\equation*>
-    <around|\||\<nabla\><rsup|j>*<wide|Q|\<dot\>><rsub|t><around|(|x|)>|\|>\<leqslant\>C<rsub|j>*t<rsup|j/2-1>*e<rsup|-c*t<around|\||x|\|><rsup|2>>,<space|2em><big|int>e<rsup|-c*<sqrt|t><around|\||x|\|>>*<space|0.17em>d*x=C<rsub|c>*t<rsup|-1>,
+    <around|\||\<nabla\><rsup|j>*<wide|Q|\<dot\>><rsub|t><around|(|x|)>|\|>\<leqslant\>C<rsub|j>*t<rsup|j/2-1>*e<rsup|-c*t<around|\||x|\|><rsup|2>>,<space|2em><big|int>e<rsup|-c*<sqrt|t><around|\||x|\|>>*\<mathd\>x=C<rsub|c>*t<rsup|-1>,
   </equation*>
 
   this accounts for every scaling factor. A linear deletion of total degree
@@ -1040,7 +1040,7 @@
   <around|(|\<beta\>*\<varphi\>|)>>, <math|a<rsub|t>=e<rsup|\<beta\><rsup|2>*Q<rsub|t><around|(|0|)>/2>>.
   Its quadratic source is
 
-  <align*|<tformat|<table|<row|<cell|<tfrac|1|2><around|\<langle\>|D*V<rsub|t><rsup|<around|[|1|]>>,<wide|Q|\<dot\>><rsub|t>*D*V<rsub|t><rsup|<around|[|1|]>>|\<rangle\>>=<frac|\<lambda\><rsup|2>*\<beta\><rsup|2>*a<rsub|t><rsup|2>|4>*<big|int>d*x*<space|0.17em>d*y*<space|0.17em><wide|Q|\<dot\>><rsub|t>*<around|(|x-y|)>*<around|{|cos
+  <align*|<tformat|<table|<row|<cell|<tfrac|1|2><around|\<langle\>|\<mathD\>V<rsub|t><rsup|<around|[|1|]>>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>V<rsub|t><rsup|<around|[|1|]>>|\<rangle\>>=<frac|\<lambda\><rsup|2>*\<beta\><rsup|2>*a<rsub|t><rsup|2>|4>*<big|int>\<mathd\>x*\<mathd\>y*<space|0.17em><wide|Q|\<dot\>><rsub|t>*<around|(|x-y|)>*<around|{|cos
   <around|(|\<beta\>*<around|(|\<varphi\><around|(|x|)>-\<varphi\><around|(|y|)>|)>|)>-cos
   <around|(|\<beta\>*<around|(|\<varphi\><around|(|x|)>+\<varphi\><around|(|y|)>|)>|)>|}>.>>>>>
 
@@ -1093,7 +1093,7 @@
   every derivative order needed in the finite expansion,
 
   <\equation*>
-    <around|\||\<nabla\><rsup|j>*<wide|Q|\<dot\>><rsub|t><around|(|x|)>|\|>\<leqslant\>C<rsub|j>*t<rsup|j/2-1>*e<rsup|-c*t*\<rho\><around|(|x|)><rsup|2>>,<space|2em><big|int>e<rsup|-c*<sqrt|t>*\<rho\><around|(|x|)>>*d*x\<leqslant\>C<rsub|c>*t<rsup|-1>.
+    <around|\||\<nabla\><rsup|j>*<wide|Q|\<dot\>><rsub|t><around|(|x|)>|\|>\<leqslant\>C<rsub|j>*t<rsup|j/2-1>*e<rsup|-c*t*\<rho\><around|(|x|)><rsup|2>>,<space|2em><big|int>e<rsup|-c*<sqrt|t>*\<rho\><around|(|x|)>>*\<mathd\>x\<leqslant\>C<rsub|c>*t<rsup|-1>.
   </equation*>
 
   The Taylor bounds follow along shortest geodesics, and the Steiner triangle
@@ -1126,15 +1126,16 @@
   <math|z\<in\>\<bbb-T\><rsup|2>>, periodization gives
 
   <\equation*>
-    H<rsub|t,s><around|(|z|)>=h<rsub|t,s><around|(|<around|\||z<rsub|\<ast\>>|\|>|)>+R<rsub|t,s><around|(|z|)>,<space|2em>h<rsub|t,s><around|(|r|)>=<frac|1|4*\<pi\>>*<big|int><rsub|t><rsup|s>u<rsup|-1>*e<rsup|-m<rsup|2>/u>*e<rsup|-u*r<rsup|2>/4>*<space|0.17em>d*u.
+    H<rsub|t,s><around|(|z|)>=h<rsub|t,s><around|(|<around|\||z<rsub|\<ast\>>|\|>|)>+R<rsub|t,s><around|(|z|)>,<space|2em>h<rsub|t,s><around|(|r|)>=<frac|1|4*\<pi\>>*<big|int><rsub|t><rsup|s>u<rsup|-1>*e<rsup|-m<rsup|2>/u>*e<rsup|-u*r<rsup|2>/4>*\<mathd\>u.
   </equation*>
 
   There is a constant <math|C> independent of <math|s,t,z> such that
   <math|0\<leqslant\>R<rsub|t,s><around|(|z|)>\<leqslant\>C>. Indeed, all
   other lattice lifts have distance at least the injectivity radius, and
   their Gaussian sum is at most <math|C*e<rsup|-c*u>> for
-  <math|u\<geqslant\>1>. Integration against <math|d*u/u> proves the claim.
-  The function <math|h<rsub|t,s>> is decreasing in <math|r>. Consequently,
+  <math|u\<geqslant\>1>. Integration against <math|\<mathd\>u/u> proves the
+  claim. The function <math|h<rsub|t,s>> is decreasing in <math|r>.
+  Consequently,
 
   <\equation>
     \<rho\><around|(|z<rsub|1>|)>\<leqslant\>\<rho\><around|(|z<rsub|2>|)><space|1em>\<Longrightarrow\><space|1em>H<rsub|t,s><around|(|z<rsub|1>|)>-H<rsub|t,s><around|(|z<rsub|2>|)>\<geqslant\>-C.<label|ex:eq:periodic-almost-monotone>
@@ -1164,13 +1165,13 @@
   on its upper part use the periodic Gaussian bound. This gives
 
   <\equation*>
-    <around*|\||<big|int><rsub|t><rsup|s><with|math-font-family|bf|1><rsub|u\<leqslant\>r<rsup|-2>>*<around|[|<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|+>|)>-<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|->|)>|]>*d*u|\|>\<leqslant\>C*r*<big|int><rsub|1><rsup|r<rsup|-2>>u<rsup|-1/2>*d*u\<leqslant\>C,
+    <around*|\||<big|int><rsub|t><rsup|s><with|math-font-family|bf|1><rsub|u\<leqslant\>r<rsup|-2>>*<around|[|<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|+>|)>-<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|->|)>|]>*\<mathd\>u|\|>\<leqslant\>C*r*<big|int><rsub|1><rsup|r<rsup|-2>>u<rsup|-1/2>*\<mathd\>u\<leqslant\>C,
   </equation*>
 
   where an empty integration interval contributes zero, and
 
   <\equation*>
-    <big|int><rsub|t><rsup|s><with|math-font-family|bf|1><rsub|u\<geqslant\>r<rsup|-2>>*<around|(|<around|\||<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|+>|)>|\|>+<around|\||<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|->|)>|\|>|)>*d*u\<leqslant\>C*<big|int><rsub|1><rsup|\<infty\>>e<rsup|-c*v>*<frac|d*v|v>\<leqslant\>C.
+    <big|int><rsub|t><rsup|s><with|math-font-family|bf|1><rsub|u\<geqslant\>r<rsup|-2>>*<around|(|<around|\||<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|+>|)>|\|>+<around|\||<wide|Q|\<dot\>><rsub|u>*<around|(|x-y<rsub|->|)>|\|>|)>*\<mathd\>u\<leqslant\>C*<big|int><rsub|1><rsup|\<infty\>>e<rsup|-c*v>*<frac|\<mathd\>v|v>\<leqslant\>C.
   </equation*>
 
   The same argument with signs exchanged treats a remaining negative charge.
@@ -1240,14 +1241,14 @@
   For every irrelevant index set
 
   <\equation*>
-    v<rsub|t><rsup|\<frak-a\>,T>=<big|int><rsub|t><rsup|T>\<Gamma\><rsub|t,u><rsup|\<frak-a\>>*\<cal-S\><rsub|\<frak-a\>><around|(|u|)>*d*u.
+    v<rsub|t><rsup|\<frak-a\>,T>=<big|int><rsub|t><rsup|T>\<Gamma\><rsub|t,u><rsup|\<frak-a\>>*\<cal-S\><rsub|\<frak-a\>><around|(|u|)>*\<mathd\>u.
   </equation*>
 
   Its input indices precede it in the finite triangular order. Inserting the
   already established bounds gives
 
   <\equation*>
-    <around|\<\|\|\>|v<rsub|t><rsup|\<frak-a\>,T>|\<\|\|\>><rsub|\<frak-a\>,t>\<leqslant\>C*<big|int><rsub|t><rsup|\<infty\>><around|(|t/u|)><rsup|\<eta\><rsub|\<frak-a\>>>*u<rsup|-1-<around|[|\<frak-a\>|]>>*d*u\<leqslant\>C<rsub|\<frak-a\>>*t<rsup|-<around|[|\<frak-a\>|]>>.
+    <around|\<\|\|\>|v<rsub|t><rsup|\<frak-a\>,T>|\<\|\|\>><rsub|\<frak-a\>,t>\<leqslant\>C*<big|int><rsub|t><rsup|\<infty\>><around|(|t/u|)><rsup|\<eta\><rsub|\<frak-a\>>>*u<rsup|-1-<around|[|\<frak-a\>|]>>*\<mathd\>u\<leqslant\>C<rsub|\<frak-a\>>*t<rsup|-<around|[|\<frak-a\>|]>>.
   </equation*>
 
   The denominator <math|<around|[|\<frak-a\>|]>+\<eta\><rsub|\<frak-a\>>> is
@@ -1263,7 +1264,7 @@
   set
 
   <\equation*>
-    v<rsub|t><rsup|\<frak-a\>,T>=-<big|int><rsub|1><rsup|t>\<cal-S\><rsub|\<frak-a\>><around|(|u|)>*d*u,<space|2em>c<rsub|T>=<big|sum><rsub|<stack|<tformat|<table|<row|<cell|\<frak-a\><text|vacuum>>>|<row|<cell|\<delta\>*L<around|(|\<frak-a\>|)>\<leqslant\>1>>>>>>v<rsub|T><rsup|\<frak-a\>,T>.
+    v<rsub|t><rsup|\<frak-a\>,T>=-<big|int><rsub|1><rsup|t>\<cal-S\><rsub|\<frak-a\>><around|(|u|)>*\<mathd\>u,<space|2em>c<rsub|T>=<big|sum><rsub|<stack|<tformat|<table|<row|<cell|\<frak-a\><text|vacuum>>>|<row|<cell|\<delta\>*L<around|(|\<frak-a\>|)>\<leqslant\>1>>>>>>v<rsub|T><rsup|\<frak-a\>,T>.
   </equation*>
 
   Vacuum derivatives vanish, so these coefficients never feed into a
@@ -1296,7 +1297,7 @@
   seminorm
 
   <\equation>
-    \<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)><rsup|2>=<big|sum><rsub|j=1><rsup|3>t<rsup|-j>*<big|int><rsub|\<bbb-T\><rsup|2>>w<rsub|t>*<around|(|x-y|)>*<around|\||\<nabla\><rsup|j>*\<varphi\><around|(|y|)>|\|><rsup|2>*<space|0.17em>d*y,<space|2em>t\<geqslant\>1.<label|ex:eq:local-D>
+    \<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)><rsup|2>=<big|sum><rsub|j=1><rsup|3>t<rsup|-j>*<big|int><rsub|\<bbb-T\><rsup|2>>w<rsub|t>*<around|(|x-y|)>*<around|\||\<nabla\><rsup|j>*\<varphi\><around|(|y|)>|\|><rsup|2>*\<mathd\>y,<space|2em>t\<geqslant\>1.<label|ex:eq:local-D>
   </equation>
 
   All tensor components are included in <math|<around|\||\<nabla\><rsup|j>*\<varphi\>|\|><rsup|2>>.
@@ -1304,12 +1305,12 @@
 
   <\lemma>
     <dueto|Gaussian and control estimates>Let
-    <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*<space|0.17em>d*B<rsub|s>>
-    and <math|z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*<space|0.17em>d*s>,
-    and put <math|\<cal-E\><rsub|t>=<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2><rsup|2>*d*s>.
+    <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>
+    and <math|z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*\<mathd\>s>,
+    and put <math|\<cal-E\><rsub|t>=<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>s>.
     Then
 
-    <align|<tformat|<table|<row|<cell|<big|int><rsub|\<bbb-T\><rsup|2>>\<cal-D\><rsub|t>*<around|(|z<rsub|t>,x|)><rsup|2>*d*x>|<cell|\<leqslant\>C*t<rsup|-1>*\<cal-E\><rsub|t>,<eq-number><label|ex:eq:local-control-integrated>>>|<row|<cell|\<cal-D\><rsub|t>*<around|(|z<rsub|t>,x|)><rsup|2>>|<cell|\<leqslant\>C*\<cal-E\><rsub|t>,<eq-number>>>|<row|<cell|sup<rsub|t\<geqslant\>1,x>
+    <align|<tformat|<table|<row|<cell|<big|int><rsub|\<bbb-T\><rsup|2>>\<cal-D\><rsub|t>*<around|(|z<rsub|t>,x|)><rsup|2>*\<mathd\>x>|<cell|\<leqslant\>C*t<rsup|-1>*\<cal-E\><rsub|t>,<eq-number><label|ex:eq:local-control-integrated>>>|<row|<cell|\<cal-D\><rsub|t>*<around|(|z<rsub|t>,x|)><rsup|2>>|<cell|\<leqslant\>C*\<cal-E\><rsub|t>,<eq-number>>>|<row|<cell|sup<rsub|t\<geqslant\>1,x>
     \<bbb-E\>*e<rsup|c*\<cal-D\><rsub|t>*<around|(|\<cal-W\><rsub|t>,x|)><rsup|2>>>|<cell|\<leqslant\>C<eq-number><label|ex:eq:local-gaussian>>>>>>
 
     for a sufficiently small <math|c\<gtr\>0>. The first two bounds are
@@ -1318,7 +1319,7 @@
   </lemma>
 
   <\proof>
-    The covariance identity <math|<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s><rsup|2>*d*s=Q<rsub|t>>
+    The covariance identity <math|<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s><rsup|2>*\<mathd\>s=Q<rsub|t>>
     gives
 
     <\equation*>
@@ -1363,7 +1364,7 @@
     <dueto|Local Sobolev control and cutoff derivatives>Uniformly in
     <math|t\<geqslant\>1> and smooth <math|\<varphi\>>,
 
-    <align*|<tformat|<table|<row|<cell|t<rsup|-1/2>*<around|\||\<nabla\>*\<varphi\><around|(|y|)>|\|>>|<cell|\<leqslant\>C*<around|(|1+<sqrt|t>*<space|0.17em>\<rho\>*<around|(|x-y|)>|)><rsup|p>*\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>,>>|<row|<cell|<around|\||\<partial\><rsub|t>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*t<rsup|-1>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\<\|\|\>|\<Sigma\><rsub|t>*D*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\||\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>.>>>>>
+    <align*|<tformat|<table|<row|<cell|t<rsup|-1/2>*<around|\||\<nabla\>*\<varphi\><around|(|y|)>|\|>>|<cell|\<leqslant\>C*<around|(|1+<sqrt|t>*<space|0.17em>\<rho\>*<around|(|x-y|)>|)><rsup|p>*\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>,>>|<row|<cell|<around|\||\<partial\><rsub|t>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*t<rsup|-1>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\||\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>.>>>>>
 
     Moreover, if <math|q<rsub|t,y><around|(|z|)>=\<Sigma\><rsub|t>*<around|(|z-y|)>>
     and <math|\<omega\><rsub|t><around|(|r|)>=<big|sum><rsub|n\<in\>\<bbb-Z\><rsup|2>><around|(|1+t*<around|\||r+n|\|><rsup|2>|)><rsup|-p>>
@@ -1371,7 +1372,7 @@
     torus), then
 
     <\equation*>
-      <around|\||D*\<chi\><rsub|t,x><around|(|\<varphi\>|)><around|[|q<rsub|t,y>|]>|\|>\<leqslant\>C*r<rsub|t><rsup|-1>*\<omega\><rsub|t>*<around|(|x-y|)><rsup|1/2>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,<space|2em><big|int>\<omega\><rsub|t>*<around|(|x-y|)><rsup|1/2>*d*x\<leqslant\>C*t<rsup|-1>.
+      <around|\||\<mathD\>\<chi\><rsub|t,x><around|(|\<varphi\>|)><around|[|q<rsub|t,y>|]>|\|>\<leqslant\>C*r<rsub|t><rsup|-1>*\<omega\><rsub|t>*<around|(|x-y|)><rsup|1/2>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,<space|2em><big|int>\<omega\><rsub|t>*<around|(|x-y|)><rsup|1/2>*\<mathd\>x\<leqslant\>C*t<rsup|-1>.
     </equation*>
   </lemma>
 
@@ -1391,12 +1392,12 @@
     heat-kernel estimates give
 
     <\equation*>
-      <around|\<\|\|\>|S<rsub|t,x>*\<Sigma\><rsub|t>|\<\|\|\>><rsub|<math-up|HS>><rsup|2>=<big|sum><rsub|j=1><rsup|3>t<rsup|-j>*<big|int>w<rsub|t>*<around|(|x-z|)>*<around|\<\|\|\>|\<nabla\><rsub|z><rsup|j>*\<Sigma\><rsub|t>*<around|(|z-\<cdummy\>|)>|\<\|\|\>><rsub|2><rsup|2>*d*z\<leqslant\>C/t.
+      <around|\<\|\|\>|S<rsub|t,x>*\<Sigma\><rsub|t>|\<\|\|\>><rsub|<math-up|HS>><rsup|2>=<big|sum><rsub|j=1><rsup|3>t<rsup|-j>*<big|int>w<rsub|t>*<around|(|x-z|)>*<around|\<\|\|\>|\<nabla\><rsub|z><rsup|j>*\<Sigma\><rsub|t>*<around|(|z-\<cdummy\>|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>z\<leqslant\>C/t.
     </equation*>
 
     If <math|d<rsup|2>=<around|\<\|\|\>|S<rsub|t,x>*\<varphi\>|\<\|\|\>><rsup|2>>,
-    then <math|D*d<rsup|2><around|[|h|]>=2*<around|\<langle\>|S<rsub|t,x>*\<varphi\>,S<rsub|t,x>*h|\<rangle\>>>
-    and <math|D<rsup|2>*d<rsup|2>*<around|[|h,k|]>=2*<around|\<langle\>|S<rsub|t,x>*h,S<rsub|t,x>*k|\<rangle\>>>.
+    then <math|\<mathD\>d<rsup|2><around|[|h|]>=2*<around|\<langle\>|S<rsub|t,x>*\<varphi\>,S<rsub|t,x>*h|\<rangle\>>>
+    and <math|\<mathD\><rsup|2>d<rsup|2>*<around|[|h,k|]>=2*<around|\<langle\>|S<rsub|t,x>*h,S<rsub|t,x>*k|\<rangle\>>>.
     On the support of <math|\<chi\><rprime|'>> or <math|\<chi\><rprime|''>>,
     <math|d\<leqslant\>2*r<rsub|t>>. Apply the chain rule and the last
     Hilbert\USchmidt bound to obtain the two contracted functional-derivative
@@ -1405,10 +1406,10 @@
     For the final assertion, the Gaussian derivative bounds imply
 
     <\equation*>
-      <around|\<\|\|\>|S<rsub|t,x>*q<rsub|t,y>|\<\|\|\>><rsub|\<cal-K\>><rsup|2>=<big|sum><rsub|j=1><rsup|3>t<rsup|-j>*<big|int>w<rsub|t>*<around|(|x-z|)>*<around|\||\<nabla\><rsub|z><rsup|j>*\<Sigma\><rsub|t>*<around|(|z-y|)>|\|><rsup|2>*d*z\<leqslant\>C*\<omega\><rsub|t>*<around|(|x-y|)>.
+      <around|\<\|\|\>|S<rsub|t,x>*q<rsub|t,y>|\<\|\|\>><rsub|\<cal-K\>><rsup|2>=<big|sum><rsub|j=1><rsup|3>t<rsup|-j>*<big|int>w<rsub|t>*<around|(|x-z|)>*<around|\||\<nabla\><rsub|z><rsup|j>*\<Sigma\><rsub|t>*<around|(|z-y|)>|\|><rsup|2>*\<mathd\>z\<leqslant\>C*\<omega\><rsub|t>*<around|(|x-y|)>.
     </equation*>
 
-    Cauchy\USchwarz in the formula for <math|D*d<rsup|2>> proves the
+    Cauchy\USchwarz in the formula for <math|\<mathD\>d<rsup|2>> proves the
     pointwise derivative bound. Finally, <math|<sqrt|<big|sum><rsub|n>a<rsub|n>>\<leqslant\><big|sum><rsub|n><sqrt|a<rsub|n>>>
     and <math|p\<gtr\>2> give the stated <math|L<rsup|1>> estimate by
     unfolding the periodic integral.
@@ -1435,7 +1436,7 @@
   vertex expansion, and let <math|<wide|U|~><rsub|t>=\<cal-C\><rsub|t>*V<rsub|t>>.
 
   Write <math|\<cal-L\><rsub|t>=<frac|1|2>*\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>>
-  and <math|\<cal-B\><rsub|t>*<around|(|f,g|)>=<frac|1|2>*<around|\<langle\>|D*f,<wide|Q|\<dot\>><rsub|t>*D*g|\<rangle\>>>.
+  and <math|\<cal-B\><rsub|t>*<around|(|f,g|)>=<frac|1|2>*<around|\<langle\>|\<mathD\>f,<wide|Q|\<dot\>><rsub|t>*\<mathD\>g|\<rangle\>>>.
   The operation <math|\<cal-C\><rsub|t>> on <math|\<cal-L\><rsub|t>*V> or
   <math|\<cal-B\><rsub|t>*<around|(|V,V|)>> is applied after the lowering,
   removal, pairing and raising operations of the labelled coefficient
@@ -1456,13 +1457,13 @@
   <math|\<cal-K\><rsub|t><around|(|\<xi\>|)>> satisfying
 
   <\equation*>
-    sup<rsub|x<rsub|j>> <big|int>\<cal-K\><rsub|t><around|(|\<xi\>|)>*<space|0.17em>d*\<xi\><rsub|\<ne\>j>\<leqslant\>M<rsub|t>
+    sup<rsub|x<rsub|j>> <big|int>\<cal-K\><rsub|t><around|(|\<xi\>|)>*\<mathd\>\<xi\><rsub|\<ne\>j>\<leqslant\>M<rsub|t>
   </equation*>
 
   for every original point <math|j>. Then for any spatial set <math|E>,
 
   <\equation*>
-    <big|int>\<cal-K\><rsub|t><around|(|\<xi\>|)>*<with|math-font-family|bf|1><rsub|<around|{|x<rsub|j>\<in\>E|}>>*d*\<xi\>\<leqslant\>M<rsub|t><around|\||E|\|>,
+    <big|int>\<cal-K\><rsub|t><around|(|\<xi\>|)>*<with|math-font-family|bf|1><rsub|<around|{|x<rsub|j>\<in\>E|}>>*\<mathd\>\<xi\>\<leqslant\>M<rsub|t><around|\||E|\|>,
   </equation*>
 
   whether or not coordinate <math|j> subsequently disappears from the vertex.
@@ -1528,7 +1529,7 @@
     <math|h/2>. Suppose <math|z> is in the first input. Hold all its
     coordinates fixed, integrate the second input at root <math|y<rsub|j>>,
     and then integrate <math|y<rsub|j>> against the connector. This gives
-    <math|C*N<rsub|c>/t>, since <math|<big|int><rsub|\<bbb-T\><rsup|2>>e<rsup|-<around|(|h/2|)><sqrt|t>*\<rho\>*<around|(|x-y|)>>*d*y\<leqslant\>C/t>.
+    <math|C*N<rsub|c>/t>, since <math|<big|int><rsub|\<bbb-T\><rsup|2>>e<rsup|-<around|(|h/2|)><sqrt|t>*\<rho\>*<around|(|x-y|)>>*\<mathd\>y\<leqslant\>C/t>.
     Integrate the first input with <math|z> fixed, using its rooted norm, and
     finally integrate <math|z> over <math|E>. If <math|z> lies in the second
     input, reverse the order. The single-input statement is the same argument
@@ -1629,13 +1630,13 @@
   <math|V<rsub|t,x><rsup|\<frak-b\>>>. On
   <math|\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<leqslant\>2*r>,
 
-  <align|<tformat|<table|<row|<cell|<around|\||V<rsub|t,x><rsup|\<frak-b\>><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*t<rsup|1-\<delta\>*L<rsub|b>>*r<rsup|M>,<eq-number>>>|<row|<cell|<around|\<\|\|\>|\<Sigma\><rsub|t>*D*V<rsub|t,x><rsup|\<frak-b\>><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2>>|<cell|\<leqslant\>C*t<rsup|1/2-\<delta\>*L<rsub|b>>*r<rsup|M>.<eq-number><label|ex:eq:root-force-L2>>>>>>
+  <align|<tformat|<table|<row|<cell|<around|\||V<rsub|t,x><rsup|\<frak-b\>><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*t<rsup|1-\<delta\>*L<rsub|b>>*r<rsup|M>,<eq-number>>>|<row|<cell|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>V<rsub|t,x><rsup|\<frak-b\>><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2>>|<cell|\<leqslant\>C*t<rsup|1/2-\<delta\>*L<rsub|b>>*r<rsup|M>.<eq-number><label|ex:eq:root-force-L2>>>>>>
 
   To verify the second bound, for a neutral cluster of degree
   <math|0\<leqslant\>\<nu\>\<leqslant\>1> use
 
   <\equation*>
-    <around|\<\|\|\>|S<rsub|\<xi\>>*\<Sigma\><rsub|t>|\<\|\|\>><rsub|L<rsup|2>*<around|(|d*y|)>>\<leqslant\>C*min
+    <around|\<\|\|\>|S<rsub|\<xi\>>*\<Sigma\><rsub|t>|\<\|\|\>><rsub|L<rsup|2>*<around|(|\<mathd\>y|)>>\<leqslant\>C*min
     <around|{|t<rsup|-1/2>,d|}>\<leqslant\>C*d<rsup|\<nu\>>*t<rsup|<around|(|\<nu\>-1|)>/2>.
   </equation*>
 
@@ -1658,7 +1659,7 @@
   <math|y>. For a sufficiently small fixed <math|h\<gtr\>0> it gives
 
   <\equation*>
-    <around|\||\<Sigma\><rsub|t>*D*V<rsub|t,x><rsup|\<frak-b\>><around|(|\<varphi\>|)><around|(|y|)>|\|>\<leqslant\>C*t<rsup|1-\<delta\>*L<rsub|b>>*r<rsup|M>*e<rsup|-h*<sqrt|t>*\<rho\>*<around|(|x-y|)>>*<space|1em><text|on
+    <around|\||\<Sigma\><rsub|t>*\<mathD\>V<rsub|t,x><rsup|\<frak-b\>><around|(|\<varphi\>|)><around|(|y|)>|\|>\<leqslant\>C*t<rsup|1-\<delta\>*L<rsub|b>>*r<rsup|M>*e<rsup|-h*<sqrt|t>*\<rho\>*<around|(|x-y|)>>*<space|1em><text|on
     >\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<leqslant\>2*r.
   </equation*>
 
@@ -1690,7 +1691,7 @@
 
   <paragraph|Smoothed force.> When the derivative hits a vertex, repeat the
   rooted force estimate using the local Sobolev bound on the support of its
-  mask. This gives <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*D*<around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<delta\><rsub|0>*b>*r<rsup|M>>.
+  mask. This gives <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\><around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<delta\><rsub|0>*b>*r<rsup|M>>.
   For a derivative hitting the mask, the density has size
   <math|t<rsup|1-\<delta\><rsub|0>*b>*r<rsup|M>>, and the last estimate of
   the local-cutoff lemma supplies a root integral
@@ -1698,18 +1699,18 @@
   cosine satisfies it directly. In particular
 
   <\equation>
-    <around|\<\|\|\>|\<Sigma\><rsub|t>*D*<wide|U|~><rsub|t>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<delta\><rsub|0>>*r<rsup|M>.<label|ex:eq:clipped-force-candidate>
+    <around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\><wide|U|~><rsub|t>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<delta\><rsub|0>>*r<rsup|M>.<label|ex:eq:clipped-force-candidate>
   </equation>
 
   <paragraph|Explicit mask derivatives.> The time derivative of a mask is
   <math|O<around|(|t<rsup|-1>|)>> and is supported in <math|E<rsub|t>>. Its
   contracted second derivative is <math|O<around|(|t<rsup|-1>*r<rsup|-2>|)>>.
   For the cross term in <math|\<cal-L\><rsub|t>*<around|(|c*V|)>>, the
-  rootwise bounds are <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*D*c|\<\|\|\>><rsub|2>\<leqslant\>C*t<rsup|-1/2>*r<rsup|-1>>
-  and <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*D*V<around|(|<text|root
+  rootwise bounds are <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>c|\<\|\|\>><rsub|2>\<leqslant\>C*t<rsup|-1/2>*r<rsup|-1>>
+  and <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>V<around|(|<text|root
   >x|)>|\<\|\|\>><rsub|2>\<leqslant\>C*t<rsup|1/2-\<delta\><rsub|0>*b>*r<rsup|M>>
-  on the support of <math|D*c>. Therefore time derivatives and Laplacian
-  commutators with explicit derivatives of a mask are bounded by
+  on the support of <math|\<mathD\>c>. Therefore time derivatives and
+  Laplacian commutators with explicit derivatives of a mask are bounded by
   <math|C*t<rsup|-\<delta\><rsub|0>*b>*r<rsup|M><around|\||E<rsub|t>|\|>>,
   with <math|b\<geqslant\>2>. For a nonlinear term with a differentiated
   mask, use its rootwise <math|L<rsup|1>> bound in the smoothing variable and
@@ -1814,7 +1815,7 @@
   <math|<around|[|1/2,1|]>>, <math|\<Sigma\><rsub|t>> is a uniformly more
   smoothing operator than <math|\<Sigma\><rsub|1>> up to a bounded scalar
   factor. The same rooted estimates for two functional derivatives bound the
-  trace norm of <math|\<Sigma\><rsub|1>*D<rsup|2>*<wide|U|~><rsub|1><rsup|T>*\<Sigma\><rsub|1>>
+  trace norm of <math|\<Sigma\><rsub|1>*\<mathD\><rsup|2><wide|U|~><rsub|1><rsup|T>*\<Sigma\><rsub|1>>
   uniformly in <math|T>. Since <math|\<Sigma\><rsub|t>=A<rsub|t>*\<Sigma\><rsub|1>>
   with <math|A<rsub|t>=t<rsup|-1>*e<rsup|-K*<around|(|1/<around|(|2*t|)>-1/2|)>>>
   and <math|<around|\<\|\|\>|A<rsub|t>|\<\|\|\>>\<leqslant\>2> on
@@ -1829,7 +1830,7 @@
   heat kernel give
 
   <\equation*>
-    <around|\<\|\|\>|\<nabla\><rsup|j>*<around|(|<wide|Q|\<dot\>><rsub|t>*D*U<rsub|t><rsup|T>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\><around|\<\|\|\>|\<nabla\><rsup|j>*\<Sigma\><rsub|t>|\<\|\|\>><rsub|1>*<around|\<\|\|\>|\<Sigma\><rsub|t>*D*U<rsub|t><rsup|T>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C<rsub|j>*t<rsup|j/2-1-a>,<space|2em>0\<leqslant\>j\<leqslant\>3.
+    <around|\<\|\|\>|\<nabla\><rsup|j>*<around|(|<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t><rsup|T>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\><around|\<\|\|\>|\<nabla\><rsup|j>*\<Sigma\><rsub|t>|\<\|\|\>><rsub|1>*<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>U<rsub|t><rsup|T>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C<rsub|j>*t<rsup|j/2-1-a>,<space|2em>0\<leqslant\>j\<leqslant\>3.
   </equation*>
 
   This verifies the drift hypotheses. The terminal potential agrees with the
@@ -1845,7 +1846,7 @@
   <math|0\<leqslant\>t\<leqslant\>T>, and the reference diffusion
 
   <\equation*>
-    d*\<Phi\><rsub|t>=-<wide|Q|\<dot\>><rsub|t>*D*U<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>*<space|0.17em>d*t+\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t>,<space|2em>\<Phi\><rsub|0>=0.
+    \<mathd\>\<Phi\><rsub|t>=-<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,<space|2em>\<Phi\><rsub|0>=0.
   </equation*>
 
   Assume the following statements uniformly in <math|T>.
@@ -1853,13 +1854,14 @@
   <\enumerate>
     <item><math|U<rsub|0><rsup|T>=0> and <math|U<rsub|T><rsup|T>=V<rsub|T>>,
     including the prescribed vacuum counterterm. The finite-horizon reference
-    diffusion exists globally, and <math|<big|int><rsub|0><rsup|T>sup<rsub|\<varphi\>><around|\<\|\|\>|\<Sigma\><rsub|t>*D*U<rsub|t><rsup|T><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>*d*t\<less\>\<infty\>>
+    diffusion exists globally, and <math|<big|int><rsub|0><rsup|T>sup<rsub|\<varphi\>><around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>U<rsub|t><rsup|T><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<less\>\<infty\>>
     at each finite horizon. This last condition ensures the finite-horizon
     Gaussian/reference Girsanov change of measure; its bound need not be
     uniform as <math|T\<to\>\<infty\>>.
 
     <item>For some <math|a\<gtr\>0>, its drift
-    <math|b<rsub|t>=-<wide|Q|\<dot\>><rsub|t>*D*U<rsub|t><rsup|T>> satisfies
+    <math|b<rsub|t>=-<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t><rsup|T>>
+    satisfies
 
     <\equation*>
       sup<rsub|\<varphi\>><around|\<\|\|\>|\<nabla\><rsup|j>*b<rsub|t><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C<rsub|j>*t<rsup|j/2-1-a>,<space|1em>t\<geqslant\>1,<space|1em>0\<leqslant\>j\<leqslant\>3.
@@ -1867,7 +1869,7 @@
 
     On <math|<around|[|0,1|]>> the integrated drift and its first three
     spatial derivatives are bounded deterministically. Consequently, for any
-    controlled path, <math|\<frak-a\><rsub|t>=<big|int><rsub|0><rsup|t>b<rsub|s><around|(|\<Phi\><rsub|s>|)>*d*s>
+    controlled path, <math|\<frak-a\><rsub|t>=<big|int><rsub|0><rsup|t>b<rsub|s><around|(|\<Phi\><rsub|s>|)>*\<mathd\>s>
     satisfies <math|sup<rsub|t><around|\<\|\|\>|\<frak-a\><rsub|t>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C>
     and <math|sup<rsub|t\<geqslant\>1,x> \<cal-D\><rsub|t>*<around|(|\<frak-a\><rsub|t>,x|)>\<leqslant\>M<rsub|\<frak-a\>>\<less\>\<infty\>>.
 
@@ -1875,7 +1877,7 @@
     satisfies
 
     <\equation>
-      <around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<varphi\>|)>|\|>\<leqslant\>C*t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+C*t<rsup|-\<sigma\>>*r<rsub|t><rsup|M<rsub|0>>*<big|int><rsub|\<bbb-T\><rsup|2>><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<gtr\>c<rsub|0>*r<rsub|t>|}>>*<space|0.17em>d*x,<label|ex:eq:local-defect-hypothesis>
+      <around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<varphi\>|)>|\|>\<leqslant\>C*t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+C*t<rsup|-\<sigma\>>*r<rsub|t><rsup|M<rsub|0>>*<big|int><rsub|\<bbb-T\><rsup|2>><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<gtr\>c<rsub|0>*r<rsub|t>|}>>*\<mathd\>x,<label|ex:eq:local-defect-hypothesis>
     </equation>
 
     where <math|\<kappa\><rsub|\<cal-H\>>,\<sigma\>,c<rsub|0>\<gtr\>0>,
@@ -1894,13 +1896,13 @@
     such that every controlled reference process
 
     <\equation*>
-      \<Phi\><rsub|t>=\<cal-W\><rsub|t>+\<frak-a\><rsub|t>+z<rsub|t>,<space|2em>z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*d*s,
+      \<Phi\><rsub|t>=\<cal-W\><rsub|t>+\<frak-a\><rsub|t>+z<rsub|t>,<space|2em>z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*\<mathd\>s,
     </equation*>
 
     with <math|B> Brownian under the expectation being taken, satisfies
 
     <\equation>
-      \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t\<leqslant\>C<rsub|\<eta\>>+\<eta\>*\<bbb-E\>*\<cal-E\><rsub|T>.<label|ex:eq:defect-energy>
+      \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t\<leqslant\>C<rsub|\<eta\>>+\<eta\>*\<bbb-E\>*\<cal-E\><rsub|T>.<label|ex:eq:defect-energy>
     </equation>
 
     The constant is independent of the control and horizon.
@@ -1919,7 +1921,7 @@
     By the lemma,
 
     <\equation*>
-      \<bbb-E\>*<big|int><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<Phi\><rsub|t>,x|)>\<gtr\>c<rsub|0>*r<rsub|t>|}>>*d*x\<leqslant\>C*e<rsup|-c*r<rsub|t><rsup|2>>+<frac|C|t*r<rsub|t><rsup|2>>*\<bbb-E\>*\<cal-E\><rsub|T>.
+      \<bbb-E\>*<big|int><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<Phi\><rsub|t>,x|)>\<gtr\>c<rsub|0>*r<rsub|t>|}>>*\<mathd\>x\<leqslant\>C*e<rsup|-c*r<rsub|t><rsup|2>>+<frac|C|t*r<rsub|t><rsup|2>>*\<bbb-E\>*\<cal-E\><rsub|T>.
     </equation*>
 
     Insert this in<nbsp><eqref|ex:eq:local-defect-hypothesis>. The
@@ -1927,7 +1929,7 @@
     <math|<around|[|S,T|]>> is at most
 
     <\equation*>
-      C*<big|int><rsub|S><rsup|\<infty\>>t<rsup|-1-\<sigma\>>*r<rsub|t><rsup|M<rsub|0>-2>*d*t=C<rprime|'>*S<rsup|-\<sigma\>+\<varepsilon\>*<around|(|M<rsub|0>-2|)>>,
+      C*<big|int><rsub|S><rsup|\<infty\>>t<rsup|-1-\<sigma\>>*r<rsub|t><rsup|M<rsub|0>-2>*\<mathd\>t=C<rprime|'>*S<rsup|-\<sigma\>+\<varepsilon\>*<around|(|M<rsub|0>-2|)>>,
     </equation*>
 
     which can be made smaller than <math|\<eta\>>. The other tail terms are
@@ -1960,7 +1962,7 @@
     Let <math|\<bbb-Q\><rsup|T>> be the reference path law, and set
 
     <\equation*>
-      I<rsub|T>=<big|int><rsub|0><rsup|T>\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>*d*t,<space|2em>J<rsub|T>=<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t.
+      I<rsub|T>=<big|int><rsub|0><rsup|T>\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t,<space|2em>J<rsub|T>=<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t.
     </equation*>
 
     First we prove <math|sup<rsub|T> \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|p*J<rsub|T>>\<less\>\<infty\>>
@@ -1984,7 +1986,7 @@
     gives the exact identity
 
     <\equation*>
-      \<cal-Z\><rsub|T>=e<rsup|-U<rsub|0><rsup|T>>*\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|-I<rsub|T>>=\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|-I<rsub|T>>,<space|2em><frac|d*\<bbb-P\><rsup|T>|d*\<bbb-Q\><rsup|T>>=<frac|e<rsup|-I<rsub|T>>|\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|-I<rsub|T>>>,
+      \<cal-Z\><rsub|T>=e<rsup|-U<rsub|0><rsup|T>>*\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|-I<rsub|T>>=\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|-I<rsub|T>>,<space|2em><frac|\<mathd\>\<bbb-P\><rsup|T>|\<mathd\>\<bbb-Q\><rsup|T>>=<frac|e<rsup|-I<rsub|T>>|\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|-I<rsub|T>>>,
     </equation*>
 
     where <math|\<bbb-P\><rsup|T>> is the Gaussian scale path law tilted by
@@ -2082,7 +2084,7 @@
 
   At each fixed <math|T\<less\>\<infty\>>, take cylindrical Brownian motion
   on <math|L<rsup|2><around|(|\<bbb-T\><rsup|2>|)>> with its Brownian
-  filtration and define <math|\<Phi\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*<space|0.17em>d*B<rsub|s>>
+  filtration and define <math|\<Phi\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>
   initially under its Gaussian law. Its paths belong to
   <math|C*<around|(|<around|[|0,T|]>;H<rsup|k>|)>> for every finite <math|k>:
   the heat covariance is trace class in these spaces, including its time
@@ -2092,16 +2094,16 @@
   and that
 
   <\equation*>
-    <big|int><rsub|0><rsup|T>sup<rsub|\<varphi\>><around|\<\|\|\>|\<Sigma\><rsub|t>*D*U<rsub|t><rsup|T><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>*d*t\<less\>\<infty\>.
+    <big|int><rsub|0><rsup|T>sup<rsub|\<varphi\>><around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>U<rsub|t><rsup|T><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<less\>\<infty\>.
   </equation*>
 
   The stochastic exponential with integrand
-  <math|-\<Sigma\><rsub|t>*D*U<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>>
+  <math|-\<Sigma\><rsub|t>*\<mathD\>U<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>>
   satisfies Novikov's condition. Under the resulting equivalent measure
   <math|\<bbb-Q\><rsup|T>>, the canonical process solves
 
   <\equation*>
-    d*\<Phi\><rsub|t>=-\<Sigma\><rsub|t><rsup|2>*D*U<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>*d*t+\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t><rsup|\<bbb-Q\><rsup|T>>.
+    \<mathd\>\<Phi\><rsub|t>=-\<Sigma\><rsub|t><rsup|2>*\<mathD\>U<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t><rsup|\<bbb-Q\><rsup|T>>.
   </equation*>
 
   This constructs a weak reference process without assuming an a priori bound
@@ -2127,7 +2129,7 @@
   The deterministic estimates above give
 
   <\equation*>
-    <around|\<\|\|\>|\<Sigma\><rsub|t>*D*U<rsub|t><rsup|T>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-a>,<space|2em><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<varphi\>|)>|\|>\<leqslant\>C*t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+C*t<rsup|-2*\<delta\><rsub|0>>*r<rsub|t><rsup|M><around|\||<around|{|x:\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<gtr\>r<rsub|t>|}>|\|>.
+    <around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>U<rsub|t><rsup|T>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-a>,<space|2em><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<varphi\>|)>|\|>\<leqslant\>C*t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+C*t<rsup|-2*\<delta\><rsub|0>>*r<rsub|t><rsup|M><around|\||<around|{|x:\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<gtr\>r<rsub|t>|}>|\|>.
   </equation*>
 
   Thus the hypotheses of Section<nbsp><reference|sec:coercive> hold with
@@ -2148,7 +2150,7 @@
   do not depend on <math|T>. The rooted estimates applied to coefficient
   differences therefore imply, for every <math|S\<less\>\<infty\>>,
 
-  <align|<tformat|<table|<row|<cell|<big|int><rsub|0><rsup|S>sup<rsub|\<varphi\>><around|\<\|\|\>|\<Sigma\><rsub|t>*<around|(|D*U<rsub|t><rsup|T>-D*U<rsub|t><rsup|\<infty\>>|)><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>*d*t>|<cell|\<longrightarrow\>0,<eq-number><label|ex:eq:force-limit>>>|<row|<cell|<big|int><rsub|0><rsup|S>sup<rsub|\<varphi\>><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<varphi\>|)>-\<cal-H\><rsub|t><around|(|U<rsup|\<infty\>>|)><around|(|\<varphi\>|)>|\|>*d*t>|<cell|\<longrightarrow\>0.<eq-number><label|ex:eq:defect-limit>>>>>>
+  <align|<tformat|<table|<row|<cell|<big|int><rsub|0><rsup|S>sup<rsub|\<varphi\>><around|\<\|\|\>|\<Sigma\><rsub|t>*<around|(|\<mathD\>U<rsub|t><rsup|T>-D*U<rsub|t><rsup|\<infty\>>|)><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t>|<cell|\<longrightarrow\>0,<eq-number><label|ex:eq:force-limit>>>|<row|<cell|<big|int><rsub|0><rsup|S>sup<rsub|\<varphi\>><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<varphi\>|)>-\<cal-H\><rsub|t><around|(|U<rsup|\<infty\>>|)><around|(|\<varphi\>|)>|\|>*\<mathd\>t>|<cell|\<longrightarrow\>0.<eq-number><label|ex:eq:defect-limit>>>>>>
 
   For the second assertion, use<nbsp><eqref|ex:eq:clipping-commutator>: it is
   a finite sum of linear and bilinear expressions in the coefficients, with
@@ -2164,7 +2166,7 @@
   variation, gives from<nbsp><eqref|ex:eq:force-limit>
 
   <\equation*>
-    \<bbb-H\><around|(|<math-up|res><rsub|<around|[|0,S|]>>\<bbb-Q\><rsup|T><space|0.17em>\|<space|0.17em><math-up|res><rsub|<around|[|0,S|]>>\<bbb-Q\><rsup|\<infty\>>|)>=<tfrac|1|2>\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<big|int><rsub|0><rsup|S><around|\<\|\|\>|\<Sigma\><rsub|t>*<around|(|D*U<rsub|t><rsup|T>-D*U<rsub|t><rsup|\<infty\>>|)><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|2><rsup|2>*d*t\<longrightarrow\>0.
+    \<bbb-H\><around|(|<math-up|res><rsub|<around|[|0,S|]>>\<bbb-Q\><rsup|T><space|0.17em>\|<space|0.17em><math-up|res><rsub|<around|[|0,S|]>>\<bbb-Q\><rsup|\<infty\>>|)>=<tfrac|1|2>\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<big|int><rsub|0><rsup|S><around|\<\|\|\>|\<Sigma\><rsub|t>*<around|(|\<mathD\>U<rsub|t><rsup|T>-D*U<rsub|t><rsup|\<infty\>>|)><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<longrightarrow\>0.
   </equation*>
 
   Hence the reference path restrictions converge in total variation. This
@@ -2175,7 +2177,7 @@
   Gaussian estimate and the uniformly bounded drift imply
 
   <\equation>
-    sup<rsub|T\<geqslant\>S> \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<big|int><rsub|S><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t\<longrightarrow\>0*<space|1em><around|(|S\<to\>\<infty\>|)>.<label|ex:eq:defect-tail>
+    sup<rsub|T\<geqslant\>S> \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<big|int><rsub|S><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t\<longrightarrow\>0*<space|1em><around|(|S\<to\>\<infty\>|)>.<label|ex:eq:defect-tail>
   </equation>
 
   Indeed the integrand is bounded in expectation by
@@ -2184,7 +2186,7 @@
   Define
 
   <\equation*>
-    I<rsub|\<infty\>>=<big|int><rsub|0><rsup|\<infty\>>\<cal-H\><rsub|t><around|(|U<rsup|\<infty\>>|)><around|(|\<Phi\><rsub|t>|)>*d*t.
+    I<rsub|\<infty\>>=<big|int><rsub|0><rsup|\<infty\>>\<cal-H\><rsub|t><around|(|U<rsup|\<infty\>>|)><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t.
   </equation*>
 
   This integral is absolutely convergent almost surely. The entropy argument
@@ -2194,7 +2196,7 @@
   and<nbsp><eqref|ex:eq:defect-tail> also imply
 
   <\equation*>
-    sup<rsub|T\<geqslant\>S> \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<around*|\||e<rsup|-I<rsub|T>>-e<rsup|-<big|int><rsub|0><rsup|S>\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>*d*t>|\|>\<longrightarrow\>0.
+    sup<rsub|T\<geqslant\>S> \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<around*|\||e<rsup|-I<rsub|T>>-e<rsup|-<big|int><rsub|0><rsup|S>\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t>|\|>\<longrightarrow\>0.
   </equation*>
 
   For example, use <math|<around|\||e<rsup|-u>-e<rsup|-v>|\|>\<leqslant\>e<rsup|<around|\||u|\|>+<around|\||v|\|>>*<around|\||u-v|\|>>,
@@ -2208,8 +2210,8 @@
   <math|s\<gtr\>0>. The Gaussian martingale converges because
   <math|<math-up|Tr>K<rsup|-1-s>\<less\>\<infty\>>, and the drift converges
   absolutely in <math|L<rsup|\<infty\>>> because the drift
-  <math|b<rsub|t>=-<wide|Q|\<dot\>><rsub|t>*D*U<rsub|t><rsup|\<infty\>>> of
-  Section<nbsp><reference|sec:coercive> satisfies
+  <math|b<rsub|t>=-<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t><rsup|\<infty\>>>
+  of Section<nbsp><reference|sec:coercive> satisfies
   <math|<around|\<\|\|\>|b<rsub|t>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-1-a>>.
   Uniformly under the finite-horizon reference laws,
 
@@ -2251,7 +2253,7 @@
     be the clipped reference force. Under the exact tilted scale path law,
 
     <\equation*>
-      sup<rsub|T\<geqslant\>1> \<bbb-E\><rsub|\<bbb-P\><rsup|T>>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|\<Sigma\><rsub|t>*<around|(|F<rsub|t><rsup|<math-up|exact>,T>-f<rsub|t><rsup|<math-up|ref>,T>|)><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|2><rsup|2>*d*t\<less\>\<infty\>.
+      sup<rsub|T\<geqslant\>1> \<bbb-E\><rsub|\<bbb-P\><rsup|T>>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|\<Sigma\><rsub|t>*<around|(|F<rsub|t><rsup|<math-up|exact>,T>-f<rsub|t><rsup|<math-up|ref>,T>|)><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<less\>\<infty\>.
     </equation*>
   </proposition>
 
@@ -2260,7 +2262,7 @@
 
     <\equation*>
       V<rsub|t><rsup|<math-up|exact>,T><around|(|\<varphi\>|)>=-log
-      <big|int>e<rsup|-V<rsub|T>*<around|(|\<varphi\>+z|)>>*d*\<mu\><rsub|Q<rsub|T>-Q<rsub|t>><around|(|z|)>,<space|2em>F<rsub|t><rsup|<math-up|exact>,T>=-D*V<rsub|t><rsup|<math-up|exact>,T>.
+      <big|int>e<rsup|-V<rsub|T>*<around|(|\<varphi\>+z|)>>*\<mathd\>\<mu\><rsub|Q<rsub|T>-Q<rsub|t>><around|(|z|)>,<space|2em>F<rsub|t><rsup|<math-up|exact>,T>=-D*V<rsub|t><rsup|<math-up|exact>,T>.
     </equation*>
 
     Its scale diffusion has drift <math|\<Sigma\><rsub|t><rsup|2>*F<rsub|t><rsup|<math-up|exact>,T>>.
@@ -2297,7 +2299,7 @@
   <math|\<bbb-P\><rsup|T>> for the exact terminally tilted law. Set
 
   <\equation*>
-    \<frak-J\><rsub|S,T>=<big|int><rsub|S><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t,<space|2em>I<rsub|S,T>=<big|int><rsub|S><rsup|T>\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>*d*t,<space|2em>\<frak-R\><rsub|t><rsup|T>=\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<around|[|e<rsup|-I<rsub|0,T>>/\<cal-Z\><rsub|T>\<mid\>\<cal-F\><rsub|t>|]>.
+    \<frak-J\><rsub|S,T>=<big|int><rsub|S><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t,<space|2em>I<rsub|S,T>=<big|int><rsub|S><rsup|T>\<cal-H\><rsub|t><around|(|U<rsup|T>|)><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t,<space|2em>\<frak-R\><rsub|t><rsup|T>=\<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*<around|[|e<rsup|-I<rsub|0,T>>/\<cal-Z\><rsub|T>\<mid\>\<cal-F\><rsub|t>|]>.
   </equation*>
 
   The preceding closure gives, for every fixed <math|p\<less\>\<infty\>>,
@@ -2318,7 +2320,7 @@
     <math|v<rsub|t><rsup|T>=\<Sigma\><rsub|t>*<around|(|F<rsub|t><rsup|<math-up|exact>,T>-f<rsub|t><rsup|<math-up|ref>,T>|)><around|(|\<Phi\><rsub|t>|)>>,
 
     <\equation>
-      sup<rsub|T\<geqslant\>S> \<bbb-E\><rsub|\<bbb-P\><rsup|T>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>*d*t\<leqslant\>C*d<around|(|S|)>\<longrightarrow\>0.<label|ex:eq:exact-error-energy-tail>
+      sup<rsub|T\<geqslant\>S> \<bbb-E\><rsub|\<bbb-P\><rsup|T>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<leqslant\>C*d<around|(|S|)>\<longrightarrow\>0.<label|ex:eq:exact-error-energy-tail>
     </equation>
   </proposition>
 
@@ -2327,7 +2329,7 @@
     constants. The entropy chain rule and Girsanov's identity therefore give
 
     <\equation*>
-      <frac|1|2>*\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>*d*t=\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*log
+      <frac|1|2>*\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t=\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*log
       <frac|\<frak-R\><rsub|T><rsup|T>|\<frak-R\><rsub|S><rsup|T>>.
     </equation*>
 
@@ -2363,7 +2365,7 @@
     Under <math|\<bbb-P\><rsup|T>> use its own Brownian motion to write
 
     <\equation*>
-      \<Phi\><rsub|u>-\<Phi\><rsub|S>=<big|int><rsub|S><rsup|u>\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t><rsup|\<bbb-P\><rsup|T>>+<big|int><rsub|S><rsup|u>b<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>*d*t+<big|int><rsub|S><rsup|u>\<Sigma\><rsub|t>*v<rsub|t><rsup|T>*d*t.
+      \<Phi\><rsub|u>-\<Phi\><rsub|S>=<big|int><rsub|S><rsup|u>\<Sigma\><rsub|t>*\<mathd\>B<rsub|t><rsup|\<bbb-P\><rsup|T>>+<big|int><rsub|S><rsup|u>b<rsub|t><rsup|T><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+<big|int><rsub|S><rsup|u>\<Sigma\><rsub|t>*v<rsub|t><rsup|T>*\<mathd\>t.
     </equation*>
 
     The Hilbert-space martingale maximal inequality bounds the first term by
@@ -2372,7 +2374,7 @@
     in <math|u\<in\><around|[|S,T|]>>, gives
 
     <\equation*>
-      <around|\<\|\|\>|<big|int><rsub|S><rsup|u>\<Sigma\><rsub|t>*v<rsub|t><rsup|T>*d*t|\<\|\|\>><rsub|-s,K><rsup|2>\<leqslant\><around|\<\|\|\>|K<rsup|-s>*<around|(|Q<rsub|T>-Q<rsub|S>|)>|\<\|\|\>><rsub|<math-up|op>><big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>d*t\<leqslant\><frac|m<rsup|-2*s>|S>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>*d*t.
+      <around|\<\|\|\>|<big|int><rsub|S><rsup|u>\<Sigma\><rsub|t>*v<rsub|t><rsup|T>*\<mathd\>t|\<\|\|\>><rsub|-s,K><rsup|2>\<leqslant\><around|\<\|\|\>|K<rsup|-s>*<around|(|Q<rsub|T>-Q<rsub|S>|)>|\<\|\|\>><rsub|<math-up|op>><big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>\<mathd\>t\<leqslant\><frac|m<rsup|-2*s>|S>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|T>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t.
     </equation*>
 
     Here <math|1-e<rsup|-x>\<leqslant\>x> and
@@ -2411,7 +2413,7 @@
     For deterministic smooth <math|h> and bounded smooth cylinder functions
     <math|f>,
 
-    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*e<rsup|<around|\<langle\>|h,\<eta\><rsub|t><rsup|T>|\<rangle\>>>>|<cell|\<leqslant\>e<rsup|<around|\<langle\>|h,\<cal-R\><rsub|t,T>*h|\<rangle\>>/2>,<eq-number><label|ex:eq:uv-score-subgaussian>>>|<row|<cell|\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*D<rsub|J<rsub|t,T>*h>*f<around|(|\<Phi\><rsub|t>|)>>|<cell|=\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*f<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,\<eta\><rsub|t><rsup|T>|\<rangle\>>.<eq-number><label|ex:eq:uv-score-ibp>>>>>>
+    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*e<rsup|<around|\<langle\>|h,\<eta\><rsub|t><rsup|T>|\<rangle\>>>>|<cell|\<leqslant\>e<rsup|<around|\<langle\>|h,\<cal-R\><rsub|t,T>*h|\<rangle\>>/2>,<eq-number><label|ex:eq:uv-score-subgaussian>>>|<row|<cell|\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*\<mathD\><rsub|J<rsub|t,T>*h>f<around|(|\<Phi\><rsub|t>|)>>|<cell|=\<bbb-E\><rsub|\<bbb-P\><rsup|T>>*f<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,\<eta\><rsub|t><rsup|T>|\<rangle\>>.<eq-number><label|ex:eq:uv-score-ibp>>>>>>
 
     For <math|T\<geqslant\>4*t> the covariance proxy obeys
 
@@ -2499,7 +2501,7 @@
   parts meaning are
 
   <\equation*>
-    K*\<Phi\><rsub|t><rsup|<math-up|obs>>=\<frak-f\><rsub|t>+\<eta\><rsub|t>,<space|2em>\<bbb-E\>*D<rsub|J<rsub|t>*h>*f<around|(|\<Phi\><rsub|t><rsup|<math-up|obs>>|)>=\<bbb-E\>*f<around|(|\<Phi\><rsub|t><rsup|<math-up|obs>>|)><around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>,<space|2em>\<bbb-E\>*e<rsup|<around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>>\<leqslant\>e<rsup|<around|\<langle\>|h,\<cal-R\><rsub|t>*h|\<rangle\>>/2>.
+    K*\<Phi\><rsub|t><rsup|<math-up|obs>>=\<frak-f\><rsub|t>+\<eta\><rsub|t>,<space|2em>\<bbb-E\>*\<mathD\><rsub|J<rsub|t>*h>f<around|(|\<Phi\><rsub|t><rsup|<math-up|obs>>|)>=\<bbb-E\>*f<around|(|\<Phi\><rsub|t><rsup|<math-up|obs>>|)><around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>,<space|2em>\<bbb-E\>*e<rsup|<around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>>\<leqslant\>e<rsup|<around|\<langle\>|h,\<cal-R\><rsub|t>*h|\<rangle\>>/2>.
   </equation*>
 
   Here <math|\<frak-f\><rsub|t>> is the smoothed effective force, identified
@@ -2511,7 +2513,7 @@
   </equation*>
 
   To prove this, use<nbsp><eqref|ex:eq:uv-score-ibp> to rewrite the left side
-  as <math|\<bbb-E\>*f<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,K<rsub|T>*\<Phi\><rsub|t>|\<rangle\>>-\<bbb-E\>*D<rsub|J<rsub|t,T>*h>*f<around|(|\<Phi\><rsub|t>|)>>.
+  as <math|\<bbb-E\>*f<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,K<rsub|T>*\<Phi\><rsub|t>|\<rangle\>>-\<bbb-E\>*\<mathD\><rsub|J<rsub|t,T>*h>f<around|(|\<Phi\><rsub|t>|)>>.
   The bridge representation, weak convergence of <math|\<nu\><rsub|T>>, and
   the uniform field moments give convergence of these expressions. For
   example <math|K<rsub|T>*J<rsub|t,T>=K*e<rsup|-K/t+2*K/T>> converges as a
@@ -2590,7 +2592,7 @@
   <math|u<rsub|t>,v<rsub|t>> denote processes. The forward equation is
 
   <\equation>
-    d*\<Phi\><rsub|t>=\<Sigma\><rsub|t,L>*<around*|(|u<rsup|0,L,T><rsub|t><around|(|\<Phi\><rsub|t>|)>+v<rsub|t>|)>*d*t+\<Sigma\><rsub|t,L>*d*B<rsub|t>.<label|ex:eq:plane-forward-finite>
+    \<mathd\>\<Phi\><rsub|t>=\<Sigma\><rsub|t,L>*<around*|(|u<rsup|0,L,T><rsub|t><around|(|\<Phi\><rsub|t>|)>+v<rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t,L>*\<mathd\>B<rsub|t>.<label|ex:eq:plane-forward-finite>
   </equation>
 
   The backward information must also be retained. The exact force is a
@@ -2604,7 +2606,7 @@
   we obtain the weak backward equation
 
   <\equation>
-    d*u<rsub|t>=\<cal-L\><rsub|t,L><rsup|<math-up|u>>*u<rsub|t>*<space|0.17em>d*t+d*M<rsub|t>,<space|2em>u<rsub|T>=-\<lambda\>*\<beta\>*e<rsup|\<beta\><rsup|2>*Q<rsub|T,L><around|(|0|)>/2>*\<Sigma\><rsub|T,L>*sin
+    \<mathd\>u<rsub|t>=\<cal-L\><rsub|t,L><rsup|<math-up|u>>*u<rsub|t>*\<mathd\>t+\<mathd\>M<rsub|t>,<space|2em>u<rsub|T>=-\<lambda\>*\<beta\>*e<rsup|\<beta\><rsup|2>*Q<rsub|T,L><around|(|0|)>/2>*\<Sigma\><rsub|T,L>*sin
     <around|(|\<beta\>*\<Phi\><rsub|T>|)>.<label|ex:eq:plane-backward-finite>
   </equation>
 
@@ -2621,13 +2623,13 @@
       <item>The vacuum free energy and exact force remainder satisfy
 
       <\equation>
-        <around|\||log \<cal-Z\><rsub|L,T>|\|>\<leqslant\>C*\<cal-V\><rsub|L>,<space|2em>\<bbb-E\>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|L,T>|\<\|\|\>><rsub|L<rsup|2><around|(|\<bbb-T\><rsub|L><rsup|2>|)>><rsup|2>*d*t\<leqslant\>C*\<cal-V\><rsub|L>.<label|ex:eq:plane-extensive>
+        <around|\||log \<cal-Z\><rsub|L,T>|\|>\<leqslant\>C*\<cal-V\><rsub|L>,<space|2em>\<bbb-E\>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|L,T>|\<\|\|\>><rsub|L<rsup|2><around|(|\<bbb-T\><rsub|L><rsup|2>|)>><rsup|2>*\<mathd\>t\<leqslant\>C*\<cal-V\><rsub|L>.<label|ex:eq:plane-extensive>
       </equation>
 
       For every <math|q\<gtr\>1>, their periodic lifts therefore satisfy
 
       <\equation>
-        \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|L,T>|\<\|\|\>><rsub|2,q><rsup|2>*d*t\<leqslant\>C*<big|int><rsub|\<bbb-R\><rsup|2>>\<omega\><rsub|q><around|(|x|)>*d*x.<label|ex:eq:plane-weighted-energy>
+        \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|L,T>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>t\<leqslant\>C*<big|int><rsub|\<bbb-R\><rsup|2>>\<omega\><rsub|q><around|(|x|)>*\<mathd\>x.<label|ex:eq:plane-weighted-energy>
       </equation>
 
       In fact, for some <math|\<gamma\>\<gtr\>0> depending on the fixed
@@ -2637,7 +2639,7 @@
 
       <\equation>
         sup<rsub|L\<geqslant\>8,<space|0.17em>T\<geqslant\>S>
-        \<bbb-E\>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|L,T>|\<\|\|\>><rsub|2,q><rsup|2>*d*t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.<label|ex:eq:plane-weighted-energy-tail>
+        \<bbb-E\>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t><rsup|L,T>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.<label|ex:eq:plane-weighted-energy-tail>
       </equation>
 
       <item>For every <math|s\<gtr\>0,q\<gtr\>1>,
@@ -2658,7 +2660,7 @@
       <item>A joint subsequential construction gives a process and a
       predictable control satisfying, on <math|\<bbb-R\><rsup|2>>,
 
-      <align|<tformat|<table|<row|<cell|d*\<Phi\><rsub|t>>|<cell|=\<Sigma\><rsub|t>*<around*|(|u<rsup|0><rsub|t><around|(|\<Phi\><rsub|t>|)>+v<rsub|t>|)>*d*t+\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t>,>|<cell|\<Phi\><rsub|0>>|<cell|=0,<eq-number><label|ex:eq:plane-forward>>>|<row|<cell|d*u<rsub|t>>|<cell|=<around*|(|-t<rsup|-1>+<frac|K|2*t<rsup|2>>|)>*u<rsub|t>*<space|0.17em>d*t+d*M<rsub|t>,>|<cell|u<rsub|t>>|<cell|=u<rsup|0><rsub|t><around|(|\<Phi\><rsub|t>|)>+v<rsub|t>.<eq-number><label|ex:eq:plane-backward>>>>>>
+      <align|<tformat|<table|<row|<cell|\<mathd\>\<Phi\><rsub|t>>|<cell|=\<Sigma\><rsub|t>*<around*|(|u<rsup|0><rsub|t><around|(|\<Phi\><rsub|t>|)>+v<rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,>|<cell|\<Phi\><rsub|0>>|<cell|=0,<eq-number><label|ex:eq:plane-forward>>>|<row|<cell|\<mathd\>u<rsub|t>>|<cell|=<around*|(|-t<rsup|-1>+<frac|K|2*t<rsup|2>>|)>*u<rsub|t>*\<mathd\>t+\<mathd\>M<rsub|t>,>|<cell|u<rsub|t>>|<cell|=u<rsup|0><rsub|t><around|(|\<Phi\><rsub|t>|)>+v<rsub|t>.<eq-number><label|ex:eq:plane-backward>>>>>>
 
       The second equation holds weakly on compact subintervals of
       <math|<around|(|0,\<infty\>|)>>. Its martingale is not assumed to have
@@ -2669,7 +2671,7 @@
       obeys
 
       <\equation*>
-        \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>*d*t\<leqslant\>C<rsub|q>,<space|2em>\<bbb-E\>*<big|int><rsub|S><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>*d*t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.
+        \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>t\<leqslant\>C<rsub|q>,<space|2em>\<bbb-E\>*<big|int><rsub|S><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.
       </equation*>
 
       Moreover <math|\<Phi\><rsub|t>\<to\>\<Phi\><rsub|\<infty\>>> in
@@ -2686,7 +2688,7 @@
       <math|\<eta\><rsub|t>>, and the integration-by-parts identity, which
       carries its content, are
 
-      <align|<tformat|<table|<row|<cell|K*\<Phi\><rsub|t>>|<cell|=t<rsup|2>*\<Sigma\><rsub|t>*u<rsub|t>+\<eta\><rsub|t>,<eq-number><label|ex:eq:plane-field-equation>>>|<row|<cell|\<bbb-E\>*D<rsub|e<rsup|-K/t>*h>*g<around|(|\<Phi\><rsub|t>|)>>|<cell|=\<bbb-E\><around*|[|g<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>|]>,<eq-number><label|ex:eq:plane-ds>>>>>>
+      <align|<tformat|<table|<row|<cell|K*\<Phi\><rsub|t>>|<cell|=t<rsup|2>*\<Sigma\><rsub|t>*u<rsub|t>+\<eta\><rsub|t>,<eq-number><label|ex:eq:plane-field-equation>>>|<row|<cell|\<bbb-E\>*\<mathD\><rsub|e<rsup|-K/t>*h>g<around|(|\<Phi\><rsub|t>|)>>|<cell|=\<bbb-E\><around*|[|g<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>|]>,<eq-number><label|ex:eq:plane-ds>>>>>>
 
       for compactly supported smooth <math|h> and bounded smooth cylindrical
       <math|g>. For real <math|\<theta\>>,
@@ -2757,7 +2759,7 @@
   <math|\<varepsilon\>,M,\<kappa\><rsub|\<cal-H\>>,a> as in the torus
   construction therefore gives
 
-  <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|u<rsup|0,L,T><rsub|t><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\>C*t<rsup|-a>,<eq-number><label|ex:eq:plane-ref-force>>>|<row|<cell|<around|\||\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*\<cal-V\><rsub|L>*t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+C*t<rsup|-\<sigma\>>*r<rsub|t><rsup|M>*<big|int><rsub|\<bbb-T\><rsub|L><rsup|2>><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<gtr\>r<rsub|t>|}>>*d*x.<eq-number><label|ex:eq:plane-defect>>>>>>
+  <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|u<rsup|0,L,T><rsub|t><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\>C*t<rsup|-a>,<eq-number><label|ex:eq:plane-ref-force>>>|<row|<cell|<around|\||\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*\<cal-V\><rsub|L>*t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+C*t<rsup|-\<sigma\>>*r<rsub|t><rsup|M>*<big|int><rsub|\<bbb-T\><rsub|L><rsup|2>><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>\<gtr\>r<rsub|t>|}>>*\<mathd\>x.<eq-number><label|ex:eq:plane-defect>>>>>>
 
   The bounded-time defect bound is <math|C<rsub|S>*\<cal-V\><rsub|L>> on
   <math|<around|[|0,S|]>>. The derivative bounds on
@@ -2770,13 +2772,13 @@
   estimate and Gaussian tail estimate give
 
   <\equation*>
-    \<bbb-E\>*<big|int><rsub|\<bbb-T\><rsub|L><rsup|2>><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<Phi\><rsub|t>,x|)>\<gtr\>r<rsub|t>|}>>*d*x\<leqslant\>C*\<cal-V\><rsub|L>*e<rsup|-c*r<rsub|t><rsup|2>>+<frac|C|t*r<rsub|t><rsup|2>>*\<bbb-E\>*\<cal-E\><rsub|T>.
+    \<bbb-E\>*<big|int><rsub|\<bbb-T\><rsub|L><rsup|2>><with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<Phi\><rsub|t>,x|)>\<gtr\>r<rsub|t>|}>>*\<mathd\>x\<leqslant\>C*\<cal-V\><rsub|L>*e<rsup|-c*r<rsub|t><rsup|2>>+<frac|C|t*r<rsub|t><rsup|2>>*\<bbb-E\>*\<cal-E\><rsub|T>.
   </equation*>
 
   The same absorption as before yields, for every <math|\<eta\>\<gtr\>0>,
 
   <\equation>
-    \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t\<leqslant\>C<rsub|\<eta\>>*\<cal-V\><rsub|L>+\<eta\>*\<bbb-E\>*\<cal-E\><rsub|T>.<label|ex:eq:plane-extensive-absorption>
+    \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t\<leqslant\>C<rsub|\<eta\>>*\<cal-V\><rsub|L>+\<eta\>*\<bbb-E\>*\<cal-E\><rsub|T>.<label|ex:eq:plane-extensive-absorption>
   </equation>
 
   The reference exponential-defect estimate is now <math|log
@@ -2792,7 +2794,7 @@
   <math|<around|(|\<Phi\>,B,v|)>> is spatially stationary and
 
   <\equation>
-    \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||v<rsub|t><around|(|x|)>|\|><rsup|2>*d*t=<frac|1|\<cal-V\><rsub|L>>*\<bbb-E\>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*d*t\<leqslant\>C*<space|1em><text|for
+    \<bbb-E\>*<big|int><rsub|0><rsup|T><around|\||v<rsub|t><around|(|x|)>|\|><rsup|2>*\<mathd\>t=<frac|1|\<cal-V\><rsub|L>>*\<bbb-E\>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<leqslant\>C*<space|1em><text|for
     almost every >x.<label|ex:eq:plane-energy-density>
   </equation>
 
@@ -2812,7 +2814,7 @@
   <math|\<bbb-P\>,\<bbb-Q\>>. Let
 
   <\equation*>
-    I<rsub|S,T>=<big|int><rsub|S><rsup|T>\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<Phi\><rsub|t>|)>*d*t,<space|2em>\<frak-J\><rsub|S,T>=<big|int><rsub|S><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*d*t.
+    I<rsub|S,T>=<big|int><rsub|S><rsup|T>\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t,<space|2em>\<frak-J\><rsub|S,T>=<big|int><rsub|S><rsup|T><around|\||\<cal-H\><rsub|t><around|(|U<rsup|L,T>|)><around|(|\<Phi\><rsub|t>|)>|\|>*\<mathd\>t.
   </equation*>
 
   The proof of<nbsp><eqref|ex:eq:plane-extensive-absorption>, restricted to
@@ -2825,7 +2827,7 @@
 
   where for <math|S> above a fixed volume-independent threshold one may take
 
-  <align*|<tformat|<table|<row|<cell|c<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>><around*|(|t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+t<rsup|-\<sigma\>>*r<rsub|t><rsup|M>*e<rsup|-c*r<rsub|t><rsup|2>>|)>*d*t,>>|<row|<cell|b<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>>t<rsup|-1-\<sigma\>>*r<rsub|t><rsup|M-2>*d*t.>>>>>
+  <align*|<tformat|<table|<row|<cell|c<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>><around*|(|t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+t<rsup|-\<sigma\>>*r<rsub|t><rsup|M>*e<rsup|-c*r<rsub|t><rsup|2>>|)>*\<mathd\>t,>>|<row|<cell|b<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>>t<rsup|-1-\<sigma\>>*r<rsub|t><rsup|M-2>*\<mathd\>t.>>>>>
 
   Both are independent of <math|L,T>. With
   <math|\<varsigma\>=\<sigma\>-\<varepsilon\>*<around|(|M-2|)>\<gtr\>0> and
@@ -2835,14 +2837,14 @@
   <math|r<rsub|t>=t<rsup|\<varepsilon\>>>.
 
   Let <math|\<frak-R\><rsub|t>=\<bbb-E\><rsub|\<bbb-Q\>>*<around|[|e<rsup|-I<rsub|0,T>>/\<cal-Z\><rsub|L,T>\<mid\>\<cal-F\><rsub|t>|]>>,
-  and define a hybrid law by <math|d*\<bbb-H\><rsup|S>=\<frak-R\><rsub|S>*d*\<bbb-Q\>>
+  and define a hybrid law by <math|\<mathd\>\<bbb-H\><rsup|S>=\<frak-R\><rsub|S>*\<mathd\>\<bbb-Q\>>
   on <math|\<cal-F\><rsub|T>>. Its history through <math|S> agrees with
   <math|\<bbb-P\>>; after <math|S> its conditional evolution agrees with the
   reference law. Its Girsanov control is <math|v<rsub|t>*<with|math-font-family|bf|1><rsub|t\<leqslant\>S>>.
   Thus
 
   <\equation*>
-    \<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*d*t\<leqslant\>C*\<cal-V\><rsub|L>,<space|2em>\<bbb-E\><rsub|\<bbb-H\><rsup|S>>*<big|int><rsub|0><rsup|S><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*d*t=\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|0><rsup|S><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*d*t\<leqslant\>C*\<cal-V\><rsub|L>.
+    \<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|0><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<leqslant\>C*\<cal-V\><rsub|L>,<space|2em>\<bbb-E\><rsub|\<bbb-H\><rsup|S>>*<big|int><rsub|0><rsup|S><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t=\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|0><rsup|S><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t\<leqslant\>C*\<cal-V\><rsub|L>.
   </equation*>
 
   These are bounds from the already established extensive energy estimate,
@@ -2853,7 +2855,7 @@
 
   Conditional entropy and Jensen give
 
-  <align*|<tformat|<table|<row|<cell|<frac|1|2>*\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*d*t>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*log
+  <align*|<tformat|<table|<row|<cell|<frac|1|2>*\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*log
   <around|(|\<frak-R\><rsub|T>/\<frak-R\><rsub|S>|)>>>|<row|<cell|>|<cell|\<leqslant\>\<bbb-E\><rsub|\<bbb-P\>>*\<frak-J\><rsub|S,T>+\<bbb-E\><rsub|\<bbb-P\>>*\<bbb-E\><rsub|\<bbb-Q\>><around|[|\<frak-J\><rsub|S,T>\<mid\>\<cal-F\><rsub|S>|]>>>|<row|<cell|>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*\<frak-J\><rsub|S,T>+\<bbb-E\><rsub|\<bbb-H\><rsup|S>>*\<frak-J\><rsub|S,T>\<leqslant\>C*\<cal-V\><rsub|L>*S<rsup|-\<gamma\>>.>>>>>
 
   All changes of measure here are at finite volume and finite horizon. No
@@ -2875,22 +2877,22 @@
 
   <\lemma>
     <dueto|Weighted control operator><label|ex:lem:plane-control>Let
-    <math|q\<gtr\>1>, <math|v\<in\>L<rsup|2>*<around|(|d*t*<space|0.17em>\<omega\><rsub|q>*d*x|)>>,
-    and <math|z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*d*s>.
+    <math|q\<gtr\>1>, <math|v\<in\>L<rsup|2>*<around|(|\<mathd\>t*<space|0.17em>\<omega\><rsub|q>*\<mathd\>x|)>>,
+    and <math|z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*\<mathd\>s>.
     For <math|t\<geqslant\>1> and integers <math|j\<geqslant\>1>,
 
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|z<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>>|<cell|\<leqslant\>C<rsub|m,q>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*d*s,<eq-number><label|ex:eq:plane-control-zero>>>|<row|<cell|<around|\<\|\|\>|\<nabla\><rsup|j>*z<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>>|<cell|\<leqslant\>C<rsub|m,q,j>*t<rsup|j-1>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*d*s.<eq-number><label|ex:eq:plane-control-derivatives>>>>>>
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|z<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>>|<cell|\<leqslant\>C<rsub|m,q>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>s,<eq-number><label|ex:eq:plane-control-zero>>>|<row|<cell|<around|\<\|\|\>|\<nabla\><rsup|j>*z<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>>|<cell|\<leqslant\>C<rsub|m,q,j>*t<rsup|j-1>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>s.<eq-number><label|ex:eq:plane-control-derivatives>>>>>>
 
     If the local norm uses <math|p\<gtr\>q+1>, then
 
     <\equation>
-      <big|int>\<omega\><rsub|q><around|(|x|)>*\<cal-D\><rsub|t>*<around|(|z<rsub|t>,x|)><rsup|2>*d*x\<leqslant\><frac|C<rsub|m,q>|t>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*d*s.<label|ex:eq:plane-weighted-local-control>
+      <big|int>\<omega\><rsub|q><around|(|x|)>*\<cal-D\><rsub|t>*<around|(|z<rsub|t>,x|)><rsup|2>*\<mathd\>x\<leqslant\><frac|C<rsub|m,q>|t>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>s.<label|ex:eq:plane-weighted-local-control>
     </equation>
 
     For <math|T\<geqslant\>S\<geqslant\>1>,
 
     <\equation>
-      <around*|\<\|\|\>|<big|int><rsub|S><rsup|T>\<Sigma\><rsub|s>*v<rsub|s>*d*s|\<\|\|\>><rsub|2,q><rsup|2>\<leqslant\><frac|C<rsub|q>|S>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*d*s.<label|ex:eq:plane-control-tail>
+      <around*|\<\|\|\>|<big|int><rsub|S><rsup|T>\<Sigma\><rsub|s>*v<rsub|s>*\<mathd\>s|\<\|\|\>><rsub|2,q><rsup|2>\<leqslant\><frac|C<rsub|q>|S>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>s.<label|ex:eq:plane-control-tail>
     </equation>
   </lemma>
 
@@ -2907,8 +2909,8 @@
       <around|\<\|\|\>|\<Sigma\><rsub|s>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>\<to\>L<rsup|2><around|(|\<omega\><rsub|q>|)>>\<leqslant\>C<rsub|q>*s<rsup|-1>*e<rsup|-m<rsup|2>/<around|(|2*s|)>>*<around|(|1+s<rsup|-q/2>|)>=:a<rsub|q><around|(|s|)>.
     </equation*>
 
-    We have <math|<big|int><rsub|0><rsup|\<infty\>>a<rsub|q><around|(|s|)><rsup|2>*d*s\<less\>\<infty\>>
-    and <math|<big|int><rsub|S><rsup|\<infty\>>a<rsub|q><around|(|s|)><rsup|2>*d*s\<leqslant\>C<rsub|q>/S>
+    We have <math|<big|int><rsub|0><rsup|\<infty\>>a<rsub|q><around|(|s|)><rsup|2>*\<mathd\>s\<less\>\<infty\>>
+    and <math|<big|int><rsub|S><rsup|\<infty\>>a<rsub|q><around|(|s|)><rsup|2>*\<mathd\>s\<leqslant\>C<rsub|q>/S>
     for <math|S\<geqslant\>1>. Cauchy\USchwarz in time proves the
     zeroth-order and tail estimates.
 
@@ -2918,7 +2920,7 @@
     <math|w=\<omega\><rsub|q><rsup|1/2>> and write
 
     <\equation*>
-      w*\<nabla\><rsup|j>*z<rsub|t>=<big|int><rsub|0><rsup|t>\<nabla\><rsup|j>*\<Sigma\><rsub|s>*<around|(|w*v<rsub|s>|)>*d*s+<big|int><rsub|0><rsup|t><around|[|w,\<nabla\><rsup|j>*\<Sigma\><rsub|s>|]>*w<rsup|-1>*<around|(|w*v<rsub|s>|)>*d*s.
+      w*\<nabla\><rsup|j>*z<rsub|t>=<big|int><rsub|0><rsup|t>\<nabla\><rsup|j>*\<Sigma\><rsub|s>*<around|(|w*v<rsub|s>|)>*\<mathd\>s+<big|int><rsub|0><rsup|t><around|[|w,\<nabla\><rsup|j>*\<Sigma\><rsub|s>|]>*w<rsup|-1>*<around|(|w*v<rsub|s>|)>*\<mathd\>s.
     </equation*>
 
     The squared norm of the first time-to-space operator is bounded by
@@ -2947,7 +2949,7 @@
   driver under the law in question, and all sufficiently large <math|t>,
 
   <\equation>
-    \<bbb-E\>*<big|int>\<omega\><rsub|q>*<with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<Phi\><rsub|t>,x|)>\<gtr\>r<rsub|t>|}>>*d*x\<leqslant\>C<around|\<\|\|\>|\<omega\><rsub|q>|\<\|\|\>><rsub|1>*e<rsup|-c*r<rsub|t><rsup|2>>+<frac|C<rsub|q>|t*r<rsub|t><rsup|2>>*\<bbb-E\>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*d*s.<label|ex:eq:plane-weighted-bad-set>
+    \<bbb-E\>*<big|int>\<omega\><rsub|q>*<with|math-font-family|bf|1><rsub|<around|{|\<cal-D\><rsub|t>*<around|(|\<Phi\><rsub|t>,x|)>\<gtr\>r<rsub|t>|}>>*\<mathd\>x\<leqslant\>C<around|\<\|\|\>|\<omega\><rsub|q>|\<\|\|\>><rsub|1>*e<rsup|-c*r<rsub|t><rsup|2>>+<frac|C<rsub|q>|t*r<rsub|t><rsup|2>>*\<bbb-E\>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|v<rsub|s>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>s.<label|ex:eq:plane-weighted-bad-set>
   </equation>
 
   Thus every rooted defect term carrying the large-field indicator has an
@@ -2959,7 +2961,7 @@
   Under the exact finite-volume law, decompose the forward equation as
 
   <\equation*>
-    \<Phi\><rsub|t>=\<cal-W\><rsub|t>+a<rsub|t>+z<rsub|t>,<space|2em>a<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*u<rsup|0><rsub|s><around|(|\<Phi\><rsub|s>|)>*d*s,<space|2em>z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*d*s.
+    \<Phi\><rsub|t>=\<cal-W\><rsub|t>+a<rsub|t>+z<rsub|t>,<space|2em>a<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*u<rsup|0><rsub|s><around|(|\<Phi\><rsub|s>|)>*\<mathd\>s,<space|2em>z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*v<rsub|s>*\<mathd\>s.
   </equation*>
 
   The driver defining <math|\<cal-W\>> is Brownian under this exact law. No
@@ -2982,7 +2984,7 @@
   Indeed the left-hand side is bounded by a constant times
 
   <\equation*>
-    <frac|1|L<rsup|2>>*<big|sum><rsub|\<xi\>\<in\><around|(|2*\<pi\>/L|)>*\<bbb-Z\><rsup|2>><frac|1|m<rsup|2>+<around|\||\<xi\>|\|><rsup|2>>*<big|int><around|\<langle\>|\<zeta\>|\<rangle\>><rsup|-2*s>*<around|\||<wide|\<psi\>|^>*<around|(|\<zeta\>-\<xi\>|)>|\|><rsup|2>*d*\<zeta\>.
+    <frac|1|L<rsup|2>>*<big|sum><rsub|\<xi\>\<in\><around|(|2*\<pi\>/L|)>*\<bbb-Z\><rsup|2>><frac|1|m<rsup|2>+<around|\||\<xi\>|\|><rsup|2>>*<big|int><around|\<langle\>|\<zeta\>|\<rangle\>><rsup|-2*s>*<around|\||<wide|\<psi\>|^>*<around|(|\<zeta\>-\<xi\>|)>|\|><rsup|2>*\<mathd\>\<zeta\>.
   </equation*>
 
   The integral is at most <math|C<rsub|s><around|\<langle\>|\<xi\>|\<rangle\>><rsup|-2*s>>,
@@ -3084,7 +3086,7 @@
   every integer <math|j>, the estimates
 
   <\equation*>
-    sup<rsub|t\<leqslant\>S><around|\<\|\|\>|z<rsub|t>|\<\|\|\>><rsub|H<rsup|j><around|(|\<omega\><rsub|q>|)>>\<leqslant\>C<rsub|S,j,q><around|\<\|\|\>|v|\<\|\|\>><rsub|L<rsup|2>*<around|(|d*t*<space|0.17em>\<omega\><rsub|q>*d*x|)>>,<space|2em><around|\<\|\|\>|z<rsub|t>-z<rsub|u>|\<\|\|\>><rsub|H<rsup|j><around|(|\<omega\><rsub|q>|)>>\<leqslant\>C<rsub|S,j,q>*<around|\||t-u|\|><rsup|1/2><around|\<\|\|\>|v|\<\|\|\>><rsub|L<rsup|2>*<around|(|d*t*<space|0.17em>\<omega\><rsub|q>*d*x|)>>.
+    sup<rsub|t\<leqslant\>S><around|\<\|\|\>|z<rsub|t>|\<\|\|\>><rsub|H<rsup|j><around|(|\<omega\><rsub|q>|)>>\<leqslant\>C<rsub|S,j,q><around|\<\|\|\>|v|\<\|\|\>><rsub|L<rsup|2>*<around|(|\<mathd\>t*<space|0.17em>\<omega\><rsub|q>*\<mathd\>x|)>>,<space|2em><around|\<\|\|\>|z<rsub|t>-z<rsub|u>|\<\|\|\>><rsub|H<rsup|j><around|(|\<omega\><rsub|q>|)>>\<leqslant\>C<rsub|S,j,q>*<around|\||t-u|\|><rsup|1/2><around|\<\|\|\>|v|\<\|\|\>><rsub|L<rsup|2>*<around|(|\<mathd\>t*<space|0.17em>\<omega\><rsub|q>*\<mathd\>x|)>>.
   </equation*>
 
   Here <math|H<rsup|j><around|(|\<omega\><rsub|q>|)>> denotes the sum of the
@@ -3107,7 +3109,7 @@
   recorded past: the limiting filtration <math|\<cal-F\><rsub|t>> is the
   augmentation of the <math|\<sigma\>>-field generated by
   <math|\<Phi\><rsub|r>>, <math|\<cal-W\><rsub|r>> and
-  <math|<big|int><rsub|0><rsup|r><around|\<langle\>|v<rsub|s>,h<rsub|i>|\<rangle\>>*d*s>
+  <math|<big|int><rsub|0><rsup|r><around|\<langle\>|v<rsub|s>,h<rsub|i>|\<rangle\>>*\<mathd\>s>
   for <math|r\<leqslant\>t> and a countable dense family of tests
   <math|h<rsub|i>>. The limit satisfies the weighted energy inequality by
   lower semicontinuity. Histories of the control are recorded by time
@@ -3122,7 +3124,7 @@
   the enlarged filtration, not just the Gaussian marginal law. Its
   deterministic covariance derivative is <math|\<Sigma\><rsub|t><rsup|2>>, so
   the resulting Gaussian martingale can be realized as
-  <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*<space|0.17em>d*B<rsub|s>>
+  <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>
   with cylindrical Brownian <math|B> in that filtration (enlarging it by
   independent noise if necessary).
 
@@ -3139,14 +3141,14 @@
   <paragraph|The backward martingale survives.> On
   <math|<around|[|u,S|]>\<subset\><around|(|0,\<infty\>|)>>,
   <math|u<rsup|L,T>=u<rsup|0,L,T><around|(|\<Phi\>|)>+v<rsup|L,T>> is
-  uniformly bounded in expected <math|L<rsup|2>*<around|(|d*t*<space|0.17em>\<omega\><rsub|q>*d*x|)>>
+  uniformly bounded in expected <math|L<rsup|2>*<around|(|\<mathd\>t*<space|0.17em>\<omega\><rsub|q>*\<mathd\>x|)>>
   and converges weakly in that space. For a smooth compact spatial test
   <math|h>,<nbsp><eqref|ex:eq:plane-backward-finite> implies, after
   multiplication by a smooth time test <math|\<rho\>> supported strictly
   after a recorded past time <math|a>, that
 
   <\equation>
-    \<bbb-E\>*<around*|[|H<rsub|a>*<big|int><around*|{|-\<rho\><rprime|'><around|(|t|)><around|\<langle\>|u<rsub|t>,h|\<rangle\>>-\<rho\><around|(|t|)><around|\<langle\>|u<rsub|t>,\<cal-L\><rsub|t><rsup|<math-up|u>>*h|\<rangle\>>|}>*d*t|]>=0.<label|ex:eq:plane-weak-martingale>
+    \<bbb-E\>*<around*|[|H<rsub|a>*<big|int><around*|{|-\<rho\><rprime|'><around|(|t|)><around|\<langle\>|u<rsub|t>,h|\<rangle\>>-\<rho\><around|(|t|)><around|\<langle\>|u<rsub|t>,\<cal-L\><rsub|t><rsup|<math-up|u>>*h|\<rangle\>>|}>*\<mathd\>t|]>=0.<label|ex:eq:plane-weak-martingale>
   </equation>
 
   Here <math|H<rsub|a>> is any bounded continuous function of the recorded
@@ -3174,9 +3176,9 @@
   and <math|v=\<Sigma\>*R>. Differentiated Itô calculus gives the exact
   identities
 
-  <align|<tformat|<table|<row|<cell|d*R<rsub|t>>|<cell|=<around*|(|D*\<cal-H\><rsub|t>+D<rsup|2>*U<rsub|t>*\<Sigma\><rsub|t><rsup|2>*R<rsub|t>|)><around|(|\<Phi\><rsub|t>|)>*d*t+d*N<rsub|t>,>|<cell|R<rsub|T>>|<cell|=0,<eq-number><label|ex:eq:plane-remainder-raw>>>|<row|<cell|d*v<rsub|t>>|<cell|=<around*|(|\<cal-L\><rsub|t><rsup|<math-up|u>>*v<rsub|t>+g<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<cal-K\><rsub|t><around|(|\<Phi\><rsub|t>|)>*v<rsub|t>|)>*d*t+d*<wide|N|~><rsub|t>,>|<cell|v<rsub|T>>|<cell|=0,<eq-number><label|ex:eq:plane-remainder-smoothed>>>|<row|<cell|g<rsub|t>>|<cell|=\<Sigma\><rsub|t>*D*\<cal-H\><rsub|t><around|(|U|)>,>|<cell|\<cal-K\><rsub|t>>|<cell|=\<Sigma\><rsub|t>*D<rsup|2>*U<rsub|t>*\<Sigma\><rsub|t>.>>>>>
+  <align|<tformat|<table|<row|<cell|\<mathd\>R<rsub|t>>|<cell|=<around*|(|\<mathD\>\<cal-H\><rsub|t>+\<mathD\><rsup|2>U<rsub|t>*\<Sigma\><rsub|t><rsup|2>*R<rsub|t>|)><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<mathd\>N<rsub|t>,>|<cell|R<rsub|T>>|<cell|=0,<eq-number><label|ex:eq:plane-remainder-raw>>>|<row|<cell|\<mathd\>v<rsub|t>>|<cell|=<around*|(|\<cal-L\><rsub|t><rsup|<math-up|u>>*v<rsub|t>+g<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<cal-K\><rsub|t><around|(|\<Phi\><rsub|t>|)>*v<rsub|t>|)>*\<mathd\>t+\<mathd\><wide|N|~><rsub|t>,>|<cell|v<rsub|T>>|<cell|=0,<eq-number><label|ex:eq:plane-remainder-smoothed>>>|<row|<cell|g<rsub|t>>|<cell|=\<Sigma\><rsub|t>*\<mathD\>\<cal-H\><rsub|t><around|(|U|)>,>|<cell|\<cal-K\><rsub|t>>|<cell|=\<Sigma\><rsub|t>*\<mathD\><rsup|2>U<rsub|t>*\<Sigma\><rsub|t>.>>>>>
 
-  For example <math|d*F<rsup|0><rsub|t><around|(|\<Phi\><rsub|t>|)>=-D*\<cal-H\><rsub|t><around|(|\<Phi\><rsub|t>|)>*d*t-D<rsup|2>*U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Sigma\><rsub|t><rsup|2>*R<rsub|t>*d*t-D<rsup|2>*U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Sigma\><rsub|t>*d*B<rsub|t>>,
+  For example <math|\<mathd\>F<rsup|0><rsub|t><around|(|\<Phi\><rsub|t>|)>=-D*\<cal-H\><rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t-D<rsup|2>*U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Sigma\><rsub|t><rsup|2>*R<rsub|t>*\<mathd\>t-D<rsup|2>*U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>>,
   which fixes both drift signs. The whole-space meaning
   of<nbsp><eqref|ex:eq:plane-remainder-smoothed> is local: <math|g> is
   defined by differentiating the rooted defect terms against smoothed test
@@ -3208,7 +3210,7 @@
   in the selected limit by the finite-energy transversality condition
 
   <\equation>
-    \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>*d*t\<less\>\<infty\>,<space|2em>\<bbb-E\><around|\<\|\|\>|v<rsub|t<rsub|n>>|\<\|\|\>><rsub|2,q><rsup|2>\<longrightarrow\>0*<space|1em><text|for
+    \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2,q><rsup|2>*\<mathd\>t\<less\>\<infty\>,<space|2em>\<bbb-E\><around|\<\|\|\>|v<rsub|t<rsub|n>>|\<\|\|\>><rsub|2,q><rsup|2>\<longrightarrow\>0*<space|1em><text|for
     some Lebesgue times >t<rsub|n>*\<uparrow\>*\<infty\>.<label|ex:eq:plane-transversality>
   </equation>
 
@@ -3243,7 +3245,7 @@
   Gaussian integration by parts for the time-<math|t> marginal gives
 
   <\equation*>
-    \<bbb-E\>*D<rsub|Q<rsub|t,L>*K<rsub|L>*h>*g<around|(|\<Phi\><rsub|t>|)>=\<bbb-E\><around*|[|g<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,\<eta\><rsub|t><rsup|L,T>|\<rangle\>>|]>.
+    \<bbb-E\>*\<mathD\><rsub|Q<rsub|t,L>*K<rsub|L>*h>g<around|(|\<Phi\><rsub|t>|)>=\<bbb-E\><around*|[|g<around|(|\<Phi\><rsub|t>|)><around|\<langle\>|h,\<eta\><rsub|t><rsup|L,T>|\<rangle\>>|]>.
   </equation*>
 
   To bound <math|\<eta\>>, condition on the terminal field
@@ -3300,7 +3302,7 @@
   Linear weak convergence gives the integration-by-parts identity after
   integration against a smooth time test. For the exponential bound, apply
   weak lower semicontinuity to the convex integral
-  <math|<big|int>\<rho\><around|(|t|)>*e<rsup|\<theta\>*<around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>>*d*t>,
+  <math|<big|int>\<rho\><around|(|t|)>*e<rsup|\<theta\>*<around|\<langle\>|h,\<eta\><rsub|t>|\<rangle\>>>*\<mathd\>t>,
   with <math|\<rho\>\<geqslant\>0>. The finite bounds pass to the limit and
   yield<nbsp><eqref|ex:eq:plane-eta-gaussian> for almost every <math|t>.
   Uniform second moments give uniform integrability in the linear identity.
@@ -3446,15 +3448,15 @@
   corresponding defect is
 
   <\equation*>
-    \<cal-D\><rsub|t>=\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2><math-up|Tr><around|(|\<Gamma\><rsub|t>*D<rsup|2>*U<rsub|t>|)>-<tfrac|1|2>D*U<rsub|t>*\<Gamma\><rsub|t>*D*U<rsub|t>.
+    \<cal-D\><rsub|t>=\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2><math-up|Tr><around|(|\<Gamma\><rsub|t>*\<mathD\><rsup|2>U<rsub|t>|)>-<tfrac|1|2>\<mathD\>U<rsub|t>*\<Gamma\><rsub|t>*\<mathD\>U<rsub|t>.
   </equation*>
 
   On the plane only its local density and its derivatives are used.
 
-  In this part <math|R<rsub|t>=F<rsub|t>+D*U<rsub|t>> is the force error
-  <math|\<frak-e\><rsub|t>> of Section<nbsp><reference|sec:dictionary>; its
-  control is <math|\<Sigma\><rsub|t>*R<rsub|t>>. The forecast error would be
-  <math|C<rsub|t>*R<rsub|t>>.
+  In this part <math|R<rsub|t>=F<rsub|t>+\<mathD\>U<rsub|t>> is the force
+  error <math|\<frak-e\><rsub|t>> of Section<nbsp><reference|sec:dictionary>;
+  its control is <math|\<Sigma\><rsub|t>*R<rsub|t>>. The forecast error would
+  be <math|C<rsub|t>*R<rsub|t>>.
 
   The selected class consists of jointly spatially stationary records
   <math|<around|(|\<Phi\>,R,B|)>>, adapted to a filtration
@@ -3467,7 +3469,7 @@
   <\equation>
     <label|un:eq:fbsde>
 
-    <eqsplit|<tformat|<table|<row|<cell|d*\<Phi\><rsub|t>>|<cell|=<around|(|-\<Gamma\><rsub|t>*D*U<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<Gamma\><rsub|t>*R<rsub|t>|)>*d*t+\<Sigma\><rsub|t>*<space|0.17em>d*B<rsub|t>,>>|<row|<cell|d*R<rsub|t>>|<cell|=<around|(|D*\<cal-D\><rsub|t><around|(|\<Phi\><rsub|t>|)>+D<rsup|2>*U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Gamma\><rsub|t>*R<rsub|t>|)>*d*t+d*M<rsub|t>.>>>>>
+    <eqsplit|<tformat|<table|<row|<cell|\<mathd\>\<Phi\><rsub|t>>|<cell|=<around|(|-\<Gamma\><rsub|t>*\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<Gamma\><rsub|t>*R<rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,>>|<row|<cell|\<mathd\>R<rsub|t>>|<cell|=<around|(|\<mathD\>\<cal-D\><rsub|t><around|(|\<Phi\><rsub|t>|)>+\<mathD\><rsup|2>U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Gamma\><rsub|t>*R<rsub|t>|)>*\<mathd\>t+\<mathd\>M<rsub|t>.>>>>>
   </equation>
 
   The equations are tested against smooth compact spatial functions. The
@@ -3499,16 +3501,16 @@
   Under stationarity this is equivalent to vanishing <math|H<rsup|1>> energy
   density and to the trace condition with a fixed summable polynomial weight.
   The remainder <math|R> is a predictable weak time record on a countable
-  dense test family, identified modulo <math|d*t*<space|0.17em>d*\<bbb-P\>>
+  dense test family, identified modulo <math|\<mathd\>t*\<mathd\>\<bbb-P\>>
   equality. Concretely it is recorded by the continuous histories
-  <math|<big|int><rsub|a><rsup|t>R<rsub|u><around|(|h|)>*d*u> for rational
-  <math|a\<gtr\>0> and that test family; equality of these histories
+  <math|<big|int><rsub|a><rsup|t>R<rsub|u><around|(|h|)>*\<mathd\>u> for
+  rational <math|a\<gtr\>0> and that test family; equality of these histories
   determines the weak time record. Uniqueness of <math|R> below has this
   meaning, rather than distinguishing changes of a predictable representative
   on a null set of times. Selection below supplies its local
   <math|\<cal-A\><rsub|t><rsup|\<ast\>>> bounds. Weak càdlàg versions
   obtained from its martingale equation are used in product identities; they
-  agree with the predictable record <math|d*t*<space|0.17em>d*\<bbb-P\>>-almost
+  agree with the predictable record <math|\<mathd\>t*\<mathd\>\<bbb-P\>>-almost
   everywhere and need not themselves be predictable. Such weak càdlàg
   versions, when chosen, are identified up to indistinguishability on the
   countable test family. The cylindrical noise is recorded by countably many
@@ -3517,7 +3519,7 @@
   boundary condition is
 
   <\equation>
-    <label|un:eq:selected>R<rsub|t><around|(|h|)>=-\<bbb-E\><around*|[|<big|int><rsub|t><rsup|\<infty\>>D*\<cal-D\><rsub|u><around|(|\<Phi\><rsub|u>|)>*<around|[|P<rsub|u,t>*h|]>*d*u\<mid\>\<cal-F\><rsub|t>|]>,<space|2em>\<partial\><rsub|u>*P<rsub|u,t>=-\<Gamma\><rsub|u>*D<rsup|2>*U<rsub|u><around|(|\<Phi\><rsub|u>|)>*P<rsub|u,t>,<space|1em>P<rsub|t,t>=I.
+    <label|un:eq:selected>R<rsub|t><around|(|h|)>=-\<bbb-E\><around*|[|<big|int><rsub|t><rsup|\<infty\>>\<mathD\>\<cal-D\><rsub|u><around|(|\<Phi\><rsub|u>|)>*<around|[|P<rsub|u,t>*h|]>*\<mathd\>u\<mid\>\<cal-F\><rsub|t>|]>,<space|2em>\<partial\><rsub|u>*P<rsub|u,t>=-\<Gamma\><rsub|u>*\<mathD\><rsup|2>U<rsub|u><around|(|\<Phi\><rsub|u>|)>*P<rsub|u,t>,<space|1em>P<rsub|t,t>=I.
   </equation>
 
   The integral is defined in the test norm below. At finite terminal time
@@ -3569,7 +3571,7 @@
   homogeneous Legendre coefficients are
 
   <\equation>
-    <label|un:eq:coeff>\<cal-A\><rsub|j,t,T><around|(|y|)>=-<frac|g<rsup|j>*a<rsub|t><rsup|j>|2<rsup|j>*j!>*<big|sum><rsub|\<sigma\>\<in\><around|{|\<pm\>1|}><rsup|j>><big|int>e<rsup|i*\<beta\>*<big|sum><rsub|i>\<sigma\><rsub|i>*y<around|(|z<rsub|i>|)>>*K<rsub|j>*<around|(|z,\<sigma\>|)>*<space|0.17em>d*z.
+    <label|un:eq:coeff>\<cal-A\><rsub|j,t,T><around|(|y|)>=-<frac|g<rsup|j>*a<rsub|t><rsup|j>|2<rsup|j>*j!>*<big|sum><rsub|\<sigma\>\<in\><around|{|\<pm\>1|}><rsup|j>><big|int>e<rsup|i*\<beta\>*<big|sum><rsub|i>\<sigma\><rsub|i>*y<around|(|z<rsub|i>|)>>*K<rsub|j>*<around|(|z,\<sigma\>|)>*\<mathd\>z.
   </equation>
 
   Neutral vacuum constants may be subtracted; all estimates below are for
@@ -3588,20 +3590,22 @@
   by
 
   <\equation*>
-    \<varphi\>=y+C*D*\<cal-A\><around|(|y|)>,<space|2em>V<around|(|\<varphi\>|)>=\<cal-A\><around|(|y|)>+<tfrac|1|2>D*\<cal-A\><around|(|y|)>*C*D*\<cal-A\><around|(|y|)>,<space|2em>C=C<rsub|t,T>.
+    \<varphi\>=y+C*\<mathD\>\<cal-A\><around|(|y|)>,<space|2em>V<around|(|\<varphi\>|)>=\<cal-A\><around|(|y|)>+<tfrac|1|2>\<mathD\>\<cal-A\><around|(|y|)>*C*\<mathD\>\<cal-A\><around|(|y|)>,<space|2em>C=C<rsub|t,T>.
   </equation*>
 
-  The inverse exists formally because <math|D*\<cal-A\>=O<around|(|g|)>>. If
-  <math|H=D<rsup|2>*\<cal-A\>> and <math|J=I+C*H>, differentiation in
-  <math|y> gives <math|D<rsub|y>*<around|(|V\<circ\>\<varphi\>|)>=J<rsup|\<ast\>>*D*\<cal-A\>>
-  and hence <math|D*V=D*\<cal-A\>>, <math|D<rsup|2>*V=H*J<rsup|-1>>. At fixed
-  <math|\<varphi\>>, differentiate <math|\<varphi\>=y+C*D*\<cal-A\>> and use
+  The inverse exists formally because <math|\<mathD\>\<cal-A\>=O<around|(|g|)>>.
+  If <math|H=\<mathD\><rsup|2>\<cal-A\>> and <math|J=I+C*H>, differentiation
+  in <math|y> gives <math|\<mathD\><rsub|y><around|(|V\<circ\>\<varphi\>|)>=J<rsup|\<ast\>>*\<mathD\>\<cal-A\>>
+  and hence <math|\<mathD\>V=\<mathD\>\<cal-A\>>,
+  <math|\<mathD\><rsup|2>V=H*J<rsup|-1>>. At fixed <math|\<varphi\>>,
+  differentiate <math|\<varphi\>=y+C*\<mathD\>\<cal-A\>> and use
   <math|<wide|C|\<dot\>>=-\<Gamma\><rsub|t>>. The terms involving
-  <math|<wide|y|\<dot\>>> and <math|\<partial\><rsub|t>*D*\<cal-A\>> cancel
-  from the derivative of the second displayed identity. What remains is
+  <math|<wide|y|\<dot\>>> and <math|\<partial\><rsub|t>*\<mathD\>\<cal-A\>>
+  cancel from the derivative of the second displayed identity. What remains
+  is
 
   <\equation*>
-    \<partial\><rsub|t>*V=\<partial\><rsub|t>*\<cal-A\>+<tfrac|1|2>D*\<cal-A\>*\<Gamma\><rsub|t>*D*\<cal-A\>.
+    \<partial\><rsub|t>*V=\<partial\><rsub|t>*\<cal-A\>+<tfrac|1|2>\<mathD\>\<cal-A\>*\<Gamma\><rsub|t>*\<mathD\>\<cal-A\>.
   </equation*>
 
   Substitution into the exact scalar flow therefore yields
@@ -3639,15 +3643,16 @@
   connected multigraph. A connecting propagator between vertices <math|i,l>
   gives exactly <math|C*<around|(|z<rsub|i>-z<rsub|l>|)>*<around|(|i*\<beta\>*\<sigma\><rsub|i>|)>*<around|(|i*\<beta\>*\<sigma\><rsub|l>|)>=x<rsub|i*l>>
   through the two functional derivatives. Consequently the coordinate
-  substitution <math|\<varphi\>=y+C*D*\<cal-A\>> generates rooted trees of
-  these components. The scalar term <math|<frac|1|2>*D*\<cal-A\>*C*D*\<cal-A\>>
-  accounts for a marked unoriented connecting edge; the factor <math|1/2>
-  removes its two orientations. The identity \Pnumber of vertices minus
-  number of edges equals one\Q for a tree leaves each unrooted connected
-  graph once. The exponential generating factor <math|1/j>! supplies the same
-  labelling multiplicity on both sides; permutations of parallel edges supply
-  the factors <math|1/r>!. Thus the formal Legendre relation removes exactly
-  the single-propagator bridges.
+  substitution <math|\<varphi\>=y+C*\<mathD\>\<cal-A\>> generates rooted
+  trees of these components. The scalar term
+  <math|<frac|1|2>*\<mathD\>\<cal-A\>*C*\<mathD\>\<cal-A\>> accounts for a
+  marked unoriented connecting edge; the factor <math|1/2> removes its two
+  orientations. The identity \Pnumber of vertices minus number of edges
+  equals one\Q for a tree leaves each unrooted connected graph once. The
+  exponential generating factor <math|1/j>! supplies the same labelling
+  multiplicity on both sides; permutations of parallel edges supply the
+  factors <math|1/r>!. Thus the formal Legendre relation removes exactly the
+  single-propagator bridges.
 
   For a fixed simple support, an edge which is not a bridge may have any
   positive multiplicity and contributes <math|e<rsup|x>-1=f<around|(|x|)>>. A
@@ -3655,7 +3660,7 @@
   <math|e<rsup|x>-1-x=m<around|(|x|)>>. This proves the stated formula for
   <math|K<rsub|j>>. At second order it says
   <math|K<rsub|2>=e<rsup|x<rsub|12>>-1-x<rsub|12>>, which can also be checked
-  directly from <math|\<cal-A\><rsub|2>=V<rsub|2>+<frac|1|2>*D*V<rsub|1>*C*D*V<rsub|1>>.
+  directly from <math|\<cal-A\><rsub|2>=V<rsub|2>+<frac|1|2>*\<mathD\>V<rsub|1>*C*\<mathD\>V<rsub|1>>.
   Since the formal transform is unique degree by degree and the exact
   Gaussian flow was derived above, these kernels
   satisfy<nbsp><eqref|un:eq:legendre-flow> coefficientwise. At <math|t=T>,
@@ -3747,8 +3752,8 @@
     constant times the sum of its integrals against
 
     <\equation*>
-      R<rsup|2*<around|(|n-1|)>>*<frac|d*R|R>*<big|prod><rsub|C<text|proper
-      internal>>\<alpha\><rsub|C><rsup|2*<around|(|<around|\||C|\|>-1|)>>*<frac|d*\<alpha\><rsub|C>|\<alpha\><rsub|C>>,<space|2em>0\<less\>\<alpha\><rsub|C>\<leqslant\>1.
+      R<rsup|2*<around|(|n-1|)>>*<frac|\<mathd\>R|R>*<big|prod><rsub|C<text|proper
+      internal>>\<alpha\><rsub|C><rsup|2*<around|(|<around|\||C|\|>-1|)>>*<frac|\<mathd\>\<alpha\><rsub|C>|\<alpha\><rsub|C>>,<space|2em>0\<less\>\<alpha\><rsub|C>\<leqslant\>1.
     </equation*>
   </lemma>
 
@@ -3762,8 +3767,8 @@
     direct edge would decrease the spanning-tree length. The triangle
     inequality proves the other bound. Rooted tree-edge increments are linear
     coordinates with Jacobian one. Polar coordinates give
-    <math|<big|prod><rsub|C>r<rsub|C><rsup|2>*d*r<rsub|C>/r<rsub|C>> times
-    bounded angular measure. Changing logarithmic coordinates to
+    <math|<big|prod><rsub|C>r<rsub|C><rsup|2>*\<mathd\>r<rsub|C>/r<rsub|C>>
+    times bounded angular measure. Changing logarithmic coordinates to
     <math|R,\<alpha\><rsub|C>> has determinant one. A subtree with
     <math|<around|\||C|\|>> leaves has <math|<around|\||C|\|>-1> internal
     nodes, giving the stated powers. Discarding additional ordering and
@@ -3782,7 +3787,7 @@
     <math|T\<geqslant\>t\<geqslant\>1>,
 
     <\equation>
-      <label|un:eq:moment><big|int>e<rsup|b*<sqrt|t>*D>*<space|0.17em>\<nu\><rsub|\<frak-q\>>*<around|(|<sqrt|t>*D|)>*<around|\||K<rsub|n,t,T>*<around|(|0,z<rsub|2>,\<ldots\>,z<rsub|n>|)>|\|>*<space|0.17em>d*z<rsub|2>*\<cdots\>*d*z<rsub|n>\<leqslant\>C<rsub|n,b,\<beta\>,\<upsilon\>>*t<rsup|-<around|(|n-1|)>>,
+      <label|un:eq:moment><big|int>e<rsup|b*<sqrt|t>*D>*<space|0.17em>\<nu\><rsub|\<frak-q\>>*<around|(|<sqrt|t>*D|)>*<around|\||K<rsub|n,t,T>*<around|(|0,z<rsub|2>,\<ldots\>,z<rsub|n>|)>|\|>*\<mathd\>z<rsub|2>*\<cdots\>*\<mathd\>z<rsub|n>\<leqslant\>C<rsub|n,b,\<beta\>,\<upsilon\>>*t<rsup|-<around|(|n-1|)>>,
     </equation>
 
     where <math|D=<math-up|diam><around|{|z<rsub|i>|}>>,
@@ -3943,7 +3948,7 @@
     <math|t<rsup|-1>>, the two multipliers have symbols
 
     <\equation*>
-      s<rsub|\<epsilon\>><around|(|\<xi\>|)>=<around*|(|<frac|1-e<rsup|-z>|z>|)><rsup|1/2>,<space|2em>c<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>=<big|int><rsub|\<rho\>><rsup|1>e<rsup|-u*z>*<space|0.17em>d*u,<space|2em>z=\<epsilon\>+\<xi\>\<cdot\>\<xi\>.
+      s<rsub|\<epsilon\>><around|(|\<xi\>|)>=<around*|(|<frac|1-e<rsup|-z>|z>|)><rsup|1/2>,<space|2em>c<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>=<big|int><rsub|\<rho\>><rsup|1>e<rsup|-u*z>*\<mathd\>u,<space|2em>z=\<epsilon\>+\<xi\>\<cdot\>\<xi\>.
     </equation*>
 
     The value at <math|z=0> is defined by continuity. Here
@@ -3951,7 +3956,7 @@
     <math|\<xi\>> is complex.
 
     First, a convolution kernel <math|k> with
-    <math|<big|int>e<rsup|b<around|\||z|\|>><around|\||k<around|(|z|)>|\|>*<space|0.17em>d*z\<less\>\<infty\>>
+    <math|<big|int>e<rsup|b<around|\||z|\|>><around|\||k<around|(|z|)>|\|>*\<mathd\>z\<less\>\<infty\>>
     gives a bounded conjugated operator on every <math|H<rsup|q>>, provided
     the weight rate times <math|<around|\||c|\|>> is sufficiently smaller
     than <math|b>. Indeed, for <math|v=w<rsup|c>>, all derivatives of
@@ -3962,7 +3967,7 @@
     </equation*>
 
     Leibniz and Young inequalities applied to
-    <math|<big|int>k<around|(|z|)>*v<around|(|x|)>*v*<around|(|x-z|)><rsup|-1>*h*<around|(|x-z|)>*<space|0.17em>d*z>
+    <math|<big|int>k<around|(|z|)>*v<around|(|x|)>*v*<around|(|x-z|)><rsup|-1>*h*<around|(|x-z|)>*\<mathd\>z>
     prove the estimate for nonnegative integer orders. The adjoint uses
     <math|v<rsup|-1>> and the reflected conjugate kernel, giving negative
     integer orders; interpolation gives every real order. The same proof
@@ -3972,7 +3977,7 @@
     for <math|m=1,2>. Its unweighted Bessel kernel is given by
 
     <\equation*>
-      k<rsub|m><around|(|z|)>=<frac|1|\<Gamma\>*<around|(|m/2|)>>*<big|int><rsub|0><rsup|\<infty\>>u<rsup|m/2-1>*e<rsup|-u>*<around|(|4*\<pi\>*u|)><rsup|-1>*e<rsup|-<around|\||z|\|><rsup|2>/<around|(|4*u|)>>*<space|0.17em>d*u.
+      k<rsub|m><around|(|z|)>=<frac|1|\<Gamma\>*<around|(|m/2|)>>*<big|int><rsub|0><rsup|\<infty\>>u<rsup|m/2-1>*e<rsup|-u>*<around|(|4*\<pi\>*u|)><rsup|-1>*e<rsup|-<around|\||z|\|><rsup|2>/<around|(|4*u|)>>*\<mathd\>u.
     </equation*>
 
     Differentiation of the Gaussian and substitution
@@ -4037,14 +4042,14 @@
     <math|v=<around|(|\<pm\>b,\<pm\>b|)>> inside the tube. Summing over
     quadrants controls a radial exponential <math|L<rsup|2>> norm.
     Cauchy\USchwarz, with a smaller exponential rate, then gives
-    <math|<big|int>e<rsup|b<rprime|'><around|\||z|\|>><around|\||<wide|r|\<check\>><rsub|\<epsilon\>><around|(|z|)>|\|>*<space|0.17em>d*z\<leqslant\>C>.
+    <math|<big|int>e<rsup|b<rprime|'><around|\||z|\|>><around|\||<wide|r|\<check\>><rsub|\<epsilon\>><around|(|z|)>|\|>*\<mathd\>z\<leqslant\>C>.
     The convolution observation above and the <math|m=1> Bessel estimate
     prove the first mapping bound.
 
     For the finite remaining covariance, the exact factorization is
 
     <\equation*>
-      c<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>=<around|(|1+<around|\||\<xi\>|\|><rsup|2>|)><rsup|-1>*a<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>,<space|2em>a<rsub|\<epsilon\>,\<rho\>>=e<rsup|-\<rho\>*z>-e<rsup|-z>+<around|(|1-\<epsilon\>|)>*<big|int><rsub|\<rho\>><rsup|1>e<rsup|-u*z>*<space|0.17em>d*u.
+      c<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>=<around|(|1+<around|\||\<xi\>|\|><rsup|2>|)><rsup|-1>*a<rsub|\<epsilon\>,\<rho\>><around|(|\<xi\>|)>,<space|2em>a<rsub|\<epsilon\>,\<rho\>>=e<rsup|-\<rho\>*z>-e<rsup|-z>+<around|(|1-\<epsilon\>|)>*<big|int><rsub|\<rho\>><rsup|1>e<rsup|-u*z>*\<mathd\>u.
     </equation*>
 
     Its second factor is a finite signed mixture of Gaussian kernels at times
@@ -4084,9 +4089,9 @@
     <dueto|Weighted forms><label|un:lem:weights> For each fixed finite set of
     orders and weight powers,
 
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|w<rsup|b+k>*D<rsub|y><rsup|k>*D<rsup|2>*\<cal-A\><rsub|j>*<around|[|v<rsub|1>,\<ldots\>,v<rsub|k>|]>*w<rsup|-b>|\<\|\|\>><rsub|H<rsub|t><rsup|\<upsilon\>>\<to\>H<rsub|t><rsup|-\<upsilon\>>>>|<cell|\<leqslant\>C<around|\||g|\|><rsup|j>*t<rsup|1-j*\<delta\>>*<big|prod><rsub|i><around|\<\|\|\>|w*v<rsub|i>|\<\|\|\>><rsub|\<infty\>>,<eq-number><label|un:eq:weightedH>>>|<row|<cell|<around|\<\|\|\>|w<rsup|b+k>*D<rsub|y><rsup|k>*B<rsub|j>*<around|[|v<rsub|1>,\<ldots\>,v<rsub|k>|]>*w<rsup|-b>|\<\|\|\>><rsub|2\<to\>2>>|<cell|\<leqslant\>C*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|j>*<big|prod><rsub|i><around|\<\|\|\>|w*v<rsub|i>|\<\|\|\>><rsub|\<infty\>>,<eq-number><label|un:eq:weightedB>>>>>>
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|w<rsup|b+k>*\<mathD\><rsub|y><rsup|k>\<mathD\><rsup|2>\<cal-A\><rsub|j>*<around|[|v<rsub|1>,\<ldots\>,v<rsub|k>|]>*w<rsup|-b>|\<\|\|\>><rsub|H<rsub|t><rsup|\<upsilon\>>\<to\>H<rsub|t><rsup|-\<upsilon\>>>>|<cell|\<leqslant\>C<around|\||g|\|><rsup|j>*t<rsup|1-j*\<delta\>>*<big|prod><rsub|i><around|\<\|\|\>|w*v<rsub|i>|\<\|\|\>><rsub|\<infty\>>,<eq-number><label|un:eq:weightedH>>>|<row|<cell|<around|\<\|\|\>|w<rsup|b+k>*\<mathD\><rsub|y><rsup|k>B<rsub|j>*<around|[|v<rsub|1>,\<ldots\>,v<rsub|k>|]>*w<rsup|-b>|\<\|\|\>><rsub|2\<to\>2>>|<cell|\<leqslant\>C*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|j>*<big|prod><rsub|i><around|\<\|\|\>|w*v<rsub|i>|\<\|\|\>><rsub|\<infty\>>,<eq-number><label|un:eq:weightedB>>>>>>
 
-    where <math|B<rsub|j>=C<rsub|t><rsup|1/2>*D<rsup|2>*\<cal-A\><rsub|j>*C<rsub|t><rsup|1/2>>.
+    where <math|B<rsub|j>=C<rsub|t><rsup|1/2>*\<mathD\><rsup|2>\<cal-A\><rsub|j>*C<rsub|t><rsup|1/2>>.
     The low-scale bounds replace the powers of <math|t> by constants.
     Background fields are unrestricted.
   </lemma>
@@ -4127,18 +4132,18 @@
   and solve
 
   <\equation*>
-    \<varphi\>=y+C<rsub|t,T>*D*\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>,<space|2em>U<rsub|t><around|(|\<varphi\>|)>=\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>+<tfrac|1|2>D*\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>*C<rsub|t,T>*D*\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>.
+    \<varphi\>=y+C<rsub|t,T>*\<mathD\>\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>,<space|2em>U<rsub|t><around|(|\<varphi\>|)>=\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>+<tfrac|1|2>\<mathD\>\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>*C<rsub|t,T>*\<mathD\>\<cal-A\><rsup|\<leqslant\>N><around|(|y|)>.
   </equation*>
 
   For small <math|g> the first equation is a global contraction on weighted
   <math|H<rsub|\<tau\>><rsup|1>>: the norm of
-  <math|C*D<rsup|2>*\<cal-A\><rsup|\<leqslant\>N>> is at most
+  <math|C*\<mathD\><rsup|2>\<cal-A\><rsup|\<leqslant\>N>> is at most
   <math|C*e<rsub|N><around|(|t|)>>, where
   <math|e<rsub|N><around|(|t|)>=<big|sum><rsub|j\<leqslant\>N><around|\||g|\|><rsup|j>*t<rsup|-j*\<delta\>>>
   at high scales. Denote the inverse by <math|\<chi\>> and set
-  <math|J=I+C*D<rsup|2>*\<cal-A\><rsup|\<leqslant\>N>>. Then
-  <math|D*U=D*\<cal-A\><around|(|\<chi\>|)>> and
-  <math|D<rsup|2>*U=H<rsub|\<cal-A\>>*J<rsup|-1>>.
+  <math|J=I+C*\<mathD\><rsup|2>\<cal-A\><rsup|\<leqslant\>N>>. Then
+  <math|\<mathD\>U=\<mathD\>\<cal-A\><around|(|\<chi\>|)>> and
+  <math|\<mathD\><rsup|2>U=H<rsub|\<cal-A\>>*J<rsup|-1>>.
 
   For clarity, the defect estimate is an exact finite identity. Put
 
@@ -4167,7 +4172,7 @@
   for <math|t\<geqslant\>1>, since
 
   <\equation*>
-    \<cal-T\><around|(|k|)>=<frac|t<rsup|-2>*<around|(|1+<around|\||k|\|><rsup|2>|)>|e<rsup|<around|(|1+<around|\||k|\|><rsup|2>|)>/t>-1>,<space|2em><big|int>\<cal-T\><around|(|k|)><frac|d*k|<around|(|2*\<pi\>|)><rsup|2>>=<frac|1|4*\<pi\>>*<big|int><rsub|1/t><rsup|\<infty\>><frac|u|e<rsup|u>-1>*<space|0.17em>d*u.
+    \<cal-T\><around|(|k|)>=<frac|t<rsup|-2>*<around|(|1+<around|\||k|\|><rsup|2>|)>|e<rsup|<around|(|1+<around|\||k|\|><rsup|2>|)>/t>-1>,<space|2em><big|int>\<cal-T\><around|(|k|)><frac|\<mathd\>k|<around|(|2*\<pi\>|)><rsup|2>>=<frac|1|4*\<pi\>>*<big|int><rsub|1/t><rsup|\<infty\>><frac|u|e<rsup|u>-1>*\<mathd\>u.
   </equation*>
 
   Weighted trace vectors have the same uniform bound.
@@ -4175,7 +4180,7 @@
   but in<nbsp><eqref|un:eq:tail> it occurs only between two factors <math|B>:
   expanding <math|<around|(|I+B*D|)><rsup|-1>> in its Neumann series,
   convergent for small <math|<around|\||g|\|>>, every occurrence is of the
-  form <math|B<rsub|j>*D*B<rsub|k>=C<rsub|t><rsup|1/2>*D<rsup|2>*\<cal-A\><rsub|j>*C<rsub|t,T>*D<rsup|2>*\<cal-A\><rsub|k>*C<rsub|t><rsup|1/2>>,
+  form <math|B<rsub|j>*D*B<rsub|k>=C<rsub|t><rsup|1/2>*\<mathD\><rsup|2>\<cal-A\><rsub|j>*C<rsub|t,T>*\<mathD\><rsup|2>\<cal-A\><rsub|k>*C<rsub|t><rsup|1/2>>,
   to which Lemmas<nbsp><reference|un:lem:gaussian>
   and<nbsp><reference|un:lem:weights> apply. Applying
   Lemma<nbsp><reference|un:lem:weights>, in the
@@ -4188,16 +4193,16 @@
   bounded functions; its second variation has bound
   <math|C*e<rsub|N>*M<rsub|t,x><around|(|h|)><rsup|2>>. This follows from
   <math|C:H<rsub|t><rsup|-\<upsilon\>>\<to\>H<rsub|t><rsup|2-\<upsilon\>>>,
-  <math|2-\<upsilon\>\<gtr\>1>, and <math|D<rsup|2>*\<chi\><around|[|h,h|]>=-J<rsup|-1>*C*D<rsup|3>*\<cal-A\>*<around|[|J<rsup|-1>*h,J<rsup|-1>*h|]>>.
+  <math|2-\<upsilon\>\<gtr\>1>, and <math|\<mathD\><rsup|2>\<chi\><around|[|h,h|]>=-J<rsup|-1>*C*\<mathD\><rsup|3>\<cal-A\>*<around|[|J<rsup|-1>*h,J<rsup|-1>*h|]>>.
   The chain rule for <math|r<rsub|t>*<around|(|\<chi\><around|(|\<varphi\>|)>;x|)>>
   consequently gives
 
   <\equation>
-    <label|un:eq:curvature><around|\||D<rsub|\<varphi\>><rsup|2>*r<rsub|t>*<around|(|\<chi\><around|(|\<varphi\>|)>;x|)><around|[|h,h|]>|\|>\<leqslant\>C<around|\||g|\|><rsup|L>*t<rsup|-L*\<delta\>>*M<rsub|t,x><around|(|h|)><rsup|2>.
+    <label|un:eq:curvature><around|\||\<mathD\><rsub|\<varphi\>><rsup|2>r<rsub|t>*<around|(|\<chi\><around|(|\<varphi\>|)>;x|)><around|[|h,h|]>|\|>\<leqslant\>C<around|\||g|\|><rsup|L>*t<rsup|-L*\<delta\>>*M<rsub|t,x><around|(|h|)><rsup|2>.
   </equation>
 
   Plancherel and integration in <math|x> bound
-  <math|<big|int>M<rsub|t,x><around|(|h|)><rsup|2>*d*x> by
+  <math|<big|int>M<rsub|t,x><around|(|h|)><rsup|2>*\<mathd\>x> by
   <math|C<around|\<\|\|\>|h|\<\|\|\>><rsub|H<rsub|t><rsup|1+\<eta\>>><rsup|2>>,
   without a volume factor. For stationary random inputs the same calculation
   holds per unit volume, without independence. Low scales have an integrable
@@ -4209,7 +4214,7 @@
 
   <\equation*>
     <around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|t>>=<big|int>sup<rsub|z>
-    e<rsup|-a*<sqrt|1+\<tau\>*<around|\||x-z|\|><rsup|2>>>*<big|sum><rsub|j=0><rsup|2>\<tau\><rsup|-j/2>*<around|\||\<nabla\><rsup|j>*h<around|(|z|)>|\|>*<space|0.17em>d*x.
+    e<rsup|-a*<sqrt|1+\<tau\>*<around|\||x-z|\|><rsup|2>>>*<big|sum><rsub|j=0><rsup|2>\<tau\><rsup|-j/2>*<around|\||\<nabla\><rsup|j>*h<around|(|z|)>|\|>*\<mathd\>x.
   </equation*>
 
   It decreases with <math|t>. The localized first derivative of the defect,
@@ -4217,7 +4222,7 @@
   <math|t\<geqslant\>1>,
 
   <\equation*>
-    <around|\||D*\<cal-D\><rsub|t><around|(|\<varphi\>|)><around|[|h|]>|\|>\<leqslant\>C<around|\||g|\|><rsup|L>*t<rsup|-L*\<delta\>><around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|t>>,<space|2em><around|\<\|\|\>|\<Gamma\><rsub|t>*D<rsup|2>*U<rsub|t><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<cal-A\><rsub|t>\<to\>\<cal-A\><rsub|t>>\<leqslant\>C*e<rsub|N><around|(|t|)>/t.
+    <around|\||\<mathD\>\<cal-D\><rsub|t><around|(|\<varphi\>|)><around|[|h|]>|\|>\<leqslant\>C<around|\||g|\|><rsup|L>*t<rsup|-L*\<delta\>><around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|t>>,<space|2em><around|\<\|\|\>|\<Gamma\><rsub|t>*\<mathD\><rsup|2>U<rsub|t><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<cal-A\><rsub|t>\<to\>\<cal-A\><rsub|t>>\<leqslant\>C*e<rsub|N><around|(|t|)>/t.
   </equation*>
 
   For the latter estimate a normalized derivative of a
@@ -4251,17 +4256,17 @@
   <math|<around|(|\<Phi\>,R|)>> gives
 
   <\equation*>
-    d*h=\<Gamma\>*<around|(|r-\<cal-B\>*h|)>*d*t,<space|1em>d*r=<around|(|\<cal-B\>*\<Gamma\>*r+\<cal-K\>*h|)>*d*t+d*N,
+    \<mathd\>h=\<Gamma\>*<around|(|r-\<cal-B\>*h|)>*\<mathd\>t,<space|1em>\<mathd\>r=<around|(|\<cal-B\>*\<Gamma\>*r+\<cal-K\>*h|)>*\<mathd\>t+\<mathd\>N,
   </equation*>
 
-  where <math|\<cal-B\>=<big|int><rsub|0><rsup|1>D<rsup|2>*U<around|(|\<Phi\><rsup|\<theta\>>|)>*d*\<theta\>>
+  where <math|\<cal-B\>=<big|int><rsub|0><rsup|1>\<mathD\><rsup|2>U<around|(|\<Phi\><rsup|\<theta\>>|)>*\<mathd\>\<theta\>>
   and
 
   <\equation*>
-    \<cal-K\>*<around|[|h,h|]>=<big|int><rsub|0><rsup|1><around|{|D<rsup|2>*\<cal-D\><around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h,h|]>+D<rsup|3>*U<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h,h,\<Gamma\>*R<rsup|\<theta\>>|]>|}>*<space|0.17em>d*\<theta\>.
+    \<cal-K\>*<around|[|h,h|]>=<big|int><rsub|0><rsup|1><around|{|\<mathD\><rsup|2>\<cal-D\><around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h,h|]>+\<mathD\><rsup|3>U<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h,h,\<Gamma\>*R<rsup|\<theta\>>|]>|}>*\<mathd\>\<theta\>.
   </equation*>
 
-  The exact identity <math|D<rsup|3>*U*<around|[|h,h,z|]>=D<rsup|3>*\<cal-A\>*<around|[|J<rsup|-1>*h,J<rsup|-1>*h,J<rsup|-1>*z|]>>
+  The exact identity <math|\<mathD\><rsup|3>U*<around|[|h,h,z|]>=\<mathD\><rsup|3>\<cal-A\>*<around|[|J<rsup|-1>*h,J<rsup|-1>*h,J<rsup|-1>*z|]>>
   together with<nbsp><eqref|un:eq:curvature> and<nbsp><eqref|un:eq:R> show
   that its curvature density satisfies
 
@@ -4270,14 +4275,14 @@
   </equation*>
 
   The forward response bounds this last energy by
-  <math|C*\<frak-G\><rsub|N><rsup|2>*<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*d*u>.
+  <math|C*\<frak-G\><rsub|N><rsup|2>*<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*\<mathd\>u>.
   To see this without a pointwise Sobolev embedding, write
-  <math|h=z-<big|int><rsub|0><rsup|t>\<Gamma\><rsub|u>*\<cal-B\><rsub|u>*h<rsub|u>*<space|0.17em>d*u>,
-  where <math|z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|u>*v<rsub|u>*<space|0.17em>d*u>.
+  <math|h=z-<big|int><rsub|0><rsup|t>\<Gamma\><rsub|u>*\<cal-B\><rsub|u>*h<rsub|u>*\<mathd\>u>,
+  where <math|z<rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|u>*v<rsub|u>*\<mathd\>u>.
   For each fixed <math|k\<geqslant\>1>,
 
   <\equation*>
-    <around|\<\|\|\>|z<rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|k>><rsup|2>\<leqslant\>C<rsub|k>*<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*d*u,<space|2em>t\<geqslant\>1.
+    <around|\<\|\|\>|z<rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|k>><rsup|2>\<leqslant\>C<rsub|k>*<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*\<mathd\>u,<space|2em>t\<geqslant\>1.
   </equation*>
 
   Indeed the time-to-space operator squared has Fourier multiplier
@@ -4292,7 +4297,7 @@
   integrated low-scale contribution has the same small factor. Consequently
 
   <\equation>
-    <label|un:eq:absorb><around*|\||<big|int><rsub|0><rsup|\<infty\>>\<kappa\><around|(|t|)>*d*t|\|>\<leqslant\>\<theta\><rsub|N>*<around|(|g,\<beta\>|)>*\<cal-J\>,<space|1em>\<cal-J\>=<big|int><rsub|0><rsup|\<infty\>>\<bbb-E\><around|\||v<rsub|t><around|(|0|)>|\|><rsup|2>*d*t,<space|1em>\<theta\><rsub|N>*<around|(|g,\<beta\>|)>\<longrightarrow\>0*<space|1em><around|(|g\<longrightarrow\>0|)>.
+    <label|un:eq:absorb><around*|\||<big|int><rsub|0><rsup|\<infty\>>\<kappa\><around|(|t|)>*\<mathd\>t|\|>\<leqslant\>\<theta\><rsub|N>*<around|(|g,\<beta\>|)>*\<cal-J\>,<space|1em>\<cal-J\>=<big|int><rsub|0><rsup|\<infty\>>\<bbb-E\><around|\||v<rsub|t><around|(|0|)>|\|><rsup|2>*\<mathd\>t,<space|1em>\<theta\><rsub|N>*<around|(|g,\<beta\>|)>\<longrightarrow\>0*<space|1em><around|(|g\<longrightarrow\>0|)>.
   </equation>
 
   This is a relative bound in the coupled difference, not separate moment
@@ -4337,7 +4342,7 @@
   <math|0\<less\>t<rsub|1>\<less\>t<rsub|2>>,
 
   <\equation*>
-    \<frak-b\><around|(|t<rsub|2>|)>-\<frak-b\><around|(|t<rsub|1>|)>=<big|int><rsub|t<rsub|1>><rsup|t<rsub|2>><around|(|\<bbb-E\><around|\||v<rsub|t><around|(|0|)>|\|><rsup|2>+\<kappa\><around|(|t|)>|)>*d*t.
+    \<frak-b\><around|(|t<rsub|2>|)>-\<frak-b\><around|(|t<rsub|1>|)>=<big|int><rsub|t<rsub|1>><rsup|t<rsub|2>><around|(|\<bbb-E\><around|\||v<rsub|t><around|(|0|)>|\|><rsup|2>+\<kappa\><around|(|t|)>|)>*\<mathd\>t.
   </equation*>
 
   Selection implies <math|<around|\||\<Sigma\>*R<rsub|t>|\|>\<leqslant\>C*t<rsup|-L*\<delta\>>>
@@ -4365,7 +4370,7 @@
   volume,
 
   <\equation*>
-    <around|\||\<frak-b\><around|(|t|)>|\|>\<leqslant\>C<around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsub|\<cal-A\><rsub|t><rsup|\<ast\>>><around*|(|<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*d*u|)><rsup|1/2>.
+    <around|\||\<frak-b\><around|(|t|)>|\|>\<leqslant\>C<around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsub|\<cal-A\><rsub|t><rsup|\<ast\>>><around*|(|<big|int><rsub|0><rsup|t>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*\<mathd\>u|)><rsup|1/2>.
   </equation*>
 
   By<nbsp><eqref|un:eq:R> and <math|\<cal-J\>\<less\>\<infty\>> it tends to
@@ -4378,8 +4383,8 @@
   distributionally.
 
   To couple two laws, disintegrate their standard Borel records given the
-  entire Brownian path: <math|P<rsub|i>*<around|(|d*y,d*b|)>=K<rsub|i>*<around|(|b,d*y|)>*\<gamma\>*<around|(|d*b|)>>.
-  Use <math|K<rsub|1>*<around|(|b,d*y<rsub|1>|)>*K<rsub|2>*<around|(|b,d*y<rsub|2>|)>*\<gamma\>*<around|(|d*b|)>>.
+  entire Brownian path: <math|P<rsub|i>*<around|(|\<mathd\>y,\<mathd\>b|)>=K<rsub|i>*<around|(|b,\<mathd\>y|)>*\<gamma\>*<around|(|\<mathd\>b|)>>.
+  Use <math|K<rsub|1>*<around|(|b,\<mathd\>y<rsub|1>|)>*K<rsub|2>*<around|(|b,\<mathd\>y<rsub|2>|)>*\<gamma\>*<around|(|\<mathd\>b|)>>.
   Brownian compatibility, which is part of the definition of the class, says
   the conditional expectation of an own-past variable given all of <math|B>
   depends only on the Brownian past. Testing with products of the two pasts
@@ -4394,16 +4399,16 @@
 
   At finite cutoff the ordinary Gibbs process exists and has
   <math|R<rsub|T>=0>. Write <math|\<Phi\>=\<cal-W\>+\<Xi\>>, with
-  <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|u>*<space|0.17em>d*B<rsub|u>>.
+  <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|u>*\<mathd\>B<rsub|u>>.
   For a stationary field let <math|<around|\<\|\|\>|Y|\<\|\|\>><rsub|<math-up|stat>,H<rsub|\<tau\>><rsup|q>><rsup|2>>
   denote Sobolev energy per unit volume in expectation. Gaussian Fourier
   summation gives <math|<around|\<\|\|\>|\<cal-W\><rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|q>>\<leqslant\>C<rsub|q>*<sqrt|log
   <around|(|2+t|)>>> for <math|t\<geqslant\>1>. Parity gives
-  <math|D*\<cal-A\><around|(|0|)>=0>, so the global Hessian estimate, the
-  inverse, and outer heat smoothing yield
+  <math|\<mathD\>\<cal-A\><around|(|0|)>=0>, so the global Hessian estimate,
+  the inverse, and outer heat smoothing yield
 
   <\equation*>
-    <around|\<\|\|\>|\<Gamma\><rsub|t>*D*U<around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|q>>\<leqslant\>C<rsub|q>*e<rsub|N><around|(|t|)>*t<rsup|-1><around|\<\|\|\>|\<Phi\><rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|1>>,<space|1em><around|\<\|\|\>|\<Gamma\><rsub|t>*R<rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|q>>\<leqslant\>C<rsub|q><around|\||g|\|><rsup|L>*t<rsup|-1-L*\<delta\>>.
+    <around|\<\|\|\>|\<Gamma\><rsub|t>*\<mathD\>U<around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|q>>\<leqslant\>C<rsub|q>*e<rsub|N><around|(|t|)>*t<rsup|-1><around|\<\|\|\>|\<Phi\><rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|1>>,<space|1em><around|\<\|\|\>|\<Gamma\><rsub|t>*R<rsub|t>|\<\|\|\>><rsub|<math-up|stat>,H<rsub|t><rsup|q>>\<leqslant\>C<rsub|q><around|\||g|\|><rsup|L>*t<rsup|-1-L*\<delta\>>.
   </equation*>
 
   Minkowski and Gronwall, using decreasing scaled norms, now give
@@ -4467,7 +4472,7 @@
   future tail is bounded by <math|C*b<rsup|1-L*\<delta\>>>, uniformly in the
   approximations.
 
-  We also retain the joint identity <math|\<cal-W\>=<big|int>\<Sigma\>*<space|0.17em>d*B>
+  We also retain the joint identity <math|\<cal-W\>=<big|int>\<Sigma\>*\<mathd\>B>
   in this compactness argument. Record Brownian evaluations on a countable
   dense family of smooth compact spatial functions, in addition to
   <math|\<Phi\>,\<cal-W\>> and the remainder histories. For each such test
@@ -4480,7 +4485,7 @@
   continuous records. Doob's inequality and Itô isometry give
 
   <\equation*>
-    \<bbb-E\>*sup<rsub|t\<leqslant\>b><around*|\||\<cal-W\><rsub|t><around|(|h|)>-<big|int><rsub|0><rsup|t>f<rsub|m><around|(|u|)>*<space|0.17em>d*B<rsub|u>|\|><rsup|2>\<leqslant\>4*<big|int><rsub|0><rsup|b><around|\<\|\|\>|\<Sigma\><rsub|u>*h-f<rsub|m><around|(|u|)>|\<\|\|\>><rsub|2><rsup|2>*d*u\<longrightarrow\>0.
+    \<bbb-E\>*sup<rsub|t\<leqslant\>b><around*|\||\<cal-W\><rsub|t><around|(|h|)>-<big|int><rsub|0><rsup|t>f<rsub|m><around|(|u|)>*\<mathd\>B<rsub|u>|\|><rsup|2>\<leqslant\>4*<big|int><rsub|0><rsup|b><around|\<\|\|\>|\<Sigma\><rsub|u>*h-f<rsub|m><around|(|u|)>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>u\<longrightarrow\>0.
   </equation*>
 
   For changing tori, use the periodizations
@@ -4489,7 +4494,7 @@
 
   <\equation*>
     lim<rsub|m\<to\>\<infty\>> limsup<rsub|\<ell\>\<to\>\<infty\>>
-    <big|int><rsub|0><rsup|b><around|\<\|\|\>|\<Sigma\><rsub|u><rsup|<around|(|\<ell\>|)>>*h<rsub|\<ell\>>-f<rsub|m,\<ell\>><around|(|u|)>|\<\|\|\>><rsub|L<rsup|2><around|(|\<bbb-T\><rsub|\<ell\>><rsup|2>|)>><rsup|2>*d*u=0.
+    <big|int><rsub|0><rsup|b><around|\<\|\|\>|\<Sigma\><rsub|u><rsup|<around|(|\<ell\>|)>>*h<rsub|\<ell\>>-f<rsub|m,\<ell\>><around|(|u|)>|\<\|\|\>><rsub|L<rsup|2><around|(|\<bbb-T\><rsub|\<ell\>><rsup|2>|)>><rsup|2>*\<mathd\>u=0.
   </equation*>
 
   Indeed one first truncates space, uses local heat-kernel convergence away
@@ -4497,11 +4502,11 @@
   massive bound <math|<around|\<\|\|\>|\<Sigma\><rsub|u><rsup|<around|(|\<ell\>|)>>*h<rsub|\<ell\>>|\<\|\|\>><rsub|2>\<leqslant\>u<rsup|-1>*e<rsup|-1/<around|(|2*u|)>><around|\<\|\|\>|h<rsub|\<ell\>>|\<\|\|\>><rsub|2>>.
   Brownian covariances of any finite set of compact tests agree with the
   plane covariances once the box contains their supports. Thus the same
-  approximation identifies <math|\<cal-W\><rsub|t><around|(|h|)>=<big|int><rsub|0><rsup|t><around|(|\<Sigma\><rsub|u>*h|)>*<space|0.17em>d*B<rsub|u>>
+  approximation identifies <math|\<cal-W\><rsub|t><around|(|h|)>=<big|int><rsub|0><rsup|t><around|(|\<Sigma\><rsub|u>*h|)>*\<mathd\>B<rsub|u>>
   in the limit, first at rational times and then by continuity. This joint
   identification is separate from Brownian compatibility.
 
-  Record jointly <math|<big|int><rsub|a><rsup|t>R<rsub|u><around|(|h|)>*d*u>
+  Record jointly <math|<big|int><rsub|a><rsup|t>R<rsub|u><around|(|h|)>*\<mathd\>u>
   for countably many compact tests and intervals. Their deterministic
   Lipschitz bounds give compactness; time differentiation defines the
   limiting weak remainder. Brownian increment identities tested against
@@ -4513,7 +4518,7 @@
   composition rule then gives
 
   <\equation*>
-    R<rsub|t>*<around|(|P<rsub|t,a>*h|)>-<big|int><rsub|a><rsup|t>D*\<cal-D\><rsub|u><around|(|\<Phi\><rsub|u>|)>*<around|[|P<rsub|u,a>*h|]>*d*u=-\<bbb-E\><around*|[|<big|int><rsub|a><rsup|\<infty\>>D*\<cal-D\><rsub|u><around|(|\<Phi\><rsub|u>|)>*<around|[|P<rsub|u,a>*h|]>*d*u\<mid\>\<cal-F\><rsub|t>|]>.
+    R<rsub|t>*<around|(|P<rsub|t,a>*h|)>-<big|int><rsub|a><rsup|t>\<mathD\>\<cal-D\><rsub|u><around|(|\<Phi\><rsub|u>|)>*<around|[|P<rsub|u,a>*h|]>*\<mathd\>u=-\<bbb-E\><around*|[|<big|int><rsub|a><rsup|\<infty\>>\<mathD\>\<cal-D\><rsub|u><around|(|\<Phi\><rsub|u>|)>*<around|[|P<rsub|u,a>*h|]>*\<mathd\>u\<mid\>\<cal-F\><rsub|t>|]>.
   </equation*>
 
   Its right-limit martingale version supplies the weak backward equation. The

@@ -89,3 +89,17 @@ every pass and its text stable from the second pass on.
 171 pages, no unresolved references or citations.
 0800d0cb283ab28df416b342df6f7bf5d667fea2a0736ab0825e19e4f88d332c  digest/scalar-wilson-fisher.tm
 2de783a4a10df32b84fd8427d626d7655fcf9c78b801f997ed54989b5f02b7e6  digest/scalar-wilson-fisher.pdf (not committed)
+
+Upright differentials and derivative operators, 4 November 2026: integration,
+stochastic and total differentials are now \<mathd\> and field/Malliavin/
+directional derivative operators \<mathD\> (the user's style rule, see
+skills/texmacs/SKILL.md). Each d and D was classified from its definition;
+genuine variables and names (dimensions, distances, degrees, coefficients,
+matrices, kernels, difference processes, diameters) keep the letters. The
+redundant thin space before each converted differential was dropped. Labels,
+references and equation numbers are unchanged. Three genuine typesetting
+passes, text stable, no unresolved references or citations, no undefined
+non-primitive tags; sample pages rendered and inspected.
+690 symbols (403 \<mathd\>, 287 \<mathD\>); 171 pages.
+072edda5138b34d5c5693184219dbf0fae903b2624194093a3e2c4619b6a7303  scalar-wilson-fisher.tm
+f43d82226af8a530f969ed5b2c350e663211b3af6ae7c70e1744de4530039c93  scalar-wilson-fisher.pdf (not committed)

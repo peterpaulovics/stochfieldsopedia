@@ -117,3 +117,17 @@ every pass and its text stable from the second pass on.
 The .tm file was unchanged by the rebuild. 53 pages.
 d432c3c8b94008d542572eeb446ee716c5b3bc46301273add4ddef4b88c44af3  sine-gordon-full-space.tm
 e1d154d8a6d379baf4a4834042511b4e0e6adb9a3c8cf71ad6321f44bd0bee0f  sine-gordon-full-space.pdf (not committed)
+
+Upright differentials and derivative operators, 4 November 2026: integration,
+stochastic and total differentials are now \<mathd\> and field/Malliavin/
+directional derivative operators \<mathD\> (the user's style rule, see
+skills/texmacs/SKILL.md). Each d and D was classified from its definition;
+genuine variables and names (dimensions, distances, degrees, coefficients,
+matrices, kernels, difference processes, diameters) keep the letters. The
+redundant thin space before each converted differential was dropped. Labels,
+references and equation numbers are unchanged. Three genuine typesetting
+passes, text stable, no unresolved references or citations, no undefined
+non-primitive tags; sample pages rendered and inspected.
+324 symbols (218 \<mathd\>, 106 \<mathD\>); 53 pages.
+db2a21a15e6a1eb261a037f4e07be7e746723cbee3858c31d2476761ca6fa917  sine-gordon-full-space.tm
+9c121ec55e5963f1fc2d087da9c5e7a2e030c3802a5161dcd568af17f2d1d900  sine-gordon-full-space.pdf (not committed)

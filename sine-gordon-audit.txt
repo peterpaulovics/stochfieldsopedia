@@ -356,3 +356,14 @@ Edits: eq. (14.1) and the paragraph after it; Section 19 endpoint
 paragraph (embedding argument written out, sqrt(tau) removed, rate
 t^(1-L delta)). Typeset in three passes; the last two agree. 53 pages, all
 references resolved. Page 50 rendered and inspected.
+
+Upright differentials and derivative operators, 4 November 2026: integration,
+stochastic and total differentials are now \<mathd\> and field/Malliavin/
+directional derivative operators \<mathD\> (the user's style rule, see
+skills/texmacs/SKILL.md). Each d and D was classified from its definition;
+genuine variables and names (dimensions, distances, degrees, coefficients,
+matrices, kernels, difference processes, diameters) keep the letters. The
+redundant thin space before each converted differential was dropped. Labels,
+references and equation numbers are unchanged. Three genuine typesetting
+passes, text stable, no unresolved references or citations, no undefined
+non-primitive tags; sample pages rendered and inspected.
