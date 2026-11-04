@@ -90,3 +90,14 @@ Revised hashes:
 Sketch-level verification, 3 November 2026 (see audit.txt). Revised hashes:
 ded467e4628b2439d905c682138a14b5c1fb2036eb1a870018a0711ac6b834eb  fractional-phi4-full-space.tm
 262b4b497b5386427e7d5d325155c95da95eccaad7aaa851a4d3d3372841a752  fractional-phi4-full-space.pdf (not committed)
+
+Note on PDF builds (4 November 2026). Headless TeXmacs does not overwrite an
+existing export, so in earlier builds the post-aux export and the later
+passes did not reach the PDF; the recorded PDF hashes are of first-pass
+exports and could carry stale page numbers in the contents (the .tm files
+and their aux data were correct). The export routine now removes the target
+first; the build below was rerun genuinely, its PDF timestamp changing at
+every pass and its text stable from the second pass on.
+The .tm file was unchanged by the rebuild. 49 pages.
+ded467e4628b2439d905c682138a14b5c1fb2036eb1a870018a0711ac6b834eb  fractional-phi4-full-space.tm
+cdbeafb46045a378af712333f88bb45e0f0e7f7e669a98a5d4bfcfe0fac2405d  fractional-phi4-full-space.pdf (not committed)

@@ -199,3 +199,30 @@ Checked in outline only: the limit passage for the heat-leg derivatives
 and the moment bounds behind |E_ij| <= C gamma^2.
 Also: "Holder" corrected to "H\"older" (20 places).
 171 pages, 606 labels, all 1030 references resolved, stable text.
+
+Bibliography - 4 November 2026
+-------------------------------
+The digest had no references. Added a paragraph "Relation to earlier work"
+in Section 1 and 27 references, taken from the curated bibliography of
+complete_proofs/05_scalar_critical/main.tex: Wilson-Fisher and Wilson-Kogut;
+Brydges-Mitter-Scoppola, Abdesselam, Slade, Lohmann-Slade-Wallace and
+Brydges-Guadagni-Mitter; Boue-Dupuis, Barashkov-Gubinelli, Bailleul-
+Chevyrev-Gubinelli, Gubinelli-Meyer, De Vecchi-Fresta-Gubinelli, Duch-
+Gubinelli-Rinaldi and Duch. Methods are cited where used: Polchinski
+(Section 5), Wetterich (Section 6), stochastic localization and standard
+stochastic calculus (Section 4), Ding-Song-Sun, Abdelghani-Bauerschmidt-
+Bodineau-Dagallier and FKG before Theorem 9.1 (stated as not imported),
+Camia-Jiang-Newman in the main theorem (stated as not used), and
+Bakry-Gentil-Ledoux for the concentration estimates of Lemma 15.2.
+Checked against arXiv/publishers: arXiv:2609.08980v2 (ABBD), 2107.09243
+(published as Probab. Theory Relat. Fields 186 (2023) 477-492, used instead
+of "to appear"), 2307.11580, 2303.18112v4, and Probab. Math. Phys. 6 (2025)
+327-437 (Duch). All 27 entries are cited; every citation resolves.
+Note on PDF builds (4 November 2026). Headless TeXmacs does not overwrite an
+existing export, so in earlier builds the post-aux export and the later
+passes did not reach the PDF; the recorded PDF hashes are of first-pass
+exports and could carry stale page numbers in the contents (the .tm files
+and their aux data were correct). The export routine now removes the target
+first; the build below was rerun genuinely, its PDF timestamp changing at
+every pass and its text stable from the second pass on.
+171 pages.

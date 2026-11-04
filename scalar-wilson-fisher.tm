@@ -667,6 +667,10 @@
     <with|par-left|1tab|50.6<space|2spc>Admission of the selected histories
     and relevant forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-145>>
+
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|References>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-146><vspace|0.5fn>
   </table-of-contents>
 
   <new-page*>
@@ -762,6 +766,38 @@
   infrared control. A strictly negative quantitative massless fourth-cumulant
   comparison is a different assertion and is not claimed here. The posterior
   covariance witness proves non-Gaussianity without that stronger bound.
+
+  <paragraph|Relation to earlier work.> The Wilson\UFisher mechanism balances
+  the positive engineering growth of a quartic coupling against a negative
+  quadratic beta-function term<nbsp><cite|WF72|WK74>. In the fractional
+  scalar model, Brydges, Mitter and Scoppola construct a
+  small-<math|\<varepsilon\>> non-Gaussian fixed point with one unstable mass
+  direction for their cutoff polymer renormalization group<nbsp><cite|BMS03>,
+  and Abdesselam constructs a complete discrete trajectory from the Gaussian
+  to that fixed point<nbsp><cite|Abd07>. Further rigorous long-range results
+  include susceptibility and specific-heat exponents<nbsp><cite|Sla18> and
+  critical two-point estimates<nbsp><cite|LSW17>; finite-range covariance
+  decompositions<nbsp><cite|BGM04> provide a related analytic foundation. The
+  comparison with these works is between proof architectures, not an
+  identification of cutoff-dependent fixed-point functionals.
+
+  Scale-dependent stochastic constructions have a substantial literature:
+  Brownian variational representations<nbsp><cite|BD98> underlie the
+  variational and Girsanov approaches to <math|\<Phi\><rsup|4><rsub|3>><nbsp><cite|BG20|BG21>
+  and their infinite-volume versions<nbsp><cite|BG23>; Wilson\UItô diffusions
+  connect scale-Markov equations with the renormalization
+  group<nbsp><cite|BCG23>; and FBSDEs are constructive tools for full-space
+  sine\UGordon<nbsp><cite|GM24> and for subcritical fermionic
+  theories<nbsp><cite|DFG25>. These are methodological precedents, not inputs
+  to the proof. The closest model-level comparison is the parabolic
+  stochastic quantisation of the fractional <math|\<Phi\><rsup|4><rsub|3>>
+  model throughout the subcritical regime by Duch, Gubinelli and
+  Rinaldi<nbsp><cite|DGR23>; in their notation <math|\<beta\>=2*s> and
+  <math|\<varepsilon\>=4*s-3>. It gives non-Gaussian continuum accumulation
+  laws but does not identify the critical fixed point, the connecting
+  trajectory or their uniqueness class studied here. Flow-equation methods
+  for singular stochastic PDEs<nbsp><cite|Duc25a|Duc25b> provide further
+  background.
 
   <paragraph|Logical order of the proof.> Part<nbsp><reference|part:results>
   gives the result and its proof architecture.
@@ -1136,8 +1172,8 @@
       <math|\<varepsilon\><rsup|2>>.
     </enumerate>
 
-    No fourth-Ursell monotonicity theorem is an input to these six
-    conclusions.
+    No fourth-Ursell monotonicity theorem, such as that of Camia, Jiang and
+    Newman<nbsp><cite|CJN23>, is an input to these six conclusions.
   </theorem>
 
   <\render-proof|Proof by assembly of the analytic estimates>
@@ -1360,7 +1396,12 @@
 
   There are three uses of stochastic equations in the argument. They share
   the same Gaussian conditioning mechanism, but their logical roles are
-  different.
+  different. The posterior viewpoint is related to stochastic
+  localization<nbsp><cite|Eld13>, but no log-concavity theorem from that
+  subject is used for the critical quartic priors. The stochastic calculus
+  used throughout (Itô's formula, Doob transforms and changes of measure,
+  Gaussian integration by parts, martingale inequalities and convergence) is
+  standard; see, for example,<nbsp><cite|RY99|Kal21>.
 
   <subsection|Exact field and forecast equations at finite cutoff>
 
@@ -1504,16 +1545,17 @@
   <section|Physical finite cores and the Polchinski
   force><label|sec:physical>
 
-  Work first on a finite-dimensional real Hilbert space <math|E>; a periodic
-  lattice uses its cell-volume inner product. Let <math|Q<rsub|s>> be
-  symmetric, <math|Q<rsub|0>=0>, and <math|<wide|Q|\<dot\>><rsub|s>\<gtr\>0>
-  on <math|<around|(|0,T|)>>. Write <math|S<rsub|s>=Q<rsub|T>-Q<rsub|s>\<gtr\>0>.
-  Initially all coefficients are smooth. Take an even polynomial interaction
-  <math|U> with a strictly positive quartic leading part, allowing an
-  arbitrary quadratic part. More generally the proofs apply whenever the
-  integrals and polynomial moments used below are finite. Finite dimension is
-  essential to this section; none of its bounds is automatically uniform in
-  the cutoff.
+  The scalar flow of this section is the exact renormalization group equation
+  of Polchinski type<nbsp><cite|Pol84>. Work first on a finite-dimensional
+  real Hilbert space <math|E>; a periodic lattice uses its cell-volume inner
+  product. Let <math|Q<rsub|s>> be symmetric, <math|Q<rsub|0>=0>, and
+  <math|<wide|Q|\<dot\>><rsub|s>\<gtr\>0> on <math|<around|(|0,T|)>>. Write
+  <math|S<rsub|s>=Q<rsub|T>-Q<rsub|s>\<gtr\>0>. Initially all coefficients
+  are smooth. Take an even polynomial interaction <math|U> with a strictly
+  positive quartic leading part, allowing an arbitrary quadratic part. More
+  generally the proofs apply whenever the integrals and polynomial moments
+  used below are finite. Finite dimension is essential to this section; none
+  of its bounds is automatically uniform in the cutoff.
 
   Let <math|X<rsub|s>=<big|int><rsub|0><rsup|s><wide|Q|\<dot\>><rsub|u><rsup|1/2>*d*B<rsub|u><rsup|0>>
   and change its path law by the terminal density
@@ -1575,6 +1617,10 @@
 
   <section|Forecast coordinates and the Wetterich force
   equation><label|sec:forecast>
+
+  Legendre transformation of the Polchinski interaction in forecast
+  coordinates gives the effective-action flow of Wetterich<nbsp><cite|Wet93>;
+  the next two results derive it on finite cores.
 
   <\proposition>
     <dueto|Forecast and covariance><label|prop:forecast>At <math|s\<less\>T>,
@@ -1896,6 +1942,14 @@
   and<nbsp><reference|part:cutoffs>.
 
   <subsection|The physical response is dominated by its value at zero>
+
+  For the Ising model, the domination of the covariance under an external
+  field by its zero-field value is the inequality of Ding, Song and
+  Sun<nbsp><cite|DSS23>; an extension to a class of even ferromagnets is
+  given in<nbsp><cite|ABBD26>. Neither result is imported: the theorem below
+  is proved directly for the quartic densities used here. Its first step,
+  association, is the classical consequence of the lattice
+  condition<nbsp><cite|FKG71>.
 
   <\theorem>
     <dueto|Finite-core physical covariance
@@ -4815,9 +4869,11 @@
 
     exists and is strongly log-concave in its <math|z> coordinates.
 
-    Here are the concentration estimates needed below. For the Langevin
-    semigroup of <math|\<Delta\>-\<nabla\>*V\<cdot\>\<nabla\>>, synchronous
-    coupling and <math|V<rprime|''>\<geqslant\>\<kappa\>*I> give
+    Here are the concentration estimates needed below. They are the
+    Bakry\UÉmery estimates for strongly log-concave
+    measures<nbsp><cite|BGL14>; we include the short argument. For the
+    Langevin semigroup of <math|\<Delta\>-\<nabla\>*V\<cdot\>\<nabla\>>,
+    synchronous coupling and <math|V<rprime|''>\<geqslant\>\<kappa\>*I> give
     <math|<around|\||\<nabla\>*P<rsub|t>*F|\|>\<leqslant\>e<rsup|-\<kappa\>*t>*P<rsub|t>*<around|\||\<nabla\>*F|\|>>.
     The stationary variance and entropy identities, integrated in time,
     consequently give
@@ -15802,6 +15858,128 @@
   boundary conditions for the physical families with a fixed initial bare
   coupling. Sections<nbsp><reference|sec:physical-nonlinear-limits>\U<reference|sec:physical-connecting-trajectory>
   pass the nonlinear limits and close the entire-trajectory phase.
+
+  <section*|References>
+
+  <\bib-list|99>
+    <bibitem*|WF72><label|bib-WF72> K. G. Wilson and M. E. Fisher,
+    <em|Critical exponents in 3.99 dimensions>, Phys. Rev. Lett. <strong|28>
+    (1972), 240\U243. <slink|https://doi.org/10.1103/PhysRevLett.28.240>
+
+    <bibitem*|WK74><label|bib-WK74> K. G. Wilson and J. Kogut, <em|The
+    renormalization group and the <math|\<varepsilon\>> expansion>, Phys.
+    Rep. <strong|12> (1974), 75\U199. <slink|https://doi.org/10.1016/0370-1573(74)90023-4>
+
+    <bibitem*|BMS03><label|bib-BMS03> D. C. Brydges, P. K. Mitter and B.
+    Scoppola, <em|Critical <math|<around|(|\<Phi\><rsup|4>|)><rsub|3,\<varepsilon\>>>>,
+    Commun. Math. Phys. <strong|240> (2003), 281\U327.
+    <slink|https://doi.org/10.1007/s00220-003-0895-4>
+
+    <bibitem*|Abd07><label|bib-Abd07> A. Abdesselam, <em|A complete
+    renormalization group trajectory between two fixed points>, Commun. Math.
+    Phys. <strong|276> (2007), 727\U772. <slink|https://doi.org/10.1007/s00220-007-0352-x>
+
+    <bibitem*|BGM04><label|bib-BGM04> D. C. Brydges, G. Guadagni and P. K.
+    Mitter, <em|Finite range decomposition of Gaussian processes>, J. Stat.
+    Phys. <strong|115> (2004), 415\U449. <slink|https://doi.org/10.1023/B:JOSS.0000019818.81237.66>
+
+    <bibitem*|Sla18><label|bib-Sla18> G. Slade, <em|Critical exponents for
+    long-range <math|O<around|(|n|)>> models below the upper critical
+    dimension>, Commun. Math. Phys. <strong|358> (2018), 343\U436.
+    <slink|https://doi.org/10.1007/s00220-017-3024-5>
+
+    <bibitem*|LSW17><label|bib-LSW17> M. Lohmann, G. Slade and B. C. Wallace,
+    <em|Critical two-point function for long-range <math|O<around|(|n|)>>
+    models below the upper critical dimension>, J. Stat. Phys. <strong|169>
+    (2017), 1132\U1161. <slink|https://doi.org/10.1007/s10955-017-1904-x>
+
+    <bibitem*|Pol84><label|bib-Pol84> J. Polchinski, <em|Renormalization and
+    effective lagrangians>, Nucl. Phys. B <strong|231> (1984), 269\U295.
+    <slink|https://doi.org/10.1016/0550-3213(84)90287-6>
+
+    <bibitem*|Wet93><label|bib-Wet93> C. Wetterich, <em|Exact evolution
+    equation for the effective potential>, Phys. Lett. B <strong|301> (1993),
+    90\U94. <slink|https://doi.org/10.1016/0370-2693(93)90726-X>
+
+    <bibitem*|BD98><label|bib-BD98> M. Boué and P. Dupuis, <em|A variational
+    representation for certain functionals of Brownian motion>, Ann. Probab.
+    <strong|26> (1998), 1641\U1659. <slink|https://doi.org/10.1214/aop/1022855876>
+
+    <bibitem*|BG20><label|bib-BG20> N. Barashkov and M. Gubinelli, <em|A
+    variational method for <math|\<Phi\><rsup|4><rsub|3>>>, Duke Math. J.
+    <strong|169> (2020), 3339\U3415. <slink|https://doi.org/10.1215/00127094-2020-0029>
+
+    <bibitem*|BG21><label|bib-BG21> N. Barashkov and M. Gubinelli, <em|The
+    <math|\<Phi\><rsup|4><rsub|3>> measure via Girsanov's theorem>, Electron.
+    J. Probab. <strong|26> (2021), paper 81.
+    <slink|https://doi.org/10.1214/21-EJP635>
+
+    <bibitem*|BG23><label|bib-BG23> N. Barashkov and M. Gubinelli, <em|On the
+    variational method for Euclidean quantum fields in infinite volume>,
+    Probab. Math. Phys. <strong|4> (2023), 761\U801.
+    <slink|https://doi.org/10.2140/pmp.2023.4.761>
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>, arXiv:2307.11580 (2023).
+    <slink|https://arxiv.org/abs/2307.11580>
+
+    <bibitem*|GM24><label|bib-GM24> M. Gubinelli and S.-J. Meyer, <em|The
+    FBSDE approach to sine\UGordon up to <math|6*\<pi\>>>, arXiv:2401.13648.
+    <slink|https://arxiv.org/abs/2401.13648>
+
+    <bibitem*|DFG25><label|bib-DFG25> F. C. De Vecchi, L. Fresta and M.
+    Gubinelli, <em|A stochastic analysis of subcritical Euclidean fermionic
+    field theories>, Ann. Probab. <strong|53> (2025), 906\U966.
+    <slink|https://doi.org/10.1214/24-AOP1714>
+
+    <bibitem*|DGR23><label|bib-DGR23> P. Duch, M. Gubinelli and P. Rinaldi,
+    <em|Parabolic stochastic quantisation of the fractional
+    <math|\<Phi\><rsup|4><rsub|3>> model in the full subcritical regime>,
+    arXiv:2303.18112v4 (2025). <slink|https://arxiv.org/abs/2303.18112>
+
+    <bibitem*|Duc25a><label|bib-Duc25a> P. Duch, <em|Flow equation approach
+    to singular stochastic PDEs>, Probab. Math. Phys. <strong|6> (2025),
+    327\U437. <slink|https://doi.org/10.2140/pmp.2025.6.327>
+
+    <bibitem*|Duc25b><label|bib-Duc25b> P. Duch, <em|Renormalization of
+    singular elliptic stochastic PDEs using flow equation>, Probab. Math.
+    Phys. <strong|6> (2025), 111\U138. <slink|https://doi.org/10.2140/pmp.2025.6.111>
+
+    <bibitem*|Eld13><label|bib-Eld13> R. Eldan, <em|Thin shell implies
+    spectral gap up to polylog via a stochastic localization scheme>, Geom.
+    Funct. Anal. <strong|23> (2013), 532\U569.
+    <slink|https://doi.org/10.1007/s00039-013-0214-y>
+
+    <bibitem*|FKG71><label|bib-FKG71> C. M. Fortuin, P. W. Kasteleyn and J.
+    Ginibre, <em|Correlation inequalities on some partially ordered sets>,
+    Commun. Math. Phys. <strong|22> (1971), 89\U103.
+    <slink|https://doi.org/10.1007/BF01651330>
+
+    <bibitem*|DSS23><label|bib-DSS23> J. Ding, J. Song and R. Sun, <em|A new
+    correlation inequality for Ising models with external fields>, Probab.
+    Theory Relat. Fields <strong|186> (2023), 477\U492.
+    <slink|https://doi.org/10.1007/s00440-022-01132-1>
+
+    <bibitem*|ABBD26><label|bib-ABBD26> O. Abdelghani, R. Bauerschmidt, T.
+    Bodineau and B. Dagallier, <em|The Ding\USong\USun inequality for a class
+    of even ferromagnets>, arXiv:2609.08980v2 (2026).
+    <slink|https://arxiv.org/abs/2609.08980>
+
+    <bibitem*|CJN23><label|bib-CJN23> F. Camia, J. Jiang and C. M. Newman,
+    <em|Monotonicity of Ursell functions in the Ising model>, Commun. Math.
+    Phys. <strong|401> (2023), 2459\U2482.
+    <slink|https://doi.org/10.1007/s00220-023-04693-x>
+
+    <bibitem*|BGL14><label|bib-BGL14> D. Bakry, I. Gentil and M. Ledoux,
+    <em|Analysis and Geometry of Markov Diffusion Operators>, Grundlehren der
+    mathematischen Wissenschaften 348, Springer, 2014.
+
+    <bibitem*|RY99><label|bib-RY99> D. Revuz and M. Yor, <em|Continuous
+    Martingales and Brownian Motion>, third edition, Springer, 1999.
+
+    <bibitem*|Kal21><label|bib-Kal21> O. Kallenberg, <em|Foundations of
+    Modern Probability>, third edition, Springer, 2021.
+  </bib-list>
 </body>
 
 <\initial>
@@ -15823,59 +16001,60 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|I|6>>
-    <associate|auto-10|<tuple|3.4|12>>
-    <associate|auto-100|<tuple|40|118>>
-    <associate|auto-101|<tuple|40.1|118>>
-    <associate|auto-102|<tuple|40.2|120>>
-    <associate|auto-103|<tuple|40.3|121>>
-    <associate|auto-104|<tuple|40.4|122>>
-    <associate|auto-105|<tuple|41|123>>
-    <associate|auto-106|<tuple|42|125>>
-    <associate|auto-107|<tuple|42.1|125>>
-    <associate|auto-108|<tuple|42.2|127>>
-    <associate|auto-109|<tuple|42.3|127>>
+    <associate|auto-10|<tuple|3.4|13>>
+    <associate|auto-100|<tuple|40|117>>
+    <associate|auto-101|<tuple|40.1|117>>
+    <associate|auto-102|<tuple|40.2|118>>
+    <associate|auto-103|<tuple|40.3|119>>
+    <associate|auto-104|<tuple|40.4|121>>
+    <associate|auto-105|<tuple|41|122>>
+    <associate|auto-106|<tuple|42|124>>
+    <associate|auto-107|<tuple|42.1|124>>
+    <associate|auto-108|<tuple|42.2|125>>
+    <associate|auto-109|<tuple|42.3|126>>
     <associate|auto-11|<tuple|3.5|13>>
-    <associate|auto-110|<tuple|42.4|128>>
-    <associate|auto-111|<tuple|42.5|129>>
-    <associate|auto-112|<tuple|43|130>>
-    <associate|auto-113|<tuple|VII|133>>
-    <associate|auto-114|<tuple|44|133>>
-    <associate|auto-115|<tuple|44.1|133>>
-    <associate|auto-116|<tuple|44.2|134>>
-    <associate|auto-117|<tuple|44.3|135>>
-    <associate|auto-118|<tuple|44.4|137>>
-    <associate|auto-119|<tuple|45|138>>
-    <associate|auto-12|<tuple|3.6|13>>
-    <associate|auto-120|<tuple|45.1|138>>
-    <associate|auto-121|<tuple|45.2|141>>
-    <associate|auto-122|<tuple|45.3|143>>
-    <associate|auto-123|<tuple|46|144>>
-    <associate|auto-124|<tuple|46.1|144>>
-    <associate|auto-125|<tuple|46.2|147>>
-    <associate|auto-126|<tuple|46.3|148>>
-    <associate|auto-127|<tuple|47|149>>
-    <associate|auto-128|<tuple|47.1|150>>
-    <associate|auto-129|<tuple|47.2|151>>
-    <associate|auto-13|<tuple|4|13>>
-    <associate|auto-130|<tuple|48|153>>
-    <associate|auto-131|<tuple|48.1|153>>
-    <associate|auto-132|<tuple|48.2|154>>
-    <associate|auto-133|<tuple|48.3|156>>
-    <associate|auto-134|<tuple|49|157>>
-    <associate|auto-135|<tuple|49.1|157>>
-    <associate|auto-136|<tuple|49.2|159>>
-    <associate|auto-137|<tuple|49.3|160>>
-    <associate|auto-138|<tuple|49.4|162>>
-    <associate|auto-139|<tuple|50|163>>
-    <associate|auto-14|<tuple|4.1|13>>
-    <associate|auto-140|<tuple|50.1|164>>
-    <associate|auto-141|<tuple|50.2|165>>
-    <associate|auto-142|<tuple|50.3|166>>
-    <associate|auto-143|<tuple|50.4|167>>
-    <associate|auto-144|<tuple|50.5|168>>
-    <associate|auto-145|<tuple|50.6|170>>
+    <associate|auto-110|<tuple|42.4|127>>
+    <associate|auto-111|<tuple|42.5|128>>
+    <associate|auto-112|<tuple|43|129>>
+    <associate|auto-113|<tuple|VII|132>>
+    <associate|auto-114|<tuple|44|132>>
+    <associate|auto-115|<tuple|44.1|132>>
+    <associate|auto-116|<tuple|44.2|133>>
+    <associate|auto-117|<tuple|44.3|134>>
+    <associate|auto-118|<tuple|44.4|136>>
+    <associate|auto-119|<tuple|45|137>>
+    <associate|auto-12|<tuple|3.6|14>>
+    <associate|auto-120|<tuple|45.1|137>>
+    <associate|auto-121|<tuple|45.2|140>>
+    <associate|auto-122|<tuple|45.3|142>>
+    <associate|auto-123|<tuple|46|143>>
+    <associate|auto-124|<tuple|46.1|143>>
+    <associate|auto-125|<tuple|46.2|146>>
+    <associate|auto-126|<tuple|46.3|147>>
+    <associate|auto-127|<tuple|47|148>>
+    <associate|auto-128|<tuple|47.1|148>>
+    <associate|auto-129|<tuple|47.2|150>>
+    <associate|auto-13|<tuple|4|14>>
+    <associate|auto-130|<tuple|48|152>>
+    <associate|auto-131|<tuple|48.1|152>>
+    <associate|auto-132|<tuple|48.2|153>>
+    <associate|auto-133|<tuple|48.3|155>>
+    <associate|auto-134|<tuple|49|156>>
+    <associate|auto-135|<tuple|49.1|156>>
+    <associate|auto-136|<tuple|49.2|158>>
+    <associate|auto-137|<tuple|49.3|159>>
+    <associate|auto-138|<tuple|49.4|161>>
+    <associate|auto-139|<tuple|50|162>>
+    <associate|auto-14|<tuple|4.1|14>>
+    <associate|auto-140|<tuple|50.1|162>>
+    <associate|auto-141|<tuple|50.2|164>>
+    <associate|auto-142|<tuple|50.3|165>>
+    <associate|auto-143|<tuple|50.4|166>>
+    <associate|auto-144|<tuple|50.5|167>>
+    <associate|auto-145|<tuple|50.6|168>>
+    <associate|auto-146|<tuple|50.18|170>>
     <associate|auto-15|<tuple|4.2|14>>
-    <associate|auto-16|<tuple|4.3|14>>
+    <associate|auto-16|<tuple|4.3|15>>
     <associate|auto-17|<tuple|4.4|15>>
     <associate|auto-18|<tuple|II|16>>
     <associate|auto-19|<tuple|5|16>>
@@ -15883,19 +16062,19 @@
     <associate|auto-20|<tuple|6|16>>
     <associate|auto-21|<tuple|7|18>>
     <associate|auto-22|<tuple|8|18>>
-    <associate|auto-23|<tuple|9|19>>
+    <associate|auto-23|<tuple|9|20>>
     <associate|auto-24|<tuple|9.1|20>>
     <associate|auto-25|<tuple|III|23>>
     <associate|auto-26|<tuple|10|23>>
     <associate|auto-27|<tuple|10.1|23>>
     <associate|auto-28|<tuple|10.2|24>>
     <associate|auto-29|<tuple|11|26>>
-    <associate|auto-3|<tuple|6|7>>
+    <associate|auto-3|<tuple|7|7>>
     <associate|auto-30|<tuple|11.1|26>>
     <associate|auto-31|<tuple|11.2|27>>
     <associate|auto-32|<tuple|11.3|28>>
     <associate|auto-33|<tuple|12|30>>
-    <associate|auto-34|<tuple|12.1|30>>
+    <associate|auto-34|<tuple|12.1|31>>
     <associate|auto-35|<tuple|12.2|32>>
     <associate|auto-36|<tuple|12.3|34>>
     <associate|auto-37|<tuple|12.4|36>>
@@ -15903,7 +16082,7 @@
     <associate|auto-39|<tuple|13|38>>
     <associate|auto-4|<tuple|2|8>>
     <associate|auto-40|<tuple|13.1|38>>
-    <associate|auto-41|<tuple|13.2|38>>
+    <associate|auto-41|<tuple|13.2|39>>
     <associate|auto-42|<tuple|13.3|40>>
     <associate|auto-43|<tuple|13.4|41>>
     <associate|auto-44|<tuple|13.5|42>>
@@ -15912,7 +16091,7 @@
     <associate|auto-47|<tuple|14.2|44>>
     <associate|auto-48|<tuple|14.3|46>>
     <associate|auto-49|<tuple|14.4|48>>
-    <associate|auto-5|<tuple|2.1|8>>
+    <associate|auto-5|<tuple|2.1|9>>
     <associate|auto-50|<tuple|IV|50>>
     <associate|auto-51|<tuple|15|50>>
     <associate|auto-52|<tuple|15.1|50>>
@@ -15923,7 +16102,7 @@
     <associate|auto-57|<tuple|17.1|58>>
     <associate|auto-58|<tuple|17.2|60>>
     <associate|auto-59|<tuple|17.3|62>>
-    <associate|auto-6|<tuple|3|11>>
+    <associate|auto-6|<tuple|3|12>>
     <associate|auto-60|<tuple|18|65>>
     <associate|auto-61|<tuple|V|68>>
     <associate|auto-62|<tuple|19|68>>
@@ -15934,72 +16113,99 @@
     <associate|auto-67|<tuple|24|76>>
     <associate|auto-68|<tuple|25|78>>
     <associate|auto-69|<tuple|26|80>>
-    <associate|auto-7|<tuple|3.1|11>>
+    <associate|auto-7|<tuple|3.1|12>>
     <associate|auto-70|<tuple|27|81>>
-    <associate|auto-71|<tuple|28|82>>
+    <associate|auto-71|<tuple|28|81>>
     <associate|auto-72|<tuple|29|83>>
-    <associate|auto-73|<tuple|30|86>>
-    <associate|auto-74|<tuple|31|88>>
-    <associate|auto-75|<tuple|32|89>>
+    <associate|auto-73|<tuple|30|85>>
+    <associate|auto-74|<tuple|31|87>>
+    <associate|auto-75|<tuple|32|88>>
     <associate|auto-76|<tuple|33|93>>
-    <associate|auto-77|<tuple|VI|95>>
-    <associate|auto-78|<tuple|34|95>>
-    <associate|auto-79|<tuple|34.1|95>>
+    <associate|auto-77|<tuple|VI|94>>
+    <associate|auto-78|<tuple|34|94>>
+    <associate|auto-79|<tuple|34.1|94>>
     <associate|auto-8|<tuple|3.2|12>>
-    <associate|auto-80|<tuple|34.2|96>>
-    <associate|auto-81|<tuple|34.3|97>>
-    <associate|auto-82|<tuple|35|99>>
-    <associate|auto-83|<tuple|35.1|99>>
-    <associate|auto-84|<tuple|35.2|100>>
-    <associate|auto-85|<tuple|35.3|102>>
-    <associate|auto-86|<tuple|36|103>>
-    <associate|auto-87|<tuple|36.1|103>>
-    <associate|auto-88|<tuple|36.2|105>>
-    <associate|auto-89|<tuple|36.3|105>>
-    <associate|auto-9|<tuple|3.3|12>>
-    <associate|auto-90|<tuple|37|107>>
-    <associate|auto-91|<tuple|37.1|107>>
-    <associate|auto-92|<tuple|37.2|109>>
-    <associate|auto-93|<tuple|38|110>>
-    <associate|auto-94|<tuple|38.1|110>>
-    <associate|auto-95|<tuple|38.2|112>>
-    <associate|auto-96|<tuple|39|114>>
-    <associate|auto-97|<tuple|39.1|114>>
-    <associate|auto-98|<tuple|39.2|115>>
-    <associate|auto-99|<tuple|39.3|117>>
+    <associate|auto-80|<tuple|34.2|95>>
+    <associate|auto-81|<tuple|34.3|96>>
+    <associate|auto-82|<tuple|35|98>>
+    <associate|auto-83|<tuple|35.1|98>>
+    <associate|auto-84|<tuple|35.2|99>>
+    <associate|auto-85|<tuple|35.3|101>>
+    <associate|auto-86|<tuple|36|102>>
+    <associate|auto-87|<tuple|36.1|102>>
+    <associate|auto-88|<tuple|36.2|103>>
+    <associate|auto-89|<tuple|36.3|104>>
+    <associate|auto-9|<tuple|3.3|13>>
+    <associate|auto-90|<tuple|37|106>>
+    <associate|auto-91|<tuple|37.1|106>>
+    <associate|auto-92|<tuple|37.2|107>>
+    <associate|auto-93|<tuple|38|109>>
+    <associate|auto-94|<tuple|38.1|109>>
+    <associate|auto-95|<tuple|38.2|111>>
+    <associate|auto-96|<tuple|39|113>>
+    <associate|auto-97|<tuple|39.1|113>>
+    <associate|auto-98|<tuple|39.2|114>>
+    <associate|auto-99|<tuple|39.3|116>>
+    <associate|bib-ABBD26|<tuple|ABBD26|171>>
+    <associate|bib-Abd07|<tuple|Abd07|170>>
+    <associate|bib-BCG23|<tuple|BCG23|171>>
+    <associate|bib-BD98|<tuple|BD98|170>>
+    <associate|bib-BG20|<tuple|BG20|171>>
+    <associate|bib-BG21|<tuple|BG21|171>>
+    <associate|bib-BG23|<tuple|BG23|171>>
+    <associate|bib-BGL14|<tuple|BGL14|171>>
+    <associate|bib-BGM04|<tuple|BGM04|170>>
+    <associate|bib-BMS03|<tuple|BMS03|170>>
+    <associate|bib-CJN23|<tuple|CJN23|171>>
+    <associate|bib-DFG25|<tuple|DFG25|171>>
+    <associate|bib-DGR23|<tuple|DGR23|171>>
+    <associate|bib-DSS23|<tuple|DSS23|171>>
+    <associate|bib-Duc25a|<tuple|Duc25a|171>>
+    <associate|bib-Duc25b|<tuple|Duc25b|171>>
+    <associate|bib-Eld13|<tuple|Eld13|171>>
+    <associate|bib-FKG71|<tuple|FKG71|171>>
+    <associate|bib-GM24|<tuple|GM24|171>>
+    <associate|bib-Kal21|<tuple|Kal21|171>>
+    <associate|bib-LSW17|<tuple|LSW17|170>>
+    <associate|bib-Pol84|<tuple|Pol84|170>>
+    <associate|bib-RY99|<tuple|RY99|171>>
+    <associate|bib-Sla18|<tuple|Sla18|170>>
+    <associate|bib-WF72|<tuple|WF72|170>>
+    <associate|bib-WK74|<tuple|WK74|170>>
+    <associate|bib-Wet93|<tuple|Wet93|170>>
     <associate|cor:causal-profile|<tuple|22.4|73>>
     <associate|cor:continuum-wilson-fisher-fixed-point|<tuple|13.5|43>>
     <associate|cor:full-reference-forcing|<tuple|32.4|92>>
-    <associate|cor:intrinsic-charge-preservation|<tuple|42.7|129>>
-    <associate|cor:intrinsic-response-carrier|<tuple|34.3|97>>
-    <associate|cor:intrinsic-susceptibility-recovery|<tuple|43.2|131>>
-    <associate|cor:moving-joint-bootstrap|<tuple|46.6|149>>
-    <associate|cor:moving-matched-feedback|<tuple|46.5|148>>
+    <associate|cor:intrinsic-charge-preservation|<tuple|42.7|128>>
+    <associate|cor:intrinsic-response-carrier|<tuple|34.3|96>>
+    <associate|cor:intrinsic-susceptibility-recovery|<tuple|43.2|130>>
+    <associate|cor:moving-joint-bootstrap|<tuple|46.6|147>>
+    <associate|cor:moving-matched-feedback|<tuple|46.5|147>>
     <associate|cor:physical-centered-moments|<tuple|9.2|22>>
     <associate|cor:physical-entire-critical-flow|<tuple|12.6|37>>
-    <associate|cor:physical-functional-comparison|<tuple|50.11|171>>
+    <associate|cor:physical-functional-comparison|<tuple|50.11|169>>
     <associate|cor:physical-heat-field-identity|<tuple|17.4|64>>
     <associate|cor:physical-horizon-compatibility|<tuple|11.6|30>>
     <associate|cor:physical-selected-future|<tuple|10.4|26>>
-    <associate|cor:physical-selected-mass-unique|<tuple|11.5|29>>
-    <associate|cor:physical-weak-green|<tuple|50.8|169>>
-    <associate|cor:physical-weak-thermal-future|<tuple|49.8|163>>
+    <associate|cor:physical-selected-mass-unique|<tuple|11.5|30>>
+    <associate|cor:physical-weak-green|<tuple|50.8|168>>
+    <associate|cor:physical-weak-thermal-future|<tuple|49.8|162>>
     <associate|cor:profile-coercive|<tuple|23.2|75>>
-    <associate|cor:unit-entry-mass-faces|<tuple|47.3|152>>
-    <associate|def:main-admitted-class|<tuple|2.1|9>>
+    <associate|cor:unit-entry-mass-faces|<tuple|47.3|151>>
+    <associate|def:main-admitted-class|<tuple|2.1|10>>
     <associate|eq:approx-coordinate|<tuple|19.3|68>>
     <associate|eq:bounded-profile-hessian|<tuple|25.4|79>>
     <associate|eq:causal-profile|<tuple|22.8|73>>
-    <associate|eq:coarse-reference-vertices|<tuple|32.1|89>>
-    <associate|eq:complete-defect|<tuple|26.1|81>>
-    <associate|eq:completed-reference|<tuple|24.2|77>>
+    <associate|eq:coarse-reference-vertices|<tuple|32.1|88>>
+    <associate|eq:complete-defect|<tuple|26.1|80>>
+    <associate|eq:completed-reference|<tuple|24.2|76>>
     <associate|eq:completed-response|<tuple|24.5|77>>
     <associate|eq:completion-hessian|<tuple|24.6|77>>
-    <associate|eq:completion-mass|<tuple|24.3|77>>
+    <associate|eq:completion-mass|<tuple|24.3|76>>
     <associate|eq:completion-scales|<tuple|24.1|76>>
-    <associate|eq:completion-second|<tuple|24.4|77>>
-    <associate|eq:completion-time-derivative|<tuple|24.7|78>>
-    <associate|eq:continuum-admitted-class|<tuple|2.3|9>>
+    <associate|eq:completion-second|<tuple|24.4|76>>
+    <associate|eq:completion-time-derivative|<tuple|24.7|77>>
+    <associate|eq:continuum-admitted-class|<tuple|2.3|10>>
     <associate|eq:continuum-average-coordinate|<tuple|13.3|39>>
     <associate|eq:continuum-background-budget|<tuple|13.1|38>>
     <associate|eq:continuum-bare-coordinate-semigroup|<tuple|13.2|39>>
@@ -16011,177 +16217,177 @@
     <associate|eq:continuum-thermal-comparison|<tuple|13.7|41>>
     <associate|eq:defect|<tuple|19.2|68>>
     <associate|eq:ds|<tuple|7.1|18>>
-    <associate|eq:error-fbsde|<tuple|19.4|69>>
+    <associate|eq:error-fbsde|<tuple|19.4|68>>
     <associate|eq:exact-remainder|<tuple|20.4|70>>
-    <associate|eq:field-background-norm|<tuple|28.1|82>>
-    <associate|eq:force-loop-factors|<tuple|31.2|88>>
-    <associate|eq:force-loop-identity|<tuple|31.1|88>>
-    <associate|eq:force-loop-split|<tuple|32.4|90>>
+    <associate|eq:field-background-norm|<tuple|28.1|81>>
+    <associate|eq:force-loop-factors|<tuple|31.2|87>>
+    <associate|eq:force-loop-identity|<tuple|31.1|87>>
+    <associate|eq:force-loop-split|<tuple|32.4|89>>
     <associate|eq:force-projector|<tuple|28.4|83>>
-    <associate|eq:force-reconstruction|<tuple|28.3|83>>
-    <associate|eq:forecast|<tuple|6.1|16>>
+    <associate|eq:force-reconstruction|<tuple|28.3|82>>
+    <associate|eq:forecast|<tuple|6.1|17>>
     <associate|eq:forecast-cone-doubling|<tuple|9.3|21>>
     <associate|eq:forecast-pde|<tuple|6.4|17>>
     <associate|eq:forecast-response|<tuple|6.2|17>>
     <associate|eq:forecast-sde|<tuple|6.3|17>>
     <associate|eq:full-reference-forcing|<tuple|32.8|92>>
-    <associate|eq:gaussian-covariance|<tuple|21.2|71>>
+    <associate|eq:gaussian-covariance|<tuple|21.2|70>>
     <associate|eq:innovation|<tuple|19.1|68>>
-    <associate|eq:intrinsic-additive-noise|<tuple|37.7|108>>
-    <associate|eq:intrinsic-amplitude-norm|<tuple|36.7|105>>
-    <associate|eq:intrinsic-averaged-evolution|<tuple|40.8|120>>
-    <associate|eq:intrinsic-averaged-feedback|<tuple|42.10|128>>
-    <associate|eq:intrinsic-averaged-residual-mild|<tuple|42.9|127>>
-    <associate|eq:intrinsic-charge-error|<tuple|42.13|129>>
-    <associate|eq:intrinsic-charge-velocity|<tuple|42.12|129>>
-    <associate|eq:intrinsic-coarse-fine-gluing|<tuple|39.4|116>>
-    <associate|eq:intrinsic-coarse-kernels|<tuple|35.7|102>>
-    <associate|eq:intrinsic-coordinate-comparison|<tuple|41.3|123>>
-    <associate|eq:intrinsic-coordinate-contraction|<tuple|37.3|107>>
-    <associate|eq:intrinsic-coordinate-moments|<tuple|37.4|107>>
-    <associate|eq:intrinsic-cosh-barrier|<tuple|35.5|101>>
-    <associate|eq:intrinsic-cosh-inequality|<tuple|35.4|100>>
-    <associate|eq:intrinsic-covariance-evolution|<tuple|35.1|99>>
-    <associate|eq:intrinsic-covariance-moments|<tuple|35.3|100>>
-    <associate|eq:intrinsic-cumulant-recursion|<tuple|34.2|95>>
-    <associate|eq:intrinsic-feedback-defect|<tuple|42.14|129>>
-    <associate|eq:intrinsic-fifth-residual-products|<tuple|39.9|117>>
-    <associate|eq:intrinsic-fifth-stability|<tuple|36.9|106>>
-    <associate|eq:intrinsic-force-third|<tuple|34.4|96>>
-    <associate|eq:intrinsic-fourth-comparison|<tuple|34.11|97>>
-    <associate|eq:intrinsic-frame|<tuple|34.1|95>>
-    <associate|eq:intrinsic-free-compensation|<tuple|40.9|121>>
-    <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|120>>
-    <associate|eq:intrinsic-free-response|<tuple|40.1|119>>
-    <associate|eq:intrinsic-full-lower-bounds|<tuple|43.2|130>>
-    <associate|eq:intrinsic-full-radius|<tuple|43.1|130>>
-    <associate|eq:intrinsic-gaussian-background|<tuple|41.1|123>>
-    <associate|eq:intrinsic-gaussian-background-small|<tuple|41.2|123>>
-    <associate|eq:intrinsic-gaussian-lower|<tuple|40.11|122>>
-    <associate|eq:intrinsic-gaussian-residual|<tuple|42.8|127>>
-    <associate|eq:intrinsic-gaussian-stability|<tuple|40.10|121>>
-    <associate|eq:intrinsic-generator|<tuple|34.3|95>>
-    <associate|eq:intrinsic-heat-chart|<tuple|36.2|103>>
-    <associate|eq:intrinsic-heated-carrier|<tuple|36.6|105>>
-    <associate|eq:intrinsic-heated-duhamel|<tuple|36.5|104>>
-    <associate|eq:intrinsic-heated-forecast|<tuple|36.3|104>>
-    <associate|eq:intrinsic-heated-response|<tuple|36.4|104>>
-    <associate|eq:intrinsic-hessian-feedback|<tuple|42.15|129>>
-    <associate|eq:intrinsic-interpolation|<tuple|35.6|102>>
-    <associate|eq:intrinsic-jet-hierarchy|<tuple|34.5|96>>
-    <associate|eq:intrinsic-kernel-gluing|<tuple|39.3|115>>
-    <associate|eq:intrinsic-leading-velocities|<tuple|42.11|129>>
-    <associate|eq:intrinsic-low-forcing|<tuple|34.6|96>>
-    <associate|eq:intrinsic-moving-affine|<tuple|44.1|133>>
-    <associate|eq:intrinsic-moving-averaging|<tuple|44.4|134>>
-    <associate|eq:intrinsic-moving-evolution|<tuple|44.2|133>>
-    <associate|eq:intrinsic-moving-gap|<tuple|44.8|136>>
-    <associate|eq:intrinsic-moving-gaussian-limit|<tuple|44.10|137>>
-    <associate|eq:intrinsic-moving-generator|<tuple|44.3|133>>
-    <associate|eq:intrinsic-moving-heat|<tuple|36.1|103>>
-    <associate|eq:intrinsic-moving-projection|<tuple|44.6|136>>
-    <associate|eq:intrinsic-moving-residual-mild|<tuple|44.9|137>>
-    <associate|eq:intrinsic-moving-splitting|<tuple|44.5|134>>
-    <associate|eq:intrinsic-moving-stable-mild|<tuple|44.7|136>>
-    <associate|eq:intrinsic-multiplier-spatial-tail|<tuple|39.6|116>>
-    <associate|eq:intrinsic-multiplier-time-factors|<tuple|39.5|116>>
-    <associate|eq:intrinsic-pair-duhamel|<tuple|34.12|98>>
-    <associate|eq:intrinsic-pair-generator|<tuple|34.9|97>>
-    <associate|eq:intrinsic-pair-hierarchy|<tuple|34.10|97>>
-    <associate|eq:intrinsic-parameter-matrix|<tuple|42.3|126>>
-    <associate|eq:intrinsic-parameter-modes|<tuple|42.2|125>>
-    <associate|eq:intrinsic-physical-residual|<tuple|39.8|117>>
-    <associate|eq:intrinsic-poly-large|<tuple|37.6|108>>
-    <associate|eq:intrinsic-poly-u|<tuple|37.5|108>>
-    <associate|eq:intrinsic-poly-weight|<tuple|37.1|107>>
-    <associate|eq:intrinsic-polynomial-lower|<tuple|40.12|122>>
-    <associate|eq:intrinsic-principal-bound|<tuple|36.8|106>>
-    <associate|eq:intrinsic-reference-coarse|<tuple|39.1|115>>
-    <associate|eq:intrinsic-reference-comparison|<tuple|34.13|98>>
-    <associate|eq:intrinsic-reference-fine|<tuple|42.1|125>>
-    <associate|eq:intrinsic-reference-gaussian-difference|<tuple|42.4|126>>
-    <associate|eq:intrinsic-reference-killed-vertex|<tuple|39.2|115>>
-    <associate|eq:intrinsic-relevant-projection|<tuple|40.7|120>>
-    <associate|eq:intrinsic-residual-nonlinearity|<tuple|42.7|127>>
-    <associate|eq:intrinsic-response-background-insertion|<tuple|41.5|124>>
-    <associate|eq:intrinsic-response-carrier|<tuple|34.8|97>>
-    <associate|eq:intrinsic-root-moderation|<tuple|37.2|107>>
-    <associate|eq:intrinsic-spatial-multiplier|<tuple|39.7|116>>
-    <associate|eq:intrinsic-stationary-covariance|<tuple|40.2|119>>
-    <associate|eq:intrinsic-stationary-split|<tuple|40.3|119>>
-    <associate|eq:intrinsic-strong-norm|<tuple|40.4|120>>
-    <associate|eq:intrinsic-susceptibility-margin|<tuple|43.6|132>>
-    <associate|eq:intrinsic-susceptibility-recovery|<tuple|43.5|131>>
-    <associate|eq:intrinsic-susceptibility-strip|<tuple|35.2|100>>
-    <associate|eq:intrinsic-tensor-duhamel|<tuple|34.7|96>>
-    <associate|eq:intrinsic-tensor-gaussian-comparison|<tuple|41.4|124>>
-    <associate|eq:intrinsic-unmatched-forcing|<tuple|42.5|127>>
-    <associate|eq:intrinsic-velocity-free-bounds|<tuple|42.6|127>>
-    <associate|eq:intrinsic-weighted-large|<tuple|37.10|109>>
-    <associate|eq:intrinsic-weighted-principal|<tuple|37.9|109>>
-    <associate|eq:intrinsic-weighted-tensor-norm|<tuple|37.8|109>>
-    <associate|eq:intrinsic-wick-modes|<tuple|40.6|120>>
-    <associate|eq:intrinsic-window-inequality|<tuple|43.3|131>>
-    <associate|eq:intrinsic-window-initial|<tuple|43.4|131>>
-    <associate|eq:kinetic-scaling|<tuple|8.2|18>>
-    <associate|eq:linear-semigroup|<tuple|21.3|71>>
+    <associate|eq:intrinsic-additive-noise|<tuple|37.7|107>>
+    <associate|eq:intrinsic-amplitude-norm|<tuple|36.7|104>>
+    <associate|eq:intrinsic-averaged-evolution|<tuple|40.8|119>>
+    <associate|eq:intrinsic-averaged-feedback|<tuple|42.10|127>>
+    <associate|eq:intrinsic-averaged-residual-mild|<tuple|42.9|126>>
+    <associate|eq:intrinsic-charge-error|<tuple|42.13|127>>
+    <associate|eq:intrinsic-charge-velocity|<tuple|42.12|127>>
+    <associate|eq:intrinsic-coarse-fine-gluing|<tuple|39.4|114>>
+    <associate|eq:intrinsic-coarse-kernels|<tuple|35.7|101>>
+    <associate|eq:intrinsic-coordinate-comparison|<tuple|41.3|122>>
+    <associate|eq:intrinsic-coordinate-contraction|<tuple|37.3|106>>
+    <associate|eq:intrinsic-coordinate-moments|<tuple|37.4|106>>
+    <associate|eq:intrinsic-cosh-barrier|<tuple|35.5|100>>
+    <associate|eq:intrinsic-cosh-inequality|<tuple|35.4|99>>
+    <associate|eq:intrinsic-covariance-evolution|<tuple|35.1|98>>
+    <associate|eq:intrinsic-covariance-moments|<tuple|35.3|99>>
+    <associate|eq:intrinsic-cumulant-recursion|<tuple|34.2|94>>
+    <associate|eq:intrinsic-feedback-defect|<tuple|42.14|128>>
+    <associate|eq:intrinsic-fifth-residual-products|<tuple|39.9|116>>
+    <associate|eq:intrinsic-fifth-stability|<tuple|36.9|105>>
+    <associate|eq:intrinsic-force-third|<tuple|34.4|95>>
+    <associate|eq:intrinsic-fourth-comparison|<tuple|34.11|96>>
+    <associate|eq:intrinsic-frame|<tuple|34.1|94>>
+    <associate|eq:intrinsic-free-compensation|<tuple|40.9|119>>
+    <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|119>>
+    <associate|eq:intrinsic-free-response|<tuple|40.1|117>>
+    <associate|eq:intrinsic-full-lower-bounds|<tuple|43.2|129>>
+    <associate|eq:intrinsic-full-radius|<tuple|43.1|129>>
+    <associate|eq:intrinsic-gaussian-background|<tuple|41.1|122>>
+    <associate|eq:intrinsic-gaussian-background-small|<tuple|41.2|122>>
+    <associate|eq:intrinsic-gaussian-lower|<tuple|40.11|121>>
+    <associate|eq:intrinsic-gaussian-residual|<tuple|42.8|126>>
+    <associate|eq:intrinsic-gaussian-stability|<tuple|40.10|120>>
+    <associate|eq:intrinsic-generator|<tuple|34.3|94>>
+    <associate|eq:intrinsic-heat-chart|<tuple|36.2|102>>
+    <associate|eq:intrinsic-heated-carrier|<tuple|36.6|104>>
+    <associate|eq:intrinsic-heated-duhamel|<tuple|36.5|103>>
+    <associate|eq:intrinsic-heated-forecast|<tuple|36.3|102>>
+    <associate|eq:intrinsic-heated-response|<tuple|36.4|103>>
+    <associate|eq:intrinsic-hessian-feedback|<tuple|42.15|128>>
+    <associate|eq:intrinsic-interpolation|<tuple|35.6|101>>
+    <associate|eq:intrinsic-jet-hierarchy|<tuple|34.5|95>>
+    <associate|eq:intrinsic-kernel-gluing|<tuple|39.3|114>>
+    <associate|eq:intrinsic-leading-velocities|<tuple|42.11|127>>
+    <associate|eq:intrinsic-low-forcing|<tuple|34.6|95>>
+    <associate|eq:intrinsic-moving-affine|<tuple|44.1|132>>
+    <associate|eq:intrinsic-moving-averaging|<tuple|44.4|133>>
+    <associate|eq:intrinsic-moving-evolution|<tuple|44.2|132>>
+    <associate|eq:intrinsic-moving-gap|<tuple|44.8|135>>
+    <associate|eq:intrinsic-moving-gaussian-limit|<tuple|44.10|136>>
+    <associate|eq:intrinsic-moving-generator|<tuple|44.3|132>>
+    <associate|eq:intrinsic-moving-heat|<tuple|36.1|102>>
+    <associate|eq:intrinsic-moving-projection|<tuple|44.6|135>>
+    <associate|eq:intrinsic-moving-residual-mild|<tuple|44.9|136>>
+    <associate|eq:intrinsic-moving-splitting|<tuple|44.5|133>>
+    <associate|eq:intrinsic-moving-stable-mild|<tuple|44.7|135>>
+    <associate|eq:intrinsic-multiplier-spatial-tail|<tuple|39.6|115>>
+    <associate|eq:intrinsic-multiplier-time-factors|<tuple|39.5|115>>
+    <associate|eq:intrinsic-pair-duhamel|<tuple|34.12|97>>
+    <associate|eq:intrinsic-pair-generator|<tuple|34.9|96>>
+    <associate|eq:intrinsic-pair-hierarchy|<tuple|34.10|96>>
+    <associate|eq:intrinsic-parameter-matrix|<tuple|42.3|124>>
+    <associate|eq:intrinsic-parameter-modes|<tuple|42.2|124>>
+    <associate|eq:intrinsic-physical-residual|<tuple|39.8|116>>
+    <associate|eq:intrinsic-poly-large|<tuple|37.6|106>>
+    <associate|eq:intrinsic-poly-u|<tuple|37.5|106>>
+    <associate|eq:intrinsic-poly-weight|<tuple|37.1|106>>
+    <associate|eq:intrinsic-polynomial-lower|<tuple|40.12|121>>
+    <associate|eq:intrinsic-principal-bound|<tuple|36.8|105>>
+    <associate|eq:intrinsic-reference-coarse|<tuple|39.1|113>>
+    <associate|eq:intrinsic-reference-comparison|<tuple|34.13|97>>
+    <associate|eq:intrinsic-reference-fine|<tuple|42.1|124>>
+    <associate|eq:intrinsic-reference-gaussian-difference|<tuple|42.4|124>>
+    <associate|eq:intrinsic-reference-killed-vertex|<tuple|39.2|113>>
+    <associate|eq:intrinsic-relevant-projection|<tuple|40.7|119>>
+    <associate|eq:intrinsic-residual-nonlinearity|<tuple|42.7|126>>
+    <associate|eq:intrinsic-response-background-insertion|<tuple|41.5|123>>
+    <associate|eq:intrinsic-response-carrier|<tuple|34.8|96>>
+    <associate|eq:intrinsic-root-moderation|<tuple|37.2|106>>
+    <associate|eq:intrinsic-spatial-multiplier|<tuple|39.7|115>>
+    <associate|eq:intrinsic-stationary-covariance|<tuple|40.2|117>>
+    <associate|eq:intrinsic-stationary-split|<tuple|40.3|117>>
+    <associate|eq:intrinsic-strong-norm|<tuple|40.4|118>>
+    <associate|eq:intrinsic-susceptibility-margin|<tuple|43.6|130>>
+    <associate|eq:intrinsic-susceptibility-recovery|<tuple|43.5|130>>
+    <associate|eq:intrinsic-susceptibility-strip|<tuple|35.2|99>>
+    <associate|eq:intrinsic-tensor-duhamel|<tuple|34.7|95>>
+    <associate|eq:intrinsic-tensor-gaussian-comparison|<tuple|41.4|123>>
+    <associate|eq:intrinsic-unmatched-forcing|<tuple|42.5|125>>
+    <associate|eq:intrinsic-velocity-free-bounds|<tuple|42.6|125>>
+    <associate|eq:intrinsic-weighted-large|<tuple|37.10|108>>
+    <associate|eq:intrinsic-weighted-principal|<tuple|37.9|108>>
+    <associate|eq:intrinsic-weighted-tensor-norm|<tuple|37.8|107>>
+    <associate|eq:intrinsic-wick-modes|<tuple|40.6|119>>
+    <associate|eq:intrinsic-window-inequality|<tuple|43.3|130>>
+    <associate|eq:intrinsic-window-initial|<tuple|43.4|130>>
+    <associate|eq:kinetic-scaling|<tuple|8.2|19>>
+    <associate|eq:linear-semigroup|<tuple|21.3|70>>
     <associate|eq:linearized|<tuple|21.1|70>>
-    <associate|eq:local-remainder-comparison|<tuple|30.4|87>>
-    <associate|eq:local-remainder-force|<tuple|30.3|87>>
+    <associate|eq:local-remainder-comparison|<tuple|30.4|86>>
+    <associate|eq:local-remainder-force|<tuple|30.3|86>>
     <associate|eq:local-remainder-tv|<tuple|30.2|86>>
-    <associate|eq:local-resolvent-jets|<tuple|30.1|86>>
+    <associate|eq:local-resolvent-jets|<tuple|30.1|85>>
     <associate|eq:loop-coefficients|<tuple|20.1|69>>
     <associate|eq:loop-split-resolvents|<tuple|32.7|91>>
     <associate|eq:main-connection-bounds|<tuple|2.4|10>>
     <associate|eq:main-direct-budget|<tuple|2.2|9>>
     <associate|eq:moreau|<tuple|6.5|17>>
-    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|145>>
-    <associate|eq:moving-causal-charges|<tuple|46.1|144>>
-    <associate|eq:moving-causal-matching|<tuple|46.9|147>>
-    <associate|eq:moving-core-cutoff-identity|<tuple|45.14|143>>
-    <associate|eq:moving-cubic-profile-charge|<tuple|46.7|146>>
-    <associate|eq:moving-field-covariance-bounds|<tuple|45.2|139>>
-    <associate|eq:moving-field-evolution|<tuple|45.3|139>>
-    <associate|eq:moving-local-chart|<tuple|46.4|145>>
-    <associate|eq:moving-loop-coefficients|<tuple|45.1|138>>
-    <associate|eq:moving-matched-feedback|<tuple|46.12|148>>
-    <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|148>>
-    <associate|eq:moving-matching-comparison|<tuple|46.10|147>>
-    <associate|eq:moving-matching-derivative|<tuple|46.11|147>>
-    <associate|eq:moving-memory-comparison|<tuple|46.2|144>>
-    <associate|eq:moving-profile-charge-time|<tuple|46.8|146>>
-    <associate|eq:moving-profile-measures|<tuple|45.5|140>>
-    <associate|eq:moving-profile-memory|<tuple|45.8|141>>
-    <associate|eq:moving-profile-moments|<tuple|45.7|140>>
-    <associate|eq:moving-profile-positive|<tuple|45.6|140>>
-    <associate|eq:moving-reference-defect|<tuple|45.12|143>>
-    <associate|eq:moving-reference-intrinsic-forcing|<tuple|45.13|143>>
-    <associate|eq:moving-reference-matrix|<tuple|46.3|145>>
-    <associate|eq:moving-reference-profile|<tuple|45.4|140>>
-    <associate|eq:moving-reference-reception|<tuple|45.10|141>>
-    <associate|eq:moving-reference-response|<tuple|45.9|141>>
-    <associate|eq:moving-reference-scalars|<tuple|45.11|143>>
-    <associate|eq:moving-reference-time-mean|<tuple|46.6|146>>
+    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|144>>
+    <associate|eq:moving-causal-charges|<tuple|46.1|143>>
+    <associate|eq:moving-causal-matching|<tuple|46.9|146>>
+    <associate|eq:moving-core-cutoff-identity|<tuple|45.14|142>>
+    <associate|eq:moving-cubic-profile-charge|<tuple|46.7|145>>
+    <associate|eq:moving-field-covariance-bounds|<tuple|45.2|138>>
+    <associate|eq:moving-field-evolution|<tuple|45.3|138>>
+    <associate|eq:moving-local-chart|<tuple|46.4|144>>
+    <associate|eq:moving-loop-coefficients|<tuple|45.1|137>>
+    <associate|eq:moving-matched-feedback|<tuple|46.12|147>>
+    <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|147>>
+    <associate|eq:moving-matching-comparison|<tuple|46.10|146>>
+    <associate|eq:moving-matching-derivative|<tuple|46.11|146>>
+    <associate|eq:moving-memory-comparison|<tuple|46.2|143>>
+    <associate|eq:moving-profile-charge-time|<tuple|46.8|145>>
+    <associate|eq:moving-profile-measures|<tuple|45.5|139>>
+    <associate|eq:moving-profile-memory|<tuple|45.8|140>>
+    <associate|eq:moving-profile-moments|<tuple|45.7|139>>
+    <associate|eq:moving-profile-positive|<tuple|45.6|139>>
+    <associate|eq:moving-reference-defect|<tuple|45.12|142>>
+    <associate|eq:moving-reference-intrinsic-forcing|<tuple|45.13|142>>
+    <associate|eq:moving-reference-matrix|<tuple|46.3|144>>
+    <associate|eq:moving-reference-profile|<tuple|45.4|139>>
+    <associate|eq:moving-reference-reception|<tuple|45.10|140>>
+    <associate|eq:moving-reference-response|<tuple|45.9|140>>
+    <associate|eq:moving-reference-scalars|<tuple|45.11|142>>
+    <associate|eq:moving-reference-time-mean|<tuple|46.6|145>>
     <associate|eq:moving-weak-bound|<tuple|29.7|85>>
-    <associate|eq:moving-weak-identity|<tuple|29.6|85>>
+    <associate|eq:moving-weak-identity|<tuple|29.6|84>>
     <associate|eq:noise-convex|<tuple|7.2|18>>
-    <associate|eq:nonlinear-defect|<tuple|26.2|81>>
-    <associate|eq:one-jump-loop|<tuple|32.5|90>>
-    <associate|eq:pair-weak-jets|<tuple|29.1|84>>
-    <associate|eq:pair-weak-tail|<tuple|29.2|84>>
-    <associate|eq:physical-average-coordinate|<tuple|50.3|164>>
-    <associate|eq:physical-averaged-beta|<tuple|49.13|162>>
-    <associate|eq:physical-averaged-coordinates|<tuple|49.9|160>>
-    <associate|eq:physical-averaged-difference-bound|<tuple|49.15|162>>
-    <associate|eq:physical-averaged-differences|<tuple|49.14|162>>
-    <associate|eq:physical-averaged-size|<tuple|49.10|160>>
-    <associate|eq:physical-averaged-stable-difference|<tuple|49.16|162>>
+    <associate|eq:nonlinear-defect|<tuple|26.2|80>>
+    <associate|eq:one-jump-loop|<tuple|32.5|89>>
+    <associate|eq:pair-weak-jets|<tuple|29.1|83>>
+    <associate|eq:pair-weak-tail|<tuple|29.2|83>>
+    <associate|eq:physical-average-coordinate|<tuple|50.3|163>>
+    <associate|eq:physical-averaged-beta|<tuple|49.13|161>>
+    <associate|eq:physical-averaged-coordinates|<tuple|49.9|159>>
+    <associate|eq:physical-averaged-difference-bound|<tuple|49.15|161>>
+    <associate|eq:physical-averaged-differences|<tuple|49.14|161>>
+    <associate|eq:physical-averaged-size|<tuple|49.10|159>>
+    <associate|eq:physical-averaged-stable-difference|<tuple|49.16|161>>
     <associate|eq:physical-boundary-intermediate|<tuple|11.9|29>>
     <associate|eq:physical-boundary-three-rows|<tuple|11.8|29>>
     <associate|eq:physical-cell-heat|<tuple|12.2|31>>
     <associate|eq:physical-cell-moderation|<tuple|12.1|31>>
     <associate|eq:physical-centered-moments|<tuple|9.4|22>>
-    <associate|eq:physical-centered-score|<tuple|49.8|160>>
+    <associate|eq:physical-centered-score|<tuple|49.8|159>>
     <associate|eq:physical-charge-expansion|<tuple|10.1|23>>
     <associate|eq:physical-common-coupling|<tuple|11.4|27>>
     <associate|eq:physical-common-logistic|<tuple|11.3|27>>
@@ -16198,18 +16404,18 @@
     <associate|eq:physical-connection-thermal-relative|<tuple|14.13|48>>
     <associate|eq:physical-direct-compact-bound|<tuple|12.6|35>>
     <associate|eq:physical-direct-limit-bounds|<tuple|12.7|35>>
-    <associate|eq:physical-enlarged-admission|<tuple|50.16|170>>
-    <associate|eq:physical-enlarged-gaussian-gap|<tuple|50.5|165>>
-    <associate|eq:physical-enlarged-principal|<tuple|50.11|168>>
-    <associate|eq:physical-enlarged-weak-norm|<tuple|50.1|164>>
+    <associate|eq:physical-enlarged-admission|<tuple|50.16|169>>
+    <associate|eq:physical-enlarged-gaussian-gap|<tuple|50.5|164>>
+    <associate|eq:physical-enlarged-principal|<tuple|50.11|166>>
+    <associate|eq:physical-enlarged-weak-norm|<tuple|50.1|162>>
     <associate|eq:physical-entire-critical-flow|<tuple|12.10|37>>
     <associate|eq:physical-entire-phase-profile|<tuple|14.1|44>>
     <associate|eq:physical-fbsde|<tuple|5.3|16>>
-    <associate|eq:physical-finite-wick-mehler|<tuple|50.4|165>>
+    <associate|eq:physical-finite-wick-mehler|<tuple|50.4|164>>
     <associate|eq:physical-forecast-cone|<tuple|9.1|20>>
-    <associate|eq:physical-fourth-forcing-derivative|<tuple|50.8|167>>
-    <associate|eq:physical-fourth-paired-principal|<tuple|50.7|166>>
-    <associate|eq:physical-functional-comparison|<tuple|50.18|171>>
+    <associate|eq:physical-fourth-forcing-derivative|<tuple|50.8|165>>
+    <associate|eq:physical-fourth-paired-principal|<tuple|50.7|165>>
+    <associate|eq:physical-functional-comparison|<tuple|50.18|169>>
     <associate|eq:physical-heat-covariance-expansion|<tuple|18.5|66>>
     <associate|eq:physical-heat-covariance-fluctuation|<tuple|18.4|66>>
     <associate|eq:physical-heat-ds|<tuple|17.16|64>>
@@ -16220,7 +16426,7 @@
     <associate|eq:physical-heat-input|<tuple|17.4|59>>
     <associate|eq:physical-heat-input-root-moments|<tuple|18.1|65>>
     <associate|eq:physical-heat-limit-brackets|<tuple|17.13|63>>
-    <associate|eq:physical-heat-noise-tail|<tuple|17.7|61>>
+    <associate|eq:physical-heat-noise-tail|<tuple|17.7|62>>
     <associate|eq:physical-heat-observation|<tuple|17.2|58>>
     <associate|eq:physical-heat-observation-kernels|<tuple|17.1|58>>
     <associate|eq:physical-heat-polchinski|<tuple|17.10|62>>
@@ -16257,18 +16463,18 @@
     <associate|eq:physical-massless-phase-scaling|<tuple|16.2|55>>
     <associate|eq:physical-massless-weak-fourth|<tuple|16.7|57>>
     <associate|eq:physical-mean-increment|<tuple|9.2|20>>
-    <associate|eq:physical-moving-loop-conversion|<tuple|49.12|161>>
-    <associate|eq:physical-moving-wick-table|<tuple|49.11|161>>
+    <associate|eq:physical-moving-loop-conversion|<tuple|49.12|160>>
+    <associate|eq:physical-moving-wick-table|<tuple|49.11|160>>
     <associate|eq:physical-nonlinear-mild-limit|<tuple|12.9|36>>
-    <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|169>>
+    <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|167>>
     <associate|eq:physical-phase-loop-range|<tuple|14.4|45>>
     <associate|eq:physical-phase-reciprocal|<tuple|14.2|44>>
-    <associate|eq:physical-projected-weak-equation|<tuple|50.12|168>>
+    <associate|eq:physical-projected-weak-equation|<tuple|50.12|167>>
     <associate|eq:physical-relative-quartic|<tuple|11.5|28>>
     <associate|eq:physical-rooted-norm-compactness|<tuple|12.5|34>>
-    <associate|eq:physical-score-localization|<tuple|49.6|159>>
-    <associate|eq:physical-score-variance|<tuple|49.5|159>>
-    <associate|eq:physical-second-response|<tuple|50.6|166>>
+    <associate|eq:physical-score-localization|<tuple|49.6|158>>
+    <associate|eq:physical-score-variance|<tuple|49.5|158>>
+    <associate|eq:physical-second-response|<tuple|50.6|165>>
     <associate|eq:physical-selected-future|<tuple|10.7|26>>
     <associate|eq:physical-selected-mass|<tuple|10.8|26>>
     <associate|eq:physical-selected-terminal|<tuple|10.6|24>>
@@ -16278,137 +16484,137 @@
     <associate|eq:physical-thermal-evolution|<tuple|10.2|23>>
     <associate|eq:physical-thermal-forcing|<tuple|10.3|23>>
     <associate|eq:physical-thermal-outward|<tuple|10.5|24>>
-    <associate|eq:physical-two-rate-coordinate|<tuple|50.10|167>>
+    <associate|eq:physical-two-rate-coordinate|<tuple|50.10|166>>
     <associate|eq:physical-uniform-ir-jets|<tuple|16.4|56>>
-    <associate|eq:physical-weak-background|<tuple|50.2|164>>
-    <associate|eq:physical-weak-embedding|<tuple|49.2|158>>
-    <associate|eq:physical-weak-forcing|<tuple|50.9|167>>
-    <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|158>>
-    <associate|eq:physical-weak-green|<tuple|50.15|169>>
-    <associate|eq:physical-weak-moments|<tuple|49.3|158>>
-    <associate|eq:physical-weak-norm|<tuple|49.1|157>>
-    <associate|eq:physical-weak-relevant-forcing|<tuple|50.17|170>>
-    <associate|eq:physical-weak-scalar-projection|<tuple|49.7|160>>
-    <associate|eq:physical-weak-short-interval|<tuple|50.14|169>>
-    <associate|eq:physical-weak-thermal-future|<tuple|49.17|163>>
+    <associate|eq:physical-weak-background|<tuple|50.2|163>>
+    <associate|eq:physical-weak-embedding|<tuple|49.2|156>>
+    <associate|eq:physical-weak-forcing|<tuple|50.9|166>>
+    <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|157>>
+    <associate|eq:physical-weak-green|<tuple|50.15|168>>
+    <associate|eq:physical-weak-moments|<tuple|49.3|156>>
+    <associate|eq:physical-weak-norm|<tuple|49.1|156>>
+    <associate|eq:physical-weak-relevant-forcing|<tuple|50.17|169>>
+    <associate|eq:physical-weak-scalar-projection|<tuple|49.7|158>>
+    <associate|eq:physical-weak-short-interval|<tuple|50.14|167>>
+    <associate|eq:physical-weak-thermal-future|<tuple|49.17|162>>
     <associate|eq:physical-wetterich|<tuple|8.3|19>>
     <associate|eq:polchinski-force|<tuple|5.2|16>>
-    <associate|eq:precision|<tuple|2.1|8>>
-    <associate|eq:precision-derivative|<tuple|8.1|18>>
+    <associate|eq:precision|<tuple|2.1|9>>
+    <associate|eq:precision-derivative|<tuple|8.1|19>>
     <associate|eq:profile-charge|<tuple|22.4|72>>
     <associate|eq:profile-coercive|<tuple|23.8|75>>
     <associate|eq:profile-covariance-sign|<tuple|23.7|75>>
-    <associate|eq:profile-jump-moments|<tuple|23.4|75>>
+    <associate|eq:profile-jump-moments|<tuple|23.4|74>>
     <associate|eq:profile-jump2|<tuple|23.2|74>>
     <associate|eq:profile-jump4|<tuple|23.1|74>>
     <associate|eq:profile-mass-shift|<tuple|23.3|74>>
     <associate|eq:profile-mild|<tuple|22.9|73>>
-    <associate|eq:profile-positive|<tuple|23.5|75>>
-    <associate|eq:profile-reference-force|<tuple|23.6|75>>
-    <associate|eq:profile-response-obstruction|<tuple|23.9|76>>
+    <associate|eq:profile-positive|<tuple|23.5|74>>
+    <associate|eq:profile-reference-force|<tuple|23.6|74>>
+    <associate|eq:profile-response-obstruction|<tuple|23.9|75>>
     <associate|eq:profile-split|<tuple|22.5|72>>
     <associate|eq:profile-symbol|<tuple|22.10|73>>
-    <associate|eq:profile-symbol-bound|<tuple|22.11|74>>
+    <associate|eq:profile-symbol-bound|<tuple|22.11|73>>
     <associate|eq:profile-wick4|<tuple|22.3|72>>
     <associate|eq:profile2-decay|<tuple|22.7|72>>
     <associate|eq:profile4-decay|<tuple|22.6|72>>
-    <associate|eq:quartic-kernel-transport|<tuple|29.5|85>>
+    <associate|eq:quartic-kernel-transport|<tuple|29.5|84>>
     <associate|eq:quartic-profile|<tuple|20.3|70>>
     <associate|eq:reference-charge-conditions|<tuple|32.9|92>>
-    <associate|eq:reference-composed-defect|<tuple|38.9|113>>
+    <associate|eq:reference-composed-defect|<tuple|38.9|111>>
     <associate|eq:reference-decomposition|<tuple|20.2|70>>
-    <associate|eq:reference-defect-density|<tuple|38.12|114>>
-    <associate|eq:reference-defect-partitions|<tuple|38.11|113>>
-    <associate|eq:reference-defect-raw-jets|<tuple|38.8|112>>
-    <associate|eq:reference-fine-norm|<tuple|29.3|85>>
-    <associate|eq:reference-heated-response-jets|<tuple|38.3|111>>
-    <associate|eq:reference-intrinsic-defect|<tuple|38.10|113>>
-    <associate|eq:reference-inverse-envelope|<tuple|38.2|110>>
-    <associate|eq:reference-inverse-tree|<tuple|38.6|111>>
-    <associate|eq:reference-mean-C4|<tuple|38.5|111>>
-    <associate|eq:reference-mean-equation|<tuple|38.1|110>>
-    <associate|eq:reference-response-density|<tuple|38.4|111>>
-    <associate|eq:reference-spatial-chain|<tuple|38.7|112>>
-    <associate|eq:reference-time-bounds|<tuple|29.4|85>>
-    <associate|eq:reference-velocity|<tuple|32.10|93>>
-    <associate|eq:reference-velocity-denominator|<tuple|32.12|93>>
-    <associate|eq:reference-velocity-split|<tuple|32.11|93>>
+    <associate|eq:reference-defect-density|<tuple|38.12|112>>
+    <associate|eq:reference-defect-partitions|<tuple|38.11|112>>
+    <associate|eq:reference-defect-raw-jets|<tuple|38.8|111>>
+    <associate|eq:reference-fine-norm|<tuple|29.3|84>>
+    <associate|eq:reference-heated-response-jets|<tuple|38.3|110>>
+    <associate|eq:reference-intrinsic-defect|<tuple|38.10|112>>
+    <associate|eq:reference-inverse-envelope|<tuple|38.2|109>>
+    <associate|eq:reference-inverse-tree|<tuple|38.6|110>>
+    <associate|eq:reference-mean-C4|<tuple|38.5|110>>
+    <associate|eq:reference-mean-equation|<tuple|38.1|109>>
+    <associate|eq:reference-response-density|<tuple|38.4|110>>
+    <associate|eq:reference-spatial-chain|<tuple|38.7|111>>
+    <associate|eq:reference-time-bounds|<tuple|29.4|84>>
+    <associate|eq:reference-velocity|<tuple|32.10|92>>
+    <associate|eq:reference-velocity-denominator|<tuple|32.12|92>>
+    <associate|eq:reference-velocity-split|<tuple|32.11|92>>
     <associate|eq:remainder-ball|<tuple|20.5|70>>
     <associate|eq:rescaled-action|<tuple|8.4|19>>
     <associate|eq:rescaled-force|<tuple|8.5|19>>
-    <associate|eq:response-base|<tuple|25.2|79>>
-    <associate|eq:response-derivative|<tuple|25.5|80>>
+    <associate|eq:response-base|<tuple|25.2|78>>
+    <associate|eq:response-derivative|<tuple|25.5|79>>
     <associate|eq:response-majorant|<tuple|25.3|79>>
     <associate|eq:response-moments|<tuple|25.1|78>>
-    <associate|eq:response-translation|<tuple|32.2|89>>
-    <associate|eq:rooted-nonlinear-loop|<tuple|32.6|91>>
-    <associate|eq:smooth-relative-hessian|<tuple|26.3|81>>
-    <associate|eq:startup-entry-time|<tuple|48.8|156>>
-    <associate|eq:startup-initial-window|<tuple|48.5|155>>
-    <associate|eq:startup-linear-window|<tuple|48.9|156>>
-    <associate|eq:startup-physical-family|<tuple|48.1|153>>
-    <associate|eq:startup-quadratic|<tuple|48.4|155>>
-    <associate|eq:startup-quartic-error|<tuple|48.6|155>>
-    <associate|eq:startup-short|<tuple|48.2|154>>
-    <associate|eq:startup-small-coefficients|<tuple|48.3|154>>
-    <associate|eq:startup-transient|<tuple|48.7|156>>
-    <associate|eq:stationary-increments|<tuple|22.1|72>>
-    <associate|eq:translation-resolvent-jets|<tuple|32.3|89>>
-    <associate|eq:unit-entry-charges|<tuple|47.9|152>>
-    <associate|eq:unit-entry-coordinates|<tuple|47.7|151>>
-    <associate|eq:unit-entry-law|<tuple|47.1|149>>
-    <associate|eq:unit-entry-local-moments|<tuple|47.4|150>>
-    <associate|eq:unit-entry-quadratic|<tuple|47.6|151>>
-    <associate|eq:unit-entry-response|<tuple|47.3|150>>
-    <associate|eq:unit-entry-second-parameter|<tuple|47.2|150>>
-    <associate|eq:unit-entry-susceptibility|<tuple|47.8|152>>
-    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|150>>
-    <associate|eq:weak-force-norm|<tuple|28.2|83>>
-    <associate|eq:weak-test-norm|<tuple|27.1|82>>
+    <associate|eq:response-translation|<tuple|32.2|88>>
+    <associate|eq:rooted-nonlinear-loop|<tuple|32.6|90>>
+    <associate|eq:smooth-relative-hessian|<tuple|26.3|80>>
+    <associate|eq:startup-entry-time|<tuple|48.8|155>>
+    <associate|eq:startup-initial-window|<tuple|48.5|154>>
+    <associate|eq:startup-linear-window|<tuple|48.9|155>>
+    <associate|eq:startup-physical-family|<tuple|48.1|152>>
+    <associate|eq:startup-quadratic|<tuple|48.4|154>>
+    <associate|eq:startup-quartic-error|<tuple|48.6|154>>
+    <associate|eq:startup-short|<tuple|48.2|153>>
+    <associate|eq:startup-small-coefficients|<tuple|48.3|153>>
+    <associate|eq:startup-transient|<tuple|48.7|155>>
+    <associate|eq:stationary-increments|<tuple|22.1|71>>
+    <associate|eq:translation-resolvent-jets|<tuple|32.3|88>>
+    <associate|eq:unit-entry-charges|<tuple|47.9|151>>
+    <associate|eq:unit-entry-coordinates|<tuple|47.7|150>>
+    <associate|eq:unit-entry-law|<tuple|47.1|148>>
+    <associate|eq:unit-entry-local-moments|<tuple|47.4|149>>
+    <associate|eq:unit-entry-quadratic|<tuple|47.6|150>>
+    <associate|eq:unit-entry-response|<tuple|47.3|149>>
+    <associate|eq:unit-entry-second-parameter|<tuple|47.2|149>>
+    <associate|eq:unit-entry-susceptibility|<tuple|47.8|150>>
+    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|149>>
+    <associate|eq:weak-force-norm|<tuple|28.2|82>>
+    <associate|eq:weak-test-norm|<tuple|27.1|81>>
     <associate|eq:wetterich|<tuple|6.6|17>>
     <associate|eq:wick-biquartic|<tuple|22.2|72>>
     <associate|eq:wick-modes|<tuple|21.5|71>>
     <associate|eq:wick-variance|<tuple|21.4|71>>
     <associate|eq:wilson-convolution|<tuple|5.1|16>>
-    <associate|lem:completion-moments|<tuple|24.1|77>>
+    <associate|lem:completion-moments|<tuple|24.1|76>>
     <associate|lem:continuum-coordinate-realization|<tuple|13.1|39>>
     <associate|lem:continuum-score-comparison|<tuple|13.2|40>>
     <associate|lem:field-reception|<tuple|28.1|82>>
     <associate|lem:innovation|<tuple|19.1|68>>
-    <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|116>>
-    <associate|lem:intrinsic-coordinate-comparison|<tuple|41.1|123>>
-    <associate|lem:intrinsic-covariance-evolution|<tuple|35.1|99>>
-    <associate|lem:intrinsic-free-compensation|<tuple|40.3|121>>
-    <associate|lem:intrinsic-free-gaussian|<tuple|40.1|119>>
-    <associate|lem:intrinsic-heat-interpolation|<tuple|35.4|102>>
-    <associate|lem:intrinsic-initial-moment|<tuple|35.3|101>>
-    <associate|lem:intrinsic-lower-recovery|<tuple|40.5|122>>
-    <associate|lem:intrinsic-moving-averaging|<tuple|44.2|134>>
-    <associate|lem:intrinsic-moving-leaves|<tuple|44.3|135>>
-    <associate|lem:intrinsic-poly-reception|<tuple|37.1|107>>
-    <associate|lem:intrinsic-reference-coarse|<tuple|39.1|115>>
-    <associate|lem:intrinsic-reference-fine|<tuple|42.1|125>>
-    <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|127>>
-    <associate|lem:local-resolvent-jets|<tuple|30.1|86>>
+    <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|114>>
+    <associate|lem:intrinsic-coordinate-comparison|<tuple|41.1|122>>
+    <associate|lem:intrinsic-covariance-evolution|<tuple|35.1|98>>
+    <associate|lem:intrinsic-free-compensation|<tuple|40.3|119>>
+    <associate|lem:intrinsic-free-gaussian|<tuple|40.1|117>>
+    <associate|lem:intrinsic-heat-interpolation|<tuple|35.4|101>>
+    <associate|lem:intrinsic-initial-moment|<tuple|35.3|100>>
+    <associate|lem:intrinsic-lower-recovery|<tuple|40.5|121>>
+    <associate|lem:intrinsic-moving-averaging|<tuple|44.2|133>>
+    <associate|lem:intrinsic-moving-leaves|<tuple|44.3|134>>
+    <associate|lem:intrinsic-poly-reception|<tuple|37.1|106>>
+    <associate|lem:intrinsic-reference-coarse|<tuple|39.1|113>>
+    <associate|lem:intrinsic-reference-fine|<tuple|42.1|124>>
+    <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|125>>
+    <associate|lem:local-resolvent-jets|<tuple|30.1|85>>
     <associate|lem:logistic|<tuple|33.1|93>>
     <associate|lem:loops|<tuple|20.1|69>>
-    <associate|lem:moving-cubic-profile-charge|<tuple|46.3|146>>
-    <associate|lem:moving-memory-comparison|<tuple|46.1|144>>
-    <associate|lem:moving-reference-calculus|<tuple|45.3|141>>
-    <associate|lem:moving-reference-fine|<tuple|46.2|145>>
-    <associate|lem:moving-reference-kernels|<tuple|45.1|139>>
-    <associate|lem:one-jump-loop|<tuple|32.2|90>>
-    <associate|lem:pair-weak-jets|<tuple|29.1|84>>
-    <associate|lem:physical-averaged-size|<tuple|49.5|160>>
+    <associate|lem:moving-cubic-profile-charge|<tuple|46.3|145>>
+    <associate|lem:moving-memory-comparison|<tuple|46.1|143>>
+    <associate|lem:moving-reference-calculus|<tuple|45.3|140>>
+    <associate|lem:moving-reference-fine|<tuple|46.2|144>>
+    <associate|lem:moving-reference-kernels|<tuple|45.1|138>>
+    <associate|lem:one-jump-loop|<tuple|32.2|89>>
+    <associate|lem:pair-weak-jets|<tuple|29.1|83>>
+    <associate|lem:physical-averaged-size|<tuple|49.5|159>>
     <associate|lem:physical-cell-heat|<tuple|12.1|31>>
     <associate|lem:physical-common-coupling|<tuple|11.2|27>>
     <associate|lem:physical-connection-centers|<tuple|14.2|44>>
     <associate|lem:physical-direct-limit-bounds|<tuple|12.4|35>>
-    <associate|lem:physical-enlarged-pairs|<tuple|50.1|164>>
-    <associate|lem:physical-enlarged-principal|<tuple|50.6|168>>
+    <associate|lem:physical-enlarged-pairs|<tuple|50.1|163>>
+    <associate|lem:physical-enlarged-principal|<tuple|50.6|166>>
     <associate|lem:physical-entire-phase-profile|<tuple|14.1|44>>
-    <associate|lem:physical-finite-wick-mehler|<tuple|50.2|165>>
-    <associate|lem:physical-fourth-paired-principal|<tuple|50.4|166>>
+    <associate|lem:physical-finite-wick-mehler|<tuple|50.2|164>>
+    <associate|lem:physical-fourth-paired-principal|<tuple|50.4|165>>
     <associate|lem:physical-heat-input-limit|<tuple|17.1|59>>
     <associate|lem:physical-heat-prior-diagonal|<tuple|16.4|57>>
     <associate|lem:physical-heat-quadratic-noise|<tuple|18.2|66>>
@@ -16416,28 +16622,28 @@
     <associate|lem:physical-initial-mass-comparison|<tuple|11.1|26>>
     <associate|lem:physical-ir-riesz|<tuple|15.1|50>>
     <associate|lem:physical-ir-tilt|<tuple|15.2|51>>
-    <associate|lem:physical-moving-score|<tuple|49.3|159>>
-    <associate|lem:physical-moving-wick-table|<tuple|49.6|161>>
+    <associate|lem:physical-moving-score|<tuple|49.3|158>>
+    <associate|lem:physical-moving-wick-table|<tuple|49.6|160>>
     <associate|lem:physical-relative-quartic|<tuple|11.3|28>>
     <associate|lem:physical-rooted-norm-compactness|<tuple|12.3|34>>
     <associate|lem:physical-thermal-charge|<tuple|10.1|23>>
     <associate|lem:physical-thermal-faces|<tuple|10.2|24>>
     <associate|lem:physical-translate-recompactness|<tuple|14.4|46>>
-    <associate|lem:physical-weak-forcing|<tuple|50.5|167>>
-    <associate|lem:physical-weak-recovery|<tuple|49.1|158>>
-    <associate|lem:physical-weak-relevant-forcing|<tuple|50.10|170>>
-    <associate|lem:reference-defect-raw-jets|<tuple|38.3|112>>
-    <associate|lem:reference-heated-regularity|<tuple|38.2|111>>
-    <associate|lem:regulator|<tuple|8.1|18>>
+    <associate|lem:physical-weak-forcing|<tuple|50.5|166>>
+    <associate|lem:physical-weak-recovery|<tuple|49.1|156>>
+    <associate|lem:physical-weak-relevant-forcing|<tuple|50.10|169>>
+    <associate|lem:reference-defect-raw-jets|<tuple|38.3|111>>
+    <associate|lem:reference-heated-regularity|<tuple|38.2|110>>
+    <associate|lem:regulator|<tuple|8.1|19>>
     <associate|lem:response-moments|<tuple|25.1|78>>
-    <associate|lem:response-translation-jets|<tuple|32.1|89>>
-    <associate|lem:smooth-relative-hessian|<tuple|26.2|81>>
-    <associate|lem:startup-physical-continuation|<tuple|48.1|153>>
-    <associate|lem:startup-window-bounds|<tuple|48.2|154>>
-    <associate|lem:stationary-increments|<tuple|22.1|72>>
-    <associate|lem:unit-entry-parameter-trees|<tuple|47.1|150>>
-    <associate|part:cutoffs|<tuple|VII|133>>
-    <associate|part:intrinsic|<tuple|VI|95>>
+    <associate|lem:response-translation-jets|<tuple|32.1|88>>
+    <associate|lem:smooth-relative-hessian|<tuple|26.2|80>>
+    <associate|lem:startup-physical-continuation|<tuple|48.1|152>>
+    <associate|lem:startup-window-bounds|<tuple|48.2|153>>
+    <associate|lem:stationary-increments|<tuple|22.1|71>>
+    <associate|lem:unit-entry-parameter-trees|<tuple|47.1|148>>
+    <associate|part:cutoffs|<tuple|VII|132>>
+    <associate|part:intrinsic|<tuple|VI|94>>
     <associate|part:massless|<tuple|IV|50>>
     <associate|part:physical|<tuple|II|16>>
     <associate|part:reference|<tuple|V|68>>
@@ -16445,114 +16651,114 @@
     <associate|part:trajectory|<tuple|III|23>>
     <associate|prop:complete-defect|<tuple|26.1|80>>
     <associate|prop:field|<tuple|7.1|18>>
-    <associate|prop:force-loop-identity|<tuple|31.1|88>>
-    <associate|prop:forecast|<tuple|6.1|16>>
-    <associate|prop:intrinsic-averaged-feedback|<tuple|42.4|128>>
-    <associate|prop:intrinsic-forecast-calculus|<tuple|34.1|95>>
-    <associate|prop:intrinsic-gaussian-residual|<tuple|42.3|127>>
-    <associate|prop:intrinsic-heated-equations|<tuple|36.1|104>>
-    <associate|prop:intrinsic-moving-affine|<tuple|44.1|133>>
-    <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|137>>
-    <associate|prop:intrinsic-moving-residual-mild|<tuple|44.6|137>>
-    <associate|prop:intrinsic-physical-residual|<tuple|39.4|117>>
-    <associate|prop:intrinsic-relevant-projection|<tuple|40.2|120>>
+    <associate|prop:force-loop-identity|<tuple|31.1|87>>
+    <associate|prop:forecast|<tuple|6.1|17>>
+    <associate|prop:intrinsic-averaged-feedback|<tuple|42.4|127>>
+    <associate|prop:intrinsic-forecast-calculus|<tuple|34.1|94>>
+    <associate|prop:intrinsic-gaussian-residual|<tuple|42.3|126>>
+    <associate|prop:intrinsic-heated-equations|<tuple|36.1|102>>
+    <associate|prop:intrinsic-moving-affine|<tuple|44.1|132>>
+    <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|136>>
+    <associate|prop:intrinsic-moving-residual-mild|<tuple|44.6|136>>
+    <associate|prop:intrinsic-physical-residual|<tuple|39.4|116>>
+    <associate|prop:intrinsic-relevant-projection|<tuple|40.2|119>>
     <associate|prop:linear|<tuple|21.1|71>>
-    <associate|prop:moving-reference-profile|<tuple|45.2|140>>
+    <associate|prop:moving-reference-profile|<tuple|45.2|139>>
     <associate|prop:physical-ir-cauchy|<tuple|15.3|53>>
     <associate|prop:physical-massless-correlation|<tuple|16.3|57>>
     <associate|prop:physical-uniform-ir-jets|<tuple|16.2|56>>
-    <associate|prop:physical-weak-admission|<tuple|50.9|170>>
+    <associate|prop:physical-weak-admission|<tuple|50.9|168>>
     <associate|prop:polchinski|<tuple|5.1|16>>
     <associate|prop:profile-high-frequency|<tuple|22.5|73>>
     <associate|prop:profile-positive|<tuple|23.1|74>>
-    <associate|prop:profile-response-obstruction|<tuple|23.3|76>>
+    <associate|prop:profile-response-obstruction|<tuple|23.3|75>>
     <associate|prop:profile-split|<tuple|22.2|72>>
     <associate|prop:reference-defect|<tuple|20.2|70>>
-    <associate|prop:reference-periodic-inverse|<tuple|38.1|110>>
-    <associate|prop:reference-velocity|<tuple|32.5|93>>
+    <associate|prop:reference-periodic-inverse|<tuple|38.1|109>>
+    <associate|prop:reference-velocity|<tuple|32.5|92>>
     <associate|prop:rescaled|<tuple|8.2|19>>
-    <associate|prop:response-comparison|<tuple|25.3|80>>
+    <associate|prop:response-comparison|<tuple|25.3|79>>
     <associate|sec:complete-defect|<tuple|26|80>>
     <associate|sec:completion|<tuple|24|76>>
-    <associate|sec:corpus-notation|<tuple|6|7>>
+    <associate|sec:corpus-notation|<tuple|7|7>>
     <associate|sec:error|<tuple|19|68>>
     <associate|sec:field|<tuple|7|18>>
-    <associate|sec:force-loop-remainder|<tuple|31|88>>
-    <associate|sec:force-space|<tuple|28|82>>
+    <associate|sec:force-loop-remainder|<tuple|31|87>>
+    <associate|sec:force-space|<tuple|28|81>>
     <associate|sec:forecast|<tuple|6|16>>
-    <associate|sec:full-reference-bound|<tuple|32|89>>
-    <associate|sec:intrinsic-charge-feedback|<tuple|42|125>>
-    <associate|sec:intrinsic-full-radius|<tuple|43|130>>
-    <associate|sec:intrinsic-gaussian|<tuple|40|118>>
-    <associate|sec:intrinsic-gaussian-comparison|<tuple|41|123>>
-    <associate|sec:intrinsic-heat-transport|<tuple|36|103>>
-    <associate|sec:intrinsic-moving-gaussian|<tuple|44|133>>
-    <associate|sec:intrinsic-moving-reference|<tuple|45|138>>
-    <associate|sec:intrinsic-physical-tensors|<tuple|34|95>>
-    <associate|sec:intrinsic-polynomial|<tuple|37|107>>
-    <associate|sec:intrinsic-spatial-multiplier|<tuple|39|114>>
+    <associate|sec:full-reference-bound|<tuple|32|88>>
+    <associate|sec:intrinsic-charge-feedback|<tuple|42|124>>
+    <associate|sec:intrinsic-full-radius|<tuple|43|129>>
+    <associate|sec:intrinsic-gaussian|<tuple|40|117>>
+    <associate|sec:intrinsic-gaussian-comparison|<tuple|41|122>>
+    <associate|sec:intrinsic-heat-transport|<tuple|36|102>>
+    <associate|sec:intrinsic-moving-gaussian|<tuple|44|132>>
+    <associate|sec:intrinsic-moving-reference|<tuple|45|137>>
+    <associate|sec:intrinsic-physical-tensors|<tuple|34|94>>
+    <associate|sec:intrinsic-polynomial|<tuple|37|106>>
+    <associate|sec:intrinsic-spatial-multiplier|<tuple|39|113>>
     <associate|sec:linear|<tuple|21|70>>
     <associate|sec:loops|<tuple|20|69>>
-    <associate|sec:moving-causal-matching|<tuple|46|144>>
+    <associate|sec:moving-causal-matching|<tuple|46|143>>
     <associate|sec:moving-weak-defect|<tuple|29|83>>
     <associate|sec:physical|<tuple|5|16>>
-    <associate|sec:physical-averaged-comparison|<tuple|49|157>>
+    <associate|sec:physical-averaged-comparison|<tuple|49|156>>
     <associate|sec:physical-boundary-comparison|<tuple|11|26>>
     <associate|sec:physical-connecting-trajectory|<tuple|14|44>>
     <associate|sec:physical-continuum-rigidity|<tuple|13|38>>
     <associate|sec:physical-heat-nongaussian|<tuple|18|65>>
     <associate|sec:physical-heat-realization|<tuple|17|58>>
     <associate|sec:physical-infrared-removal|<tuple|15|50>>
-    <associate|sec:physical-intrinsic|<tuple|9|19>>
+    <associate|sec:physical-intrinsic|<tuple|9|20>>
     <associate|sec:physical-mass-selection|<tuple|10|23>>
     <associate|sec:physical-massless-connection|<tuple|16|55>>
     <associate|sec:physical-nonlinear-limits|<tuple|12|30>>
-    <associate|sec:physical-nonlinear-weak|<tuple|50|163>>
-    <associate|sec:physical-spatial|<tuple|35|99>>
-    <associate|sec:physical-startup|<tuple|48|153>>
-    <associate|sec:physical-unit-entry|<tuple|47|149>>
+    <associate|sec:physical-nonlinear-weak|<tuple|50|162>>
+    <associate|sec:physical-spatial|<tuple|35|98>>
+    <associate|sec:physical-startup|<tuple|48|152>>
+    <associate|sec:physical-unit-entry|<tuple|47|148>>
     <associate|sec:plan|<tuple|2|8>>
     <associate|sec:profile|<tuple|22|71>>
     <associate|sec:profile-global|<tuple|23|74>>
-    <associate|sec:reader-fbsde|<tuple|4|13>>
+    <associate|sec:reader-fbsde|<tuple|4|14>>
     <associate|sec:reader-overview|<tuple|1|6>>
-    <associate|sec:reader-proof-map|<tuple|3|11>>
-    <associate|sec:reference-intrinsic-reception|<tuple|38|110>>
+    <associate|sec:reader-proof-map|<tuple|3|12>>
+    <associate|sec:reference-intrinsic-reception|<tuple|38|109>>
     <associate|sec:regulator|<tuple|8|18>>
     <associate|sec:response-kernel|<tuple|25|78>>
-    <associate|sec:rooted-local-remainder|<tuple|30|86>>
+    <associate|sec:rooted-local-remainder|<tuple|30|85>>
     <associate|sec:scalar|<tuple|33|93>>
     <associate|sec:weak-kernels|<tuple|27|81>>
     <associate|thm:completion-response|<tuple|24.2|77>>
     <associate|thm:continuum-critical-rigidity|<tuple|13.4|42>>
     <associate|thm:continuum-physical-comparison|<tuple|13.3|41>>
-    <associate|thm:error-fbsde|<tuple|19.2|69>>
+    <associate|thm:error-fbsde|<tuple|19.2|68>>
     <associate|thm:forecast-force|<tuple|6.2|17>>
-    <associate|thm:intrinsic-charge-velocity|<tuple|42.5|129>>
-    <associate|thm:intrinsic-coarse-kernels|<tuple|35.5|102>>
-    <associate|thm:intrinsic-covariance-moments|<tuple|35.2|100>>
-    <associate|thm:intrinsic-fifth-stability|<tuple|36.3|106>>
-    <associate|thm:intrinsic-full-radius|<tuple|43.1|130>>
-    <associate|thm:intrinsic-gaussian-stability|<tuple|40.4|121>>
-    <associate|thm:intrinsic-heated-carrier|<tuple|36.2|105>>
-    <associate|thm:intrinsic-moving-gap|<tuple|44.5|136>>
-    <associate|thm:intrinsic-moving-projection|<tuple|44.4|136>>
-    <associate|thm:intrinsic-physical-comparison|<tuple|34.4|97>>
-    <associate|thm:intrinsic-spatial-multiplier|<tuple|39.3|116>>
-    <associate|thm:intrinsic-tensor-gaussian-comparison|<tuple|41.2|124>>
-    <associate|thm:intrinsic-tensor-transport|<tuple|34.2|96>>
-    <associate|thm:intrinsic-weighted-transport|<tuple|37.2|109>>
-    <associate|thm:main-continuous-trajectory|<tuple|2.2|9>>
-    <associate|thm:moving-causal-matching|<tuple|46.4|147>>
-    <associate|thm:moving-reference-forcing|<tuple|45.4|143>>
-    <associate|thm:moving-weak-defect|<tuple|29.2|85>>
-    <associate|thm:physical-averaged-scalar-comparison|<tuple|49.7|162>>
+    <associate|thm:intrinsic-charge-velocity|<tuple|42.5|127>>
+    <associate|thm:intrinsic-coarse-kernels|<tuple|35.5|101>>
+    <associate|thm:intrinsic-covariance-moments|<tuple|35.2|99>>
+    <associate|thm:intrinsic-fifth-stability|<tuple|36.3|105>>
+    <associate|thm:intrinsic-full-radius|<tuple|43.1|129>>
+    <associate|thm:intrinsic-gaussian-stability|<tuple|40.4|120>>
+    <associate|thm:intrinsic-heated-carrier|<tuple|36.2|104>>
+    <associate|thm:intrinsic-moving-gap|<tuple|44.5|135>>
+    <associate|thm:intrinsic-moving-projection|<tuple|44.4|135>>
+    <associate|thm:intrinsic-physical-comparison|<tuple|34.4|96>>
+    <associate|thm:intrinsic-spatial-multiplier|<tuple|39.3|115>>
+    <associate|thm:intrinsic-tensor-gaussian-comparison|<tuple|41.2|123>>
+    <associate|thm:intrinsic-tensor-transport|<tuple|34.2|95>>
+    <associate|thm:intrinsic-weighted-transport|<tuple|37.2|108>>
+    <associate|thm:main-continuous-trajectory|<tuple|2.2|10>>
+    <associate|thm:moving-causal-matching|<tuple|46.4|146>>
+    <associate|thm:moving-reference-forcing|<tuple|45.4|142>>
+    <associate|thm:moving-weak-defect|<tuple|29.2|84>>
+    <associate|thm:physical-averaged-scalar-comparison|<tuple|49.7|161>>
     <associate|thm:physical-boundary-comparison|<tuple|11.4|28>>
     <associate|thm:physical-connection-endpoints|<tuple|14.5|46>>
     <associate|thm:physical-connection-existence|<tuple|14.3|45>>
     <associate|thm:physical-connection-exponential-attraction|<tuple|14.6|47>>
     <associate|thm:physical-connection-uniqueness|<tuple|14.7|48>>
-    <associate|thm:physical-enlarged-gaussian-gap|<tuple|50.3|165>>
+    <associate|thm:physical-enlarged-gaussian-gap|<tuple|50.3|164>>
     <associate|thm:physical-finite-mass-selection|<tuple|10.3|24>>
     <associate|thm:physical-forecast-cone|<tuple|9.1|20>>
     <associate|thm:physical-heat-fbsde|<tuple|17.3|62>>
@@ -16562,22 +16768,77 @@
     <associate|thm:physical-law-compactness|<tuple|12.2|32>>
     <associate|thm:physical-massless-connection|<tuple|16.1|55>>
     <associate|thm:physical-nonlinear-mild-limit|<tuple|12.5|36>>
-    <associate|thm:physical-nonlinear-weak-window|<tuple|50.7|168>>
-    <associate|thm:physical-weak-gaussian-gap|<tuple|49.2|158>>
-    <associate|thm:physical-weak-scalar-projection|<tuple|49.4|160>>
+    <associate|thm:physical-nonlinear-weak-window|<tuple|50.7|167>>
+    <associate|thm:physical-weak-gaussian-gap|<tuple|49.2|157>>
+    <associate|thm:physical-weak-scalar-projection|<tuple|49.4|158>>
     <associate|thm:profile-stability|<tuple|22.3|72>>
-    <associate|thm:reference-intrinsic-defect|<tuple|38.4|113>>
+    <associate|thm:reference-intrinsic-defect|<tuple|38.4|112>>
     <associate|thm:response-majorant|<tuple|25.2|79>>
-    <associate|thm:rooted-local-remainder|<tuple|30.2|87>>
-    <associate|thm:rooted-nonlinear-loop|<tuple|32.3|91>>
-    <associate|thm:startup-cubic|<tuple|48.4|156>>
-    <associate|thm:startup-quadratic|<tuple|48.3|155>>
-    <associate|thm:unit-mesh-physical-entry|<tuple|47.2|151>>
+    <associate|thm:rooted-local-remainder|<tuple|30.2|86>>
+    <associate|thm:rooted-nonlinear-loop|<tuple|32.3|90>>
+    <associate|thm:startup-cubic|<tuple|48.4|155>>
+    <associate|thm:startup-quadratic|<tuple|48.3|154>>
+    <associate|thm:unit-mesh-physical-entry|<tuple|47.2|150>>
   </collection>
 </references>
 
 <\auxiliary>
   <\collection>
+    <\associate|bib>
+      WF72
+
+      WK74
+
+      BMS03
+
+      Abd07
+
+      Sla18
+
+      LSW17
+
+      BGM04
+
+      BD98
+
+      BG20
+
+      BG21
+
+      BG23
+
+      BCG23
+
+      GM24
+
+      DFG25
+
+      DGR23
+
+      Duc25a
+
+      Duc25b
+
+      CJN23
+
+      Eld13
+
+      RY99
+
+      Kal21
+
+      Pol84
+
+      Wet93
+
+      DSS23
+
+      ABBD26
+
+      FKG71
+
+      BGL14
+    </associate>
     <\associate|toc>
       <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|I<space|2spc>Results
       and proof architecture> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17212,6 +17473,10 @@
       <with|par-left|<quote|1tab>|50.6<space|2spc>Admission of the selected
       histories and relevant forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-145>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-146><vspace|0.5fn>
     </associate>
   </collection>
 </auxiliary>

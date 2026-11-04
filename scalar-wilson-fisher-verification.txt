@@ -78,3 +78,14 @@ Review of the repairs, 4 November 2026: clarifications applied; 171 pages,
 606 labels, 1030 references resolved, text stable over the last two passes.
 839380af31e47e987a2b4007b3c27ea65c9926f0b111b513811924df3a5327a0  digest/scalar-wilson-fisher.tm
 8cbec7f7f2be598d0f4d2f3a770ea526562689d127cecb99489a5fd4bf97185c  digest/scalar-wilson-fisher.pdf (not committed)
+
+Bibliography added, 4 November 2026. Note on PDF builds (4 November 2026). Headless TeXmacs does not overwrite an
+existing export, so in earlier builds the post-aux export and the later
+passes did not reach the PDF; the recorded PDF hashes are of first-pass
+exports and could carry stale page numbers in the contents (the .tm files
+and their aux data were correct). The export routine now removes the target
+first; the build below was rerun genuinely, its PDF timestamp changing at
+every pass and its text stable from the second pass on.
+171 pages, no unresolved references or citations.
+0800d0cb283ab28df416b342df6f7bf5d667fea2a0736ab0825e19e4f88d332c  digest/scalar-wilson-fisher.tm
+2de783a4a10df32b84fd8427d626d7655fcf9c78b801f997ed54989b5f02b7e6  digest/scalar-wilson-fisher.pdf (not committed)
