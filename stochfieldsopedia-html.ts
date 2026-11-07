@@ -1,0 +1,41 @@
+<TeXmacs|2.1.5>
+
+<style|source>
+
+<\body>
+  <\active*>
+    <\src-title>
+      <src-package|stochfieldsopedia-html|1.0>
+
+      <src-purpose|HTML export settings of the stochfieldsopedia digests, on
+      top of the package max-html of the max-html plugin, as in the SISSA
+      lecture notes (cqft-notes): framed theorems, the table of contents as
+      a side panel that follows the reader, MathJax formulas. The build
+      script build-html.sh adds this package to the style of each document
+      for the export only; the PDF style is stochfieldsopedia.>
+
+      <src-copyright|2026|Massimiliano Gubinelli>
+    </src-title>
+  </active*>
+
+  <use-package|max-html>
+
+  <\active*>
+    <\src-comment>
+      Stylesheets and scripts next to the HTML pages: those of max-html
+      (copied from the plugin's resources folder by the build script), then
+      stochfieldsopedia.css, which maps the palette of the PDF style to the
+      colour variables of max-html and styles key-result and data-table.
+    </src-comment>
+  </active*>
+
+  <assign|html-extra-css|<tuple|max-html.css|stochfieldsopedia.css>>
+
+  <assign|html-extra-javascript-src|<tuple|max-html.js>>
+</body>
+
+<\initial>
+  <\collection>
+    <associate|preamble|true>
+  </collection>
+</initial>

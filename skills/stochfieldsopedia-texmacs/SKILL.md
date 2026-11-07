@@ -81,6 +81,17 @@ each account) is the "Stochfieldsopedia" section of
   The curated bibliography for the scalar critical model is
   `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
   new entries against arXiv or the publisher.
+- **HTML edition:** `./build-html.sh [doc.tm …]` (default: every top-level
+  `.tm`) exports to `html/` with the features of the SISSA lecture notes
+  (max-html plugin: framed theorems, side table of contents, MathJax). It
+  adds the package `stochfieldsopedia-html.ts` (max-html, stylesheets
+  `max-html.css` and `stochfieldsopedia.css`) to a copy of each document
+  for the export only, so the PDF style is unchanged. It also copies the
+  resources and the `.txt` records next to the pages, and links
+  `x.tm#label` become `x.html#label`. Typeset the documents first. Check
+  the result with the skill's `mathjax-check` and a link/anchor check.
+  Script letters `<with|mode|text|font|cal*|X>` export as `\text{X}`
+  (upright).
 - Every digest has an audit record and a verification record
   (`*audit.txt`, `*verification.txt`; `audit.txt` and `verification.txt`
   belong to the fractional quartic digest). After a change: typeset

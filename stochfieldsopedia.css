@@ -1,0 +1,24 @@
+/* stochfieldsopedia.css: colours and blocks of the stochfieldsopedia
+   digests on top of max-html.css (loaded first). The palette follows the
+   PDF style package stochfieldsopedia.ts: accent #8c1c13. */
+:root { --strong: #8c1c13; --link: #8c1c13; --frame: #d9c3bd;
+        --current-fg: #8c1c13; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --strong: #e8a598; --link: #e8a598;
+                                    --frame: #6b4a44; --current-fg: #f0b8ab; }
+}
+:root[data-theme="dark"] { --strong: #e8a598; --link: #e8a598;
+                           --frame: #6b4a44; --current-fg: #f0b8ab; }
+
+/* key-result: rule on the left and a tinted background (palette-tint). */
+.key-result { border-left: 3px solid var(--strong);
+              background: color-mix(in srgb, var(--strong) 6%, transparent);
+              padding: .4em 1em; margin: 1em 0; }
+.key-result .theorem { border: none; padding: 0; margin: 0; }
+
+/* The accent colour of the PDF style reaches the HTML as <font color>
+   (bold TOC entries): follow the theme instead. */
+font[color="#8c1c13"] { color: var(--strong); }
+
+/* data-table: rules above and below the header and at the end. */
+table { border-collapse: collapse; }
