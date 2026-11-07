@@ -1,6 +1,16 @@
 Mathematical and notation audit — massive fractional quartic field
 3 November 2026
 
+Numbering note, 7 November 2026: all section, equation, lemma,
+proposition and theorem numbers and the page numbers of the findings below
+refer to the current edition, in which Section 5 (the flowing cubic) was
+inserted; former Sections 5-21 are 6-22. The renamings since the audits
+(Nelson's noise eta_q -> omega_q, error rate omega_q -> varkappa_q) are
+applied where the record names them. The record cited the
+frak x renaming as "Lemma 19.4"; the symbol occurs only in the proof of
+the then Lemma 19.3, now Lemma 20.3. Statements about what was inspected
+or counted at the time (pages inspected, page and label counts) are kept.
+
 Verdict
 -------
 Five notation defects were found in the delivered 49-page account and
@@ -16,7 +26,7 @@ kernel estimates or convergence.
 
 Findings and repairs
 --------------------
-1. Entropy comparison, Lemma 11.1, equation (11.7), page 20.
+1. Entropy comparison, Lemma 12.1, equation (12.7), page 20.
    The first right-hand side contained Q^(1/2) R_{q_*}, where R is
    calligraphic and denotes q_*-q_0. The logarithmic-gradient identity
    in its proof also incorrectly used R.
@@ -28,22 +38,22 @@ Findings and repairs
    stated final bound. This repairs an invalid printed formula without
    adding an assumption to the partition-function argument.
 
-2. Volterra absorption, Section 10, page 19.
+2. Volterra absorption, Section 11, page 18.
    The last absorption step still used the undefined old symbol a_{q_*}
    twice. Both occurrences are now g_{q_*}. This is the dimensionless
    coupling that tends to zero and controls the second Volterra integral.
 
-3. Source-response proof, Proposition 16.2, page 33.
+3. Source-response proof, Proposition 17.2, page 33.
    The bound for the first three terms in endpoint reconstruction used
    R_{q_h}, the old field-radius notation. It now uses r_{q_h}, consistent
    with r_q=sqrt(q/(3 lambda)) and the following source-growth estimate.
 
-4. Local block estimate, proof of Proposition 15.2, page 30.
+4. Local block estimate, proof of Proposition 16.2, pages 29-30.
    The Littlewood–Paley kernel was written Theta_j^B, colliding with the
    centered quadratic counterterms. It now reads calligraphic K_j^B,
-   consistently with the block kernels defined and used in Section 17.
+   consistently with the block kernels defined and used in Section 18.
 
-5. Posterior covariance correction, Section 18, page 38.
+5. Posterior covariance correction, Section 19, page 38.
    The proof that the centered quadratic correction commutes with C_q
    referred to an undefined K. It now names Theta, the actual centered
    convolution kernel. The following operator norm estimate then has
@@ -159,61 +169,61 @@ gaps, overstatements and notation defects were repaired in the native file.
 This is still an internal review, not a formal verification.
 
 Gaps closed by stating or citing what the proofs already give:
- a. Section 6 (eq:counterterms): the Theta_j integral converges as a kernel
-    only at fixed cutoff (Lemma 8.1); for j epsilon<=1 only C_q Theta_j is
+ a. Section 7 (eq:counterterms): the Theta_j integral converges as a kernel
+    only at fixed cutoff (Lemma 9.1); for j epsilon<=1 only C_q Theta_j is
     uniform in N. This is now said, and the "verified below" remark cites
-    Lemma 8.1.
- b. Proposition 6.1 now states the bound on the source T_j that Lemma 7.1
+    Lemma 9.1.
+ b. Proposition 7.1 now states the bound on the source T_j that Lemma 8.1
     quotes from its proof.
- c. Lemma 14.3 (reference consistency): ||T_{N,q}||_op<=1/2 for every
-    q>=q_* now cites the centered Fourier estimate of Section 11, instead of
+ c. Lemma 15.3 (reference consistency): ||T_{N,q}||_op<=1/2 for every
+    q>=q_* now cites the centered Fourier estimate of Section 12, instead of
     "at high q"; the remark on the scalar constants now says they play no
     role, since the reference law is normalized.
- d. Theorem 14.4 (fixed-torus uniqueness): the cell/Fourier embedding and
+ d. Theorem 15.4 (fixed-torus uniqueness): the cell/Fourier embedding and
     sampled-test comparison needed to pass the exponential bounds is cited.
- e. Theorem 15.1 (full space): the embedding into D'(R^3) is specified and
+ e. Theorem 16.1 (full space): the embedding into D'(R^3) is specified and
     the diagonal argument is replaced by Prokhorov in H^{-rho}_loc.
- f. Proposition 16.2: the source response is stated for all p (the proof
+ f. Proposition 17.2: the source response is stated for all p (the proof
     already gives it); the tail bound and the Laplace step (p=1) cite it.
- g. Section 20: the continuum clipped-force proposition used "the theta=0
+ g. Section 21: the continuum clipped-force proposition used "the theta=0
     case" of lemmas stated for theta>0 and q>=q_theta. The proof now says
     the theta=0 case holds for q>=q_*+C_0 and raises q_* once.
- h. Section 11 scalar Ito step now cites Lemma 9.1 for the outer term and
+ h. Section 12 scalar Ito step now cites Lemma 10.1 for the outer term and
     says "integrable on [q_*,infinity), uniformly in N".
- i. Section 12: one sentence explains why the recursion and free bounds are
+ i. Section 13: one sentence explains why the recursion and free bounds are
     uniform in the volume.
 
 Statements corrected:
  - Introduction: the torus partition functions have uniform two-sided
    bounds at finite cutoff; no limiting partition function is claimed.
- - Section 13: the dominated noise is R_q^{-1} eta_q, by R_q^{-1/2} times
+ - Section 14: the dominated noise is R_q^{-1} omega_q, by R_q^{-1/2} times
    white noise.
- - Section 20.5: "the two orders of limits agree" now reads "lead to the
+ - Section 21.5: "the two orders of limits agree" now reads "lead to the
    same tested identity".
- - Closing remark of Section 17: Hairer-Steele's H^{-1/2-kappa} Sobolev index
+ - Closing remark of Section 18: Hairer-Steele's H^{-1/2-kappa} Sobolev index
    at sigma=1 and its non-use are restored from the LaTeX source.
 
 Typos, markup and notation:
  - eq:source-test-norms brackets: C[A_f|h| + A_f D_f^{1/3}|h|^{4/3}].
  - e^{-(q)t} -> e^{-qt} (two places); ||Phi||_q -> ||Phi_q|| (two places);
-   duplicate z_q in eq:coercive-bound; empty |.| pair in Prop. 12.4;
-   ||C||_2 -> ||C_q||_2 (Lemma 5.1); ||C||_q -> ||C_q||_{infty->infty};
+   duplicate z_q in eq:coercive-bound; empty |.| pair in Prop. 13.4;
+   ||C||_2 -> ||C_q||_2 (Lemma 6.1); ||C||_q -> ||C_q||_{infty->infty};
    missing component factor n in the vacuum trace bound; M_{p,N} defined;
    the missing case z>d, u>d in eq:outer-reduction added; "canonical
-   Gaussian metric" made explicit in Lemma 9.1; "subsection" -> "section".
+   Gaussian metric" made explicit in Lemma 10.1; "subsection" -> "section".
  - C_N is defined in Theorem 3.1; mu_{N,L} and the test-pairing convention
    are defined in the tested equation of motion, now labelled
-   prop:tested-eom and referenced from the introduction with Section 20.
- - Renamings to remove clashes: the scalar process b_q of Section 11 ->
-   frak b_q (b_q=Cg_q of Section 9 is unchanged and is what Section 16
-   refers to); the baseline measure in Lemma 11.1 vartheta -> varpi; in
-   Prop. 12.4 the regular force r(phi) -> varrho(phi), the auxiliary cap
+   prop:tested-eom and referenced from the introduction with Section 21.
+ - Renamings to remove clashes: the scalar process b_q of Section 12 ->
+   frak b_q (b_q=Cg_q of Section 10 is unchanged and is what Section 17
+   refers to); the baseline measure in Lemma 12.1 vartheta -> varpi; in
+   Prop. 13.4 the regular force r(phi) -> varrho(phi), the auxiliary cap
    sigma_q -> frak c_q, and the duplicate definition of B(phi) removed; in
-   Lemma 19.4 the normalized sup X -> frak x.
+   the proof of Lemma 20.3 the normalized sup X -> frak x.
 
 Not changed: the global overloads of h, C, D, P, zeta, chi and C_f. Each
 is locally unambiguous, and renaming would touch most of the document.
-Proposition 14.2 (restarted-law closure) was left as it is: its proof
+Proposition 15.2 (restarted-law closure) was left as it is: its proof
 already explains the choice of c_0.
 
 Verification: the edited file was typeset in three separate TeXmacs
@@ -227,15 +237,15 @@ Verification of the sketch-level steps — 3 November 2026
 A read-only reviewer reconstructed in full the steps the second audit had
 checked only for scaling. No mathematical error was found.
 
- - Lemmas 5.2-5.3 (kernel algebra, transport): trace factor, gradient and
+ - Lemmas 6.2-6.3 (kernel algebra, transport): trace factor, gradient and
    bilinear bounds, tree counting, minimizer identification and the
    four-input gain (q/t)^2 verified. The transport lemma now states the
    needed condition rho <= rho_0; the trace bound names the
    positive-definiteness of Qdot used in Cauchy-Schwarz.
- - Lemma 5.1 (free kernels): small-time lattice details, the diagonal atom
+ - Lemma 6.1 (free kernels): small-time lattice details, the diagonal atom
    and both subordination formulas verified; the weight prefactor
    q^{zeta/s} of the second Laplace integral is now stated.
- - Proposition 14.2 (restarted-law closure): correct, now written out:
+ - Proposition 15.2 (restarted-law closure): correct, now written out:
    convex domination of the restarted noise (transitivity), the coercive
    bound with the extra linear term C_1 c_0, the order of choices
    (c_0, then d and q_*), and the unchanged Duhamel formula. The scalar
