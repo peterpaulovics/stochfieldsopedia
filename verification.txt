@@ -120,3 +120,18 @@ Layout check, 4 November 2026: text bounds on all 49 pages (mutool stext)
 within 72-523 pt horizontally (text block 73.7-521.3 pt) and between the
 running head and the bottom margin; every page inspected on contact sheets:
 no blank, clipped or overflowing page.
+
+Style package, 7 November 2026. The digest uses the package
+stochfieldsopedia.ts (macros of the SISSA lecture package cqft-notes.ts).
+Displays of several lines with one equation number or none are equation or
+equation* around an eq-table (4 eq-tables; former align with one
+number, align*, eqnarray*, gather* and eqsplit). The 16 align blocks
+left have separately numbered rows and keep them. The three scale margins of Section 2 are now a data-table. The headline
+theorem is framed by key-result. Mathematical content unchanged. Every label
+has the same number as before the change (compared after three typesetting
+passes of the old and the new file). Three genuine typesetting passes,
+text of the last two identical, no unresolved references or citations.
+Changed pages rendered and inspected. Text bounds on all 49 pages
+within 72-523 pt horizontally (one inline formula at 71.9 pt, as before).
+1502793a4cd7d6fefeea31e64a9eb40ff543545706cca24849559a125614ea65  fractional-phi4-full-space.tm
+8d2f897665de36f127267e30f0a80f2450d444163f4bba39cd9d483906b87854  fractional-phi4-full-space.pdf (not committed)

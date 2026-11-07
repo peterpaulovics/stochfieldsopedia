@@ -1,6 +1,6 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british|preview-ref>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
   <doc-data|<doc-title|The massive fractional quartic field in full
@@ -217,35 +217,40 @@
   <math|C<rsup|-a>=B<rsup|-a><rsub|\<infty\>,\<infty\>>>; its dyadic
   definition is given in Section<nbsp><reference|sec:quartic-spatial>.
 
-  <\theorem>
-    <dueto|Massive full-space construction><label|intro:main> Fix
-    <math|n\<less\>\<infty\>>, <math|\<lambda\>\<gtr\>0>, <math|m\<gtr\>0>,
-    <math|r\<in\>\<bbb-R\>>, and <math|3/4\<less\>\<sigma\>\<leqslant\>1>.
-    Use the periodic nearest-neighbor lattice Laplacian and the mass and
-    vacuum counterterms defined by Section<nbsp><reference|sec:recursion>,
-    with physical spatial pairing. As the mesh tends to zero and the torus
-    side tends to infinity, the endpoint probability laws have
-    translation-invariant subsequential limits on distributions on
-    <math|\<bbb-R\><rsup|3>>. These laws have tempered realizations.
-    Tightness holds locally in <math|H<rsup|-\<rho\>>> for every
-    <math|\<rho\>\<gtr\>3/4>. For every compact smooth vector test <math|f>,
-    compact smooth cutoff <math|\<chi\>>, and <math|\<kappa\>\<gtr\>0>, there
-    are positive constants such that every limit obeys
+  <\key-result>
+    <\theorem>
+      <dueto|Massive full-space construction><label|intro:main> Fix
+      <math|n\<less\>\<infty\>>, <math|\<lambda\>\<gtr\>0>, <math|m\<gtr\>0>,
+      <math|r\<in\>\<bbb-R\>>, and <math|3/4\<less\>\<sigma\>\<leqslant\>1>.
+      Use the periodic nearest-neighbor lattice Laplacian and the mass and
+      vacuum counterterms defined by Section<nbsp><reference|sec:recursion>,
+      with physical spatial pairing. As the mesh tends to zero and the torus
+      side tends to infinity, the endpoint probability laws have
+      translation-invariant subsequential limits on distributions on
+      <math|\<bbb-R\><rsup|3>>. These laws have tempered realizations.
+      Tightness holds locally in <math|H<rsup|-\<rho\>>> for every
+      <math|\<rho\>\<gtr\>3/4>. For every compact smooth vector test
+      <math|f>, compact smooth cutoff <math|\<chi\>>, and
+      <math|\<kappa\>\<gtr\>0>, there are positive constants such that every
+      limit obeys
 
-    <\equation*>
-      \<bbb-E\><rsub|\<nu\>>*e<rsup|\<beta\><rsub|f><around|\||\<varphi\><around|(|f|)>|\|><rsup|4>>\<less\>\<infty\>,<space|2em>\<bbb-E\><rsub|\<nu\>>*e<rsup|\<beta\><rsub|\<chi\>,\<kappa\>>*<around|\<\|\|\>|\<chi\>*\<varphi\>|\<\|\|\>><rsub|C<rsup|-3/4-\<kappa\>>><rsup|4>>\<less\>\<infty\>.
-    </equation*>
+      <\equation*>
+        \<bbb-E\><rsub|\<nu\>>*e<rsup|\<beta\><rsub|f><around|\||\<varphi\><around|(|f|)>|\|><rsup|4>>\<less\>\<infty\>,<space|2em>\<bbb-E\><rsub|\<nu\>>*e<rsup|\<beta\><rsub|\<chi\>,\<kappa\>>*<around|\<\|\|\>|\<chi\>*\<varphi\>|\<\|\|\>><rsub|C<rsup|-3/4-\<kappa\>>><rsup|4>>\<less\>\<infty\>.
+      </equation*>
 
-    The corresponding local Sobolev bound holds for <math|\<rho\>\<gtr\>3/4>.
-    The laws satisfy the local scale hierarchy and combined renormalized
-    endpoint equation proved below (Proposition<nbsp><reference|prop:tested-eom>
-    and Section<nbsp><reference|sec:scale-ds>).
+      The corresponding local Sobolev bound holds for
+      <math|\<rho\>\<gtr\>3/4>. The laws satisfy the local scale hierarchy
+      and combined renormalized endpoint equation proved below
+      (Proposition<nbsp><reference|prop:tested-eom> and
+      Section<nbsp><reference|sec:scale-ds>).
 
-    On a fixed torus the entire prescribed ultraviolet sequence converges to
-    a unique law, and the renormalized partition functions have uniform
-    two-sided bounds at finite cutoff. Its quartic Sobolev exponential bound
-    holds at the stronger threshold <math|\<rho\>\<gtr\>3/2-\<sigma\>>.
-  </theorem>
+      On a fixed torus the entire prescribed ultraviolet sequence converges
+      to a unique law, and the renormalized partition functions have uniform
+      two-sided bounds at finite cutoff. Its quartic Sobolev exponential
+      bound holds at the stronger threshold
+      <math|\<rho\>\<gtr\>3/2-\<sigma\>>.
+    </theorem>
+  </key-result>
 
   The full-space statement is subsequential existence. It does not identify
   different thermodynamic subsequences. The fixed-torus uniqueness refers to
@@ -294,13 +299,17 @@
   Part<nbsp><reference|part:integrability>.
 
   There are three strict scale margins. If <math|s=2*\<sigma\>>,
-  <math|\<vartheta\>=3/s> and <math|\<epsilon\>=2-\<vartheta\>>, centered
-  quadratic integration uses <math|j*\<epsilon\>+\<zeta\>/s\<gtr\>1>, where
-  <math|3-s\<less\>\<zeta\>\<less\>s>. The error integral needs
-  <math|\<ell\>*\<epsilon\>\<gtr\>3/2>, while the scalar normalization needs
-  <math|\<ell\>*\<epsilon\>\<gtr\>2>. We therefore take the smallest integer
-  <math|\<ell\>> satisfying the last inequality and use <math|M=\<ell\>-1>
-  correction orders. Since <math|0\<less\>\<epsilon\>\<leqslant\>1/2>,
+  <math|\<vartheta\>=3/s> and <math|\<epsilon\>=2-\<vartheta\>>, they are:
+
+  <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-halign|l>|<table|<row|<cell|Step>|<cell|Margin>>|<row|<cell|centered
+  quadratic integration>|<cell|<math|j*\<epsilon\>+\<zeta\>/s\<gtr\>1>, where
+  <math|3-s\<less\>\<zeta\>\<less\>s>>>|<row|<cell|error
+  integral>|<cell|<math|\<ell\>*\<epsilon\>\<gtr\>3/2>>>|<row|<cell|scalar
+  normalization>|<cell|<math|\<ell\>*\<epsilon\>\<gtr\>2>>>>>>>
+
+  We therefore take the smallest integer <math|\<ell\>> satisfying the last
+  inequality and use <math|M=\<ell\>-1> correction orders. Since
+  <math|0\<less\>\<epsilon\>\<leqslant\>1/2>,
   <math|2\<less\>\<ell\>*\<epsilon\>\<leqslant\>5/2> and
   <math|M*\<epsilon\>\<gtr\>1>. This is a finite construction for every fixed
   subcritical exponent. The quantitative target is
@@ -1221,7 +1230,9 @@
     for <math|1\<leqslant\>j\<leqslant\>M>, there are finite constants and
     exponents <math|\<beta\><rsub|j>> such that
 
-    <align*|<tformat|<table|<row|<cell|>|<cell|<wide|M|\<dot\>><rsub|j>=O<rsub|N><around|(|q<rsup|-2>|)>,<space|2em>\<Theta\><rsub|j>=O<rsub|N><around|(|q<rsup|-1>|)>,<space|2em>M<rsub|j>-\<mu\><rsub|j,N>*I=O<rsub|N><around|(|q<rsup|-1>|)>,>>|<row|<cell|>|<cell|<around|\<\|\|\>|\<mathD\><rsup|k>W<rsub|j>*<around|(|q,\<phi\>|)>|\<\|\|\>>\<leqslant\>C<rsub|N,j>*q<rsup|-1>*<around|(|1+<around|\<\|\|\>|\<phi\>|\<\|\|\>>|)><rsup|\<beta\><rsub|j>>,<space|1em>0\<leqslant\>k\<leqslant\>L<rsub|j>,<space|1em><around|\<\|\|\>|\<phi\>|\<\|\|\>>\<leqslant\>q<rsup|\<theta\><rsub|j>>.>>>>>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<wide|M|\<dot\>><rsub|j>=O<rsub|N><around|(|q<rsup|-2>|)>,<space|2em>\<Theta\><rsub|j>=O<rsub|N><around|(|q<rsup|-1>|)>,<space|2em>M<rsub|j>-\<mu\><rsub|j,N>*I=O<rsub|N><around|(|q<rsup|-1>|)>,>>|<row|<cell|>|<cell|<around|\<\|\|\>|\<mathD\><rsup|k>W<rsub|j>*<around|(|q,\<phi\>|)>|\<\|\|\>>\<leqslant\>C<rsub|N,j>*q<rsup|-1>*<around|(|1+<around|\<\|\|\>|\<phi\>|\<\|\|\>>|)><rsup|\<beta\><rsub|j>>,<space|1em>0\<leqslant\>k\<leqslant\>L<rsub|j>,<space|1em><around|\<\|\|\>|\<phi\>|\<\|\|\>>\<leqslant\>q<rsup|\<theta\><rsub|j>>.>>>>>
+    </equation*>
 
     Here <math|\<mu\><rsub|j,N>=\<mu\><rsub|j><around|(|\<infty\>|)>> is
     established at the same step. For <math|j=1>, the explicit tadpole
@@ -2013,7 +2024,9 @@
     proof. The regular rooted derivative bounds, with the
     <math|\<zeta\>>-moment assigned to the increment slot, give
 
-    <align*|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*<around|(|\<varrho\><around|(|\<phi\>|)>-\<varrho\><around|(|\<psi\>|)>|)>|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q>*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>,>>|<row|<cell|<around|\<\|\|\>|B<around|(|\<phi\>|)>|\<\|\|\>><rsub|w\<to\>w>>|<cell|\<leqslant\>C*g<rsub|q>/q,>>|<row|<cell|<around|\<\|\|\>|<around|(|B<around|(|\<phi\>|)>-B<around|(|\<psi\>|)>|)>*v|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q>*<around|(|q*r<rsub|q>|)><rsup|-1>*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w><around|\<\|\|\>|v|\<\|\|\>><rsub|\<infty\>>,>>|<row|<cell|<around|\<\|\|\>|C<rsub|q>*\<partial\><rsub|q>*h<rsup|c><around|(|\<phi\>|)>-C<rsub|q>*\<partial\><rsub|q>*h<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q>/q*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>,>>|<row|<cell|<around|\<\|\|\>|C<rsub|q>*\<cal-L\><rsub|q>*h<rsup|c><around|(|\<phi\>|)>-C<rsub|q>*\<cal-L\><rsub|q>*h<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q><rsup|2>/q*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>.>>>>>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*<around|(|\<varrho\><around|(|\<phi\>|)>-\<varrho\><around|(|\<psi\>|)>|)>|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q>*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>,>>|<row|<cell|<around|\<\|\|\>|B<around|(|\<phi\>|)>|\<\|\|\>><rsub|w\<to\>w>>|<cell|\<leqslant\>C*g<rsub|q>/q,>>|<row|<cell|<around|\<\|\|\>|<around|(|B<around|(|\<phi\>|)>-B<around|(|\<psi\>|)>|)>*v|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q>*<around|(|q*r<rsub|q>|)><rsup|-1>*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w><around|\<\|\|\>|v|\<\|\|\>><rsub|\<infty\>>,>>|<row|<cell|<around|\<\|\|\>|C<rsub|q>*\<partial\><rsub|q>*h<rsup|c><around|(|\<phi\>|)>-C<rsub|q>*\<partial\><rsub|q>*h<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q>/q*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>,>>|<row|<cell|<around|\<\|\|\>|C<rsub|q>*\<cal-L\><rsub|q>*h<rsup|c><around|(|\<phi\>|)>-C<rsub|q>*\<cal-L\><rsub|q>*h<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>>|<cell|\<leqslant\>C*g<rsub|q><rsup|2>/q*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>.>>>>>
+    </equation*>
 
     For the last line the linear part has zero diffusion, the trace costs
     <math|a<rsub|2><around|(|q|)>>, and the regular third derivative costs
@@ -2970,7 +2983,9 @@
   theorem,<nbsp><eqref|eq:quartic-mixture> and the source moment
   estimate<nbsp><eqref|eq:source-response> imply
 
-  <align*|<tformat|<table|<row|<cell|\<nu\><rsub|N,R>*<around|(|<around|\||O<rsub|N>|\|>\<gtr\>K|)>>|<cell|\<leqslant\>C<rsub|a>*<big|int><rsub|\<bbb-R\>>e<rsup|-a<around|\||h|\|><rsup|4/3>>*\<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|h*O<rsub|N>>*<space|0.17em>\<nu\><rsub|N><rsup|h,f>*<around|(|<around|\||O<rsub|N>|\|>\<gtr\>K|)>*\<mathd\>h>>|<row|<cell|>|<cell|\<leqslant\><frac|C<rsub|p,f>|K<rsup|p>>*<big|int><rsub|\<bbb-R\>>e<rsup|-<around|(|a-C<rsub|f>|)><around|\||h|\|><rsup|4/3>+C<rsub|f><around|\||h|\|>>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>*\<mathd\>h.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|\<nu\><rsub|N,R>*<around|(|<around|\||O<rsub|N>|\|>\<gtr\>K|)>>|<cell|\<leqslant\>C<rsub|a>*<big|int><rsub|\<bbb-R\>>e<rsup|-a<around|\||h|\|><rsup|4/3>>*\<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|h*O<rsub|N>>*<space|0.17em>\<nu\><rsub|N><rsup|h,f>*<around|(|<around|\||O<rsub|N>|\|>\<gtr\>K|)>*\<mathd\>h>>|<row|<cell|>|<cell|\<leqslant\><frac|C<rsub|p,f>|K<rsup|p>>*<big|int><rsub|\<bbb-R\>>e<rsup|-<around|(|a-C<rsub|f>|)><around|\||h|\|><rsup|4/3>+C<rsub|f><around|\||h|\|>>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>*\<mathd\>h.>>>>>
+  </equation*>
 
   The integral is finite and independent of <math|N,R>. The same argument
   with<nbsp><eqref|eq:source-moment> gives tightness of the entire tilted
@@ -3352,7 +3367,10 @@
   would in fact give a conditional sub-Gaussian estimate. For a deterministic
   test <math|l>, Gaussian completion yields exactly
 
-  <align*|<tformat|<table|<row|<cell|log \<bbb-E\>*<around|[|e<rsup|<around|\<langle\>|l,N<rsub|q>|\<rangle\>>>\<mid\>X<rsub|q><rsup|h>=x|]>>|<cell|=<tfrac|1|2><around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>-V<rsub|q>*<around|(|x+C<rsub|q>*l|)>+V<rsub|q><around|(|x|)>+<around|\<langle\>|\<mathD\>V<rsub|q><around|(|x|)>,C<rsub|q>*l|\<rangle\>>>>|<row|<cell|>|<cell|\<leqslant\><tfrac|1|2><around|(|1+C*g<rsub|q>+\<delta\><rsub|q>|)>*<around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|log
+    \<bbb-E\>*<around|[|e<rsup|<around|\<langle\>|l,N<rsub|q>|\<rangle\>>>\<mid\>X<rsub|q><rsup|h>=x|]>>|<cell|=<tfrac|1|2><around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>-V<rsub|q>*<around|(|x+C<rsub|q>*l|)>+V<rsub|q><around|(|x|)>+<around|\<langle\>|\<mathD\>V<rsub|q><around|(|x|)>,C<rsub|q>*l|\<rangle\>>>>|<row|<cell|>|<cell|\<leqslant\><tfrac|1|2><around|(|1+C*g<rsub|q>+\<delta\><rsub|q>|)>*<around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>.>>>>>
+  </equation*>
 
   The last line is conditional on the additional Hessian bound; it is not a
   consequence asserted here of remainder closure alone. It follows by
@@ -3744,7 +3762,9 @@
     alone. Writing <math|m<rsub|q>=X<rsub|q>+C<rsub|q>*F<rsub|q><around|(|X<rsub|q>|)>>,
     the covariance identity gives
 
-    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|\<nu\><rsub|N><rsup|\<theta\>>>*H<rsub|N>>|<cell|=\<bbb-E\>*<around|\<langle\>|m<rsub|q>,B<rsub|N>*m<rsub|q>|\<rangle\>>+\<bbb-E\><math-up|Tr>B<rsub|N>*<around*|(|G<rsub|q>+C<rsub|q>*\<mathD\>h<rsub|q><rsup|c>*C<rsub|q>+C<rsub|q>*\<mathD\>\<frak-e\><rsub|q>*C<rsub|q>|)>.<eq-number><label|eq:tilted-covariance-trace>>>>>>
+    <\equation>
+      \<bbb-E\><rsub|\<nu\><rsub|N><rsup|\<theta\>>>*H<rsub|N>=\<bbb-E\>*<around|\<langle\>|m<rsub|q>,B<rsub|N>*m<rsub|q>|\<rangle\>>+\<bbb-E\><math-up|Tr>B<rsub|N>*<around*|(|G<rsub|q>+C<rsub|q>*\<mathD\>h<rsub|q><rsup|c>*C<rsub|q>+C<rsub|q>*\<mathD\>\<frak-e\><rsub|q>*C<rsub|q>|)>.<label|eq:tilted-covariance-trace>
+    </equation>
 
     The mean term is at most <math|C*q>, by
     <math|m<rsub|q>=Y<rsub|q><rsup|0>+C<rsub|q>*h<rsub|q><rsup|c>+Z<rsub|q>>
@@ -4342,8 +4362,8 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|I|3>>
-    <associate|auto-10|<tuple|6|10>>
-    <associate|auto-11|<tuple|7|12>>
+    <associate|auto-10|<tuple|6|11>>
+    <associate|auto-11|<tuple|7|13>>
     <associate|auto-12|<tuple|III|15>>
     <associate|auto-13|<tuple|8|15>>
     <associate|auto-14|<tuple|9|16>>
@@ -4363,7 +4383,7 @@
     <associate|auto-27|<tuple|18|37>>
     <associate|auto-28|<tuple|19|39>>
     <associate|auto-29|<tuple|20|43>>
-    <associate|auto-3|<tuple|2|3>>
+    <associate|auto-3|<tuple|2|4>>
     <associate|auto-30|<tuple|20.1|43>>
     <associate|auto-31|<tuple|20.2|44>>
     <associate|auto-32|<tuple|20.3|45>>
@@ -4385,10 +4405,10 @@
     <associate|eq:ZU|<tuple|11.6|20>>
     <associate|eq:averaged-remainder-trace|<tuple|19.13|42>>
     <associate|eq:b-bound|<tuple|11.2|19>>
-    <associate|eq:bilinear|<tuple|5.7|9>>
+    <associate|eq:bilinear|<tuple|5.7|10>>
     <associate|eq:bridge-approximation|<tuple|14.5|28>>
     <associate|eq:bsde-new|<tuple|10.1|18>>
-    <associate|eq:cap|<tuple|7.1|12>>
+    <associate|eq:cap|<tuple|7.1|13>>
     <associate|eq:centered|<tuple|5.4|8>>
     <associate|eq:coercive-bound|<tuple|9.2|17>>
     <associate|eq:combined-weighted-defect|<tuple|12.7|24>>
@@ -4414,7 +4434,7 @@
     <associate|eq:free|<tuple|5.2|8>>
     <associate|eq:free-difference|<tuple|5.3|8>>
     <associate|eq:future-noise-reconstruction|<tuple|18.6|38>>
-    <associate|eq:grad|<tuple|5.6|9>>
+    <associate|eq:grad|<tuple|5.6|10>>
     <associate|eq:hder|<tuple|7.4|13>>
     <associate|eq:hess|<tuple|7.3|13>>
     <associate|eq:hierarchy|<tuple|6.13|11>>
@@ -4458,7 +4478,7 @@
     <associate|eq:scale-ds|<tuple|20.1|43>>
     <associate|eq:scale-ds-force|<tuple|20.2|43>>
     <associate|eq:scale-ds-hierarchy|<tuple|20.3|43>>
-    <associate|eq:source|<tuple|6.1|10>>
+    <associate|eq:source|<tuple|6.1|11>>
     <associate|eq:source-centered-response|<tuple|17.4|35>>
     <associate|eq:source-cubic|<tuple|16.2|32>>
     <associate|eq:source-endpoint|<tuple|16.7|33>>
@@ -4469,14 +4489,14 @@
     <associate|eq:source-orlicz|<tuple|17.2|35>>
     <associate|eq:source-rem|<tuple|16.4|33>>
     <associate|eq:source-response|<tuple|16.6|33>>
-    <associate|eq:source-scale|<tuple|16.3|33>>
+    <associate|eq:source-scale|<tuple|16.3|32>>
     <associate|eq:source-test-norms|<tuple|17.1|35>>
     <associate|eq:terminal-bounds|<tuple|8.1|15>>
     <associate|eq:tilted-covariance-trace|<tuple|19.12|42>>
     <associate|eq:tilted-defect-holder|<tuple|19.8|41>>
     <associate|eq:tilted-field-holder|<tuple|19.4|40>>
     <associate|eq:tilted-remainder-holder|<tuple|19.5|40>>
-    <associate|eq:trace|<tuple|5.5|9>>
+    <associate|eq:trace|<tuple|5.5|10>>
     <associate|eq:tree|<tuple|4.3|7>>
     <associate|eq:tree-defect|<tuple|4.6|8>>
     <associate|eq:tree-defect-weighted-Lip|<tuple|12.6|23>>
@@ -4491,9 +4511,9 @@
     <associate|eq:zeta|<tuple|5.1|8>>
     <associate|intro:construction|<tuple|1|3>>
     <associate|intro:main|<tuple|1.1|3>>
-    <associate|intro:strategy|<tuple|2|3>>
-    <associate|lem:HS-normalization|<tuple|16.3|34>>
-    <associate|lem:algebra|<tuple|5.2|9>>
+    <associate|intro:strategy|<tuple|2|4>>
+    <associate|lem:HS-normalization|<tuple|16.3|33>>
+    <associate|lem:algebra|<tuple|5.2|10>>
     <associate|lem:coeff|<tuple|7.1|13>>
     <associate|lem:entropy|<tuple|11.1|20>>
     <associate|lem:free|<tuple|5.1|8>>
@@ -4525,7 +4545,7 @@
     <associate|prop:scale-ds|<tuple|20.1|43>>
     <associate|prop:source-response|<tuple|16.2|33>>
     <associate|prop:tested-eom|<tuple|15.4|31>>
-    <associate|sec:clipping|<tuple|7|12>>
+    <associate|sec:clipping|<tuple|7|13>>
     <associate|sec:coercivity|<tuple|9|16>>
     <associate|sec:elliptic-innovation|<tuple|18|37>>
     <associate|sec:elliptic-norm-tilt|<tuple|19|39>>
@@ -4535,7 +4555,7 @@
     <associate|sec:localized-extension|<tuple|12|21>>
     <associate|sec:partition|<tuple|11|19>>
     <associate|sec:quartic-spatial|<tuple|17|35>>
-    <associate|sec:recursion|<tuple|6|10>>
+    <associate|sec:recursion|<tuple|6|11>>
     <associate|sec:remainder|<tuple|10|18>>
     <associate|sec:scale-ds|<tuple|20|43>>
     <associate|sec:source-extension|<tuple|16|32>>

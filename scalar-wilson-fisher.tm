@@ -1,6 +1,6 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british|preview-ref>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
   <\hide-preamble>
@@ -857,6 +857,19 @@
   involved. The massless Gaussian covariance <math|A<rsup|-1>> is understood
   on Schwartz tests, not as a bounded inverse on spatial <math|L<rsup|2>>.
 
+  The covariance decompositions of the three accounts compare as follows; the
+  definitions are<nbsp><eqref|eq:precision> here and the overview sections of
+  the two massive accounts.
+
+  <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|Role>|<cell|Quartic
+  account>|<cell|Sine\UGordon account>|<cell|This account>>|<row|<cell|scale
+  parameter>|<cell|<math|q\<geqslant\>q<rsub|0>=m<rsup|2>>>|<cell|heat
+  parameter <math|t\<gtr\>0>>|<cell|precision <math|k>; IR time <math|t=-log
+  k>>>|<row|<cell|precision>|<cell|<math|K<rsub|q>=q+<around|(|-\<Delta\><rsub|N>|)><rsup|\<sigma\>>>>|<cell|<math|K<rsub|t>=K+\<cal-R\><rsub|t>>>|<cell|<math|K<rsub|k>=A+R<rsub|k>>>>|<row|<cell|remaining
+  covariance>|<cell|<math|C<rsub|q>=K<rsub|q><rsup|-1>>>|<cell|<math|C<rsub|t>=K<rsub|t><rsup|-1>>>|<cell|<math|G<rsub|k>=K<rsub|k><rsup|-1>>>>|<row|<cell|revealed
+  covariance>|<cell|<math|Q<rsub|q>=C-C<rsub|q>>>|<cell|<math|Q<rsub|t>=C-C<rsub|t>>>|<cell|<math|Q<rsub|k>=A<rsup|-1>-G<rsub|k>>>>|<row|<cell|noise
+  coefficient>|<cell|<math|<wide|Q|\<dot\>><rsub|q><rsup|1/2>=C<rsub|q>>>|<cell|<math|\<Sigma\><rsub|t>=<wide|Q|\<dot\>><rsub|t><rsup|1/2>>>|<cell|<math|\<Sigma\><rsub|k>=<wide|Q|\<dot\>><rsub|k><rsup|1/2>>>>>>>>
+
   <paragraph|Force, forecast and filtration.> At a finite covariance cutoff
   <math|T>, the Wilson force is <math|F<rsub|s>=-D*V<rsub|s>>, and
   <math|C<rsub|s,T>=Q<rsub|T>-Q<rsub|s>> is written <math|S<rsub|s>> in the
@@ -1033,148 +1046,151 @@
     </enumerate-roman>
   </definition>
 
-  <\theorem>
-    <dueto|The continuous critical trajectory and its massless
-    realization><label|thm:main-continuous-trajectory>There are
-    <math|\<varepsilon\><rsub|0>,c<rsub|0>\<gtr\>0> and common class
-    constants such that, for <math|0\<less\>\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|0>>,
-    the following statements hold.
+  <\key-result>
+    <\theorem>
+      <dueto|The continuous critical trajectory and its massless
+      realization><label|thm:main-continuous-trajectory>There are
+      <math|\<varepsilon\><rsub|0>,c<rsub|0>\<gtr\>0> and common class
+      constants such that, for <math|0\<less\>\<varepsilon\>\<leqslant\>\<varepsilon\><rsub|0>>,
+      the following statements hold.
 
-    <\enumerate>
-      <item><em|Physical mass selection.> For
-      <math|0\<less\>\<lambda\>\<leqslant\>c<rsub|0>*\<varepsilon\>>, a
-      finite horizon <math|H\<gtr\>0>, and an initial periodic core of unit
-      mesh and integer period <math|n\<geqslant\>2*e<rsup|H>>, there is a
-      unique selected bare mass <math|b<rsub|H,n>> in the initial range of
-      Theorem<nbsp><reference|thm:physical-finite-mass-selection>, with
-      <math|<around|\||b<rsub|H,n>|\|>\<leqslant\>C*\<lambda\>> and terminal
-      thermal charge <math|\<frak-q\><rsub|H>=0>. Its actual quartic law
-      satisfies the uniform entry, startup and critical estimates, and the
-      selected masses obey the horizon comparison<nbsp><eqref|eq:physical-horizon-compatibility>.
-      The continuum objects below are limits of these positive laws.
+      <\enumerate>
+        <item><em|Physical mass selection.> For
+        <math|0\<less\>\<lambda\>\<leqslant\>c<rsub|0>*\<varepsilon\>>, a
+        finite horizon <math|H\<gtr\>0>, and an initial periodic core of unit
+        mesh and integer period <math|n\<geqslant\>2*e<rsup|H>>, there is a
+        unique selected bare mass <math|b<rsub|H,n>> in the initial range of
+        Theorem<nbsp><reference|thm:physical-finite-mass-selection>, with
+        <math|<around|\||b<rsub|H,n>|\|>\<leqslant\>C*\<lambda\>> and
+        terminal thermal charge <math|\<frak-q\><rsub|H>=0>. Its actual
+        quartic law satisfies the uniform entry, startup and critical
+        estimates, and the selected masses obey the horizon
+        comparison<nbsp><eqref|eq:physical-horizon-compatibility>. The
+        continuum objects below are limits of these positive laws.
 
-      <item><em|Regulated fixed point.> There is an even,
-      translation-invariant non-Gaussian law
-      <math|\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>>, stationary for the
-      rescaled RG, with
+        <item><em|Regulated fixed point.> There is an even,
+        translation-invariant non-Gaussian law
+        <math|\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>>, stationary for the
+        rescaled RG, with
 
-      <\equation*>
-        \<frak-k\><rsub|\<ast\>>=\<varepsilon\>/a+O<around|(|\<varepsilon\><rsup|2>|)>,<space|2em><around|\||\<frak-q\><rsub|\<ast\>>|\|>+\<frak-B\><around|(|\<cal-R\><rsub|\<ast\>>|)>\<leqslant\>C*\<varepsilon\><rsup|2>.
-      </equation*>
+        <\equation*>
+          \<frak-k\><rsub|\<ast\>>=\<varepsilon\>/a+O<around|(|\<varepsilon\><rsup|2>|)>,<space|2em><around|\||\<frak-q\><rsub|\<ast\>>|\|>+\<frak-B\><around|(|\<cal-R\><rsub|\<ast\>>|)>\<leqslant\>C*\<varepsilon\><rsup|2>.
+        </equation*>
 
-      For a fixed sufficiently small <math|c<rsub|\<ast\>>\<gtr\>0>, it is
-      the only entire admitted flow with <math|inf<rsub|t>
-      \<frak-k\><rsub|t>\<geqslant\>c<rsub|\<ast\>>*\<varepsilon\>>.
+        For a fixed sufficiently small <math|c<rsub|\<ast\>>\<gtr\>0>, it is
+        the only entire admitted flow with <math|inf<rsub|t>
+        \<frak-k\><rsub|t>\<geqslant\>c<rsub|\<ast\>>*\<varepsilon\>>.
 
-      <item><em|The entire connecting trajectory.> There is exactly one
-      entire admitted flow <math|<around|(|\<mu\><rsub|t><rsup|<math-up|con>>|)><rsub|t\<in\>\<bbb-R\>>>
-      with <math|\<frak-k\><rsub|0>=\<varepsilon\>/<around|(|2*a|)>>. Put
-      <math|\<kappa\><around|(|t|)>=\<varepsilon\>/<around|[|a*<around|(|1+e<rsup|-\<varepsilon\>*t>|)>|]>>.
-      Uniformly on the whole real line,
+        <item><em|The entire connecting trajectory.> There is exactly one
+        entire admitted flow <math|<around|(|\<mu\><rsub|t><rsup|<math-up|con>>|)><rsub|t\<in\>\<bbb-R\>>>
+        with <math|\<frak-k\><rsub|0>=\<varepsilon\>/<around|(|2*a|)>>. Put
+        <math|\<kappa\><around|(|t|)>=\<varepsilon\>/<around|[|a*<around|(|1+e<rsup|-\<varepsilon\>*t>|)>|]>>.
+        Uniformly on the whole real line,
 
-      <\equation>
-        <label|eq:main-connection-bounds>\<frak-k\><rsub|t>=\<kappa\><around|(|t|)>*<around|(|1+O<around|(|\<varepsilon\>|)>|)>,<space|2em><around|\||\<frak-q\><rsub|t>|\|>+\<frak-B\><around|(|\<cal-R\><rsub|t>|)>\<leqslant\>C*\<kappa\><around|(|t|)><rsup|2>.
-      </equation>
+        <\equation>
+          <label|eq:main-connection-bounds>\<frak-k\><rsub|t>=\<kappa\><around|(|t|)>*<around|(|1+O<around|(|\<varepsilon\>|)>|)>,<space|2em><around|\||\<frak-q\><rsub|t>|\|>+\<frak-B\><around|(|\<cal-R\><rsub|t>|)>\<leqslant\>C*\<kappa\><around|(|t|)><rsup|2>.
+        </equation>
 
-      It satisfies the exact continuum nonlinear mild equation and the
-      thermal future condition<nbsp><eqref|eq:physical-connection-thermal>.
-      Its endpoints are
+        It satisfies the exact continuum nonlinear mild equation and the
+        thermal future condition<nbsp><eqref|eq:physical-connection-thermal>.
+        Its endpoints are
 
-      <\equation*>
-        \<mu\><rsub|t><rsup|<math-up|con>>\<Rightarrow\>\<cal-N\><around|(|0,G|)>*<space|1em><around|(|t\<to\>-\<infty\>|)>,<space|2em>\<mu\><rsub|t><rsup|<math-up|con>>\<Rightarrow\>\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>*<space|1em><around|(|t\<to\>+\<infty\>|)>,
-      </equation*>
+        <\equation*>
+          \<mu\><rsub|t><rsup|<math-up|con>>\<Rightarrow\>\<cal-N\><around|(|0,G|)>*<space|1em><around|(|t\<to\>-\<infty\>|)>,<space|2em>\<mu\><rsub|t><rsup|<math-up|con>>\<Rightarrow\>\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>*<space|1em><around|(|t\<to\>+\<infty\>|)>,
+        </equation*>
 
-      with the tensor and norm convergence
-      of<nbsp><eqref|eq:physical-connection-norm-endpoints>. The late-time
-      comparison rate is <math|e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>> in
-      the weighted scalar and weak-remainder norm of
-      Theorem<nbsp><reference|thm:physical-connection-exponential-attraction>.
-      Any admitted connection with these endpoints is a time translate of
-      this one.
+        with the tensor and norm convergence
+        of<nbsp><eqref|eq:physical-connection-norm-endpoints>. The late-time
+        comparison rate is <math|e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>>
+        in the weighted scalar and weak-remainder norm of
+        Theorem<nbsp><reference|thm:physical-connection-exponential-attraction>.
+        Any admitted connection with these endpoints is a time translate of
+        this one.
 
-      <item><em|The full massless family.> For
-      <math|\<theta\>\<in\>\<bbb-R\>>, and separately for the label
-      <math|\<ast\>>, set
+        <item><em|The full massless family.> For
+        <math|\<theta\>\<in\>\<bbb-R\>>, and separately for the label
+        <math|\<ast\>>, set
 
-      <\equation*>
-        \<mu\><rsub|k><rsup|<around|[|\<theta\>|]>>=<around|(|<math-ss|S><rsub|k>|)><rsub|#>*\<mu\><rsub|\<theta\>-log
-        k><rsup|<math-up|con>>,<space|2em>\<mu\><rsub|k><rsup|<around|[|\<ast\>|]>>=<around|(|<math-ss|S><rsub|k>|)><rsub|#>*\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>.
-      </equation*>
+        <\equation*>
+          \<mu\><rsub|k><rsup|<around|[|\<theta\>|]>>=<around|(|<math-ss|S><rsub|k>|)><rsub|#>*\<mu\><rsub|\<theta\>-log
+          k><rsup|<math-up|con>>,<space|2em>\<mu\><rsub|k><rsup|<around|[|\<ast\>|]>>=<around|(|<math-ss|S><rsub|k>|)><rsub|#>*\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>.
+        </equation*>
 
-      These laws converge as <math|k*\<downarrow\>*0>, through all real
-      values, to laws <math|\<nu\><rsup|<around|[|\<theta\>|]>>> and
-      <math|\<nu\><rsup|<around|[|\<ast\>|]>>> on
-      <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|3>|)>>, with all
-      fixed tested polynomial and real exponential moments. The log-Laplace
-      tail obeys<nbsp><eqref|eq:physical-ir-tail-bound>, uniformly in
-      <math|\<theta\>>. The family is weakly continuous, and
+        These laws converge as <math|k*\<downarrow\>*0>, through all real
+        values, to laws <math|\<nu\><rsup|<around|[|\<theta\>|]>>> and
+        <math|\<nu\><rsup|<around|[|\<ast\>|]>>> on
+        <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|3>|)>>, with all
+        fixed tested polynomial and real exponential moments. The log-Laplace
+        tail obeys<nbsp><eqref|eq:physical-ir-tail-bound>, uniformly in
+        <math|\<theta\>>. The family is weakly continuous, and
 
-      <\gather*>
-        <tformat|<table|<row|<cell|<around|(|<math-ss|S><rsub|b>|)><rsub|#>*\<nu\><rsup|<around|[|\<theta\>|]>>=\<nu\><rsup|<around|[|\<theta\>+log
-        b|]>>,<space|2em><around|(|<math-ss|S><rsub|b>|)><rsub|#>*\<nu\><rsup|<around|[|\<ast\>|]>>=\<nu\><rsup|<around|[|\<ast\>|]>>,>>|<row|<cell|\<nu\><rsup|<around|[|\<theta\>|]>>\<Rightarrow\>\<cal-N\><around|(|0,A<rsup|-1>|)>*<space|1em><around|(|\<theta\>\<to\>-\<infty\>|)>,<space|2em>\<nu\><rsup|<around|[|\<theta\>|]>>\<Rightarrow\>\<nu\><rsup|<around|[|\<ast\>|]>>*<space|1em><around|(|\<theta\>\<to\>+\<infty\>|)>.>>>>
-      </gather*>
+        <\equation*>
+          <eq-table|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<table|<row|<cell|<around|(|<math-ss|S><rsub|b>|)><rsub|#>*\<nu\><rsup|<around|[|\<theta\>|]>>=\<nu\><rsup|<around|[|\<theta\>+log
+          b|]>>,<space|2em><around|(|<math-ss|S><rsub|b>|)><rsub|#>*\<nu\><rsup|<around|[|\<ast\>|]>>=\<nu\><rsup|<around|[|\<ast\>|]>>,>>|<row|<cell|\<nu\><rsup|<around|[|\<theta\>|]>>\<Rightarrow\>\<cal-N\><around|(|0,A<rsup|-1>|)>*<space|1em><around|(|\<theta\>\<to\>-\<infty\>|)>,<space|2em>\<nu\><rsup|<around|[|\<theta\>|]>>\<Rightarrow\>\<nu\><rsup|<around|[|\<ast\>|]>>*<space|1em><around|(|\<theta\>\<to\>+\<infty\>|)>.>>>>>
+        </equation*>
 
-      The endpoint convergence includes tested moments. It also holds when
-      the phase and regulator tend to their respective limits simultaneously,
-      as quantified in Proposition<nbsp><reference|prop:physical-uniform-ir-jets>.
-      The massless laws retain the real-tilt covariance comparison of
-      Proposition<nbsp><reference|prop:physical-massless-correlation>; in
-      particular <math|<math-up|cum><rsub|4><around|(|\<Phi\><around|(|f|)>|)>\<leqslant\>0>
-      for every nonnegative Schwartz test <math|f>. These are unique limits
-      of the constructed families; no classification of all massless Gibbs
-      laws is asserted.
+        The endpoint convergence includes tested moments. It also holds when
+        the phase and regulator tend to their respective limits
+        simultaneously, as quantified in Proposition<nbsp><reference|prop:physical-uniform-ir-jets>.
+        The massless laws retain the real-tilt covariance comparison of
+        Proposition<nbsp><reference|prop:physical-massless-correlation>; in
+        particular <math|<math-up|cum><rsub|4><around|(|\<Phi\><around|(|f|)>|)>\<leqslant\>0>
+        for every nonnegative Schwartz test <math|f>. These are unique limits
+        of the constructed families; no classification of all massless Gibbs
+        laws is asserted.
 
-      <item><em|Field\Uforce realization.> For each of those massless laws
-      take a terminal field <math|\<Phi\>> and independent cylindrical
-      Brownian noise <math|W>. The observations and their completed natural
-      filtration are
+        <item><em|Field\Uforce realization.> For each of those massless laws
+        take a terminal field <math|\<Phi\>> and independent cylindrical
+        Brownian noise <math|W>. The observations and their completed natural
+        filtration are
 
-      <\equation*>
-        \<mathd\>Y<rsub|k><around|(|u|)>=\<Phi\>*<around|(|J<rsub|k><rsup|1/2>*u|)>*\<mathd\>k+\<mathd\>W<rsub|k><around|(|u|)>,<space|2em>\<cal-F\><rsub|k><rsup|Y>=\<sigma\>*<around|(|Y<rsub|s><around|(|u|)>:s\<leqslant\>k|)>.
-      </equation*>
+        <\equation*>
+          \<mathd\>Y<rsub|k><around|(|u|)>=\<Phi\>*<around|(|J<rsub|k><rsup|1/2>*u|)>*\<mathd\>k+\<mathd\>W<rsub|k><around|(|u|)>,<space|2em>\<cal-F\><rsub|k><rsup|Y>=\<sigma\>*<around|(|Y<rsub|s><around|(|u|)>:s\<leqslant\>k|)>.
+        </equation*>
 
-      Here <math|u> ranges over compact smooth tests. Set
-      <math|\<psi\><rsub|k>=\<bbb-E\><around|[|\<Phi\>\<mid\>\<cal-F\><rsub|k><rsup|Y>|]>>,
-      <math|P<rsub|k>=<big|int><rsub|0><rsup|k>J<rsub|s><rsup|1/2>*\<mathd\>Y<rsub|s>>,
-      <math|X<rsub|k>=G<rsub|k>*P<rsub|k>>, and
-      <math|\<cal-F\><rsub|k>=P<rsub|k>-K<rsub|k>*\<psi\><rsub|k>>. There is
-      cylindrical Brownian innovation <math|B> such that, with
-      <math|Q<rsub|k>=A<rsup|-1>-G<rsub|k>> and
-      <math|H<rsub|k>=<math-up|Cov><around|(|\<Phi\>\<mid\>\<cal-F\><rsub|k><rsup|Y>|)>>,
+        Here <math|u> ranges over compact smooth tests. Set
+        <math|\<psi\><rsub|k>=\<bbb-E\><around|[|\<Phi\>\<mid\>\<cal-F\><rsub|k><rsup|Y>|]>>,
+        <math|P<rsub|k>=<big|int><rsub|0><rsup|k>J<rsub|s><rsup|1/2>*\<mathd\>Y<rsub|s>>,
+        <math|X<rsub|k>=G<rsub|k>*P<rsub|k>>, and
+        <math|\<cal-F\><rsub|k>=P<rsub|k>-K<rsub|k>*\<psi\><rsub|k>>. There
+        is cylindrical Brownian innovation <math|B> such that, with
+        <math|Q<rsub|k>=A<rsup|-1>-G<rsub|k>> and
+        <math|H<rsub|k>=<math-up|Cov><around|(|\<Phi\>\<mid\>\<cal-F\><rsub|k><rsup|Y>|)>>,
 
-      <\align*>
-        <tformat|<table|<row|<cell|\<mathd\>X<rsub|k>>|<cell|=-<wide|Q|\<dot\>><rsub|k>*\<cal-F\><rsub|k>*\<mathd\>k+<wide|Q|\<dot\>><rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>|<cell|\<psi\><rsub|k>>|<cell|=X<rsub|k>-G<rsub|k>*\<cal-F\><rsub|k>,>>|<row|<cell|\<mathd\>\<psi\><rsub|k>>|<cell|=H<rsub|k>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>|<cell|\<mathd\>\<cal-F\><rsub|k>>|<cell|=<around|(|I-K<rsub|k>*H<rsub|k>|)>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>.>>>>
-      </align*>
+        <\equation*>
+          <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|\<mathd\>X<rsub|k>>|<cell|=-<wide|Q|\<dot\>><rsub|k>*\<cal-F\><rsub|k>*\<mathd\>k+<wide|Q|\<dot\>><rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>|<cell|\<psi\><rsub|k>>|<cell|=X<rsub|k>-G<rsub|k>*\<cal-F\><rsub|k>,>>|<row|<cell|\<mathd\>\<psi\><rsub|k>>|<cell|=H<rsub|k>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>|<cell|\<mathd\>\<cal-F\><rsub|k>>|<cell|=<around|(|I-K<rsub|k>*H<rsub|k>|)>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>.>>>>>
+        </equation*>
 
-      Their field equation is <math|A*\<psi\><rsub|k>+\<cal-F\><rsub|k>=\<eta\><rsub|k>>,
-      where <math|\<eta\><rsub|k>> is dominated in convex order by the
-      centered Gaussian field of covariance <math|R<rsub|k>>. For every
-      Schwartz test, <math|X<rsub|k>,\<psi\><rsub|k>\<to\>0> as
-      <math|k*\<downarrow\>*0> and <math|X<rsub|k>,\<psi\><rsub|k>\<to\>\<Phi\>>
-      as <math|k\<to\>\<infty\>>, in <math|L<rsup|2>>. The forecast also has
-      the almost-sure endpoint limits on a countable determining set. This
-      constructs the heat-precision realization; a terminal force or a global
-      inverse-force map is not part of the assertion.
+        Their field equation is <math|A*\<psi\><rsub|k>+\<cal-F\><rsub|k>=\<eta\><rsub|k>>,
+        where <math|\<eta\><rsub|k>> is dominated in convex order by the
+        centered Gaussian field of covariance <math|R<rsub|k>>. For every
+        Schwartz test, <math|X<rsub|k>,\<psi\><rsub|k>\<to\>0> as
+        <math|k*\<downarrow\>*0> and <math|X<rsub|k>,\<psi\><rsub|k>\<to\>\<Phi\>>
+        as <math|k\<to\>\<infty\>>, in <math|L<rsup|2>>. The forecast also
+        has the almost-sure endpoint limits on a countable determining set.
+        This constructs the heat-precision realization; a terminal force or a
+        global inverse-force map is not part of the assertion.
 
-      <item><em|Quantitative non-Gaussianity.> For each fixed nonzero real
-      <math|h\<in\>C<rsub|c><rsup|\<infty\>>>, after a possible reduction of
-      <math|\<varepsilon\><rsub|0>> depending on <math|h>,
+        <item><em|Quantitative non-Gaussianity.> For each fixed nonzero real
+        <math|h\<in\>C<rsub|c><rsup|\<infty\>>>, after a possible reduction
+        of <math|\<varepsilon\><rsub|0>> depending on <math|h>,
 
-      <\equation*>
-        c<rsub|h>*\<frak-k\><rsub|\<theta\>><rsup|2>\<leqslant\><math-up|Var><space|-0.17em><around*|(|<math-up|Var><around|(|\<Phi\>*<around|(|T*h|)>\<mid\>\<cal-F\><rsub|1><rsup|Y>|)>|)>\<leqslant\>C<rsub|h>*\<frak-k\><rsub|\<theta\>><rsup|2>.
-      </equation*>
+        <\equation*>
+          c<rsub|h>*\<frak-k\><rsub|\<theta\>><rsup|2>\<leqslant\><math-up|Var><space|-0.17em><around*|(|<math-up|Var><around|(|\<Phi\>*<around|(|T*h|)>\<mid\>\<cal-F\><rsub|1><rsup|Y>|)>|)>\<leqslant\>C<rsub|h>*\<frak-k\><rsub|\<theta\>><rsup|2>.
+        </equation*>
 
-      Here <math|\<frak-k\><rsub|\<theta\>>> is the quartic charge of
-      <math|\<mu\><rsub|\<theta\>><rsup|<math-up|con>>>. For
-      <math|\<theta\>=\<ast\>>, use <math|\<frak-k\><rsub|\<ast\>>>. Every
-      finite-phase massless law and the stationary massless endpoint are
-      therefore non-Gaussian. The latter witness is of order
-      <math|\<varepsilon\><rsup|2>>.
-    </enumerate>
+        Here <math|\<frak-k\><rsub|\<theta\>>> is the quartic charge of
+        <math|\<mu\><rsub|\<theta\>><rsup|<math-up|con>>>. For
+        <math|\<theta\>=\<ast\>>, use <math|\<frak-k\><rsub|\<ast\>>>. Every
+        finite-phase massless law and the stationary massless endpoint are
+        therefore non-Gaussian. The latter witness is of order
+        <math|\<varepsilon\><rsup|2>>.
+      </enumerate>
 
-    No fourth-Ursell monotonicity theorem, such as that of Camia, Jiang and
-    Newman<nbsp><cite|CJN23>, is an input to these six conclusions.
-  </theorem>
+      No fourth-Ursell monotonicity theorem, such as that of Camia, Jiang and
+      Newman<nbsp><cite|CJN23>, is an input to these six conclusions.
+    </theorem>
+  </key-result>
 
   <\render-proof|Proof by assembly of the analytic estimates>
     Theorem<nbsp><reference|thm:physical-finite-mass-selection>,
@@ -1481,9 +1497,9 @@
   <math|H<rsub|k>>, Brownian innovation <math|B>, and
   <math|Q<rsub|k>=A<rsup|-1>-G<rsub|k>>, the resulting system is
 
-  <\align*>
-    <tformat|<table|<row|<cell|\<mathd\>X<rsub|k>>|<cell|=-<wide|Q|\<dot\>><rsub|k>*\<cal-F\><rsub|k>*\<mathd\>k+<wide|Q|\<dot\>><rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>>|<row|<cell|\<psi\><rsub|k>>|<cell|=X<rsub|k>-G<rsub|k>*\<cal-F\><rsub|k>,<space|2em>\<mathd\>\<psi\><rsub|k>=H<rsub|k>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>>|<row|<cell|\<mathd\>\<cal-F\><rsub|k>>|<cell|=<around|(|I-K<rsub|k>*H<rsub|k>|)>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>.>>>>
-  </align*>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|\<mathd\>X<rsub|k>>|<cell|=-<wide|Q|\<dot\>><rsub|k>*\<cal-F\><rsub|k>*\<mathd\>k+<wide|Q|\<dot\>><rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>>|<row|<cell|\<psi\><rsub|k>>|<cell|=X<rsub|k>-G<rsub|k>*\<cal-F\><rsub|k>,<space|2em>\<mathd\>\<psi\><rsub|k>=H<rsub|k>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>,>>|<row|<cell|\<mathd\>\<cal-F\><rsub|k>>|<cell|=<around|(|I-K<rsub|k>*H<rsub|k>|)>*J<rsub|k><rsup|1/2>*\<mathd\>B<rsub|k>.>>>>>
+  </equation*>
 
   The field equation is
 
@@ -2070,9 +2086,9 @@
     <math|\<partial\><rsub|t>*u<rsub|t>=\<Delta\><rsub|P>*u<rsub|t>/2-<around|\||\<mathD\><rsub|P>u<rsub|t>|\|><rsup|2>/2>
     implies
 
-    <\align>
-      <tformat|<table|<row|<cell|\<partial\><rsub|t>*w>|<cell|=\<cal-L\><rsub|t>*w+M<rsub|t>*w,>>|<row|<cell|\<cal-L\><rsub|t>>|<cell|=<tfrac|1|2>\<Delta\><rsub|v><rsup|P>-<tfrac|1|2>\<mathD\><rsub|u><rsup|P>\<cal-V\><rsub|t>\<cdot\>\<mathD\><rsub|u><rsup|P>-<tfrac|1|2>\<mathD\><rsub|v><rsup|P>\<cal-V\><rsub|t>\<cdot\>\<mathD\><rsub|v><rsup|P>,>>|<row|<cell|<around|(|M<rsub|t>|)><rsub|i*j>>|<cell|=-<tfrac|1|2>\<partial\><rsub|v<rsub|i>>*\<partial\><rsub|v<rsub|j>>*\<cal-V\><rsub|t><around|(|0,v|)>*1<rsub|j\<in\>P>.<eq-number><label|eq:forecast-cone-doubling>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<partial\><rsub|t>*w>|<cell|=\<cal-L\><rsub|t>*w+M<rsub|t>*w,>>|<row|<cell|\<cal-L\><rsub|t>>|<cell|=<tfrac|1|2>\<Delta\><rsub|v><rsup|P>-<tfrac|1|2>\<mathD\><rsub|u><rsup|P>\<cal-V\><rsub|t>\<cdot\>\<mathD\><rsub|u><rsup|P>-<tfrac|1|2>\<mathD\><rsub|v><rsup|P>\<cal-V\><rsub|t>\<cdot\>\<mathD\><rsub|v><rsup|P>,>>|<row|<cell|<around|(|M<rsub|t>|)><rsub|i*j>>|<cell|=-<tfrac|1|2>\<partial\><rsub|v<rsub|i>>*\<partial\><rsub|v<rsub|j>>*\<cal-V\><rsub|t><around|(|0,v|)>*1<rsub|j\<in\>P>.>>>>><label|eq:forecast-cone-doubling>
+    </equation>
 
     For example, the first equation follows by differentiating
     <math|\<partial\><rsub|t>*\<cal-V\>=\<Delta\><rsub|v><rsup|P>*\<cal-V\>/2-<around|(|<around|\||\<mathD\><rsub|u><rsup|P>\<cal-V\>|\|><rsup|2>+<around|\||\<mathD\><rsub|v><rsup|P>\<cal-V\>|\|><rsup|2>|)>/4>
@@ -2555,9 +2571,9 @@
     <math|\<cal-F\><rsub|0>=\<cal-R\><rsub|0><rsup|1>-\<cal-R\><rsub|0><rsup|0>>.
     Then
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|0>+\<delta\>*b|\|>>|<cell|\<leqslant\>C*\<lambda\>*<around|\||\<delta\>*b|\|>,>>|<row|<cell|<around|\||\<delta\>*\<frak-k\><rsub|0>|\|>+<around*|\<\|\|\>|\<cal-F\><rsub|0>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>,0>>>|<cell|\<leqslant\>C<rsub|N>*\<lambda\>*<around|\||\<delta\>*b|\|>.<eq-number><label|eq:physical-initial-mass-comparison>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|0>+\<delta\>*b|\|>>|<cell|\<leqslant\>C*\<lambda\>*<around|\||\<delta\>*b|\|>,>>|<row|<cell|<around|\||\<delta\>*\<frak-k\><rsub|0>|\|>+<around*|\<\|\|\>|\<cal-F\><rsub|0>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>,0>>>|<cell|\<leqslant\>C<rsub|N>*\<lambda\>*<around|\||\<delta\>*b|\|>.>>>>><label|eq:physical-initial-mass-comparison>
+    </equation>
 
     In particular the initial thermal charge is strictly decreasing in
     <math|b> for small <math|\<lambda\>>. No monotonicity at later times is
@@ -2715,9 +2731,9 @@
     <math|\<frak-k\><rsub|0>>. The <math|\<varepsilon\>> terms cancel
     exactly. The result is
 
-    <\align*>
-      <tformat|<table|<row|<cell|h<rprime|'>=>|<cell|<around*|[|-a<around|(|t|)>*\<frak-k\><rsub|1>+2*\<beta\>*\<delta\>*\<frak-q\>-e<rsub|4><rsup|0>/k+E<rsub|44>|]>*h>>|<row|<cell|>|<cell|+<around*|[|4*\<beta\>*<wide|\<frak-k\>|\<bar\>>/k+E<rsub|42>/k|]>*\<delta\>*\<frak-q\>+L<rsub|4><around|(|\<cal-F\>|)>/k.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|h<rprime|'>=>|<cell|<around*|[|-a<around|(|t|)>*\<frak-k\><rsub|1>+2*\<beta\>*\<delta\>*\<frak-q\>-e<rsub|4><rsup|0>/k+E<rsub|44>|]>*h>>|<row|<cell|>|<cell|+<around*|[|4*\<beta\>*<wide|\<frak-k\>|\<bar\>>/k+E<rsub|42>/k|]>*\<delta\>*\<frak-q\>+L<rsub|4><around|(|\<cal-F\>|)>/k.>>>>>
+    </equation*>
 
     Here <math|<around|\||\<delta\>*\<frak-q\>|\|>\<leqslant\>C*k<rsup|2>>
     and <math|<around|\||e<rsub|4><rsup|0>|\|>\<leqslant\>C*k<rsup|3>>. By
@@ -2767,12 +2783,10 @@
     interval define
 
     <\equation*>
-      <\eqsplit>
-        <tformat|<table|<row|<cell|P>|<cell|=sup<rsub|0\<leqslant\>t\<leqslant\>H>
-        e<rsup|\<sigma\>*<around|(|H-t|)>>*<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>/k<around|(|t|)>,>>|<row|<cell|K>|<cell|=sup<rsub|0\<leqslant\>t\<leqslant\>H>
-        e<rsup|\<sigma\>*<around|(|H-t|)>>*<around|\||\<delta\>*\<frak-k\><rsub|t>|\|>/k<around|(|t|)>,>>|<row|<cell|Z>|<cell|=sup<rsub|0\<leqslant\>t\<leqslant\>H>
-        e<rsup|\<sigma\>*<around|(|H-t|)>><around*|\<\|\|\>|\<cal-F\><rsub|t>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>,t>>/k<around|(|t|)>,<space|2em>D<rsub|b>=e<rsup|\<sigma\>*H>*<around|\||\<delta\>*b|\|>.>>>>
-      </eqsplit>
+      <eq-table|<tformat|<table|<row|<cell|P>|<cell|=sup<rsub|0\<leqslant\>t\<leqslant\>H>
+      e<rsup|\<sigma\>*<around|(|H-t|)>>*<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>/k<around|(|t|)>,>>|<row|<cell|K>|<cell|=sup<rsub|0\<leqslant\>t\<leqslant\>H>
+      e<rsup|\<sigma\>*<around|(|H-t|)>>*<around|\||\<delta\>*\<frak-k\><rsub|t>|\|>/k<around|(|t|)>,>>|<row|<cell|Z>|<cell|=sup<rsub|0\<leqslant\>t\<leqslant\>H>
+      e<rsup|\<sigma\>*<around|(|H-t|)>><around*|\<\|\|\>|\<cal-F\><rsub|t>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>,t>>/k<around|(|t|)>,<space|2em>D<rsub|b>=e<rsup|\<sigma\>*H>*<around|\||\<delta\>*b|\|>.>>>>>
     </equation*>
 
     They are finite: <math|k> is positive on this compact interval and the
@@ -2792,9 +2806,7 @@
     <\equation>
       <label|eq:physical-boundary-three-rows>
 
-      <\eqsplit>
-        <tformat|<table|<row|<cell|P>|<cell|\<leqslant\>B<rsub|H>+C*\<varepsilon\>*<around|(|K+Z|)>,>>|<row|<cell|K>|<cell|\<leqslant\>C*D<rsub|b>+C*\<varepsilon\>*<around|(|P+Z|)>,>>|<row|<cell|Z>|<cell|\<leqslant\>C*D<rsub|b>+C*\<varepsilon\><rsup|\<eta\>>*<around|(|P+K|)>.>>>>
-      </eqsplit>
+      <eq-table|<tformat|<table|<row|<cell|P>|<cell|\<leqslant\>B<rsub|H>+C*\<varepsilon\>*<around|(|K+Z|)>,>>|<row|<cell|K>|<cell|\<leqslant\>C*D<rsub|b>+C*\<varepsilon\>*<around|(|P+Z|)>,>>|<row|<cell|Z>|<cell|\<leqslant\>C*D<rsub|b>+C*\<varepsilon\><rsup|\<eta\>>*<around|(|P+K|)>.>>>>>
     </equation>
 
     We record the two forward estimates and their weight costs. The relative
@@ -2887,9 +2899,9 @@
     <math|H<rsub|1>> on <math|<around|[|0,H<rsub|0>|]>>. With <math|k> from
     the shorter history,
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||b<rsub|H<rsub|1>,n>-b<rsub|H<rsub|0>,n>|\|>>|<cell|\<leqslant\>C*<around|{|k<around|(|H<rsub|0>|)><rsup|2>*e<rsup|-\<beta\><rsub|\<ast\>>*H<rsub|0>>+\<lambda\><rsup|2>*\<varepsilon\><rsup|\<eta\>>*k<around|(|H<rsub|0>|)>*e<rsup|-\<sigma\>*H<rsub|0>>|}>\<leqslant\>C*\<varepsilon\><rsup|2>*e<rsup|-\<sigma\>*H<rsub|0>>,>>|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>>|<cell|\<leqslant\>C*k<around|(|t|)>*k<around|(|H<rsub|0>|)>*e<rsup|-\<sigma\>*<around|(|H<rsub|0>-t|)>>,>>|<row|<cell|<around|\||\<delta\>*\<frak-k\><rsub|t>|\|>+<around*|\<\|\|\>|\<cal-F\><rsub|t>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>,t>>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|\<eta\>>*k<around|(|t|)>*k<around|(|H<rsub|0>|)>*e<rsup|-\<sigma\>*<around|(|H<rsub|0>-t|)>>.<eq-number><label|eq:physical-horizon-compatibility>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||b<rsub|H<rsub|1>,n>-b<rsub|H<rsub|0>,n>|\|>>|<cell|\<leqslant\>C*<around|{|k<around|(|H<rsub|0>|)><rsup|2>*e<rsup|-\<beta\><rsub|\<ast\>>*H<rsub|0>>+\<lambda\><rsup|2>*\<varepsilon\><rsup|\<eta\>>*k<around|(|H<rsub|0>|)>*e<rsup|-\<sigma\>*H<rsub|0>>|}>\<leqslant\>C*\<varepsilon\><rsup|2>*e<rsup|-\<sigma\>*H<rsub|0>>,>>|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>>|<cell|\<leqslant\>C*k<around|(|t|)>*k<around|(|H<rsub|0>|)>*e<rsup|-\<sigma\>*<around|(|H<rsub|0>-t|)>>,>>|<row|<cell|<around|\||\<delta\>*\<frak-k\><rsub|t>|\|>+<around*|\<\|\|\>|\<cal-F\><rsub|t>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>,t>>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|\<eta\>>*k<around|(|t|)>*k<around|(|H<rsub|0>|)>*e<rsup|-\<sigma\>*<around|(|H<rsub|0>-t|)>>.>>>>><label|eq:physical-horizon-compatibility>
+    </equation>
 
     The constants are independent of both horizons and the common initial
     volume.
@@ -3860,10 +3872,10 @@
     <math|\<varepsilon\>>, any two admitted physical flows on
     <math|<around|[|s,t|]>> obey
 
-    <\align>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<cal-F\><rsub|t>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>>>>|<cell|\<leqslant\>C*e<rsup|-\<kappa\>*<around|(|t-s|)>><around*|\<\|\|\>|\<cal-F\><rsub|s>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>>>+C*sup<rsub|s\<leqslant\>r\<leqslant\>t>
-      e<rsup|-\<kappa\>*<around|(|t-r|)>>*\<gamma\><around|(|r|)><rsup|\<eta\>>*<around|(|<around|\||\<delta\>*\<frak-q\><rsub|r>|\|>+<around|\||\<delta\>*\<frak-k\><rsub|r>|\|>|)>,<eq-number><label|eq:continuum-physical-comparison>>>|<row|<cell|\<eta\>>|<cell|=<around|(|1-3/N|)>*<around|(|1-\<theta\>|)>\<gtr\>0,<space|2em>\<kappa\>\<gtr\>0.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around*|\<\|\|\>|\<cal-F\><rsub|t>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>>>>|<cell|\<leqslant\>C*e<rsup|-\<kappa\>*<around|(|t-s|)>><around*|\<\|\|\>|\<cal-F\><rsub|s>|\<\|\|\>><rsub|<with|mode|text|font|cal*|Z><rsub|\<vartheta\>>>+C*sup<rsub|s\<leqslant\>r\<leqslant\>t>
+      e<rsup|-\<kappa\>*<around|(|t-r|)>>*\<gamma\><around|(|r|)><rsup|\<eta\>>*<around|(|<around|\||\<delta\>*\<frak-q\><rsub|r>|\|>+<around|\||\<delta\>*\<frak-k\><rsub|r>|\|>|)>,>>|<row|<cell|\<eta\>>|<cell|=<around|(|1-3/N|)>*<around|(|1-\<theta\>|)>\<gtr\>0,<space|2em>\<kappa\>\<gtr\>0.>>>>><label|eq:continuum-physical-comparison>
+    </equation>
 
     The constants are independent of the interval length and of the
     finite-core sequences used to construct either flow. For entire admitted
@@ -4356,9 +4368,9 @@
     smooth intrinsic input, the compatible heated tensors through order five
     converge at both endpoints. More strongly,
 
-    <\align>
-      <tformat|<table|<row|<cell|\<frak-B\><around|(|Z<rsub|t>|)>>|<cell|\<leqslant\>C*\<kappa\><rsub|<math-up|ph>><around|(|t|)>\<longrightarrow\>0>|<cell|>|<cell|<around|(|t\<to\>-\<infty\>|)>,>>|<row|<cell|<around|\||\<frak-q\><rsub|t>-\<frak-q\><rsub|\<ast\>>|\|>+<around|\||\<frak-k\><rsub|t>-\<frak-k\><rsub|\<ast\>>|\|>+\<frak-B\>*<around|(|\<cal-R\><rsub|t>-\<cal-R\><rsub|\<ast\>>|)>>|<cell|\<longrightarrow\>0>|<cell|>|<cell|<around|(|t\<to\>+\<infty\>|)>.<eq-number><label|eq:physical-connection-norm-endpoints>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|\<frak-B\><around|(|Z<rsub|t>|)>>|<cell|\<leqslant\>C*\<kappa\><rsub|<math-up|ph>><around|(|t|)>\<longrightarrow\>0>|<cell|>|<cell|<around|(|t\<to\>-\<infty\>|)>,>>|<row|<cell|<around|\||\<frak-q\><rsub|t>-\<frak-q\><rsub|\<ast\>>|\|>+<around|\||\<frak-k\><rsub|t>-\<frak-k\><rsub|\<ast\>>|\|>+\<frak-B\>*<around|(|\<cal-R\><rsub|t>-\<cal-R\><rsub|\<ast\>>|)>>|<cell|\<longrightarrow\>0>|<cell|>|<cell|<around|(|t\<to\>+\<infty\>|)>.>>>>><label|eq:physical-connection-norm-endpoints>
+    </equation>
 
     The endpoint laws here have the prescribed infrared regulator.
   </theorem>
@@ -4431,9 +4443,9 @@
     With the fixed functional decay rate <math|\<kappa\>> from
     Theorem<nbsp><reference|thm:continuum-physical-comparison>, one has
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||\<delta\>*\<frak-k\><rsub|t>|\|>>|<cell|\<leqslant\>C*e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>*\<cal-I\><rsub|s>,>>|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>>|<cell|\<leqslant\>C*\<varepsilon\>*e<rsup|-\<kappa\>*<around|(|t-s|)>>*d<around|(|s|)>+C*\<varepsilon\>*e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>*\<cal-I\><rsub|s>,>>|<row|<cell|d<around|(|t|)>>|<cell|\<leqslant\>C*e<rsup|-\<kappa\>*<around|(|t-s|)>>*d<around|(|s|)>+C*\<varepsilon\><rsup|\<eta\>>*e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>*\<cal-I\><rsub|s>.<eq-number><label|eq:physical-connection-separated-attraction>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||\<delta\>*\<frak-k\><rsub|t>|\|>>|<cell|\<leqslant\>C*e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>*\<cal-I\><rsub|s>,>>|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>>|<cell|\<leqslant\>C*\<varepsilon\>*e<rsup|-\<kappa\>*<around|(|t-s|)>>*d<around|(|s|)>+C*\<varepsilon\>*e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>*\<cal-I\><rsub|s>,>>|<row|<cell|d<around|(|t|)>>|<cell|\<leqslant\>C*e<rsup|-\<kappa\>*<around|(|t-s|)>>*d<around|(|s|)>+C*\<varepsilon\><rsup|\<eta\>>*e<rsup|-c*\<varepsilon\>*<around|(|t-s|)>>*\<cal-I\><rsub|s>.>>>>><label|eq:physical-connection-separated-attraction>
+    </equation>
 
     Thus an initial remainder difference feeds the slow quartic direction
     with the additional factor <math|\<varepsilon\>>. In particular this
@@ -4478,9 +4490,9 @@
     for <math|r\<geqslant\>t>, this ratio is at most one. The functional
     comparison and then the thermal future integral give, with <math|u=t-s>,
 
-    <\align>
-      <tformat|<table|<row|<cell|d<around|(|t|)>>|<cell|\<leqslant\>C*e<rsup|-\<kappa\>*u>*d<around|(|s|)>+C*\<varepsilon\><rsup|\<eta\>>*w<rsub|H><around|(|t|)><rsup|-1>*<around|(|K<rsub|H>+Q<rsub|H>|)>,>>|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>>|<cell|\<leqslant\>C*\<varepsilon\>*e<rsup|-\<kappa\>*u>*d<around|(|s|)>+C*\<varepsilon\>*w<rsub|H><around|(|t|)><rsup|-1>*<around|{|K<rsub|H>+\<varepsilon\><rsup|\<eta\>>*<around|(|K<rsub|H>+Q<rsub|H>|)>|}>.<eq-number><label|eq:physical-connection-capped-envelopes>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|d<around|(|t|)>>|<cell|\<leqslant\>C*e<rsup|-\<kappa\>*u>*d<around|(|s|)>+C*\<varepsilon\><rsup|\<eta\>>*w<rsub|H><around|(|t|)><rsup|-1>*<around|(|K<rsub|H>+Q<rsub|H>|)>,>>|<row|<cell|<around|\||\<delta\>*\<frak-q\><rsub|t>|\|>>|<cell|\<leqslant\>C*\<varepsilon\>*e<rsup|-\<kappa\>*u>*d<around|(|s|)>+C*\<varepsilon\>*w<rsub|H><around|(|t|)><rsup|-1>*<around|{|K<rsub|H>+\<varepsilon\><rsup|\<eta\>>*<around|(|K<rsub|H>+Q<rsub|H>|)>|}>.>>>>><label|eq:physical-connection-capped-envelopes>
+    </equation>
 
     The first estimate retains the initial fast transient before taking any
     supremum. In the second, the future integral of that transient has
@@ -5433,9 +5445,9 @@
   section, including <math|\<theta\>=\<ast\>>. In this section the precision
   <math|k> increases, opposite to logarithmic infrared RG time. Set
 
-  <eqnarray*|<tformat|<table|<row|<cell|>|<\cell>
-    A=<around|(|-\<Delta\><rsub|x>|)><rsup|\<beta\>/2>,<space|1em>R<rsub|k>=K<rsub|k>-A,<space|1em>G<rsub|k>=K<rsub|k><rsup|-1>,<space|2em>J<rsub|k>=\<partial\><rsub|k>*K<rsub|k>,<next-line>\<cal-A\><rsub|k>=J<rsub|k><rsup|1/2>=<sqrt|\<beta\>>*<space|0.17em>k<rsup|<around|(|\<beta\>-1|)>/2>*e<rsup|\<tau\>*\<Delta\><rsub|x>/<around|(|2*k<rsup|2>|)>>.
-  </cell>|<cell|>>>>>
+  <\equation*>
+    <eq-table|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<table|<row|<cell|A=<around|(|-\<Delta\><rsub|x>|)><rsup|\<beta\>/2>,<space|1em>R<rsub|k>=K<rsub|k>-A,<space|1em>G<rsub|k>=K<rsub|k><rsup|-1>,<space|2em>J<rsub|k>=\<partial\><rsub|k>*K<rsub|k>,>>|<row|<cell|\<cal-A\><rsub|k>=J<rsub|k><rsup|1/2>=<sqrt|\<beta\>>*<space|0.17em>k<rsup|<around|(|\<beta\>-1|)>/2>*e<rsup|\<tau\>*\<Delta\><rsub|x>/<around|(|2*k<rsup|2>|)>>.>>>>>
+  </equation*>
 
   In particular
 
@@ -5519,9 +5531,9 @@
     Define the retained-heat input without applying an unbounded inverse heat
     operator:
 
-    <\align>
-      <tformat|<table|<row|<cell|z<rsub|k><around|(|x|)>=>|<cell|k<rsup|-\<alpha\>><around*|[|<big|int><rsub|0><rsup|k>\<beta\>*s<rsup|\<beta\>-1>*e<rsup|<around|(|\<tau\>/s<rsup|2>-\<delta\>/k<rsup|2>|)>*\<Delta\><rsub|x>>*\<Phi\>*\<mathd\>s|]>*<around|(|x/k|)>>>|<row|<cell|>|<cell|+k<rsup|-\<alpha\>><around*|[|<big|int><rsub|0><rsup|k><sqrt|\<beta\>>*<space|0.17em>s<rsup|<around|(|\<beta\>-1|)>/2>*e<rsup|<around|(|\<tau\>/<around|(|2*s<rsup|2>|)>-\<delta\>/k<rsup|2>|)>*\<Delta\><rsub|x>>*\<mathd\>W<rsub|s>|]>*<around|(|x/k|)>.<eq-number><label|eq:physical-heat-input>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|z<rsub|k><around|(|x|)>=>|<cell|k<rsup|-\<alpha\>><around*|[|<big|int><rsub|0><rsup|k>\<beta\>*s<rsup|\<beta\>-1>*e<rsup|<around|(|\<tau\>/s<rsup|2>-\<delta\>/k<rsup|2>|)>*\<Delta\><rsub|x>>*\<Phi\>*\<mathd\>s|]>*<around|(|x/k|)>>>|<row|<cell|>|<cell|+k<rsup|-\<alpha\>><around*|[|<big|int><rsub|0><rsup|k><sqrt|\<beta\>>*<space|0.17em>s<rsup|<around|(|\<beta\>-1|)>/2>*e<rsup|<around|(|\<tau\>/<around|(|2*s<rsup|2>|)>-\<delta\>/k<rsup|2>|)>*\<Delta\><rsub|x>>*\<mathd\>W<rsub|s>|]>*<around|(|x/k|)>.>>>>><label|eq:physical-heat-input>
+    </equation>
 
     Every heat age is positive because <math|2*\<delta\>\<less\>\<tau\>> and
     <math|s\<leqslant\>k>. Applying <math|T> gives <math|p<rsub|k>>. The
@@ -6171,7 +6183,9 @@
 
     Hence, with <math|w=<around|(|Q*h|)><rsup|2>>,
 
-    <eqnarray*|<tformat|<table|<row|<cell|>|<cell|C<rsub|\<theta\>><around|(|z|)>=c<rsub|\<theta\>><around|(|h|)>-\<gamma\>*\<frak-W\>*<around|(|Q*z|)>+r<rsub|\<theta\>><around|(|z|)>,>|<cell|>>|<row|<cell|>|<cell|r<rsub|\<theta\>><around|(|z|)>=\<mathD\><rsup|2>\<cal-R\><rsub|\<theta\>><around|(|z|)><around|[|h,h|]>,<space|2em>\<cal-A\><rsub|2,b<rsub|+>><around|(|\<cal-R\><rsub|\<theta\>>|)>\<leqslant\>C*\<gamma\><rsup|2>.>|<eq-number><label|eq:physical-heat-covariance-expansion>>>>>
+    <\equation>
+      <eq-table|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<table|<row|<cell|C<rsub|\<theta\>><around|(|z|)>=c<rsub|\<theta\>><around|(|h|)>-\<gamma\>*\<frak-W\>*<around|(|Q*z|)>+r<rsub|\<theta\>><around|(|z|)>,>>|<row|<cell|r<rsub|\<theta\>><around|(|z|)>=\<mathD\><rsup|2>\<cal-R\><rsub|\<theta\>><around|(|z|)><around|[|h,h|]>,<space|2em>\<cal-A\><rsub|2,b<rsub|+>><around|(|\<cal-R\><rsub|\<theta\>>|)>\<leqslant\>C*\<gamma\><rsup|2>.>>>>><label|eq:physical-heat-covariance-expansion>
+    </equation>
 
     Here <math|c<rsub|\<theta\>><around|(|h|)>> also includes the Wick
     subtraction. The last bound is the second polynomial amplitude of the
@@ -6339,9 +6353,9 @@
     <dueto|General-regulator approximate-forecast
     FBSDE><label|thm:error-fbsde>On each finite core the exact equations are
 
-    <\align>
-      <tformat|<table|<row|<cell|\<mathd\>Y<rsub|s>>|<cell|=<around|[|b<rsub|s><around|(|Y<rsub|s>|)>+H<rsub|s><around|(|Y<rsub|s>|)>*J<rsub|s>*Z<rsub|s>|]>*\<mathd\>s+H<rsub|s><around|(|Y<rsub|s>|)>*J<rsub|s><rsup|1/2>*\<mathd\>B<rsub|s>,>>|<row|<cell|\<mathd\>Z<rsub|s>>|<cell|=-<around|[|b<rsub|s><around|(|Y<rsub|s>|)>+H<rsub|s><around|(|Y<rsub|s>|)>*J<rsub|s>*Z<rsub|s>|]>*\<mathd\>s+<around|[|H<rsub|s><rsup|<math-up|ex>>-H<rsub|s><around|(|Y<rsub|s>|)>|]>*J<rsub|s><rsup|1/2>*\<mathd\>B<rsub|s>.<eq-number><label|eq:error-fbsde>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<mathd\>Y<rsub|s>>|<cell|=<around|[|b<rsub|s><around|(|Y<rsub|s>|)>+H<rsub|s><around|(|Y<rsub|s>|)>*J<rsub|s>*Z<rsub|s>|]>*\<mathd\>s+H<rsub|s><around|(|Y<rsub|s>|)>*J<rsub|s><rsup|1/2>*\<mathd\>B<rsub|s>,>>|<row|<cell|\<mathd\>Z<rsub|s>>|<cell|=-<around|[|b<rsub|s><around|(|Y<rsub|s>|)>+H<rsub|s><around|(|Y<rsub|s>|)>*J<rsub|s>*Z<rsub|s>|]>*\<mathd\>s+<around|[|H<rsub|s><rsup|<math-up|ex>>-H<rsub|s><around|(|Y<rsub|s>|)>|]>*J<rsub|s><rsup|1/2>*\<mathd\>B<rsub|s>.>>>>><label|eq:error-fbsde>
+    </equation>
 
     In particular <math|Y+Z> is the physical conditional-mean martingale. The
     force, response and defect in these equations are deterministic functions
@@ -6702,9 +6716,9 @@
     Extracting its homogeneous factor gives Wick ordering at the rescaled
     positions with covariance <math|D>. Consequently
 
-    <\align*>
-      <tformat|<table|<row|<cell|P<rsub|u>*A<rsub|\<nu\>><around|(|\<varphi\>|)>>|<cell|=<frac|e<rsup|\<varepsilon\>*u>|16><big|iint>C<rsub|\<nu\>><around|(|z|)>*B<rsub|e<rsup|-u>*z>*<around|(|\<varphi\>;x|)>*\<mathd\>x*\<mathd\>z,>>|<row|<cell|P<rsub|u>*B<rsub|\<nu\>><around|(|\<varphi\>|)>>|<cell|=<frac|e<rsup|\<beta\>*u>|4><big|iint>C<rsub|\<nu\>><around|(|z|)>*D<around|(|z|)>*<around|[|\<varphi\><around|(|x|)>-\<varphi\>*<around|(|x-e<rsup|-u>*z|)>|]><rsup|2>*\<mathd\>x*\<mathd\>z.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|P<rsub|u>*A<rsub|\<nu\>><around|(|\<varphi\>|)>>|<cell|=<frac|e<rsup|\<varepsilon\>*u>|16><big|iint>C<rsub|\<nu\>><around|(|z|)>*B<rsub|e<rsup|-u>*z>*<around|(|\<varphi\>;x|)>*\<mathd\>x*\<mathd\>z,>>|<row|<cell|P<rsub|u>*B<rsub|\<nu\>><around|(|\<varphi\>|)>>|<cell|=<frac|e<rsup|\<beta\>*u>|4><big|iint>C<rsub|\<nu\>><around|(|z|)>*D<around|(|z|)>*<around|[|\<varphi\><around|(|x|)>-\<varphi\>*<around|(|x-e<rsup|-u>*z|)>|]><rsup|2>*\<mathd\>x*\<mathd\>z.>>>>>
+    </equation*>
 
     The subtracted values at zero remove the Gaussian constants in both
     formulas. The second formula is nonnegative.
@@ -6877,9 +6891,9 @@
 
     The complete profile has the exact representation
 
-    <\align>
-      <tformat|<table|<row|<cell|h<rsub|t><around|(|\<varphi\>|)>=>|<cell|<frac|1|16>*<big|int>\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>*<big|int><around|[|\<varphi\><around|(|x|)><rsup|2>-\<varphi\>*<around|(|x-h|)><rsup|2>|]><rsup|2>*\<mathd\>x>>|<row|<cell|>|<cell|+<frac|1|4>*<big|int>\<ell\><rsub|2,t>*<around|(|\<mathd\>h|)>*<big|int><around|[|\<varphi\><around|(|x|)>-\<varphi\>*<around|(|x-h|)>|]><rsup|2>*\<mathd\>x-\<mu\><rsub|t>*\<cal-H\><rsub|2><around|(|\<varphi\>|)>.<eq-number><label|eq:profile-positive>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|h<rsub|t><around|(|\<varphi\>|)>=>|<cell|<frac|1|16>*<big|int>\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>*<big|int><around|[|\<varphi\><around|(|x|)><rsup|2>-\<varphi\>*<around|(|x-h|)><rsup|2>|]><rsup|2>*\<mathd\>x>>|<row|<cell|>|<cell|+<frac|1|4>*<big|int>\<ell\><rsub|2,t>*<around|(|\<mathd\>h|)>*<big|int><around|[|\<varphi\><around|(|x|)>-\<varphi\>*<around|(|x-h|)>|]><rsup|2>*\<mathd\>x-\<mu\><rsub|t>*\<cal-H\><rsub|2><around|(|\<varphi\>|)>.>>>>><label|eq:profile-positive>
+    </equation>
 
     In particular <math|h<rsub|t>\<geqslant\>-\<mu\><rsub|t>*\<cal-H\><rsub|2>>
     on real compact smooth fields. If <math|\<cal-L\><rsub|j,t>> is the
@@ -7237,9 +7251,9 @@
     <math|a\<gtr\>0> and <math|g<rsub|0>>, uniformly in the parameter ranges
     already specified,
 
-    <\align>
-      <tformat|<table|<row|<cell|<big|int><around|(|1+<around|\||z|\|><rsup|2>|)>*e<rsup|4*a<around|\||z|\|>>*C<rsub|\<nu\>><around|(|z|)>*\<mathd\>z>|<cell|\<leqslant\>C,>>|<row|<cell|<big|int><around|\||h|\|>*e<rsup|4*a<around|\||h|\|>>*\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|2>,>>|<row|<cell|<big|int>e<rsup|4*a<around|\||h|\|>>*\<ell\><rsub|4,t><rsup|\<delta\>>*<around|(|\<mathd\>h|)>>|<cell|\<leqslant\>C*g<around|(|t|)>,<eq-number><label|eq:response-moments>>>|<row|<cell|<big|int><around|\||h|\|><rsup|2>*e<rsup|4*a<around|\||h|\|>>*\<ell\><rsub|2,t>*<around|(|\<mathd\>h|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|2>.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<big|int><around|(|1+<around|\||z|\|><rsup|2>|)>*e<rsup|4*a<around|\||z|\|>>*C<rsub|\<nu\>><around|(|z|)>*\<mathd\>z>|<cell|\<leqslant\>C,>>|<row|<cell|<big|int><around|\||h|\|>*e<rsup|4*a<around|\||h|\|>>*\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|2>,>>|<row|<cell|<big|int>e<rsup|4*a<around|\||h|\|>>*\<ell\><rsub|4,t><rsup|\<delta\>>*<around|(|\<mathd\>h|)>>|<cell|\<leqslant\>C*g<around|(|t|)>,>>|<row|<cell|<big|int><around|\||h|\|><rsup|2>*e<rsup|4*a<around|\||h|\|>>*\<ell\><rsub|2,t>*<around|(|\<mathd\>h|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|2>.>>>>><label|eq:response-moments>
+    </equation>
 
     Here <math|\<ell\><rsub|4,t><rsup|\<delta\>>=\<chi\>*<around|(|<around|\||h|\|>/\<delta\><rsub|t>|)>*\<ell\><rsub|4,t>>.
     The translation-invariant inverse
@@ -7375,9 +7389,9 @@
     is at most one, by differentiating the survival factor. Integrate over
     paths. Cauchy\USchwarz against its positive kernel gives
 
-    <\align*>
-      <tformat|<table|<row|<cell|>|<cell|<big|int>e<rsup|a*<around|\||x-y|\|>>*<with|mode|text|font|cal*|G><rsub|\<varphi\>>*<around|(|x,\<mathd\>y|)>*g<around|\||\<varphi\><around|(|y|)>|\|>>>|<row|<cell|>|<cell|<space|1em>\<leqslant\><around*|(|2*g*<big|int><with|mode|text|font|cal*|G><rsub|\<varphi\>>*<around|(|x,\<mathd\>y|)>*P<rsub|\<varphi\>><around|(|y|)>|)><rsup|1/2><around*|(|<big|int>e<rsup|2*a*<around|\||x-y|\|>>*<with|mode|text|font|cal*|G><rsub|\<varphi\>>*<around|(|x,\<mathd\>y|)>|)><rsup|1/2>\<leqslant\>C*g<rsup|1/2>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<big|int>e<rsup|a*<around|\||x-y|\|>>*<with|mode|text|font|cal*|G><rsub|\<varphi\>>*<around|(|x,\<mathd\>y|)>*g<around|\||\<varphi\><around|(|y|)>|\|>>>|<row|<cell|>|<cell|<space|1em>\<leqslant\><around*|(|2*g*<big|int><with|mode|text|font|cal*|G><rsub|\<varphi\>>*<around|(|x,\<mathd\>y|)>*P<rsub|\<varphi\>><around|(|y|)>|)><rsup|1/2><around*|(|<big|int>e<rsup|2*a*<around|\||x-y|\|>>*<with|mode|text|font|cal*|G><rsub|\<varphi\>>*<around|(|x,\<mathd\>y|)>|)><rsup|1/2>\<leqslant\>C*g<rsup|1/2>.>>>>>
+    </equation*>
 
     The cutoff also has <math|<around|\||a<rprime|'''><rsub|R>|\|>\<leqslant\>C/R>.
     Differentiate<nbsp><eqref|eq:bounded-profile-hessian>. The terms contain
@@ -7425,9 +7439,9 @@
     domain where the rescaled equations, time derivatives and centered traces
     exist, define
 
-    <\align*>
-      <tformat|<table|<row|<cell|d<rsub|\<nu\>><around|(|t|)>>|<cell|=\<nu\><rprime|'><around|(|t|)>-\<beta\>*\<nu\><around|(|t|)>-b<rsub|\<nu\><around|(|t|)>>*g<around|(|t|)>-g<around|(|t|)><rsup|2>*q<rsub|\<nu\><around|(|t|)>><rsup|<math-up|prof>>,>>|<row|<cell|d<rsub|g><around|(|t|)>>|<cell|=g<rprime|'><around|(|t|)>-\<varepsilon\>*g<around|(|t|)>+a<rsub|\<nu\><around|(|t|)>>*g<around|(|t|)><rsup|2>,>>|<row|<cell|H<rsub|t><rsup|0><around|(|\<varphi\>|)>>|<cell|=<around|(|K+\<mathD\><rsup|2>\<gamma\><rsub|t><rsup|0><around|(|\<varphi\>|)>|)><rsup|-1>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|d<rsub|\<nu\>><around|(|t|)>>|<cell|=\<nu\><rprime|'><around|(|t|)>-\<beta\>*\<nu\><around|(|t|)>-b<rsub|\<nu\><around|(|t|)>>*g<around|(|t|)>-g<around|(|t|)><rsup|2>*q<rsub|\<nu\><around|(|t|)>><rsup|<math-up|prof>>,>>|<row|<cell|d<rsub|g><around|(|t|)>>|<cell|=g<rprime|'><around|(|t|)>-\<varepsilon\>*g<around|(|t|)>+a<rsub|\<nu\><around|(|t|)>>*g<around|(|t|)><rsup|2>,>>|<row|<cell|H<rsub|t><rsup|0><around|(|\<varphi\>|)>>|<cell|=<around|(|K+\<mathD\><rsup|2>\<gamma\><rsub|t><rsup|0><around|(|\<varphi\>|)>|)><rsup|-1>.>>>>>
+    </equation*>
 
     Then the completed rescaled defect is exactly
 
@@ -7624,10 +7638,10 @@
   root <math|x> and <math|m-1> relative positions. It is a compatible
   derivative kernel, not an independent vertex. Define
 
-  <\align>
-    <tformat|<table|<row|<cell|<around*|\<\|\|\>|J<rsub|m><around|(|f|)>|\<\|\|\>><rsub|N,b,\<mu\>>>|<cell|=sup<rsub|x,\<varphi\>>
-    <frac|<around*|\<\|\|\>|J<rsub|m>*<around|(|f;\<varphi\>|)><rsub|x>|\<\|\|\>><rsub|-2,b>|w<rsub|N,x><around|(|\<varphi\>|)>>,>>|<row|<cell|<wide|J|\<bar\>><rsub|m><around|(|f|)>>|<cell|=\<bbb-E\>*J<rsub|m>*<around|(|f;\<zeta\>|)><rsub|0>,>>|<row|<cell|<around*|\<\|\|\>|f|\<\|\|\>><rsub|\<frak-X\>>>|<cell|=<around*|\<\|\|\>|<wide|J|\<bar\>><rsub|2><around|(|f|)>|\<\|\|\>><rsub|-2,b>+<big|sum><rsub|m=3><rsup|5><around*|\<\|\|\>|J<rsub|m><around|(|f|)>|\<\|\|\>><rsub|N,b,\<mu\>>.<eq-number><label|eq:weak-force-norm>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|<around*|\<\|\|\>|J<rsub|m><around|(|f|)>|\<\|\|\>><rsub|N,b,\<mu\>>>|<cell|=sup<rsub|x,\<varphi\>>
+    <frac|<around*|\<\|\|\>|J<rsub|m>*<around|(|f;\<varphi\>|)><rsub|x>|\<\|\|\>><rsub|-2,b>|w<rsub|N,x><around|(|\<varphi\>|)>>,>>|<row|<cell|<wide|J|\<bar\>><rsub|m><around|(|f|)>>|<cell|=\<bbb-E\>*J<rsub|m>*<around|(|f;\<zeta\>|)><rsub|0>,>>|<row|<cell|<around*|\<\|\|\>|f|\<\|\|\>><rsub|\<frak-X\>>>|<cell|=<around*|\<\|\|\>|<wide|J|\<bar\>><rsub|2><around|(|f|)>|\<\|\|\>><rsub|-2,b>+<big|sum><rsub|m=3><rsup|5><around*|\<\|\|\>|J<rsub|m><around|(|f|)>|\<\|\|\>><rsub|N,b,\<mu\>>.>>>>><label|eq:weak-force-norm>
+  </equation>
 
   Every choice of the distinguished leg is included in the kernel norm. The
   averaged kernel is translation invariant by stationarity.
@@ -7849,9 +7863,9 @@
     Then <math|w<rsub|t>=E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R<rsub|t>>>-E<rsub|\<ell\><rsub|4,t>,a<rsub|\<infty\>>>>
     obeys the exact identity
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|(|\<partial\><rsub|t>-<with|mode|text|font|cal*|L>|)>*w<rsub|t>=>|<cell|E<rsub|\<chi\><rsub|t>*c<rsub|t>,a<rsub|R<rsub|t>>>-E<rsub|c<rsub|t>,a<rsub|\<infty\>>>-<around|(|1+\<delta\><rprime|'><rsub|t>/\<delta\><rsub|t>|)>*E<rsub|\<sigma\><rsub|t>,a<rsub|R<rsub|t>>>>>|<row|<cell|>|<cell|+<around|(|R<rprime|'><rsub|t>/R<rsub|t>-\<Delta\>|)>*R<rsub|t>*<around*|.|\<partial\><rsub|R>*E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R>>|\|><rsub|R=R<rsub|t>>-<with|mode|text|font|cal*|Q>*w<rsub|t>.<eq-number><label|eq:moving-weak-identity>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|(|\<partial\><rsub|t>-<with|mode|text|font|cal*|L>|)>*w<rsub|t>=>|<cell|E<rsub|\<chi\><rsub|t>*c<rsub|t>,a<rsub|R<rsub|t>>>-E<rsub|c<rsub|t>,a<rsub|\<infty\>>>-<around|(|1+\<delta\><rprime|'><rsub|t>/\<delta\><rsub|t>|)>*E<rsub|\<sigma\><rsub|t>,a<rsub|R<rsub|t>>>>>|<row|<cell|>|<cell|+<around|(|R<rprime|'><rsub|t>/R<rsub|t>-\<Delta\>|)>*R<rsub|t>*<around*|.|\<partial\><rsub|R>*E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R>>|\|><rsub|R=R<rsub|t>>-<with|mode|text|font|cal*|Q>*w<rsub|t>.>>>>><label|eq:moving-weak-identity>
+    </equation>
 
     Under<nbsp><eqref|eq:reference-time-bounds>, of which only the bound on
     <math|g<rprime|'>> is used,
@@ -7882,9 +7896,9 @@
 
     Uniformly at spatial rate <math|c=b+N*\<mu\>>,
 
-    <\align*>
-      <tformat|<table|<row|<cell|M<rsub|2,c><around|(|\<ell\><rsub|4,t>|)>+M<rsub|2,c><around|(|c<rsub|t>|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|2>,>>|<row|<cell|M<rsub|2,c>*<around|(|<around|(|1-\<chi\><rsub|t>|)>*\<ell\><rsub|4,t>|)>+M<rsub|2,c>*<around|(|<around|(|1-\<chi\><rsub|t>|)>*c<rsub|t>|)>+M<rsub|2,c><around|(|\<sigma\><rsub|t>|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|3>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|M<rsub|2,c><around|(|\<ell\><rsub|4,t>|)>+M<rsub|2,c><around|(|c<rsub|t>|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|2>,>>|<row|<cell|M<rsub|2,c>*<around|(|<around|(|1-\<chi\><rsub|t>|)>*\<ell\><rsub|4,t>|)>+M<rsub|2,c>*<around|(|<around|(|1-\<chi\><rsub|t>|)>*c<rsub|t>|)>+M<rsub|2,c><around|(|\<sigma\><rsub|t>|)>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|3>.>>>>>
+    </equation*>
 
     For the second line, all jumps have size at most
     <math|2*\<delta\><rsub|t>>; bound their second moment by
@@ -8029,9 +8043,9 @@
 
     For two parameter pairs in the stated ranges,
 
-    <\align>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<mathD\>\<cal-E\><rsub|\<nu\><rsub|1>,g<rsub|1>>-D*\<cal-E\><rsub|\<nu\><rsub|2>,g<rsub|2>>|\<\|\|\>><rsub|\<frak-X\>>\<leqslant\>C<rsub|N>>|<cell|<around*|[|<around|(|g<rsub|1><rsup|2>+g<rsub|2><rsup|2>|)>*<around|\||g<rsub|1>-g<rsub|2>|\|>|<nobracket>>>>|<row|<cell|>|<cell|<around*|<nobracket>|+<around|(|g<rsub|1><rsup|3>+g<rsub|2><rsup|3>|)>*<around|\||\<nu\><rsub|1>-\<nu\><rsub|2>|\|>|]>.<eq-number><label|eq:local-remainder-comparison>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around*|\<\|\|\>|\<mathD\>\<cal-E\><rsub|\<nu\><rsub|1>,g<rsub|1>>-D*\<cal-E\><rsub|\<nu\><rsub|2>,g<rsub|2>>|\<\|\|\>><rsub|\<frak-X\>>\<leqslant\>C<rsub|N>>|<cell|<around*|[|<around|(|g<rsub|1><rsup|2>+g<rsub|2><rsup|2>|)>*<around|\||g<rsub|1>-g<rsub|2>|\|>|<nobracket>>>>|<row|<cell|>|<cell|<around*|<nobracket>|+<around|(|g<rsub|1><rsup|3>+g<rsub|2><rsup|3>|)>*<around|\||\<nu\><rsub|1>-\<nu\><rsub|2>|\|>|]>.>>>>><label|eq:local-remainder-comparison>
+    </equation>
 
     In particular the two Gaussian relevant charges of this force are
     <math|O<around|(|g<rsup|3>|)>>, with the same parameter comparison.
@@ -8122,9 +8136,9 @@
 
     The covariance differences retain the ordered identities
 
-    <\align>
-      <tformat|<table|<row|<cell|\<cal-C\>-\<cal-C\><rsub|0>>|<cell|=<around|(|<wide|H|~>-H<rsup|0>|)>*J*<wide|H|~>+H<rsup|0>*J*<around|(|<wide|H|~>-H<rsup|0>|)>,>>|<row|<cell|<wide|H|~>-H<rsup|0>>|<cell|=-H<rsup|0>*<around|(|\<mathD\>q|)>*<wide|H|~>,>>|<row|<cell|\<cal-C\>-L>|<cell|=<around|(|<wide|H|~>-G|)>*J*<wide|H|~>+G*J*<around|(|<wide|H|~>-G|)>,>>|<row|<cell|<wide|H|~>-G>|<cell|=-G*<around|(|\<mathD\>f<rsub|0>+\<mathD\>q|)>*<wide|H|~>.<eq-number><label|eq:force-loop-factors>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<cal-C\>-\<cal-C\><rsub|0>>|<cell|=<around|(|<wide|H|~>-H<rsup|0>|)>*J*<wide|H|~>+H<rsup|0>*J*<around|(|<wide|H|~>-H<rsup|0>|)>,>>|<row|<cell|<wide|H|~>-H<rsup|0>>|<cell|=-H<rsup|0>*<around|(|\<mathD\>q|)>*<wide|H|~>,>>|<row|<cell|\<cal-C\>-L>|<cell|=<around|(|<wide|H|~>-G|)>*J*<wide|H|~>+G*J*<around|(|<wide|H|~>-G|)>,>>|<row|<cell|<wide|H|~>-G>|<cell|=-G*<around|(|\<mathD\>f<rsub|0>+\<mathD\>q|)>*<wide|H|~>.>>>>><label|eq:force-loop-factors>
+    </equation>
 
     No products in these formulas are commuted.
   </proposition>
@@ -8226,9 +8240,9 @@
     the first and second translation derivatives of its field-dependent
     Hessian, then
 
-    <\align>
-      <tformat|<table|<row|<cell|<around*|.|\<partial\><rsub|h<rsub|i>>*H<rsub|\<tau\><rsub|h>*\<varphi\>>|\|><rsub|h=0>>|<cell|=-H*A<rsup|<around|[|i|]>>*H,>>|<row|<cell|<around*|.|\<partial\><rsub|h<rsub|i>>*\<partial\><rsub|h<rsub|j>>*H<rsub|\<tau\><rsub|h>*\<varphi\>>|\|><rsub|h=0>>|<cell|=H*A<rsup|<around|[|i|]>>*H*A<rsup|<around|[|j|]>>*H+H*A<rsup|<around|[|j|]>>*H*A<rsup|<around|[|i|]>>*H-H*A<rsup|<around|[|i*j|]>>*H.<eq-number><label|eq:translation-resolvent-jets>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around*|.|\<partial\><rsub|h<rsub|i>>*H<rsub|\<tau\><rsub|h>*\<varphi\>>|\|><rsub|h=0>>|<cell|=-H*A<rsup|<around|[|i|]>>*H,>>|<row|<cell|<around*|.|\<partial\><rsub|h<rsub|i>>*\<partial\><rsub|h<rsub|j>>*H<rsub|\<tau\><rsub|h>*\<varphi\>>|\|><rsub|h=0>>|<cell|=H*A<rsup|<around|[|i|]>>*H*A<rsup|<around|[|j|]>>*H+H*A<rsup|<around|[|j|]>>*H*A<rsup|<around|[|i|]>>*H-H*A<rsup|<around|[|i*j|]>>*H.>>>>><label|eq:translation-resolvent-jets>
+    </equation>
 
     These identities involve translation of both kernel endpoints; they do
     not differentiate a singular free kernel at one endpoint.
@@ -8439,9 +8453,9 @@
 
     The ordered resolvent identities give
 
-    <\align>
-      <tformat|<table|<row|<cell|\<cal-C\><rsub|0>-L>|<cell|=-G*A<rsub|0>*\<cal-C\><rsub|0>-L*A<rsub|0>*H<rsup|0>,>>|<row|<cell|\<cal-C\>-\<cal-C\><rsub|0>>|<cell|=-H<rsup|0>*B*\<cal-C\>-\<cal-C\><rsub|0>*B*<wide|H|~>.<eq-number><label|eq:loop-split-resolvents>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<cal-C\><rsub|0>-L>|<cell|=-G*A<rsub|0>*\<cal-C\><rsub|0>-L*A<rsub|0>*H<rsup|0>,>>|<row|<cell|\<cal-C\>-\<cal-C\><rsub|0>>|<cell|=-H<rsup|0>*B*\<cal-C\>-\<cal-C\><rsub|0>*B*<wide|H|~>.>>>>><label|eq:loop-split-resolvents>
+    </equation>
 
     In the first line of<nbsp><eqref|eq:force-loop-split>, use
     <math|\<mathD\><rsup|2>q=\<mathD\><rsup|3>E<rsub|\<ell\><rsub|4><rsup|\<delta\>>,a<rsub|R>>>
@@ -8514,18 +8528,18 @@
     also<nbsp><eqref|eq:reference-time-bounds>. There is a force
     <math|r<rsub|t>\<in\>\<frak-X\>> such that
 
-    <\align>
-      <tformat|<table|<row|<cell|\<mathD\>\<frak-e\><rsub|t>>|<cell|=<around*|(|d<rsub|\<nu\>>+<tfrac|v|2>d<rsub|g>|)>*f<rsub|2>+d<rsub|g>*f<rsub|4>+r<rsub|t>,>>|<row|<cell|<around*|\<\|\|\>|r<rsub|t>|\<\|\|\>><rsub|\<frak-X\>>>|<cell|\<leqslant\>C<rsub|N>*<around|(|1+C<rsub|<math-up|time>>|)>*g<around|(|t|)><rsup|3>.<eq-number><label|eq:full-reference-forcing>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<mathD\>\<frak-e\><rsub|t>>|<cell|=<around*|(|d<rsub|\<nu\>>+<tfrac|v|2>d<rsub|g>|)>*f<rsub|2>+d<rsub|g>*f<rsub|4>+r<rsub|t>,>>|<row|<cell|<around*|\<\|\|\>|r<rsub|t>|\<\|\|\>><rsub|\<frak-X\>>>|<cell|\<leqslant\>C<rsub|N>*<around|(|1+C<rsub|<math-up|time>>|)>*g<around|(|t|)><rsup|3>.>>>>><label|eq:full-reference-forcing>
+    </equation>
 
     Writing <math|r<rsub|2,t>=\<pi\><rsub|2><around|(|r<rsub|t>|)>> and
     <math|r<rsub|4,t>=\<pi\><rsub|4><around|(|r<rsub|t>|)>>, both are
     <math|O<around|(|g<rsup|3>|)>>, and vanishing of the two reference-defect
     charges is exactly the pair of conditions
 
-    <\align>
-      <tformat|<table|<row|<cell|g<rprime|'>>|<cell|=\<varepsilon\>*g-a<rsub|\<nu\>>*g<rsup|2>-r<rsub|4>,>>|<row|<cell|\<nu\><rprime|'>>|<cell|=\<beta\>*\<nu\>+b<rsub|\<nu\>>*g+g<rsup|2>*q<rsub|\<nu\>><rsup|<math-up|prof>>-r<rsub|2>+<tfrac|v|2>r<rsub|4>.<eq-number><label|eq:reference-charge-conditions>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|g<rprime|'>>|<cell|=\<varepsilon\>*g-a<rsub|\<nu\>>*g<rsup|2>-r<rsub|4>,>>|<row|<cell|\<nu\><rprime|'>>|<cell|=\<beta\>*\<nu\>+b<rsub|\<nu\>>*g+g<rsup|2>*q<rsub|\<nu\>><rsup|<math-up|prof>>-r<rsub|2>+<tfrac|v|2>r<rsub|4>.>>>>><label|eq:reference-charge-conditions>
+    </equation>
 
     These are reference projection conditions, not yet a solved system or
     beta equations for the exact trajectory.
@@ -8555,9 +8569,9 @@
     prior derivative bound on that history is needed for this algebraic
     determination. The resulting velocities satisfy
 
-    <\align>
-      <tformat|<table|<row|<cell|g<rprime|'>>|<cell|=\<varepsilon\>*g-a<rsub|\<nu\>>*g<rsup|2>+O<around|(|g<rsup|3>|)>,>>|<row|<cell|\<nu\><rprime|'>>|<cell|=\<beta\>*\<nu\>+b<rsub|\<nu\>>*g+g<rsup|2>*q<rsub|\<nu\>><rsup|<math-up|prof>>+O<around|(|g<rsup|3>|)>,<space|2em><around|\||g<rprime|'>|\|>/g\<leqslant\>C*<around|(|\<varepsilon\>+g|)>.<eq-number><label|eq:reference-velocity>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|g<rprime|'>>|<cell|=\<varepsilon\>*g-a<rsub|\<nu\>>*g<rsup|2>+O<around|(|g<rsup|3>|)>,>>|<row|<cell|\<nu\><rprime|'>>|<cell|=\<beta\>*\<nu\>+b<rsub|\<nu\>>*g+g<rsup|2>*q<rsub|\<nu\>><rsup|<math-up|prof>>+O<around|(|g<rsup|3>|)>,<space|2em><around|\||g<rprime|'>|\|>/g\<leqslant\>C*<around|(|\<varepsilon\>+g|)>.>>>>><label|eq:reference-velocity>
+    </equation>
 
     These velocities define a causal function of the two parameter histories.
     Existence and comparison for its history equation, with the future mass
@@ -8572,9 +8586,9 @@
     <math|R<rprime|'>/R=-g<rprime|'>/<around|(|4*g|)>>.
     Using<nbsp><eqref|eq:moving-weak-identity>, write exactly
 
-    <\align>
-      <tformat|<table|<row|<cell|r<rsub|t>>|<cell|=r<rsub|t><rsup|0>+<around|(|g<rprime|'>/g|)>*s<rsub|t>,>>|<row|<cell|s<rsub|t>>|<cell|=-D*E<rsub|\<sigma\><rsub|t>,a<rsub|R<rsub|t>>>-<tfrac|1|4>\<mathD\><around*|[|R<rsub|t>*<around*|.|\<partial\><rsub|R>*E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R>>|\|><rsub|R=R<rsub|t>>|]>,<space|2em><around*|\<\|\|\>|r<rsub|t><rsup|0>|\<\|\|\>><rsub|\<frak-X\>>+<around*|\<\|\|\>|s<rsub|t>|\<\|\|\>><rsub|\<frak-X\>>\<leqslant\>C<rsub|N>*g<rsup|3>.<eq-number><label|eq:reference-velocity-split>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|r<rsub|t>>|<cell|=r<rsub|t><rsup|0>+<around|(|g<rprime|'>/g|)>*s<rsub|t>,>>|<row|<cell|s<rsub|t>>|<cell|=-D*E<rsub|\<sigma\><rsub|t>,a<rsub|R<rsub|t>>>-<tfrac|1|4>\<mathD\><around*|[|R<rsub|t>*<around*|.|\<partial\><rsub|R>*E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R>>|\|><rsub|R=R<rsub|t>>|]>,<space|2em><around*|\<\|\|\>|r<rsub|t><rsup|0>|\<\|\|\>><rsub|\<frak-X\>>+<around*|\<\|\|\>|s<rsub|t>|\<\|\|\>><rsub|\<frak-X\>>\<leqslant\>C<rsub|N>*g<rsup|3>.>>>>><label|eq:reference-velocity-split>
+    </equation>
 
     Here <math|r<rsub|t><rsup|0>> is obtained by setting the two displayed
     cutoff velocities to zero in the defect formula, while keeping the same
@@ -8773,9 +8787,9 @@
     <dueto|Physical intrinsic tensor transport><label|thm:intrinsic-tensor-transport>On
     the stated finite cores,
 
-    <\align>
-      <tformat|<table|<row|<cell|<with|mode|text|font|cal*|G><rsub|s>*C<rsub|1>>|<cell|=0,>|<cell|<with|mode|text|font|cal*|G><rsub|s>*H<rsub|s>>|<cell|=-H<rsub|s>*J<rsub|s>*H<rsub|s>,>>|<row|<cell|<around|(|<with|mode|text|font|cal*|G><rsub|s>+\<cal-A\><rsub|s><rsup|<around|(|m|)>>|)>*C<rsub|m,s>>|<cell|=-\<cal-N\><rsub|m,s>>|<cell|>|<cell|<around|(|m\<geqslant\>3|)>.<eq-number><label|eq:intrinsic-jet-hierarchy>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|<with|mode|text|font|cal*|G><rsub|s>*C<rsub|1>>|<cell|=0,>|<cell|<with|mode|text|font|cal*|G><rsub|s>*H<rsub|s>>|<cell|=-H<rsub|s>*J<rsub|s>*H<rsub|s>,>>|<row|<cell|<around|(|<with|mode|text|font|cal*|G><rsub|s>+\<cal-A\><rsub|s><rsup|<around|(|m|)>>|)>*C<rsub|m,s>>|<cell|=-\<cal-N\><rsub|m,s>>|<cell|>|<cell|<around|(|m\<geqslant\>3|)>.>>>>><label|eq:intrinsic-jet-hierarchy>
+    </equation>
 
     For repeated directions the explicit forcing at orders three, four and
     five is respectively
@@ -8795,9 +8809,9 @@
     For <math|a\<less\>b> and <math|m\<geqslant\>3> the exact representation
     is
 
-    <\align>
-      <tformat|<table|<row|<cell|C<rsub|m,a><around|(|y|)><around|[|\<b-h\>|]>=>|<cell|\<bbb-E\>*<space|0.17em>C<rsub|m,b><around|(|Y<rsub|b>|)>*<around|[|R<rsub|b>*\<b-h\>|]>>>|<row|<cell|>|<cell|+<big|int><rsub|a><rsup|b>\<bbb-E\>*<space|0.17em>\<cal-N\><rsub|m,s><around|(|Y<rsub|s>|)>*<around|[|R<rsub|s>*\<b-h\>|]>*\<mathd\>s.<eq-number><label|eq:intrinsic-tensor-duhamel>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|C<rsub|m,a><around|(|y|)><around|[|\<b-h\>|]>=>|<cell|\<bbb-E\>*<space|0.17em>C<rsub|m,b><around|(|Y<rsub|b>|)>*<around|[|R<rsub|b>*\<b-h\>|]>>>|<row|<cell|>|<cell|+<big|int><rsub|a><rsup|b>\<bbb-E\>*<space|0.17em>\<cal-N\><rsub|m,s><around|(|Y<rsub|s>|)>*<around|[|R<rsub|s>*\<b-h\>|]>*\<mathd\>s.>>>>><label|eq:intrinsic-tensor-duhamel>
+    </equation>
 
     All tensors and response legs in an expectation use the same forecast
     path. No pathwise derivative of <math|Y> with respect to its initial
@@ -9002,9 +9016,9 @@
   <math|<wide|b|~><rsub|s>>, and match coordinates as above whenever the
   averaged map is invertible. Then the same calculation gives
 
-  <\align>
-    <tformat|<table|<row|<cell|a<rsub|s><rsup|<math-up|ref>>>|<cell|=-<tfrac|1|4>d<rsub|2>*J<rsub|s>*d<rsub|1>-<tfrac|1|2><wide|H|~><rsub|s><around|(|y<rsub|0>|)>*\<mathD\>e<rsub|s><around|(|y<rsub|0>|)>,>>|<row|<cell|<around|(|<with|mode|text|font|cal*|G><rsub|s><rsup|<math-up|ref>>+\<cal-A\><rsub|M,s><rsup|<around|(|m|)>>|)>*d<rsub|m>>|<cell|=-\<cal-Q\><rsub|m,s>+\<cal-E\><rsub|m,s>,<space|2em>\<cal-E\><rsub|m,s>=<around*|.|\<mathD\><rsub|q><rsup|m><around*|(|e<rsub|s><around|(|<wide|b|~><rsub|s><around|(|q|)>|)>|)>|\|><rsub|q=\<Psi\><rsub|s><rsup|<math-up|av>><around|(|y|)>>.<eq-number><label|eq:intrinsic-reference-comparison>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|a<rsub|s><rsup|<math-up|ref>>>|<cell|=-<tfrac|1|4>d<rsub|2>*J<rsub|s>*d<rsub|1>-<tfrac|1|2><wide|H|~><rsub|s><around|(|y<rsub|0>|)>*\<mathD\>e<rsub|s><around|(|y<rsub|0>|)>,>>|<row|<cell|<around|(|<with|mode|text|font|cal*|G><rsub|s><rsup|<math-up|ref>>+\<cal-A\><rsub|M,s><rsup|<around|(|m|)>>|)>*d<rsub|m>>|<cell|=-\<cal-Q\><rsub|m,s>+\<cal-E\><rsub|m,s>,<space|2em>\<cal-E\><rsub|m,s>=<around*|.|\<mathD\><rsub|q><rsup|m><around*|(|e<rsub|s><around|(|<wide|b|~><rsub|s><around|(|q|)>|)>|)>|\|><rsub|q=\<Psi\><rsub|s><rsup|<math-up|av>><around|(|y|)>>.>>>>><label|eq:intrinsic-reference-comparison>
+  </equation>
 
   Here <math|<with|mode|text|font|cal*|G><rsup|<math-up|ref>>> uses drift
   <math|a<rsup|<math-up|ref>>> and diffusion <math|M*J<rsub|s>*M>. To verify
@@ -9463,9 +9477,9 @@
   be the dimensionless physical total-field map. Define the heated mean
   <math|x=T<rsub|r>*y> and its intrinsic coordinate map by
 
-  <\align>
-    <tformat|<table|<row|<cell|\<Psi\><rsub|r><rsup|<math-up|h>><around|(|x|)>>|<cell|=T<rsub|r><rsup|-1>*\<Psi\><rsub|r>*<around|(|T<rsub|r><rsup|-1>*x|)>,>>|<row|<cell|<math-ss|H><rsub|r><around|(|x|)>>|<cell|=<around|(|\<mathD\>\<Psi\><rsub|r><rsup|<math-up|h>><around|(|x|)>|)><rsup|-1>=T<rsub|r>*H<rsub|r>*<around|(|T<rsub|r><rsup|-1>*x|)>*T<rsub|r>,>>|<row|<cell|<math-ss|C><rsub|m,r><around|(|x|)><around|[|h<rsub|1>,\<ldots\>,h<rsub|m>|]>>|<cell|=C<rsub|m,r>*<around|(|T<rsub|r><rsup|-1>*x|)><around|[|T<rsub|r>*h<rsub|1>,\<ldots\>,T<rsub|r>*h<rsub|m>|]>.<eq-number><label|eq:intrinsic-heat-chart>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<Psi\><rsub|r><rsup|<math-up|h>><around|(|x|)>>|<cell|=T<rsub|r><rsup|-1>*\<Psi\><rsub|r>*<around|(|T<rsub|r><rsup|-1>*x|)>,>>|<row|<cell|<math-ss|H><rsub|r><around|(|x|)>>|<cell|=<around|(|\<mathD\>\<Psi\><rsub|r><rsup|<math-up|h>><around|(|x|)>|)><rsup|-1>=T<rsub|r>*H<rsub|r>*<around|(|T<rsub|r><rsup|-1>*x|)>*T<rsub|r>,>>|<row|<cell|<math-ss|C><rsub|m,r><around|(|x|)><around|[|h<rsub|1>,\<ldots\>,h<rsub|m>|]>>|<cell|=C<rsub|m,r>*<around|(|T<rsub|r><rsup|-1>*x|)><around|[|T<rsub|r>*h<rsub|1>,\<ldots\>,T<rsub|r>*h<rsub|m>|]>.>>>>><label|eq:intrinsic-heat-chart>
+  </equation>
 
   All pairings in this definition use cell measure
   <math|a<around|(|r|)><rsup|3>>. The scalar variable
@@ -9480,9 +9494,9 @@
     equations><label|prop:intrinsic-heated-equations>The normalized physical
     forecast in this chart satisfies
 
-    <\align>
-      <tformat|<table|<row|<cell|\<mathd\>X<rsub|u>>|<cell|=A<rsub|r>*X<rsub|u>*\<mathd\>u+<math-ss|H><rsub|r><around|(|X<rsub|u>|)><math-ss|J><rsub|r><rsup|1/2>\<mathd\>B<rsub|u>,>>|<row|<cell|\<mathd\>Z<rsub|u>>|<cell|=<around|{|<math-ss|B><rsub|r>*Z<rsub|u>+<math-ss|J><rsub|r>X<rsub|u>|}>*\<mathd\>u+<math-ss|J><rsub|r><rsup|1/2>\<mathd\>B<rsub|u>,<space|2em>Z<rsub|u>=\<Psi\><rsub|r><rsup|<math-up|h>><around|(|X<rsub|u>|)>,<space|1em>r=t-u.<eq-number><label|eq:intrinsic-heated-forecast>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<mathd\>X<rsub|u>>|<cell|=A<rsub|r>*X<rsub|u>*\<mathd\>u+<math-ss|H><rsub|r><around|(|X<rsub|u>|)><math-ss|J><rsub|r><rsup|1/2>\<mathd\>B<rsub|u>,>>|<row|<cell|\<mathd\>Z<rsub|u>>|<cell|=<around|{|<math-ss|B><rsub|r>*Z<rsub|u>+<math-ss|J><rsub|r>X<rsub|u>|}>*\<mathd\>u+<math-ss|J><rsub|r><rsup|1/2>\<mathd\>B<rsub|u>,<space|2em>Z<rsub|u>=\<Psi\><rsub|r><rsup|<math-up|h>><around|(|X<rsub|u>|)>,<space|1em>r=t-u.>>>>><label|eq:intrinsic-heated-forecast>
+    </equation>
 
     Here <math|B<rsub|u>> is cylindrical Brownian noise in the current
     physical cell pairing. Equivalently its ordinary coordinate covariance
@@ -9499,9 +9513,9 @@
     For <math|m\<geqslant\>3> and <math|s=t-u>, the heated physical tensors
     obey
 
-    <\align>
-      <tformat|<table|<row|<cell|<math-ss|C><rsub|m,t><around|(|x|)><around|[|\<b-h\>|]>=>|<cell|\<bbb-E\><math-ss|C><rsub|m,s><around|(|X<rsub|u>|)>*<around|[|R<rsub|u>*\<b-h\>|]>>>|<row|<cell|>|<cell|+<big|int><rsub|0><rsup|u>\<bbb-E\><math-ss|N><rsub|m,t-v><around|(|X<rsub|v>|)>*<around|[|R<rsub|v>*\<b-h\>|]>*\<mathd\>v,<eq-number><label|eq:intrinsic-heated-duhamel>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<math-ss|C><rsub|m,t><around|(|x|)><around|[|\<b-h\>|]>=>|<cell|\<bbb-E\><math-ss|C><rsub|m,s><around|(|X<rsub|u>|)>*<around|[|R<rsub|u>*\<b-h\>|]>>>|<row|<cell|>|<cell|+<big|int><rsub|0><rsup|u>\<bbb-E\><math-ss|N><rsub|m,t-v><around|(|X<rsub|v>|)>*<around|[|R<rsub|v>*\<b-h\>|]>*\<mathd\>v,>>>>><label|eq:intrinsic-heated-duhamel>
+    </equation>
 
     where <math|<math-ss|N><rsub|m>> is the partition expression of
     Theorem<nbsp><reference|thm:intrinsic-tensor-transport> with <math|C,J>
@@ -9794,10 +9808,10 @@
   <math|\<omega\><around|(|d|)>=<sqrt|1+d<rsup|2>>-1>. For a coordinate
   <math|z> and root <math|\<xi\>>, define
 
-  <\align>
-    <tformat|<table|<row|<cell|q<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)>>|<cell|=sup<rsub|\<zeta\>>
-    e<rsup|-\<rho\>*\<omega\>*<around|(|d<rsub|r>*<around|(|\<xi\>,\<zeta\>|)>|)>><around|\||z<around|(|\<zeta\>|)>|\|>,>|<cell|u<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)>>|<cell|=<around|(|1+q<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)><rsup|2>|)><rsup|1/2>,>>|<row|<cell|w<rsub|N,\<xi\>><rsup|<around|(|r|)>><around|(|z|)>>|<cell|=u<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)><rsup|N>,>|<cell|\<rho\>>|<cell|=\<rho\><rsub|\<ast\>>/N,<space|2em>N\<geqslant\>2.<eq-number><label|eq:intrinsic-poly-weight>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|q<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)>>|<cell|=sup<rsub|\<zeta\>>
+    e<rsup|-\<rho\>*\<omega\>*<around|(|d<rsub|r>*<around|(|\<xi\>,\<zeta\>|)>|)>><around|\||z<around|(|\<zeta\>|)>|\|>,>|<cell|u<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)>>|<cell|=<around|(|1+q<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)><rsup|2>|)><rsup|1/2>,>>|<row|<cell|w<rsub|N,\<xi\>><rsup|<around|(|r|)>><around|(|z|)>>|<cell|=u<rsub|\<rho\>,\<xi\>><rsup|<around|(|r|)>><around|(|z|)><rsup|N>,>|<cell|\<rho\>>|<cell|=\<rho\><rsub|\<ast\>>/N,<space|2em>N\<geqslant\>2.>>>>><label|eq:intrinsic-poly-weight>
+  </equation>
 
   For the heated mean <math|x> these weights are evaluated at
   <math|z=\<Psi\><rsub|r><rsup|<math-up|h>><around|(|x|)>>. They are weights
@@ -10251,9 +10265,9 @@
     at an individual endpoint. Translation equivariance gives, for smooth
     <math|q> and inputs <math|v<rsub|i>>,
 
-    <\align>
-      <tformat|<table|<row|<cell|\<partial\><rsub|a>*<around|{|\<mathD\><rsup|j>b<around|(|q|)><around|[|v<rsub|1>,\<ldots\>,v<rsub|j>|]>|}>=>|<cell|\<mathD\><rsup|j+1>b<around|(|q|)><around|[|\<partial\><rsub|a>*q,v<rsub|1>,\<ldots\>,v<rsub|j>|]>>>|<row|<cell|>|<cell|+<big|sum><rsub|i>\<mathD\><rsup|j>b<around|(|q|)><around|[|v<rsub|1>,\<ldots\>,\<partial\><rsub|a>*v<rsub|i>,\<ldots\>,v<rsub|j>|]>.<eq-number><label|eq:reference-spatial-chain>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<partial\><rsub|a>*<around|{|\<mathD\><rsup|j>b<around|(|q|)><around|[|v<rsub|1>,\<ldots\>,v<rsub|j>|]>|}>=>|<cell|\<mathD\><rsup|j+1>b<around|(|q|)><around|[|\<partial\><rsub|a>*q,v<rsub|1>,\<ldots\>,v<rsub|j>|]>>>|<row|<cell|>|<cell|+<big|sum><rsub|i>\<mathD\><rsup|j>b<around|(|q|)><around|[|v<rsub|1>,\<ldots\>,\<partial\><rsub|a>*v<rsub|i>,\<ldots\>,v<rsub|j>|]>.>>>>><label|eq:reference-spatial-chain>
+    </equation>
 
     Here the derivative on the left is in the output position. Take
     <math|q=T*z> and <math|v<rsub|i>=T*h<rsub|i>>. A derivative of <math|q>
@@ -10657,9 +10671,9 @@
     If <math|N*\<lambda\><rsub|\<ast\>>\<gtr\>\<lambda\><rsub|m>>, then for
     <math|R,L\<geqslant\>1>,
 
-    <\align>
-      <tformat|<table|<row|<cell|>|<cell|<big|int><rsub|0><rsup|T><around*|\<\|\|\>|\<bbb-T\><rsub|m><around|(|t,t-u|)>*<around|(|F<rsub|t-u>*\<star\><rsub|<math-ss|J><rsub|t-u>>*B<rsub|t-u>|)>|\<\|\|\>>\<mathd\>u>>|<row|<cell|>|<cell|<space|1em>\<leqslant\>D*<around*|{|<frac|C<rsub|0>*C<rsub|B>|N*\<lambda\><rsub|\<ast\>>-\<lambda\><rsub|m>>+C<rsub|N>*C<rsub|B>*<around*|(|<frac|E<rsub|\<lambda\><rsub|m>><around|(|T|)>|R<rsup|N>>+I<rsub|\<lambda\><rsub|m>,T><around|(|L|)>|)>+C<rsub|N,R,L>*<sqrt|A<rsub|B>*C<rsub|B>>*<space|0.17em>E<rsub|\<lambda\><rsub|m>><around|(|T|)>|}>.<eq-number><label|eq:intrinsic-spatial-multiplier>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<big|int><rsub|0><rsup|T><around*|\<\|\|\>|\<bbb-T\><rsub|m><around|(|t,t-u|)>*<around|(|F<rsub|t-u>*\<star\><rsub|<math-ss|J><rsub|t-u>>*B<rsub|t-u>|)>|\<\|\|\>>\<mathd\>u>>|<row|<cell|>|<cell|<space|1em>\<leqslant\>D*<around*|{|<frac|C<rsub|0>*C<rsub|B>|N*\<lambda\><rsub|\<ast\>>-\<lambda\><rsub|m>>+C<rsub|N>*C<rsub|B>*<around*|(|<frac|E<rsub|\<lambda\><rsub|m>><around|(|T|)>|R<rsup|N>>+I<rsub|\<lambda\><rsub|m>,T><around|(|L|)>|)>+C<rsub|N,R,L>*<sqrt|A<rsub|B>*C<rsub|B>>*<space|0.17em>E<rsub|\<lambda\><rsub|m>><around|(|T|)>|}>.>>>>><label|eq:intrinsic-spatial-multiplier>
+    </equation>
 
     The leading constant <math|C<rsub|0>> is independent of <math|N,T,R,L>.
     All constants are uniform in the cutoff and over families with the stated
@@ -10762,9 +10776,9 @@
     noise><label|prop:intrinsic-physical-residual>For
     <math|3\<leqslant\>m\<leqslant\>5> the finite-core identity is
 
-    <\align>
-      <tformat|<table|<row|<cell|<math-ss|R><rsub|m,t>=>|<cell|\<bbb-T\><rsub|m><around|(|t,s|)><math-ss|R><rsub|m,s>+<big|int><rsub|s><rsup|t>\<bbb-T\><rsub|m><around|(|t,r|)>*\<cal-F\><rsub|m,r>*\<mathd\>r,<eq-number><label|eq:intrinsic-physical-residual>>>|<row|<cell|\<cal-F\><rsub|m><around|[|\<b-h\>|]>=>|<cell|\<cal-E\><rsub|m><around|[|\<b-h\>|]>+<math-ss|V><rsub|m+1><around|[|\<b-h\>,<math-ss|JR><rsub|1>|]>+<big|sum><rsub|i><math-ss|V><rsub|m><around|[|h<rsub|1>,\<ldots\>,<math-ss|JR><rsub|2>h<rsub|i>,\<ldots\>,h<rsub|m>|]>>>|<row|<cell|>|<cell|+<math-ss|N><rsub|m><around|(|<math-ss|C>|)><around|[|\<b-h\>|]>-<math-ss|N><rsub|m><around|(|<math-ss|V>|)><around|[|\<b-h\>|]>.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<math-ss|R><rsub|m,t>=>|<cell|\<bbb-T\><rsub|m><around|(|t,s|)><math-ss|R><rsub|m,s>+<big|int><rsub|s><rsup|t>\<bbb-T\><rsub|m><around|(|t,r|)>*\<cal-F\><rsub|m,r>*\<mathd\>r,>>|<row|<cell|\<cal-F\><rsub|m><around|[|\<b-h\>|]>=>|<cell|\<cal-E\><rsub|m><around|[|\<b-h\>|]>+<math-ss|V><rsub|m+1><around|[|\<b-h\>,<math-ss|JR><rsub|1>|]>+<big|sum><rsub|i><math-ss|V><rsub|m><around|[|h<rsub|1>,\<ldots\>,<math-ss|JR><rsub|2>h<rsub|i>,\<ldots\>,h<rsub|m>|]>>>|<row|<cell|>|<cell|+<math-ss|N><rsub|m><around|(|<math-ss|C>|)><around|[|\<b-h\>|]>-<math-ss|N><rsub|m><around|(|<math-ss|V>|)><around|[|\<b-h\>|]>.>>>>><label|eq:intrinsic-physical-residual>
+    </equation>
 
     The transport is the exact physical one already estimated. No
     defect-induced reference drift is present in its forward process. For
@@ -10859,9 +10873,9 @@
   put <math|Q=G*T> and <math|S<rsub|u>*\<varphi\><around|(|x|)>=e<rsup|-\<Delta\>*u>*\<varphi\>*<around|(|e<rsup|-u>*x|)>>.
   The Gaussian heated mean is <math|<math-ss|H><rsub|G>z=T*G*T*z>. Define
 
-  <\align>
-    <tformat|<table|<row|<cell|<wide|B|^><rsub|u><around|(|\<xi\>|)>>|<cell|=<frac|K*<around|(|e<rsup|-u>*\<xi\>|)>|K<around|(|\<xi\>|)>>,>|<cell|B<rsub|u><rsup|<math-up|h>>>|<cell|=B<rsub|u>\<ast\>p<rsub|\<delta\>*<around|(|1-e<rsup|-2*u>|)>>,>>|<row|<cell|<around|(|<with|mode|text|font|cal*|R><rsub|u>*z|)><around|(|x|)>>|<cell|=e<rsup|-\<Delta\>*u>*<big|int>B<rsub|u><rsup|<math-up|h>>*<around|(|\<mathd\>h|)>*z*<around|(|e<rsup|-u>*x+h|)>.>|<cell|>|<cell|<eq-number><label|eq:intrinsic-free-response>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|<wide|B|^><rsub|u><around|(|\<xi\>|)>>|<cell|=<frac|K*<around|(|e<rsup|-u>*\<xi\>|)>|K<around|(|\<xi\>|)>>,>|<cell|B<rsub|u><rsup|<math-up|h>>>|<cell|=B<rsub|u>\<ast\>p<rsub|\<delta\>*<around|(|1-e<rsup|-2*u>|)>>,>>|<row|<cell|<around|(|<with|mode|text|font|cal*|R><rsub|u>*z|)><around|(|x|)>>|<cell|=e<rsup|-\<Delta\>*u>*<big|int>B<rsub|u><rsup|<math-up|h>>*<around|(|\<mathd\>h|)>*z*<around|(|e<rsup|-u>*x+h|)>.>|<cell|>|<cell|>>>>><label|eq:intrinsic-free-response>
+  </equation>
 
   <\lemma>
     <dueto|Positive Gaussian response and smooth stationary
@@ -10974,9 +10988,9 @@
 
   Define the averaged kernels, their charges and the strong norm by
 
-  <\align>
-    <tformat|<table|<row|<cell|\<frak-a\><rsub|m><around|(|F|)>>|<cell|=\<bbb-E\>*F<rsub|m><around|(|\<zeta\>|)>,>|<cell|\<ell\><rsub|m><around|(|F|)>>|<cell|=<big|int>\<frak-a\><rsub|m><around|(|F|)><around|(|0,\<xi\><rsub|2>,\<ldots\>,\<xi\><rsub|m>|)>*\<mathd\>\<xi\><rsub|2>*\<cdots\>*\<mathd\>\<xi\><rsub|m>,>>|<row|<cell|<around*|\<\|\|\>|F|\<\|\|\>><rsub|<with|mode|text|font|cal*|X><rsup|<math-up|int>><rsub|N,b>>>|<cell|=<around*|\<\|\|\>|\<frak-a\><rsub|2><around|(|F|)>|\<\|\|\>><rsub|b>+<big|sum><rsub|m=3><rsup|5><around*|\<\|\|\>|F<rsub|m>|\<\|\|\>><rsub|b,N>,>|<cell|>|<cell|<eq-number><label|eq:intrinsic-strong-norm>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|\<frak-a\><rsub|m><around|(|F|)>>|<cell|=\<bbb-E\>*F<rsub|m><around|(|\<zeta\>|)>,>|<cell|\<ell\><rsub|m><around|(|F|)>>|<cell|=<big|int>\<frak-a\><rsub|m><around|(|F|)><around|(|0,\<xi\><rsub|2>,\<ldots\>,\<xi\><rsub|m>|)>*\<mathd\>\<xi\><rsub|2>*\<cdots\>*\<mathd\>\<xi\><rsub|m>,>>|<row|<cell|<around*|\<\|\|\>|F|\<\|\|\>><rsub|<with|mode|text|font|cal*|X><rsup|<math-up|int>><rsub|N,b>>>|<cell|=<around*|\<\|\|\>|\<frak-a\><rsub|2><around|(|F|)>|\<\|\|\>><rsub|b>+<big|sum><rsub|m=3><rsup|5><around*|\<\|\|\>|F<rsub|m>|\<\|\|\>><rsub|b,N>,>|<cell|>|<cell|>>>>><label|eq:intrinsic-strong-norm>
+  </equation>
 
   where <math|<around*|\<\|\|\>|\<cdot\>|\<\|\|\>><rsub|b>> is the maximum
   rooted Steiner-weighted absolute row. The averaged Hessian is an
@@ -11053,9 +11067,9 @@
     small fixed <math|b\<gtr\>0>, the principals
     in<nbsp><eqref|eq:intrinsic-free-kernel-principal> satisfy
 
-    <\align>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<cal-U\><rsub|2><rsup|<math-up|h>><around|(|u|)>*a|\<\|\|\>><rsub|b>>|<cell|\<leqslant\>C<rsub|b>*e<rsup|-<around|(|2-\<beta\>|)>*u><around*|\<\|\|\>|a|\<\|\|\>><rsub|b>,>|<cell|>|<cell|a<text|even>,<space|1em>\<ell\><around|(|a|)>=0,>>|<row|<cell|<around*|\<\|\|\>|\<cal-U\><rsub|4><rsup|<math-up|h>><around|(|u|)>*a|\<\|\|\>><rsub|b>>|<cell|\<leqslant\>C<rsub|b>*e<rsup|-<around|(|1-\<varepsilon\>|)>*u><around*|\<\|\|\>|a|\<\|\|\>><rsub|b>,>|<cell|>|<cell|\<ell\><around|(|a|)>=0.<eq-number><label|eq:intrinsic-free-compensation>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|<around*|\<\|\|\>|\<cal-U\><rsub|2><rsup|<math-up|h>><around|(|u|)>*a|\<\|\|\>><rsub|b>>|<cell|\<leqslant\>C<rsub|b>*e<rsup|-<around|(|2-\<beta\>|)>*u><around*|\<\|\|\>|a|\<\|\|\>><rsub|b>,>|<cell|>|<cell|a<text|even>,<space|1em>\<ell\><around|(|a|)>=0,>>|<row|<cell|<around*|\<\|\|\>|\<cal-U\><rsub|4><rsup|<math-up|h>><around|(|u|)>*a|\<\|\|\>><rsub|b>>|<cell|\<leqslant\>C<rsub|b>*e<rsup|-<around|(|1-\<varepsilon\>|)>*u><around*|\<\|\|\>|a|\<\|\|\>><rsub|b>,>|<cell|>|<cell|\<ell\><around|(|a|)>=0.>>>>><label|eq:intrinsic-free-compensation>
+    </equation>
 
     For any fixed slightly larger output rate <math|b<rprime|'>> within the
     leaf moment range, the same bounds hold from rate <math|b> to rate
@@ -11116,9 +11130,9 @@
     derivatives in the polynomial norm, Taylor expansion and Gaussian
     integration give
 
-    <\align*>
-      <tformat|<table|<row|<cell|\<bbb-E\>*f*<around|(|<with|mode|text|font|cal*|R><rsub|u>*z+\<eta\><rsub|u>|)>-\<bbb-E\>*f<around|(|\<zeta\>|)>>|<cell|=O<rsub|w<rsub|N>><around|(|A*a|)>,>>|<row|<cell|\<bbb-E\>*f*<around|(|<with|mode|text|font|cal*|R><rsub|u>*z+\<eta\><rsub|u>|)>-\<bbb-E\>*f<around|(|\<zeta\>|)>-\<bbb-E\>*\<mathD\>f<around|(|\<zeta\>|)>*<around|[|<with|mode|text|font|cal*|R><rsub|u>*z|]>>|<cell|=O<rsub|w<rsub|N>><around|(|A*a<rsup|2>|)>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|\<bbb-E\>*f*<around|(|<with|mode|text|font|cal*|R><rsub|u>*z+\<eta\><rsub|u>|)>-\<bbb-E\>*f<around|(|\<zeta\>|)>>|<cell|=O<rsub|w<rsub|N>><around|(|A*a|)>,>>|<row|<cell|\<bbb-E\>*f*<around|(|<with|mode|text|font|cal*|R><rsub|u>*z+\<eta\><rsub|u>|)>-\<bbb-E\>*f<around|(|\<zeta\>|)>-\<bbb-E\>*\<mathD\>f<around|(|\<zeta\>|)>*<around|[|<with|mode|text|font|cal*|R><rsub|u>*z|]>>|<cell|=O<rsub|w<rsub|N>><around|(|A*a<rsup|2>|)>.>>>>>
+    </equation*>
 
     Here the bounds are applied to rooted coefficients with the external
     response legs retained. To see the polynomial powers, first restrict
@@ -11222,9 +11236,9 @@
   <\proof>
     Compatibility and evenness give the exact radial identities
 
-    <\align*>
-      <tformat|<table|<row|<cell|F<rsub|2><around|(|z|)>>|<cell|=Q<rsub|0>+<big|int><rsub|0><rsup|1>F<rsub|3>*<around|(|\<theta\>*z|)><around|[|z|]>*\<mathd\>\<theta\>,>>|<row|<cell|F<rsub|1><around|(|z|)>>|<cell|=Q<rsub|0>*z+<big|int><rsub|0><rsup|1><around|(|1-\<theta\>|)>*F<rsub|3>*<around|(|\<theta\>*z|)><around|[|z,z|]>*\<mathd\>\<theta\>,>>|<row|<cell|Q<rsub|0>>|<cell|=\<frak-a\><rsub|2><around|(|F|)>-<big|int><rsub|0><rsup|1>\<bbb-E\>*F<rsub|3>*<around|(|\<theta\>*\<zeta\>|)><around|[|\<zeta\>|]>*\<mathd\>\<theta\>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|F<rsub|2><around|(|z|)>>|<cell|=Q<rsub|0>+<big|int><rsub|0><rsup|1>F<rsub|3>*<around|(|\<theta\>*z|)><around|[|z|]>*\<mathd\>\<theta\>,>>|<row|<cell|F<rsub|1><around|(|z|)>>|<cell|=Q<rsub|0>*z+<big|int><rsub|0><rsup|1><around|(|1-\<theta\>|)>*F<rsub|3>*<around|(|\<theta\>*z|)><around|[|z,z|]>*\<mathd\>\<theta\>,>>|<row|<cell|Q<rsub|0>>|<cell|=\<frak-a\><rsub|2><around|(|F|)>-<big|int><rsub|0><rsup|1>\<bbb-E\>*F<rsub|3>*<around|(|\<theta\>*\<zeta\>|)><around|[|\<zeta\>|]>*\<mathd\>\<theta\>.>>>>>
+    </equation*>
 
     For any <math|k\<leqslant\>2> and arbitrary positions
     <math|x,y<rsub|1>,\<ldots\>,y<rsub|k>>, Hölder's inequality and Gaussian
@@ -11372,9 +11386,9 @@
     sufficiently small <math|\<rho\><rsub|\<ast\>>> compared with the spatial
     reserves,
 
-    <\align>
-      <tformat|<table|<row|<cell|>|<cell|<around*|\<\|\|\>|<around|[|\<bbb-T\><rsub|m><rsup|<math-up|ph>><around|(|t,t-T<rsub|0>|)>-\<bbb-T\><rsub|m><rsup|G><around|(|t,t-T<rsub|0>|)>|]>*F<rsub|m>|\<\|\|\>><rsub|b,N>>>|<row|<cell|>|<cell|<space|1em>\<leqslant\><around*|[|C<rsub|0>*e<rsup|<around|(|\<lambda\><rsub|m>-N*\<lambda\><rsub|\<ast\>>|)>*T<rsub|0>>+C<rsub|N,T<rsub|0>>*R<rsup|-N>+C<rsub|N,T<rsub|0>,R>*<sqrt|a<rsub|0>>|]>*D<rsub|m>+C<rsub|N,T<rsub|0>,R>*a<rsub|0>*D<rsub|m+1>.<eq-number><label|eq:intrinsic-tensor-gaussian-comparison>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<around*|\<\|\|\>|<around|[|\<bbb-T\><rsub|m><rsup|<math-up|ph>><around|(|t,t-T<rsub|0>|)>-\<bbb-T\><rsub|m><rsup|G><around|(|t,t-T<rsub|0>|)>|]>*F<rsub|m>|\<\|\|\>><rsub|b,N>>>|<row|<cell|>|<cell|<space|1em>\<leqslant\><around*|[|C<rsub|0>*e<rsup|<around|(|\<lambda\><rsub|m>-N*\<lambda\><rsub|\<ast\>>|)>*T<rsub|0>>+C<rsub|N,T<rsub|0>>*R<rsup|-N>+C<rsub|N,T<rsub|0>,R>*<sqrt|a<rsub|0>>|]>*D<rsub|m>+C<rsub|N,T<rsub|0>,R>*a<rsub|0>*D<rsub|m+1>.>>>>><label|eq:intrinsic-tensor-gaussian-comparison>
+    </equation>
 
     Here <math|R\<geqslant\>1> and <math|\<lambda\><rsub|m>=3-m*\<delta\><rsub|0>>.
     The constants are uniform in the cutoffs and in the endpoint <math|t>;
@@ -11810,9 +11824,9 @@
     two charges of <math|\<cal-N\>+\<cal-E\>> vanish. For sufficiently small
     <math|g> they are given exactly by
 
-    <\align>
-      <tformat|<table|<row|<cell|L>|<cell|=M+g<rsup|-1>*s*e<rsub|g><rsup|T>,>>|<row|<cell|<binom|\<nu\><rprime|'>-f<rsub|\<nu\>>|g<rprime|'>-f<rsub|g>>>|<cell|=-L<rsup|-1>*<around|{|r<rsup|0>+n+<around|(|f<rsub|g>/g|)>*s|}>.<eq-number><label|eq:intrinsic-charge-velocity>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|L>|<cell|=M+g<rsup|-1>*s*e<rsub|g><rsup|T>,>>|<row|<cell|<binom|\<nu\><rprime|'>-f<rsub|\<nu\>>|g<rprime|'>-f<rsub|g>>>|<cell|=-L<rsup|-1>*<around|{|r<rsup|0>+n+<around|(|f<rsub|g>/g|)>*s|}>.>>>>><label|eq:intrinsic-charge-velocity>
+    </equation>
 
     The matrix <math|L> is uniformly invertible, and
 
@@ -11880,9 +11894,9 @@
     intrinsic charges of <math|F<rsub|s>> vanish, they remain zero on the
     interval. Moreover, with <math|\<omega\><rsub|2>=2-\<beta\>\<gtr\>0>,
 
-    <\align>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<frak-a\><rsub|2><around|(|F<rsub|t>|)>|\<\|\|\>><rsub|b>\<leqslant\>>|<cell|C*e<rsup|-\<omega\><rsub|2>*<around|(|t-s|)>><around*|\<\|\|\>|\<frak-a\><rsub|2><around|(|F<rsub|s>|)>|\<\|\|\>><rsub|b>>>|<row|<cell|>|<cell|+C<rsub|N>*<big|int><rsub|s><rsup|t>e<rsup|-\<omega\><rsub|2>*<around|(|t-r|)>>*<around|{|g<around|(|r|)><rsup|3>+g<around|(|r|)>*A<around|(|r|)>+A<around|(|r|)><rsup|2>|}>*\<mathd\>r.<eq-number><label|eq:intrinsic-hessian-feedback>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around*|\<\|\|\>|\<frak-a\><rsub|2><around|(|F<rsub|t>|)>|\<\|\|\>><rsub|b>\<leqslant\>>|<cell|C*e<rsup|-\<omega\><rsub|2>*<around|(|t-s|)>><around*|\<\|\|\>|\<frak-a\><rsub|2><around|(|F<rsub|s>|)>|\<\|\|\>><rsub|b>>>|<row|<cell|>|<cell|+C<rsub|N>*<big|int><rsub|s><rsup|t>e<rsup|-\<omega\><rsub|2>*<around|(|t-r|)>>*<around|{|g<around|(|r|)><rsup|3>+g<around|(|r|)>*A<around|(|r|)>+A<around|(|r|)><rsup|2>|}>*\<mathd\>r.>>>>><label|eq:intrinsic-hessian-feedback>
+    </equation>
   </corollary>
 
   <\proof>
@@ -11948,8 +11962,10 @@
     Let the reference velocities obey<nbsp><eqref|eq:intrinsic-charge-velocity>,
     and suppose on <math|I=<around|[|t-T<rsub|0>,t|]>> that
 
-    <eqnarray*|<tformat|<table|<row|<cell|>|<cell|0\<less\>g<around|(|r|)>\<leqslant\>g<rsub|0><around|(|K|)>,<space|2em>g<rsub|I>\<assign\>sup<rsub|I>
-    g\<leqslant\>C<rsub|h>*g<around|(|t|)>,>|<cell|>>|<row|<cell|>|<cell|\<ell\><rsub|2><around|(|F<rsub|t-T<rsub|0>>|)>=\<ell\><rsub|4><around|(|F<rsub|t-T<rsub|0>>|)>=0,<space|2em>A<around|(|r|)>\<assign\><around*|\<\|\|\>|F<rsub|r>|\<\|\|\>><rsub|<with|mode|text|font|cal*|X><rsup|<math-up|int>><rsub|N,b>>\<leqslant\>K*g<around|(|r|)><rsup|3>.>|<cell|>>>>>
+    <\equation*>
+      <eq-table|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<table|<row|<cell|0\<less\>g<around|(|r|)>\<leqslant\>g<rsub|0><around|(|K|)>,<space|2em>g<rsub|I>\<assign\>sup<rsub|I>
+      g\<leqslant\>C<rsub|h>*g<around|(|t|)>,>>|<row|<cell|\<ell\><rsub|2><around|(|F<rsub|t-T<rsub|0>>|)>=\<ell\><rsub|4><around|(|F<rsub|t-T<rsub|0>>|)>=0,<space|2em>A<around|(|r|)>\<assign\><around*|\<\|\|\>|F<rsub|r>|\<\|\|\>><rsub|<with|mode|text|font|cal*|X><rsup|<math-up|int>><rsub|N,b>>\<leqslant\>K*g<around|(|r|)><rsup|3>.>>>>>
+    </equation*>
 
     Then
 
@@ -12196,9 +12212,9 @@
     cores><label|prop:intrinsic-moving-affine>Put <math|u=t-s> and define, as
     operators on the indicated physical spaces,
 
-    <\align>
-      <tformat|<table|<row|<cell|A<rsub|t,s>>|<cell|=S<rsub|t,s>*G<rsub|t>*S<rsub|t,s><rsup|\<ast\>>-G<rsub|s>\<geqslant\>0,>>|<row|<cell|R<rsub|t,s>>|<cell|=Q<rsub|s><rsup|-1>*S<rsub|t,s>*Q<rsub|t>,<space|2em>\<Xi\><rsub|t,s>=Q<rsub|s><rsup|-1>*A<rsub|t,s>*Q<rsub|s><rsup|-\<ast\>>.<eq-number><label|eq:intrinsic-moving-affine>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|A<rsub|t,s>>|<cell|=S<rsub|t,s>*G<rsub|t>*S<rsub|t,s><rsup|\<ast\>>-G<rsub|s>\<geqslant\>0,>>|<row|<cell|R<rsub|t,s>>|<cell|=Q<rsub|s><rsup|-1>*S<rsub|t,s>*Q<rsub|t>,<space|2em>\<Xi\><rsub|t,s>=Q<rsub|s><rsup|-1>*A<rsub|t,s>*Q<rsub|s><rsup|-\<ast\>>.>>>>><label|eq:intrinsic-moving-affine>
+    </equation>
 
     For an even normalized compatible finite-core primitive,
 
@@ -12274,9 +12290,9 @@
     the admitted cores, <math|D<rsub|t><rsup|\<ast\>>,\<Sigma\><rsub|t><rsup|\<ast\>>\<geqslant\>0>,
     and
 
-    <\align>
-      <tformat|<table|<row|<cell|D<rsub|s><rsup|\<ast\>>>|<cell|=A<rsub|t,s>+S<rsub|t,s>*D<rsub|t><rsup|\<ast\>>*S<rsub|t,s><rsup|\<ast\>>,>>|<row|<cell|\<Sigma\><rsub|s><rsup|\<ast\>>>|<cell|=\<Xi\><rsub|t,s>+R<rsub|t,s>*\<Sigma\><rsub|t><rsup|\<ast\>>*R<rsub|t,s><rsup|\<ast\>>.<eq-number><label|eq:intrinsic-moving-splitting>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|D<rsub|s><rsup|\<ast\>>>|<cell|=A<rsub|t,s>+S<rsub|t,s>*D<rsub|t><rsup|\<ast\>>*S<rsub|t,s><rsup|\<ast\>>,>>|<row|<cell|\<Sigma\><rsub|s><rsup|\<ast\>>>|<cell|=\<Xi\><rsub|t,s>+R<rsub|t,s>*\<Sigma\><rsub|t><rsup|\<ast\>>*R<rsub|t,s><rsup|\<ast\>>.>>>>><label|eq:intrinsic-moving-splitting>
+    </equation>
 
     The Gaussian laws with covariances <math|\<Sigma\><rsub|t><rsup|\<ast\>>>
     and <math|\<Xi\><rsub|t,s>> have uniform moments of every fixed local
@@ -12823,9 +12839,9 @@
     averaged quadratic and quartic common-field charges. With <math|u=t-s>,
     define measures on the current displacement lattice by
 
-    <\align>
-      <tformat|<table|<row|<cell|<big|int>f<around|(|h|)>*<space|0.17em>\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>>|<cell|=<big|int><rsub|t<rsub|0>><rsup|t>g<around|(|s|)><rsup|2>*e<rsup|\<varepsilon\>*u>*<big|int>C<rsub|\<nu\><around|(|s|)>,s><around|(|z|)>*f*<around|(|e<rsup|-u>*z|)>*\<mathd\>z*\<mathd\>s,>>|<row|<cell|<big|int>f<around|(|h|)>*<space|0.17em>\<ell\><rsub|2,t>*<around|(|\<mathd\>h|)>>|<cell|=<big|int><rsub|t<rsub|0>><rsup|t>g<around|(|s|)><rsup|2>*e<rsup|\<beta\>*u>*<big|int>C<rsub|\<nu\><around|(|s|)>,s><around|(|z|)>*A<rsub|t,s><around|(|z|)>*f*<around|(|e<rsup|-u>*z|)>*\<mathd\>z*\<mathd\>s,>>|<row|<cell|\<mu\><rsub|t>>|<cell|=<big|int><around|[|v<rsub|t>-D<rsub|t><rsup|\<ast\>><around|(|h|)>|]>*<space|0.17em>\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>.<eq-number><label|eq:moving-profile-measures>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<big|int>f<around|(|h|)>*<space|0.17em>\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>>|<cell|=<big|int><rsub|t<rsub|0>><rsup|t>g<around|(|s|)><rsup|2>*e<rsup|\<varepsilon\>*u>*<big|int>C<rsub|\<nu\><around|(|s|)>,s><around|(|z|)>*f*<around|(|e<rsup|-u>*z|)>*\<mathd\>z*\<mathd\>s,>>|<row|<cell|<big|int>f<around|(|h|)>*<space|0.17em>\<ell\><rsub|2,t>*<around|(|\<mathd\>h|)>>|<cell|=<big|int><rsub|t<rsub|0>><rsup|t>g<around|(|s|)><rsup|2>*e<rsup|\<beta\>*u>*<big|int>C<rsub|\<nu\><around|(|s|)>,s><around|(|z|)>*A<rsub|t,s><around|(|z|)>*f*<around|(|e<rsup|-u>*z|)>*\<mathd\>z*\<mathd\>s,>>|<row|<cell|\<mu\><rsub|t>>|<cell|=<big|int><around|[|v<rsub|t>-D<rsub|t><rsup|\<ast\>><around|(|h|)>|]>*<space|0.17em>\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>.>>>>><label|eq:moving-profile-measures>
+    </equation>
 
     Both measures are even and nonnegative, and
 
@@ -12899,9 +12915,9 @@
   <math|c<rsub|t>*<around|(|\<mathd\>h|)>=g<around|(|t|)><rsup|2>*C<rsub|\<nu\><around|(|t|)>,t><around|(|h|)>*\<mathd\>h>,
   including the current physical cell factor in this measure. Then
 
-  <\align>
-    <tformat|<table|<row|<cell|<wide|\<ell\>|\<dot\>><rsub|4,t>>|<cell|=\<varepsilon\>*\<ell\><rsub|4,t>+c<rsub|t>,>>|<row|<cell|<wide|\<ell\>|\<dot\>><rsub|2,t>>|<cell|=\<beta\>*\<ell\><rsub|2,t>+L<rsub|t><around|(|h|)>*\<ell\><rsub|4,t>,>>|<row|<cell|<wide|\<mu\>|\<dot\>><rsub|t>>|<cell|=\<beta\>*\<mu\><rsub|t>-<big|int><around|[|L<rsub|t><around|(|0|)>-L<rsub|t><around|(|h|)>|]>*\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>+g<around|(|t|)><rsup|2>*q<rsub|\<nu\><around|(|t|)>,t><rsup|<math-up|prof>>.<eq-number><label|eq:moving-profile-memory>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|<wide|\<ell\>|\<dot\>><rsub|4,t>>|<cell|=\<varepsilon\>*\<ell\><rsub|4,t>+c<rsub|t>,>>|<row|<cell|<wide|\<ell\>|\<dot\>><rsub|2,t>>|<cell|=\<beta\>*\<ell\><rsub|2,t>+L<rsub|t><around|(|h|)>*\<ell\><rsub|4,t>,>>|<row|<cell|<wide|\<mu\>|\<dot\>><rsub|t>>|<cell|=\<beta\>*\<mu\><rsub|t>-<big|int><around|[|L<rsub|t><around|(|0|)>-L<rsub|t><around|(|h|)>|]>*\<ell\><rsub|4,t>*<around|(|\<mathd\>h|)>+g<around|(|t|)><rsup|2>*q<rsub|\<nu\><around|(|t|)>,t><rsup|<math-up|prof>>.>>>>><label|eq:moving-profile-memory>
+  </equation>
 
   Indeed <math|<wide|D|\<dot\>><rsub|t><rsup|\<ast\>><around|(|h|)>=2*\<Delta\>*D<rsub|t><rsup|\<ast\>><around|(|h|)>-L<rsub|t><around|(|h|)>>
   for density values at fixed labels. Consequently
@@ -12966,9 +12982,9 @@
     hold with constants independent of <math|a<rsub|t>,L<rsub|t>>. The
     heat-driven mean and its inverse-map kernels satisfy
 
-    <\align>
-      <tformat|<table|<row|<cell|q<rsub|u><rsup|<around|(|t|)>>*<around|(|b<rsub|t>*<around|(|T<rsub|t>*z|)>|)>>|<cell|\<leqslant\>C*<around|(|1+Q<rsub|u><around|(|z|)>|)><rsup|7>,>>|<row|<cell|<around|\||\<delta\><rsub|a,u><rsup|\<gamma\>>*K<rsub|j,t>*<around|(|z;u;\<b-xi\>|)>|\|>>|<cell|\<leqslant\>C<rsub|j>*<around|(|1+Q<rsub|u><around|(|z|)>|)><rsup|j+3>*e<rsup|-c*\<cal-S\><rsub|j+1><around|(|u,\<b-xi\>|)>>*<space|1em><around|(|j\<leqslant\>5,<around|\||\<gamma\>|\|>\<leqslant\>2|)>.<eq-number><label|eq:moving-reference-reception>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|q<rsub|u><rsup|<around|(|t|)>>*<around|(|b<rsub|t>*<around|(|T<rsub|t>*z|)>|)>>|<cell|\<leqslant\>C*<around|(|1+Q<rsub|u><around|(|z|)>|)><rsup|7>,>>|<row|<cell|<around|\||\<delta\><rsub|a,u><rsup|\<gamma\>>*K<rsub|j,t>*<around|(|z;u;\<b-xi\>|)>|\|>>|<cell|\<leqslant\>C<rsub|j>*<around|(|1+Q<rsub|u><around|(|z|)>|)><rsup|j+3>*e<rsup|-c*\<cal-S\><rsub|j+1><around|(|u,\<b-xi\>|)>>*<space|1em><around|(|j\<leqslant\>5,<around|\||\<gamma\>|\|>\<leqslant\>2|)>.>>>>><label|eq:moving-reference-reception>
+    </equation>
 
     Every kernel density and integral in these statements uses the physical
     cell volume.
@@ -13082,9 +13098,9 @@
     dependence><label|thm:moving-reference-forcing>For <math|C<rsup|1>>
     parameter histories in the stated domain, put
 
-    <\align>
-      <tformat|<table|<row|<cell|d<rsub|\<nu\>,t>>|<cell|=\<nu\><rprime|'>-\<beta\>*\<nu\>-b<rsub|\<nu\>,t>*g-g<rsup|2>*q<rsub|\<nu\>,t><rsup|<math-up|prof>>,>>|<row|<cell|d<rsub|g,t>>|<cell|=g<rprime|'>-\<varepsilon\>*g+a<rsub|\<nu\>,t>*g<rsup|2>.<eq-number><label|eq:moving-reference-scalars>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|d<rsub|\<nu\>,t>>|<cell|=\<nu\><rprime|'>-\<beta\>*\<nu\>-b<rsub|\<nu\>,t>*g-g<rsup|2>*q<rsub|\<nu\>,t><rsup|<math-up|prof>>,>>|<row|<cell|d<rsub|g,t>>|<cell|=g<rprime|'>-\<varepsilon\>*g+a<rsub|\<nu\>,t>*g<rsup|2>.>>>>><label|eq:moving-reference-scalars>
+    </equation>
 
     There are normalized even functionals
     <math|a<rsub|t><rsup|0>,a<rsub|t><rsup|1>>, independent of the parameter
@@ -13141,9 +13157,9 @@
     and <math|w<rsub|t>=E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R<rsub|t>>>-E<rsub|\<ell\><rsub|4,t>,a<rsub|\<infty\>>>>.
     The exact identity on these cores is
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|(|\<partial\><rsub|t>-<with|mode|text|font|cal*|L><rsub|t><rsup|<math-up|fld>>|)>*w<rsub|t>=>|<cell|E<rsub|\<chi\><rsub|t>*c<rsub|t>,a<rsub|R<rsub|t>>>-E<rsub|c<rsub|t>,a<rsub|\<infty\>>>-<around|(|1+\<delta\><rsub|t><rprime|'>/\<delta\><rsub|t>|)>*E<rsub|\<sigma\><rsub|t>,a<rsub|R<rsub|t>>>>>|<row|<cell|>|<cell|+<around|(|R<rsub|t><rprime|'>/R<rsub|t>-\<Delta\>|)>*R<rsub|t>*<around*|.|\<partial\><rsub|R>*E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R>>|\|><rsub|R=R<rsub|t>>-<with|mode|text|font|cal*|Q><rsub|t>*w<rsub|t>.<eq-number><label|eq:moving-core-cutoff-identity>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|(|\<partial\><rsub|t>-<with|mode|text|font|cal*|L><rsub|t><rsup|<math-up|fld>>|)>*w<rsub|t>=>|<cell|E<rsub|\<chi\><rsub|t>*c<rsub|t>,a<rsub|R<rsub|t>>>-E<rsub|c<rsub|t>,a<rsub|\<infty\>>>-<around|(|1+\<delta\><rsub|t><rprime|'>/\<delta\><rsub|t>|)>*E<rsub|\<sigma\><rsub|t>,a<rsub|R<rsub|t>>>>>|<row|<cell|>|<cell|+<around|(|R<rsub|t><rprime|'>/R<rsub|t>-\<Delta\>|)>*R<rsub|t>*<around*|.|\<partial\><rsub|R>*E<rsub|\<chi\><rsub|t>*\<ell\><rsub|4,t>,a<rsub|R>>|\|><rsub|R=R<rsub|t>>-<with|mode|text|font|cal*|Q><rsub|t>*w<rsub|t>.>>>>><label|eq:moving-core-cutoff-identity>
+    </equation>
 
     To check every scaling term, use <math|<wide|\<ell\>|\<dot\>><rsub|4>=\<varepsilon\>*\<ell\><rsub|4>+c<rsub|t>>,
     <math|<wide|r|\<dot\>><rsub|t>=-r<rsub|t>>,
@@ -13211,9 +13227,9 @@
   primitive for its completed reference history. They specify compatible
   reference derivatives and are not additional physical unknowns. Write
 
-  <\align>
-    <tformat|<table|<row|<cell|\<cal-C\><rsub|t>*<around|(|\<nu\>,g|)>>|<cell|=\<b-ell\><rsub|t>*<around|(|V<rsub|\<nu\>,g,t><rsup|<math-up|loc>>-V<rsub|G,t>|)>,>>|<row|<cell|\<cal-Q\><rsub|t><around|[|\<vartheta\>|]>>|<cell|=\<b-ell\><rsub|t>*<around|(|V<around|[|\<vartheta\>|]><rsub|t>-V<rsub|\<nu\><around|(|t|)>,g<around|(|t|)>,t><rsup|<math-up|loc>>|)>,<space|2em>\<b-ell\><rsub|t>=<around|(|\<ell\><rsub|2,t>,\<ell\><rsub|4,t>|)><rsup|T>.<eq-number><label|eq:moving-causal-charges>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<cal-C\><rsub|t>*<around|(|\<nu\>,g|)>>|<cell|=\<b-ell\><rsub|t>*<around|(|V<rsub|\<nu\>,g,t><rsup|<math-up|loc>>-V<rsub|G,t>|)>,>>|<row|<cell|\<cal-Q\><rsub|t><around|[|\<vartheta\>|]>>|<cell|=\<b-ell\><rsub|t>*<around|(|V<around|[|\<vartheta\>|]><rsub|t>-V<rsub|\<nu\><around|(|t|)>,g<around|(|t|)>,t><rsup|<math-up|loc>>|)>,<space|2em>\<b-ell\><rsub|t>=<around|(|\<ell\><rsub|2,t>,\<ell\><rsub|4,t>|)><rsup|T>.>>>>><label|eq:moving-causal-charges>
+  </equation>
 
   These are the moving charges of Theorem<nbsp><reference|thm:intrinsic-moving-projection>;
   their averaging covariance is <math|\<Sigma\><rsub|t><rsup|\<ast\>>>. The
@@ -13398,9 +13414,9 @@
     derivative><label|lem:moving-cubic-profile-charge>For the admitted finite
     histories,
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||\<cal-Q\><rsub|t><around|[|\<vartheta\>|]>|\|>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|3>,>>|<row|<cell|<around|\||\<cal-Q\><rsub|t><around|[|\<vartheta\><rsup|1>|]>-\<cal-Q\><rsub|t><around|[|\<vartheta\><rsup|0>|]>|\|>>|<cell|\<leqslant\>C*\<gamma\><around|(|t|)>*\<frak-m\><rsub|t>+C*\<gamma\><around|(|t|)><rsup|2>*<around|\||\<delta\>*\<vartheta\><around|(|t|)>|\|>\<leqslant\>C*\<gamma\><around|(|t|)><rsup|3>*d<rsub|t>.<eq-number><label|eq:moving-cubic-profile-charge>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||\<cal-Q\><rsub|t><around|[|\<vartheta\>|]>|\|>>|<cell|\<leqslant\>C*g<around|(|t|)><rsup|3>,>>|<row|<cell|<around|\||\<cal-Q\><rsub|t><around|[|\<vartheta\><rsup|1>|]>-\<cal-Q\><rsub|t><around|[|\<vartheta\><rsup|0>|]>|\|>>|<cell|\<leqslant\>C*\<gamma\><around|(|t|)>*\<frak-m\><rsub|t>+C*\<gamma\><around|(|t|)><rsup|2>*<around|\||\<delta\>*\<vartheta\><around|(|t|)>|\|>\<leqslant\>C*\<gamma\><around|(|t|)><rsup|3>*d<rsub|t>.>>>>><label|eq:moving-cubic-profile-charge>
+    </equation>
 
     Regard the current parameters and memory as separate arguments
     <math|\<cal-Q\><rsub|t>*<around|(|\<vartheta\>;\<cal-H\>|)>>. At fixed
@@ -13598,10 +13614,10 @@
     differentiate<nbsp><eqref|eq:moving-causal-matching>. Its equation for
     <math|<wide|x|\<dot\>>> is
 
-    <\align*>
-      <tformat|<table|<row|<cell|<around|(|\<mathD\>\<cal-C\><rsub|t><around|(|\<vartheta\>|)>+\<mathD\><rsub|\<vartheta\>>\<cal-Q\><rsub|t>|)>*<wide|x|\<dot\>>=>|<cell|<around|[|\<mathD\>\<cal-C\><rsub|t><around|(|\<theta\>|)>-D*\<cal-C\><rsub|t><around|(|\<vartheta\>|)>|]>*<wide|\<theta\>|\<dot\>>-D<rsub|\<vartheta\>>*\<cal-Q\><rsub|t>*<space|0.17em><wide|\<theta\>|\<dot\>>>>|<row|<cell|>|<cell|-<around|[|\<partial\><rsub|t>*\<cal-C\><rsub|t><around|(|\<vartheta\>|)>-\<partial\><rsub|t>*\<cal-C\><rsub|t><around|(|\<theta\>|)>|]>-<around|(|\<partial\><rsub|t>*\<cal-Q\><rsub|t>|)><rsub|<math-up|fixed
-      current>>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<around|(|\<mathD\>\<cal-C\><rsub|t><around|(|\<vartheta\>|)>+\<mathD\><rsub|\<vartheta\>>\<cal-Q\><rsub|t>|)>*<wide|x|\<dot\>>=>|<cell|<around|[|\<mathD\>\<cal-C\><rsub|t><around|(|\<theta\>|)>-D*\<cal-C\><rsub|t><around|(|\<vartheta\>|)>|]>*<wide|\<theta\>|\<dot\>>-D<rsub|\<vartheta\>>*\<cal-Q\><rsub|t>*<space|0.17em><wide|\<theta\>|\<dot\>>>>|<row|<cell|>|<cell|-<around|[|\<partial\><rsub|t>*\<cal-C\><rsub|t><around|(|\<vartheta\>|)>-\<partial\><rsub|t>*\<cal-C\><rsub|t><around|(|\<theta\>|)>|]>-<around|(|\<partial\><rsub|t>*\<cal-Q\><rsub|t>|)><rsub|<math-up|fixed
+      current>>.>>>>>
+    </equation*>
 
     The four terms have respective bounds
     <math|C*C<rsub|d>*\<gamma\><around|\||x|\|>>,
@@ -13625,9 +13641,9 @@
     On the physical susceptibility and spatial domain already specified, its
     matched residual has zero charges, and its velocities satisfy exactly
 
-    <\align>
-      <tformat|<table|<row|<cell|\<Lambda\><rsub|t>>|<cell|=M<rsub|t>+g<rsup|-1>*s<rsub|t>*e<rsub|g><rsup|T>,>>|<row|<cell|<binom|\<nu\><rprime|'>-f<rsub|\<nu\>,t>|g<rprime|'>-f<rsub|g,t>>>|<cell|=-\<Lambda\><rsub|t><rsup|-1>*<around|{|r<rsub|t><rsup|0>+n<rsub|t>+<around|(|f<rsub|g,t>/g|)>*s<rsub|t>|}>,<eq-number><label|eq:moving-matched-feedback>>>|<row|<cell|f<rsub|\<nu\>,t>>|<cell|=\<beta\>*\<nu\>+b<rsub|\<nu\>,t>*g+g<rsup|2>*q<rsub|\<nu\>,t><rsup|<math-up|prof>>,<space|2em>f<rsub|g,t>=\<varepsilon\>*g-a<rsub|\<nu\>,t>*g<rsup|2>.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<Lambda\><rsub|t>>|<cell|=M<rsub|t>+g<rsup|-1>*s<rsub|t>*e<rsub|g><rsup|T>,>>|<row|<cell|<binom|\<nu\><rprime|'>-f<rsub|\<nu\>,t>|g<rprime|'>-f<rsub|g,t>>>|<cell|=-\<Lambda\><rsub|t><rsup|-1>*<around|{|r<rsub|t><rsup|0>+n<rsub|t>+<around|(|f<rsub|g,t>/g|)>*s<rsub|t>|}>,>>|<row|<cell|f<rsub|\<nu\>,t>>|<cell|=\<beta\>*\<nu\>+b<rsub|\<nu\>,t>*g+g<rsup|2>*q<rsub|\<nu\>,t><rsup|<math-up|prof>>,<space|2em>f<rsub|g,t>=\<varepsilon\>*g-a<rsub|\<nu\>,t>*g<rsup|2>.>>>>><label|eq:moving-matched-feedback>
+    </equation>
 
     Here <math|r<rsub|t><rsup|0>,s<rsub|t>> are the moving charges of
     <math|a<rsub|t><rsup|0>*<around|(|b<rsub|t>*<around|(|T<rsub|t>*z|)>|)>,a<rsub|t><rsup|1>*<around|(|b<rsub|t>*<around|(|T<rsub|t>*z|)>|)>>
@@ -13636,9 +13652,9 @@
     nonlinearity<nbsp><eqref|eq:intrinsic-residual-nonlinearity>. Uniformly
     on these cores,
 
-    <\align>
-      <tformat|<table|<row|<cell|<around*|\<\|\|\>|\<Lambda\><rsub|t><rsup|-1>|\<\|\|\>>>|<cell|\<leqslant\>C,>>|<row|<cell|<around|\||\<nu\><rprime|'>-f<rsub|\<nu\>,t>|\|>+<around|\||g<rprime|'>-f<rsub|g,t>|\|>+<big|sum><rsub|m=1><rsup|5><around*|\<\|\|\>|\<mathD\><rsub|z><rsup|m>\<cal-E\><rsub|t>|\<\|\|\>><rsub|b,N>>|<cell|\<leqslant\>C<rsub|N>*<around|(|g<rsup|3>+g*A<rsub|t>+A<rsub|t><rsup|2>|)>.<eq-number><label|eq:moving-matched-feedback-bounds>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around*|\<\|\|\>|\<Lambda\><rsub|t><rsup|-1>|\<\|\|\>>>|<cell|\<leqslant\>C,>>|<row|<cell|<around|\||\<nu\><rprime|'>-f<rsub|\<nu\>,t>|\|>+<around|\||g<rprime|'>-f<rsub|g,t>|\|>+<big|sum><rsub|m=1><rsup|5><around*|\<\|\|\>|\<mathD\><rsub|z><rsup|m>\<cal-E\><rsub|t>|\<\|\|\>><rsub|b,N>>|<cell|\<leqslant\>C<rsub|N>*<around|(|g<rsup|3>+g*A<rsub|t>+A<rsub|t><rsup|2>|)>.>>>>><label|eq:moving-matched-feedback-bounds>
+    </equation>
 
     In particular <math|A<rsub|t>\<leqslant\>K*g<rsup|3>> gives a cubic
     received defect and <math|<around|\||g<rprime|'>|\|>/g\<leqslant\>C<rsub|N,K>*<around|(|\<varepsilon\>+g|)>>.
@@ -13855,9 +13871,9 @@
     blocks. With <math|A<rsub|u>=K+s*b*I+s*\<lambda\><math-up|diag><around|(|X<rsub|u><rsup|2>|)>/2>,
     the equation for a nonempty <math|I> is
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|(|\<partial\><rsub|u>+A<rsub|u>|)>*Y<rsub|I>=>|<cell|<with|math-font-family|bf|1><rsub|<around|{|I=<around|{|q<rsub|h>|}>|}>>*h-s*\<lambda\>*X<rsub|u>*<big|sum><rsub|\<pi\>\<in\>\<Pi\><rsub|2><around|(|I|)>><big|prod><rsub|B\<in\>\<pi\>>Y<rsub|B>-s*\<lambda\>*<big|sum><rsub|\<pi\>\<in\>\<Pi\><rsub|3><around|(|I|)>><big|prod><rsub|B\<in\>\<pi\>>Y<rsub|B>>>|<row|<cell|>|<cell|-<big|sum><rsub|i\<in\>I<rsub|s>><around*|{|b*Y<rsub|I\<setminus\>i>+<tfrac|\<lambda\>|6>\<mathD\><rsub|I\<setminus\>i><around|(|X<rsub|u><rsup|3>|)>|}>.<eq-number><label|eq:unit-entry-tree-recursion>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|(|\<partial\><rsub|u>+A<rsub|u>|)>*Y<rsub|I>=>|<cell|<with|math-font-family|bf|1><rsub|<around|{|I=<around|{|q<rsub|h>|}>|}>>*h-s*\<lambda\>*X<rsub|u>*<big|sum><rsub|\<pi\>\<in\>\<Pi\><rsub|2><around|(|I|)>><big|prod><rsub|B\<in\>\<pi\>>Y<rsub|B>-s*\<lambda\>*<big|sum><rsub|\<pi\>\<in\>\<Pi\><rsub|3><around|(|I|)>><big|prod><rsub|B\<in\>\<pi\>>Y<rsub|B>>>|<row|<cell|>|<cell|-<big|sum><rsub|i\<in\>I<rsub|s>><around*|{|b*Y<rsub|I\<setminus\>i>+<tfrac|\<lambda\>|6>\<mathD\><rsub|I\<setminus\>i><around|(|X<rsub|u><rsup|3>|)>|}>.>>>>><label|eq:unit-entry-tree-recursion>
+    </equation>
 
     All products at a vertex are pointwise. In the last line
     <math|Y<rsub|\<varnothing\>>=X>. Integrate each equation from the past,
@@ -13949,9 +13965,9 @@
     <math|\<theta\><rsub|<math-up|in>>=<around|(|\<rho\><rsub|<math-up|in>>,\<gamma\><rsub|<math-up|in>>|)>>,
     continuous in the bare data, such that
 
-    <\align>
-      <tformat|<table|<row|<cell|\<b-ell\><rsub|0>*<around|(|V<rsup|<math-up|ph>><rsub|b,\<lambda\>>-V<rsub|G>|)>>|<cell|=\<cal-C\><rsub|0>*<around|(|\<rho\><rsub|<math-up|in>>,\<gamma\><rsub|<math-up|in>>|)>,>|<cell|>|<cell|>>|<row|<cell|\<rho\><rsub|<math-up|in>>>|<cell|=b+<tfrac|\<lambda\>|2>d+O<around|(|\<lambda\><rsup|2>|)>,>|<cell|\<gamma\><rsub|<math-up|in>>>|<cell|=\<lambda\>+O<around|(|\<lambda\><rsup|2>|)>\<gtr\>0.<eq-number><label|eq:unit-entry-coordinates>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|\<b-ell\><rsub|0>*<around|(|V<rsup|<math-up|ph>><rsub|b,\<lambda\>>-V<rsub|G>|)>>|<cell|=\<cal-C\><rsub|0>*<around|(|\<rho\><rsub|<math-up|in>>,\<gamma\><rsub|<math-up|in>>|)>,>|<cell|>|<cell|>>|<row|<cell|\<rho\><rsub|<math-up|in>>>|<cell|=b+<tfrac|\<lambda\>|2>d+O<around|(|\<lambda\><rsup|2>|)>,>|<cell|\<gamma\><rsub|<math-up|in>>>|<cell|=\<lambda\>+O<around|(|\<lambda\><rsup|2>|)>\<gtr\>0.>>>>><label|eq:unit-entry-coordinates>
+    </equation>
 
     The residual relative to this matched reference has zero quadratic and
     quartic charges and still has norm <math|C<rsub|N>*\<lambda\><rsup|2>>.
@@ -13972,9 +13988,9 @@
     At <math|s=0> both mean maps are <math|x=G*q>. Gaussian integration by
     parts gives the exact first variation
 
-    <\align*>
-      <tformat|<table|<row|<cell|<around*|.|\<partial\><rsub|s>*\<bbb-E\><rsub|\<mu\><rsub|s*b,s*\<lambda\>,q>>*X|\|><rsub|s=0>>|<cell|=-G*<around|{|b*x+\<lambda\>*<around|(|x<rsup|3>+3*d*x|)>/6|}>,>>|<row|<cell|<around*|.|\<partial\><rsub|s>*\<varphi\><rsub|s*\<nu\><rsub|\<ast\>>,s*\<lambda\>><around|(|q|)>|\|><rsub|s=0>>|<cell|=-G*<around|{|\<nu\><rsub|\<ast\>>*x+\<lambda\>*x<rsup|3>/6|}>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<around*|.|\<partial\><rsub|s>*\<bbb-E\><rsub|\<mu\><rsub|s*b,s*\<lambda\>,q>>*X|\|><rsub|s=0>>|<cell|=-G*<around|{|b*x+\<lambda\>*<around|(|x<rsup|3>+3*d*x|)>/6|}>,>>|<row|<cell|<around*|.|\<partial\><rsub|s>*\<varphi\><rsub|s*\<nu\><rsub|\<ast\>>,s*\<lambda\>><around|(|q|)>|\|><rsub|s=0>>|<cell|=-G*<around|{|\<nu\><rsub|\<ast\>>*x+\<lambda\>*x<rsup|3>/6|}>.>>>>>
+    </equation*>
 
     The diagonal <math|d> is constant by translation invariance. Our choice
     of <math|\<nu\><rsub|\<ast\>>> makes these two functions identical at
@@ -14079,8 +14095,10 @@
   <math|L<rsub|t>=n*e<rsup|-t>>, and stop before <math|L<rsub|t>\<less\>1>.
   The physical density in current field coordinates is
 
-  <align|<tformat|<table|<row|<cell|\<mathd\>\<mu\><rsub|t,q><around|(|X|)>>|<cell|\<propto\>exp
-  <around*|{|a<rsub|t><rsup|3>*<big|sum><rsub|x><around*|(|q<rsub|x>*X<rsub|x>-<tfrac|1|2>X<rsub|x>*<around|(|K<rsub|t>*X|)><rsub|x>-<tfrac|b<rsub|t>|2>X<rsub|x><rsup|2>-<tfrac|\<lambda\><rsub|t>|24>X<rsub|x><rsup|4>|)>|}>*\<mathd\>X,>>|<row|<cell|b<rsub|t>>|<cell|=e<rsup|\<beta\>*t>*b,<space|2em>\<lambda\><rsub|t>=e<rsup|\<varepsilon\>*t>*\<lambda\>.<eq-number><label|eq:startup-physical-family>>>>>>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<mathd\>\<mu\><rsub|t,q><around|(|X|)>>|<cell|\<propto\>exp
+    <around*|{|a<rsub|t><rsup|3>*<big|sum><rsub|x><around*|(|q<rsub|x>*X<rsub|x>-<tfrac|1|2>X<rsub|x>*<around|(|K<rsub|t>*X|)><rsub|x>-<tfrac|b<rsub|t>|2>X<rsub|x><rsup|2>-<tfrac|\<lambda\><rsub|t>|24>X<rsub|x><rsup|4>|)>|}>*\<mathd\>X,>>|<row|<cell|b<rsub|t>>|<cell|=e<rsup|\<beta\>*t>*b,<space|2em>\<lambda\><rsub|t>=e<rsup|\<varepsilon\>*t>*\<lambda\>.>>>>><label|eq:startup-physical-family>
+  </equation>
 
   The coefficients <math|b<rsub|t>,\<lambda\><rsub|t>> are bare coefficients
   in the rescaled physical integral, not the matched running coordinates
@@ -14195,9 +14213,9 @@
     <math|A<rsub|I>\<leqslant\>a<rsub|\<ast\>>>. For
     <math|0\<leqslant\>t-s\<leqslant\>T<rsub|0>>,
 
-    <\align>
-      <tformat|<table|<row|<cell|A<around|(|t|)>\<leqslant\>>|<cell|B*A<around|(|s|)>+\<eta\>*A<rsub|I>+C*\<cal-R\>*<around|(|g<rsub|I>,A<rsub|I>|)>,<eq-number><label|eq:startup-short>>>|<row|<cell|\<cal-R\>*<around|(|g,A|)>=>|<cell|g<rsup|3>+g*A+A<rsup|2>+g<rsup|1/2>*A<rsup|N/<around|(|N+1|)>>+g*A<rsup|<around|(|N-1|)>/<around|(|N+1|)>>.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|A<around|(|t|)>\<leqslant\>>|<cell|B*A<around|(|s|)>+\<eta\>*A<rsub|I>+C*\<cal-R\>*<around|(|g<rsub|I>,A<rsub|I>|)>,>>|<row|<cell|\<cal-R\>*<around|(|g,A|)>=>|<cell|g<rsup|3>+g*A+A<rsup|2>+g<rsup|1/2>*A<rsup|N/<around|(|N+1|)>>+g*A<rsup|<around|(|N-1|)>/<around|(|N+1|)>>.>>>>><label|eq:startup-short>
+    </equation>
 
     For <math|t-s=T<rsub|0>>, the incoming coefficient <math|B> can instead
     be replaced by a fixed <math|\<rho\>>, with
@@ -14253,10 +14271,10 @@
     Up to the thermal exit <math|<around|\||\<nu\>|\|>=c<rsub|\<nu\>>*g> or
     the end of the allowed core interval, the physical matching exists and
 
-    <\align>
-      <tformat|<table|<row|<cell|A<around|(|t|)>>|<cell|\<leqslant\>C<rsub|q>*g<around|(|t|)><rsup|2>,>|<cell|<around|\||\<chi\><rsub|t>-1|\|>>|<cell|\<leqslant\>\<eta\><rsub|\<ast\>>/2,>>|<row|<cell|<wide*|g|\<bar\>><around|(|t|)>>|<cell|\<leqslant\>g<around|(|t|)>\<leqslant\><wide|g|\<bar\>><around|(|t|)>\<less\>g<rsub|\<ast\>>/2,>|<cell|sup<rsub|0\<leqslant\>s\<leqslant\>t>
-      g<around|(|s|)>>|<cell|\<leqslant\><around|(|C<rsub|h>/2|)>*g<around|(|t|)>,<eq-number><label|eq:startup-quadratic>>>|<row|<cell|<wide*|g|\<bar\>><around|(|t|)>>|<cell|=<frac|\<varepsilon\>*g<rsub|<math-up|in>>*e<rsup|\<varepsilon\>*t>|\<varepsilon\>+A<rsub|+>*g<rsub|<math-up|in>>*<around|(|e<rsup|\<varepsilon\>*t>-1|)>>,>|<cell|<wide|g|\<bar\>><around|(|t|)>>|<cell|=<frac|\<varepsilon\>*g<rsub|<math-up|in>>*e<rsup|\<varepsilon\>*t>|\<varepsilon\>+A<rsub|->*g<rsub|<math-up|in>>*<around|(|e<rsup|\<varepsilon\>*t>-1|)>>.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>|<table|<row|<cell|A<around|(|t|)>>|<cell|\<leqslant\>C<rsub|q>*g<around|(|t|)><rsup|2>,>|<cell|<around|\||\<chi\><rsub|t>-1|\|>>|<cell|\<leqslant\>\<eta\><rsub|\<ast\>>/2,>>|<row|<cell|<wide*|g|\<bar\>><around|(|t|)>>|<cell|\<leqslant\>g<around|(|t|)>\<leqslant\><wide|g|\<bar\>><around|(|t|)>\<less\>g<rsub|\<ast\>>/2,>|<cell|sup<rsub|0\<leqslant\>s\<leqslant\>t>
+      g<around|(|s|)>>|<cell|\<leqslant\><around|(|C<rsub|h>/2|)>*g<around|(|t|)>,>>|<row|<cell|<wide*|g|\<bar\>><around|(|t|)>>|<cell|=<frac|\<varepsilon\>*g<rsub|<math-up|in>>*e<rsup|\<varepsilon\>*t>|\<varepsilon\>+A<rsub|+>*g<rsub|<math-up|in>>*<around|(|e<rsup|\<varepsilon\>*t>-1|)>>,>|<cell|<wide|g|\<bar\>><around|(|t|)>>|<cell|=<frac|\<varepsilon\>*g<rsub|<math-up|in>>*e<rsup|\<varepsilon\>*t>|\<varepsilon\>+A<rsub|->*g<rsub|<math-up|in>>*<around|(|e<rsup|\<varepsilon\>*t>-1|)>>.>>>>><label|eq:startup-quadratic>
+    </equation>
 
     On the first interval <math|0\<leqslant\>t\<leqslant\>T<rsub|0>>, before
     the same thermal exit, one has the sharper estimate
@@ -14504,11 +14522,11 @@
   existing polynomial amplitude row <math|<around*|\<\|\|\>|F<rsub|m>|\<\|\|\>><rsub|b,N>>.
   Define
 
-  <\align>
-    <tformat|<table|<row|<cell|<around|[|F<rsub|4>|]><rsub|\<theta\>,b><rsup|<around|(|t|)>>>|<cell|=max<rsub|i>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|<around|[|F<rsub|4>|]><rsub|\<theta\>,b><rsup|<around|(|t|)>>>|<cell|=max<rsub|i>
     sup<rsub|x<rsub|i>> <big|int>e<rsup|b*\<cal-S\><rsub|4>>*sup<rsub|z\<ne\>z<rprime|'>>
-    <frac|<around|\||F<rsub|4>*<around|(|z;\<b-x\>|)>-F<rsub|4>*<around|(|z<rprime|'>;\<b-x\>|)>|\|>|<around|(|w<rsub|N,x<rsub|i>><around|(|z|)>+w<rsub|N,x<rsub|i>><around|(|z<rprime|'>|)>|)><around*|\<\|\|\>|z-z<rprime|'>|\<\|\|\>><rsub|\<upsilon\>,x<rsub|i>><rsup|\<theta\>>>*\<mathd\>\<b-x\><rsub|\<ne\>i>,>>|<row|<cell|<around*|\<\|\|\>|F|\<\|\|\>><rsub|<with|mode|text|font|cal*|Y><rsub|t>>>|<cell|=<around*|\<\|\|\>|\<frak-a\><rsub|2,t><around|(|F|)>|\<\|\|\>><rsub|b>+\<cal-A\><rsub|3,b><rsup|<around|(|t|)>><around|(|F|)>+\<cal-A\><rsub|4,b><rsup|<around|(|t|)>><around|(|F|)>+<around|[|F<rsub|4>|]><rsub|\<theta\>,b><rsup|<around|(|t|)>>.<eq-number><label|eq:physical-weak-norm>>>>>
-  </align>
+    <frac|<around|\||F<rsub|4>*<around|(|z;\<b-x\>|)>-F<rsub|4>*<around|(|z<rprime|'>;\<b-x\>|)>|\|>|<around|(|w<rsub|N,x<rsub|i>><around|(|z|)>+w<rsub|N,x<rsub|i>><around|(|z<rprime|'>|)>|)><around*|\<\|\|\>|z-z<rprime|'>|\<\|\|\>><rsub|\<upsilon\>,x<rsub|i>><rsup|\<theta\>>>*\<mathd\>\<b-x\><rsub|\<ne\>i>,>>|<row|<cell|<around*|\<\|\|\>|F|\<\|\|\>><rsub|<with|mode|text|font|cal*|Y><rsub|t>>>|<cell|=<around*|\<\|\|\>|\<frak-a\><rsub|2,t><around|(|F|)>|\<\|\|\>><rsub|b>+\<cal-A\><rsub|3,b><rsup|<around|(|t|)>><around|(|F|)>+\<cal-A\><rsub|4,b><rsup|<around|(|t|)>><around|(|F|)>+<around|[|F<rsub|4>|]><rsub|\<theta\>,b><rsup|<around|(|t|)>>.>>>>><label|eq:physical-weak-norm>
+  </equation>
 
   The field supremum precedes spatial integration. The completion is taken on
   even normalized compatible functionals. Its norm stores no fifth derivative
@@ -14878,7 +14896,7 @@
     the stated cores,
 
     <\equation>
-      <label|eq:physical-moving-wick-table><tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|1|1|cell-rborder|1ln>|<cwith|1|-1|2|2|cell-halign|c>|<cwith|1|-1|3|3|cell-halign|c>|<cwith|1|-1|4|4|cell-halign|c>|<cwith|1|-1|4|4|cell-rborder|0ln>|<cwith|1|1|1|-1|cell-bborder|1ln>|<table|<row|<cell|>|<cell|\<cal-C\><rsub|t>*<around|(|H<rsub|2>,H<rsub|2>|)>>|<cell|\<cal-C\><rsub|t>*<around|(|H<rsub|2>,H<rsub|4>|)>>|<cell|\<cal-C\><rsub|t>*<around|(|H<rsub|4>,H<rsub|4>|)>>>|<row|<cell|\<ell\><rsub|2,t>>|<cell|2*\<beta\>>|<cell|I<rsub|1,t>>|<cell|I<rsub|2,t>>>|<row|<cell|\<ell\><rsub|4,t>>|<cell|0>|<cell|4*\<beta\>>|<cell|6*I<rsub|1,t>>>>>>
+      <label|eq:physical-moving-wick-table><data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|c>|<cwith|1|-1|1|1|cell-rborder|1ln>|<table|<row|<cell|>|<cell|\<cal-C\><rsub|t>*<around|(|H<rsub|2>,H<rsub|2>|)>>|<cell|\<cal-C\><rsub|t>*<around|(|H<rsub|2>,H<rsub|4>|)>>|<cell|\<cal-C\><rsub|t>*<around|(|H<rsub|4>,H<rsub|4>|)>>>|<row|<cell|\<ell\><rsub|2,t>>|<cell|2*\<beta\>>|<cell|I<rsub|1,t>>|<cell|I<rsub|2,t>>>|<row|<cell|\<ell\><rsub|4,t>>|<cell|0>|<cell|4*\<beta\>>|<cell|6*I<rsub|1,t>>>>>>
     </equation>
 
     There are uniform constants <math|0\<less\>c\<less\>C> such that
@@ -14959,9 +14977,9 @@
     comparison><label|thm:physical-averaged-scalar-comparison>Every selected
     physical history obeys
 
-    <\align>
-      <tformat|<table|<row|<cell|\<frak-q\><rprime|'>>|<cell|=\<beta\>*\<frak-q\>+\<beta\>*\<frak-q\><rsup|2>-I<rsub|1>*\<frak-q\>*\<frak-k\>+<tfrac|1|2>I<rsub|2>*\<frak-k\><rsup|2>+e<rsub|2>,>>|<row|<cell|\<frak-k\><rprime|'>>|<cell|=\<varepsilon\>*\<frak-k\>-a<rsub|<math-up|av>>*\<frak-k\><rsup|2>+4*\<beta\>*\<frak-q\>*\<frak-k\>+e<rsub|4>,<space|2em><around|\||e<rsub|2>|\|>+<around|\||e<rsub|4>|\|>\<leqslant\>C*g<rsup|3>.<eq-number><label|eq:physical-averaged-beta>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<frak-q\><rprime|'>>|<cell|=\<beta\>*\<frak-q\>+\<beta\>*\<frak-q\><rsup|2>-I<rsub|1>*\<frak-q\>*\<frak-k\>+<tfrac|1|2>I<rsub|2>*\<frak-k\><rsup|2>+e<rsub|2>,>>|<row|<cell|\<frak-k\><rprime|'>>|<cell|=\<varepsilon\>*\<frak-k\>-a<rsub|<math-up|av>>*\<frak-k\><rsup|2>+4*\<beta\>*\<frak-q\>*\<frak-k\>+e<rsub|4>,<space|2em><around|\||e<rsub|2>|\|>+<around|\||e<rsub|4>|\|>\<leqslant\>C*g<rsup|3>.>>>>><label|eq:physical-averaged-beta>
+    </equation>
 
     Using<nbsp><eqref|eq:physical-selected-future>, in particular
     <math|\<frak-k\><rprime|'>=\<varepsilon\>*\<frak-k\>-a<rsub|<math-up|av>>*\<frak-k\><rsup|2>+O<around|(|g<rsup|3>|)>>.
@@ -14998,9 +15016,9 @@
 
     Its stable part has the exact mild equation
 
-    <\align>
-      <tformat|<table|<row|<cell|\<cal-F\><rsub|t>=>|<cell|U*<around|(|t,s|)>*\<cal-F\><rsub|s>+<big|int><rsub|s><rsup|t>U*<around|(|t,r|)>*<around|(|I-P<rsub|r>|)>*<around|{|\<cal-C\><rsub|r>*<around|(|\<cal-F\><rsub|r>,<wide|Z|\<bar\>><rsub|r>|)>+\<cal-C\><rsub|r>*<around|(|P<rsub|r>*D<rsub|r>,<wide|Z|\<bar\>><rsub|r>|)>|}>*\<mathd\>r,>>|<row|<cell|D=>|<cell|Z<rsub|1>-Z<rsub|0>=\<delta\>*\<frak-q\>*H<rsub|2>-\<delta\>*\<frak-k\>*H<rsub|4>+\<cal-F\>.<eq-number><label|eq:physical-averaged-stable-difference>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<cal-F\><rsub|t>=>|<cell|U*<around|(|t,s|)>*\<cal-F\><rsub|s>+<big|int><rsub|s><rsup|t>U*<around|(|t,r|)>*<around|(|I-P<rsub|r>|)>*<around|{|\<cal-C\><rsub|r>*<around|(|\<cal-F\><rsub|r>,<wide|Z|\<bar\>><rsub|r>|)>+\<cal-C\><rsub|r>*<around|(|P<rsub|r>*D<rsub|r>,<wide|Z|\<bar\>><rsub|r>|)>|}>*\<mathd\>r,>>|<row|<cell|D=>|<cell|Z<rsub|1>-Z<rsub|0>=\<delta\>*\<frak-q\>*H<rsub|2>-\<delta\>*\<frak-k\>*H<rsub|4>+\<cal-F\>.>>>>><label|eq:physical-averaged-stable-difference>
+    </equation>
 
     There is no reference-history difference or projection-velocity term in
     these equations.
@@ -15188,9 +15206,9 @@
 
   The auxiliary coordinate process realizing this tensor transport is
 
-  <\align>
-    <tformat|<table|<row|<cell|\<mathd\>X<rsub|v>>|<cell|=<around|{|B<rsub|r>*X<rsub|v>+<math-ss|J><rsub|r>\<cal-V\><rsub|1,r><around|(|X<rsub|v>|)>|}>*\<mathd\>v+<math-ss|J><rsub|r><rsup|1/2>\<mathd\>B<rsub|v><rsup|<math-up|cyl>>,<space|2em>r=t-v,>>|<row|<cell|<wide|Y|\<dot\>><rsub|v>>|<cell|=<around|(|B<rsub|r>+<math-ss|J><rsub|r>\<cal-V\><rsub|2,r><around|(|X<rsub|v>|)>|)>*Y<rsub|v>,<space|2em>X<rsub|0>=z,<space|1em>Y<rsub|0>=I.<eq-number><label|eq:physical-average-coordinate>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<mathd\>X<rsub|v>>|<cell|=<around|{|B<rsub|r>*X<rsub|v>+<math-ss|J><rsub|r>\<cal-V\><rsub|1,r><around|(|X<rsub|v>|)>|}>*\<mathd\>v+<math-ss|J><rsub|r><rsup|1/2>\<mathd\>B<rsub|v><rsup|<math-up|cyl>>,<space|2em>r=t-v,>>|<row|<cell|<wide|Y|\<dot\>><rsub|v>>|<cell|=<around|(|B<rsub|r>+<math-ss|J><rsub|r>\<cal-V\><rsub|2,r><around|(|X<rsub|v>|)>|)>*Y<rsub|v>,<space|2em>X<rsub|0>=z,<space|1em>Y<rsub|0>=I.>>>>><label|eq:physical-average-coordinate>
+  </equation>
 
   The noise has the current cell normalization, as
   in<nbsp><eqref|eq:intrinsic-heated-forecast>. Define
@@ -15281,7 +15299,7 @@
     <math|A<rsub|j>> for the transported averaged <math|j>th kernel, are
 
     <\equation*>
-      <tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|2|2|cell-halign|l>|<cwith|1|-1|2|2|cell-rborder|0ln>|<table|<row|<cell|\<Phi\><rsub|4>=A<rsub|4>,>|<cell|\<Phi\><rsub|3>=A<rsub|4><around|[|z|]>,>>|<row|<cell|\<Phi\><rsub|2>=A<rsub|2>+<tfrac|1|2>A<rsub|4>*<around|[|z<rsup|\<otimes\>2>-\<Sigma\><rsub|t><rsup|\<ast\>>|]>,>|<cell|\<Phi\><rsub|1>=A<rsub|2><around|[|z|]>+<tfrac|1|6>A<rsub|4>*<around|[|z<rsup|\<otimes\>3>-3<math-up|Sym><around|(|z\<otimes\>\<Sigma\><rsub|t><rsup|\<ast\>>|)>|]>.>>>>>
+      <eq-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-lsep|2em>|<table|<row|<cell|\<Phi\><rsub|4>=A<rsub|4>,>|<cell|\<Phi\><rsub|3>=A<rsub|4><around|[|z|]>,>>|<row|<cell|\<Phi\><rsub|2>=A<rsub|2>+<tfrac|1|2>A<rsub|4>*<around|[|z<rsup|\<otimes\>2>-\<Sigma\><rsub|t><rsup|\<ast\>>|]>,>|<cell|\<Phi\><rsub|1>=A<rsub|2><around|[|z|]>+<tfrac|1|6>A<rsub|4>*<around|[|z<rsup|\<otimes\>3>-3<math-up|Sym><around|(|z\<otimes\>\<Sigma\><rsub|t><rsup|\<ast\>>|)>|]>.>>>>>
     </equation*>
 
     The covariance here is the outgoing <math|\<Sigma\><rsub|t><rsup|\<ast\>>>:
@@ -15392,9 +15410,7 @@
   terms outside its tensor principal are
 
   <\equation*>
-    <\eqsplit>
-      <tformat|<table|<row|<cell|\<cal-G\><rsub|1>>|<cell|=0,<space|2em>\<cal-G\><rsub|2>=\<cal-V\><rsub|3><math-ss|J>F<rsub|1>,>>|<row|<cell|\<cal-G\><rsub|3>>|<cell|=3*\<cal-V\><rsub|3><math-ss|J>F<rsub|2>+\<cal-V\><rsub|4><math-ss|J>F<rsub|1>,>>|<row|<cell|\<cal-G\><rsub|4>>|<cell|=6*\<cal-V\><rsub|3><math-ss|J>F<rsub|3>+4*\<cal-V\><rsub|4><math-ss|J>F<rsub|2>+\<cal-V\><rsub|5><math-ss|J>F<rsub|1>.>>>>
-    </eqsplit>
+    <eq-table|<tformat|<table|<row|<cell|\<cal-G\><rsub|1>>|<cell|=0,<space|2em>\<cal-G\><rsub|2>=\<cal-V\><rsub|3><math-ss|J>F<rsub|1>,>>|<row|<cell|\<cal-G\><rsub|3>>|<cell|=3*\<cal-V\><rsub|3><math-ss|J>F<rsub|2>+\<cal-V\><rsub|4><math-ss|J>F<rsub|1>,>>|<row|<cell|\<cal-G\><rsub|4>>|<cell|=6*\<cal-V\><rsub|3><math-ss|J>F<rsub|3>+4*\<cal-V\><rsub|4><math-ss|J>F<rsub|2>+\<cal-V\><rsub|5><math-ss|J>F<rsub|1>.>>>>>
   </equation*>
 
   The contractions are symmetrized over their external labels.
@@ -15403,9 +15419,7 @@
   <\equation>
     <label|eq:physical-fourth-forcing-derivative>
 
-    <\eqsplit>
-      <tformat|<table|<row|<cell|\<mathD\>\<cal-G\><rsub|4><around|[|h|]>=>|<cell|6*\<cal-V\><rsub|4><around|[|h|]><math-ss|J>F<rsub|3>+6*\<cal-V\><rsub|3><math-ss|J>F<rsub|4><around|[|h|]>+4*\<cal-V\><rsub|5><around|[|h|]><math-ss|J>F<rsub|2>>>|<row|<cell|>|<cell|+4*\<cal-V\><rsub|4><math-ss|J>F<rsub|3><around|[|h|]>+\<cal-V\><rsub|6><around|[|h|]><math-ss|J>F<rsub|1>+\<cal-V\><rsub|5><math-ss|J>F<rsub|2><around|[|h|]>.>>>>
-    </eqsplit>
+    <eq-table|<tformat|<table|<row|<cell|\<mathD\>\<cal-G\><rsub|4><around|[|h|]>=>|<cell|6*\<cal-V\><rsub|4><around|[|h|]><math-ss|J>F<rsub|3>+6*\<cal-V\><rsub|3><math-ss|J>F<rsub|4><around|[|h|]>+4*\<cal-V\><rsub|5><around|[|h|]><math-ss|J>F<rsub|2>>>|<row|<cell|>|<cell|+4*\<cal-V\><rsub|4><math-ss|J>F<rsub|3><around|[|h|]>+\<cal-V\><rsub|6><around|[|h|]><math-ss|J>F<rsub|1>+\<cal-V\><rsub|5><math-ss|J>F<rsub|2><around|[|h|]>.>>>>>
   </equation>
 
   The sixth derivative is of the individual background.
@@ -15416,9 +15430,9 @@
     <math|sup<rsub|r\<in\><around|[|t-T,t|]>>
     \<frak-A\><rsub|r><around|(|F<rsub|r>|)>\<leqslant\>D>, then
 
-    <\align>
-      <tformat|<table|<row|<cell|<big|sum><rsub|m=2><rsup|4><big|int><rsub|0><rsup|T><around*|\<\|\|\>|\<bbb-T\><rsub|m><rsup|\<cal-V\>><around|(|t,t-u|)>*\<cal-G\><rsub|m,t-u>|\<\|\|\>><rsub|b<rsub|<math-up|a>>,N>\<mathd\>u>|<cell|\<leqslant\>e<rsub|<math-up|a>>*D,>>|<row|<cell|<big|int><rsub|0><rsup|T><around|[|\<bbb-T\><rsub|4><rsup|\<cal-V\>><around|(|t,t-u|)>*\<cal-G\><rsub|4,t-u>|]><rsub|\<theta\>,b<rsub|<math-up|p>>><rsup|<around|(|t|)>>*\<mathd\>u>|<cell|\<leqslant\>C<rsub|N>*K<rsub|\<Lambda\>><around|(|T|)>*D,<space|2em>K<rsub|\<Lambda\>><around|(|T|)>=<big|int><rsub|0><rsup|T><around|(|1+u|)>*e<rsup|\<Lambda\>*u>*\<mathd\>u.<eq-number><label|eq:physical-weak-forcing>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<big|sum><rsub|m=2><rsup|4><big|int><rsub|0><rsup|T><around*|\<\|\|\>|\<bbb-T\><rsub|m><rsup|\<cal-V\>><around|(|t,t-u|)>*\<cal-G\><rsub|m,t-u>|\<\|\|\>><rsub|b<rsub|<math-up|a>>,N>\<mathd\>u>|<cell|\<leqslant\>e<rsub|<math-up|a>>*D,>>|<row|<cell|<big|int><rsub|0><rsup|T><around|[|\<bbb-T\><rsub|4><rsup|\<cal-V\>><around|(|t,t-u|)>*\<cal-G\><rsub|4,t-u>|]><rsub|\<theta\>,b<rsub|<math-up|p>>><rsup|<around|(|t|)>>*\<mathd\>u>|<cell|\<leqslant\>C<rsub|N>*K<rsub|\<Lambda\>><around|(|T|)>*D,<space|2em>K<rsub|\<Lambda\>><around|(|T|)>=<big|int><rsub|0><rsup|T><around|(|1+u|)>*e<rsup|\<Lambda\>*u>*\<mathd\>u.>>>>><label|eq:physical-weak-forcing>
+    </equation>
 
     Here <math|\<Lambda\>\<geqslant\>max <around|(|0,\<lambda\><rsub|4>|)>>.
     For fixed <math|T>, <math|e<rsub|<math-up|a>>> can be made arbitrarily
@@ -15492,9 +15506,9 @@
     derivatives><label|lem:physical-enlarged-principal>For sufficiently large
     fixed <math|T>, with <math|b<rsub|<math-up|a>>*e<rsup|-T>\<less\>b<rsub|<math-up|p>>>,
 
-    <\align>
-      <tformat|<table|<row|<cell|>|<cell|<big|sum><rsub|m=1><rsup|4><around*|\<\|\|\>|<around|(|\<bbb-T\><rsub|m><rsup|\<cal-V\>><around|(|t,t-T|)>-\<bbb-T\><rsub|m><rsup|G><around|(|t,t-T|)>|)>*F<rsub|m>|\<\|\|\>><rsub|b<rsub|<math-up|a>>,N>\<leqslant\>\<xi\>*<space|0.17em>\<frak-A\><rsub|t-T><around|(|F|)>+C<rsub|N,T,R>*a<rsub|<math-up|bg>><rsup|\<theta\>>*\<frak-H\><rsub|t-T><around|(|F|)>,<eq-number><label|eq:physical-enlarged-principal>>>|<row|<cell|>|<cell|\<xi\>\<leqslant\>C<rsub|0>*e<rsup|<around|(|\<Lambda\><rsub|1>-N*\<lambda\><rsub|\<ast\>>|)>*T>+C<rsub|N,T>*R<rsup|-N>+C<rsub|N,T,R>*<sqrt|a<rsub|<math-up|bg>>>.>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<big|sum><rsub|m=1><rsup|4><around*|\<\|\|\>|<around|(|\<bbb-T\><rsub|m><rsup|\<cal-V\>><around|(|t,t-T|)>-\<bbb-T\><rsub|m><rsup|G><around|(|t,t-T|)>|)>*F<rsub|m>|\<\|\|\>><rsub|b<rsub|<math-up|a>>,N>\<leqslant\>\<xi\>*<space|0.17em>\<frak-A\><rsub|t-T><around|(|F|)>+C<rsub|N,T,R>*a<rsub|<math-up|bg>><rsup|\<theta\>>*\<frak-H\><rsub|t-T><around|(|F|)>,>>|<row|<cell|>|<cell|\<xi\>\<leqslant\>C<rsub|0>*e<rsup|<around|(|\<Lambda\><rsub|1>-N*\<lambda\><rsub|\<ast\>>|)>*T>+C<rsub|N,T>*R<rsup|-N>+C<rsub|N,T,R>*<sqrt|a<rsub|<math-up|bg>>>.>>>>><label|eq:physical-enlarged-principal>
+    </equation>
   </lemma>
 
   <\proof>
@@ -16022,7 +16036,7 @@
     <associate|auto-107|<tuple|42.1|124>>
     <associate|auto-108|<tuple|42.2|125>>
     <associate|auto-109|<tuple|42.3|126>>
-    <associate|auto-11|<tuple|3.5|13>>
+    <associate|auto-11|<tuple|3.5|14>>
     <associate|auto-110|<tuple|42.4|127>>
     <associate|auto-111|<tuple|42.5|128>>
     <associate|auto-112|<tuple|43|129>>
@@ -16034,66 +16048,66 @@
     <associate|auto-118|<tuple|44.4|136>>
     <associate|auto-119|<tuple|45|137>>
     <associate|auto-12|<tuple|3.6|14>>
-    <associate|auto-120|<tuple|45.1|137>>
+    <associate|auto-120|<tuple|45.1|138>>
     <associate|auto-121|<tuple|45.2|140>>
     <associate|auto-122|<tuple|45.3|142>>
-    <associate|auto-123|<tuple|46|143>>
-    <associate|auto-124|<tuple|46.1|143>>
-    <associate|auto-125|<tuple|46.2|146>>
-    <associate|auto-126|<tuple|46.3|147>>
-    <associate|auto-127|<tuple|47|148>>
-    <associate|auto-128|<tuple|47.1|148>>
-    <associate|auto-129|<tuple|47.2|150>>
+    <associate|auto-123|<tuple|46|144>>
+    <associate|auto-124|<tuple|46.1|144>>
+    <associate|auto-125|<tuple|46.2|147>>
+    <associate|auto-126|<tuple|46.3|148>>
+    <associate|auto-127|<tuple|47|149>>
+    <associate|auto-128|<tuple|47.1|150>>
+    <associate|auto-129|<tuple|47.2|151>>
     <associate|auto-13|<tuple|4|14>>
-    <associate|auto-130|<tuple|48|152>>
-    <associate|auto-131|<tuple|48.1|152>>
-    <associate|auto-132|<tuple|48.2|153>>
-    <associate|auto-133|<tuple|48.3|155>>
-    <associate|auto-134|<tuple|49|156>>
-    <associate|auto-135|<tuple|49.1|156>>
-    <associate|auto-136|<tuple|49.2|158>>
-    <associate|auto-137|<tuple|49.3|159>>
-    <associate|auto-138|<tuple|49.4|161>>
-    <associate|auto-139|<tuple|50|162>>
+    <associate|auto-130|<tuple|48|153>>
+    <associate|auto-131|<tuple|48.1|153>>
+    <associate|auto-132|<tuple|48.2|154>>
+    <associate|auto-133|<tuple|48.3|156>>
+    <associate|auto-134|<tuple|49|157>>
+    <associate|auto-135|<tuple|49.1|157>>
+    <associate|auto-136|<tuple|49.2|159>>
+    <associate|auto-137|<tuple|49.3|160>>
+    <associate|auto-138|<tuple|49.4|162>>
+    <associate|auto-139|<tuple|50|164>>
     <associate|auto-14|<tuple|4.1|14>>
-    <associate|auto-140|<tuple|50.1|162>>
-    <associate|auto-141|<tuple|50.2|164>>
-    <associate|auto-142|<tuple|50.3|165>>
-    <associate|auto-143|<tuple|50.4|166>>
-    <associate|auto-144|<tuple|50.5|167>>
-    <associate|auto-145|<tuple|50.6|168>>
-    <associate|auto-146|<tuple|50.18|170>>
-    <associate|auto-15|<tuple|4.2|14>>
+    <associate|auto-140|<tuple|50.1|164>>
+    <associate|auto-141|<tuple|50.2|165>>
+    <associate|auto-142|<tuple|50.3|166>>
+    <associate|auto-143|<tuple|50.4|168>>
+    <associate|auto-144|<tuple|50.5|169>>
+    <associate|auto-145|<tuple|50.6|170>>
+    <associate|auto-146|<tuple|50.18|172>>
+    <associate|auto-15|<tuple|4.2|15>>
     <associate|auto-16|<tuple|4.3|15>>
-    <associate|auto-17|<tuple|4.4|15>>
-    <associate|auto-18|<tuple|II|16>>
-    <associate|auto-19|<tuple|5|16>>
+    <associate|auto-17|<tuple|4.4|16>>
+    <associate|auto-18|<tuple|II|17>>
+    <associate|auto-19|<tuple|5|17>>
     <associate|auto-2|<tuple|1|6>>
-    <associate|auto-20|<tuple|6|16>>
-    <associate|auto-21|<tuple|7|18>>
-    <associate|auto-22|<tuple|8|18>>
+    <associate|auto-20|<tuple|6|17>>
+    <associate|auto-21|<tuple|7|19>>
+    <associate|auto-22|<tuple|8|19>>
     <associate|auto-23|<tuple|9|20>>
-    <associate|auto-24|<tuple|9.1|20>>
-    <associate|auto-25|<tuple|III|23>>
-    <associate|auto-26|<tuple|10|23>>
-    <associate|auto-27|<tuple|10.1|23>>
-    <associate|auto-28|<tuple|10.2|24>>
-    <associate|auto-29|<tuple|11|26>>
-    <associate|auto-3|<tuple|7|7>>
-    <associate|auto-30|<tuple|11.1|26>>
-    <associate|auto-31|<tuple|11.2|27>>
-    <associate|auto-32|<tuple|11.3|28>>
-    <associate|auto-33|<tuple|12|30>>
+    <associate|auto-24|<tuple|9.1|21>>
+    <associate|auto-25|<tuple|III|24>>
+    <associate|auto-26|<tuple|10|24>>
+    <associate|auto-27|<tuple|10.1|24>>
+    <associate|auto-28|<tuple|10.2|25>>
+    <associate|auto-29|<tuple|11|27>>
+    <associate|auto-3|<tuple|7|8>>
+    <associate|auto-30|<tuple|11.1|27>>
+    <associate|auto-31|<tuple|11.2|28>>
+    <associate|auto-32|<tuple|11.3|29>>
+    <associate|auto-33|<tuple|12|31>>
     <associate|auto-34|<tuple|12.1|31>>
     <associate|auto-35|<tuple|12.2|32>>
     <associate|auto-36|<tuple|12.3|34>>
     <associate|auto-37|<tuple|12.4|36>>
-    <associate|auto-38|<tuple|12.5|37>>
+    <associate|auto-38|<tuple|12.5|38>>
     <associate|auto-39|<tuple|13|38>>
-    <associate|auto-4|<tuple|2|8>>
-    <associate|auto-40|<tuple|13.1|38>>
+    <associate|auto-4|<tuple|2|9>>
+    <associate|auto-40|<tuple|13.1|39>>
     <associate|auto-41|<tuple|13.2|39>>
-    <associate|auto-42|<tuple|13.3|40>>
+    <associate|auto-42|<tuple|13.3|41>>
     <associate|auto-43|<tuple|13.4|41>>
     <associate|auto-44|<tuple|13.5|42>>
     <associate|auto-45|<tuple|14|44>>
@@ -16125,7 +16139,7 @@
     <associate|auto-69|<tuple|26|80>>
     <associate|auto-7|<tuple|3.1|12>>
     <associate|auto-70|<tuple|27|81>>
-    <associate|auto-71|<tuple|28|81>>
+    <associate|auto-71|<tuple|28|82>>
     <associate|auto-72|<tuple|29|83>>
     <associate|auto-73|<tuple|30|85>>
     <associate|auto-74|<tuple|31|87>>
@@ -16134,7 +16148,7 @@
     <associate|auto-77|<tuple|VI|94>>
     <associate|auto-78|<tuple|34|94>>
     <associate|auto-79|<tuple|34.1|94>>
-    <associate|auto-8|<tuple|3.2|12>>
+    <associate|auto-8|<tuple|3.2|13>>
     <associate|auto-80|<tuple|34.2|95>>
     <associate|auto-81|<tuple|34.3|96>>
     <associate|auto-82|<tuple|35|98>>
@@ -16143,70 +16157,70 @@
     <associate|auto-85|<tuple|35.3|101>>
     <associate|auto-86|<tuple|36|102>>
     <associate|auto-87|<tuple|36.1|102>>
-    <associate|auto-88|<tuple|36.2|103>>
+    <associate|auto-88|<tuple|36.2|104>>
     <associate|auto-89|<tuple|36.3|104>>
     <associate|auto-9|<tuple|3.3|13>>
     <associate|auto-90|<tuple|37|106>>
     <associate|auto-91|<tuple|37.1|106>>
     <associate|auto-92|<tuple|37.2|107>>
-    <associate|auto-93|<tuple|38|109>>
+    <associate|auto-93|<tuple|38|108>>
     <associate|auto-94|<tuple|38.1|109>>
     <associate|auto-95|<tuple|38.2|111>>
     <associate|auto-96|<tuple|39|113>>
     <associate|auto-97|<tuple|39.1|113>>
     <associate|auto-98|<tuple|39.2|114>>
     <associate|auto-99|<tuple|39.3|116>>
-    <associate|bib-ABBD26|<tuple|ABBD26|171>>
-    <associate|bib-Abd07|<tuple|Abd07|170>>
-    <associate|bib-BCG23|<tuple|BCG23|171>>
-    <associate|bib-BD98|<tuple|BD98|170>>
-    <associate|bib-BG20|<tuple|BG20|171>>
-    <associate|bib-BG21|<tuple|BG21|171>>
-    <associate|bib-BG23|<tuple|BG23|171>>
-    <associate|bib-BGL14|<tuple|BGL14|171>>
-    <associate|bib-BGM04|<tuple|BGM04|170>>
-    <associate|bib-BMS03|<tuple|BMS03|170>>
-    <associate|bib-CJN23|<tuple|CJN23|171>>
-    <associate|bib-DFG25|<tuple|DFG25|171>>
-    <associate|bib-DGR23|<tuple|DGR23|171>>
-    <associate|bib-DSS23|<tuple|DSS23|171>>
-    <associate|bib-Duc25a|<tuple|Duc25a|171>>
-    <associate|bib-Duc25b|<tuple|Duc25b|171>>
-    <associate|bib-Eld13|<tuple|Eld13|171>>
-    <associate|bib-FKG71|<tuple|FKG71|171>>
-    <associate|bib-GM24|<tuple|GM24|171>>
-    <associate|bib-Kal21|<tuple|Kal21|171>>
-    <associate|bib-LSW17|<tuple|LSW17|170>>
-    <associate|bib-Pol84|<tuple|Pol84|170>>
-    <associate|bib-RY99|<tuple|RY99|171>>
-    <associate|bib-Sla18|<tuple|Sla18|170>>
-    <associate|bib-WF72|<tuple|WF72|170>>
-    <associate|bib-WK74|<tuple|WK74|170>>
-    <associate|bib-Wet93|<tuple|Wet93|170>>
+    <associate|bib-ABBD26|<tuple|ABBD26|173>>
+    <associate|bib-Abd07|<tuple|Abd07|172>>
+    <associate|bib-BCG23|<tuple|BCG23|172>>
+    <associate|bib-BD98|<tuple|BD98|172>>
+    <associate|bib-BG20|<tuple|BG20|172>>
+    <associate|bib-BG21|<tuple|BG21|172>>
+    <associate|bib-BG23|<tuple|BG23|172>>
+    <associate|bib-BGL14|<tuple|BGL14|173>>
+    <associate|bib-BGM04|<tuple|BGM04|172>>
+    <associate|bib-BMS03|<tuple|BMS03|172>>
+    <associate|bib-CJN23|<tuple|CJN23|173>>
+    <associate|bib-DFG25|<tuple|DFG25|173>>
+    <associate|bib-DGR23|<tuple|DGR23|173>>
+    <associate|bib-DSS23|<tuple|DSS23|173>>
+    <associate|bib-Duc25a|<tuple|Duc25a|173>>
+    <associate|bib-Duc25b|<tuple|Duc25b|173>>
+    <associate|bib-Eld13|<tuple|Eld13|173>>
+    <associate|bib-FKG71|<tuple|FKG71|173>>
+    <associate|bib-GM24|<tuple|GM24|172>>
+    <associate|bib-Kal21|<tuple|Kal21|173>>
+    <associate|bib-LSW17|<tuple|LSW17|172>>
+    <associate|bib-Pol84|<tuple|Pol84|172>>
+    <associate|bib-RY99|<tuple|RY99|173>>
+    <associate|bib-Sla18|<tuple|Sla18|172>>
+    <associate|bib-WF72|<tuple|WF72|172>>
+    <associate|bib-WK74|<tuple|WK74|172>>
+    <associate|bib-Wet93|<tuple|Wet93|172>>
     <associate|cor:causal-profile|<tuple|22.4|73>>
     <associate|cor:continuum-wilson-fisher-fixed-point|<tuple|13.5|43>>
     <associate|cor:full-reference-forcing|<tuple|32.4|92>>
     <associate|cor:intrinsic-charge-preservation|<tuple|42.7|128>>
     <associate|cor:intrinsic-response-carrier|<tuple|34.3|96>>
     <associate|cor:intrinsic-susceptibility-recovery|<tuple|43.2|130>>
-    <associate|cor:moving-joint-bootstrap|<tuple|46.6|147>>
-    <associate|cor:moving-matched-feedback|<tuple|46.5|147>>
-    <associate|cor:physical-centered-moments|<tuple|9.2|22>>
-    <associate|cor:physical-entire-critical-flow|<tuple|12.6|37>>
-    <associate|cor:physical-functional-comparison|<tuple|50.11|169>>
+    <associate|cor:moving-joint-bootstrap|<tuple|46.6|149>>
+    <associate|cor:moving-matched-feedback|<tuple|46.5|148>>
+    <associate|cor:physical-centered-moments|<tuple|9.2|23>>
+    <associate|cor:physical-entire-critical-flow|<tuple|12.6|38>>
+    <associate|cor:physical-functional-comparison|<tuple|50.11|171>>
     <associate|cor:physical-heat-field-identity|<tuple|17.4|64>>
     <associate|cor:physical-horizon-compatibility|<tuple|11.6|30>>
     <associate|cor:physical-selected-future|<tuple|10.4|26>>
     <associate|cor:physical-selected-mass-unique|<tuple|11.5|30>>
-    <associate|cor:physical-weak-green|<tuple|50.8|168>>
-    <associate|cor:physical-weak-thermal-future|<tuple|49.8|162>>
+    <associate|cor:physical-weak-green|<tuple|50.8|170>>
+    <associate|cor:physical-weak-thermal-future|<tuple|49.8|163>>
     <associate|cor:profile-coercive|<tuple|23.2|75>>
-    <associate|cor:unit-entry-mass-faces|<tuple|47.3|151>>
+    <associate|cor:unit-entry-mass-faces|<tuple|47.3|152>>
     <associate|def:main-admitted-class|<tuple|2.1|10>>
     <associate|eq:approx-coordinate|<tuple|19.3|68>>
     <associate|eq:bounded-profile-hessian|<tuple|25.4|79>>
     <associate|eq:causal-profile|<tuple|22.8|73>>
-    <associate|eq:coarse-reference-vertices|<tuple|32.1|88>>
+    <associate|eq:coarse-reference-vertices|<tuple|32.1|89>>
     <associate|eq:complete-defect|<tuple|26.1|80>>
     <associate|eq:completed-reference|<tuple|24.2|76>>
     <associate|eq:completed-response|<tuple|24.5|77>>
@@ -16217,29 +16231,29 @@
     <associate|eq:completion-time-derivative|<tuple|24.7|77>>
     <associate|eq:continuum-admitted-class|<tuple|2.3|10>>
     <associate|eq:continuum-average-coordinate|<tuple|13.3|39>>
-    <associate|eq:continuum-background-budget|<tuple|13.1|38>>
+    <associate|eq:continuum-background-budget|<tuple|13.1|39>>
     <associate|eq:continuum-bare-coordinate-semigroup|<tuple|13.2|39>>
     <associate|eq:continuum-fixed-point-coordinates|<tuple|13.9|43>>
     <associate|eq:continuum-physical-comparison|<tuple|13.6|41>>
-    <associate|eq:continuum-rigidity-triangle|<tuple|13.8|42>>
-    <associate|eq:continuum-score-variance|<tuple|13.5|40>>
+    <associate|eq:continuum-rigidity-triangle|<tuple|13.8|43>>
+    <associate|eq:continuum-score-variance|<tuple|13.5|41>>
     <associate|eq:continuum-second-response|<tuple|13.4|39>>
     <associate|eq:continuum-thermal-comparison|<tuple|13.7|41>>
     <associate|eq:defect|<tuple|19.2|68>>
-    <associate|eq:ds|<tuple|7.1|18>>
+    <associate|eq:ds|<tuple|7.1|19>>
     <associate|eq:error-fbsde|<tuple|19.4|68>>
     <associate|eq:exact-remainder|<tuple|20.4|70>>
-    <associate|eq:field-background-norm|<tuple|28.1|81>>
-    <associate|eq:force-loop-factors|<tuple|31.2|87>>
-    <associate|eq:force-loop-identity|<tuple|31.1|87>>
+    <associate|eq:field-background-norm|<tuple|28.1|82>>
+    <associate|eq:force-loop-factors|<tuple|31.2|88>>
+    <associate|eq:force-loop-identity|<tuple|31.1|88>>
     <associate|eq:force-loop-split|<tuple|32.4|89>>
     <associate|eq:force-projector|<tuple|28.4|83>>
-    <associate|eq:force-reconstruction|<tuple|28.3|82>>
-    <associate|eq:forecast|<tuple|6.1|17>>
-    <associate|eq:forecast-cone-doubling|<tuple|9.3|21>>
-    <associate|eq:forecast-pde|<tuple|6.4|17>>
-    <associate|eq:forecast-response|<tuple|6.2|17>>
-    <associate|eq:forecast-sde|<tuple|6.3|17>>
+    <associate|eq:force-reconstruction|<tuple|28.3|83>>
+    <associate|eq:forecast|<tuple|6.1|18>>
+    <associate|eq:forecast-cone-doubling|<tuple|9.3|22>>
+    <associate|eq:forecast-pde|<tuple|6.4|18>>
+    <associate|eq:forecast-response|<tuple|6.2|18>>
+    <associate|eq:forecast-sde|<tuple|6.3|18>>
     <associate|eq:full-reference-forcing|<tuple|32.8|92>>
     <associate|eq:gaussian-covariance|<tuple|21.2|70>>
     <associate|eq:innovation|<tuple|19.1|68>>
@@ -16267,7 +16281,7 @@
     <associate|eq:intrinsic-fourth-comparison|<tuple|34.11|96>>
     <associate|eq:intrinsic-frame|<tuple|34.1|94>>
     <associate|eq:intrinsic-free-compensation|<tuple|40.9|119>>
-    <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|119>>
+    <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|118>>
     <associate|eq:intrinsic-free-response|<tuple|40.1|117>>
     <associate|eq:intrinsic-full-lower-bounds|<tuple|43.2|129>>
     <associate|eq:intrinsic-full-radius|<tuple|43.1|129>>
@@ -16275,7 +16289,7 @@
     <associate|eq:intrinsic-gaussian-background-small|<tuple|41.2|122>>
     <associate|eq:intrinsic-gaussian-lower|<tuple|40.11|121>>
     <associate|eq:intrinsic-gaussian-residual|<tuple|42.8|126>>
-    <associate|eq:intrinsic-gaussian-stability|<tuple|40.10|120>>
+    <associate|eq:intrinsic-gaussian-stability|<tuple|40.10|119>>
     <associate|eq:intrinsic-generator|<tuple|34.3|94>>
     <associate|eq:intrinsic-heat-chart|<tuple|36.2|102>>
     <associate|eq:intrinsic-heated-carrier|<tuple|36.6|104>>
@@ -16292,7 +16306,7 @@
     <associate|eq:intrinsic-moving-averaging|<tuple|44.4|133>>
     <associate|eq:intrinsic-moving-evolution|<tuple|44.2|132>>
     <associate|eq:intrinsic-moving-gap|<tuple|44.8|135>>
-    <associate|eq:intrinsic-moving-gaussian-limit|<tuple|44.10|136>>
+    <associate|eq:intrinsic-moving-gaussian-limit|<tuple|44.10|137>>
     <associate|eq:intrinsic-moving-generator|<tuple|44.3|132>>
     <associate|eq:intrinsic-moving-heat|<tuple|36.1|102>>
     <associate|eq:intrinsic-moving-projection|<tuple|44.6|135>>
@@ -16345,64 +16359,64 @@
     <associate|eq:local-remainder-comparison|<tuple|30.4|86>>
     <associate|eq:local-remainder-force|<tuple|30.3|86>>
     <associate|eq:local-remainder-tv|<tuple|30.2|86>>
-    <associate|eq:local-resolvent-jets|<tuple|30.1|85>>
+    <associate|eq:local-resolvent-jets|<tuple|30.1|86>>
     <associate|eq:loop-coefficients|<tuple|20.1|69>>
     <associate|eq:loop-split-resolvents|<tuple|32.7|91>>
-    <associate|eq:main-connection-bounds|<tuple|2.4|10>>
-    <associate|eq:main-direct-budget|<tuple|2.2|9>>
-    <associate|eq:moreau|<tuple|6.5|17>>
-    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|144>>
-    <associate|eq:moving-causal-charges|<tuple|46.1|143>>
-    <associate|eq:moving-causal-matching|<tuple|46.9|146>>
-    <associate|eq:moving-core-cutoff-identity|<tuple|45.14|142>>
-    <associate|eq:moving-cubic-profile-charge|<tuple|46.7|145>>
+    <associate|eq:main-connection-bounds|<tuple|2.4|11>>
+    <associate|eq:main-direct-budget|<tuple|2.2|10>>
+    <associate|eq:moreau|<tuple|6.5|18>>
+    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|145>>
+    <associate|eq:moving-causal-charges|<tuple|46.1|144>>
+    <associate|eq:moving-causal-matching|<tuple|46.9|147>>
+    <associate|eq:moving-core-cutoff-identity|<tuple|45.14|143>>
+    <associate|eq:moving-cubic-profile-charge|<tuple|46.7|146>>
     <associate|eq:moving-field-covariance-bounds|<tuple|45.2|138>>
-    <associate|eq:moving-field-evolution|<tuple|45.3|138>>
-    <associate|eq:moving-local-chart|<tuple|46.4|144>>
-    <associate|eq:moving-loop-coefficients|<tuple|45.1|137>>
-    <associate|eq:moving-matched-feedback|<tuple|46.12|147>>
-    <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|147>>
-    <associate|eq:moving-matching-comparison|<tuple|46.10|146>>
-    <associate|eq:moving-matching-derivative|<tuple|46.11|146>>
-    <associate|eq:moving-memory-comparison|<tuple|46.2|143>>
-    <associate|eq:moving-profile-charge-time|<tuple|46.8|145>>
+    <associate|eq:moving-field-evolution|<tuple|45.3|139>>
+    <associate|eq:moving-local-chart|<tuple|46.4|145>>
+    <associate|eq:moving-loop-coefficients|<tuple|45.1|138>>
+    <associate|eq:moving-matched-feedback|<tuple|46.12|148>>
+    <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|148>>
+    <associate|eq:moving-matching-comparison|<tuple|46.10|147>>
+    <associate|eq:moving-matching-derivative|<tuple|46.11|147>>
+    <associate|eq:moving-memory-comparison|<tuple|46.2|144>>
+    <associate|eq:moving-profile-charge-time|<tuple|46.8|146>>
     <associate|eq:moving-profile-measures|<tuple|45.5|139>>
     <associate|eq:moving-profile-memory|<tuple|45.8|140>>
     <associate|eq:moving-profile-moments|<tuple|45.7|139>>
     <associate|eq:moving-profile-positive|<tuple|45.6|139>>
     <associate|eq:moving-reference-defect|<tuple|45.12|142>>
-    <associate|eq:moving-reference-intrinsic-forcing|<tuple|45.13|142>>
-    <associate|eq:moving-reference-matrix|<tuple|46.3|144>>
+    <associate|eq:moving-reference-intrinsic-forcing|<tuple|45.13|143>>
+    <associate|eq:moving-reference-matrix|<tuple|46.3|145>>
     <associate|eq:moving-reference-profile|<tuple|45.4|139>>
-    <associate|eq:moving-reference-reception|<tuple|45.10|140>>
-    <associate|eq:moving-reference-response|<tuple|45.9|140>>
+    <associate|eq:moving-reference-reception|<tuple|45.10|141>>
+    <associate|eq:moving-reference-response|<tuple|45.9|141>>
     <associate|eq:moving-reference-scalars|<tuple|45.11|142>>
     <associate|eq:moving-reference-time-mean|<tuple|46.6|145>>
     <associate|eq:moving-weak-bound|<tuple|29.7|85>>
-    <associate|eq:moving-weak-identity|<tuple|29.6|84>>
-    <associate|eq:noise-convex|<tuple|7.2|18>>
+    <associate|eq:moving-weak-identity|<tuple|29.6|85>>
+    <associate|eq:noise-convex|<tuple|7.2|19>>
     <associate|eq:nonlinear-defect|<tuple|26.2|80>>
-    <associate|eq:one-jump-loop|<tuple|32.5|89>>
+    <associate|eq:one-jump-loop|<tuple|32.5|90>>
     <associate|eq:pair-weak-jets|<tuple|29.1|83>>
     <associate|eq:pair-weak-tail|<tuple|29.2|83>>
-    <associate|eq:physical-average-coordinate|<tuple|50.3|163>>
-    <associate|eq:physical-averaged-beta|<tuple|49.13|161>>
-    <associate|eq:physical-averaged-coordinates|<tuple|49.9|159>>
-    <associate|eq:physical-averaged-difference-bound|<tuple|49.15|161>>
-    <associate|eq:physical-averaged-differences|<tuple|49.14|161>>
-    <associate|eq:physical-averaged-size|<tuple|49.10|159>>
-    <associate|eq:physical-averaged-stable-difference|<tuple|49.16|161>>
-    <associate|eq:physical-boundary-intermediate|<tuple|11.9|29>>
+    <associate|eq:physical-average-coordinate|<tuple|50.3|165>>
+    <associate|eq:physical-averaged-beta|<tuple|49.13|162>>
+    <associate|eq:physical-averaged-coordinates|<tuple|49.9|160>>
+    <associate|eq:physical-averaged-difference-bound|<tuple|49.15|162>>
+    <associate|eq:physical-averaged-differences|<tuple|49.14|162>>
+    <associate|eq:physical-averaged-size|<tuple|49.10|161>>
+    <associate|eq:physical-averaged-stable-difference|<tuple|49.16|163>>
+    <associate|eq:physical-boundary-intermediate|<tuple|11.9|30>>
     <associate|eq:physical-boundary-three-rows|<tuple|11.8|29>>
     <associate|eq:physical-cell-heat|<tuple|12.2|31>>
     <associate|eq:physical-cell-moderation|<tuple|12.1|31>>
-    <associate|eq:physical-centered-moments|<tuple|9.4|22>>
-    <associate|eq:physical-centered-score|<tuple|49.8|159>>
-    <associate|eq:physical-charge-expansion|<tuple|10.1|23>>
-    <associate|eq:physical-common-coupling|<tuple|11.4|27>>
-    <associate|eq:physical-common-logistic|<tuple|11.3|27>>
+    <associate|eq:physical-centered-moments|<tuple|9.4|23>>
+    <associate|eq:physical-centered-score|<tuple|49.8|160>>
+    <associate|eq:physical-charge-expansion|<tuple|10.1|24>>
+    <associate|eq:physical-common-coupling|<tuple|11.4|28>>
+    <associate|eq:physical-common-logistic|<tuple|11.3|28>>
     <associate|eq:physical-connection-bounds|<tuple|14.5|45>>
-    <associate|eq:physical-connection-capped-envelopes|<tuple|14.11|47>>
+    <associate|eq:physical-connection-capped-envelopes|<tuple|14.11|48>>
     <associate|eq:physical-connection-centers|<tuple|14.3|44>>
     <associate|eq:physical-connection-endpoints|<tuple|14.7|46>>
     <associate|eq:physical-connection-exponential-attraction|<tuple|14.9|47>>
@@ -16411,21 +16425,21 @@
     <associate|eq:physical-connection-quartic-relative|<tuple|14.14|49>>
     <associate|eq:physical-connection-separated-attraction|<tuple|14.10|47>>
     <associate|eq:physical-connection-thermal|<tuple|14.6|45>>
-    <associate|eq:physical-connection-thermal-relative|<tuple|14.13|48>>
+    <associate|eq:physical-connection-thermal-relative|<tuple|14.13|49>>
     <associate|eq:physical-direct-compact-bound|<tuple|12.6|35>>
     <associate|eq:physical-direct-limit-bounds|<tuple|12.7|35>>
-    <associate|eq:physical-enlarged-admission|<tuple|50.16|169>>
-    <associate|eq:physical-enlarged-gaussian-gap|<tuple|50.5|164>>
-    <associate|eq:physical-enlarged-principal|<tuple|50.11|166>>
-    <associate|eq:physical-enlarged-weak-norm|<tuple|50.1|162>>
-    <associate|eq:physical-entire-critical-flow|<tuple|12.10|37>>
+    <associate|eq:physical-enlarged-admission|<tuple|50.16|170>>
+    <associate|eq:physical-enlarged-gaussian-gap|<tuple|50.5|165>>
+    <associate|eq:physical-enlarged-principal|<tuple|50.11|168>>
+    <associate|eq:physical-enlarged-weak-norm|<tuple|50.1|164>>
+    <associate|eq:physical-entire-critical-flow|<tuple|12.10|38>>
     <associate|eq:physical-entire-phase-profile|<tuple|14.1|44>>
-    <associate|eq:physical-fbsde|<tuple|5.3|16>>
-    <associate|eq:physical-finite-wick-mehler|<tuple|50.4|164>>
-    <associate|eq:physical-forecast-cone|<tuple|9.1|20>>
-    <associate|eq:physical-fourth-forcing-derivative|<tuple|50.8|165>>
-    <associate|eq:physical-fourth-paired-principal|<tuple|50.7|165>>
-    <associate|eq:physical-functional-comparison|<tuple|50.18|169>>
+    <associate|eq:physical-fbsde|<tuple|5.3|17>>
+    <associate|eq:physical-finite-wick-mehler|<tuple|50.4|165>>
+    <associate|eq:physical-forecast-cone|<tuple|9.1|21>>
+    <associate|eq:physical-fourth-forcing-derivative|<tuple|50.8|167>>
+    <associate|eq:physical-fourth-paired-principal|<tuple|50.7|166>>
+    <associate|eq:physical-functional-comparison|<tuple|50.18|171>>
     <associate|eq:physical-heat-covariance-expansion|<tuple|18.5|66>>
     <associate|eq:physical-heat-covariance-fluctuation|<tuple|18.4|66>>
     <associate|eq:physical-heat-ds|<tuple|17.16|64>>
@@ -16449,8 +16463,8 @@
     <associate|eq:physical-heat-strong-gain|<tuple|17.6|60>>
     <associate|eq:physical-heat-terminal-rate|<tuple|17.15|64>>
     <associate|eq:physical-horizon-compatibility|<tuple|11.10|30>>
-    <associate|eq:physical-initial-mass-comparison|<tuple|11.2|26>>
-    <associate|eq:physical-initial-mass-derivative|<tuple|11.1|26>>
+    <associate|eq:physical-initial-mass-comparison|<tuple|11.2|27>>
+    <associate|eq:physical-initial-mass-derivative|<tuple|11.1|27>>
     <associate|eq:physical-ir-aux-concentration|<tuple|15.8|52>>
     <associate|eq:physical-ir-band|<tuple|15.9|52>>
     <associate|eq:physical-ir-band-bound|<tuple|15.10|53>>
@@ -16464,51 +16478,51 @@
     <associate|eq:physical-ir-test-norm|<tuple|15.5|51>>
     <associate|eq:physical-ir-tilt-bound|<tuple|15.7|51>>
     <associate|eq:physical-joint-phase-regulator-limit|<tuple|16.5|56>>
-    <associate|eq:physical-laplace-test-modulus|<tuple|12.4|33>>
-    <associate|eq:physical-limit-subgaussian|<tuple|12.3|32>>
+    <associate|eq:physical-laplace-test-modulus|<tuple|12.4|34>>
+    <associate|eq:physical-limit-subgaussian|<tuple|12.3|33>>
     <associate|eq:physical-localized-increment|<tuple|12.8|36>>
     <associate|eq:physical-massless-correlation-cone|<tuple|16.6|57>>
     <associate|eq:physical-massless-phase-endpoints|<tuple|16.3|55>>
     <associate|eq:physical-massless-phase-family|<tuple|16.1|55>>
     <associate|eq:physical-massless-phase-scaling|<tuple|16.2|55>>
     <associate|eq:physical-massless-weak-fourth|<tuple|16.7|57>>
-    <associate|eq:physical-mean-increment|<tuple|9.2|20>>
-    <associate|eq:physical-moving-loop-conversion|<tuple|49.12|160>>
-    <associate|eq:physical-moving-wick-table|<tuple|49.11|160>>
-    <associate|eq:physical-nonlinear-mild-limit|<tuple|12.9|36>>
-    <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|167>>
+    <associate|eq:physical-mean-increment|<tuple|9.2|21>>
+    <associate|eq:physical-moving-loop-conversion|<tuple|49.12|162>>
+    <associate|eq:physical-moving-wick-table|<tuple|49.11|161>>
+    <associate|eq:physical-nonlinear-mild-limit|<tuple|12.9|37>>
+    <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|169>>
     <associate|eq:physical-phase-loop-range|<tuple|14.4|45>>
     <associate|eq:physical-phase-reciprocal|<tuple|14.2|44>>
-    <associate|eq:physical-projected-weak-equation|<tuple|50.12|167>>
+    <associate|eq:physical-projected-weak-equation|<tuple|50.12|169>>
     <associate|eq:physical-relative-quartic|<tuple|11.5|28>>
-    <associate|eq:physical-rooted-norm-compactness|<tuple|12.5|34>>
-    <associate|eq:physical-score-localization|<tuple|49.6|158>>
-    <associate|eq:physical-score-variance|<tuple|49.5|158>>
-    <associate|eq:physical-second-response|<tuple|50.6|165>>
+    <associate|eq:physical-rooted-norm-compactness|<tuple|12.5|35>>
+    <associate|eq:physical-score-localization|<tuple|49.6|159>>
+    <associate|eq:physical-score-variance|<tuple|49.5|159>>
+    <associate|eq:physical-second-response|<tuple|50.6|166>>
     <associate|eq:physical-selected-future|<tuple|10.7|26>>
     <associate|eq:physical-selected-mass|<tuple|10.8|26>>
-    <associate|eq:physical-selected-terminal|<tuple|10.6|24>>
-    <associate|eq:physical-terminal-comparison|<tuple|11.6|28>>
-    <associate|eq:physical-terminal-mass-comparison|<tuple|11.7|28>>
-    <associate|eq:physical-thermal-chart-margin|<tuple|10.4|24>>
-    <associate|eq:physical-thermal-evolution|<tuple|10.2|23>>
-    <associate|eq:physical-thermal-forcing|<tuple|10.3|23>>
-    <associate|eq:physical-thermal-outward|<tuple|10.5|24>>
-    <associate|eq:physical-two-rate-coordinate|<tuple|50.10|166>>
+    <associate|eq:physical-selected-terminal|<tuple|10.6|25>>
+    <associate|eq:physical-terminal-comparison|<tuple|11.6|29>>
+    <associate|eq:physical-terminal-mass-comparison|<tuple|11.7|29>>
+    <associate|eq:physical-thermal-chart-margin|<tuple|10.4|25>>
+    <associate|eq:physical-thermal-evolution|<tuple|10.2|24>>
+    <associate|eq:physical-thermal-forcing|<tuple|10.3|24>>
+    <associate|eq:physical-thermal-outward|<tuple|10.5|25>>
+    <associate|eq:physical-two-rate-coordinate|<tuple|50.10|168>>
     <associate|eq:physical-uniform-ir-jets|<tuple|16.4|56>>
-    <associate|eq:physical-weak-background|<tuple|50.2|163>>
-    <associate|eq:physical-weak-embedding|<tuple|49.2|156>>
-    <associate|eq:physical-weak-forcing|<tuple|50.9|166>>
-    <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|157>>
-    <associate|eq:physical-weak-green|<tuple|50.15|168>>
-    <associate|eq:physical-weak-moments|<tuple|49.3|156>>
-    <associate|eq:physical-weak-norm|<tuple|49.1|156>>
-    <associate|eq:physical-weak-relevant-forcing|<tuple|50.17|169>>
-    <associate|eq:physical-weak-scalar-projection|<tuple|49.7|158>>
-    <associate|eq:physical-weak-short-interval|<tuple|50.14|167>>
-    <associate|eq:physical-weak-thermal-future|<tuple|49.17|162>>
-    <associate|eq:physical-wetterich|<tuple|8.3|19>>
-    <associate|eq:polchinski-force|<tuple|5.2|16>>
+    <associate|eq:physical-weak-background|<tuple|50.2|164>>
+    <associate|eq:physical-weak-embedding|<tuple|49.2|158>>
+    <associate|eq:physical-weak-forcing|<tuple|50.9|167>>
+    <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|158>>
+    <associate|eq:physical-weak-green|<tuple|50.15|170>>
+    <associate|eq:physical-weak-moments|<tuple|49.3|158>>
+    <associate|eq:physical-weak-norm|<tuple|49.1|157>>
+    <associate|eq:physical-weak-relevant-forcing|<tuple|50.17|171>>
+    <associate|eq:physical-weak-scalar-projection|<tuple|49.7|160>>
+    <associate|eq:physical-weak-short-interval|<tuple|50.14|169>>
+    <associate|eq:physical-weak-thermal-future|<tuple|49.17|163>>
+    <associate|eq:physical-wetterich|<tuple|8.3|20>>
+    <associate|eq:polchinski-force|<tuple|5.2|17>>
     <associate|eq:precision|<tuple|2.1|9>>
     <associate|eq:precision-derivative|<tuple|8.1|19>>
     <associate|eq:profile-charge|<tuple|22.4|72>>
@@ -16547,48 +16561,48 @@
     <associate|eq:reference-spatial-chain|<tuple|38.7|111>>
     <associate|eq:reference-time-bounds|<tuple|29.4|84>>
     <associate|eq:reference-velocity|<tuple|32.10|92>>
-    <associate|eq:reference-velocity-denominator|<tuple|32.12|92>>
-    <associate|eq:reference-velocity-split|<tuple|32.11|92>>
+    <associate|eq:reference-velocity-denominator|<tuple|32.12|93>>
+    <associate|eq:reference-velocity-split|<tuple|32.11|93>>
     <associate|eq:remainder-ball|<tuple|20.5|70>>
-    <associate|eq:rescaled-action|<tuple|8.4|19>>
-    <associate|eq:rescaled-force|<tuple|8.5|19>>
+    <associate|eq:rescaled-action|<tuple|8.4|20>>
+    <associate|eq:rescaled-force|<tuple|8.5|20>>
     <associate|eq:response-base|<tuple|25.2|78>>
     <associate|eq:response-derivative|<tuple|25.5|79>>
     <associate|eq:response-majorant|<tuple|25.3|79>>
     <associate|eq:response-moments|<tuple|25.1|78>>
-    <associate|eq:response-translation|<tuple|32.2|88>>
-    <associate|eq:rooted-nonlinear-loop|<tuple|32.6|90>>
+    <associate|eq:response-translation|<tuple|32.2|89>>
+    <associate|eq:rooted-nonlinear-loop|<tuple|32.6|91>>
     <associate|eq:smooth-relative-hessian|<tuple|26.3|80>>
-    <associate|eq:startup-entry-time|<tuple|48.8|155>>
-    <associate|eq:startup-initial-window|<tuple|48.5|154>>
-    <associate|eq:startup-linear-window|<tuple|48.9|155>>
-    <associate|eq:startup-physical-family|<tuple|48.1|152>>
-    <associate|eq:startup-quadratic|<tuple|48.4|154>>
-    <associate|eq:startup-quartic-error|<tuple|48.6|154>>
-    <associate|eq:startup-short|<tuple|48.2|153>>
-    <associate|eq:startup-small-coefficients|<tuple|48.3|153>>
-    <associate|eq:startup-transient|<tuple|48.7|155>>
+    <associate|eq:startup-entry-time|<tuple|48.8|156>>
+    <associate|eq:startup-initial-window|<tuple|48.5|155>>
+    <associate|eq:startup-linear-window|<tuple|48.9|156>>
+    <associate|eq:startup-physical-family|<tuple|48.1|153>>
+    <associate|eq:startup-quadratic|<tuple|48.4|155>>
+    <associate|eq:startup-quartic-error|<tuple|48.6|155>>
+    <associate|eq:startup-short|<tuple|48.2|154>>
+    <associate|eq:startup-small-coefficients|<tuple|48.3|154>>
+    <associate|eq:startup-transient|<tuple|48.7|156>>
     <associate|eq:stationary-increments|<tuple|22.1|71>>
-    <associate|eq:translation-resolvent-jets|<tuple|32.3|88>>
-    <associate|eq:unit-entry-charges|<tuple|47.9|151>>
-    <associate|eq:unit-entry-coordinates|<tuple|47.7|150>>
-    <associate|eq:unit-entry-law|<tuple|47.1|148>>
-    <associate|eq:unit-entry-local-moments|<tuple|47.4|149>>
-    <associate|eq:unit-entry-quadratic|<tuple|47.6|150>>
-    <associate|eq:unit-entry-response|<tuple|47.3|149>>
-    <associate|eq:unit-entry-second-parameter|<tuple|47.2|149>>
-    <associate|eq:unit-entry-susceptibility|<tuple|47.8|150>>
-    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|149>>
+    <associate|eq:translation-resolvent-jets|<tuple|32.3|89>>
+    <associate|eq:unit-entry-charges|<tuple|47.9|152>>
+    <associate|eq:unit-entry-coordinates|<tuple|47.7|151>>
+    <associate|eq:unit-entry-law|<tuple|47.1|149>>
+    <associate|eq:unit-entry-local-moments|<tuple|47.4|150>>
+    <associate|eq:unit-entry-quadratic|<tuple|47.6|151>>
+    <associate|eq:unit-entry-response|<tuple|47.3|150>>
+    <associate|eq:unit-entry-second-parameter|<tuple|47.2|150>>
+    <associate|eq:unit-entry-susceptibility|<tuple|47.8|152>>
+    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|150>>
     <associate|eq:weak-force-norm|<tuple|28.2|82>>
     <associate|eq:weak-test-norm|<tuple|27.1|81>>
-    <associate|eq:wetterich|<tuple|6.6|17>>
+    <associate|eq:wetterich|<tuple|6.6|18>>
     <associate|eq:wick-biquartic|<tuple|22.2|72>>
     <associate|eq:wick-modes|<tuple|21.5|71>>
     <associate|eq:wick-variance|<tuple|21.4|71>>
-    <associate|eq:wilson-convolution|<tuple|5.1|16>>
+    <associate|eq:wilson-convolution|<tuple|5.1|17>>
     <associate|lem:completion-moments|<tuple|24.1|76>>
     <associate|lem:continuum-coordinate-realization|<tuple|13.1|39>>
-    <associate|lem:continuum-score-comparison|<tuple|13.2|40>>
+    <associate|lem:continuum-score-comparison|<tuple|13.2|41>>
     <associate|lem:field-reception|<tuple|28.1|82>>
     <associate|lem:innovation|<tuple|19.1|68>>
     <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|114>>
@@ -16605,70 +16619,70 @@
     <associate|lem:intrinsic-reference-coarse|<tuple|39.1|113>>
     <associate|lem:intrinsic-reference-fine|<tuple|42.1|124>>
     <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|125>>
-    <associate|lem:local-resolvent-jets|<tuple|30.1|85>>
+    <associate|lem:local-resolvent-jets|<tuple|30.1|86>>
     <associate|lem:logistic|<tuple|33.1|93>>
     <associate|lem:loops|<tuple|20.1|69>>
-    <associate|lem:moving-cubic-profile-charge|<tuple|46.3|145>>
-    <associate|lem:moving-memory-comparison|<tuple|46.1|143>>
-    <associate|lem:moving-reference-calculus|<tuple|45.3|140>>
-    <associate|lem:moving-reference-fine|<tuple|46.2|144>>
+    <associate|lem:moving-cubic-profile-charge|<tuple|46.3|146>>
+    <associate|lem:moving-memory-comparison|<tuple|46.1|144>>
+    <associate|lem:moving-reference-calculus|<tuple|45.3|141>>
+    <associate|lem:moving-reference-fine|<tuple|46.2|145>>
     <associate|lem:moving-reference-kernels|<tuple|45.1|138>>
     <associate|lem:one-jump-loop|<tuple|32.2|89>>
     <associate|lem:pair-weak-jets|<tuple|29.1|83>>
-    <associate|lem:physical-averaged-size|<tuple|49.5|159>>
+    <associate|lem:physical-averaged-size|<tuple|49.5|161>>
     <associate|lem:physical-cell-heat|<tuple|12.1|31>>
-    <associate|lem:physical-common-coupling|<tuple|11.2|27>>
+    <associate|lem:physical-common-coupling|<tuple|11.2|28>>
     <associate|lem:physical-connection-centers|<tuple|14.2|44>>
     <associate|lem:physical-direct-limit-bounds|<tuple|12.4|35>>
-    <associate|lem:physical-enlarged-pairs|<tuple|50.1|163>>
-    <associate|lem:physical-enlarged-principal|<tuple|50.6|166>>
+    <associate|lem:physical-enlarged-pairs|<tuple|50.1|164>>
+    <associate|lem:physical-enlarged-principal|<tuple|50.6|168>>
     <associate|lem:physical-entire-phase-profile|<tuple|14.1|44>>
-    <associate|lem:physical-finite-wick-mehler|<tuple|50.2|164>>
-    <associate|lem:physical-fourth-paired-principal|<tuple|50.4|165>>
+    <associate|lem:physical-finite-wick-mehler|<tuple|50.2|165>>
+    <associate|lem:physical-fourth-paired-principal|<tuple|50.4|166>>
     <associate|lem:physical-heat-input-limit|<tuple|17.1|59>>
     <associate|lem:physical-heat-prior-diagonal|<tuple|16.4|57>>
     <associate|lem:physical-heat-quadratic-noise|<tuple|18.2|66>>
     <associate|lem:physical-heat-random-evaluation|<tuple|18.1|65>>
-    <associate|lem:physical-initial-mass-comparison|<tuple|11.1|26>>
+    <associate|lem:physical-initial-mass-comparison|<tuple|11.1|27>>
     <associate|lem:physical-ir-riesz|<tuple|15.1|50>>
     <associate|lem:physical-ir-tilt|<tuple|15.2|51>>
-    <associate|lem:physical-moving-score|<tuple|49.3|158>>
-    <associate|lem:physical-moving-wick-table|<tuple|49.6|160>>
+    <associate|lem:physical-moving-score|<tuple|49.3|159>>
+    <associate|lem:physical-moving-wick-table|<tuple|49.6|161>>
     <associate|lem:physical-relative-quartic|<tuple|11.3|28>>
     <associate|lem:physical-rooted-norm-compactness|<tuple|12.3|34>>
-    <associate|lem:physical-thermal-charge|<tuple|10.1|23>>
-    <associate|lem:physical-thermal-faces|<tuple|10.2|24>>
+    <associate|lem:physical-thermal-charge|<tuple|10.1|24>>
+    <associate|lem:physical-thermal-faces|<tuple|10.2|25>>
     <associate|lem:physical-translate-recompactness|<tuple|14.4|46>>
-    <associate|lem:physical-weak-forcing|<tuple|50.5|166>>
-    <associate|lem:physical-weak-recovery|<tuple|49.1|156>>
-    <associate|lem:physical-weak-relevant-forcing|<tuple|50.10|169>>
+    <associate|lem:physical-weak-forcing|<tuple|50.5|167>>
+    <associate|lem:physical-weak-recovery|<tuple|49.1|158>>
+    <associate|lem:physical-weak-relevant-forcing|<tuple|50.10|171>>
     <associate|lem:reference-defect-raw-jets|<tuple|38.3|111>>
     <associate|lem:reference-heated-regularity|<tuple|38.2|110>>
     <associate|lem:regulator|<tuple|8.1|19>>
     <associate|lem:response-moments|<tuple|25.1|78>>
-    <associate|lem:response-translation-jets|<tuple|32.1|88>>
+    <associate|lem:response-translation-jets|<tuple|32.1|89>>
     <associate|lem:smooth-relative-hessian|<tuple|26.2|80>>
-    <associate|lem:startup-physical-continuation|<tuple|48.1|152>>
-    <associate|lem:startup-window-bounds|<tuple|48.2|153>>
+    <associate|lem:startup-physical-continuation|<tuple|48.1|153>>
+    <associate|lem:startup-window-bounds|<tuple|48.2|154>>
     <associate|lem:stationary-increments|<tuple|22.1|71>>
-    <associate|lem:unit-entry-parameter-trees|<tuple|47.1|148>>
+    <associate|lem:unit-entry-parameter-trees|<tuple|47.1|150>>
     <associate|part:cutoffs|<tuple|VII|132>>
     <associate|part:intrinsic|<tuple|VI|94>>
     <associate|part:massless|<tuple|IV|50>>
-    <associate|part:physical|<tuple|II|16>>
+    <associate|part:physical|<tuple|II|17>>
     <associate|part:reference|<tuple|V|68>>
     <associate|part:results|<tuple|I|6>>
-    <associate|part:trajectory|<tuple|III|23>>
+    <associate|part:trajectory|<tuple|III|24>>
     <associate|prop:complete-defect|<tuple|26.1|80>>
-    <associate|prop:field|<tuple|7.1|18>>
-    <associate|prop:force-loop-identity|<tuple|31.1|87>>
-    <associate|prop:forecast|<tuple|6.1|17>>
+    <associate|prop:field|<tuple|7.1|19>>
+    <associate|prop:force-loop-identity|<tuple|31.1|88>>
+    <associate|prop:forecast|<tuple|6.1|18>>
     <associate|prop:intrinsic-averaged-feedback|<tuple|42.4|127>>
     <associate|prop:intrinsic-forecast-calculus|<tuple|34.1|94>>
     <associate|prop:intrinsic-gaussian-residual|<tuple|42.3|126>>
     <associate|prop:intrinsic-heated-equations|<tuple|36.1|102>>
     <associate|prop:intrinsic-moving-affine|<tuple|44.1|132>>
-    <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|136>>
+    <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|137>>
     <associate|prop:intrinsic-moving-residual-mild|<tuple|44.6|136>>
     <associate|prop:intrinsic-physical-residual|<tuple|39.4|116>>
     <associate|prop:intrinsic-relevant-projection|<tuple|40.2|119>>
@@ -16677,8 +16691,8 @@
     <associate|prop:physical-ir-cauchy|<tuple|15.3|53>>
     <associate|prop:physical-massless-correlation|<tuple|16.3|57>>
     <associate|prop:physical-uniform-ir-jets|<tuple|16.2|56>>
-    <associate|prop:physical-weak-admission|<tuple|50.9|168>>
-    <associate|prop:polchinski|<tuple|5.1|16>>
+    <associate|prop:physical-weak-admission|<tuple|50.9|170>>
+    <associate|prop:polchinski|<tuple|5.1|17>>
     <associate|prop:profile-high-frequency|<tuple|22.5|73>>
     <associate|prop:profile-positive|<tuple|23.1|74>>
     <associate|prop:profile-response-obstruction|<tuple|23.3|75>>
@@ -16686,16 +16700,16 @@
     <associate|prop:reference-defect|<tuple|20.2|70>>
     <associate|prop:reference-periodic-inverse|<tuple|38.1|109>>
     <associate|prop:reference-velocity|<tuple|32.5|92>>
-    <associate|prop:rescaled|<tuple|8.2|19>>
+    <associate|prop:rescaled|<tuple|8.2|20>>
     <associate|prop:response-comparison|<tuple|25.3|79>>
     <associate|sec:complete-defect|<tuple|26|80>>
     <associate|sec:completion|<tuple|24|76>>
-    <associate|sec:corpus-notation|<tuple|7|7>>
+    <associate|sec:corpus-notation|<tuple|7|8>>
     <associate|sec:error|<tuple|19|68>>
-    <associate|sec:field|<tuple|7|18>>
+    <associate|sec:field|<tuple|7|19>>
     <associate|sec:force-loop-remainder|<tuple|31|87>>
-    <associate|sec:force-space|<tuple|28|81>>
-    <associate|sec:forecast|<tuple|6|16>>
+    <associate|sec:force-space|<tuple|28|82>>
+    <associate|sec:forecast|<tuple|6|17>>
     <associate|sec:full-reference-bound|<tuple|32|88>>
     <associate|sec:intrinsic-charge-feedback|<tuple|42|124>>
     <associate|sec:intrinsic-full-radius|<tuple|43|129>>
@@ -16709,32 +16723,32 @@
     <associate|sec:intrinsic-spatial-multiplier|<tuple|39|113>>
     <associate|sec:linear|<tuple|21|70>>
     <associate|sec:loops|<tuple|20|69>>
-    <associate|sec:moving-causal-matching|<tuple|46|143>>
+    <associate|sec:moving-causal-matching|<tuple|46|144>>
     <associate|sec:moving-weak-defect|<tuple|29|83>>
-    <associate|sec:physical|<tuple|5|16>>
-    <associate|sec:physical-averaged-comparison|<tuple|49|156>>
-    <associate|sec:physical-boundary-comparison|<tuple|11|26>>
+    <associate|sec:physical|<tuple|5|17>>
+    <associate|sec:physical-averaged-comparison|<tuple|49|157>>
+    <associate|sec:physical-boundary-comparison|<tuple|11|27>>
     <associate|sec:physical-connecting-trajectory|<tuple|14|44>>
     <associate|sec:physical-continuum-rigidity|<tuple|13|38>>
     <associate|sec:physical-heat-nongaussian|<tuple|18|65>>
     <associate|sec:physical-heat-realization|<tuple|17|58>>
     <associate|sec:physical-infrared-removal|<tuple|15|50>>
     <associate|sec:physical-intrinsic|<tuple|9|20>>
-    <associate|sec:physical-mass-selection|<tuple|10|23>>
+    <associate|sec:physical-mass-selection|<tuple|10|24>>
     <associate|sec:physical-massless-connection|<tuple|16|55>>
-    <associate|sec:physical-nonlinear-limits|<tuple|12|30>>
-    <associate|sec:physical-nonlinear-weak|<tuple|50|162>>
+    <associate|sec:physical-nonlinear-limits|<tuple|12|31>>
+    <associate|sec:physical-nonlinear-weak|<tuple|50|164>>
     <associate|sec:physical-spatial|<tuple|35|98>>
-    <associate|sec:physical-startup|<tuple|48|152>>
-    <associate|sec:physical-unit-entry|<tuple|47|148>>
-    <associate|sec:plan|<tuple|2|8>>
+    <associate|sec:physical-startup|<tuple|48|153>>
+    <associate|sec:physical-unit-entry|<tuple|47|149>>
+    <associate|sec:plan|<tuple|2|9>>
     <associate|sec:profile|<tuple|22|71>>
     <associate|sec:profile-global|<tuple|23|74>>
     <associate|sec:reader-fbsde|<tuple|4|14>>
     <associate|sec:reader-overview|<tuple|1|6>>
     <associate|sec:reader-proof-map|<tuple|3|12>>
-    <associate|sec:reference-intrinsic-reception|<tuple|38|109>>
-    <associate|sec:regulator|<tuple|8|18>>
+    <associate|sec:reference-intrinsic-reception|<tuple|38|108>>
+    <associate|sec:regulator|<tuple|8|19>>
     <associate|sec:response-kernel|<tuple|25|78>>
     <associate|sec:rooted-local-remainder|<tuple|30|85>>
     <associate|sec:scalar|<tuple|33|93>>
@@ -16743,13 +16757,13 @@
     <associate|thm:continuum-critical-rigidity|<tuple|13.4|42>>
     <associate|thm:continuum-physical-comparison|<tuple|13.3|41>>
     <associate|thm:error-fbsde|<tuple|19.2|68>>
-    <associate|thm:forecast-force|<tuple|6.2|17>>
+    <associate|thm:forecast-force|<tuple|6.2|18>>
     <associate|thm:intrinsic-charge-velocity|<tuple|42.5|127>>
     <associate|thm:intrinsic-coarse-kernels|<tuple|35.5|101>>
     <associate|thm:intrinsic-covariance-moments|<tuple|35.2|99>>
     <associate|thm:intrinsic-fifth-stability|<tuple|36.3|105>>
     <associate|thm:intrinsic-full-radius|<tuple|43.1|129>>
-    <associate|thm:intrinsic-gaussian-stability|<tuple|40.4|120>>
+    <associate|thm:intrinsic-gaussian-stability|<tuple|40.4|119>>
     <associate|thm:intrinsic-heated-carrier|<tuple|36.2|104>>
     <associate|thm:intrinsic-moving-gap|<tuple|44.5|135>>
     <associate|thm:intrinsic-moving-projection|<tuple|44.4|135>>
@@ -16758,37 +16772,37 @@
     <associate|thm:intrinsic-tensor-gaussian-comparison|<tuple|41.2|123>>
     <associate|thm:intrinsic-tensor-transport|<tuple|34.2|95>>
     <associate|thm:intrinsic-weighted-transport|<tuple|37.2|108>>
-    <associate|thm:main-continuous-trajectory|<tuple|2.2|10>>
-    <associate|thm:moving-causal-matching|<tuple|46.4|146>>
+    <associate|thm:main-continuous-trajectory|<tuple|2.2|11>>
+    <associate|thm:moving-causal-matching|<tuple|46.4|147>>
     <associate|thm:moving-reference-forcing|<tuple|45.4|142>>
-    <associate|thm:moving-weak-defect|<tuple|29.2|84>>
-    <associate|thm:physical-averaged-scalar-comparison|<tuple|49.7|161>>
-    <associate|thm:physical-boundary-comparison|<tuple|11.4|28>>
+    <associate|thm:moving-weak-defect|<tuple|29.2|85>>
+    <associate|thm:physical-averaged-scalar-comparison|<tuple|49.7|162>>
+    <associate|thm:physical-boundary-comparison|<tuple|11.4|29>>
     <associate|thm:physical-connection-endpoints|<tuple|14.5|46>>
     <associate|thm:physical-connection-existence|<tuple|14.3|45>>
     <associate|thm:physical-connection-exponential-attraction|<tuple|14.6|47>>
     <associate|thm:physical-connection-uniqueness|<tuple|14.7|48>>
-    <associate|thm:physical-enlarged-gaussian-gap|<tuple|50.3|164>>
-    <associate|thm:physical-finite-mass-selection|<tuple|10.3|24>>
-    <associate|thm:physical-forecast-cone|<tuple|9.1|20>>
+    <associate|thm:physical-enlarged-gaussian-gap|<tuple|50.3|165>>
+    <associate|thm:physical-finite-mass-selection|<tuple|10.3|25>>
+    <associate|thm:physical-forecast-cone|<tuple|9.1|21>>
     <associate|thm:physical-heat-fbsde|<tuple|17.3|62>>
     <associate|thm:physical-heat-nongaussian|<tuple|18.3|66>>
     <associate|thm:physical-heat-posterior-limit|<tuple|17.2|60>>
     <associate|thm:physical-ir-limit|<tuple|15.4|53>>
     <associate|thm:physical-law-compactness|<tuple|12.2|32>>
     <associate|thm:physical-massless-connection|<tuple|16.1|55>>
-    <associate|thm:physical-nonlinear-mild-limit|<tuple|12.5|36>>
-    <associate|thm:physical-nonlinear-weak-window|<tuple|50.7|167>>
-    <associate|thm:physical-weak-gaussian-gap|<tuple|49.2|157>>
-    <associate|thm:physical-weak-scalar-projection|<tuple|49.4|158>>
+    <associate|thm:physical-nonlinear-mild-limit|<tuple|12.5|37>>
+    <associate|thm:physical-nonlinear-weak-window|<tuple|50.7|169>>
+    <associate|thm:physical-weak-gaussian-gap|<tuple|49.2|158>>
+    <associate|thm:physical-weak-scalar-projection|<tuple|49.4|160>>
     <associate|thm:profile-stability|<tuple|22.3|72>>
     <associate|thm:reference-intrinsic-defect|<tuple|38.4|112>>
     <associate|thm:response-majorant|<tuple|25.2|79>>
     <associate|thm:rooted-local-remainder|<tuple|30.2|86>>
-    <associate|thm:rooted-nonlinear-loop|<tuple|32.3|90>>
-    <associate|thm:startup-cubic|<tuple|48.4|155>>
-    <associate|thm:startup-quadratic|<tuple|48.3|154>>
-    <associate|thm:unit-mesh-physical-entry|<tuple|47.2|150>>
+    <associate|thm:rooted-nonlinear-loop|<tuple|32.3|91>>
+    <associate|thm:startup-cubic|<tuple|48.4|156>>
+    <associate|thm:startup-quadratic|<tuple|48.3|155>>
+    <associate|thm:unit-mesh-physical-entry|<tuple|47.2|151>>
   </collection>
 </references>
 

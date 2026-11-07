@@ -122,3 +122,18 @@ BGL14 DOI added, 4 November 2026. 171 pages, no unresolved references or
 citations, text stable over the last two passes.
 2ccb34d2c07c21831e52fee96aefc32fe06e2b414f2715872f98b985c240bd3f  digest/scalar-wilson-fisher.tm
 810b2f2943116dee0378cd1cd6c50922c444d7fac5f33c4156eec69f65799175  digest/scalar-wilson-fisher.pdf (not committed)
+
+Style package, 7 November 2026. The digest uses the package
+stochfieldsopedia.ts (macros of the SISSA lecture package cqft-notes.ts).
+Displays of several lines with one equation number or none are equation or
+equation* around an eq-table (79 eq-tables; former align with one
+number, align*, eqnarray*, gather* and eqsplit). The 19 align blocks
+left have separately numbered rows and keep them. The moving Wick table is a numbered data-table, and the polynomial parts Phi_4,...,Phi_1 an eq-table. The common-notation section gains a data-table comparing the covariance decompositions of the three accounts (scale parameter, precision, remaining and revealed covariance, noise coefficient). The headline
+theorem is framed by key-result. Mathematical content unchanged. Every label
+has the same number as before the change (compared after three typesetting
+passes of the old and the new file). Three genuine typesetting passes,
+text of the last two identical, no unresolved references or citations.
+Changed pages rendered and inspected. Text bounds on all 173 pages
+within 72-523 pt horizontally (one inline formula at 71.9 pt, as before).
+4c3b0c10b45450759a8e08901a45a070f8790e01ed0f9a649f602923fc9c5eea  scalar-wilson-fisher.tm
+46c85e1faf931554a202b36c37244a11141ea80bcce8e3074eaf616327c6c41a  scalar-wilson-fisher.pdf (not committed)

@@ -1,6 +1,6 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british|preview-ref>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
   <doc-data|<doc-title|The massive sine-Gordon field in full
@@ -372,50 +372,56 @@
   is in Section<nbsp><reference|ex:sec:full-space>. Periodic fields are
   lifted to the plane.
 
-  <\theorem>
-    <dueto|Consolidated construction and uniqueness><label|thm:consolidated>Fix
-    <math|m\<gtr\>0>, <math|\<lambda\>\<in\>\<bbb-R\>>, and
-    <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>.
+  <\key-result>
+    <\theorem>
+      <dueto|Consolidated construction and
+      uniqueness><label|thm:consolidated>Fix <math|m\<gtr\>0>,
+      <math|\<lambda\>\<in\>\<bbb-R\>>, and
+      <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>.
 
-    <\enumerate>
-      <item>On each fixed torus the renormalized partition functions are
-      bounded above and away from zero uniformly in <math|T>, and converge.
-      The probability measures converge on <math|H<rsup|-s>> for every
-      <math|s\<gtr\>0> and have a cutoff-uniform exponential-square moment
-      there.
+      <\enumerate>
+        <item>On each fixed torus the renormalized partition functions are
+        bounded above and away from zero uniformly in <math|T>, and converge.
+        The probability measures converge on <math|H<rsup|-s>> for every
+        <math|s\<gtr\>0> and have a cutoff-uniform exponential-square moment
+        there.
 
-      <item>Uniformly in <math|L,T>, the logarithmic partition function and
-      exact-minus-reference control energy are bounded by <math|C*L<rsup|2>>.
-      For <math|q\<gtr\>1,s\<gtr\>0> the terminal measures have uniformly
-      bounded <math|\<cal-H\><rsup|-s><rsub|q>> second moments and are tight
-      in that space. Every sequence <math|L,T\<to\>\<infty\>> admits a
-      subsequential translation-invariant limit <math|\<nu\>>.
+        <item>Uniformly in <math|L,T>, the logarithmic partition function and
+        exact-minus-reference control energy are bounded by
+        <math|C*L<rsup|2>>. For <math|q\<gtr\>1,s\<gtr\>0> the terminal
+        measures have uniformly bounded <math|\<cal-H\><rsup|-s><rsub|q>>
+        second moments and are tight in that space. Every sequence
+        <math|L,T\<to\>\<infty\>> admits a subsequential
+        translation-invariant limit <math|\<nu\>>.
 
-      <item>Each such terminal limit can be realized jointly with a weak
-      scale FBSDE on <math|\<bbb-R\><rsup|2>>. Its control is
-      <math|v<rsub|t>=u<rsub|t>-u<rsub|t><rsup|0><around|(|\<Phi\><rsub|t>|)>>,
-      where <math|u<rsub|t>> is the weak limit of the smoothed exact forces
-      and <math|u<rsub|t><rsup|0>> is the limit of the smoothed reference
-      forces <math|\<Sigma\><rsub|t>*f<rsub|t><rsup|0,L,T>> (see
-      Section<nbsp><reference|ex:sec:full-space>). Then for some
-      <math|\<gamma\>\<gtr\>0>,
+        <item>Each such terminal limit can be realized jointly with a weak
+        scale FBSDE on <math|\<bbb-R\><rsup|2>>. Its control is
+        <math|v<rsub|t>=u<rsub|t>-u<rsub|t><rsup|0><around|(|\<Phi\><rsub|t>|)>>,
+        where <math|u<rsub|t>> is the weak limit of the smoothed exact forces
+        and <math|u<rsub|t><rsup|0>> is the limit of the smoothed reference
+        forces <math|\<Sigma\><rsub|t>*f<rsub|t><rsup|0,L,T>> (see
+        Section<nbsp><reference|ex:sec:full-space>). Then for some
+        <math|\<gamma\>\<gtr\>0>,
 
-      <\equation*>
-        \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*\<mathd\>t\<less\>\<infty\>,<space|2em>\<bbb-E\>*<big|int><rsub|S><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*\<mathd\>t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.
-      </equation*>
+        <\equation*>
+          \<bbb-E\>*<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*\<mathd\>t\<less\>\<infty\>,<space|2em>\<bbb-E\>*<big|int><rsub|S><rsup|\<infty\>><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<omega\><rsub|q>|)>><rsup|2>*\<mathd\>t\<leqslant\>C<rsub|q>*S<rsup|-\<gamma\>>.
+        </equation*>
 
-      The scale field converges to a terminal field of law <math|\<nu\>>. Its
-      field equation has centered sub-Gaussian noise, with covariance proxy
-      <math|K/<around|(|e<rsup|K/t>-1|)>> at every fixed <math|t\<gtr\>0>.
+        The scale field converges to a terminal field of law <math|\<nu\>>.
+        Its field equation has centered sub-Gaussian noise, with covariance
+        proxy <math|K/<around|(|e<rsup|K/t>-1|)>> at every fixed
+        <math|t\<gtr\>0>.
 
-      <item>There is <math|g<rsub|\<ast\>><around|(|\<beta\>|)>\<gtr\>0> such
-      that, if <math|<around|\||\<lambda\>|\|>/m<rsup|2>\<less\>g<rsub|\<ast\>><around|(|\<beta\>|)>>
-      in the mass-dependent Wick convention above, the stationary terminally
-      selected class specified in Part<nbsp><reference|part:uniqueness> has a
-      unique law. All periodic cutoff terminal measures then converge to the
-      same full-space measure, without extracting subsequences.
-    </enumerate>
-  </theorem>
+        <item>There is <math|g<rsub|\<ast\>><around|(|\<beta\>|)>\<gtr\>0>
+        such that, if <math|<around|\||\<lambda\>|\|>/m<rsup|2>\<less\>g<rsub|\<ast\>><around|(|\<beta\>|)>>
+        in the mass-dependent Wick convention above, the stationary
+        terminally selected class specified in
+        Part<nbsp><reference|part:uniqueness> has a unique law. All periodic
+        cutoff terminal measures then converge to the same full-space
+        measure, without extracting subsequences.
+      </enumerate>
+    </theorem>
+  </key-result>
 
   <\render-proof|Proof organization>
     The fixed-torus assertion is Theorem<nbsp><reference|ex:thm:main>. Its
@@ -463,10 +469,10 @@
 
   The companion <hlink|fractional quartic
   account|fractional-phi4-full-space.tm> and <hlink|Lectures
-  4\U6|../field-equations/lectures-L4-L6/cqft_lecture4.tm> use the same
-  Gaussian observation framework. The covariance decomposition is chosen to
-  suit the interaction. Here <math|K=m<rsup|2>-\<Delta\>> on two-dimensional
-  space and
+  4\U6|../ai-stochfields/field-equations/lectures-L4-L6/cqft_lecture4.tm> use
+  the same Gaussian observation framework. The covariance decomposition is
+  chosen to suit the interaction. Here <math|K=m<rsup|2>-\<Delta\>> on
+  two-dimensional space and
 
   <\equation*>
     C=K<rsup|-1>,<space|2em>Q<rsub|t>=K<rsup|-1>*e<rsup|-K/t>,<space|2em>C<rsub|t>=C-Q<rsub|t>,<space|2em>\<Sigma\><rsub|t>=t<rsup|-1>*e<rsup|-K/<around|(|2*t|)>>,<space|2em><wide|Q|\<dot\>><rsub|t>=\<Sigma\><rsub|t>*\<Sigma\><rsub|t><rsup|\<ast\>>.
@@ -898,7 +904,9 @@
   <math|<wide|\<nu\>|\<bar\>><rsub|I>=0> otherwise. Differentiation gives
   exactly
 
-  <align*|<tformat|<table|<row|<cell|\<mathD\>E<rsub|C><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|C>*h|)>*E<rsub|C>,>>|<row|<cell|\<mathD\>N<rsub|I><rsup|\<nu\><rsub|I>><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-<around|(|\<nu\><rsub|I>-<wide|\<nu\>|\<bar\>><rsub|I>|)>>*N<rsub|I><rsup|<wide|\<nu\>|\<bar\>><rsub|I>>+i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-\<nu\><rsub|I>>.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|\<mathD\>E<rsub|C><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|C>*h|)>*E<rsub|C>,>>|<row|<cell|\<mathD\>N<rsub|I><rsup|\<nu\><rsub|I>><around|[|h|]>>|<cell|=i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-<around|(|\<nu\><rsub|I>-<wide|\<nu\>|\<bar\>><rsub|I>|)>>*N<rsub|I><rsup|<wide|\<nu\>|\<bar\>><rsub|I>>+i*\<beta\>*<around|(|S<rsub|I>*h|)>*d<rsub|I><rsup|-\<nu\><rsub|I>>.>>>>>
+  </equation*>
 
   Use the product rule. There is one branch differentiating the charged part,
   and two branches for every neutral block: lower it or remove it. The
@@ -1016,7 +1024,9 @@
   exponential margins above absorb the Taylor segments and all raising
   factors. Consequently, with <math|<around|[|a|]>=\<delta\>*L<around|(|a|)>+\<kappa\><around|(|a|)>/2-1>,
 
-  <align*|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<bbb-A\><rsub|a><rsup|b><around|(|v<rsub|b>|)>|\<\|\|\>><rsub|a,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|b|]>-<around|[|a|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|b,t>,>>|<row|<cell|<around|\<\|\|\>|\<bbb-B\><rsub|a><rsup|b,c><around|(|v<rsub|b>,v<rsub|c>|)>|\<\|\|\>><rsub|a,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|b|]>+<around|[|c|]>-<around|[|a|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|b,t><around|\<\|\|\>|v<rsub|c>|\<\|\|\>><rsub|c,t>.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<bbb-A\><rsub|a><rsup|b><around|(|v<rsub|b>|)>|\<\|\|\>><rsub|a,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|b|]>-<around|[|a|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|b,t>,>>|<row|<cell|<around|\<\|\|\>|\<bbb-B\><rsub|a><rsup|b,c><around|(|v<rsub|b>,v<rsub|c>|)>|\<\|\|\>><rsub|a,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|b|]>+<around|[|c|]>-<around|[|a|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|b,t><around|\<\|\|\>|v<rsub|c>|\<\|\|\>><rsub|c,t>.>>>>>
+  </equation*>
 
   The exponents also follow by substitution: in the bilinear case
   <math|\<kappa\><around|(|a|)>=\<kappa\><around|(|b|)>+\<kappa\><around|(|c|)>-k<rsub|b>-k<rsub|c>+k<rprime|'>>.
@@ -1040,9 +1050,11 @@
   <around|(|\<beta\>*\<varphi\>|)>>, <math|a<rsub|t>=e<rsup|\<beta\><rsup|2>*Q<rsub|t><around|(|0|)>/2>>.
   Its quadratic source is
 
-  <align*|<tformat|<table|<row|<cell|<tfrac|1|2><around|\<langle\>|\<mathD\>V<rsub|t><rsup|<around|[|1|]>>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>V<rsub|t><rsup|<around|[|1|]>>|\<rangle\>>=<frac|\<lambda\><rsup|2>*\<beta\><rsup|2>*a<rsub|t><rsup|2>|4>*<big|int>\<mathd\>x*\<mathd\>y*<space|0.17em><wide|Q|\<dot\>><rsub|t>*<around|(|x-y|)>*<around|{|cos
-  <around|(|\<beta\>*<around|(|\<varphi\><around|(|x|)>-\<varphi\><around|(|y|)>|)>|)>-cos
-  <around|(|\<beta\>*<around|(|\<varphi\><around|(|x|)>+\<varphi\><around|(|y|)>|)>|)>|}>.>>>>>
+  <\equation*>
+    <tfrac|1|2><around|\<langle\>|\<mathD\>V<rsub|t><rsup|<around|[|1|]>>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>V<rsub|t><rsup|<around|[|1|]>>|\<rangle\>>=<frac|\<lambda\><rsup|2>*\<beta\><rsup|2>*a<rsub|t><rsup|2>|4>*<big|int>\<mathd\>x*\<mathd\>y*<space|0.17em><wide|Q|\<dot\>><rsub|t>*<around|(|x-y|)>*<around|{|cos
+    <around|(|\<beta\>*<around|(|\<varphi\><around|(|x|)>-\<varphi\><around|(|y|)>|)>|)>-cos
+    <around|(|\<beta\>*<around|(|\<varphi\><around|(|x|)>+\<varphi\><around|(|y|)>|)>|)>|}>.
+  </equation*>
 
   The second cosine has charge <math|\<pm\>2> and gains charged propagator
   decay. Write the first as <math|1+<around|[|cos
@@ -1220,7 +1232,9 @@
   independent of the ambient domain. Taylor's formula along geodesics and the
   periodic heat bounds give
 
-  <align*|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<bbb-A\><rsub|\<frak-a\>><rsup|\<frak-b\>><around|(|v<rsub|b>|)>|\<\|\|\>><rsub|\<frak-a\>,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|\<frak-b\>|]>-<around|[|\<frak-a\>|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|\<frak-b\>,t>,>>|<row|<cell|<around|\<\|\|\>|\<bbb-B\><rsub|\<frak-a\>><rsup|\<frak-b\>,\<frak-c\>><around|(|v<rsub|b>,v<rsub|c>|)>|\<\|\|\>><rsub|\<frak-a\>,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|\<frak-b\>|]>+<around|[|\<frak-c\>|]>-<around|[|\<frak-a\>|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|\<frak-b\>,t><around|\<\|\|\>|v<rsub|c>|\<\|\|\>><rsub|\<frak-c\>,t>.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<bbb-A\><rsub|\<frak-a\>><rsup|\<frak-b\>><around|(|v<rsub|b>|)>|\<\|\|\>><rsub|\<frak-a\>,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|\<frak-b\>|]>-<around|[|\<frak-a\>|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|\<frak-b\>,t>,>>|<row|<cell|<around|\<\|\|\>|\<bbb-B\><rsub|\<frak-a\>><rsup|\<frak-b\>,\<frak-c\>><around|(|v<rsub|b>,v<rsub|c>|)>|\<\|\|\>><rsub|\<frak-a\>,t>>|<cell|\<leqslant\>C*t<rsup|<around|[|\<frak-b\>|]>+<around|[|\<frak-c\>|]>-<around|[|\<frak-a\>|]>-1><around|\<\|\|\>|v<rsub|b>|\<\|\|\>><rsub|\<frak-b\>,t><around|\<\|\|\>|v<rsub|c>|\<\|\|\>><rsub|\<frak-c\>,t>.>>>>>
+  </equation*>
 
   The root-preserving forms of these bounds, needed for clipping, are proved
   below. The ordinary bounds follow by omitting the indicator. The diagonal
@@ -1364,7 +1378,9 @@
     <dueto|Local Sobolev control and cutoff derivatives>Uniformly in
     <math|t\<geqslant\>1> and smooth <math|\<varphi\>>,
 
-    <align*|<tformat|<table|<row|<cell|t<rsup|-1/2>*<around|\||\<nabla\>*\<varphi\><around|(|y|)>|\|>>|<cell|\<leqslant\>C*<around|(|1+<sqrt|t>*<space|0.17em>\<rho\>*<around|(|x-y|)>|)><rsup|p>*\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>,>>|<row|<cell|<around|\||\<partial\><rsub|t>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*t<rsup|-1>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\||\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>.>>>>>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|t<rsup|-1/2>*<around|\||\<nabla\>*\<varphi\><around|(|y|)>|\|>>|<cell|\<leqslant\>C*<around|(|1+<sqrt|t>*<space|0.17em>\<rho\>*<around|(|x-y|)>|)><rsup|p>*\<cal-D\><rsub|t>*<around|(|\<varphi\>,x|)>,>>|<row|<cell|<around|\||\<partial\><rsub|t>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\>C*t<rsup|-1>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\>\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>,>>|<row|<cell|<around|\||\<Delta\><rsub|<wide|Q|\<dot\>><rsub|t>>*\<chi\><rsub|t,x><around|(|\<varphi\>|)>|\|>>|<cell|\<leqslant\><frac|C|t*r<rsub|t><rsup|2>>*<with|math-font-family|bf|1><rsub|\<cal-A\><rsub|t,x>>.>>>>>
+    </equation*>
 
     Moreover, if <math|q<rsub|t,y><around|(|z|)>=\<Sigma\><rsub|t>*<around|(|z-y|)>>
     and <math|\<omega\><rsub|t><around|(|r|)>=<big|sum><rsub|n\<in\>\<bbb-Z\><rsup|2>><around|(|1+t*<around|\||r+n|\|><rsup|2>|)><rsup|-p>>
@@ -1442,7 +1458,9 @@
   removal, pairing and raising operations of the labelled coefficient
   algebra. At the level of the finite expansion the exact identity is
 
-  <align|<tformat|<table|<row|<cell|\<cal-H\><rsub|t><around|(|<wide|U|~>|)>=>|<cell|<wide|\<cal-C\>|\<dot\>><rsub|t>*V<rsub|t>+<around|[|\<cal-L\><rsub|t>,\<cal-C\><rsub|t>|]>*V<rsub|t>>>|<row|<cell|>|<cell|+<big|sum><rsub|b+c\<less\>L<rsub|\<ast\>>><around*|{|\<cal-C\><rsub|t>*\<cal-B\><rsub|t>*<around|(|V<rsub|t><rsup|<around|[|b|]>>,V<rsub|t><rsup|<around|[|c|]>>|)>-\<cal-B\><rsub|t>*<around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>,\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|c|]>>|)>|}>>>|<row|<cell|>|<cell|-<big|sum><rsub|b+c\<geqslant\>L<rsub|\<ast\>>>\<cal-B\><rsub|t>*<around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>,\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|c|]>>|)>,<eq-number><label|ex:eq:clipping-commutator>>>>>>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<cal-H\><rsub|t><around|(|<wide|U|~>|)>=>|<cell|<wide|\<cal-C\>|\<dot\>><rsub|t>*V<rsub|t>+<around|[|\<cal-L\><rsub|t>,\<cal-C\><rsub|t>|]>*V<rsub|t>>>|<row|<cell|>|<cell|+<big|sum><rsub|b+c\<less\>L<rsub|\<ast\>>><around*|{|\<cal-C\><rsub|t>*\<cal-B\><rsub|t>*<around|(|V<rsub|t><rsup|<around|[|b|]>>,V<rsub|t><rsup|<around|[|c|]>>|)>-\<cal-B\><rsub|t>*<around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>,\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|c|]>>|)>|}>>>|<row|<cell|>|<cell|-<big|sum><rsub|b+c\<geqslant\>L<rsub|\<ast\>>>\<cal-B\><rsub|t>*<around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>,\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|c|]>>|)>,>>>>><label|ex:eq:clipping-commutator>
+  </equation>
 
   where both indices in the sums lie between <math|1> and
   <math|L<rsub|\<ast\>>-1>. The dot on <math|\<cal-C\><rsub|t>>
@@ -2061,8 +2079,10 @@
     entropy identity, the defect-energy bound,
     and<nbsp><eqref|ex:eq:controlled-full-field> yield
 
-    <align*|<tformat|<table|<row|<cell|log
-    \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|\<alpha\>*<around|(|Y<rsub|T>\<wedge\>R|)>-I<rsub|T>>>|<cell|\<leqslant\>\<alpha\>*C<rsub|s,\<epsilon\>>+C<rsub|\<eta\>>>>|<row|<cell|>|<cell|<space|1em>+<around*|[|\<alpha\>*<around|(|1+\<epsilon\>|)>*c<rsub|s>+\<eta\>-<tfrac|1|2>|]>*\<bbb-E\>*\<cal-E\><rsub|T>.>>>>>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|log
+      \<bbb-E\><rsub|\<bbb-Q\><rsup|T>>*e<rsup|\<alpha\>*<around|(|Y<rsub|T>\<wedge\>R|)>-I<rsub|T>>>|<cell|\<leqslant\>\<alpha\>*C<rsub|s,\<epsilon\>>+C<rsub|\<eta\>>>>|<row|<cell|>|<cell|<space|1em>+<around*|[|\<alpha\>*<around|(|1+\<epsilon\>|)>*c<rsub|s>+\<eta\>-<tfrac|1|2>|]>*\<bbb-E\>*\<cal-E\><rsub|T>.>>>>>
+    </equation*>
 
     Choose <math|\<epsilon\>,\<eta\>\<gtr\>0> so that the bracket is
     negative. This is possible for exactly the stated strict range of
@@ -2827,7 +2847,9 @@
 
   where for <math|S> above a fixed volume-independent threshold one may take
 
-  <align*|<tformat|<table|<row|<cell|c<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>><around*|(|t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+t<rsup|-\<sigma\>>*r<rsub|t><rsup|M>*e<rsup|-c*r<rsub|t><rsup|2>>|)>*\<mathd\>t,>>|<row|<cell|b<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>>t<rsup|-1-\<sigma\>>*r<rsub|t><rsup|M-2>*\<mathd\>t.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|c<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>><around*|(|t<rsup|-1-\<kappa\><rsub|\<cal-H\>>>+t<rsup|-\<sigma\>>*r<rsub|t><rsup|M>*e<rsup|-c*r<rsub|t><rsup|2>>|)>*\<mathd\>t,>>|<row|<cell|b<around|(|S|)>>|<cell|=C*<big|int><rsub|S><rsup|\<infty\>>t<rsup|-1-\<sigma\>>*r<rsub|t><rsup|M-2>*\<mathd\>t.>>>>>
+  </equation*>
 
   Both are independent of <math|L,T>. With
   <math|\<varsigma\>=\<sigma\>-\<varepsilon\>*<around|(|M-2|)>\<gtr\>0> and
@@ -2855,8 +2877,10 @@
 
   Conditional entropy and Jensen give
 
-  <align*|<tformat|<table|<row|<cell|<frac|1|2>*\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*log
-  <around|(|\<frak-R\><rsub|T>/\<frak-R\><rsub|S>|)>>>|<row|<cell|>|<cell|\<leqslant\>\<bbb-E\><rsub|\<bbb-P\>>*\<frak-J\><rsub|S,T>+\<bbb-E\><rsub|\<bbb-P\>>*\<bbb-E\><rsub|\<bbb-Q\>><around|[|\<frak-J\><rsub|S,T>\<mid\>\<cal-F\><rsub|S>|]>>>|<row|<cell|>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*\<frak-J\><rsub|S,T>+\<bbb-E\><rsub|\<bbb-H\><rsup|S>>*\<frak-J\><rsub|S,T>\<leqslant\>C*\<cal-V\><rsub|L>*S<rsup|-\<gamma\>>.>>>>>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|<frac|1|2>*\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>t>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*log
+    <around|(|\<frak-R\><rsub|T>/\<frak-R\><rsub|S>|)>>>|<row|<cell|>|<cell|\<leqslant\>\<bbb-E\><rsub|\<bbb-P\>>*\<frak-J\><rsub|S,T>+\<bbb-E\><rsub|\<bbb-P\>>*\<bbb-E\><rsub|\<bbb-Q\>><around|[|\<frak-J\><rsub|S,T>\<mid\>\<cal-F\><rsub|S>|]>>>|<row|<cell|>|<cell|=\<bbb-E\><rsub|\<bbb-P\>>*\<frak-J\><rsub|S,T>+\<bbb-E\><rsub|\<bbb-H\><rsup|S>>*\<frak-J\><rsub|S,T>\<leqslant\>C*\<cal-V\><rsub|L>*S<rsup|-\<gamma\>>.>>>>>
+  </equation*>
 
   All changes of measure here are at finite volume and finite horizon. No
   infinite-volume density or volume-uniform bound on
@@ -3469,7 +3493,7 @@
   <\equation>
     <label|un:eq:fbsde>
 
-    <eqsplit|<tformat|<table|<row|<cell|\<mathd\>\<Phi\><rsub|t>>|<cell|=<around|(|-\<Gamma\><rsub|t>*\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<Gamma\><rsub|t>*R<rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,>>|<row|<cell|\<mathd\>R<rsub|t>>|<cell|=<around|(|\<mathD\>\<cal-D\><rsub|t><around|(|\<Phi\><rsub|t>|)>+\<mathD\><rsup|2>U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Gamma\><rsub|t>*R<rsub|t>|)>*\<mathd\>t+\<mathd\>M<rsub|t>.>>>>>
+    <eq-table|<tformat|<table|<row|<cell|\<mathd\>\<Phi\><rsub|t>>|<cell|=<around|(|-\<Gamma\><rsub|t>*\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>+\<Gamma\><rsub|t>*R<rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,>>|<row|<cell|\<mathd\>R<rsub|t>>|<cell|=<around|(|\<mathD\>\<cal-D\><rsub|t><around|(|\<Phi\><rsub|t>|)>+\<mathD\><rsup|2>U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<Gamma\><rsub|t>*R<rsub|t>|)>*\<mathd\>t+\<mathd\>M<rsub|t>.>>>>>
   </equation>
 
   The equations are tested against smooth compact spatial functions. The
@@ -3867,12 +3891,10 @@
     to its ratio exponent. Including screening, the strictly positive margins
     are
 
-    <\equation*>
-      <tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|c>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|1|1|cell-rborder|1ln>|<cwith|1|-1|2|2|cell-halign|c>|<cwith|1|-1|2|2|cell-rborder|0ln>|<table|<row|<cell|<text|selected
-      neutral >C>|<cell|2<around|\||C|\|>*\<delta\>>>|<row|<cell|<text|unselected
-      neutral >C>|<cell|2+2*<around|(|<around|\||C|\|>-2|)>*\<delta\>>>|<row|<cell|<text|charged
-      >C>|<cell|\<geqslant\>2*<around|(|<around|\||C|\|>-1|)>*\<delta\>.>>>>>
-    </equation*>
+    <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-halign|l>|<table|<row|<cell|Cluster>|<cell|Margin>>|<row|<cell|selected
+    neutral <math|C>>|<cell|<math|2<around|\||C|\|>*\<delta\>>>>|<row|<cell|unselected
+    neutral <math|C>>|<cell|<math|2+2*<around|(|<around|\||C|\|>-2|)>*\<delta\>>>>|<row|<cell|charged
+    <math|C>>|<cell|<math|\<geqslant\>2*<around|(|<around|\||C|\|>-1|)>*\<delta\>>>>>>>>
 
     At a neutral root the extra moment gives margin
     <math|2*n*\<delta\>-2+2*\<upsilon\>\<gtr\>0>; a charged root already has
@@ -4612,14 +4634,14 @@
     <associate|auto-36|<tuple|4|20>>
     <associate|auto-37|<tuple|9|21>>
     <associate|auto-38|<tuple|9|21>>
-    <associate|auto-39|<tuple|10|21>>
+    <associate|auto-39|<tuple|10|22>>
     <associate|auto-4|<tuple|2|5>>
     <associate|auto-40|<tuple|10.1|23>>
     <associate|auto-41|<tuple|10.2|24>>
-    <associate|auto-42|<tuple|IV|24>>
-    <associate|auto-43|<tuple|11|24>>
+    <associate|auto-42|<tuple|IV|25>>
+    <associate|auto-43|<tuple|11|25>>
     <associate|auto-44|<tuple|1|26>>
-    <associate|auto-45|<tuple|12|26>>
+    <associate|auto-45|<tuple|12|27>>
     <associate|auto-46|<tuple|12.1|27>>
     <associate|auto-47|<tuple|12.2|28>>
     <associate|auto-48|<tuple|1|28>>
@@ -4660,8 +4682,8 @@
     <associate|ex:eq:bilinear-rooted-power|<tuple|8.3|19>>
     <associate|ex:eq:clipped-force-candidate|<tuple|8.6|20>>
     <associate|ex:eq:clipping-commutator|<tuple|8.1|17>>
-    <associate|ex:eq:concrete-local-defect|<tuple|8.7|20>>
-    <associate|ex:eq:controlled-full-field|<tuple|10.4|23>>
+    <associate|ex:eq:concrete-local-defect|<tuple|8.7|21>>
+    <associate|ex:eq:controlled-full-field|<tuple|10.4|24>>
     <associate|ex:eq:defect-energy|<tuple|10.2|22>>
     <associate|ex:eq:defect-limit|<tuple|11.2|25>>
     <associate|ex:eq:defect-tail|<tuple|11.3|25>>
@@ -4717,14 +4739,14 @@
     <associate|ex:eq:uv-score-subgaussian|<tuple|12.4|28>>
     <associate|ex:lem:plane-control|<tuple|13.2|33>>
     <associate|ex:sec:full-space|<tuple|13|29>>
-    <associate|ex:sec:uv-exact-control|<tuple|12|26>>
+    <associate|ex:sec:uv-exact-control|<tuple|12|27>>
     <associate|ex:thm:main|<tuple|5.1|8>>
     <associate|ex:thm:plane|<tuple|13.1|30>>
     <associate|part:existence|<tuple|II|8>>
     <associate|part:uniqueness|<tuple|V|40>>
     <associate|prop:finite-input|<tuple|6.1|9>>
     <associate|sec:clipping|<tuple|8|17>>
-    <associate|sec:coercive|<tuple|10|21>>
+    <associate|sec:coercive|<tuple|10|22>>
     <associate|sec:dictionary|<tuple|2|5>>
     <associate|sec:exact-intro|<tuple|3|6>>
     <associate|sec:explicit-algebra|<tuple|6.2|9>>
@@ -4737,22 +4759,22 @@
     <associate|un:eq:block|<tuple|15.4|43>>
     <associate|un:eq:coeff|<tuple|15.2|42>>
     <associate|un:eq:curvature|<tuple|17.2|49>>
-    <associate|un:eq:edge|<tuple|16.2|44>>
+    <associate|un:eq:edge|<tuple|16.2|45>>
     <associate|un:eq:fbsde|<tuple|14.2|40>>
     <associate|un:eq:kernel|<tuple|15.1|42>>
     <associate|un:eq:legendre-flow|<tuple|15.3|42>>
     <associate|un:eq:moment|<tuple|16.1|44>>
     <associate|un:eq:order|<tuple|14.1|40>>
     <associate|un:eq:selected|<tuple|14.3|41>>
-    <associate|un:eq:tail|<tuple|17.1|48>>
-    <associate|un:eq:terminal|<tuple|20.1|51>>
-    <associate|un:eq:weightedB|<tuple|16.4|47>>
-    <associate|un:eq:weightedH|<tuple|16.3|47>>
+    <associate|un:eq:tail|<tuple|17.1|49>>
+    <associate|un:eq:terminal|<tuple|20.1|52>>
+    <associate|un:eq:weightedB|<tuple|16.4|48>>
+    <associate|un:eq:weightedH|<tuple|16.3|48>>
     <associate|un:lem:atoms|<tuple|15.1|43>>
     <associate|un:lem:gaussian|<tuple|16.3|46>>
     <associate|un:lem:moments|<tuple|16.2|44>>
     <associate|un:lem:sectors|<tuple|16.1|44>>
-    <associate|un:lem:weights|<tuple|16.4|47>>
+    <associate|un:lem:weights|<tuple|16.4|48>>
     <associate|un:sec:coupling|<tuple|19|50>>
     <associate|un:thm:main|<tuple|14.1|41>>
   </collection>

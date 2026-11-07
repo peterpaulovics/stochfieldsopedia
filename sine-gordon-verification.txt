@@ -136,3 +136,18 @@ Layout check, 4 November 2026: text bounds on all 53 pages (mutool stext)
 within 72-523 pt horizontally (text block 73.7-521.3 pt) and between the
 running head and the bottom margin; every page inspected on contact sheets:
 no blank, clipped or overflowing page.
+
+Style package, 7 November 2026. The digest uses the package
+stochfieldsopedia.ts (macros of the SISSA lecture package cqft-notes.ts).
+Displays of several lines with one equation number or none are equation or
+equation* around an eq-table (9 eq-tables; former align with one
+number, align*, eqnarray*, gather* and eqsplit). The 11 align blocks
+left have separately numbered rows and keep them. The table of positive margins of the root clusters is a data-table with a header row. The link to Lectures 4-6 points to ../ai-stochfields/field-equations/lectures-L4-L6/. The headline
+theorem is framed by key-result. Mathematical content unchanged. Every label
+has the same number as before the change (compared after three typesetting
+passes of the old and the new file). Three genuine typesetting passes,
+text of the last two identical, no unresolved references or citations.
+Changed pages rendered and inspected. Text bounds on all 53 pages
+within 72-523 pt horizontally (one inline formula at 71.9 pt, as before).
+cad3f023a5e12dc70f97585cf2503be5bee1b976a041ec6d502ef222cb02b446  sine-gordon-full-space.tm
+bca281d153f6f32e5c20759412d2e18ba3bcdb94892f11e8d5bd19dbaf72a144  sine-gordon-full-space.pdf (not committed)

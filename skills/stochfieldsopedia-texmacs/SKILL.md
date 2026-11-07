@@ -37,19 +37,29 @@ each account) is the "Stochfieldsopedia" section of
 - Style references: the documents in
   `../ai-stochfields/field-equations/lectures-L4-L6/`.
 - Digests (`*.tm` at the top level): style
-  `<style|<tuple|article|number-long-article|british|preview-ref>>`, TeX Gyre
-  Pagella 11pt, A4, 26mm margins; parts carry labels `part:…` and are cited
-  as `Part<nbsp><reference|part:…>`.
+  `<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>`,
+  TeX Gyre Pagella 11pt, A4, 26mm margins; parts carry labels `part:…` and
+  are cited as `Part<nbsp><reference|part:…>`. Bibliography as
+  `<section*|References>` with `<\bib-list|99>` and short alphabetic keys
+  (`<bibitem*|BMS03><label|bib-BMS03>`).
 - Style package `stochfieldsopedia.ts` (at the top level, next to the
-  digests; add `stochfieldsopedia` to the style tuple to use it): the
-  formatting macros of the SISSA lecture package `cqft-notes.ts`.
-  `key-result` frames a main statement; `eq-table` is a multi-line display
-  with one equation number, written inside an `equation` as
-  `<eq-table|<tformat|<table|<row|<cell|a>|<cell|=b>>|…>>>` (first column
-  right, the others left, no horizontal padding); `data-table` is a text
-  table with a header row and booktabs-style rules, in a smaller font. Prefer
-  them to hand-formatted tabulars. Bibliography as `<section*|References>`
-  with `<\bib-list|99>` and short alphabetic keys (`<bibitem*|BMS03><label|bib-BMS03>`).
+  digests): the formatting macros of the SISSA lecture package
+  `cqft-notes.ts`. Use them consistently:
+  - **Multi-line displays and systems** with one number or none:
+    `<\equation>` / `<\equation*>` around
+    `<eq-table|<tformat|<table|<row|<cell|a>|<cell|=b>>|…>>>` (first column
+    right, the others left, no horizontal padding), labels after the
+    `eq-table`. Do not use `align*`, `eqnarray*`, `gather*` or `eqsplit`.
+    One centred column: add `<cwith|1|-1|1|1|cell-halign|c>`; two aligned
+    pairs (r l r l): `<cwith|1|-1|3|3|cell-halign|r>|<cwith|1|-1|3|3|cell-lsep|2em>`.
+  - **`align` only for separately numbered rows** (two or more
+    `<eq-number>`), so that the existing equation numbers, cited in the
+    audits, do not change.
+  - **Tables of text or values** (margins, notation dictionaries, recaps):
+    `data-table` with a header row, centred as
+    `<with|par-mode|center|<data-table|…>>`, or inside an `equation` when
+    it carries a number. Not `tabular*` with hand-set borders.
+  - **`key-result`** around the headline theorem of each digest only.
   The curated bibliography for the scalar critical model is
   `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
   new entries against arXiv or the publisher.
