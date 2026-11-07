@@ -1,6 +1,6 @@
 ---
 name: stochfieldsopedia-texmacs
-description: Conventions of the stochfieldsopedia repository for its GNU TeXmacs digests (the .tm accounts of the massive fractional quartic, massive sine-Gordon and scalar Wilson–Fisher models, with their audit and verification records). Use together with the generic TeXmacs skill in ~/.claude/skills/texmacs (and the user-level texmacs-personal skill) whenever a .tm file of this repository is read, written, converted or typeset.
+description: Conventions of the stochfieldsopedia repository for its GNU TeXmacs digests (the .tm accounts of the massive fractional quartic, massive sine-Gordon, scalar Wilson–Fisher and long-range symplectic fermion models, with their audit and verification records). Use together with the generic TeXmacs skill in ~/.claude/skills/texmacs (and the user-level texmacs-personal skill) whenever a .tm file of this repository is read, written, converted or typeset.
 ---
 
 # TeXmacs in stochfieldsopedia
@@ -69,6 +69,15 @@ each account) is the "Stochfieldsopedia" section of
     should carry the accent.
   - **Table of contents:** as in the SISSA notes, smaller (`toc-size`) and
     in two columns (`toc-columns`); its entries regenerate on typesetting.
+  - **Paragraph titles** are written without a final stop;
+    `paragraph-post-sep` adds it in the text.
+- **Entry document `index.tm`:** the introduction to the collection and
+  the entry point of the HTML edition (exported as `index.html`) and of the
+  website. It links every account, its headline theorem
+  (`file.tm#label`, with the number written out: check it after any
+  renumbering) and its review records. When an account is added, renamed
+  or renumbered, update its row in the recap `data-table`, its entry and
+  the theorem number there.
   The curated bibliography for the scalar critical model is
   `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
   new entries against arXiv or the publisher.
@@ -101,6 +110,12 @@ each account) is the "Stochfieldsopedia" section of
   `<cal-F>`.
 - The importer dropped the last key of multi-key citations in the digests:
   compare citations with the source.
+- The long-range symplectic fermion digest was converted from LaTeX and
+  then brought to these conventions on the stree: `align*`/`gather*` and
+  single-number `align` to `equation`/`equation*` with `eq-table` (labels
+  after the table), a `gather` with two numbers to `align` with a centred
+  column, bordered `tabular*` to centred `data-table`, `key-result` around
+  the headline theorem (7 November 2026).
 
 ## The user's TeXmacs resources
 

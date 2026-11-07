@@ -1,0 +1,127 @@
+Long-range symplectic fermions - verification record
+7 November 2026
+
+Deliverables
+------------
+- long-range-symplectic-fermions.tm is the editable native TeXmacs
+  document.
+- long-range-symplectic-fermions.pdf is its 71-page TeXmacs 2.1.5 export
+  (not committed).
+- The account has seven sections:
+  1. The model: covariance, scale decomposition, bounded Grassmann noise
+     on Fock space, kernels, transport, the quadratic term, the
+     Polchinski equation and its derivation from Gaussian Grassmann
+     integration order by order, the field equation.
+  2. Main goal: global critical trajectory and infrared limit; backward
+     field; field-law scaling limit.
+  3. Strategy (overview with pointers).
+  4. Beta functions: one-loop flavour factor, quadratic ledger with
+     explicit constants and signs, exact flows, one-loop beta functions,
+     reference trajectory, relevant directions, mixing centers.
+  5. Full solution of the Polchinski equation:
+     - shell estimates, kernel spaces and physical quotient, local
+       extraction and Taylor remainder;
+     - profiles, transport and bilinear bounds;
+     - the analytic package and its proofs;
+     - the global map and contraction, reconstruction, uniqueness in the
+       physical quotient (converse), infrared rescaling and the fixed
+       point.
+  6. Convergence of the FBSDE under rescaling: backward field, UV
+     endpoint, common field bound, continuity on compact intervals and
+     through the endpoint, dilation covariance, field-law scaling limit,
+     the fermionic meaning of "law".
+  7. Scope: what is proved, what is not.
+
+Origin
+------
+- The account consolidates and reorganizes
+  ../ai-stochfields/field-equations/fermionic_rg_self_contained.tex.
+- It is self-contained: it does not refer to that file.
+- The literature citations [CF], [Duch], [GMR] are context only; [CF] is
+  also compared in Remark 4.4 (one-loop normalization).
+
+Model and notation
+------------------
+- Fields and scales:
+  - Even N > 8 components in four dimensions; small sigma > 0;
+    Delta_phi = 1 - sigma/2.
+  - Covariance Omega |p|^{-2-sigma}; cutoff theta(t|p|) with a Gevrey-6/5
+    profile; the scale t is a length (t -> 0 is the UV).
+- Potential:
+  - V_t = g U^4 + z U^2_Delta + r U^2 + W_t.
+  - Coordinates X = (h, zhat, rhat, W) with g = (lambda^{-1} + h)^{-1},
+    lambda_t = b^{-1}(a + t^{2 sigma})^{-1}, b = beta_2 C_theta/(2 sigma),
+    beta_2 = (N-8)/(2 pi^2), a = (b lambda_0)^{-1}.
+- Field equation:
+  Phi_t = Psi_t - int_t^infty Gdot_s * D V_s[Phi_s] ds,
+  where Psi is bounded Fock noise.
+
+Mathematical review
+-------------------
+The audit record long-range-symplectic-fermions-audit.txt describes the
+review.
+1. Independent agent audit on three line ranges, with full proofs written
+   out.
+2. Three agents added the results previously missing.
+3. One agent deduplicated the whole text.
+No human referee has read the account.
+
+The main points are listed in the audit record:
+- the corrected classification of local invariants;
+- the selection criterion for the mass coordinate;
+- the explicit ledger constants and signs; mu* has no fixed sign and
+  depends on N and the cutoff;
+- the factor-four discrepancy with [CF];
+- the converse uniqueness theorem.
+
+Exact and numerical checks (agent scratch scripts, not part of the
+account):
+- Grassmann algebra for N = 2..12: flavour identity, one-loop factor
+  8(N-8), ledger flavour factors.
+- Quadrature of the ledger integrals.
+- Exact-fraction comparison of all sigma powers for kappa = 1/64.
+
+TeXmacs checks
+--------------
+- Mandatory conventions of the texmacs skill:
+  - every bracket in maths an around (scan.py, around_pairs.py: no bare
+    delimiters left);
+  - slanted inequalities only;
+  - mathd for differentials and mathD for the functional derivative;
+  - nbsp before every reference (nbsp.py).
+- Digest conventions:
+  - stochfieldsopedia style package;
+  - eq-table for multi-line displays; align only for separately
+    numbered rows;
+  - data-table for tables; key-result around Theorem 2.1;
+  - bib-list|99; no hard-coded colours.
+- tagcheck: no undefined tags.
+- Typesetting: three passes, the text of the last two identical, no ?? or
+  [?].
+- Pages inspected: title, contents, key result, beta-function and ledger
+  pages, the analytic package tables, the global map, the references.
+
+Scope
+-----
+Proved, in the stated renormalized class and for sufficiently small
+sigma:
+- the global critical trajectory for every lambda_0 > 0;
+- uniqueness of the fixed point and of renormalized solutions up to null
+  kernels;
+- infrared convergence to a scale-invariant V*;
+- the backward field and its distributional endpoint;
+- convergence of the rescaled fermionic correlation functionals to a
+  nonzero dilation-invariant field law.
+
+Not proved:
+- identification with Berezin cutoff limits;
+- non-Gaussianity, composite operators, conformal Ward identities;
+- uniqueness outside the renormalized class;
+- a non-perturbative derivation of the Polchinski equation.
+
+Files
+-----
+- long-range-symplectic-fermions.tm
+  SHA256 31c00befe46d61106d4e26511dd04df0fbf9d5d5f98c0dc3a62e8dd288c8ba92
+- long-range-symplectic-fermions.pdf (not committed)
+  SHA256 e928303d4ae80fca305b32f7182a9ad1a0c57c1760acdffaf0a13f71cf403f2a

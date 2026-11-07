@@ -1,0 +1,247 @@
+Long-range symplectic fermions - audit record
+=============================================
+(The account was first written as fermionic_rg_consolidated.tm in
+ai-stochfields/field-equations; the addenda below give its history.)
+
+Date: 7 November 2026.
+
+Method
+------
+- Three independent reviewer agents worked on consecutive ranges of the
+  LaTeX source of the document:
+  1. Sections 1-4: model, main goal, strategy, beta functions.
+  2. Sections 5.1-5.6: shell estimates, kernel spaces, Taylor
+     extraction, profiles, bilinear bounds, analytic package.
+  3. Sections 5.7-7: global map, reconstruction, infrared limit, FBSDE,
+     field law, scope.
+- Each agent checked every computation, wrote out full proofs where the
+  text only sketched them, and removed every reference to the earlier
+  source file, audit files and check scripts. The document is now
+  self-contained; citations [CF], [Duch], [GMR] remain only as
+  literature context.
+- The main agent merged the three ranges and checked consistency
+  between them. It then converted the result to TeXmacs with the
+  texmacs skill's LaTeX pipeline and checked the conventions: around
+  brackets, slanted inequalities, mathd/mathD, nbsp, the eq-numbers of
+  notag rows, and the bibliography.
+- Typesetting: three passes. The text of the last two is identical,
+  there is no ?? or [?], and there are no undefined tags. Result: 49
+  pages.
+
+Exact and numerical checks (scratch scripts, not part of the document)
+- The flavour identity K(q^2,q^2) = -16(N-8) q^2 holds in exact
+  Grassmann algebra for N = 2..12.
+- A two-site model gives the one-loop factor 8(N-8) and the
+  (U^4,U^2) flavour factor 4(N-2).
+- The e^{-V} L e^{V} identity and the semigroup law hold.
+- The Fock noise relations hold: anticommutation, covariance,
+  ||xi(f)|| = sqrt2 ||f|| for real f, the 4-point Pfaffian and the
+  factorization.
+- 1 <= C_theta <= 2^{2 sigma}, and the radial integral is correct.
+- The terminal-profile ratio lies in [pi/4, 1].
+- All sigma-power comparisons for kappa = 1/64 were checked with exact
+  fractions.
+
+Findings (severity counts)
+- Range 1: 2 errors, 11 gaps, ~9 imprecisions, 3 cosmetic.
+- Range 2: 2 errors, 11 gaps, 9 imprecisions, 4 cosmetic.
+- Range 3: 0 errors, 12 gaps, 6 imprecisions, 2 cosmetic.
+No number used downstream was wrong. These were checked and are
+correct: beta_2 = (N-8)/(2 pi^2), the dilation weights, the one-loop
+beta functions, the fixed point g* = b^{-1}, the reference profile
+lambda_t, and all scaling exponents.
+
+Errors corrected
+- The list of "local invariants of degree <= 4 with <= 2 derivatives"
+  was incomplete. It is now the classification of the relevant and
+  marginal even invariants for sigma < 1/2, with a proof.
+- "z_t, r_t -> 0 as t -> infinity" alone does not select the critical
+  trajectory for the mass coordinate, because c_{40,0} < 0. The
+  criterion is boundedness of the dimensionless mass (new proposition).
+  The construction is unaffected, since the ball imposes a stronger
+  weighted bound.
+- The v-integral defining R was claimed to be a Bochner integral in a
+  non-separable fibre. It is now defined as an image measure.
+- The endpoint inverse was called Q_t, which clashed with the shell
+  square root; it is renamed P~_t.
+- The kernel sign (-1)^{m-k} in B is right only for even inputs; the
+  general sign is (-1)^k. Both agree in every case used.
+
+Main gaps filled
+- Grassmann noise lemma: exact norm, Pfaffian recursion, graded
+  factorization, partial expectation as a compression.
+- Shell lemmas: Gevrey bound with explicit Cauchy radii.
+- Transport as e^{L_C}: composition, Markov identity, B-intertwining,
+  tadpole.
+- One-loop coefficient: full proof. Quadratic ledger: proved by a
+  dilation-covariance lemma.
+- Taylor decomposition [F] = [LF] + [RF]: proof via Sp(N)/rotation
+  invariance.
+- Completed integration and endpoint injectivity: written out in full.
+- Degree-resolved jet estimate: summed explicitly over r.
+- Sector table and all difference bounds: reproved. Sharper quartic
+  powers are given; none is worse than before.
+- Item 4 of the analytic package is restated as exactly what is used
+  (local continuity of finite Picard iterates as a -> 0) and proved by
+  induction.
+- Contraction: constants independent of R, which removes a circularity.
+- Centers and tadpole: proved. Reconstruction: done in integrated form.
+- Dilation covariance of the map: proved at kernel level.
+- Local convergence of the potential, including the centers: proved.
+- Field input lemma, explicit drift and Koszul signs, supercommutativity
+  of the noise algebra.
+- UV endpoint: dyadic decomposition of the test function.
+- Order of limits in the continuity proof, field dilation covariance,
+  non-triviality with explicit bounds.
+
+Not proved in the document (stated there)
+- The Sp(N)-invariants of Lambda^4 are the multiples of
+  Omega wedge Omega: classical, cited.
+- The finite-dimensional derivation of the Polchinski equation is a
+  remark. In infinite volume, eq. (polchinski) is the definition of
+  the flow.
+- The values and signs of c_{44,Delta}, c_{44,0}, c_{4Delta,0}: only
+  bounds are given, so the sign of zeta* is not determined.
+- Uniqueness is uniqueness of the fixed point in Y_R. The Polchinski
+  equation holds in the physical quotient. The converse (every solution
+  with the same boundary behaviour comes from the map) is not proved.
+- Some measure-theoretic details (Bochner conditional expectation) and
+  the invariance of every operation under rotations and Sp(N) are given
+  in condensed form.
+- Not covered by the document's results: identification with Berezin
+  cutoff limits, non-Gaussianity, composite operators, conformal Ward
+  identities.
+- The factor-four difference from [CF] could not be rechecked against
+  [CF] itself.
+
+Files
+- fermionic_rg_consolidated.tm
+  SHA256 f8f510d4acde8a385ebe7ca724b41154a3e1aeba3a3e458f6159687f02469472
+- fermionic_rg_consolidated.pdf (not committed)
+  SHA256 c2a6c7bfa55cc72010cd20b91591c76b5b4c8d6c7f085d60e402b7aee242ed02
+
+Addendum, 7 November 2026 (later): missing results and deduplication
+--------------------------------------------------------------------
+Method
+- Three agents, one per range, added the results listed as missing above,
+  with full proofs.
+- One further agent read the whole merged text: it removed duplicated
+  statements and proofs (keeping the most general version, at the first
+  place it is needed) and updated the cross-references and the Scope
+  section.
+- The main agent reworded three formulas for the TeXmacs import:
+  - an evaluation bar at sigma = 0;
+  - a restriction bar;
+  - a parenthesis spanning two formulas.
+- Then the conversion and checks as before:
+  - brackets all native, no unknown tags;
+  - three typesetting passes, the text of the last two identical;
+  - no ?? or [?]; 71 pages.
+
+Added results (labels of the LaTeX source)
+- p1b:lem:sp: elementary proof that the Sp(N)-invariant bilinear forms,
+  quadratics and quartics are multiples of Omega, q and q^2 (every even N;
+  for N = 2 the quartics vanish).
+- p1b:lem:integrals, p1:lem:ledger, p1b:prop:signs, p1b:rem:numerics:
+  explicit ledger constants.
+  - c_tad = -(N-2) T_sigma / (4 pi^2)
+  - c_{40,0} = -(N-2) C_theta / (4 pi^2)
+  - c_{4Delta,0} = -(N-2) C'_theta / (4 pi^2)
+  - c_{44,0} - 2 c_{40,0} c_tad = 48 (N-2) I_sigma, with I_sigma < 0
+  - c_{44,Delta} = -6 (N-2) J_sigma, with J_0 = -1/(96 pi^4)
+  - Hence c_{44,Delta} > 0 and zeta* < 0 for small sigma.
+  - mu* has no fixed sign. For the document's cutoff, at small sigma,
+    mu* < 0 for N = 10..16 and mu* > 0 for N >= 18; another admissible
+    cutoff changes the sign at N = 16. This dependence is shown
+    numerically, not proved.
+  - No sign is used in the construction.
+  - Flavour factors were checked by exact two-site Grassmann computation
+    for N = 2..12; the integrals by quadrature.
+- p1b:thm:gauss: in infinite volume, the mild Polchinski equation is the
+  Gaussian Grassmann convolution of e^V, order by order in the coupling
+  (formal power series; finite-volume limits). For the non-perturbative
+  trajectory the mild equation in the physical quotient stays the
+  working definition.
+- p1b:rem:factor-four: [CF] (read at revision 29482591 via the GitHub
+  API) displays the one-loop prefactor 32(N-8)/(2 pi)^4 and
+  beta_2 = 2(N-8)/pi^2, four times the value here. The exact
+  computation confirms 8(N-8).
+- Range 2 (written out in full):
+  - measure-theoretic framework: p2:measures, p2b:anchor, p2b:improper,
+    p2b:E-int;
+  - invariance of every operation under Euclidean motions and
+    Sp(N,R) / the compact group: p2b:noise-sym, p2b:invariance;
+  - sign-complete B-intertwining: p2b:forms, p2:transport;
+  - regularity and continuity of the centers: p2b:regularity,
+    p2b:center-param;
+  - constants of item 3 independent of R, and the jet estimate at
+    radius alpha/16: p2b:summed-jet.
+  - Convention change: W-spaces consist of invariant paths.
+- p3b:def:renormalized, p3b:converse: converse uniqueness. Every
+  renormalized solution (normalization L P_t W_t = 0, coordinates in
+  D, eq. (polchinski) in the physical quotient, h_t -> 0 as t -> 0) has
+  the coordinates and the physical functional of the constructed one.
+  - In the fixed-point normal form the kernels coincide; otherwise they
+    coincide up to null kernels, which cannot be improved.
+  - The fixed point is unique in D, which is larger than Y_R.
+
+Deduplication (the main merges)
+- One composition law and Wick exponential (p1:lem:wick), with the tadpole
+  as its item 3.
+- One operator-valued B-intertwining (p2:transport(4)).
+- One nullity-preservation argument, moved before the package.
+- One supercommutativity lemma (after lem:noise).
+- One shell-scaling source (p1:lem:cov).
+- One dilation lemma (p1:lem:dilation, extended to P_{u,t}), with
+  p3:kernel-dilation keeping only its new items.
+- One canonical-size inequality.
+- Single definitions of D, epsilon, epsilon_W.
+- The Strategy section is reduced to an overview with pointers, and
+  repeated "not proved" sentences are removed.
+- No contradiction was found between merged versions. The notation clash
+  sigma_1 versus sigma_0 is fixed.
+
+Still not proved (stated in Section 7)
+- Uniqueness outside the renormalized class.
+- Kernel uniqueness without a normal form (only up to null kernels).
+- A non-perturbative derivation of the Polchinski equation from a
+  Berezin integral.
+- Identification with Berezin cutoff limits, non-Gaussianity, composite
+  operators, conformal Ward identities.
+- Standard facts invoked without proof: Bochner and Radon-Nikodym theory,
+  Dynkin's pi-lambda theorem, CAR basics.
+
+Files
+- fermionic_rg_consolidated.tm
+  SHA256 f3dc937be5142525d6d298d28b1c638dceba3a3b6726aeab94747c044848145d
+- fermionic_rg_consolidated.pdf (not committed)
+  SHA256 804188b248678a5d19fb23181f1dcbce41fd166b6a576f348e53725e5c5de3ba
+
+Addendum, 7 November 2026 (evening): moved to stochfieldsopedia
+---------------------------------------------------------------
+- Moved to stochfieldsopedia and renamed long-range-symplectic-fermions.tm,
+  with this record and a new verification record,
+  long-range-symplectic-fermions-verification.txt.
+- Converted to the repository's digest conventions. No mathematical
+  content changed.
+  - Style: <tuple|article|number-long-article|british|preview-ref|
+    stochfieldsopedia>.
+  - Displays: 16 align* and 3 gather* became equation* with eq-table
+    (gather* centred). Six align with a single number became equation with
+    eq-table, labels after the table; the numbers are unchanged. The
+    gather with two separately numbered rows became an align with a
+    centred column. One align with two numbers is kept.
+  - Tables: 3 hand-bordered tabular* became data-table, centred.
+  - key-result around Theorem 2.1 (thm:global).
+  - Bibliography: bib-list|99.
+  - Contents: paragraph entries hidden (paragraph-toc), as in the
+    Wilson-Fisher digest.
+- Checks: three typesetting passes, the text of the last two identical,
+  no ?? or [?]; 71 pages. The first pages, the key result, the ledger
+  and the table pages were rendered and inspected.
+
+Files
+- long-range-symplectic-fermions.tm
+  SHA256 31c00befe46d61106d4e26511dd04df0fbf9d5d5f98c0dc3a62e8dd288c8ba92
+- long-range-symplectic-fermions.pdf (not committed)
+  SHA256 e928303d4ae80fca305b32f7182a9ad1a0c57c1760acdffaf0a13f71cf403f2a
