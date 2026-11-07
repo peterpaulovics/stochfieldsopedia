@@ -1,0 +1,81 @@
+---
+name: stochfieldsopedia-texmacs
+description: Conventions of the stochfieldsopedia repository for its GNU TeXmacs digests (the .tm accounts of the massive fractional quartic, massive sine-Gordon and scalar Wilson–Fisher models, with their audit and verification records). Use together with the generic TeXmacs skill in ~/.claude/skills/texmacs (and the user-level texmacs-personal skill) whenever a .tm file of this repository is read, written, converted or typeset.
+---
+
+# TeXmacs in stochfieldsopedia
+
+The generic guide and scripts are the **texmacs skill**, installed at the
+user level as `~/.claude/skills/texmacs`, a clone of
+<https://github.com/mgubi/texmacs-skill>. Read its `SKILL.md` first; this
+file only adds what is specific to this repository.
+
+- **Check that it is present.** If `~/.claude/skills/texmacs/SKILL.md` is
+  missing, tell the user and suggest
+  `git clone https://github.com/mgubi/texmacs-skill ~/.claude/skills/texmacs`.
+- Keeping it updated and contributing improvements back are described in
+  the skill itself ("Keeping this skill up to date").
+
+## Relation to ai-stochfields
+
+The digests were split out of the `ai-stochfields` repository
+(<https://github.com/mgubi/ai-stochfields>, 7 November 2026), with their
+history. They are accounts of sources that remain there; locally the two
+repositories are sibling folders, so the sources are under
+`../ai-stochfields/`. The index of the digests (scope and review records of
+each account) is the "Stochfieldsopedia" section of
+`../ai-stochfields/README.md`.
+
+## Conventions of this repository
+
+- The "Conventions (mandatory)" of the generic skill apply, in particular:
+  slanted inequalities `\<leqslant\>`/`\<geqslant\>`; upright
+  differentials `\<mathd\>x` and derivative operators `\<mathD\>` instead
+  of the letters `d`, `D`; `<nbsp>` between a word and every
+  `cite`/`reference`/`eqref`; every bracket pair in maths an `around`. Check them before delivering (`scan.py`, `around_pairs.py`,
+  `nbsp.py -n` on the stree dump; a grep for `\<leq\>`/`\<geq\>`).
+- Style references: the documents in
+  `../ai-stochfields/field-equations/lectures-L4-L6/`.
+- Digests (`*.tm` at the top level): style
+  `<style|<tuple|article|number-long-article|british|preview-ref>>`, TeX Gyre
+  Pagella 11pt, A4, 26mm margins; parts carry labels `part:…` and are cited
+  as `Part<nbsp><reference|part:…>`. Bibliography as `<section*|References>`
+  with `<\bib-list|99>` and short alphabetic keys (`<bibitem*|BMS03><label|bib-BMS03>`).
+  The curated bibliography for the scalar critical model is
+  `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
+  new entries against arXiv or the publisher.
+- Every digest has an audit record and a verification record
+  (`*audit.txt`, `*verification.txt`; `audit.txt` and `verification.txt`
+  belong to the fractional quartic digest). After a change: typeset
+  three genuine passes (delete the PDF before each, or use `tm-typeset` from
+  the skill's `dump.scm`), check that the text of the last two passes is
+  identical and that there is no `??` or `[?]`, render and look at the
+  changed pages, then append a dated addendum and the SHA256 of the `.tm`
+  and the PDF (the PDF is not committed). Update the digest index in
+  `../ai-stochfields/README.md`.
+- Edit `.tm` files with Python (`latin-1`), as exact replacements that must
+  match exactly once; after an stree round-trip (which rewraps lines) match
+  with whitespace-insensitive patterns. Do line-anchored edits (from review
+  reports) before any stree round-trip.
+- Mathematical review is done by independent read-only reviewer agents, each
+  on a line range, who then write edit scripts for their own range; the
+  scripts are applied in sequence by the main agent.
+
+## Lessons from these documents
+
+- The LaTeX import of
+  `../ai-stochfields/field-equations/continuous_rg_scalar_proof.tex`
+  numbered the `\notag` rows of 66 `align` blocks; the fix compared each
+  block with the source and removed 82 numbers (Wilson–Fisher digest audit,
+  4 November 2026).
+- In the Wilson–Fisher manuscript `\mathscr` and `\mathcal` letters denote
+  different operators: keep `<with|mode|text|font|cal*|F>` distinct from
+  `<cal-F>`.
+- The importer dropped the last key of multi-key citations in the digests:
+  compare citations with the source.
+
+## The user's TeXmacs resources
+
+The user's personal conventions and resources (website and max-html plugin,
+stationery, reference talk) are in the user-level skill `texmacs-personal`
+(`~/.claude/skills/texmacs-personal`).
