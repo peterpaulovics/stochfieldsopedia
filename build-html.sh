@@ -35,6 +35,11 @@ for f in glob.glob(sys.argv[1] + '/*.tm'):
     t, n = re.subn(r'(<style\|<tuple\|[^>]*\bstochfieldsopedia)>', r'\1|stochfieldsopedia-html>', s, count=1)
     if n != 1:
         sys.exit('no stochfieldsopedia style in ' + f)
+    # script letters: the documents write <with|mode|text|font|cal*|X>
+    # (the PDF fonts have no script alphabet), which the MathJax export
+    # writes as \text{X}; <with|math-font|cal*|X> exports as \mathscr{X}.
+    t = re.sub(r'<with\|mode\|text\|font\|cal\*\|([^<>|]*)>',
+               r'<with|math-font|cal*|\1>', t)
     open(f, 'w', encoding='latin-1', newline='').write(t)
 EOF
 

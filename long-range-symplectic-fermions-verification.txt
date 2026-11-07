@@ -139,3 +139,15 @@ Addendum, 7 November 2026 (evening)
     (script X) are exported as \text{X}, so they appear upright in the
     HTML. The PDF is correct.
 - SHA256 of the .tm: 06cf24444f690a2d8c47b995a2822034cbd4eb378cca252aa70972985a84662a
+
+Addendum, 7 November 2026 (night)
+---------------------------------
+- Script letters in the HTML: build-html.sh now rewrites, in its copies,
+  <with|mode|text|font|cal*|X> as <with|math-font|cal*|X>.
+- The MathJax export writes this as \mathscr{X}: 149 letters in this
+  account and 230 in the Wilson-Fisher one.
+- Checks:
+  - no \text{X} is left;
+  - MathJax renders all 14884 formulas of the collection;
+  - the script letters were inspected in the key result.
+- The documents and PDFs are unchanged.

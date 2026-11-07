@@ -85,7 +85,10 @@ The script, for each document:
 1. copies the document to a temporary folder;
 2. adds the package `stochfieldsopedia-html` to its style there (so the
    documents and their PDF style are not changed);
-3. exports it with MathJax to `html/<name>.html`. Links `x.tm#label`
+3. rewrites the script letters `<with|mode|text|font|cal*|X>` (used because
+   the PDF fonts have no script alphabet) as `<with|math-font|cal*|X>`,
+   which the MathJax export writes as `\mathscr{X}`;
+4. exports it with MathJax to `html/<name>.html`. Links `x.tm#label`
    between the documents become `x.html#label`.
 
 It then copies `max-html.css`, `max-html.js` (from the plugin),
@@ -119,8 +122,5 @@ fixes to the export belong in the `max-html` plugin.
 
 ### Known limitations
 
-- Script letters, written `<with|mode|text|font|cal*|X>` in the documents,
-  are exported as `\text{X}` and appear upright in the HTML. The PDFs are
-  correct.
 - The headless PDF export writes no clickable links to web pages; external
   links work in the HTML only.

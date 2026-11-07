@@ -90,8 +90,9 @@ each account) is the "Stochfieldsopedia" section of
   resources and the `.txt` records next to the pages, and links
   `x.tm#label` become `x.html#label`. Typeset the documents first. Check
   the result with the skill's `mathjax-check` and a link/anchor check.
-  Script letters `<with|mode|text|font|cal*|X>` export as `\text{X}`
-  (upright).
+  Script letters `<with|mode|text|font|cal*|X>` would export as
+  `\text{X}` (upright); the script rewrites them in its copies as
+  `<with|math-font|cal*|X>`, which exports as `\mathscr{X}`.
 - Every digest has an audit record and a verification record
   (`*audit.txt`, `*verification.txt`; `audit.txt` and `verification.txt`
   belong to the fractional quartic digest). After a change: typeset
