@@ -60,6 +60,15 @@ each account) is the "Stochfieldsopedia" section of
     `<with|par-mode|center|<data-table|…>>`, or inside an `equation` when
     it carries a number. Not `tabular*` with hand-set borders.
   - **`key-result`** around the headline theorem of each digest only.
+  - **Palette:** `palette-accent` (red, `#8c1c13`), `palette-tint`
+    (key-result background) and `palette-muted` (grey). `strong` is
+    redefined in the accent colour, so the title, all headings and the
+    names of theorems and proofs follow it; so do the bold TOC entries.
+    Change colours only there; never hard-code a colour in a digest, and
+    use `<strong|…>` (not `<with|font-series|bold|…>`) for emphasis that
+    should carry the accent.
+  - **Table of contents:** as in the SISSA notes, smaller (`toc-size`) and
+    in two columns (`toc-columns`); its entries regenerate on typesetting.
   The curated bibliography for the scalar critical model is
   `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
   new entries against arXiv or the publisher.

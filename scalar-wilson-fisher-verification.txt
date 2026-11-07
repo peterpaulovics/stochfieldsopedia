@@ -137,3 +137,15 @@ Changed pages rendered and inspected. Text bounds on all 173 pages
 within 72-523 pt horizontally (one inline formula at 71.9 pt, as before).
 4c3b0c10b45450759a8e08901a45a070f8790e01ed0f9a649f602923fc9c5eea  scalar-wilson-fisher.tm
 46c85e1faf931554a202b36c37244a11141ea80bcce8e3074eaf616327c6c41a  scalar-wilson-fisher.pdf (not committed)
+
+Style package update, 7 November 2026: a palette based on one red
+(palette-accent #8c1c13), carried by strong and hence by the title, the
+headings, the names of theorems and proofs and the bold table-of-contents
+entries; the table of contents is smaller and in two columns, as in the
+SISSA lecture notes. Labels and equation numbers unchanged. Three
+typesetting passes, text stable, no unresolved references. Text bounds
+within 72-523 pt except the right column of the table of contents, whose
+page numbers end at 523.6 pt, as in the lecture notes' two-column table of
+contents. 174 pages.
+c87b5397582d8775e336818e5e3aa79fd18afd8d699bb4700b11e22413fbfe6b  scalar-wilson-fisher.tm
+08c42a060030fcba674f3bbcfb24be70ee5cb18e6d8808ccc02e8b05a3e68fa9  scalar-wilson-fisher.pdf (not committed)

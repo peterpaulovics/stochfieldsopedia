@@ -40,29 +40,29 @@
   <new-page*>
 
   <\table-of-contents|toc>
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|I<space|2spc>Results
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|I<space|2spc>Results
     and proof architecture> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-1><vspace|1fn>
+    <no-break><pageref|auto-1><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|1<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>The
     result in one view> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-2><vspace|0.5fn>
+    <no-break><pageref|auto-2><vspace|0.2fn>
 
     <with|par-left|1tab|Common notation and stochastic conventions
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-3>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|2<space|2spc>Precise
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>Precise
     theorem and admitted class> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-4><vspace|0.5fn>
+    <no-break><pageref|auto-4><vspace|0.2fn>
 
     <with|par-left|1tab|2.1<space|2spc>Norms, admissibility and the main
     theorem <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-5>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|3<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>The
     architecture of the proof> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-6><vspace|0.5fn>
+    <no-break><pageref|auto-6><vspace|0.2fn>
 
     <with|par-left|1tab|3.1<space|2spc>Physical admission and the scalar
     covariance comparison <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -88,9 +88,9 @@
     identification <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-12>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|4<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
     role of the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-13><vspace|0.5fn>
+    <no-break><pageref|auto-13><vspace|0.2fn>
 
     <with|par-left|1tab|4.1<space|2spc>Exact field and forecast equations at
     finite cutoff <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -108,47 +108,47 @@
     non-Gaussianity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-17>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|II<space|2spc>Exact
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|II<space|2spc>Exact
     equations and scalar covariance> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18><vspace|1fn>
+    <no-break><pageref|auto-18><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|5<space|2spc>Physical
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Physical
     finite cores and the Polchinski force>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19><vspace|0.5fn>
+    <no-break><pageref|auto-19><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|6<space|2spc>Forecast
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Forecast
     coordinates and the Wetterich force equation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-20><vspace|0.5fn>
+    <no-break><pageref|auto-20><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|7<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>The
     scale field equation and its noise bound>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.5fn>
+    <no-break><pageref|auto-21><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|8<space|2spc>Fractional
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Fractional
     heat regulator and continuous rescaling>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-22><vspace|0.5fn>
+    <no-break><pageref|auto-22><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|9<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>The
     scalar covariance comparison and centered moments>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23><vspace|0.5fn>
+    <no-break><pageref|auto-23><vspace|0.2fn>
 
     <with|par-left|1tab|9.1<space|2spc>The physical response is dominated by
     its value at zero <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-24>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|III<space|2spc>Construction
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>Construction
     of the critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25><vspace|1fn>
+    <no-break><pageref|auto-25><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|10<space|2spc>Physical
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Physical
     mass selection on a prescribed finite horizon>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.5fn>
+    <no-break><pageref|auto-26><vspace|0.2fn>
 
     <with|par-left|1tab|10.1<space|2spc>The physical thermal charge and its
     exact equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -158,10 +158,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-28>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|11<space|2spc>Scalar
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Scalar
     boundary comparison and uniqueness of the selected mass>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29><vspace|0.5fn>
+    <no-break><pageref|auto-29><vspace|0.2fn>
 
     <with|par-left|1tab|11.1<space|2spc>The initial bare mass has a
     transverse thermal derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -175,10 +175,10 @@
     terminal weight <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-32>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|12<space|2spc>Nonlinear
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Nonlinear
     physical limits on expanding moving cores>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-33><vspace|0.5fn>
+    <no-break><pageref|auto-33><vspace|0.2fn>
 
     <with|par-left|1tab|12.1<space|2spc>Cell averages and retained heat
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -200,10 +200,10 @@
     physical flow <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-38>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|13<space|2spc>Continuum
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Continuum
     comparison and rigidity of the critical flow>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-39><vspace|0.5fn>
+    <no-break><pageref|auto-39><vspace|0.2fn>
 
     <with|par-left|1tab|13.1<space|2spc>The admitted continuum class
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -225,10 +225,10 @@
     fixed point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-44>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|14<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>The
     phase-fixed Gaussian\UWilson\UFisher connection>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-45><vspace|0.5fn>
+    <no-break><pageref|auto-45><vspace|0.2fn>
 
     <with|par-left|1tab|14.1<space|2spc>The phase determines a global
     relative profile <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -246,15 +246,15 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-49>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|IV<space|2spc>Massless
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|IV<space|2spc>Massless
     laws and their stochastic realization>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-50><vspace|1fn>
+    <no-break><pageref|auto-50><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|15<space|2spc>Continuous
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Continuous
     infrared removal at the stationary endpoint>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-51><vspace|0.5fn>
+    <no-break><pageref|auto-51><vspace|0.2fn>
 
     <with|par-left|1tab|15.1<space|2spc>A Riesz bound from the signed
     covariance equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -268,15 +268,15 @@
     regulator scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-54>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|16<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>The
     massless connecting family and actual prior sequences>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-55><vspace|0.5fn>
+    <no-break><pageref|auto-55><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|17<space|2spc>A
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>A
     direct heat-precision field\Uforce realization>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-56><vspace|0.5fn>
+    <no-break><pageref|auto-56><vspace|0.2fn>
 
     <with|par-left|1tab|17.1<space|2spc>Observation fields and the
     retained-heat input <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -290,99 +290,99 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-59>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|18<space|2spc>Quantitative
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>Quantitative
     massless non-Gaussianity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-60><vspace|0.5fn>
+    <no-break><pageref|auto-60><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|V<space|2spc>Technical
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|V<space|2spc>Technical
     estimates I: the completed reference>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-61><vspace|1fn>
+    <no-break><pageref|auto-61><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|19<space|2spc>Approximate
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Approximate
     forecasts for a general increasing precision>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-62><vspace|0.5fn>
+    <no-break><pageref|auto-62><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|20<space|2spc>Exact
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>Exact
     one-loop decomposition in field variables>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-63><vspace|0.5fn>
+    <no-break><pageref|auto-63><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|21<space|2spc>Linear
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|21<space|2spc>Linear
     Gaussian transport in field variables>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-64><vspace|0.5fn>
+    <no-break><pageref|auto-64><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|22<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|22<space|2spc>The
     first causal spatial profile and its quadratic companion>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-65><vspace|0.5fn>
+    <no-break><pageref|auto-65><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|23<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|23<space|2spc>The
     combined profile: field coercivity and response obstruction>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-66><vspace|0.5fn>
+    <no-break><pageref|auto-66><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|24<space|2spc>A
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|24<space|2spc>A
     global completion with positive forecast response>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-67><vspace|0.5fn>
+    <no-break><pageref|auto-67><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|25<space|2spc>Spatial
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|25<space|2spc>Spatial
     response and comparison for the completed reference>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-68><vspace|0.5fn>
+    <no-break><pageref|auto-68><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|26<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|26<space|2spc>The
     exact defect of the completed reference>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-69><vspace|0.5fn>
+    <no-break><pageref|auto-69><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|27<space|2spc>A
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|27<space|2spc>A
     weak spatial kernel norm for critical stability>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-70><vspace|0.5fn>
+    <no-break><pageref|auto-70><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|28<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|28<space|2spc>The
     weak force norm and relevant charges>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-71><vspace|0.5fn>
+    <no-break><pageref|auto-71><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|29<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|29<space|2spc>The
     moving completion has a cubic weak force defect>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-72><vspace|0.5fn>
+    <no-break><pageref|auto-72><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|30<space|2spc>Cubic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|30<space|2spc>Cubic
     force bounds for the local resolvent remainder>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-73><vspace|0.5fn>
+    <no-break><pageref|auto-73><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|31<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|31<space|2spc>The
     nonlinear loop term in force variables>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-74><vspace|0.5fn>
+    <no-break><pageref|auto-74><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|32<space|2spc>A
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|32<space|2spc>A
     rooted cubic bound for the complete reference defect>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-75><vspace|0.5fn>
+    <no-break><pageref|auto-75><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|33<space|2spc>Phase-fixed
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|33<space|2spc>Phase-fixed
     inversion of the slow scalar direction>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-76><vspace|0.5fn>
+    <no-break><pageref|auto-76><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|VI<space|2spc>Technical
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VI<space|2spc>Technical
     estimates II: physical tensor transport>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-77><vspace|1fn>
+    <no-break><pageref|auto-77><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|34<space|2spc>Intrinsic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|34<space|2spc>Intrinsic
     cumulant transport in physical forecast coordinates>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-78><vspace|0.5fn>
+    <no-break><pageref|auto-78><vspace|0.2fn>
 
     <with|par-left|1tab|34.1<space|2spc>A commuting derivative frame on
     forecast fields <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -396,10 +396,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-81>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|35<space|2spc>Critical
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|35<space|2spc>Critical
     spatial bounds from the physical susceptibility>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-82><vspace|0.5fn>
+    <no-break><pageref|auto-82><vspace|0.2fn>
 
     <with|par-left|1tab|35.1<space|2spc>A signed covariance equation in field
     coordinates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -413,10 +413,10 @@
     smoothed external tests <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-85>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|36<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|36<space|2spc>The
     moving heat chart and an interacting stable tensor bound>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-86><vspace|0.5fn>
+    <no-break><pageref|auto-86><vspace|0.2fn>
 
     <with|par-left|1tab|36.1<space|2spc>Fields, test directions and changing
     cell volume <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -430,10 +430,10 @@
     estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-89>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|37<space|2spc>Polynomial
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|37<space|2spc>Polynomial
     reception in intrinsic field coordinates>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-90><vspace|0.5fn>
+    <no-break><pageref|auto-90><vspace|0.2fn>
 
     <with|par-left|1tab|37.1<space|2spc>A local weight and its stochastic
     reception <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -443,10 +443,10 @@
     multiplier <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-92>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|38<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|38<space|2spc>The
     reference mean map and reception of its defect>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-93><vspace|0.5fn>
+    <no-break><pageref|auto-93><vspace|0.2fn>
 
     <with|par-left|1tab|38.1<space|2spc>A global bounded mean map and its
     smooth inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -456,10 +456,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-95>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|39<space|2spc>Nonlinear
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|39<space|2spc>Nonlinear
     spatial contractions in the intrinsic chart>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-96><vspace|0.5fn>
+    <no-break><pageref|auto-96><vspace|0.2fn>
 
     <with|par-left|1tab|39.1<space|2spc>Uniform coarse kernels for the
     completed reference <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -473,10 +473,10 @@
     exact physical forecast <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-99>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|40<space|2spc>Relevant
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|40<space|2spc>Relevant
     projections and Gaussian stability in the intrinsic chart>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-100><vspace|0.5fn>
+    <no-break><pageref|auto-100><vspace|0.2fn>
 
     <with|par-left|1tab|40.1<space|2spc>Compatible tensors and the Gaussian
     coordinate process <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -494,15 +494,15 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-104>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|41<space|2spc>Comparing
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|41<space|2spc>Comparing
     physical and Gaussian intrinsic transport>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-105><vspace|0.5fn>
+    <no-break><pageref|auto-105><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|42<space|2spc>Intrinsic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|42<space|2spc>Intrinsic
     charge feedback and the averaged Hessian>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-106><vspace|0.5fn>
+    <no-break><pageref|auto-106><vspace|0.2fn>
 
     <with|par-left|1tab|42.1<space|2spc>Reference tensors close to their
     Gaussian values <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -524,20 +524,20 @@
     stable averaged Hessian <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-111>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|43<space|2spc>Conditional
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|43<space|2spc>Conditional
     preservation of the full cubic residual bound>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-112><vspace|0.5fn>
+    <no-break><pageref|auto-112><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|VII<space|2spc>Technical
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VII<space|2spc>Technical
     estimates III: physical cutoffs and comparison>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-113><vspace|1fn>
+    <no-break><pageref|auto-113><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|44<space|2spc>Gaussian
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|44<space|2spc>Gaussian
     projection on the physical moving cutoffs>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-114><vspace|0.5fn>
+    <no-break><pageref|auto-114><vspace|0.2fn>
 
     <with|par-left|1tab|44.1<space|2spc>Affine transport and its physical
     cell factors <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -555,10 +555,10 @@
     local Gaussian limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-118>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|45<space|2spc>Reference
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|45<space|2spc>Reference
     forcing on the physical moving cores>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-119><vspace|0.5fn>
+    <no-break><pageref|auto-119><vspace|0.2fn>
 
     <with|par-left|1tab|45.1<space|2spc>The actual loop kernels and the
     transported profile <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -572,10 +572,10 @@
     moving cutoffs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-122>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|46<space|2spc>Causal
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|46<space|2spc>Causal
     matching on the physical moving cores>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-123><vspace|0.5fn>
+    <no-break><pageref|auto-123><vspace|0.2fn>
 
     <with|par-left|1tab|46.1<space|2spc>Uniform charge calculus with moving
     averaging <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -589,9 +589,9 @@
     joint bootstrap <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-126>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|47<space|2spc>Physical
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|47<space|2spc>Physical
     entry from unit-mesh quartic data> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-127><vspace|0.5fn>
+    <no-break><pageref|auto-127><vspace|0.2fn>
 
     <with|par-left|1tab|47.1<space|2spc>A uniform perturbation bound with the
     spatial kernels retained <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -601,10 +601,10 @@
     initial coordinates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-129>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|48<space|2spc>Continuous
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|48<space|2spc>Continuous
     startup from the physical initial data>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-130><vspace|0.5fn>
+    <no-break><pageref|auto-130><vspace|0.2fn>
 
     <with|par-left|1tab|48.1<space|2spc>The finite physical family and
     continuation of its coordinates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -618,10 +618,10 @@
     arbitrary times <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-133>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|49<space|2spc>Averaged
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|49<space|2spc>Averaged
     physical coordinates and weak scalar comparison>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-134><vspace|0.5fn>
+    <no-break><pageref|auto-134><vspace|0.2fn>
 
     <with|par-left|1tab|49.1<space|2spc>A weak intrinsic norm and its
     Gaussian evolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -639,10 +639,10 @@
     physical differences <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-138>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|50<space|2spc>Nonlinear
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|50<space|2spc>Nonlinear
     weak transport on the selected physical cores>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-139><vspace|0.5fn>
+    <no-break><pageref|auto-139><vspace|0.2fn>
 
     <with|par-left|1tab|50.1<space|2spc>The comparison norm and averaged
     physical background <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -668,9 +668,9 @@
     and relevant forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-145>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|References>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-146><vspace|0.5fn>
+    <no-break><pageref|auto-146><vspace|0.2fn>
   </table-of-contents>
 
   <new-page*>
@@ -16024,90 +16024,90 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|I|6>>
-    <associate|auto-10|<tuple|3.4|13>>
-    <associate|auto-100|<tuple|40|117>>
-    <associate|auto-101|<tuple|40.1|117>>
-    <associate|auto-102|<tuple|40.2|118>>
-    <associate|auto-103|<tuple|40.3|119>>
-    <associate|auto-104|<tuple|40.4|121>>
-    <associate|auto-105|<tuple|41|122>>
-    <associate|auto-106|<tuple|42|124>>
-    <associate|auto-107|<tuple|42.1|124>>
-    <associate|auto-108|<tuple|42.2|125>>
-    <associate|auto-109|<tuple|42.3|126>>
-    <associate|auto-11|<tuple|3.5|14>>
-    <associate|auto-110|<tuple|42.4|127>>
-    <associate|auto-111|<tuple|42.5|128>>
-    <associate|auto-112|<tuple|43|129>>
-    <associate|auto-113|<tuple|VII|132>>
-    <associate|auto-114|<tuple|44|132>>
-    <associate|auto-115|<tuple|44.1|132>>
-    <associate|auto-116|<tuple|44.2|133>>
-    <associate|auto-117|<tuple|44.3|134>>
-    <associate|auto-118|<tuple|44.4|136>>
-    <associate|auto-119|<tuple|45|137>>
-    <associate|auto-12|<tuple|3.6|14>>
-    <associate|auto-120|<tuple|45.1|138>>
-    <associate|auto-121|<tuple|45.2|140>>
-    <associate|auto-122|<tuple|45.3|142>>
-    <associate|auto-123|<tuple|46|144>>
-    <associate|auto-124|<tuple|46.1|144>>
+    <associate|auto-1|<tuple|I|5>>
+    <associate|auto-10|<tuple|3.4|12>>
+    <associate|auto-100|<tuple|40|118>>
+    <associate|auto-101|<tuple|40.1|118>>
+    <associate|auto-102|<tuple|40.2|119>>
+    <associate|auto-103|<tuple|40.3|120>>
+    <associate|auto-104|<tuple|40.4|122>>
+    <associate|auto-105|<tuple|41|123>>
+    <associate|auto-106|<tuple|42|125>>
+    <associate|auto-107|<tuple|42.1|125>>
+    <associate|auto-108|<tuple|42.2|126>>
+    <associate|auto-109|<tuple|42.3|127>>
+    <associate|auto-11|<tuple|3.5|13>>
+    <associate|auto-110|<tuple|42.4|128>>
+    <associate|auto-111|<tuple|42.5|129>>
+    <associate|auto-112|<tuple|43|130>>
+    <associate|auto-113|<tuple|VII|133>>
+    <associate|auto-114|<tuple|44|133>>
+    <associate|auto-115|<tuple|44.1|133>>
+    <associate|auto-116|<tuple|44.2|134>>
+    <associate|auto-117|<tuple|44.3|135>>
+    <associate|auto-118|<tuple|44.4|137>>
+    <associate|auto-119|<tuple|45|138>>
+    <associate|auto-12|<tuple|3.6|13>>
+    <associate|auto-120|<tuple|45.1|139>>
+    <associate|auto-121|<tuple|45.2|141>>
+    <associate|auto-122|<tuple|45.3|143>>
+    <associate|auto-123|<tuple|46|145>>
+    <associate|auto-124|<tuple|46.1|145>>
     <associate|auto-125|<tuple|46.2|147>>
-    <associate|auto-126|<tuple|46.3|148>>
-    <associate|auto-127|<tuple|47|149>>
+    <associate|auto-126|<tuple|46.3|149>>
+    <associate|auto-127|<tuple|47|150>>
     <associate|auto-128|<tuple|47.1|150>>
-    <associate|auto-129|<tuple|47.2|151>>
-    <associate|auto-13|<tuple|4|14>>
+    <associate|auto-129|<tuple|47.2|152>>
+    <associate|auto-13|<tuple|4|13>>
     <associate|auto-130|<tuple|48|153>>
-    <associate|auto-131|<tuple|48.1|153>>
-    <associate|auto-132|<tuple|48.2|154>>
-    <associate|auto-133|<tuple|48.3|156>>
-    <associate|auto-134|<tuple|49|157>>
-    <associate|auto-135|<tuple|49.1|157>>
-    <associate|auto-136|<tuple|49.2|159>>
-    <associate|auto-137|<tuple|49.3|160>>
-    <associate|auto-138|<tuple|49.4|162>>
+    <associate|auto-131|<tuple|48.1|154>>
+    <associate|auto-132|<tuple|48.2|155>>
+    <associate|auto-133|<tuple|48.3|157>>
+    <associate|auto-134|<tuple|49|158>>
+    <associate|auto-135|<tuple|49.1|158>>
+    <associate|auto-136|<tuple|49.2|160>>
+    <associate|auto-137|<tuple|49.3|161>>
+    <associate|auto-138|<tuple|49.4|163>>
     <associate|auto-139|<tuple|50|164>>
-    <associate|auto-14|<tuple|4.1|14>>
+    <associate|auto-14|<tuple|4.1|13>>
     <associate|auto-140|<tuple|50.1|164>>
-    <associate|auto-141|<tuple|50.2|165>>
-    <associate|auto-142|<tuple|50.3|166>>
+    <associate|auto-141|<tuple|50.2|166>>
+    <associate|auto-142|<tuple|50.3|167>>
     <associate|auto-143|<tuple|50.4|168>>
     <associate|auto-144|<tuple|50.5|169>>
-    <associate|auto-145|<tuple|50.6|170>>
+    <associate|auto-145|<tuple|50.6|171>>
     <associate|auto-146|<tuple|50.18|172>>
-    <associate|auto-15|<tuple|4.2|15>>
-    <associate|auto-16|<tuple|4.3|15>>
-    <associate|auto-17|<tuple|4.4|16>>
-    <associate|auto-18|<tuple|II|17>>
-    <associate|auto-19|<tuple|5|17>>
-    <associate|auto-2|<tuple|1|6>>
-    <associate|auto-20|<tuple|6|17>>
-    <associate|auto-21|<tuple|7|19>>
-    <associate|auto-22|<tuple|8|19>>
-    <associate|auto-23|<tuple|9|20>>
-    <associate|auto-24|<tuple|9.1|21>>
-    <associate|auto-25|<tuple|III|24>>
-    <associate|auto-26|<tuple|10|24>>
-    <associate|auto-27|<tuple|10.1|24>>
-    <associate|auto-28|<tuple|10.2|25>>
-    <associate|auto-29|<tuple|11|27>>
-    <associate|auto-3|<tuple|7|8>>
-    <associate|auto-30|<tuple|11.1|27>>
-    <associate|auto-31|<tuple|11.2|28>>
-    <associate|auto-32|<tuple|11.3|29>>
-    <associate|auto-33|<tuple|12|31>>
-    <associate|auto-34|<tuple|12.1|31>>
+    <associate|auto-15|<tuple|4.2|14>>
+    <associate|auto-16|<tuple|4.3|14>>
+    <associate|auto-17|<tuple|4.4|15>>
+    <associate|auto-18|<tuple|II|16>>
+    <associate|auto-19|<tuple|5|16>>
+    <associate|auto-2|<tuple|1|5>>
+    <associate|auto-20|<tuple|6|16>>
+    <associate|auto-21|<tuple|7|18>>
+    <associate|auto-22|<tuple|8|18>>
+    <associate|auto-23|<tuple|9|19>>
+    <associate|auto-24|<tuple|9.1|20>>
+    <associate|auto-25|<tuple|III|23>>
+    <associate|auto-26|<tuple|10|23>>
+    <associate|auto-27|<tuple|10.1|23>>
+    <associate|auto-28|<tuple|10.2|24>>
+    <associate|auto-29|<tuple|11|26>>
+    <associate|auto-3|<tuple|7|7>>
+    <associate|auto-30|<tuple|11.1|26>>
+    <associate|auto-31|<tuple|11.2|27>>
+    <associate|auto-32|<tuple|11.3|28>>
+    <associate|auto-33|<tuple|12|30>>
+    <associate|auto-34|<tuple|12.1|30>>
     <associate|auto-35|<tuple|12.2|32>>
     <associate|auto-36|<tuple|12.3|34>>
     <associate|auto-37|<tuple|12.4|36>>
-    <associate|auto-38|<tuple|12.5|38>>
+    <associate|auto-38|<tuple|12.5|37>>
     <associate|auto-39|<tuple|13|38>>
-    <associate|auto-4|<tuple|2|9>>
-    <associate|auto-40|<tuple|13.1|39>>
-    <associate|auto-41|<tuple|13.2|39>>
-    <associate|auto-42|<tuple|13.3|41>>
+    <associate|auto-4|<tuple|2|8>>
+    <associate|auto-40|<tuple|13.1|38>>
+    <associate|auto-41|<tuple|13.2|38>>
+    <associate|auto-42|<tuple|13.3|40>>
     <associate|auto-43|<tuple|13.4|41>>
     <associate|auto-44|<tuple|13.5|42>>
     <associate|auto-45|<tuple|14|44>>
@@ -16115,7 +16115,7 @@
     <associate|auto-47|<tuple|14.2|44>>
     <associate|auto-48|<tuple|14.3|46>>
     <associate|auto-49|<tuple|14.4|48>>
-    <associate|auto-5|<tuple|2.1|9>>
+    <associate|auto-5|<tuple|2.1|8>>
     <associate|auto-50|<tuple|IV|50>>
     <associate|auto-51|<tuple|15|50>>
     <associate|auto-52|<tuple|15.1|50>>
@@ -16126,7 +16126,7 @@
     <associate|auto-57|<tuple|17.1|58>>
     <associate|auto-58|<tuple|17.2|60>>
     <associate|auto-59|<tuple|17.3|62>>
-    <associate|auto-6|<tuple|3|12>>
+    <associate|auto-6|<tuple|3|11>>
     <associate|auto-60|<tuple|18|65>>
     <associate|auto-61|<tuple|V|68>>
     <associate|auto-62|<tuple|19|68>>
@@ -16137,50 +16137,50 @@
     <associate|auto-67|<tuple|24|76>>
     <associate|auto-68|<tuple|25|78>>
     <associate|auto-69|<tuple|26|80>>
-    <associate|auto-7|<tuple|3.1|12>>
+    <associate|auto-7|<tuple|3.1|11>>
     <associate|auto-70|<tuple|27|81>>
     <associate|auto-71|<tuple|28|82>>
     <associate|auto-72|<tuple|29|83>>
-    <associate|auto-73|<tuple|30|85>>
-    <associate|auto-74|<tuple|31|87>>
-    <associate|auto-75|<tuple|32|88>>
+    <associate|auto-73|<tuple|30|86>>
+    <associate|auto-74|<tuple|31|88>>
+    <associate|auto-75|<tuple|32|89>>
     <associate|auto-76|<tuple|33|93>>
-    <associate|auto-77|<tuple|VI|94>>
-    <associate|auto-78|<tuple|34|94>>
-    <associate|auto-79|<tuple|34.1|94>>
-    <associate|auto-8|<tuple|3.2|13>>
-    <associate|auto-80|<tuple|34.2|95>>
-    <associate|auto-81|<tuple|34.3|96>>
-    <associate|auto-82|<tuple|35|98>>
-    <associate|auto-83|<tuple|35.1|98>>
-    <associate|auto-84|<tuple|35.2|99>>
-    <associate|auto-85|<tuple|35.3|101>>
-    <associate|auto-86|<tuple|36|102>>
-    <associate|auto-87|<tuple|36.1|102>>
-    <associate|auto-88|<tuple|36.2|104>>
-    <associate|auto-89|<tuple|36.3|104>>
-    <associate|auto-9|<tuple|3.3|13>>
-    <associate|auto-90|<tuple|37|106>>
-    <associate|auto-91|<tuple|37.1|106>>
-    <associate|auto-92|<tuple|37.2|107>>
-    <associate|auto-93|<tuple|38|108>>
-    <associate|auto-94|<tuple|38.1|109>>
-    <associate|auto-95|<tuple|38.2|111>>
-    <associate|auto-96|<tuple|39|113>>
-    <associate|auto-97|<tuple|39.1|113>>
-    <associate|auto-98|<tuple|39.2|114>>
-    <associate|auto-99|<tuple|39.3|116>>
-    <associate|bib-ABBD26|<tuple|ABBD26|173>>
-    <associate|bib-Abd07|<tuple|Abd07|172>>
-    <associate|bib-BCG23|<tuple|BCG23|172>>
-    <associate|bib-BD98|<tuple|BD98|172>>
-    <associate|bib-BG20|<tuple|BG20|172>>
-    <associate|bib-BG21|<tuple|BG21|172>>
-    <associate|bib-BG23|<tuple|BG23|172>>
-    <associate|bib-BGL14|<tuple|BGL14|173>>
-    <associate|bib-BGM04|<tuple|BGM04|172>>
+    <associate|auto-77|<tuple|VI|95>>
+    <associate|auto-78|<tuple|34|95>>
+    <associate|auto-79|<tuple|34.1|95>>
+    <associate|auto-8|<tuple|3.2|12>>
+    <associate|auto-80|<tuple|34.2|96>>
+    <associate|auto-81|<tuple|34.3|97>>
+    <associate|auto-82|<tuple|35|99>>
+    <associate|auto-83|<tuple|35.1|99>>
+    <associate|auto-84|<tuple|35.2|100>>
+    <associate|auto-85|<tuple|35.3|102>>
+    <associate|auto-86|<tuple|36|103>>
+    <associate|auto-87|<tuple|36.1|103>>
+    <associate|auto-88|<tuple|36.2|105>>
+    <associate|auto-89|<tuple|36.3|105>>
+    <associate|auto-9|<tuple|3.3|12>>
+    <associate|auto-90|<tuple|37|107>>
+    <associate|auto-91|<tuple|37.1|107>>
+    <associate|auto-92|<tuple|37.2|109>>
+    <associate|auto-93|<tuple|38|110>>
+    <associate|auto-94|<tuple|38.1|110>>
+    <associate|auto-95|<tuple|38.2|112>>
+    <associate|auto-96|<tuple|39|114>>
+    <associate|auto-97|<tuple|39.1|114>>
+    <associate|auto-98|<tuple|39.2|115>>
+    <associate|auto-99|<tuple|39.3|117>>
+    <associate|bib-ABBD26|<tuple|ABBD26|174>>
+    <associate|bib-Abd07|<tuple|Abd07|173>>
+    <associate|bib-BCG23|<tuple|BCG23|173>>
+    <associate|bib-BD98|<tuple|BD98|173>>
+    <associate|bib-BG20|<tuple|BG20|173>>
+    <associate|bib-BG21|<tuple|BG21|173>>
+    <associate|bib-BG23|<tuple|BG23|173>>
+    <associate|bib-BGL14|<tuple|BGL14|174>>
+    <associate|bib-BGM04|<tuple|BGM04|173>>
     <associate|bib-BMS03|<tuple|BMS03|172>>
-    <associate|bib-CJN23|<tuple|CJN23|173>>
+    <associate|bib-CJN23|<tuple|CJN23|174>>
     <associate|bib-DFG25|<tuple|DFG25|173>>
     <associate|bib-DGR23|<tuple|DGR23|173>>
     <associate|bib-DSS23|<tuple|DSS23|173>>
@@ -16188,233 +16188,233 @@
     <associate|bib-Duc25b|<tuple|Duc25b|173>>
     <associate|bib-Eld13|<tuple|Eld13|173>>
     <associate|bib-FKG71|<tuple|FKG71|173>>
-    <associate|bib-GM24|<tuple|GM24|172>>
-    <associate|bib-Kal21|<tuple|Kal21|173>>
-    <associate|bib-LSW17|<tuple|LSW17|172>>
-    <associate|bib-Pol84|<tuple|Pol84|172>>
-    <associate|bib-RY99|<tuple|RY99|173>>
-    <associate|bib-Sla18|<tuple|Sla18|172>>
+    <associate|bib-GM24|<tuple|GM24|173>>
+    <associate|bib-Kal21|<tuple|Kal21|174>>
+    <associate|bib-LSW17|<tuple|LSW17|173>>
+    <associate|bib-Pol84|<tuple|Pol84|173>>
+    <associate|bib-RY99|<tuple|RY99|174>>
+    <associate|bib-Sla18|<tuple|Sla18|173>>
     <associate|bib-WF72|<tuple|WF72|172>>
     <associate|bib-WK74|<tuple|WK74|172>>
-    <associate|bib-Wet93|<tuple|Wet93|172>>
+    <associate|bib-Wet93|<tuple|Wet93|173>>
     <associate|cor:causal-profile|<tuple|22.4|73>>
     <associate|cor:continuum-wilson-fisher-fixed-point|<tuple|13.5|43>>
     <associate|cor:full-reference-forcing|<tuple|32.4|92>>
-    <associate|cor:intrinsic-charge-preservation|<tuple|42.7|128>>
-    <associate|cor:intrinsic-response-carrier|<tuple|34.3|96>>
-    <associate|cor:intrinsic-susceptibility-recovery|<tuple|43.2|130>>
+    <associate|cor:intrinsic-charge-preservation|<tuple|42.7|129>>
+    <associate|cor:intrinsic-response-carrier|<tuple|34.3|97>>
+    <associate|cor:intrinsic-susceptibility-recovery|<tuple|43.2|131>>
     <associate|cor:moving-joint-bootstrap|<tuple|46.6|149>>
-    <associate|cor:moving-matched-feedback|<tuple|46.5|148>>
-    <associate|cor:physical-centered-moments|<tuple|9.2|23>>
-    <associate|cor:physical-entire-critical-flow|<tuple|12.6|38>>
-    <associate|cor:physical-functional-comparison|<tuple|50.11|171>>
+    <associate|cor:moving-matched-feedback|<tuple|46.5|149>>
+    <associate|cor:physical-centered-moments|<tuple|9.2|22>>
+    <associate|cor:physical-entire-critical-flow|<tuple|12.6|37>>
+    <associate|cor:physical-functional-comparison|<tuple|50.11|172>>
     <associate|cor:physical-heat-field-identity|<tuple|17.4|64>>
     <associate|cor:physical-horizon-compatibility|<tuple|11.6|30>>
     <associate|cor:physical-selected-future|<tuple|10.4|26>>
-    <associate|cor:physical-selected-mass-unique|<tuple|11.5|30>>
+    <associate|cor:physical-selected-mass-unique|<tuple|11.5|29>>
     <associate|cor:physical-weak-green|<tuple|50.8|170>>
-    <associate|cor:physical-weak-thermal-future|<tuple|49.8|163>>
+    <associate|cor:physical-weak-thermal-future|<tuple|49.8|164>>
     <associate|cor:profile-coercive|<tuple|23.2|75>>
-    <associate|cor:unit-entry-mass-faces|<tuple|47.3|152>>
-    <associate|def:main-admitted-class|<tuple|2.1|10>>
+    <associate|cor:unit-entry-mass-faces|<tuple|47.3|153>>
+    <associate|def:main-admitted-class|<tuple|2.1|9>>
     <associate|eq:approx-coordinate|<tuple|19.3|68>>
     <associate|eq:bounded-profile-hessian|<tuple|25.4|79>>
     <associate|eq:causal-profile|<tuple|22.8|73>>
     <associate|eq:coarse-reference-vertices|<tuple|32.1|89>>
-    <associate|eq:complete-defect|<tuple|26.1|80>>
-    <associate|eq:completed-reference|<tuple|24.2|76>>
+    <associate|eq:complete-defect|<tuple|26.1|81>>
+    <associate|eq:completed-reference|<tuple|24.2|77>>
     <associate|eq:completed-response|<tuple|24.5|77>>
     <associate|eq:completion-hessian|<tuple|24.6|77>>
-    <associate|eq:completion-mass|<tuple|24.3|76>>
+    <associate|eq:completion-mass|<tuple|24.3|77>>
     <associate|eq:completion-scales|<tuple|24.1|76>>
-    <associate|eq:completion-second|<tuple|24.4|76>>
-    <associate|eq:completion-time-derivative|<tuple|24.7|77>>
-    <associate|eq:continuum-admitted-class|<tuple|2.3|10>>
+    <associate|eq:completion-second|<tuple|24.4|77>>
+    <associate|eq:completion-time-derivative|<tuple|24.7|78>>
+    <associate|eq:continuum-admitted-class|<tuple|2.3|9>>
     <associate|eq:continuum-average-coordinate|<tuple|13.3|39>>
-    <associate|eq:continuum-background-budget|<tuple|13.1|39>>
+    <associate|eq:continuum-background-budget|<tuple|13.1|38>>
     <associate|eq:continuum-bare-coordinate-semigroup|<tuple|13.2|39>>
     <associate|eq:continuum-fixed-point-coordinates|<tuple|13.9|43>>
     <associate|eq:continuum-physical-comparison|<tuple|13.6|41>>
-    <associate|eq:continuum-rigidity-triangle|<tuple|13.8|43>>
-    <associate|eq:continuum-score-variance|<tuple|13.5|41>>
+    <associate|eq:continuum-rigidity-triangle|<tuple|13.8|42>>
+    <associate|eq:continuum-score-variance|<tuple|13.5|40>>
     <associate|eq:continuum-second-response|<tuple|13.4|39>>
     <associate|eq:continuum-thermal-comparison|<tuple|13.7|41>>
     <associate|eq:defect|<tuple|19.2|68>>
-    <associate|eq:ds|<tuple|7.1|19>>
-    <associate|eq:error-fbsde|<tuple|19.4|68>>
+    <associate|eq:ds|<tuple|7.1|18>>
+    <associate|eq:error-fbsde|<tuple|19.4|69>>
     <associate|eq:exact-remainder|<tuple|20.4|70>>
     <associate|eq:field-background-norm|<tuple|28.1|82>>
     <associate|eq:force-loop-factors|<tuple|31.2|88>>
     <associate|eq:force-loop-identity|<tuple|31.1|88>>
-    <associate|eq:force-loop-split|<tuple|32.4|89>>
+    <associate|eq:force-loop-split|<tuple|32.4|90>>
     <associate|eq:force-projector|<tuple|28.4|83>>
     <associate|eq:force-reconstruction|<tuple|28.3|83>>
-    <associate|eq:forecast|<tuple|6.1|18>>
-    <associate|eq:forecast-cone-doubling|<tuple|9.3|22>>
-    <associate|eq:forecast-pde|<tuple|6.4|18>>
-    <associate|eq:forecast-response|<tuple|6.2|18>>
-    <associate|eq:forecast-sde|<tuple|6.3|18>>
+    <associate|eq:forecast|<tuple|6.1|17>>
+    <associate|eq:forecast-cone-doubling|<tuple|9.3|21>>
+    <associate|eq:forecast-pde|<tuple|6.4|17>>
+    <associate|eq:forecast-response|<tuple|6.2|17>>
+    <associate|eq:forecast-sde|<tuple|6.3|17>>
     <associate|eq:full-reference-forcing|<tuple|32.8|92>>
-    <associate|eq:gaussian-covariance|<tuple|21.2|70>>
+    <associate|eq:gaussian-covariance|<tuple|21.2|71>>
     <associate|eq:innovation|<tuple|19.1|68>>
-    <associate|eq:intrinsic-additive-noise|<tuple|37.7|107>>
-    <associate|eq:intrinsic-amplitude-norm|<tuple|36.7|104>>
-    <associate|eq:intrinsic-averaged-evolution|<tuple|40.8|119>>
-    <associate|eq:intrinsic-averaged-feedback|<tuple|42.10|127>>
-    <associate|eq:intrinsic-averaged-residual-mild|<tuple|42.9|126>>
-    <associate|eq:intrinsic-charge-error|<tuple|42.13|127>>
-    <associate|eq:intrinsic-charge-velocity|<tuple|42.12|127>>
-    <associate|eq:intrinsic-coarse-fine-gluing|<tuple|39.4|114>>
-    <associate|eq:intrinsic-coarse-kernels|<tuple|35.7|101>>
-    <associate|eq:intrinsic-coordinate-comparison|<tuple|41.3|122>>
-    <associate|eq:intrinsic-coordinate-contraction|<tuple|37.3|106>>
-    <associate|eq:intrinsic-coordinate-moments|<tuple|37.4|106>>
-    <associate|eq:intrinsic-cosh-barrier|<tuple|35.5|100>>
-    <associate|eq:intrinsic-cosh-inequality|<tuple|35.4|99>>
-    <associate|eq:intrinsic-covariance-evolution|<tuple|35.1|98>>
-    <associate|eq:intrinsic-covariance-moments|<tuple|35.3|99>>
-    <associate|eq:intrinsic-cumulant-recursion|<tuple|34.2|94>>
-    <associate|eq:intrinsic-feedback-defect|<tuple|42.14|128>>
-    <associate|eq:intrinsic-fifth-residual-products|<tuple|39.9|116>>
-    <associate|eq:intrinsic-fifth-stability|<tuple|36.9|105>>
-    <associate|eq:intrinsic-force-third|<tuple|34.4|95>>
-    <associate|eq:intrinsic-fourth-comparison|<tuple|34.11|96>>
-    <associate|eq:intrinsic-frame|<tuple|34.1|94>>
-    <associate|eq:intrinsic-free-compensation|<tuple|40.9|119>>
-    <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|118>>
-    <associate|eq:intrinsic-free-response|<tuple|40.1|117>>
-    <associate|eq:intrinsic-full-lower-bounds|<tuple|43.2|129>>
-    <associate|eq:intrinsic-full-radius|<tuple|43.1|129>>
-    <associate|eq:intrinsic-gaussian-background|<tuple|41.1|122>>
-    <associate|eq:intrinsic-gaussian-background-small|<tuple|41.2|122>>
-    <associate|eq:intrinsic-gaussian-lower|<tuple|40.11|121>>
-    <associate|eq:intrinsic-gaussian-residual|<tuple|42.8|126>>
-    <associate|eq:intrinsic-gaussian-stability|<tuple|40.10|119>>
-    <associate|eq:intrinsic-generator|<tuple|34.3|94>>
-    <associate|eq:intrinsic-heat-chart|<tuple|36.2|102>>
-    <associate|eq:intrinsic-heated-carrier|<tuple|36.6|104>>
-    <associate|eq:intrinsic-heated-duhamel|<tuple|36.5|103>>
-    <associate|eq:intrinsic-heated-forecast|<tuple|36.3|102>>
-    <associate|eq:intrinsic-heated-response|<tuple|36.4|103>>
-    <associate|eq:intrinsic-hessian-feedback|<tuple|42.15|128>>
-    <associate|eq:intrinsic-interpolation|<tuple|35.6|101>>
-    <associate|eq:intrinsic-jet-hierarchy|<tuple|34.5|95>>
-    <associate|eq:intrinsic-kernel-gluing|<tuple|39.3|114>>
-    <associate|eq:intrinsic-leading-velocities|<tuple|42.11|127>>
-    <associate|eq:intrinsic-low-forcing|<tuple|34.6|95>>
-    <associate|eq:intrinsic-moving-affine|<tuple|44.1|132>>
-    <associate|eq:intrinsic-moving-averaging|<tuple|44.4|133>>
-    <associate|eq:intrinsic-moving-evolution|<tuple|44.2|132>>
-    <associate|eq:intrinsic-moving-gap|<tuple|44.8|135>>
-    <associate|eq:intrinsic-moving-gaussian-limit|<tuple|44.10|137>>
-    <associate|eq:intrinsic-moving-generator|<tuple|44.3|132>>
-    <associate|eq:intrinsic-moving-heat|<tuple|36.1|102>>
-    <associate|eq:intrinsic-moving-projection|<tuple|44.6|135>>
-    <associate|eq:intrinsic-moving-residual-mild|<tuple|44.9|136>>
-    <associate|eq:intrinsic-moving-splitting|<tuple|44.5|133>>
-    <associate|eq:intrinsic-moving-stable-mild|<tuple|44.7|135>>
-    <associate|eq:intrinsic-multiplier-spatial-tail|<tuple|39.6|115>>
-    <associate|eq:intrinsic-multiplier-time-factors|<tuple|39.5|115>>
-    <associate|eq:intrinsic-pair-duhamel|<tuple|34.12|97>>
-    <associate|eq:intrinsic-pair-generator|<tuple|34.9|96>>
-    <associate|eq:intrinsic-pair-hierarchy|<tuple|34.10|96>>
-    <associate|eq:intrinsic-parameter-matrix|<tuple|42.3|124>>
-    <associate|eq:intrinsic-parameter-modes|<tuple|42.2|124>>
-    <associate|eq:intrinsic-physical-residual|<tuple|39.8|116>>
-    <associate|eq:intrinsic-poly-large|<tuple|37.6|106>>
-    <associate|eq:intrinsic-poly-u|<tuple|37.5|106>>
-    <associate|eq:intrinsic-poly-weight|<tuple|37.1|106>>
-    <associate|eq:intrinsic-polynomial-lower|<tuple|40.12|121>>
-    <associate|eq:intrinsic-principal-bound|<tuple|36.8|105>>
-    <associate|eq:intrinsic-reference-coarse|<tuple|39.1|113>>
-    <associate|eq:intrinsic-reference-comparison|<tuple|34.13|97>>
-    <associate|eq:intrinsic-reference-fine|<tuple|42.1|124>>
-    <associate|eq:intrinsic-reference-gaussian-difference|<tuple|42.4|124>>
-    <associate|eq:intrinsic-reference-killed-vertex|<tuple|39.2|113>>
-    <associate|eq:intrinsic-relevant-projection|<tuple|40.7|119>>
-    <associate|eq:intrinsic-residual-nonlinearity|<tuple|42.7|126>>
-    <associate|eq:intrinsic-response-background-insertion|<tuple|41.5|123>>
-    <associate|eq:intrinsic-response-carrier|<tuple|34.8|96>>
-    <associate|eq:intrinsic-root-moderation|<tuple|37.2|106>>
-    <associate|eq:intrinsic-spatial-multiplier|<tuple|39.7|115>>
-    <associate|eq:intrinsic-stationary-covariance|<tuple|40.2|117>>
-    <associate|eq:intrinsic-stationary-split|<tuple|40.3|117>>
-    <associate|eq:intrinsic-strong-norm|<tuple|40.4|118>>
-    <associate|eq:intrinsic-susceptibility-margin|<tuple|43.6|130>>
-    <associate|eq:intrinsic-susceptibility-recovery|<tuple|43.5|130>>
-    <associate|eq:intrinsic-susceptibility-strip|<tuple|35.2|99>>
-    <associate|eq:intrinsic-tensor-duhamel|<tuple|34.7|95>>
-    <associate|eq:intrinsic-tensor-gaussian-comparison|<tuple|41.4|123>>
-    <associate|eq:intrinsic-unmatched-forcing|<tuple|42.5|125>>
-    <associate|eq:intrinsic-velocity-free-bounds|<tuple|42.6|125>>
-    <associate|eq:intrinsic-weighted-large|<tuple|37.10|108>>
-    <associate|eq:intrinsic-weighted-principal|<tuple|37.9|108>>
-    <associate|eq:intrinsic-weighted-tensor-norm|<tuple|37.8|107>>
-    <associate|eq:intrinsic-wick-modes|<tuple|40.6|119>>
-    <associate|eq:intrinsic-window-inequality|<tuple|43.3|130>>
-    <associate|eq:intrinsic-window-initial|<tuple|43.4|130>>
-    <associate|eq:kinetic-scaling|<tuple|8.2|19>>
-    <associate|eq:linear-semigroup|<tuple|21.3|70>>
+    <associate|eq:intrinsic-additive-noise|<tuple|37.7|108>>
+    <associate|eq:intrinsic-amplitude-norm|<tuple|36.7|105>>
+    <associate|eq:intrinsic-averaged-evolution|<tuple|40.8|120>>
+    <associate|eq:intrinsic-averaged-feedback|<tuple|42.10|128>>
+    <associate|eq:intrinsic-averaged-residual-mild|<tuple|42.9|127>>
+    <associate|eq:intrinsic-charge-error|<tuple|42.13|129>>
+    <associate|eq:intrinsic-charge-velocity|<tuple|42.12|128>>
+    <associate|eq:intrinsic-coarse-fine-gluing|<tuple|39.4|115>>
+    <associate|eq:intrinsic-coarse-kernels|<tuple|35.7|102>>
+    <associate|eq:intrinsic-coordinate-comparison|<tuple|41.3|123>>
+    <associate|eq:intrinsic-coordinate-contraction|<tuple|37.3|107>>
+    <associate|eq:intrinsic-coordinate-moments|<tuple|37.4|107>>
+    <associate|eq:intrinsic-cosh-barrier|<tuple|35.5|101>>
+    <associate|eq:intrinsic-cosh-inequality|<tuple|35.4|100>>
+    <associate|eq:intrinsic-covariance-evolution|<tuple|35.1|99>>
+    <associate|eq:intrinsic-covariance-moments|<tuple|35.3|100>>
+    <associate|eq:intrinsic-cumulant-recursion|<tuple|34.2|95>>
+    <associate|eq:intrinsic-feedback-defect|<tuple|42.14|129>>
+    <associate|eq:intrinsic-fifth-residual-products|<tuple|39.9|117>>
+    <associate|eq:intrinsic-fifth-stability|<tuple|36.9|106>>
+    <associate|eq:intrinsic-force-third|<tuple|34.4|96>>
+    <associate|eq:intrinsic-fourth-comparison|<tuple|34.11|97>>
+    <associate|eq:intrinsic-frame|<tuple|34.1|95>>
+    <associate|eq:intrinsic-free-compensation|<tuple|40.9|120>>
+    <associate|eq:intrinsic-free-kernel-principal|<tuple|40.5|120>>
+    <associate|eq:intrinsic-free-response|<tuple|40.1|118>>
+    <associate|eq:intrinsic-full-lower-bounds|<tuple|43.2|130>>
+    <associate|eq:intrinsic-full-radius|<tuple|43.1|130>>
+    <associate|eq:intrinsic-gaussian-background|<tuple|41.1|123>>
+    <associate|eq:intrinsic-gaussian-background-small|<tuple|41.2|123>>
+    <associate|eq:intrinsic-gaussian-lower|<tuple|40.11|122>>
+    <associate|eq:intrinsic-gaussian-residual|<tuple|42.8|127>>
+    <associate|eq:intrinsic-gaussian-stability|<tuple|40.10|121>>
+    <associate|eq:intrinsic-generator|<tuple|34.3|95>>
+    <associate|eq:intrinsic-heat-chart|<tuple|36.2|103>>
+    <associate|eq:intrinsic-heated-carrier|<tuple|36.6|105>>
+    <associate|eq:intrinsic-heated-duhamel|<tuple|36.5|104>>
+    <associate|eq:intrinsic-heated-forecast|<tuple|36.3|103>>
+    <associate|eq:intrinsic-heated-response|<tuple|36.4|104>>
+    <associate|eq:intrinsic-hessian-feedback|<tuple|42.15|129>>
+    <associate|eq:intrinsic-interpolation|<tuple|35.6|102>>
+    <associate|eq:intrinsic-jet-hierarchy|<tuple|34.5|96>>
+    <associate|eq:intrinsic-kernel-gluing|<tuple|39.3|115>>
+    <associate|eq:intrinsic-leading-velocities|<tuple|42.11|128>>
+    <associate|eq:intrinsic-low-forcing|<tuple|34.6|96>>
+    <associate|eq:intrinsic-moving-affine|<tuple|44.1|133>>
+    <associate|eq:intrinsic-moving-averaging|<tuple|44.4|134>>
+    <associate|eq:intrinsic-moving-evolution|<tuple|44.2|133>>
+    <associate|eq:intrinsic-moving-gap|<tuple|44.8|136>>
+    <associate|eq:intrinsic-moving-gaussian-limit|<tuple|44.10|138>>
+    <associate|eq:intrinsic-moving-generator|<tuple|44.3|133>>
+    <associate|eq:intrinsic-moving-heat|<tuple|36.1|103>>
+    <associate|eq:intrinsic-moving-projection|<tuple|44.6|136>>
+    <associate|eq:intrinsic-moving-residual-mild|<tuple|44.9|137>>
+    <associate|eq:intrinsic-moving-splitting|<tuple|44.5|134>>
+    <associate|eq:intrinsic-moving-stable-mild|<tuple|44.7|136>>
+    <associate|eq:intrinsic-multiplier-spatial-tail|<tuple|39.6|116>>
+    <associate|eq:intrinsic-multiplier-time-factors|<tuple|39.5|116>>
+    <associate|eq:intrinsic-pair-duhamel|<tuple|34.12|98>>
+    <associate|eq:intrinsic-pair-generator|<tuple|34.9|97>>
+    <associate|eq:intrinsic-pair-hierarchy|<tuple|34.10|97>>
+    <associate|eq:intrinsic-parameter-matrix|<tuple|42.3|125>>
+    <associate|eq:intrinsic-parameter-modes|<tuple|42.2|125>>
+    <associate|eq:intrinsic-physical-residual|<tuple|39.8|117>>
+    <associate|eq:intrinsic-poly-large|<tuple|37.6|107>>
+    <associate|eq:intrinsic-poly-u|<tuple|37.5|107>>
+    <associate|eq:intrinsic-poly-weight|<tuple|37.1|107>>
+    <associate|eq:intrinsic-polynomial-lower|<tuple|40.12|122>>
+    <associate|eq:intrinsic-principal-bound|<tuple|36.8|106>>
+    <associate|eq:intrinsic-reference-coarse|<tuple|39.1|114>>
+    <associate|eq:intrinsic-reference-comparison|<tuple|34.13|98>>
+    <associate|eq:intrinsic-reference-fine|<tuple|42.1|125>>
+    <associate|eq:intrinsic-reference-gaussian-difference|<tuple|42.4|126>>
+    <associate|eq:intrinsic-reference-killed-vertex|<tuple|39.2|114>>
+    <associate|eq:intrinsic-relevant-projection|<tuple|40.7|120>>
+    <associate|eq:intrinsic-residual-nonlinearity|<tuple|42.7|127>>
+    <associate|eq:intrinsic-response-background-insertion|<tuple|41.5|124>>
+    <associate|eq:intrinsic-response-carrier|<tuple|34.8|97>>
+    <associate|eq:intrinsic-root-moderation|<tuple|37.2|107>>
+    <associate|eq:intrinsic-spatial-multiplier|<tuple|39.7|116>>
+    <associate|eq:intrinsic-stationary-covariance|<tuple|40.2|118>>
+    <associate|eq:intrinsic-stationary-split|<tuple|40.3|118>>
+    <associate|eq:intrinsic-strong-norm|<tuple|40.4|119>>
+    <associate|eq:intrinsic-susceptibility-margin|<tuple|43.6|131>>
+    <associate|eq:intrinsic-susceptibility-recovery|<tuple|43.5|131>>
+    <associate|eq:intrinsic-susceptibility-strip|<tuple|35.2|100>>
+    <associate|eq:intrinsic-tensor-duhamel|<tuple|34.7|96>>
+    <associate|eq:intrinsic-tensor-gaussian-comparison|<tuple|41.4|124>>
+    <associate|eq:intrinsic-unmatched-forcing|<tuple|42.5|127>>
+    <associate|eq:intrinsic-velocity-free-bounds|<tuple|42.6|127>>
+    <associate|eq:intrinsic-weighted-large|<tuple|37.10|109>>
+    <associate|eq:intrinsic-weighted-principal|<tuple|37.9|109>>
+    <associate|eq:intrinsic-weighted-tensor-norm|<tuple|37.8|109>>
+    <associate|eq:intrinsic-wick-modes|<tuple|40.6|120>>
+    <associate|eq:intrinsic-window-inequality|<tuple|43.3|131>>
+    <associate|eq:intrinsic-window-initial|<tuple|43.4|131>>
+    <associate|eq:kinetic-scaling|<tuple|8.2|18>>
+    <associate|eq:linear-semigroup|<tuple|21.3|71>>
     <associate|eq:linearized|<tuple|21.1|70>>
-    <associate|eq:local-remainder-comparison|<tuple|30.4|86>>
-    <associate|eq:local-remainder-force|<tuple|30.3|86>>
+    <associate|eq:local-remainder-comparison|<tuple|30.4|87>>
+    <associate|eq:local-remainder-force|<tuple|30.3|87>>
     <associate|eq:local-remainder-tv|<tuple|30.2|86>>
     <associate|eq:local-resolvent-jets|<tuple|30.1|86>>
     <associate|eq:loop-coefficients|<tuple|20.1|69>>
     <associate|eq:loop-split-resolvents|<tuple|32.7|91>>
-    <associate|eq:main-connection-bounds|<tuple|2.4|11>>
-    <associate|eq:main-direct-budget|<tuple|2.2|10>>
-    <associate|eq:moreau|<tuple|6.5|18>>
-    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|145>>
-    <associate|eq:moving-causal-charges|<tuple|46.1|144>>
-    <associate|eq:moving-causal-matching|<tuple|46.9|147>>
-    <associate|eq:moving-core-cutoff-identity|<tuple|45.14|143>>
+    <associate|eq:main-connection-bounds|<tuple|2.4|10>>
+    <associate|eq:main-direct-budget|<tuple|2.2|9>>
+    <associate|eq:moreau|<tuple|6.5|17>>
+    <associate|eq:moving-averaging-time-multiplier|<tuple|46.5|146>>
+    <associate|eq:moving-causal-charges|<tuple|46.1|145>>
+    <associate|eq:moving-causal-matching|<tuple|46.9|148>>
+    <associate|eq:moving-core-cutoff-identity|<tuple|45.14|144>>
     <associate|eq:moving-cubic-profile-charge|<tuple|46.7|146>>
-    <associate|eq:moving-field-covariance-bounds|<tuple|45.2|138>>
-    <associate|eq:moving-field-evolution|<tuple|45.3|139>>
-    <associate|eq:moving-local-chart|<tuple|46.4|145>>
-    <associate|eq:moving-loop-coefficients|<tuple|45.1|138>>
-    <associate|eq:moving-matched-feedback|<tuple|46.12|148>>
-    <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|148>>
-    <associate|eq:moving-matching-comparison|<tuple|46.10|147>>
-    <associate|eq:moving-matching-derivative|<tuple|46.11|147>>
-    <associate|eq:moving-memory-comparison|<tuple|46.2|144>>
-    <associate|eq:moving-profile-charge-time|<tuple|46.8|146>>
-    <associate|eq:moving-profile-measures|<tuple|45.5|139>>
-    <associate|eq:moving-profile-memory|<tuple|45.8|140>>
-    <associate|eq:moving-profile-moments|<tuple|45.7|139>>
-    <associate|eq:moving-profile-positive|<tuple|45.6|139>>
-    <associate|eq:moving-reference-defect|<tuple|45.12|142>>
+    <associate|eq:moving-field-covariance-bounds|<tuple|45.2|139>>
+    <associate|eq:moving-field-evolution|<tuple|45.3|140>>
+    <associate|eq:moving-local-chart|<tuple|46.4|146>>
+    <associate|eq:moving-loop-coefficients|<tuple|45.1|139>>
+    <associate|eq:moving-matched-feedback|<tuple|46.12|149>>
+    <associate|eq:moving-matched-feedback-bounds|<tuple|46.13|149>>
+    <associate|eq:moving-matching-comparison|<tuple|46.10|148>>
+    <associate|eq:moving-matching-derivative|<tuple|46.11|148>>
+    <associate|eq:moving-memory-comparison|<tuple|46.2|145>>
+    <associate|eq:moving-profile-charge-time|<tuple|46.8|147>>
+    <associate|eq:moving-profile-measures|<tuple|45.5|140>>
+    <associate|eq:moving-profile-memory|<tuple|45.8|141>>
+    <associate|eq:moving-profile-moments|<tuple|45.7|140>>
+    <associate|eq:moving-profile-positive|<tuple|45.6|140>>
+    <associate|eq:moving-reference-defect|<tuple|45.12|143>>
     <associate|eq:moving-reference-intrinsic-forcing|<tuple|45.13|143>>
     <associate|eq:moving-reference-matrix|<tuple|46.3|145>>
-    <associate|eq:moving-reference-profile|<tuple|45.4|139>>
-    <associate|eq:moving-reference-reception|<tuple|45.10|141>>
+    <associate|eq:moving-reference-profile|<tuple|45.4|140>>
+    <associate|eq:moving-reference-reception|<tuple|45.10|142>>
     <associate|eq:moving-reference-response|<tuple|45.9|141>>
-    <associate|eq:moving-reference-scalars|<tuple|45.11|142>>
-    <associate|eq:moving-reference-time-mean|<tuple|46.6|145>>
+    <associate|eq:moving-reference-scalars|<tuple|45.11|143>>
+    <associate|eq:moving-reference-time-mean|<tuple|46.6|146>>
     <associate|eq:moving-weak-bound|<tuple|29.7|85>>
     <associate|eq:moving-weak-identity|<tuple|29.6|85>>
-    <associate|eq:noise-convex|<tuple|7.2|19>>
-    <associate|eq:nonlinear-defect|<tuple|26.2|80>>
+    <associate|eq:noise-convex|<tuple|7.2|18>>
+    <associate|eq:nonlinear-defect|<tuple|26.2|81>>
     <associate|eq:one-jump-loop|<tuple|32.5|90>>
-    <associate|eq:pair-weak-jets|<tuple|29.1|83>>
-    <associate|eq:pair-weak-tail|<tuple|29.2|83>>
+    <associate|eq:pair-weak-jets|<tuple|29.1|84>>
+    <associate|eq:pair-weak-tail|<tuple|29.2|84>>
     <associate|eq:physical-average-coordinate|<tuple|50.3|165>>
-    <associate|eq:physical-averaged-beta|<tuple|49.13|162>>
-    <associate|eq:physical-averaged-coordinates|<tuple|49.9|160>>
-    <associate|eq:physical-averaged-difference-bound|<tuple|49.15|162>>
-    <associate|eq:physical-averaged-differences|<tuple|49.14|162>>
+    <associate|eq:physical-averaged-beta|<tuple|49.13|163>>
+    <associate|eq:physical-averaged-coordinates|<tuple|49.9|161>>
+    <associate|eq:physical-averaged-difference-bound|<tuple|49.15|163>>
+    <associate|eq:physical-averaged-differences|<tuple|49.14|163>>
     <associate|eq:physical-averaged-size|<tuple|49.10|161>>
     <associate|eq:physical-averaged-stable-difference|<tuple|49.16|163>>
-    <associate|eq:physical-boundary-intermediate|<tuple|11.9|30>>
+    <associate|eq:physical-boundary-intermediate|<tuple|11.9|29>>
     <associate|eq:physical-boundary-three-rows|<tuple|11.8|29>>
     <associate|eq:physical-cell-heat|<tuple|12.2|31>>
     <associate|eq:physical-cell-moderation|<tuple|12.1|31>>
-    <associate|eq:physical-centered-moments|<tuple|9.4|23>>
-    <associate|eq:physical-centered-score|<tuple|49.8|160>>
-    <associate|eq:physical-charge-expansion|<tuple|10.1|24>>
-    <associate|eq:physical-common-coupling|<tuple|11.4|28>>
-    <associate|eq:physical-common-logistic|<tuple|11.3|28>>
+    <associate|eq:physical-centered-moments|<tuple|9.4|22>>
+    <associate|eq:physical-centered-score|<tuple|49.8|161>>
+    <associate|eq:physical-charge-expansion|<tuple|10.1|23>>
+    <associate|eq:physical-common-coupling|<tuple|11.4|27>>
+    <associate|eq:physical-common-logistic|<tuple|11.3|27>>
     <associate|eq:physical-connection-bounds|<tuple|14.5|45>>
     <associate|eq:physical-connection-capped-envelopes|<tuple|14.11|48>>
     <associate|eq:physical-connection-centers|<tuple|14.3|44>>
@@ -16428,18 +16428,18 @@
     <associate|eq:physical-connection-thermal-relative|<tuple|14.13|49>>
     <associate|eq:physical-direct-compact-bound|<tuple|12.6|35>>
     <associate|eq:physical-direct-limit-bounds|<tuple|12.7|35>>
-    <associate|eq:physical-enlarged-admission|<tuple|50.16|170>>
-    <associate|eq:physical-enlarged-gaussian-gap|<tuple|50.5|165>>
-    <associate|eq:physical-enlarged-principal|<tuple|50.11|168>>
-    <associate|eq:physical-enlarged-weak-norm|<tuple|50.1|164>>
-    <associate|eq:physical-entire-critical-flow|<tuple|12.10|38>>
+    <associate|eq:physical-enlarged-admission|<tuple|50.16|171>>
+    <associate|eq:physical-enlarged-gaussian-gap|<tuple|50.5|166>>
+    <associate|eq:physical-enlarged-principal|<tuple|50.11|169>>
+    <associate|eq:physical-enlarged-weak-norm|<tuple|50.1|165>>
+    <associate|eq:physical-entire-critical-flow|<tuple|12.10|37>>
     <associate|eq:physical-entire-phase-profile|<tuple|14.1|44>>
-    <associate|eq:physical-fbsde|<tuple|5.3|17>>
-    <associate|eq:physical-finite-wick-mehler|<tuple|50.4|165>>
-    <associate|eq:physical-forecast-cone|<tuple|9.1|21>>
-    <associate|eq:physical-fourth-forcing-derivative|<tuple|50.8|167>>
-    <associate|eq:physical-fourth-paired-principal|<tuple|50.7|166>>
-    <associate|eq:physical-functional-comparison|<tuple|50.18|171>>
+    <associate|eq:physical-fbsde|<tuple|5.3|16>>
+    <associate|eq:physical-finite-wick-mehler|<tuple|50.4|166>>
+    <associate|eq:physical-forecast-cone|<tuple|9.1|20>>
+    <associate|eq:physical-fourth-forcing-derivative|<tuple|50.8|168>>
+    <associate|eq:physical-fourth-paired-principal|<tuple|50.7|167>>
+    <associate|eq:physical-functional-comparison|<tuple|50.18|172>>
     <associate|eq:physical-heat-covariance-expansion|<tuple|18.5|66>>
     <associate|eq:physical-heat-covariance-fluctuation|<tuple|18.4|66>>
     <associate|eq:physical-heat-ds|<tuple|17.16|64>>
@@ -16463,8 +16463,8 @@
     <associate|eq:physical-heat-strong-gain|<tuple|17.6|60>>
     <associate|eq:physical-heat-terminal-rate|<tuple|17.15|64>>
     <associate|eq:physical-horizon-compatibility|<tuple|11.10|30>>
-    <associate|eq:physical-initial-mass-comparison|<tuple|11.2|27>>
-    <associate|eq:physical-initial-mass-derivative|<tuple|11.1|27>>
+    <associate|eq:physical-initial-mass-comparison|<tuple|11.2|26>>
+    <associate|eq:physical-initial-mass-derivative|<tuple|11.1|26>>
     <associate|eq:physical-ir-aux-concentration|<tuple|15.8|52>>
     <associate|eq:physical-ir-band|<tuple|15.9|52>>
     <associate|eq:physical-ir-band-bound|<tuple|15.10|53>>
@@ -16478,331 +16478,331 @@
     <associate|eq:physical-ir-test-norm|<tuple|15.5|51>>
     <associate|eq:physical-ir-tilt-bound|<tuple|15.7|51>>
     <associate|eq:physical-joint-phase-regulator-limit|<tuple|16.5|56>>
-    <associate|eq:physical-laplace-test-modulus|<tuple|12.4|34>>
-    <associate|eq:physical-limit-subgaussian|<tuple|12.3|33>>
+    <associate|eq:physical-laplace-test-modulus|<tuple|12.4|33>>
+    <associate|eq:physical-limit-subgaussian|<tuple|12.3|32>>
     <associate|eq:physical-localized-increment|<tuple|12.8|36>>
     <associate|eq:physical-massless-correlation-cone|<tuple|16.6|57>>
     <associate|eq:physical-massless-phase-endpoints|<tuple|16.3|55>>
     <associate|eq:physical-massless-phase-family|<tuple|16.1|55>>
     <associate|eq:physical-massless-phase-scaling|<tuple|16.2|55>>
     <associate|eq:physical-massless-weak-fourth|<tuple|16.7|57>>
-    <associate|eq:physical-mean-increment|<tuple|9.2|21>>
+    <associate|eq:physical-mean-increment|<tuple|9.2|20>>
     <associate|eq:physical-moving-loop-conversion|<tuple|49.12|162>>
-    <associate|eq:physical-moving-wick-table|<tuple|49.11|161>>
-    <associate|eq:physical-nonlinear-mild-limit|<tuple|12.9|37>>
-    <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|169>>
+    <associate|eq:physical-moving-wick-table|<tuple|49.11|162>>
+    <associate|eq:physical-nonlinear-mild-limit|<tuple|12.9|36>>
+    <associate|eq:physical-nonlinear-weak-window|<tuple|50.13|170>>
     <associate|eq:physical-phase-loop-range|<tuple|14.4|45>>
     <associate|eq:physical-phase-reciprocal|<tuple|14.2|44>>
     <associate|eq:physical-projected-weak-equation|<tuple|50.12|169>>
     <associate|eq:physical-relative-quartic|<tuple|11.5|28>>
-    <associate|eq:physical-rooted-norm-compactness|<tuple|12.5|35>>
-    <associate|eq:physical-score-localization|<tuple|49.6|159>>
-    <associate|eq:physical-score-variance|<tuple|49.5|159>>
-    <associate|eq:physical-second-response|<tuple|50.6|166>>
+    <associate|eq:physical-rooted-norm-compactness|<tuple|12.5|34>>
+    <associate|eq:physical-score-localization|<tuple|49.6|160>>
+    <associate|eq:physical-score-variance|<tuple|49.5|160>>
+    <associate|eq:physical-second-response|<tuple|50.6|167>>
     <associate|eq:physical-selected-future|<tuple|10.7|26>>
     <associate|eq:physical-selected-mass|<tuple|10.8|26>>
-    <associate|eq:physical-selected-terminal|<tuple|10.6|25>>
-    <associate|eq:physical-terminal-comparison|<tuple|11.6|29>>
-    <associate|eq:physical-terminal-mass-comparison|<tuple|11.7|29>>
-    <associate|eq:physical-thermal-chart-margin|<tuple|10.4|25>>
-    <associate|eq:physical-thermal-evolution|<tuple|10.2|24>>
-    <associate|eq:physical-thermal-forcing|<tuple|10.3|24>>
-    <associate|eq:physical-thermal-outward|<tuple|10.5|25>>
+    <associate|eq:physical-selected-terminal|<tuple|10.6|24>>
+    <associate|eq:physical-terminal-comparison|<tuple|11.6|28>>
+    <associate|eq:physical-terminal-mass-comparison|<tuple|11.7|28>>
+    <associate|eq:physical-thermal-chart-margin|<tuple|10.4|24>>
+    <associate|eq:physical-thermal-evolution|<tuple|10.2|23>>
+    <associate|eq:physical-thermal-forcing|<tuple|10.3|23>>
+    <associate|eq:physical-thermal-outward|<tuple|10.5|24>>
     <associate|eq:physical-two-rate-coordinate|<tuple|50.10|168>>
     <associate|eq:physical-uniform-ir-jets|<tuple|16.4|56>>
-    <associate|eq:physical-weak-background|<tuple|50.2|164>>
+    <associate|eq:physical-weak-background|<tuple|50.2|165>>
     <associate|eq:physical-weak-embedding|<tuple|49.2|158>>
-    <associate|eq:physical-weak-forcing|<tuple|50.9|167>>
-    <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|158>>
+    <associate|eq:physical-weak-forcing|<tuple|50.9|168>>
+    <associate|eq:physical-weak-gaussian-gap|<tuple|49.4|159>>
     <associate|eq:physical-weak-green|<tuple|50.15|170>>
     <associate|eq:physical-weak-moments|<tuple|49.3|158>>
-    <associate|eq:physical-weak-norm|<tuple|49.1|157>>
+    <associate|eq:physical-weak-norm|<tuple|49.1|158>>
     <associate|eq:physical-weak-relevant-forcing|<tuple|50.17|171>>
     <associate|eq:physical-weak-scalar-projection|<tuple|49.7|160>>
-    <associate|eq:physical-weak-short-interval|<tuple|50.14|169>>
-    <associate|eq:physical-weak-thermal-future|<tuple|49.17|163>>
-    <associate|eq:physical-wetterich|<tuple|8.3|20>>
-    <associate|eq:polchinski-force|<tuple|5.2|17>>
-    <associate|eq:precision|<tuple|2.1|9>>
-    <associate|eq:precision-derivative|<tuple|8.1|19>>
+    <associate|eq:physical-weak-short-interval|<tuple|50.14|170>>
+    <associate|eq:physical-weak-thermal-future|<tuple|49.17|164>>
+    <associate|eq:physical-wetterich|<tuple|8.3|19>>
+    <associate|eq:polchinski-force|<tuple|5.2|16>>
+    <associate|eq:precision|<tuple|2.1|8>>
+    <associate|eq:precision-derivative|<tuple|8.1|18>>
     <associate|eq:profile-charge|<tuple|22.4|72>>
     <associate|eq:profile-coercive|<tuple|23.8|75>>
     <associate|eq:profile-covariance-sign|<tuple|23.7|75>>
-    <associate|eq:profile-jump-moments|<tuple|23.4|74>>
+    <associate|eq:profile-jump-moments|<tuple|23.4|75>>
     <associate|eq:profile-jump2|<tuple|23.2|74>>
     <associate|eq:profile-jump4|<tuple|23.1|74>>
     <associate|eq:profile-mass-shift|<tuple|23.3|74>>
     <associate|eq:profile-mild|<tuple|22.9|73>>
-    <associate|eq:profile-positive|<tuple|23.5|74>>
-    <associate|eq:profile-reference-force|<tuple|23.6|74>>
-    <associate|eq:profile-response-obstruction|<tuple|23.9|75>>
+    <associate|eq:profile-positive|<tuple|23.5|75>>
+    <associate|eq:profile-reference-force|<tuple|23.6|75>>
+    <associate|eq:profile-response-obstruction|<tuple|23.9|76>>
     <associate|eq:profile-split|<tuple|22.5|72>>
     <associate|eq:profile-symbol|<tuple|22.10|73>>
-    <associate|eq:profile-symbol-bound|<tuple|22.11|73>>
+    <associate|eq:profile-symbol-bound|<tuple|22.11|74>>
     <associate|eq:profile-wick4|<tuple|22.3|72>>
     <associate|eq:profile2-decay|<tuple|22.7|72>>
     <associate|eq:profile4-decay|<tuple|22.6|72>>
-    <associate|eq:quartic-kernel-transport|<tuple|29.5|84>>
+    <associate|eq:quartic-kernel-transport|<tuple|29.5|85>>
     <associate|eq:quartic-profile|<tuple|20.3|70>>
     <associate|eq:reference-charge-conditions|<tuple|32.9|92>>
-    <associate|eq:reference-composed-defect|<tuple|38.9|111>>
+    <associate|eq:reference-composed-defect|<tuple|38.9|113>>
     <associate|eq:reference-decomposition|<tuple|20.2|70>>
-    <associate|eq:reference-defect-density|<tuple|38.12|112>>
-    <associate|eq:reference-defect-partitions|<tuple|38.11|112>>
-    <associate|eq:reference-defect-raw-jets|<tuple|38.8|111>>
-    <associate|eq:reference-fine-norm|<tuple|29.3|84>>
-    <associate|eq:reference-heated-response-jets|<tuple|38.3|110>>
-    <associate|eq:reference-intrinsic-defect|<tuple|38.10|112>>
-    <associate|eq:reference-inverse-envelope|<tuple|38.2|109>>
-    <associate|eq:reference-inverse-tree|<tuple|38.6|110>>
-    <associate|eq:reference-mean-C4|<tuple|38.5|110>>
-    <associate|eq:reference-mean-equation|<tuple|38.1|109>>
-    <associate|eq:reference-response-density|<tuple|38.4|110>>
-    <associate|eq:reference-spatial-chain|<tuple|38.7|111>>
-    <associate|eq:reference-time-bounds|<tuple|29.4|84>>
-    <associate|eq:reference-velocity|<tuple|32.10|92>>
+    <associate|eq:reference-defect-density|<tuple|38.12|113>>
+    <associate|eq:reference-defect-partitions|<tuple|38.11|113>>
+    <associate|eq:reference-defect-raw-jets|<tuple|38.8|112>>
+    <associate|eq:reference-fine-norm|<tuple|29.3|85>>
+    <associate|eq:reference-heated-response-jets|<tuple|38.3|111>>
+    <associate|eq:reference-intrinsic-defect|<tuple|38.10|113>>
+    <associate|eq:reference-inverse-envelope|<tuple|38.2|110>>
+    <associate|eq:reference-inverse-tree|<tuple|38.6|111>>
+    <associate|eq:reference-mean-C4|<tuple|38.5|111>>
+    <associate|eq:reference-mean-equation|<tuple|38.1|110>>
+    <associate|eq:reference-response-density|<tuple|38.4|111>>
+    <associate|eq:reference-spatial-chain|<tuple|38.7|112>>
+    <associate|eq:reference-time-bounds|<tuple|29.4|85>>
+    <associate|eq:reference-velocity|<tuple|32.10|93>>
     <associate|eq:reference-velocity-denominator|<tuple|32.12|93>>
     <associate|eq:reference-velocity-split|<tuple|32.11|93>>
     <associate|eq:remainder-ball|<tuple|20.5|70>>
-    <associate|eq:rescaled-action|<tuple|8.4|20>>
-    <associate|eq:rescaled-force|<tuple|8.5|20>>
-    <associate|eq:response-base|<tuple|25.2|78>>
-    <associate|eq:response-derivative|<tuple|25.5|79>>
+    <associate|eq:rescaled-action|<tuple|8.4|19>>
+    <associate|eq:rescaled-force|<tuple|8.5|19>>
+    <associate|eq:response-base|<tuple|25.2|79>>
+    <associate|eq:response-derivative|<tuple|25.5|80>>
     <associate|eq:response-majorant|<tuple|25.3|79>>
     <associate|eq:response-moments|<tuple|25.1|78>>
     <associate|eq:response-translation|<tuple|32.2|89>>
     <associate|eq:rooted-nonlinear-loop|<tuple|32.6|91>>
-    <associate|eq:smooth-relative-hessian|<tuple|26.3|80>>
-    <associate|eq:startup-entry-time|<tuple|48.8|156>>
-    <associate|eq:startup-initial-window|<tuple|48.5|155>>
-    <associate|eq:startup-linear-window|<tuple|48.9|156>>
-    <associate|eq:startup-physical-family|<tuple|48.1|153>>
-    <associate|eq:startup-quadratic|<tuple|48.4|155>>
-    <associate|eq:startup-quartic-error|<tuple|48.6|155>>
-    <associate|eq:startup-short|<tuple|48.2|154>>
-    <associate|eq:startup-small-coefficients|<tuple|48.3|154>>
-    <associate|eq:startup-transient|<tuple|48.7|156>>
+    <associate|eq:smooth-relative-hessian|<tuple|26.3|81>>
+    <associate|eq:startup-entry-time|<tuple|48.8|157>>
+    <associate|eq:startup-initial-window|<tuple|48.5|156>>
+    <associate|eq:startup-linear-window|<tuple|48.9|157>>
+    <associate|eq:startup-physical-family|<tuple|48.1|154>>
+    <associate|eq:startup-quadratic|<tuple|48.4|156>>
+    <associate|eq:startup-quartic-error|<tuple|48.6|156>>
+    <associate|eq:startup-short|<tuple|48.2|155>>
+    <associate|eq:startup-small-coefficients|<tuple|48.3|155>>
+    <associate|eq:startup-transient|<tuple|48.7|157>>
     <associate|eq:stationary-increments|<tuple|22.1|71>>
     <associate|eq:translation-resolvent-jets|<tuple|32.3|89>>
-    <associate|eq:unit-entry-charges|<tuple|47.9|152>>
-    <associate|eq:unit-entry-coordinates|<tuple|47.7|151>>
-    <associate|eq:unit-entry-law|<tuple|47.1|149>>
-    <associate|eq:unit-entry-local-moments|<tuple|47.4|150>>
-    <associate|eq:unit-entry-quadratic|<tuple|47.6|151>>
-    <associate|eq:unit-entry-response|<tuple|47.3|150>>
+    <associate|eq:unit-entry-charges|<tuple|47.9|153>>
+    <associate|eq:unit-entry-coordinates|<tuple|47.7|152>>
+    <associate|eq:unit-entry-law|<tuple|47.1|150>>
+    <associate|eq:unit-entry-local-moments|<tuple|47.4|151>>
+    <associate|eq:unit-entry-quadratic|<tuple|47.6|152>>
+    <associate|eq:unit-entry-response|<tuple|47.3|151>>
     <associate|eq:unit-entry-second-parameter|<tuple|47.2|150>>
     <associate|eq:unit-entry-susceptibility|<tuple|47.8|152>>
-    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|150>>
-    <associate|eq:weak-force-norm|<tuple|28.2|82>>
-    <associate|eq:weak-test-norm|<tuple|27.1|81>>
-    <associate|eq:wetterich|<tuple|6.6|18>>
+    <associate|eq:unit-entry-tree-recursion|<tuple|47.5|151>>
+    <associate|eq:weak-force-norm|<tuple|28.2|83>>
+    <associate|eq:weak-test-norm|<tuple|27.1|82>>
+    <associate|eq:wetterich|<tuple|6.6|17>>
     <associate|eq:wick-biquartic|<tuple|22.2|72>>
     <associate|eq:wick-modes|<tuple|21.5|71>>
     <associate|eq:wick-variance|<tuple|21.4|71>>
-    <associate|eq:wilson-convolution|<tuple|5.1|17>>
-    <associate|lem:completion-moments|<tuple|24.1|76>>
+    <associate|eq:wilson-convolution|<tuple|5.1|16>>
+    <associate|lem:completion-moments|<tuple|24.1|77>>
     <associate|lem:continuum-coordinate-realization|<tuple|13.1|39>>
-    <associate|lem:continuum-score-comparison|<tuple|13.2|41>>
+    <associate|lem:continuum-score-comparison|<tuple|13.2|40>>
     <associate|lem:field-reception|<tuple|28.1|82>>
     <associate|lem:innovation|<tuple|19.1|68>>
-    <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|114>>
-    <associate|lem:intrinsic-coordinate-comparison|<tuple|41.1|122>>
-    <associate|lem:intrinsic-covariance-evolution|<tuple|35.1|98>>
-    <associate|lem:intrinsic-free-compensation|<tuple|40.3|119>>
-    <associate|lem:intrinsic-free-gaussian|<tuple|40.1|117>>
-    <associate|lem:intrinsic-heat-interpolation|<tuple|35.4|101>>
-    <associate|lem:intrinsic-initial-moment|<tuple|35.3|100>>
-    <associate|lem:intrinsic-lower-recovery|<tuple|40.5|121>>
-    <associate|lem:intrinsic-moving-averaging|<tuple|44.2|133>>
-    <associate|lem:intrinsic-moving-leaves|<tuple|44.3|134>>
-    <associate|lem:intrinsic-poly-reception|<tuple|37.1|106>>
-    <associate|lem:intrinsic-reference-coarse|<tuple|39.1|113>>
-    <associate|lem:intrinsic-reference-fine|<tuple|42.1|124>>
-    <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|125>>
+    <associate|lem:intrinsic-coarse-fine-gluing|<tuple|39.2|115>>
+    <associate|lem:intrinsic-coordinate-comparison|<tuple|41.1|123>>
+    <associate|lem:intrinsic-covariance-evolution|<tuple|35.1|99>>
+    <associate|lem:intrinsic-free-compensation|<tuple|40.3|120>>
+    <associate|lem:intrinsic-free-gaussian|<tuple|40.1|118>>
+    <associate|lem:intrinsic-heat-interpolation|<tuple|35.4|102>>
+    <associate|lem:intrinsic-initial-moment|<tuple|35.3|101>>
+    <associate|lem:intrinsic-lower-recovery|<tuple|40.5|122>>
+    <associate|lem:intrinsic-moving-averaging|<tuple|44.2|134>>
+    <associate|lem:intrinsic-moving-leaves|<tuple|44.3|135>>
+    <associate|lem:intrinsic-poly-reception|<tuple|37.1|107>>
+    <associate|lem:intrinsic-reference-coarse|<tuple|39.1|114>>
+    <associate|lem:intrinsic-reference-fine|<tuple|42.1|125>>
+    <associate|lem:intrinsic-unmatched-forcing|<tuple|42.2|127>>
     <associate|lem:local-resolvent-jets|<tuple|30.1|86>>
-    <associate|lem:logistic|<tuple|33.1|93>>
+    <associate|lem:logistic|<tuple|33.1|94>>
     <associate|lem:loops|<tuple|20.1|69>>
     <associate|lem:moving-cubic-profile-charge|<tuple|46.3|146>>
-    <associate|lem:moving-memory-comparison|<tuple|46.1|144>>
-    <associate|lem:moving-reference-calculus|<tuple|45.3|141>>
+    <associate|lem:moving-memory-comparison|<tuple|46.1|145>>
+    <associate|lem:moving-reference-calculus|<tuple|45.3|142>>
     <associate|lem:moving-reference-fine|<tuple|46.2|145>>
-    <associate|lem:moving-reference-kernels|<tuple|45.1|138>>
-    <associate|lem:one-jump-loop|<tuple|32.2|89>>
-    <associate|lem:pair-weak-jets|<tuple|29.1|83>>
+    <associate|lem:moving-reference-kernels|<tuple|45.1|139>>
+    <associate|lem:one-jump-loop|<tuple|32.2|90>>
+    <associate|lem:pair-weak-jets|<tuple|29.1|84>>
     <associate|lem:physical-averaged-size|<tuple|49.5|161>>
     <associate|lem:physical-cell-heat|<tuple|12.1|31>>
-    <associate|lem:physical-common-coupling|<tuple|11.2|28>>
+    <associate|lem:physical-common-coupling|<tuple|11.2|27>>
     <associate|lem:physical-connection-centers|<tuple|14.2|44>>
     <associate|lem:physical-direct-limit-bounds|<tuple|12.4|35>>
-    <associate|lem:physical-enlarged-pairs|<tuple|50.1|164>>
-    <associate|lem:physical-enlarged-principal|<tuple|50.6|168>>
+    <associate|lem:physical-enlarged-pairs|<tuple|50.1|165>>
+    <associate|lem:physical-enlarged-principal|<tuple|50.6|169>>
     <associate|lem:physical-entire-phase-profile|<tuple|14.1|44>>
-    <associate|lem:physical-finite-wick-mehler|<tuple|50.2|165>>
-    <associate|lem:physical-fourth-paired-principal|<tuple|50.4|166>>
+    <associate|lem:physical-finite-wick-mehler|<tuple|50.2|166>>
+    <associate|lem:physical-fourth-paired-principal|<tuple|50.4|167>>
     <associate|lem:physical-heat-input-limit|<tuple|17.1|59>>
     <associate|lem:physical-heat-prior-diagonal|<tuple|16.4|57>>
     <associate|lem:physical-heat-quadratic-noise|<tuple|18.2|66>>
     <associate|lem:physical-heat-random-evaluation|<tuple|18.1|65>>
-    <associate|lem:physical-initial-mass-comparison|<tuple|11.1|27>>
+    <associate|lem:physical-initial-mass-comparison|<tuple|11.1|26>>
     <associate|lem:physical-ir-riesz|<tuple|15.1|50>>
     <associate|lem:physical-ir-tilt|<tuple|15.2|51>>
-    <associate|lem:physical-moving-score|<tuple|49.3|159>>
-    <associate|lem:physical-moving-wick-table|<tuple|49.6|161>>
+    <associate|lem:physical-moving-score|<tuple|49.3|160>>
+    <associate|lem:physical-moving-wick-table|<tuple|49.6|162>>
     <associate|lem:physical-relative-quartic|<tuple|11.3|28>>
     <associate|lem:physical-rooted-norm-compactness|<tuple|12.3|34>>
-    <associate|lem:physical-thermal-charge|<tuple|10.1|24>>
-    <associate|lem:physical-thermal-faces|<tuple|10.2|25>>
+    <associate|lem:physical-thermal-charge|<tuple|10.1|23>>
+    <associate|lem:physical-thermal-faces|<tuple|10.2|24>>
     <associate|lem:physical-translate-recompactness|<tuple|14.4|46>>
-    <associate|lem:physical-weak-forcing|<tuple|50.5|167>>
+    <associate|lem:physical-weak-forcing|<tuple|50.5|168>>
     <associate|lem:physical-weak-recovery|<tuple|49.1|158>>
     <associate|lem:physical-weak-relevant-forcing|<tuple|50.10|171>>
-    <associate|lem:reference-defect-raw-jets|<tuple|38.3|111>>
-    <associate|lem:reference-heated-regularity|<tuple|38.2|110>>
-    <associate|lem:regulator|<tuple|8.1|19>>
+    <associate|lem:reference-defect-raw-jets|<tuple|38.3|112>>
+    <associate|lem:reference-heated-regularity|<tuple|38.2|111>>
+    <associate|lem:regulator|<tuple|8.1|18>>
     <associate|lem:response-moments|<tuple|25.1|78>>
     <associate|lem:response-translation-jets|<tuple|32.1|89>>
-    <associate|lem:smooth-relative-hessian|<tuple|26.2|80>>
-    <associate|lem:startup-physical-continuation|<tuple|48.1|153>>
-    <associate|lem:startup-window-bounds|<tuple|48.2|154>>
+    <associate|lem:smooth-relative-hessian|<tuple|26.2|81>>
+    <associate|lem:startup-physical-continuation|<tuple|48.1|154>>
+    <associate|lem:startup-window-bounds|<tuple|48.2|155>>
     <associate|lem:stationary-increments|<tuple|22.1|71>>
     <associate|lem:unit-entry-parameter-trees|<tuple|47.1|150>>
-    <associate|part:cutoffs|<tuple|VII|132>>
-    <associate|part:intrinsic|<tuple|VI|94>>
+    <associate|part:cutoffs|<tuple|VII|133>>
+    <associate|part:intrinsic|<tuple|VI|95>>
     <associate|part:massless|<tuple|IV|50>>
-    <associate|part:physical|<tuple|II|17>>
+    <associate|part:physical|<tuple|II|16>>
     <associate|part:reference|<tuple|V|68>>
-    <associate|part:results|<tuple|I|6>>
-    <associate|part:trajectory|<tuple|III|24>>
+    <associate|part:results|<tuple|I|5>>
+    <associate|part:trajectory|<tuple|III|23>>
     <associate|prop:complete-defect|<tuple|26.1|80>>
-    <associate|prop:field|<tuple|7.1|19>>
+    <associate|prop:field|<tuple|7.1|18>>
     <associate|prop:force-loop-identity|<tuple|31.1|88>>
-    <associate|prop:forecast|<tuple|6.1|18>>
-    <associate|prop:intrinsic-averaged-feedback|<tuple|42.4|127>>
-    <associate|prop:intrinsic-forecast-calculus|<tuple|34.1|94>>
-    <associate|prop:intrinsic-gaussian-residual|<tuple|42.3|126>>
-    <associate|prop:intrinsic-heated-equations|<tuple|36.1|102>>
-    <associate|prop:intrinsic-moving-affine|<tuple|44.1|132>>
-    <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|137>>
-    <associate|prop:intrinsic-moving-residual-mild|<tuple|44.6|136>>
-    <associate|prop:intrinsic-physical-residual|<tuple|39.4|116>>
-    <associate|prop:intrinsic-relevant-projection|<tuple|40.2|119>>
+    <associate|prop:forecast|<tuple|6.1|17>>
+    <associate|prop:intrinsic-averaged-feedback|<tuple|42.4|128>>
+    <associate|prop:intrinsic-forecast-calculus|<tuple|34.1|95>>
+    <associate|prop:intrinsic-gaussian-residual|<tuple|42.3|127>>
+    <associate|prop:intrinsic-heated-equations|<tuple|36.1|103>>
+    <associate|prop:intrinsic-moving-affine|<tuple|44.1|133>>
+    <associate|prop:intrinsic-moving-gaussian-limit|<tuple|44.7|138>>
+    <associate|prop:intrinsic-moving-residual-mild|<tuple|44.6|137>>
+    <associate|prop:intrinsic-physical-residual|<tuple|39.4|117>>
+    <associate|prop:intrinsic-relevant-projection|<tuple|40.2|120>>
     <associate|prop:linear|<tuple|21.1|71>>
-    <associate|prop:moving-reference-profile|<tuple|45.2|139>>
+    <associate|prop:moving-reference-profile|<tuple|45.2|140>>
     <associate|prop:physical-ir-cauchy|<tuple|15.3|53>>
     <associate|prop:physical-massless-correlation|<tuple|16.3|57>>
     <associate|prop:physical-uniform-ir-jets|<tuple|16.2|56>>
-    <associate|prop:physical-weak-admission|<tuple|50.9|170>>
-    <associate|prop:polchinski|<tuple|5.1|17>>
+    <associate|prop:physical-weak-admission|<tuple|50.9|171>>
+    <associate|prop:polchinski|<tuple|5.1|16>>
     <associate|prop:profile-high-frequency|<tuple|22.5|73>>
     <associate|prop:profile-positive|<tuple|23.1|74>>
-    <associate|prop:profile-response-obstruction|<tuple|23.3|75>>
+    <associate|prop:profile-response-obstruction|<tuple|23.3|76>>
     <associate|prop:profile-split|<tuple|22.2|72>>
     <associate|prop:reference-defect|<tuple|20.2|70>>
-    <associate|prop:reference-periodic-inverse|<tuple|38.1|109>>
-    <associate|prop:reference-velocity|<tuple|32.5|92>>
-    <associate|prop:rescaled|<tuple|8.2|20>>
-    <associate|prop:response-comparison|<tuple|25.3|79>>
+    <associate|prop:reference-periodic-inverse|<tuple|38.1|110>>
+    <associate|prop:reference-velocity|<tuple|32.5|93>>
+    <associate|prop:rescaled|<tuple|8.2|19>>
+    <associate|prop:response-comparison|<tuple|25.3|80>>
     <associate|sec:complete-defect|<tuple|26|80>>
     <associate|sec:completion|<tuple|24|76>>
-    <associate|sec:corpus-notation|<tuple|7|8>>
+    <associate|sec:corpus-notation|<tuple|7|7>>
     <associate|sec:error|<tuple|19|68>>
-    <associate|sec:field|<tuple|7|19>>
-    <associate|sec:force-loop-remainder|<tuple|31|87>>
+    <associate|sec:field|<tuple|7|18>>
+    <associate|sec:force-loop-remainder|<tuple|31|88>>
     <associate|sec:force-space|<tuple|28|82>>
-    <associate|sec:forecast|<tuple|6|17>>
-    <associate|sec:full-reference-bound|<tuple|32|88>>
-    <associate|sec:intrinsic-charge-feedback|<tuple|42|124>>
-    <associate|sec:intrinsic-full-radius|<tuple|43|129>>
-    <associate|sec:intrinsic-gaussian|<tuple|40|117>>
-    <associate|sec:intrinsic-gaussian-comparison|<tuple|41|122>>
-    <associate|sec:intrinsic-heat-transport|<tuple|36|102>>
-    <associate|sec:intrinsic-moving-gaussian|<tuple|44|132>>
-    <associate|sec:intrinsic-moving-reference|<tuple|45|137>>
-    <associate|sec:intrinsic-physical-tensors|<tuple|34|94>>
-    <associate|sec:intrinsic-polynomial|<tuple|37|106>>
-    <associate|sec:intrinsic-spatial-multiplier|<tuple|39|113>>
+    <associate|sec:forecast|<tuple|6|16>>
+    <associate|sec:full-reference-bound|<tuple|32|89>>
+    <associate|sec:intrinsic-charge-feedback|<tuple|42|125>>
+    <associate|sec:intrinsic-full-radius|<tuple|43|130>>
+    <associate|sec:intrinsic-gaussian|<tuple|40|118>>
+    <associate|sec:intrinsic-gaussian-comparison|<tuple|41|123>>
+    <associate|sec:intrinsic-heat-transport|<tuple|36|103>>
+    <associate|sec:intrinsic-moving-gaussian|<tuple|44|133>>
+    <associate|sec:intrinsic-moving-reference|<tuple|45|138>>
+    <associate|sec:intrinsic-physical-tensors|<tuple|34|95>>
+    <associate|sec:intrinsic-polynomial|<tuple|37|107>>
+    <associate|sec:intrinsic-spatial-multiplier|<tuple|39|114>>
     <associate|sec:linear|<tuple|21|70>>
     <associate|sec:loops|<tuple|20|69>>
-    <associate|sec:moving-causal-matching|<tuple|46|144>>
+    <associate|sec:moving-causal-matching|<tuple|46|145>>
     <associate|sec:moving-weak-defect|<tuple|29|83>>
-    <associate|sec:physical|<tuple|5|17>>
-    <associate|sec:physical-averaged-comparison|<tuple|49|157>>
-    <associate|sec:physical-boundary-comparison|<tuple|11|27>>
+    <associate|sec:physical|<tuple|5|16>>
+    <associate|sec:physical-averaged-comparison|<tuple|49|158>>
+    <associate|sec:physical-boundary-comparison|<tuple|11|26>>
     <associate|sec:physical-connecting-trajectory|<tuple|14|44>>
     <associate|sec:physical-continuum-rigidity|<tuple|13|38>>
     <associate|sec:physical-heat-nongaussian|<tuple|18|65>>
     <associate|sec:physical-heat-realization|<tuple|17|58>>
     <associate|sec:physical-infrared-removal|<tuple|15|50>>
-    <associate|sec:physical-intrinsic|<tuple|9|20>>
-    <associate|sec:physical-mass-selection|<tuple|10|24>>
+    <associate|sec:physical-intrinsic|<tuple|9|19>>
+    <associate|sec:physical-mass-selection|<tuple|10|23>>
     <associate|sec:physical-massless-connection|<tuple|16|55>>
-    <associate|sec:physical-nonlinear-limits|<tuple|12|31>>
+    <associate|sec:physical-nonlinear-limits|<tuple|12|30>>
     <associate|sec:physical-nonlinear-weak|<tuple|50|164>>
-    <associate|sec:physical-spatial|<tuple|35|98>>
+    <associate|sec:physical-spatial|<tuple|35|99>>
     <associate|sec:physical-startup|<tuple|48|153>>
-    <associate|sec:physical-unit-entry|<tuple|47|149>>
-    <associate|sec:plan|<tuple|2|9>>
+    <associate|sec:physical-unit-entry|<tuple|47|150>>
+    <associate|sec:plan|<tuple|2|8>>
     <associate|sec:profile|<tuple|22|71>>
     <associate|sec:profile-global|<tuple|23|74>>
-    <associate|sec:reader-fbsde|<tuple|4|14>>
-    <associate|sec:reader-overview|<tuple|1|6>>
-    <associate|sec:reader-proof-map|<tuple|3|12>>
-    <associate|sec:reference-intrinsic-reception|<tuple|38|108>>
-    <associate|sec:regulator|<tuple|8|19>>
+    <associate|sec:reader-fbsde|<tuple|4|13>>
+    <associate|sec:reader-overview|<tuple|1|5>>
+    <associate|sec:reader-proof-map|<tuple|3|11>>
+    <associate|sec:reference-intrinsic-reception|<tuple|38|110>>
+    <associate|sec:regulator|<tuple|8|18>>
     <associate|sec:response-kernel|<tuple|25|78>>
-    <associate|sec:rooted-local-remainder|<tuple|30|85>>
+    <associate|sec:rooted-local-remainder|<tuple|30|86>>
     <associate|sec:scalar|<tuple|33|93>>
     <associate|sec:weak-kernels|<tuple|27|81>>
     <associate|thm:completion-response|<tuple|24.2|77>>
     <associate|thm:continuum-critical-rigidity|<tuple|13.4|42>>
     <associate|thm:continuum-physical-comparison|<tuple|13.3|41>>
-    <associate|thm:error-fbsde|<tuple|19.2|68>>
-    <associate|thm:forecast-force|<tuple|6.2|18>>
-    <associate|thm:intrinsic-charge-velocity|<tuple|42.5|127>>
-    <associate|thm:intrinsic-coarse-kernels|<tuple|35.5|101>>
-    <associate|thm:intrinsic-covariance-moments|<tuple|35.2|99>>
-    <associate|thm:intrinsic-fifth-stability|<tuple|36.3|105>>
-    <associate|thm:intrinsic-full-radius|<tuple|43.1|129>>
-    <associate|thm:intrinsic-gaussian-stability|<tuple|40.4|119>>
-    <associate|thm:intrinsic-heated-carrier|<tuple|36.2|104>>
-    <associate|thm:intrinsic-moving-gap|<tuple|44.5|135>>
-    <associate|thm:intrinsic-moving-projection|<tuple|44.4|135>>
-    <associate|thm:intrinsic-physical-comparison|<tuple|34.4|96>>
-    <associate|thm:intrinsic-spatial-multiplier|<tuple|39.3|115>>
-    <associate|thm:intrinsic-tensor-gaussian-comparison|<tuple|41.2|123>>
-    <associate|thm:intrinsic-tensor-transport|<tuple|34.2|95>>
-    <associate|thm:intrinsic-weighted-transport|<tuple|37.2|108>>
-    <associate|thm:main-continuous-trajectory|<tuple|2.2|11>>
-    <associate|thm:moving-causal-matching|<tuple|46.4|147>>
-    <associate|thm:moving-reference-forcing|<tuple|45.4|142>>
+    <associate|thm:error-fbsde|<tuple|19.2|69>>
+    <associate|thm:forecast-force|<tuple|6.2|17>>
+    <associate|thm:intrinsic-charge-velocity|<tuple|42.5|128>>
+    <associate|thm:intrinsic-coarse-kernels|<tuple|35.5|102>>
+    <associate|thm:intrinsic-covariance-moments|<tuple|35.2|100>>
+    <associate|thm:intrinsic-fifth-stability|<tuple|36.3|106>>
+    <associate|thm:intrinsic-full-radius|<tuple|43.1|130>>
+    <associate|thm:intrinsic-gaussian-stability|<tuple|40.4|121>>
+    <associate|thm:intrinsic-heated-carrier|<tuple|36.2|105>>
+    <associate|thm:intrinsic-moving-gap|<tuple|44.5|136>>
+    <associate|thm:intrinsic-moving-projection|<tuple|44.4|136>>
+    <associate|thm:intrinsic-physical-comparison|<tuple|34.4|97>>
+    <associate|thm:intrinsic-spatial-multiplier|<tuple|39.3|116>>
+    <associate|thm:intrinsic-tensor-gaussian-comparison|<tuple|41.2|124>>
+    <associate|thm:intrinsic-tensor-transport|<tuple|34.2|96>>
+    <associate|thm:intrinsic-weighted-transport|<tuple|37.2|109>>
+    <associate|thm:main-continuous-trajectory|<tuple|2.2|10>>
+    <associate|thm:moving-causal-matching|<tuple|46.4|148>>
+    <associate|thm:moving-reference-forcing|<tuple|45.4|143>>
     <associate|thm:moving-weak-defect|<tuple|29.2|85>>
-    <associate|thm:physical-averaged-scalar-comparison|<tuple|49.7|162>>
-    <associate|thm:physical-boundary-comparison|<tuple|11.4|29>>
+    <associate|thm:physical-averaged-scalar-comparison|<tuple|49.7|163>>
+    <associate|thm:physical-boundary-comparison|<tuple|11.4|28>>
     <associate|thm:physical-connection-endpoints|<tuple|14.5|46>>
     <associate|thm:physical-connection-existence|<tuple|14.3|45>>
     <associate|thm:physical-connection-exponential-attraction|<tuple|14.6|47>>
     <associate|thm:physical-connection-uniqueness|<tuple|14.7|48>>
-    <associate|thm:physical-enlarged-gaussian-gap|<tuple|50.3|165>>
-    <associate|thm:physical-finite-mass-selection|<tuple|10.3|25>>
-    <associate|thm:physical-forecast-cone|<tuple|9.1|21>>
+    <associate|thm:physical-enlarged-gaussian-gap|<tuple|50.3|166>>
+    <associate|thm:physical-finite-mass-selection|<tuple|10.3|24>>
+    <associate|thm:physical-forecast-cone|<tuple|9.1|20>>
     <associate|thm:physical-heat-fbsde|<tuple|17.3|62>>
     <associate|thm:physical-heat-nongaussian|<tuple|18.3|66>>
     <associate|thm:physical-heat-posterior-limit|<tuple|17.2|60>>
     <associate|thm:physical-ir-limit|<tuple|15.4|53>>
     <associate|thm:physical-law-compactness|<tuple|12.2|32>>
     <associate|thm:physical-massless-connection|<tuple|16.1|55>>
-    <associate|thm:physical-nonlinear-mild-limit|<tuple|12.5|37>>
+    <associate|thm:physical-nonlinear-mild-limit|<tuple|12.5|36>>
     <associate|thm:physical-nonlinear-weak-window|<tuple|50.7|169>>
-    <associate|thm:physical-weak-gaussian-gap|<tuple|49.2|158>>
+    <associate|thm:physical-weak-gaussian-gap|<tuple|49.2|159>>
     <associate|thm:physical-weak-scalar-projection|<tuple|49.4|160>>
     <associate|thm:profile-stability|<tuple|22.3|72>>
-    <associate|thm:reference-intrinsic-defect|<tuple|38.4|112>>
+    <associate|thm:reference-intrinsic-defect|<tuple|38.4|113>>
     <associate|thm:response-majorant|<tuple|25.2|79>>
-    <associate|thm:rooted-local-remainder|<tuple|30.2|86>>
+    <associate|thm:rooted-local-remainder|<tuple|30.2|87>>
     <associate|thm:rooted-nonlinear-loop|<tuple|32.3|91>>
-    <associate|thm:startup-cubic|<tuple|48.4|156>>
+    <associate|thm:startup-cubic|<tuple|48.4|157>>
     <associate|thm:startup-quadratic|<tuple|48.3|155>>
-    <associate|thm:unit-mesh-physical-entry|<tuple|47.2|151>>
+    <associate|thm:unit-mesh-physical-entry|<tuple|47.2|152>>
   </collection>
 </references>
 
@@ -16864,29 +16864,29 @@
       BGL14
     </associate>
     <\associate|toc>
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|I<space|2spc>Results
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>Results
       and proof architecture> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|1fn>
+      <no-break><pageref|auto-1><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
       result in one view> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-2><vspace|0.5fn>
+      <no-break><pageref|auto-2><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|Common notation and stochastic conventions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>Precise
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>Precise
       theorem and admitted class> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|0.5fn>
+      <no-break><pageref|auto-4><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Norms, admissibility and the
       main theorem <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>The
       architecture of the proof> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6><vspace|0.5fn>
+      <no-break><pageref|auto-6><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>Physical admission and the
       scalar covariance comparison <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -16912,9 +16912,9 @@
       stochastic identification <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
       role of the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.5fn>
+      <no-break><pageref|auto-13><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>Exact field and forecast
       equations at finite cutoff <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -16932,47 +16932,47 @@
       prove non-Gaussianity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|II<space|2spc>Exact
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|II<space|2spc>Exact
       equations and scalar covariance> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|1fn>
+      <no-break><pageref|auto-18><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Physical
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Physical
       finite cores and the Polchinski force>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|0.5fn>
+      <no-break><pageref|auto-19><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Forecast
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Forecast
       coordinates and the Wetterich force equation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20><vspace|0.5fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>The
       scale field equation and its noise bound>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.5fn>
+      <no-break><pageref|auto-21><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>Fractional
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Fractional
       heat regulator and continuous rescaling>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.5fn>
+      <no-break><pageref|auto-22><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>The
       scalar covariance comparison and centered moments>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|0.5fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|9.1<space|2spc>The physical response is
       dominated by its value at zero <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|III<space|2spc>Construction
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>Construction
       of the critical trajectory> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25><vspace|1fn>
+      <no-break><pageref|auto-25><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>Physical
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Physical
       mass selection on a prescribed finite horizon>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.5fn>
+      <no-break><pageref|auto-26><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>The physical thermal charge
       and its exact equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -16982,10 +16982,10 @@
       shooting map <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|11<space|2spc>Scalar
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Scalar
       boundary comparison and uniqueness of the selected mass>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.5fn>
+      <no-break><pageref|auto-29><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|11.1<space|2spc>The initial bare mass has a
       transverse thermal derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -16999,10 +16999,10 @@
       with a terminal weight <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|12<space|2spc>Nonlinear
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Nonlinear
       physical limits on expanding moving cores>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-33><vspace|0.5fn>
+      <no-break><pageref|auto-33><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|12.1<space|2spc>Cell averages and retained
       heat <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17025,10 +17025,10 @@
       critical physical flow <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-38>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|13<space|2spc>Continuum
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Continuum
       comparison and rigidity of the critical flow>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-39><vspace|0.5fn>
+      <no-break><pageref|auto-39><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|13.1<space|2spc>The admitted continuum
       class <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17051,10 +17051,10 @@
       regulated fixed point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-44>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|14<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>The
       phase-fixed Gaussian\UWilson\UFisher connection>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-45><vspace|0.5fn>
+      <no-break><pageref|auto-45><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|14.1<space|2spc>The phase determines a
       global relative profile <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17072,15 +17072,15 @@
       phase <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-49>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|IV<space|2spc>Massless
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|IV<space|2spc>Massless
       laws and their stochastic realization>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-50><vspace|1fn>
+      <no-break><pageref|auto-50><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|15<space|2spc>Continuous
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Continuous
       infrared removal at the stationary endpoint>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-51><vspace|0.5fn>
+      <no-break><pageref|auto-51><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|15.1<space|2spc>A Riesz bound from the
       signed covariance equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17094,15 +17094,15 @@
       real regulator scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-54>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|16<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>The
       massless connecting family and actual prior sequences>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-55><vspace|0.5fn>
+      <no-break><pageref|auto-55><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|17<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>A
       direct heat-precision field\Uforce realization>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-56><vspace|0.5fn>
+      <no-break><pageref|auto-56><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|17.1<space|2spc>Observation fields and the
       retained-heat input <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17116,99 +17116,99 @@
       equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-59>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|18<space|2spc>Quantitative
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>Quantitative
       massless non-Gaussianity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-60><vspace|0.5fn>
+      <no-break><pageref|auto-60><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|V<space|2spc>Technical
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|V<space|2spc>Technical
       estimates I: the completed reference>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-61><vspace|1fn>
+      <no-break><pageref|auto-61><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|19<space|2spc>Approximate
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Approximate
       forecasts for a general increasing precision>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-62><vspace|0.5fn>
+      <no-break><pageref|auto-62><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|20<space|2spc>Exact
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>Exact
       one-loop decomposition in field variables>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-63><vspace|0.5fn>
+      <no-break><pageref|auto-63><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|21<space|2spc>Linear
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|21<space|2spc>Linear
       Gaussian transport in field variables>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-64><vspace|0.5fn>
+      <no-break><pageref|auto-64><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|22<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|22<space|2spc>The
       first causal spatial profile and its quadratic companion>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-65><vspace|0.5fn>
+      <no-break><pageref|auto-65><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|23<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|23<space|2spc>The
       combined profile: field coercivity and response obstruction>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-66><vspace|0.5fn>
+      <no-break><pageref|auto-66><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|24<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|24<space|2spc>A
       global completion with positive forecast response>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-67><vspace|0.5fn>
+      <no-break><pageref|auto-67><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|25<space|2spc>Spatial
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|25<space|2spc>Spatial
       response and comparison for the completed reference>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-68><vspace|0.5fn>
+      <no-break><pageref|auto-68><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|26<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|26<space|2spc>The
       exact defect of the completed reference>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-69><vspace|0.5fn>
+      <no-break><pageref|auto-69><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|27<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|27<space|2spc>A
       weak spatial kernel norm for critical stability>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-70><vspace|0.5fn>
+      <no-break><pageref|auto-70><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|28<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|28<space|2spc>The
       weak force norm and relevant charges>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-71><vspace|0.5fn>
+      <no-break><pageref|auto-71><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|29<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|29<space|2spc>The
       moving completion has a cubic weak force defect>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-72><vspace|0.5fn>
+      <no-break><pageref|auto-72><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|30<space|2spc>Cubic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|30<space|2spc>Cubic
       force bounds for the local resolvent remainder>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-73><vspace|0.5fn>
+      <no-break><pageref|auto-73><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|31<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|31<space|2spc>The
       nonlinear loop term in force variables>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-74><vspace|0.5fn>
+      <no-break><pageref|auto-74><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|32<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|32<space|2spc>A
       rooted cubic bound for the complete reference defect>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-75><vspace|0.5fn>
+      <no-break><pageref|auto-75><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|33<space|2spc>Phase-fixed
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|33<space|2spc>Phase-fixed
       inversion of the slow scalar direction>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-76><vspace|0.5fn>
+      <no-break><pageref|auto-76><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|VI<space|2spc>Technical
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VI<space|2spc>Technical
       estimates II: physical tensor transport>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-77><vspace|1fn>
+      <no-break><pageref|auto-77><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|34<space|2spc>Intrinsic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|34<space|2spc>Intrinsic
       cumulant transport in physical forecast coordinates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-78><vspace|0.5fn>
+      <no-break><pageref|auto-78><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|34.1<space|2spc>A commuting derivative
       frame on forecast fields <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17222,10 +17222,10 @@
       total field <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-81>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|35<space|2spc>Critical
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|35<space|2spc>Critical
       spatial bounds from the physical susceptibility>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-82><vspace|0.5fn>
+      <no-break><pageref|auto-82><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|35.1<space|2spc>A signed covariance
       equation in field coordinates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17239,10 +17239,10 @@
       with smoothed external tests <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-85>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|36<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|36<space|2spc>The
       moving heat chart and an interacting stable tensor bound>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-86><vspace|0.5fn>
+      <no-break><pageref|auto-86><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|36.1<space|2spc>Fields, test directions and
       changing cell volume <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17256,10 +17256,10 @@
       principal estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-89>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|37<space|2spc>Polynomial
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|37<space|2spc>Polynomial
       reception in intrinsic field coordinates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-90><vspace|0.5fn>
+      <no-break><pageref|auto-90><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|37.1<space|2spc>A local weight and its
       stochastic reception <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17269,10 +17269,10 @@
       and a small multiplier <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-92>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|38<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|38<space|2spc>The
       reference mean map and reception of its defect>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-93><vspace|0.5fn>
+      <no-break><pageref|auto-93><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|38.1<space|2spc>A global bounded mean map
       and its smooth inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17282,10 +17282,10 @@
       forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-95>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|39<space|2spc>Nonlinear
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|39<space|2spc>Nonlinear
       spatial contractions in the intrinsic chart>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-96><vspace|0.5fn>
+      <no-break><pageref|auto-96><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|39.1<space|2spc>Uniform coarse kernels for
       the completed reference <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17300,10 +17300,10 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-99>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|40<space|2spc>Relevant
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|40<space|2spc>Relevant
       projections and Gaussian stability in the intrinsic chart>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-100><vspace|0.5fn>
+      <no-break><pageref|auto-100><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|40.1<space|2spc>Compatible tensors and the
       Gaussian coordinate process <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17321,15 +17321,15 @@
       residual tensors <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-104>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|41<space|2spc>Comparing
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|41<space|2spc>Comparing
       physical and Gaussian intrinsic transport>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-105><vspace|0.5fn>
+      <no-break><pageref|auto-105><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|42<space|2spc>Intrinsic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|42<space|2spc>Intrinsic
       charge feedback and the averaged Hessian>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-106><vspace|0.5fn>
+      <no-break><pageref|auto-106><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|42.1<space|2spc>Reference tensors close to
       their Gaussian values <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17352,20 +17352,20 @@
       and a stable averaged Hessian <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-111>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|43<space|2spc>Conditional
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|43<space|2spc>Conditional
       preservation of the full cubic residual bound>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-112><vspace|0.5fn>
+      <no-break><pageref|auto-112><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|VII<space|2spc>Technical
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VII<space|2spc>Technical
       estimates III: physical cutoffs and comparison>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-113><vspace|1fn>
+      <no-break><pageref|auto-113><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|44<space|2spc>Gaussian
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|44<space|2spc>Gaussian
       projection on the physical moving cutoffs>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-114><vspace|0.5fn>
+      <no-break><pageref|auto-114><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|44.1<space|2spc>Affine transport and its
       physical cell factors <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17383,10 +17383,10 @@
       identity and local Gaussian limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-118>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|45<space|2spc>Reference
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|45<space|2spc>Reference
       forcing on the physical moving cores>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-119><vspace|0.5fn>
+      <no-break><pageref|auto-119><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|45.1<space|2spc>The actual loop kernels and
       the transported profile <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17400,10 +17400,10 @@
       both moving cutoffs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-122>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|46<space|2spc>Causal
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|46<space|2spc>Causal
       matching on the physical moving cores>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-123><vspace|0.5fn>
+      <no-break><pageref|auto-123><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|46.1<space|2spc>Uniform charge calculus
       with moving averaging <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17417,9 +17417,9 @@
       velocities and joint bootstrap <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-126>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|47<space|2spc>Physical
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|47<space|2spc>Physical
       entry from unit-mesh quartic data> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-127><vspace|0.5fn>
+      <no-break><pageref|auto-127><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|47.1<space|2spc>A uniform perturbation
       bound with the spatial kernels retained
@@ -17430,10 +17430,10 @@
       the actual initial coordinates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-129>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|48<space|2spc>Continuous
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|48<space|2spc>Continuous
       startup from the physical initial data>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-130><vspace|0.5fn>
+      <no-break><pageref|auto-130><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|48.1<space|2spc>The finite physical family
       and continuation of its coordinates
@@ -17448,10 +17448,10 @@
       transient at arbitrary times <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-133>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|49<space|2spc>Averaged
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|49<space|2spc>Averaged
       physical coordinates and weak scalar comparison>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-134><vspace|0.5fn>
+      <no-break><pageref|auto-134><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|49.1<space|2spc>A weak intrinsic norm and
       its Gaussian evolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17469,10 +17469,10 @@
       only on physical differences <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-138>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|50<space|2spc>Nonlinear
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|50<space|2spc>Nonlinear
       weak transport on the selected physical cores>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-139><vspace|0.5fn>
+      <no-break><pageref|auto-139><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|50.1<space|2spc>The comparison norm and
       averaged physical background <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17498,9 +17498,9 @@
       histories and relevant forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-145>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-146><vspace|0.5fn>
+      <no-break><pageref|auto-146><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

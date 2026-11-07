@@ -135,3 +135,42 @@ Changed pages rendered and inspected. Text bounds on all 49 pages
 within 72-523 pt horizontally (one inline formula at 71.9 pt, as before).
 1502793a4cd7d6fefeea31e64a9eb40ff543545706cca24849559a125614ea65  fractional-phi4-full-space.tm
 8d2f897665de36f127267e30f0a80f2450d444163f4bba39cd9d483906b87854  fractional-phi4-full-space.pdf (not committed)
+
+Style package update, 7 November 2026: a palette based on one red
+(palette-accent #8c1c13), carried by strong and hence by the title, the
+headings, the names of theorems and proofs and the bold table-of-contents
+entries; the table of contents is smaller and in two columns, as in the
+SISSA lecture notes. Labels and equation numbers unchanged. Three
+typesetting passes, text stable, no unresolved references. Text bounds
+within 72-523 pt except the right column of the table of contents, whose
+page numbers end at 523.6 pt, as in the lecture notes' two-column table of
+contents.
+
+Open notes implemented, 7 November 2026.
+- Notation: Nelson's Euclidean noise is now omega_q, as in Lectures 4-6
+  (formerly eta_q; all 46 occurrences, including eta_(q,t), eta_q^h,
+  eta_q^f, eta_q^b). The error rate g_q^ell frak-l_q^D, formerly omega_q,
+  is now varkappa_q (38 occurrences). Labels kept (eq:eta).
+- Section 4 is now "Exact flow, observation and Nelson's Euclidean noise";
+  subsection 4.2 "Nelson's Euclidean noise and the field equation at every
+  scale" adds the identity (4.3), omega_q = E[K_q0 Phi_inf + DV_inf(Phi_inf)
+  | F_q], checked from E[Phi_inf | F_q] = psi_q, E[-DV_inf(Phi_inf) | F_q]
+  = F_q(Phi_q) (differentiation of h_q under the integral) and
+  I - K_q0 C_q = R_q C_q = J_q.
+- New Section 5, "The flowing cubic, between Polchinski and Wetterich",
+  holds the tree construction formerly at the end of Section 4 and explains
+  the interpolation: U^0_q is the infimal convolution of the bare quartic
+  action (Wetterich at tree level) with the Gaussian action of K_q, i.e. the
+  Laplace approximation of V_q for the quartic interaction, solving the
+  transport part of the Polchinski equation exactly; its minimizer is the
+  posterior mode and its force the bare force at the tree forecast.
+- End of Section 5: paragraph "Goals and strategy for the approximate
+  force": the tree defect is first order relative to r_q/q (lambda a_2(q)
+  <= C g_q by (6.2)), the target is Proposition 8.2, and Sections 6-8 are
+  summarized.
+Consequence: Sections 5-21 become 6-22 and their equation, lemma and
+proposition numbers shift by one in the section index; equations 4.3-4.7
+become 5.1-5.5. Every other label keeps its number (checked against the
+previous typeset). 49 pages.
+0ad89a3d7916a8db27e4123b790f4af2ae31a2157cb7e323b56fba8ba838a62b  fractional-phi4-full-space.tm
+4172dce02a2b5a3f795ae5d7027a8e85f5da5cac918b7e69504ceb6b268fe6dc  fractional-phi4-full-space.pdf (not committed)

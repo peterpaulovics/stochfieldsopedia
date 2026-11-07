@@ -24,50 +24,50 @@
   </abstract>>
 
   <surround||<new-page>|<\table-of-contents|toc>
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|I<space|2spc>The
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|I<space|2spc>The
     construction: statement and proof strategy>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-1><vspace|1fn>
+    <no-break><pageref|auto-1><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|1<space|2spc>Results,
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>Results,
     scope, and organization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-2><vspace|0.5fn>
+    <no-break><pageref|auto-2><vspace|0.2fn>
 
-    <with|par-left|3tab|What uniqueness means.
+    <with|par-left|2tab|What uniqueness means.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-3>>
 
-    <with|par-left|3tab|What is uniform. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|What is uniform. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-4>>
 
-    <with|par-left|3tab|Provenance. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Provenance. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-5>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|2<space|2spc>A
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>A
     common language for the field-equation corpus>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-6><vspace|0.5fn>
+    <no-break><pageref|auto-6><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|3<space|2spc>Why
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Why
     the exact scale equation constructs the measure>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-7><vspace|0.5fn>
+    <no-break><pageref|auto-7><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|4<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
     proof as a sequence of estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-8><vspace|0.5fn>
+    <no-break><pageref|auto-8><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|II<space|2spc>The
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|II<space|2spc>The
     model and its renormalization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-9><vspace|1fn>
+    <no-break><pageref|auto-9><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|5<space|2spc>Conventions
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Conventions
     and assertion> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-10><vspace|0.5fn>
+    <no-break><pageref|auto-10><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|6<space|2spc>Finite
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Finite
     coefficient expansion on the torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-11><vspace|0.5fn>
+    <no-break><pageref|auto-11><vspace|0.2fn>
 
     <with|par-left|1tab|6.1<space|2spc>What the finite renormalization must
     achieve <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -77,23 +77,23 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-13>>
 
-    <with|par-left|3tab|Labels and vertices.
+    <with|par-left|2tab|Labels and vertices.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-14>>
 
-    <with|par-left|3tab|Pairing and raising.
+    <with|par-left|2tab|Pairing and raising.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-15>>
 
-    <with|par-left|3tab|The derivative branches.
+    <with|par-left|2tab|The derivative branches.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-16>>
 
-    <with|par-left|3tab|The Laplacian branches.
+    <with|par-left|2tab|The Laplacian branches.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-17>>
 
-    <with|par-left|3tab|Why the equations are triangular.
+    <with|par-left|2tab|Why the equations are triangular.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-18>>
 
@@ -117,21 +117,21 @@
     normalization <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-23>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|III<space|2spc>A
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>A
     priori estimates and closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24><vspace|1fn>
+    <no-break><pageref|auto-24><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|7<space|2spc>Local
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Local
     norms and cutoff calculus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25><vspace|0.5fn>
+    <no-break><pageref|auto-25><vspace|0.2fn>
 
     <with|par-left|1tab|7.1<space|2spc>Calculus for a local cutoff
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-26>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|8<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>The
     clipped potential and its defect> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-27><vspace|0.5fn>
+    <no-break><pageref|auto-27><vspace|0.2fn>
 
     <with|par-left|2tab|Definition of the masks
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -153,32 +153,32 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-32>>
 
-    <with|par-left|3tab|Smoothed force. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Smoothed force. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-33>>
 
-    <with|par-left|3tab|Explicit mask derivatives.
+    <with|par-left|2tab|Explicit mask derivatives.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-34>>
 
-    <with|par-left|3tab|Differences of undifferentiated masks.
+    <with|par-left|2tab|Differences of undifferentiated masks.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-35>>
 
-    <with|par-left|3tab|Discarded high orders.
+    <with|par-left|2tab|Discarded high orders.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-36>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|9<space|2spc>Finite-horizon
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Finite-horizon
     construction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-37><vspace|0.5fn>
+    <no-break><pageref|auto-37><vspace|0.2fn>
 
     <with|par-left|1tab|Finite-horizon regularity and the low-scale
     interpolation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-38>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|10<space|2spc>Coercive
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Coercive
     closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-39><vspace|0.5fn>
+    <no-break><pageref|auto-39><vspace|0.2fn>
 
     <with|par-left|1tab|10.1<space|2spc>A direct quadratic-source estimate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -188,22 +188,22 @@
     heat cutoff <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-41>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|IV<space|2spc>Convergence
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|IV<space|2spc>Convergence
     and full-space field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-42><vspace|1fn>
+    <no-break><pageref|auto-42><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|11<space|2spc>Application
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Application
     and removal of the heat cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-43><vspace|0.5fn>
+    <no-break><pageref|auto-43><vspace|0.2fn>
 
-    <with|par-left|3tab|Role of the field equation.
+    <with|par-left|2tab|Role of the field equation.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-44>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|12<space|2spc>Uniform
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Uniform
     ultraviolet control of the exact scale equation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-45><vspace|0.5fn>
+    <no-break><pageref|auto-45><vspace|0.2fn>
 
     <with|par-left|1tab|12.1<space|2spc>The force error has a uniformly
     vanishing energy tail <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -213,7 +213,7 @@
     resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-47>>
 
-    <with|par-left|3tab|Sobolev exponential moments.
+    <with|par-left|2tab|Sobolev exponential moments.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-48>>
 
@@ -221,20 +221,20 @@
     measure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-49>>
 
-    <with|par-left|3tab|UV and IR are separate.
+    <with|par-left|2tab|UV and IR are separate.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-50>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|13<space|2spc>Weighted
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Weighted
     full-space construction and the weak FBSDE>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-51><vspace|0.5fn>
+    <no-break><pageref|auto-51><vspace|0.2fn>
 
     <with|par-left|1tab|13.1<space|2spc>Spaces, statement, and the coupled
     equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-52>>
 
-    <with|par-left|3tab|Uniqueness in the large-mass regime.
+    <with|par-left|2tab|Uniqueness in the large-mass regime.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-53>>
 
@@ -258,19 +258,19 @@
     equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-58>>
 
-    <with|par-left|3tab|Local convergence of the reference coefficients.
+    <with|par-left|2tab|Local convergence of the reference coefficients.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-59>>
 
-    <with|par-left|3tab|Joint compactness.
+    <with|par-left|2tab|Joint compactness.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-60>>
 
-    <with|par-left|3tab|The backward martingale survives.
+    <with|par-left|2tab|The backward martingale survives.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-61>>
 
-    <with|par-left|3tab|The remainder form of the FBSDE.
+    <with|par-left|2tab|The remainder form of the FBSDE.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-62>>
 
@@ -278,58 +278,58 @@
     weighted coercivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-63>>
 
-    <with|par-left|3tab|Weighted smooth-space noise estimates.
+    <with|par-left|2tab|Weighted smooth-space noise estimates.
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-64>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|V<space|2spc>Uniqueness
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|V<space|2spc>Uniqueness
     at small rescaled coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-65><vspace|1fn>
+    <no-break><pageref|auto-65><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|14<space|2spc>Statement,
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Statement,
     conventions, and solution class> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-66><vspace|0.5fn>
+    <no-break><pageref|auto-66><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|15<space|2spc>Finite
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Finite
     Legendre coefficients and exact projections>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-67><vspace|0.5fn>
+    <no-break><pageref|auto-67><vspace|0.2fn>
 
     <with|par-left|1tab|15.1<space|2spc>Why these coefficients obey the
     required flow <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-68>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|16<space|2spc>Simultaneous
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Simultaneous
     screening and weighted coefficient bounds>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-69><vspace|0.5fn>
+    <no-break><pageref|auto-69><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|17<space|2spc>Reconstruction
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>Reconstruction
     and the actual defect> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-70><vspace|0.5fn>
+    <no-break><pageref|auto-70><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|18<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>The
     selected remainder and the relative coupling estimate>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-71><vspace|0.5fn>
+    <no-break><pageref|auto-71><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|19<space|2spc>Spatial
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Spatial
     localization, endpoints, and coupling of laws>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-72><vspace|0.5fn>
+    <no-break><pageref|auto-72><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|20<space|2spc>Direct
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>Direct
     construction and terminal identification>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-73><vspace|0.5fn>
+    <no-break><pageref|auto-73><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|21<space|2spc>Consequences
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|21<space|2spc>Consequences
     and limits of the construction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-74><vspace|0.5fn>
+    <no-break><pageref|auto-74><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|References>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-75><vspace|0.5fn>
+    <no-break><pageref|auto-75><vspace|0.2fn>
   </table-of-contents>>
 
   <part|The construction: statement and proof strategy>
@@ -4604,181 +4604,181 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|I|4>>
-    <associate|auto-10|<tuple|5|8>>
-    <associate|auto-11|<tuple|6|8>>
-    <associate|auto-12|<tuple|6.1|8>>
-    <associate|auto-13|<tuple|6.2|9>>
-    <associate|auto-14|<tuple|1|9>>
-    <associate|auto-15|<tuple|2|10>>
-    <associate|auto-16|<tuple|3|10>>
-    <associate|auto-17|<tuple|4|11>>
-    <associate|auto-18|<tuple|5|11>>
-    <associate|auto-19|<tuple|6.3|11>>
-    <associate|auto-2|<tuple|1|4>>
-    <associate|auto-20|<tuple|6.4|12>>
-    <associate|auto-21|<tuple|6.5|12>>
-    <associate|auto-22|<tuple|6.5|13>>
-    <associate|auto-23|<tuple|6.6|14>>
-    <associate|auto-24|<tuple|III|15>>
-    <associate|auto-25|<tuple|7|15>>
-    <associate|auto-26|<tuple|7.1|16>>
-    <associate|auto-27|<tuple|8|17>>
-    <associate|auto-28|<tuple|8|17>>
-    <associate|auto-29|<tuple|8.1|17>>
-    <associate|auto-3|<tuple|1|5>>
-    <associate|auto-30|<tuple|8.2|18>>
-    <associate|auto-31|<tuple|8.2|18>>
-    <associate|auto-32|<tuple|8.3|19>>
-    <associate|auto-33|<tuple|1|20>>
-    <associate|auto-34|<tuple|2|20>>
-    <associate|auto-35|<tuple|3|20>>
-    <associate|auto-36|<tuple|4|21>>
-    <associate|auto-37|<tuple|9|21>>
-    <associate|auto-38|<tuple|9|21>>
-    <associate|auto-39|<tuple|10|22>>
-    <associate|auto-4|<tuple|2|5>>
-    <associate|auto-40|<tuple|10.1|23>>
-    <associate|auto-41|<tuple|10.2|24>>
-    <associate|auto-42|<tuple|IV|25>>
-    <associate|auto-43|<tuple|11|25>>
-    <associate|auto-44|<tuple|1|26>>
-    <associate|auto-45|<tuple|12|27>>
-    <associate|auto-46|<tuple|12.1|27>>
-    <associate|auto-47|<tuple|12.2|28>>
-    <associate|auto-48|<tuple|1|28>>
-    <associate|auto-49|<tuple|12.3|29>>
-    <associate|auto-5|<tuple|3|5>>
-    <associate|auto-50|<tuple|1|29>>
-    <associate|auto-51|<tuple|13|29>>
-    <associate|auto-52|<tuple|13.1|30>>
-    <associate|auto-53|<tuple|1|31>>
-    <associate|auto-54|<tuple|13.2|32>>
-    <associate|auto-55|<tuple|13.3|32>>
-    <associate|auto-56|<tuple|13.4|33>>
-    <associate|auto-57|<tuple|13.5|34>>
-    <associate|auto-58|<tuple|13.6|35>>
-    <associate|auto-59|<tuple|1|35>>
-    <associate|auto-6|<tuple|2|5>>
-    <associate|auto-60|<tuple|2|36>>
-    <associate|auto-61|<tuple|3|36>>
-    <associate|auto-62|<tuple|4|37>>
-    <associate|auto-63|<tuple|13.7|38>>
-    <associate|auto-64|<tuple|1|39>>
-    <associate|auto-65|<tuple|V|40>>
-    <associate|auto-66|<tuple|14|40>>
-    <associate|auto-67|<tuple|15|41>>
-    <associate|auto-68|<tuple|15.1|42>>
-    <associate|auto-69|<tuple|16|44>>
-    <associate|auto-7|<tuple|3|6>>
-    <associate|auto-70|<tuple|17|48>>
-    <associate|auto-71|<tuple|18|49>>
-    <associate|auto-72|<tuple|19|50>>
-    <associate|auto-73|<tuple|20|51>>
-    <associate|auto-74|<tuple|21|53>>
-    <associate|auto-75|<tuple|21|53>>
-    <associate|auto-8|<tuple|4|7>>
-    <associate|auto-9|<tuple|II|8>>
-    <associate|bib-GM|<tuple|GM|53>>
-    <associate|bib-Meyer|<tuple|Meyer|53>>
-    <associate|ex:eq:bilinear-rooted-power|<tuple|8.3|19>>
-    <associate|ex:eq:clipped-force-candidate|<tuple|8.6|20>>
-    <associate|ex:eq:clipping-commutator|<tuple|8.1|17>>
-    <associate|ex:eq:concrete-local-defect|<tuple|8.7|21>>
-    <associate|ex:eq:controlled-full-field|<tuple|10.4|24>>
-    <associate|ex:eq:defect-energy|<tuple|10.2|22>>
-    <associate|ex:eq:defect-limit|<tuple|11.2|25>>
-    <associate|ex:eq:defect-tail|<tuple|11.3|25>>
-    <associate|ex:eq:exact-error-energy-tail|<tuple|12.1|27>>
-    <associate|ex:eq:exact-field-terminal-tail|<tuple|12.3|27>>
-    <associate|ex:eq:field-tail|<tuple|11.4|26>>
-    <associate|ex:eq:force-limit|<tuple|11.1|25>>
-    <associate|ex:eq:linear-rooted-power|<tuple|8.2|19>>
-    <associate|ex:eq:local-D|<tuple|7.1|15>>
-    <associate|ex:eq:local-control-integrated|<tuple|7.2|15>>
-    <associate|ex:eq:local-defect-hypothesis|<tuple|10.1|22>>
-    <associate|ex:eq:local-gaussian|<tuple|7.4|15>>
-    <associate|ex:eq:periodic-almost-monotone|<tuple|6.1|13>>
-    <associate|ex:eq:periodic-screening|<tuple|6.2|14>>
-    <associate|ex:eq:plane-backward|<tuple|13.8|31>>
-    <associate|ex:eq:plane-backward-finite|<tuple|13.2|30>>
-    <associate|ex:eq:plane-bridge-mgf|<tuple|13.31|38>>
-    <associate|ex:eq:plane-compact-embedding|<tuple|13.26|35>>
-    <associate|ex:eq:plane-control-derivatives|<tuple|13.20|33>>
-    <associate|ex:eq:plane-control-tail|<tuple|13.22|34>>
-    <associate|ex:eq:plane-control-zero|<tuple|13.19|33>>
-    <associate|ex:eq:plane-coupling|<tuple|13.9|31>>
-    <associate|ex:eq:plane-defect|<tuple|13.15|32>>
-    <associate|ex:eq:plane-ds|<tuple|13.11|31>>
-    <associate|ex:eq:plane-elliptic-coercivity|<tuple|13.34|39>>
-    <associate|ex:eq:plane-endpoint-tail|<tuple|13.25|35>>
-    <associate|ex:eq:plane-energy-density|<tuple|13.17|32>>
-    <associate|ex:eq:plane-eta-gaussian|<tuple|13.12|31>>
-    <associate|ex:eq:plane-extensive|<tuple|13.3|30>>
-    <associate|ex:eq:plane-extensive-absorption|<tuple|13.16|32>>
-    <associate|ex:eq:plane-field-bound|<tuple|13.6|30>>
-    <associate|ex:eq:plane-field-equation|<tuple|13.10|31>>
-    <associate|ex:eq:plane-forward|<tuple|13.7|31>>
-    <associate|ex:eq:plane-forward-finite|<tuple|13.1|30>>
-    <associate|ex:eq:plane-local-gaussian-trace|<tuple|13.24|34>>
-    <associate|ex:eq:plane-noise-smoothing|<tuple|13.32|38>>
-    <associate|ex:eq:plane-ref-force|<tuple|13.14|32>>
-    <associate|ex:eq:plane-remainder-raw|<tuple|13.28|37>>
-    <associate|ex:eq:plane-remainder-smoothed|<tuple|13.29|37>>
-    <associate|ex:eq:plane-smooth-noise|<tuple|13.13|31>>
-    <associate|ex:eq:plane-tail-absorption|<tuple|13.18|33>>
-    <associate|ex:eq:plane-transversality|<tuple|13.30|37>>
-    <associate|ex:eq:plane-weak-martingale|<tuple|13.27|36>>
-    <associate|ex:eq:plane-weighted-bad-set|<tuple|13.23|34>>
-    <associate|ex:eq:plane-weighted-energy|<tuple|13.4|30>>
-    <associate|ex:eq:plane-weighted-energy-tail|<tuple|13.5|30>>
-    <associate|ex:eq:plane-weighted-eta|<tuple|13.33|39>>
-    <associate|ex:eq:plane-weighted-local-control|<tuple|13.21|33>>
-    <associate|ex:eq:quadratic-source-bound|<tuple|10.3|23>>
-    <associate|ex:eq:root-force-L2|<tuple|8.5|19>>
-    <associate|ex:eq:uv-score-heat-bound|<tuple|12.6|28>>
-    <associate|ex:eq:uv-score-ibp|<tuple|12.5|28>>
-    <associate|ex:eq:uv-score-subgaussian|<tuple|12.4|28>>
-    <associate|ex:lem:plane-control|<tuple|13.2|33>>
-    <associate|ex:sec:full-space|<tuple|13|29>>
-    <associate|ex:sec:uv-exact-control|<tuple|12|27>>
-    <associate|ex:thm:main|<tuple|5.1|8>>
-    <associate|ex:thm:plane|<tuple|13.1|30>>
-    <associate|part:existence|<tuple|II|8>>
-    <associate|part:uniqueness|<tuple|V|40>>
-    <associate|prop:finite-input|<tuple|6.1|9>>
-    <associate|sec:clipping|<tuple|8|17>>
-    <associate|sec:coercive|<tuple|10|22>>
-    <associate|sec:dictionary|<tuple|2|5>>
-    <associate|sec:exact-intro|<tuple|3|6>>
-    <associate|sec:explicit-algebra|<tuple|6.2|9>>
-    <associate|sec:finite-input|<tuple|6|8>>
-    <associate|sec:overview|<tuple|1|4>>
-    <associate|sec:proof-map|<tuple|4|7>>
-    <associate|thm:consolidated|<tuple|1.1|4>>
-    <associate|un:eq:R|<tuple|18.1|49>>
-    <associate|un:eq:absorb|<tuple|18.2|50>>
-    <associate|un:eq:block|<tuple|15.4|43>>
-    <associate|un:eq:coeff|<tuple|15.2|42>>
-    <associate|un:eq:curvature|<tuple|17.2|49>>
-    <associate|un:eq:edge|<tuple|16.2|45>>
-    <associate|un:eq:fbsde|<tuple|14.2|40>>
-    <associate|un:eq:kernel|<tuple|15.1|42>>
-    <associate|un:eq:legendre-flow|<tuple|15.3|42>>
-    <associate|un:eq:moment|<tuple|16.1|44>>
-    <associate|un:eq:order|<tuple|14.1|40>>
-    <associate|un:eq:selected|<tuple|14.3|41>>
-    <associate|un:eq:tail|<tuple|17.1|48>>
-    <associate|un:eq:terminal|<tuple|20.1|51>>
-    <associate|un:eq:weightedB|<tuple|16.4|48>>
-    <associate|un:eq:weightedH|<tuple|16.3|48>>
-    <associate|un:lem:atoms|<tuple|15.1|43>>
-    <associate|un:lem:gaussian|<tuple|16.3|46>>
-    <associate|un:lem:moments|<tuple|16.2|44>>
-    <associate|un:lem:sectors|<tuple|16.1|44>>
-    <associate|un:lem:weights|<tuple|16.4|48>>
-    <associate|un:sec:coupling|<tuple|19|50>>
-    <associate|un:thm:main|<tuple|14.1|41>>
+    <associate|auto-1|<tuple|I|3>>
+    <associate|auto-10|<tuple|5|7>>
+    <associate|auto-11|<tuple|6|7>>
+    <associate|auto-12|<tuple|6.1|7>>
+    <associate|auto-13|<tuple|6.2|8>>
+    <associate|auto-14|<tuple|1|8>>
+    <associate|auto-15|<tuple|2|9>>
+    <associate|auto-16|<tuple|3|9>>
+    <associate|auto-17|<tuple|4|10>>
+    <associate|auto-18|<tuple|5|10>>
+    <associate|auto-19|<tuple|6.3|10>>
+    <associate|auto-2|<tuple|1|3>>
+    <associate|auto-20|<tuple|6.4|11>>
+    <associate|auto-21|<tuple|6.5|11>>
+    <associate|auto-22|<tuple|6.5|12>>
+    <associate|auto-23|<tuple|6.6|13>>
+    <associate|auto-24|<tuple|III|14>>
+    <associate|auto-25|<tuple|7|14>>
+    <associate|auto-26|<tuple|7.1|15>>
+    <associate|auto-27|<tuple|8|16>>
+    <associate|auto-28|<tuple|8|16>>
+    <associate|auto-29|<tuple|8.1|16>>
+    <associate|auto-3|<tuple|1|4>>
+    <associate|auto-30|<tuple|8.2|17>>
+    <associate|auto-31|<tuple|8.2|17>>
+    <associate|auto-32|<tuple|8.3|18>>
+    <associate|auto-33|<tuple|1|19>>
+    <associate|auto-34|<tuple|2|19>>
+    <associate|auto-35|<tuple|3|19>>
+    <associate|auto-36|<tuple|4|19>>
+    <associate|auto-37|<tuple|9|20>>
+    <associate|auto-38|<tuple|9|20>>
+    <associate|auto-39|<tuple|10|21>>
+    <associate|auto-4|<tuple|2|4>>
+    <associate|auto-40|<tuple|10.1|22>>
+    <associate|auto-41|<tuple|10.2|23>>
+    <associate|auto-42|<tuple|IV|24>>
+    <associate|auto-43|<tuple|11|24>>
+    <associate|auto-44|<tuple|1|25>>
+    <associate|auto-45|<tuple|12|26>>
+    <associate|auto-46|<tuple|12.1|26>>
+    <associate|auto-47|<tuple|12.2|27>>
+    <associate|auto-48|<tuple|1|27>>
+    <associate|auto-49|<tuple|12.3|28>>
+    <associate|auto-5|<tuple|3|4>>
+    <associate|auto-50|<tuple|1|28>>
+    <associate|auto-51|<tuple|13|28>>
+    <associate|auto-52|<tuple|13.1|29>>
+    <associate|auto-53|<tuple|1|30>>
+    <associate|auto-54|<tuple|13.2|31>>
+    <associate|auto-55|<tuple|13.3|31>>
+    <associate|auto-56|<tuple|13.4|32>>
+    <associate|auto-57|<tuple|13.5|33>>
+    <associate|auto-58|<tuple|13.6|34>>
+    <associate|auto-59|<tuple|1|34>>
+    <associate|auto-6|<tuple|2|4>>
+    <associate|auto-60|<tuple|2|35>>
+    <associate|auto-61|<tuple|3|35>>
+    <associate|auto-62|<tuple|4|36>>
+    <associate|auto-63|<tuple|13.7|37>>
+    <associate|auto-64|<tuple|1|38>>
+    <associate|auto-65|<tuple|V|39>>
+    <associate|auto-66|<tuple|14|39>>
+    <associate|auto-67|<tuple|15|40>>
+    <associate|auto-68|<tuple|15.1|41>>
+    <associate|auto-69|<tuple|16|43>>
+    <associate|auto-7|<tuple|3|5>>
+    <associate|auto-70|<tuple|17|47>>
+    <associate|auto-71|<tuple|18|48>>
+    <associate|auto-72|<tuple|19|49>>
+    <associate|auto-73|<tuple|20|50>>
+    <associate|auto-74|<tuple|21|52>>
+    <associate|auto-75|<tuple|21|52>>
+    <associate|auto-8|<tuple|4|6>>
+    <associate|auto-9|<tuple|II|7>>
+    <associate|bib-GM|<tuple|GM|52>>
+    <associate|bib-Meyer|<tuple|Meyer|52>>
+    <associate|ex:eq:bilinear-rooted-power|<tuple|8.3|18>>
+    <associate|ex:eq:clipped-force-candidate|<tuple|8.6|19>>
+    <associate|ex:eq:clipping-commutator|<tuple|8.1|16>>
+    <associate|ex:eq:concrete-local-defect|<tuple|8.7|19>>
+    <associate|ex:eq:controlled-full-field|<tuple|10.4|23>>
+    <associate|ex:eq:defect-energy|<tuple|10.2|21>>
+    <associate|ex:eq:defect-limit|<tuple|11.2|24>>
+    <associate|ex:eq:defect-tail|<tuple|11.3|24>>
+    <associate|ex:eq:exact-error-energy-tail|<tuple|12.1|26>>
+    <associate|ex:eq:exact-field-terminal-tail|<tuple|12.3|26>>
+    <associate|ex:eq:field-tail|<tuple|11.4|25>>
+    <associate|ex:eq:force-limit|<tuple|11.1|24>>
+    <associate|ex:eq:linear-rooted-power|<tuple|8.2|17>>
+    <associate|ex:eq:local-D|<tuple|7.1|14>>
+    <associate|ex:eq:local-control-integrated|<tuple|7.2|14>>
+    <associate|ex:eq:local-defect-hypothesis|<tuple|10.1|21>>
+    <associate|ex:eq:local-gaussian|<tuple|7.4|14>>
+    <associate|ex:eq:periodic-almost-monotone|<tuple|6.1|12>>
+    <associate|ex:eq:periodic-screening|<tuple|6.2|13>>
+    <associate|ex:eq:plane-backward|<tuple|13.8|30>>
+    <associate|ex:eq:plane-backward-finite|<tuple|13.2|29>>
+    <associate|ex:eq:plane-bridge-mgf|<tuple|13.31|37>>
+    <associate|ex:eq:plane-compact-embedding|<tuple|13.26|34>>
+    <associate|ex:eq:plane-control-derivatives|<tuple|13.20|32>>
+    <associate|ex:eq:plane-control-tail|<tuple|13.22|33>>
+    <associate|ex:eq:plane-control-zero|<tuple|13.19|32>>
+    <associate|ex:eq:plane-coupling|<tuple|13.9|30>>
+    <associate|ex:eq:plane-defect|<tuple|13.15|31>>
+    <associate|ex:eq:plane-ds|<tuple|13.11|30>>
+    <associate|ex:eq:plane-elliptic-coercivity|<tuple|13.34|38>>
+    <associate|ex:eq:plane-endpoint-tail|<tuple|13.25|34>>
+    <associate|ex:eq:plane-energy-density|<tuple|13.17|31>>
+    <associate|ex:eq:plane-eta-gaussian|<tuple|13.12|30>>
+    <associate|ex:eq:plane-extensive|<tuple|13.3|29>>
+    <associate|ex:eq:plane-extensive-absorption|<tuple|13.16|31>>
+    <associate|ex:eq:plane-field-bound|<tuple|13.6|29>>
+    <associate|ex:eq:plane-field-equation|<tuple|13.10|30>>
+    <associate|ex:eq:plane-forward|<tuple|13.7|30>>
+    <associate|ex:eq:plane-forward-finite|<tuple|13.1|29>>
+    <associate|ex:eq:plane-local-gaussian-trace|<tuple|13.24|33>>
+    <associate|ex:eq:plane-noise-smoothing|<tuple|13.32|37>>
+    <associate|ex:eq:plane-ref-force|<tuple|13.14|31>>
+    <associate|ex:eq:plane-remainder-raw|<tuple|13.28|36>>
+    <associate|ex:eq:plane-remainder-smoothed|<tuple|13.29|36>>
+    <associate|ex:eq:plane-smooth-noise|<tuple|13.13|30>>
+    <associate|ex:eq:plane-tail-absorption|<tuple|13.18|32>>
+    <associate|ex:eq:plane-transversality|<tuple|13.30|36>>
+    <associate|ex:eq:plane-weak-martingale|<tuple|13.27|35>>
+    <associate|ex:eq:plane-weighted-bad-set|<tuple|13.23|33>>
+    <associate|ex:eq:plane-weighted-energy|<tuple|13.4|29>>
+    <associate|ex:eq:plane-weighted-energy-tail|<tuple|13.5|29>>
+    <associate|ex:eq:plane-weighted-eta|<tuple|13.33|38>>
+    <associate|ex:eq:plane-weighted-local-control|<tuple|13.21|32>>
+    <associate|ex:eq:quadratic-source-bound|<tuple|10.3|22>>
+    <associate|ex:eq:root-force-L2|<tuple|8.5|18>>
+    <associate|ex:eq:uv-score-heat-bound|<tuple|12.6|27>>
+    <associate|ex:eq:uv-score-ibp|<tuple|12.5|27>>
+    <associate|ex:eq:uv-score-subgaussian|<tuple|12.4|27>>
+    <associate|ex:lem:plane-control|<tuple|13.2|32>>
+    <associate|ex:sec:full-space|<tuple|13|28>>
+    <associate|ex:sec:uv-exact-control|<tuple|12|26>>
+    <associate|ex:thm:main|<tuple|5.1|7>>
+    <associate|ex:thm:plane|<tuple|13.1|29>>
+    <associate|part:existence|<tuple|II|7>>
+    <associate|part:uniqueness|<tuple|V|39>>
+    <associate|prop:finite-input|<tuple|6.1|8>>
+    <associate|sec:clipping|<tuple|8|16>>
+    <associate|sec:coercive|<tuple|10|21>>
+    <associate|sec:dictionary|<tuple|2|4>>
+    <associate|sec:exact-intro|<tuple|3|5>>
+    <associate|sec:explicit-algebra|<tuple|6.2|8>>
+    <associate|sec:finite-input|<tuple|6|7>>
+    <associate|sec:overview|<tuple|1|3>>
+    <associate|sec:proof-map|<tuple|4|6>>
+    <associate|thm:consolidated|<tuple|1.1|3>>
+    <associate|un:eq:R|<tuple|18.1|48>>
+    <associate|un:eq:absorb|<tuple|18.2|49>>
+    <associate|un:eq:block|<tuple|15.4|42>>
+    <associate|un:eq:coeff|<tuple|15.2|41>>
+    <associate|un:eq:curvature|<tuple|17.2|48>>
+    <associate|un:eq:edge|<tuple|16.2|43>>
+    <associate|un:eq:fbsde|<tuple|14.2|39>>
+    <associate|un:eq:kernel|<tuple|15.1|40>>
+    <associate|un:eq:legendre-flow|<tuple|15.3|41>>
+    <associate|un:eq:moment|<tuple|16.1|43>>
+    <associate|un:eq:order|<tuple|14.1|39>>
+    <associate|un:eq:selected|<tuple|14.3|40>>
+    <associate|un:eq:tail|<tuple|17.1|47>>
+    <associate|un:eq:terminal|<tuple|20.1|50>>
+    <associate|un:eq:weightedB|<tuple|16.4|46>>
+    <associate|un:eq:weightedH|<tuple|16.3|46>>
+    <associate|un:lem:atoms|<tuple|15.1|42>>
+    <associate|un:lem:gaussian|<tuple|16.3|45>>
+    <associate|un:lem:moments|<tuple|16.2|43>>
+    <associate|un:lem:sectors|<tuple|16.1|43>>
+    <associate|un:lem:weights|<tuple|16.4|46>>
+    <associate|un:sec:coupling|<tuple|19|49>>
+    <associate|un:thm:main|<tuple|14.1|40>>
   </collection>
 </references>
 
@@ -4790,53 +4790,53 @@
       Meyer
     </associate>
     <\associate|toc>
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|I<space|2spc>The
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>The
       construction: statement and proof strategy>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|1fn>
+      <no-break><pageref|auto-1><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>Results,
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Results,
       scope, and organization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-2><vspace|0.5fn>
+      <no-break><pageref|auto-2><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|What uniqueness means.
+      <with|par-left|<quote|2tab>|What uniqueness means.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <with|par-left|<quote|3tab>|What is uniform.
+      <with|par-left|<quote|2tab>|What is uniform.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|<quote|3tab>|Provenance.
+      <with|par-left|<quote|2tab>|Provenance.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>A
       common language for the field-equation corpus>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6><vspace|0.5fn>
+      <no-break><pageref|auto-6><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Why
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Why
       the exact scale equation constructs the measure>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7><vspace|0.5fn>
+      <no-break><pageref|auto-7><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
       proof as a sequence of estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8><vspace|0.5fn>
+      <no-break><pageref|auto-8><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|II<space|2spc>The
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|II<space|2spc>The
       model and its renormalization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9><vspace|1fn>
+      <no-break><pageref|auto-9><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Conventions
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Conventions
       and assertion> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.5fn>
+      <no-break><pageref|auto-10><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Finite
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Finite
       coefficient expansion on the torus>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11><vspace|0.5fn>
+      <no-break><pageref|auto-11><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|6.1<space|2spc>What the finite
       renormalization must achieve <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -4846,23 +4846,23 @@
       algebra <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
-      <with|par-left|<quote|3tab>|Labels and vertices.
+      <with|par-left|<quote|2tab>|Labels and vertices.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14>>
 
-      <with|par-left|<quote|3tab>|Pairing and raising.
+      <with|par-left|<quote|2tab>|Pairing and raising.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <with|par-left|<quote|3tab>|The derivative branches.
+      <with|par-left|<quote|2tab>|The derivative branches.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
-      <with|par-left|<quote|3tab>|The Laplacian branches.
+      <with|par-left|<quote|2tab>|The Laplacian branches.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17>>
 
-      <with|par-left|<quote|3tab>|Why the equations are triangular.
+      <with|par-left|<quote|2tab>|Why the equations are triangular.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
 
@@ -4886,21 +4886,21 @@
       vacuum normalization <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-23>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|III<space|2spc>A
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>A
       priori estimates and closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24><vspace|1fn>
+      <no-break><pageref|auto-24><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>Local
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Local
       norms and cutoff calculus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25><vspace|0.5fn>
+      <no-break><pageref|auto-25><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|7.1<space|2spc>Calculus for a local cutoff
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>The
       clipped potential and its defect> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.5fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Definition of the masks
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -4922,33 +4922,33 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
-      <with|par-left|<quote|3tab>|Smoothed force.
+      <with|par-left|<quote|2tab>|Smoothed force.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-33>>
 
-      <with|par-left|<quote|3tab>|Explicit mask derivatives.
+      <with|par-left|<quote|2tab>|Explicit mask derivatives.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34>>
 
-      <with|par-left|<quote|3tab>|Differences of undifferentiated masks.
+      <with|par-left|<quote|2tab>|Differences of undifferentiated masks.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-35>>
 
-      <with|par-left|<quote|3tab>|Discarded high orders.
+      <with|par-left|<quote|2tab>|Discarded high orders.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-36>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>Finite-horizon
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Finite-horizon
       construction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37><vspace|0.5fn>
+      <no-break><pageref|auto-37><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|Finite-horizon regularity and the low-scale
       interpolation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-38>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>Coercive
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Coercive
       closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-39><vspace|0.5fn>
+      <no-break><pageref|auto-39><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>A direct quadratic-source
       estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -4958,22 +4958,22 @@
       a finite heat cutoff <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-41>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|IV<space|2spc>Convergence
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|IV<space|2spc>Convergence
       and full-space field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-42><vspace|1fn>
+      <no-break><pageref|auto-42><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|11<space|2spc>Application
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Application
       and removal of the heat cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-43><vspace|0.5fn>
+      <no-break><pageref|auto-43><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|Role of the field equation.
+      <with|par-left|<quote|2tab>|Role of the field equation.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-44>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|12<space|2spc>Uniform
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Uniform
       ultraviolet control of the exact scale equation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-45><vspace|0.5fn>
+      <no-break><pageref|auto-45><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|12.1<space|2spc>The force error has a
       uniformly vanishing energy tail <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -4983,7 +4983,7 @@
       fixed resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-47>>
 
-      <with|par-left|<quote|3tab>|Sobolev exponential moments.
+      <with|par-left|<quote|2tab>|Sobolev exponential moments.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-48>>
 
@@ -4991,20 +4991,20 @@
       limiting measure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-49>>
 
-      <with|par-left|<quote|3tab>|UV and IR are separate.
+      <with|par-left|<quote|2tab>|UV and IR are separate.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-50>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|13<space|2spc>Weighted
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Weighted
       full-space construction and the weak FBSDE>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-51><vspace|0.5fn>
+      <no-break><pageref|auto-51><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|13.1<space|2spc>Spaces, statement, and the
       coupled equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-52>>
 
-      <with|par-left|<quote|3tab>|Uniqueness in the large-mass regime.
+      <with|par-left|<quote|2tab>|Uniqueness in the large-mass regime.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-53>>
 
@@ -5028,19 +5028,19 @@
       backward equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-58>>
 
-      <with|par-left|<quote|3tab>|Local convergence of the reference
+      <with|par-left|<quote|2tab>|Local convergence of the reference
       coefficients. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-59>>
 
-      <with|par-left|<quote|3tab>|Joint compactness.
+      <with|par-left|<quote|2tab>|Joint compactness.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-60>>
 
-      <with|par-left|<quote|3tab>|The backward martingale survives.
+      <with|par-left|<quote|2tab>|The backward martingale survives.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-61>>
 
-      <with|par-left|<quote|3tab>|The remainder form of the FBSDE.
+      <with|par-left|<quote|2tab>|The remainder form of the FBSDE.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-62>>
 
@@ -5048,58 +5048,58 @@
       and its weighted coercivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-63>>
 
-      <with|par-left|<quote|3tab>|Weighted smooth-space noise estimates.
+      <with|par-left|<quote|2tab>|Weighted smooth-space noise estimates.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-64>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|V<space|2spc>Uniqueness
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|V<space|2spc>Uniqueness
       at small rescaled coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-65><vspace|1fn>
+      <no-break><pageref|auto-65><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|14<space|2spc>Statement,
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Statement,
       conventions, and solution class> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-66><vspace|0.5fn>
+      <no-break><pageref|auto-66><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|15<space|2spc>Finite
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Finite
       Legendre coefficients and exact projections>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-67><vspace|0.5fn>
+      <no-break><pageref|auto-67><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|15.1<space|2spc>Why these coefficients obey
       the required flow <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-68>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|16<space|2spc>Simultaneous
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Simultaneous
       screening and weighted coefficient bounds>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-69><vspace|0.5fn>
+      <no-break><pageref|auto-69><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|17<space|2spc>Reconstruction
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>Reconstruction
       and the actual defect> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-70><vspace|0.5fn>
+      <no-break><pageref|auto-70><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|18<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>The
       selected remainder and the relative coupling estimate>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-71><vspace|0.5fn>
+      <no-break><pageref|auto-71><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|19<space|2spc>Spatial
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Spatial
       localization, endpoints, and coupling of laws>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-72><vspace|0.5fn>
+      <no-break><pageref|auto-72><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|20<space|2spc>Direct
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>Direct
       construction and terminal identification>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-73><vspace|0.5fn>
+      <no-break><pageref|auto-73><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|21<space|2spc>Consequences
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|21<space|2spc>Consequences
       and limits of the construction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-74><vspace|0.5fn>
+      <no-break><pageref|auto-74><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-75><vspace|0.5fn>
+      <no-break><pageref|auto-75><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

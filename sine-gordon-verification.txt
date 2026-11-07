@@ -162,3 +162,15 @@ scale q" is superseded. Labels and equation numbers unchanged; three
 typesetting passes, text stable, no unresolved references; 53 pages.
 c0ff13e387e0b23819f0f6ffef8d185f2baefeaf30e129da1ac6a3330824b324  sine-gordon-full-space.tm
 c5ab942d059a42caf1e48bfe1d7c9f727a633e9cde632864639d4e5061fe8581  sine-gordon-full-space.pdf (not committed)
+
+Style package update, 7 November 2026: a palette based on one red
+(palette-accent #8c1c13), carried by strong and hence by the title, the
+headings, the names of theorems and proofs and the bold table-of-contents
+entries; the table of contents is smaller and in two columns, as in the
+SISSA lecture notes. Labels and equation numbers unchanged. Three
+typesetting passes, text stable, no unresolved references. Text bounds
+within 72-523 pt except the right column of the table of contents, whose
+page numbers end at 523.6 pt, as in the lecture notes' two-column table of
+contents. 52 pages.
+69428aadecdeed6aa17500ca521ce889dcc27e264a5e86364c645654841610e0  sine-gordon-full-space.tm
+2040b87a40d13e24f20653c494bb701a7b91258efa27fc14491e4a47a8672603  sine-gordon-full-space.pdf (not committed)

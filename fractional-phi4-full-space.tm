@@ -26,160 +26,169 @@
   </abstract>>
 
   <surround||<new-page>|<\table-of-contents|toc>
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|I<space|2spc>The
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|I<space|2spc>The
     construction: statement and proof strategy>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-1><vspace|1fn>
+    <no-break><pageref|auto-1><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|1<space|2spc>What
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>What
     is being constructed> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-2><vspace|0.5fn>
+    <no-break><pageref|auto-2><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|2<space|2spc>How
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>How
     the proof is organized> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-3><vspace|0.5fn>
+    <no-break><pageref|auto-3><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|II<space|2spc>The
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|II<space|2spc>The
     model and its renormalization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-4><vspace|1fn>
+    <no-break><pageref|auto-4><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|3<space|2spc>Conventions
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Conventions
     and the result> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-5><vspace|0.5fn>
+    <no-break><pageref|auto-5><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|4<space|2spc>Exact
-    flow, bridge noise and flowing cubic>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>Exact
+    flow, observation and Nelson's Euclidean noise>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-6><vspace|0.5fn>
+    <no-break><pageref|auto-6><vspace|0.2fn>
 
     <with|par-left|1tab|4.1<space|2spc>Observation, forecast, and the
     notation for the error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-7>>
 
-    <with|par-left|1tab|4.2<space|2spc>The score identity
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|4.2<space|2spc>Nelson's Euclidean noise and the field
+    equation at every scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-8>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|5<space|2spc>Free
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>The
+    flowing cubic, between Polchinski and Wetterich>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-9><vspace|0.2fn>
+
+    <with|par-left|2tab|Goals and strategy for the approximate force.
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-10>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Free
     kernels and an analytic kernel algebra>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-9><vspace|0.5fn>
+    <no-break><pageref|auto-11><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|6<space|2spc>Renormalization
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Renormalization
     by integrable transport remainders> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-10><vspace|0.5fn>
+    <no-break><pageref|auto-12><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|7<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>The
     clipping rule and its two defects> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-11><vspace|0.5fn>
+    <no-break><pageref|auto-13><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|III<space|2spc>A
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>A
     priori estimates and closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-12><vspace|1fn>
+    <no-break><pageref|auto-14><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|8<space|2spc>Terminal
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Terminal
     matching at a fixed cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-13><vspace|0.5fn>
+    <no-break><pageref|auto-15><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|9<space|2spc>Elliptic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Elliptic
     coercivity and a rare-noise estimate>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-14><vspace|0.5fn>
+    <no-break><pageref|auto-16><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|10<space|2spc>Closing
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Closing
     the remainder under the exact law> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15><vspace|0.5fn>
+    <no-break><pageref|auto-17><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|11<space|2spc>Scalar
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Scalar
     normalization and the partition function>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16><vspace|0.5fn>
+    <no-break><pageref|auto-18><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|12<space|2spc>Localized
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Localized
     estimates for the infinite-volume extension>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17><vspace|0.5fn>
+    <no-break><pageref|auto-19><vspace|0.2fn>
 
-    <with|par-left|1tab|12.1<space|2spc>The marked clipping estimate
+    <with|par-left|1tab|13.1<space|2spc>The marked clipping estimate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18>>
+    <no-break><pageref|auto-20>>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|IV<space|2spc>Convergence
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|IV<space|2spc>Convergence
     and the full-space limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19><vspace|1fn>
+    <no-break><pageref|auto-21><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|13<space|2spc>Reconstruction
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Reconstruction
     and initial compactness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-20><vspace|0.5fn>
+    <no-break><pageref|auto-22><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|14<space|2spc>Posterior
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Posterior
     estimates and uniqueness on a fixed torus>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.5fn>
+    <no-break><pageref|auto-23><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|15<space|2spc>Removing
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Removing
     the volume cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-22><vspace|0.5fn>
+    <no-break><pageref|auto-24><vspace|0.2fn>
 
-    <vspace*|2fn><with|font-series|bold|math-font-series|bold|font-size|1.19|V<space|2spc>Integrability,
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|V<space|2spc>Integrability,
     reconstruction, and field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23><vspace|1fn>
+    <no-break><pageref|auto-25><vspace|0.4fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|16<space|2spc>Linear
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>Linear
     sources and quartic exponential integrability>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24><vspace|0.5fn>
+    <no-break><pageref|auto-26><vspace|0.2fn>
 
-    <with|par-left|1tab|16.1<space|2spc>The Hairer\USteele bounded-tilt
+    <with|par-left|1tab|17.1<space|2spc>The Hairer\USteele bounded-tilt
     argument <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25>>
+    <no-break><pageref|auto-27>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|17<space|2spc>Spatially
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>Spatially
     resolved sources and quartic norm bounds>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.5fn>
+    <no-break><pageref|auto-28><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|18<space|2spc>Elliptic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Elliptic
     structure of the reconstruction fluctuation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-27><vspace|0.5fn>
+    <no-break><pageref|auto-29><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|19<space|2spc>Quadratic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>Quadratic
     norm tilts and the elliptic Sobolev threshold>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-28><vspace|0.5fn>
+    <no-break><pageref|auto-30><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|20<space|2spc>Dyson\USchwinger
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|21<space|2spc>Dyson\USchwinger
     equations at every scale> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29><vspace|0.5fn>
+    <no-break><pageref|auto-31><vspace|0.2fn>
 
-    <with|par-left|1tab|20.1<space|2spc>The marginal identity and the
+    <with|par-left|1tab|21.1<space|2spc>The marginal identity and the
     correlation hierarchy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-30>>
-
-    <with|par-left|1tab|20.2<space|2spc>A common bridge and compatibility
-    across scales <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-31>>
-
-    <with|par-left|1tab|20.3<space|2spc>The flowing cubic and the clipping
-    error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-32>>
 
-    <with|par-left|1tab|20.4<space|2spc>The continuum hierarchy without
-    differentiating a limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|21.2<space|2spc>A common bridge and compatibility
+    across scales <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-33>>
 
-    <with|par-left|1tab|20.5<space|2spc>The endpoint equation and the order
-    of limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|21.3<space|2spc>The flowing cubic and the clipping
+    error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-34>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Provenance>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-35><vspace|0.5fn>
+    <with|par-left|1tab|21.4<space|2spc>The continuum hierarchy without
+    differentiating a limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-35>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|References>
+    <with|par-left|1tab|21.5<space|2spc>The endpoint equation and the order
+    of limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-36>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Provenance>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-36><vspace|0.5fn>
+    <no-break><pageref|auto-37><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-38><vspace|0.2fn>
   </table-of-contents>>
 
   <part|The construction: statement and proof strategy><label|part:strategy>
@@ -315,7 +324,7 @@
   subcritical exponent. The quantitative target is
 
   <\equation*>
-    <around*|\||<frac|Z<rsub|q>|r<rsub|q>>|\|><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*\<omega\><rsub|q>,<space|2em>\<omega\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>,<space|2em>q\<geqslant\>q<rsub|\<ast\>>.
+    <around*|\||<frac|Z<rsub|q>|r<rsub|q>>|\|><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em>\<varkappa\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>,<space|2em>q\<geqslant\>q<rsub|\<ast\>>.
   </equation*>
 
   Here <math|r<rsub|q>=<sqrt|q/<around|(|3*\<lambda\>|)>>>,
@@ -425,7 +434,7 @@
     on <math|r> is imposed.
   </theorem>
 
-  <section|Exact flow, bridge noise and flowing cubic>
+  <section|Exact flow, observation and Nelson's Euclidean noise>
 
   At a finite cutoff the quartic density is integrable for every real
   quadratic coefficient: <math|\<lambda\><around|\||z|\|><rsup|4>/4+c<around|\||z|\|><rsup|2>>
@@ -499,7 +508,7 @@
   Gaussian integration by parts in that posterior gives
 
   <\equation*>
-    \<psi\><rsub|q>=\<Phi\><rsub|q>+C<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>,<space|2em>\<eta\><rsub|q>=P<rsub|q>-\<cal-R\><rsub|q>*\<psi\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<cal-F\><rsub|q>|]>,<space|2em>\<zeta\><rsub|q>=C<rsub|q>*\<eta\><rsub|q>.
+    \<psi\><rsub|q>=\<Phi\><rsub|q>+C<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>,<space|2em>\<omega\><rsub|q>=P<rsub|q>-\<cal-R\><rsub|q>*\<psi\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<cal-F\><rsub|q>|]>,<space|2em>\<zeta\><rsub|q>=C<rsub|q>*\<omega\><rsub|q>.
   </equation*>
 
   The innovation <math|\<mathd\>W<rsub|q>=\<mathd\>P<rsub|q>-\<psi\><rsub|q>*\<mathd\>q>
@@ -508,10 +517,8 @@
   Substituting it into <math|\<mathd\><around|(|C<rsub|q>*P<rsub|q>|)>>
   recovers<nbsp><eqref|eq:exact>.
 
-  <todo|introduce a specific section for the approximation below and observe
-  that it provides an interpolation between Polchinsi and Wetterich>
-
-  For the approximation constructed below define
+  For the approximation constructed in Sections<nbsp><reference|sec:flowing-cubic>\U<reference|sec:clipping>
+  define
 
   <\equation*>
     Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>=\<Phi\><rsub|q>+C<rsub|q>*f<rsub|q><rsup|0><around|(|\<Phi\><rsub|q>|)>,<space|2em>Y<rsub|q>=\<Phi\><rsub|q>+C<rsub|q>*f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>,<space|2em>Z<rsub|q>=\<psi\><rsub|q>-Y<rsub|q>=C<rsub|q>*<around|(|F<rsub|q>-f<rsub|q><rsup|c>|)><around|(|\<Phi\><rsub|q>|)>.
@@ -527,11 +534,8 @@
   independent bridge noise; it is neither <math|Z<rsub|q>> nor
   <math|\<zeta\><rsub|q>>.
 
-  <subsection|The score identity>
-
-  <todo|rename Nelson's euclidean noise <math|\<omega\><rsub|q>> not
-  <math|\<eta\><rsub|q>> and rename the section with Nelson's Euclidean
-  noise>
+  <subsection|Nelson's Euclidean noise and the field equation at every
+  scale><label|sec:nelson-noise>
 
   Its bridge decomposition at a fixed <math|q\<gtr\>q<rsub|0>> is
   <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>,
@@ -540,14 +544,66 @@
   Gaussian mixture gives
 
   <\equation>
-    <label|eq:eta>K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-J<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>=\<eta\><rsub|q>,<space|1em>\<eta\><rsub|q>=K<rsub|q>*\<bbb-E\><around|[|\<beta\><rsup|<math-up|br>><rsub|q>\<mid\>\<Phi\><rsub|q>|]>,<space|2em>\<bbb-E\>*\<Psi\><around|(|\<eta\><rsub|q>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|\<cal-R\><rsub|q>>*<space|0.17em>\<xi\>|)>
+    <label|eq:eta>K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-J<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>=\<omega\><rsub|q>,<space|1em>\<omega\><rsub|q>=K<rsub|q>*\<bbb-E\><around|[|\<beta\><rsup|<math-up|br>><rsub|q>\<mid\>\<Phi\><rsub|q>|]>,<space|2em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|\<cal-R\><rsub|q>>*<space|0.17em>\<xi\>|)>
   </equation>
 
   for every convex <math|\<Psi\>> with defined expectations. For example,
   differentiate the mixture density, use <math|Q<rsub|q><rsup|-1>=\<cal-R\><rsub|q><rsup|-1>*K<rsub|q<rsub|0>>*K<rsub|q>>,
   and multiply its negative score by <math|J<rsub|q>>. The noise
-  <math|\<eta\><rsub|q>> is not asserted to be Gaussian or independent of
+  <math|\<omega\><rsub|q>> is not asserted to be Gaussian or independent of
   <math|\<Phi\><rsub|q>>.
+
+  The noise <math|\<omega\><rsub|q>> is what an observer at scale <math|q>
+  knows of Nelson's Euclidean noise, as in Lectures<nbsp>4\U6. Nelson's noise
+  is the noise of the Euclidean field equation of the endpoint law,
+  <math|\<omega\><rsub|\<infty\>>=K<rsub|q<rsub|0>>*\<Phi\><rsub|\<infty\>>+\<mathD\>V<rsub|\<infty\>><around|(|\<Phi\><rsub|\<infty\>>|)>>.
+  Differentiating <math|h<rsub|q>=P<rsub|C<rsub|q>>*e<rsup|-V<rsub|\<infty\>>>>
+  under the integral and using the posterior law above gives
+  <math|\<bbb-E\><around|[|-\<mathD\>V<rsub|\<infty\>><around|(|\<Phi\><rsub|\<infty\>>|)>\<mid\>\<cal-F\><rsub|q>|]>=F<rsub|q><around|(|\<Phi\><rsub|q>|)>>,
+  while <math|\<bbb-E\><around|[|\<Phi\><rsub|\<infty\>>\<mid\>\<cal-F\><rsub|q>|]>=\<psi\><rsub|q>=\<Phi\><rsub|q>+C<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>>.
+  Since <math|I-K<rsub|q<rsub|0>>*C<rsub|q>=\<cal-R\><rsub|q>*C<rsub|q>=J<rsub|q>>,
+
+  <\equation>
+    <label|eq:nelson-noise>\<omega\><rsub|q>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-J<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>=\<bbb-E\><around*|[|K<rsub|q<rsub|0>>*\<Phi\><rsub|\<infty\>>+\<mathD\>V<rsub|\<infty\>><around|(|\<Phi\><rsub|\<infty\>>|)>\<mid\>\<cal-F\><rsub|q>|]>.
+  </equation>
+
+  Thus<nbsp><eqref|eq:eta> is the field equation at scale <math|q>: the
+  elliptic operator acts on the observed field, the interaction enters only
+  through the smoothed force, and the noise is the conditional expectation of
+  Nelson's noise. Its convex domination by a Gaussian of covariance
+  <math|\<cal-R\><rsub|q>> holds whatever the interaction; this is the noise
+  bound of the error argument.
+
+  <section|The flowing cubic, between Polchinski and
+  Wetterich><label|sec:flowing-cubic>
+
+  The approximate force is built on an explicit potential, the flowing cubic.
+  It interpolates between the two classical descriptions of the
+  renormalization group flow. In Polchinski's description the unknown is the
+  effective potential <math|V<rsub|q>>, a function of the observed field; it
+  solves <math|\<cal-H\><rsub|q><around|(|V<rsub|q>|)>=0>, a transport
+  equation <math|\<partial\><rsub|q>*U=\<cal-B\><rsub|q><around|(|U,U|)>>
+  corrected by the loop term <math|\<cal-L\><rsub|q>*U>. In Wetterich's
+  description the unknown is an effective action of the forecast, the
+  conditional mean of the field; at tree level it is the bare action, and it
+  changes only through loops.
+
+  The flowing cubic takes the bare quartic action
+  <math|\<lambda\>*<big|int><around|\||y|\|><rsup|4>/4> in a forecast
+  variable <math|y>, as Wetterich's description does at tree level, and turns
+  it into a potential of the observed field <math|\<phi\>> by a Legendre-type
+  minimization against the Gaussian action of <math|K<rsub|q>>, as in
+  Polchinski's description. The minimizer
+  <math|y=y<rsub|q><around|(|\<phi\>|)>> is the mode of the posterior law of
+  the quartic interaction alone, and <math|U<rsub|q><rsup|0>> is the Laplace
+  approximation of <math|V<rsub|q>> for that interaction. As a Polchinski
+  potential the flowing cubic solves the transport part of the equation
+  exactly. As a Wetterich object its force is the bare force evaluated at the
+  forecast, <math|f<rsub|q><rsup|0><around|(|\<phi\>|)>=-p<around|(|y|)>>
+  with <math|y=\<phi\>+C<rsub|q>*f<rsub|q><rsup|0><around|(|\<phi\>|)>>, the
+  tree-level analogue of <math|\<psi\><rsub|q>=\<Phi\><rsub|q>+C<rsub|q>*F<rsub|q><around|(|\<Phi\><rsub|q>|)>>.
+  Its only defect is the loop term, and it keeps the coercive cubic of the
+  original interaction in an elliptic equation for the forecast.
 
   Let <math|p<around|(|y|)>=\<lambda\><around|\||y|\|><rsup|2>*y> and define
 
@@ -654,9 +710,42 @@
   The second bound follows from <math|C<rsub|q>-G=C<rsub|q>*H*G>, kernel
   domination and<nbsp><eqref|eq:tree-global>.
 
-  \;
+  <paragraph|Goals and strategy for the approximate force.>The tree force is
+  globally Lipschitz<nbsp><eqref|eq:tree-global>, its Hessian is the positive
+  resolvent <math|G<rsub|q>> dominated by <math|C<rsub|q>>, and its defect in
+  the force equation is pure diffusion<nbsp><eqref|eq:tree-defect>. Relative
+  to the natural size <math|r<rsub|q>/q> of a forecast increment that defect
+  is of first order, <math|\<lambda\>*a<rsub|2><around|(|q|)>\<leqslant\>C*g<rsub|q>>,
+  whereas the error integral needs order <math|\<ell\>>
+  (Section<nbsp><reference|intro:strategy>). The goal of the next three
+  sections is a corrected potential <math|U<rsub|q><rsup|c>>, with force
+  <math|f<rsub|q><rsup|c>=-\<mathD\>U<rsub|q><rsup|c>=f<rsub|q><rsup|0>+h<rsub|q><rsup|c>>,
+  whose defects are of order <math|\<varkappa\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>
+  on the field ball <math|<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<delta\>*r<rsub|q>>
+  and of first order outside it, with at most linear growth in
+  <math|<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>> for the
+  force (Proposition<nbsp><reference|prop:defects>). The strategy has three
+  steps.
 
-  <todo|state the goals and the strategy to analyse the approximate force>
+  <\enumerate>
+    <item>Section<nbsp><reference|sec:kernels> introduces weighted norms of
+    convolution kernels and an analytic algebra on field balls of radius
+    proportional to <math|r<rsub|q>>. In it the free covariances and the
+    transport along the tree are bounded uniformly in the cutoff.
+
+    <item>Section<nbsp><reference|sec:recursion> expands the correction in
+    finitely many orders <math|U<rsub|j>>, <math|j\<leqslant\>M>. At each
+    order the local quadratic divergence is removed by a mass counterterm,
+    the centered quadratic kernel is retained, and the higher-degree source
+    is integrated along the tree transport. The analytic induction bounds the
+    order <math|j> by <math|q<rsup|2>*g<rsub|q><rsup|j>/\<lambda\>>, up to
+    logarithms.
+
+    <item>Section<nbsp><reference|sec:clipping> clips only the regular
+    corrections outside the analytic ball. The flowing cubic and the
+    quadratic forms are kept exactly, so the corrected force is defined for
+    all fields and keeps the coercive cubic.
+  </enumerate>
 
   <section|Free kernels and an analytic kernel algebra><label|sec:kernels>
 
@@ -1095,7 +1184,7 @@
   </proof>
 
   Increase a finite integer <math|D> as needed and put
-  <math|\<omega\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>.
+  <math|\<varkappa\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>.
   Let <math|E<rsub|q><rsup|c>=\<cal-P\>*f<rsub|q><rsup|c>> and
   <math|X=<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>.
 
@@ -1103,7 +1192,7 @@
     <dueto|Small-field cancellation and outer error><label|prop:defects> For
     all sufficiently large <math|q>, all <math|N> and all <math|\<phi\>>,
 
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<omega\><rsub|q>+g<rsub|q>*<around|(|1+X|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>,<eq-number><label|eq:force-defect>>>|<row|<cell|<around|\||\<cal-H\><rsub|q><around|(|U<rsub|q><rsup|c>|)><around|(|\<phi\>|)>|\|>>|<cell|\<leqslant\>C<math-up|Vol>r<rsub|q><rsup|2>*<around|[|\<omega\><rsub|q>+g<rsub|q>*<around|(|1+X<rsup|2>|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>.<eq-number><label|eq:scalar-defect>>>>>>
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<varkappa\><rsub|q>+g<rsub|q>*<around|(|1+X|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>,<eq-number><label|eq:force-defect>>>|<row|<cell|<around|\||\<cal-H\><rsub|q><around|(|U<rsub|q><rsup|c>|)><around|(|\<phi\>|)>|\|>>|<cell|\<leqslant\>C<math-up|Vol>r<rsub|q><rsup|2>*<around|[|\<varkappa\><rsub|q>+g<rsub|q>*<around|(|1+X<rsup|2>|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>.<eq-number><label|eq:scalar-defect>>>>>>
   </proposition>
 
   <\proof>
@@ -1123,7 +1212,7 @@
     as an ordinary kernel. Thus
 
     <\equation*>
-      <around|\||<math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*M<rsub|M>|)>|\|>/<math-up|Vol>\<leqslant\>n*a<rsub|2><around|(|q|)><around|\<\|\|\>|M<rsub|M>|\<\|\|\>><rsub|1>\<leqslant\>C*a<rsub|2><around|(|q|)>*q*g<rsub|q><rsup|M>*\<frak-l\><rsub|q><rsup|D>\<leqslant\>C*r<rsub|q><rsup|2>*\<omega\><rsub|q>.
+      <around|\||<math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*M<rsub|M>|)>|\|>/<math-up|Vol>\<leqslant\>n*a<rsub|2><around|(|q|)><around|\<\|\|\>|M<rsub|M>|\<\|\|\>><rsub|1>\<leqslant\>C*a<rsub|2><around|(|q|)>*q*g<rsub|q><rsup|M>*\<frak-l\><rsub|q><rsup|D>\<leqslant\>C*r<rsub|q><rsup|2>*\<varkappa\><rsub|q>.
     </equation*>
 
     Together these estimates prove the two small-field bounds. The identity
@@ -1354,19 +1443,19 @@
   Along the exact path let
 
   <\equation*>
-    \<frak-e\><rsub|q>=F<rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>,<space|1em>Z<rsub|q>=C<rsub|q>*\<frak-e\><rsub|q>,<space|1em>Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>,<space|1em>\<zeta\><rsub|q>=C<rsub|q>*\<eta\><rsub|q>.
+    \<frak-e\><rsub|q>=F<rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>,<space|1em>Z<rsub|q>=C<rsub|q>*\<frak-e\><rsub|q>,<space|1em>Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>,<space|1em>\<zeta\><rsub|q>=C<rsub|q>*\<omega\><rsub|q>.
   </equation*>
 
   Substitution of<nbsp><eqref|eq:tree> into<nbsp><eqref|eq:eta> yields
   exactly
 
   <\equation>
-    <label|eq:elliptic-new>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>=\<eta\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+\<cal-R\><rsub|q>*Z<rsub|q>.
+    <label|eq:elliptic-new>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>=\<omega\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+\<cal-R\><rsub|q>*Z<rsub|q>.
   </equation>
 
   There is only a fractional second-order spatial operator here. Writing
   <math|v=Y<rsub|q><rsup|0>-\<zeta\><rsub|q>> and using
-  <math|K<rsub|q<rsub|0>>*\<zeta\><rsub|q>=\<eta\><rsub|q>-\<cal-R\><rsub|q>*\<zeta\><rsub|q>>
+  <math|K<rsub|q<rsub|0>>*\<zeta\><rsub|q>=\<omega\><rsub|q>-\<cal-R\><rsub|q>*\<zeta\><rsub|q>>
   gives
 
   <\equation*>
@@ -1534,7 +1623,7 @@
   and Lemma<nbsp><reference|lem:noise> give
 
   <\equation>
-    <label|eq:volterra>m<rsub|p><around|(|q|)>\<leqslant\>C<rsub|p>*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<omega\><rsub|t>*\<mathd\>t+C*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*m<rsub|p><around|(|t|)>*\<mathd\>t.
+    <label|eq:volterra>m<rsub|p><around|(|q|)>\<leqslant\>C<rsub|p>*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t+C*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*m<rsub|p><around|(|t|)>*\<mathd\>t.
   </equation>
 
   The coefficient <math|C> in the second integral is independent of <math|p>;
@@ -1543,15 +1632,15 @@
   and logarithms gives
 
   <\equation*>
-    q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<omega\><rsub|t>*\<mathd\>t\<leqslant\>C*\<omega\><rsub|q>,<space|1em>q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*\<omega\><rsub|t>*\<mathd\>t\<leqslant\>C*g<rsub|q>*\<omega\><rsub|q>.
+    q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C*\<varkappa\><rsub|q>,<space|1em>q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C*g<rsub|q>*\<varkappa\><rsub|q>.
   </equation*>
 
   At each finite cutoff <math|sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>
-  m<rsub|p><around|(|q|)>/\<omega\><rsub|q>\<less\>\<infty\>>: continuity
+  m<rsub|p><around|(|q|)>/\<varkappa\><rsub|q>\<less\>\<infty\>>: continuity
   handles bounded intervals and Lemma<nbsp><reference|lem:terminal> gives
   <math|m<rsub|p><around|(|q|)>=O<rsub|N,p><around|(|\<cal-R\><rsub|q><rsup|-5/2>|)>>,
   with <math|\<ell\>*\<epsilon\>\<leqslant\>5/2>. Put
-  <math|M<rsub|p,N>=sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>m<rsub|p><around|(|q|)>/\<omega\><rsub|q>>.
+  <math|M<rsub|p,N>=sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>m<rsub|p><around|(|q|)>/\<varkappa\><rsub|q>>.
   Taking this finite supremum in<nbsp><eqref|eq:volterra> gives
   <math|M<rsub|p,N>\<leqslant\>C<rsub|p>+C*g<rsub|q<rsub|\<ast\>>>*M<rsub|p,N>>.
   Increase <math|q<rsub|\<ast\>>> once, independently of <math|p,N>, so
@@ -1587,7 +1676,7 @@
   Lemma<nbsp><reference|lem:noise> for the outer term, its drift has an
   expectation integrable on <math|<around|[|q<rsub|\<ast\>>,\<infty\>|)>>,
   uniformly in <math|N>. The slowest term is
-  <math|r<rsub|q><rsup|2>*\<omega\><rsub|q>=<around|(|q/\<gamma\>|)>*g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>,
+  <math|r<rsub|q><rsup|2>*\<varkappa\><rsub|q>=<around|(|q/\<gamma\>|)>*g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>,
   integrable because <math|\<ell\>*\<epsilon\>\<gtr\>2>.
   Lemma<nbsp><reference|lem:terminal> removes the terminal value and gives
 
@@ -1950,7 +2039,7 @@
     radius, the complete force defect satisfies
 
     <\equation>
-      <label|eq:marked-local-defect><frame|<space|1em><around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<omega\><rsub|q>+g<rsub|q><math-ss|D><rsub|x><around|(|\<phi\>|)>|]><space|1em>>
+      <label|eq:marked-local-defect><frame|<space|1em><around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<varkappa\><rsub|q>+g<rsub|q><math-ss|D><rsub|x><around|(|\<phi\>|)>|]><space|1em>>
     </equation>
 
     for every field, center, volume and mesh, with uniform constants. In
@@ -2078,7 +2167,7 @@
     in<nbsp><eqref|eq:combined-weighted-defect> is at most
     <math|C*g<rsub|q>*q<rsup|-1>*<around|\<\|\|\>|\<phi\>-\<psi\>|\<\|\|\>><rsub|w>>.
     At <math|\<psi\>> the original cap is the identity and the small-field
-    cancellation gives <math|<around|\<\|\|\>|C<rsub|q>*E<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>\<leqslant\>C*r<rsub|q>*\<omega\><rsub|q>/q>.
+    cancellation gives <math|<around|\<\|\|\>|C<rsub|q>*E<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>\<leqslant\>C*r<rsub|q>*\<varkappa\><rsub|q>/q>.
     Combining these inequalities proves<nbsp><eqref|eq:marked-local-defect>.
   </proof>
 
@@ -2091,11 +2180,11 @@
   The bridge and the exact field equation imply
 
   <\equation>
-    <label|eq:endpoint>\<varphi\>=Y<rsub|q><rsup|0>+C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+Z<rsub|q>+\<cal-R\><rsub|q><rsup|-1>*\<eta\><rsub|q>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
+    <label|eq:endpoint>\<varphi\>=Y<rsub|q><rsup|0>+C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+Z<rsub|q>+\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
   </equation>
 
   Indeed multiply <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>
-  by <math|J<rsub|q><rsup|-1>>, use <math|K<rsub|q<rsub|0>>*\<Phi\><rsub|q>=\<eta\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q>>,
+  by <math|J<rsub|q><rsup|-1>>, use <math|K<rsub|q<rsub|0>>*\<Phi\><rsub|q>=\<omega\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q>>,
   and then <math|\<Phi\><rsub|q>=Y<rsub|q><rsup|0>+C<rsub|q>*p<around|(|Y<rsub|q><rsup|0>|)>>.
   No independence between the five terms on the right is required. At
   <math|q=q<rsub|\<ast\>>> the first three terms have uniformly bounded
@@ -2103,7 +2192,7 @@
   by<nbsp><eqref|eq:coercive-bound>,<nbsp><eqref|eq:hess>
   and<nbsp><eqref|eq:remainder-final>. The bridge gives
   <math|J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>\<sim\>N*<around|(|0,\<cal-R\><rsub|q><rsup|-1>*I|)>>;
-  the other noise <math|\<cal-R\><rsub|q><rsup|-1>*\<eta\><rsub|q>> is
+  the other noise <math|\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q>> is
   convexly dominated by <math|\<cal-R\><rsub|q><rsup|-1/2>> times white
   noise. Both have uniform <math|H<rsup|-\<rho\>>> moments for
   <math|\<rho\>\<gtr\>3/2>, because <math|<big|sum><rsub|k><around|(|1+<around|\||k|\|><rsup|2>|)><rsup|-\<rho\>>\<less\>\<infty\>>.
@@ -2130,11 +2219,11 @@
     <math|<wide|Q|\<dot\>><rsub|t>*F<rsub|t>>. It satisfies
 
     <\equation>
-      <label|eq:posterior-field>K<rsub|q>*X<rsub|t>-<around|(|t-q|)>*C<rsub|t>*F<rsub|t><around|(|X<rsub|t>|)>=K<rsub|q>*x+\<eta\><rsub|q,t>,<space|1em>\<bbb-E\>*\<Psi\><around|(|\<eta\><rsub|q,t>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|t-q>*<space|0.17em>\<xi\>|)>.
+      <label|eq:posterior-field>K<rsub|q>*X<rsub|t>-<around|(|t-q|)>*C<rsub|t>*F<rsub|t><around|(|X<rsub|t>|)>=K<rsub|q>*x+\<omega\><rsub|q,t>,<space|1em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q,t>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|t-q>*<space|0.17em>\<xi\>|)>.
     </equation>
 
     With <math|Y<rsub|t><rsup|0>=y<rsub|t><around|(|X<rsub|t>|)>>,
-    <math|\<zeta\><rsub|t>=C<rsub|t>*\<eta\><rsub|q,t>> and
+    <math|\<zeta\><rsub|t>=C<rsub|t>*\<omega\><rsub|q,t>> and
     <math|v<rsub|t>=Y<rsub|t><rsup|0>-x-\<zeta\><rsub|t>>, this is
 
     <\equation>
@@ -2161,7 +2250,7 @@
 
     <\equation>
       <label|eq:posterior-value>sup<rsub|N>
-      sup<rsub|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|0>*r<rsub|q>><around|\||V<rsub|q,N><around|(|x|)>-U<rsub|q,N><rsup|c><around|(|x|)>|\|>\<leqslant\>C<math-up|Vol><big|int><rsub|q><rsup|\<infty\>>r<rsub|t><rsup|2>*\<omega\><rsub|t>*\<mathd\>t\<leqslant\>C<math-up|Vol><frac|q<rsup|2>|\<lambda\>>*\<omega\><rsub|q>=:\<varepsilon\><rsub|q>.
+      sup<rsub|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|0>*r<rsub|q>><around|\||V<rsub|q,N><around|(|x|)>-U<rsub|q,N><rsup|c><around|(|x|)>|\|>\<leqslant\>C<math-up|Vol><big|int><rsub|q><rsup|\<infty\>>r<rsub|t><rsup|2>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C<math-up|Vol><frac|q<rsup|2>|\<lambda\>>*\<varkappa\><rsub|q>=:\<varepsilon\><rsub|q>.
     </equation>
 
     Thus <math|\<varepsilon\><rsub|q>\<to\>0> since
@@ -2215,7 +2304,7 @@
     Volterra argument on <math|<around|[|q,\<infty\>|)>> consequently proves
 
     <\equation*>
-      <around|\<\|\|\>|Z<rsub|t>/r<rsub|t>|\<\|\|\>><rsub|L<rsup|p><around|(|L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*\<omega\><rsub|t>,<space|2em>t\<geqslant\>q,
+      <around|\<\|\|\>|Z<rsub|t>/r<rsub|t>|\<\|\|\>><rsub|L<rsup|p><around|(|L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|t>,<space|2em>t\<geqslant\>q,
     </equation*>
 
     uniformly in <math|N,x> in the stated ball. As before, finite-cutoff
@@ -2230,7 +2319,7 @@
     <math|p=2> give
 
     <\equation*>
-      \<bbb-E\><around|\||\<cal-H\><rsub|t><around|(|U<rsub|t><rsup|c>|)><around|(|X<rsub|t>|)>|\|>+<tfrac|1|2>\<bbb-E\><around|\<\|\|\>|Z<rsub|t>|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>C<math-up|Vol>r<rsub|t><rsup|2>*\<omega\><rsub|t>.
+      \<bbb-E\><around|\||\<cal-H\><rsub|t><around|(|U<rsub|t><rsup|c>|)><around|(|X<rsub|t>|)>|\|>+<tfrac|1|2>\<bbb-E\><around|\<\|\|\>|Z<rsub|t>|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>C<math-up|Vol>r<rsub|t><rsup|2>*\<varkappa\><rsub|t>.
     </equation*>
 
     Terminal potential matching holds at each fixed cutoff under this
@@ -2470,7 +2559,7 @@
     gives a common <math|q<rsub|\<ast\>>> and, for every finite <math|p>,
 
     <\equation>
-      <label|eq:localized-rem-final>sup<rsub|N,L,x><around|\<\|\|\>|<math-ss|u><rsub|x><around|(|q|)>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p>*\<omega\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|\<ast\>>.
+      <label|eq:localized-rem-final>sup<rsub|N,L,x><around|\<\|\|\>|<math-ss|u><rsub|x><around|(|q|)>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|\<ast\>>.
     </equation>
 
     The periodic endpoint laws have translation-invariant thermodynamic/UV
@@ -2497,7 +2586,7 @@
     <math|m<rsub|p,x><around|(|q|)>=<around|\<\|\|\>|<math-ss|u><rsub|x><around|(|q|)>|\<\|\|\>><rsub|L<rsup|p>>>,
 
     <\equation*>
-      m<rsub|p,x><around|(|q|)>\<leqslant\>C<rsub|p>*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<omega\><rsub|t>*\<mathd\>t+C*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*m<rsub|p,x><around|(|t|)>*\<mathd\>t.
+      m<rsub|p,x><around|(|q|)>\<leqslant\>C<rsub|p>*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t+C*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*m<rsub|p,x><around|(|t|)>*\<mathd\>t.
     </equation*>
 
     The same-center estimate for the envelope is why this inequality does not
@@ -2798,7 +2887,7 @@
     Its field equation is
 
     <\equation>
-      <label|eq:source-field>K<rsub|q<rsub|0>>*X<rsub|q><rsup|h>-\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|h>|)>=h*f+\<eta\><rsub|q><rsup|h>,<space|2em>\<bbb-E\>*\<Psi\><around|(|\<eta\><rsub|q><rsup|h>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|\<cal-R\><rsub|q>>*<space|0.17em>\<xi\>|)>
+      <label|eq:source-field>K<rsub|q<rsub|0>>*X<rsub|q><rsup|h>-\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|h>|)>=h*f+\<omega\><rsub|q><rsup|h>,<space|2em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q><rsup|h>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|\<cal-R\><rsub|q>>*<space|0.17em>\<xi\>|)>
     </equation>
 
     for convex <math|\<Psi\>>. In particular the force <math|F<rsub|q>>, its
@@ -2830,17 +2919,17 @@
     Substitute this in its score identity; the two deterministic
     contributions combine using <math|K<rsub|q>*C<rsub|q>=I>. This
     proves<nbsp><eqref|eq:source-field>, with
-    <math|\<eta\><rsub|q><rsup|h>=C<rsub|q><rsup|-1>*\<bbb-E\><around|[|\<beta\><rsup|<math-up|br>><rsub|q>\<mid\>X<rsub|q><rsup|h>|]>>.
+    <math|\<omega\><rsub|q><rsup|h>=C<rsub|q><rsup|-1>*\<bbb-E\><around|[|\<beta\><rsup|<math-up|br>><rsub|q>\<mid\>X<rsub|q><rsup|h>|]>>.
     Conditional Jensen proves the convex domination.
   </proof>
 
   Put <math|Y<rsub|q><rsup|0,h>=y<rsub|q><around|(|X<rsub|q><rsup|h>|)>>,
   <math|Z<rsub|q><rsup|h>=C<rsub|q>*<around|(|F<rsub|q>-f<rsub|q><rsup|c>|)><around|(|X<rsub|q><rsup|h>|)>>
-  and <math|\<zeta\><rsub|q><rsup|h>=C<rsub|q>*\<eta\><rsub|q><rsup|h>>. The
-  exact equation becomes
+  and <math|\<zeta\><rsub|q><rsup|h>=C<rsub|q>*\<omega\><rsub|q><rsup|h>>.
+  The exact equation becomes
 
   <\equation>
-    <label|eq:source-cubic>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0,h>+\<lambda\><around|\||Y<rsub|q><rsup|0,h>|\|><rsup|2>*Y<rsub|q><rsup|0,h>=h*f+\<eta\><rsub|q><rsup|h>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q><rsup|h>|)>+\<cal-R\><rsub|q>*Z<rsub|q><rsup|h>.
+    <label|eq:source-cubic>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0,h>+\<lambda\><around|\||Y<rsub|q><rsup|0,h>|\|><rsup|2>*Y<rsub|q><rsup|0,h>=h*f+\<omega\><rsub|q><rsup|h>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q><rsup|h>|)>+\<cal-R\><rsub|q>*Z<rsub|q><rsup|h>.
   </equation>
 
   After subtracting <math|\<zeta\><rsub|q><rsup|h>>, the only new term in the
@@ -2863,7 +2952,7 @@
     <dueto|Uniform source response><label|prop:source-response> For every
     finite <math|p> and <math|\<rho\>\<gtr\>3/2>,
 
-    <align|<tformat|<table|<row|<cell|sup<rsub|N><around|\<\|\|\>|Z<rsub|q><rsup|h>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>>|<cell|\<leqslant\>C<rsub|p,f>*\<omega\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|h>,<eq-number><label|eq:source-rem>>>|<row|<cell|sup<rsub|N>
+    <align|<tformat|<table|<row|<cell|sup<rsub|N><around|\<\|\|\>|Z<rsub|q><rsup|h>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>>|<cell|\<leqslant\>C<rsub|p,f>*\<varkappa\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|h>,<eq-number><label|eq:source-rem>>>|<row|<cell|sup<rsub|N>
     \<bbb-E\><rsub|\<nu\><rsub|N><rsup|h,f>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|p>>|<cell|\<leqslant\>C<rsub|p,f,\<rho\>>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>,<eq-number><label|eq:source-moment>>>|<row|<cell|sup<rsub|N>
     \<bbb-E\><rsub|\<nu\><rsub|N><rsup|h,f>><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|p>>|<cell|\<leqslant\>C<rsub|p,f>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>.<eq-number><label|eq:source-response>>>>>>
 
@@ -2895,7 +2984,7 @@
     The endpoint identity is still
 
     <\equation>
-      <label|eq:source-endpoint>\<varphi\>=Y<rsub|q><rsup|0,h>+C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q><rsup|h>|)>+Z<rsub|q><rsup|h>+\<cal-R\><rsub|q><rsup|-1>*\<eta\><rsub|q><rsup|h>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
+      <label|eq:source-endpoint>\<varphi\>=Y<rsub|q><rsup|0,h>+C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q><rsup|h>|)>+Z<rsub|q><rsup|h>+\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q><rsup|h>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
     </equation>
 
     Indeed the source <math|\<cal-R\><rsub|q><rsup|-1>*h*f> from the field
@@ -3310,7 +3399,7 @@
     <math|\<frak-e\><rsub|q>=F<rsub|q>-f<rsub|q><rsup|c>> and define
 
     <\equation*>
-      N<rsub|q>=\<cal-R\><rsub|q><rsup|-1>*\<eta\><rsub|q><rsup|h>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
+      N<rsub|q>=\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q><rsup|h>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
     </equation*>
 
     Then
@@ -3486,15 +3575,15 @@
     <math|\<xi\><rsub|q>=f-L<rsub|q>*K<rsub|q>*X<rsub|q>> is Gaussian with
     covariance <math|T<rsub|q>>, independent of <math|X<rsub|q>>, although it
     need not be independent of the bridge score
-    <math|\<eta\><rsub|q><rsup|f>>. Set
+    <math|\<omega\><rsub|q><rsup|f>>. Set
 
     <\equation*>
-      \<chi\><rsub|q>=\<eta\><rsub|q><rsup|f>+\<xi\><rsub|q>=K<rsub|q<rsub|0>>*X<rsub|q>-\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q><around|(|X<rsub|q>|)>-L<rsub|q>*K<rsub|q>*X<rsub|q>.
+      \<chi\><rsub|q>=\<omega\><rsub|q><rsup|f>+\<xi\><rsub|q>=K<rsub|q<rsub|0>>*X<rsub|q>-\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q><around|(|X<rsub|q>|)>-L<rsub|q>*K<rsub|q>*X<rsub|q>.
     </equation*>
 
-    Conditional on <math|f>, <math|\<eta\><rsub|q><rsup|f>> has the universal
-    convex domination by <math|N*<around|(|0,\<cal-R\><rsub|q>*I|)>>. Mixing
-    the sources preserves this domination. Since
+    Conditional on <math|f>, <math|\<omega\><rsub|q><rsup|f>> has the
+    universal convex domination by <math|N*<around|(|0,\<cal-R\><rsub|q>*I|)>>.
+    Mixing the sources preserves this domination. Since
     <math|T<rsub|q>\<preceq\>2*\<theta\>*I>, convexity applied to the sum
     gives domination of <math|\<chi\><rsub|q>> by a Gaussian of covariance
     <math|4*<around|(|\<cal-R\><rsub|q>+2*\<theta\>|)>*I>. For example, apply
@@ -3522,7 +3611,7 @@
     and every finite <math|p>,
 
     <\equation>
-      <label|eq:quadratic-closure><around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>*\<omega\><rsub|q>,<space|2em><around|\<\|\|\>|X<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>.
+      <label|eq:quadratic-closure><around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em><around|\<\|\|\>|X<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>.
     </equation>
 
     For every fixed sufficiently small threshold <math|d<rsub|0>\<gtr\>0>,
@@ -3530,7 +3619,7 @@
     <math|C<rsub|0>,q<rsub|\<ast\>>> if necessary,
 
     <\equation>
-      <label|eq:quadratic-rare-fields><around|\<\|\|\>|<around|(|1+<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>|)><rsup|d>*<with|math-font|Bbb|1><rsub|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>\<gtr\>d<rsub|0>*r<rsub|q>>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,d,b>*\<omega\><rsub|q><rsup|b>.
+      <label|eq:quadratic-rare-fields><around|\<\|\|\>|<around|(|1+<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>|)><rsup|d>*<with|math-font|Bbb|1><rsub|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>\<gtr\>d<rsub|0>*r<rsub|q>>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,d,b>*\<varkappa\><rsub|q><rsup|b>.
     </equation>
   </lemma>
 
@@ -3575,7 +3664,7 @@
     <math|<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>\<gtr\>c<rsub|d<rsub|0>>>
     or <math|<around|\<\|\|\>|\<zeta\><rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>\<gtr\>c<rsub|d<rsub|0>>>.
     The first has arbitrarily high polynomial tail order in
-    <math|\<omega\><rsub|q>> by the already proved remainder moments; the
+    <math|\<varkappa\><rsub|q>> by the already proved remainder moments; the
     second has arbitrarily high order in <math|g<rsub|q>> by the Gaussian
     tail estimate. The same coercive inequality controls polynomial field
     factors on these events. Apply Hölder and Markov with a sufficiently high
@@ -3593,7 +3682,7 @@
     <math|0\<less\>\<upsilon\>\<less\>s-3/2> and every finite <math|p>, under
     the joint quadratic-tilt law and for <math|q\<geqslant\>q<rsub|\<theta\>>>,
 
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>,<eq-number><label|eq:tilted-field-holder>>>|<row|<cell|<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<omega\><rsub|q>.<eq-number><label|eq:tilted-remainder-holder>>>>>>
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>,<eq-number><label|eq:tilted-field-holder>>>|<row|<cell|<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<varkappa\><rsub|q>.<eq-number><label|eq:tilted-remainder-holder>>>>>>
   </lemma>
 
   <\proof>
@@ -3627,7 +3716,7 @@
     For some fixed integer <math|d> and <math|d<rsub|0>> strictly inside the
     identity region of the cap,
 
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<mathD\>\<cal-E\><rsub|q><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*\<omega\><rsub|q>/q>|<cell|>|<cell|<around|(|\<frak-x\>\<leqslant\>d<rsub|0>|)>,<eq-number><label|eq:defect-small-derivative>>>|<row|<cell|<around|\<\|\|\>|\<mathD\>\<cal-E\><rsub|q><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q>*<around|(|1+\<frak-x\>|)><rsup|d>/q>|<cell|>|<cell|<text|for
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|\<mathD\>\<cal-E\><rsub|q><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*\<varkappa\><rsub|q>/q>|<cell|>|<cell|<around|(|\<frak-x\>\<leqslant\>d<rsub|0>|)>,<eq-number><label|eq:defect-small-derivative>>>|<row|<cell|<around|\<\|\|\>|\<mathD\>\<cal-E\><rsub|q><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q>*<around|(|1+\<frak-x\>|)><rsup|d>/q>|<cell|>|<cell|<text|for
     all >\<phi\>.<eq-number><label|eq:defect-global-derivative>>>>>>
 
     Here are the derivative estimates behind these assertions. Inside the
@@ -3682,12 +3771,12 @@
     and Hölder's inequality gives
 
     <\equation>
-      <label|eq:tilted-defect-holder><around|\<\|\|\>|\<cal-E\><rsub|q><around|(|X<rsub|q>|)>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s-1>*\<omega\><rsub|q>.
+      <label|eq:tilted-defect-holder><around|\<\|\|\>|\<cal-E\><rsub|q><around|(|X<rsub|q>|)>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s-1>*\<varkappa\><rsub|q>.
     </equation>
 
     In this use of the rare-field estimate its exponent <math|b> is chosen
     large enough before applying Hölder. There is no interpolation loss in
-    the power of <math|\<omega\><rsub|q>>.
+    the power of <math|\<varkappa\><rsub|q>>.
 
     It remains to propagate this estimate in a spatial norm. With
     <math|<math-ss|A><rsub|r>=G<rsub|r>+<math-ss|B><rsub|r>> and a lattice
@@ -3712,7 +3801,7 @@
     products. The result is
 
     <\equation*>
-      <around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>\<leqslant\><frac|C<rsub|p,\<upsilon\>>|q>*<big|int><rsub|q><rsup|\<infty\>>r<rsub|t>*t<rsup|\<upsilon\>/s>*\<omega\><rsub|t>*\<mathd\>t\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<omega\><rsub|q>.
+      <around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>\<leqslant\><frac|C<rsub|p,\<upsilon\>>|q>*<big|int><rsub|q><rsup|\<infty\>>r<rsub|t>*t<rsup|\<upsilon\>/s>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<varkappa\><rsub|q>.
     </equation*>
 
     The integral converges because <math|\<ell\>*\<epsilon\>\<gtr\>2\<gtr\>3/2+\<upsilon\>/s>.
@@ -3814,7 +3903,7 @@
     is at most
 
     <\equation*>
-      C*q<rsup|-1/2>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<omega\><rsub|q>\<leqslant\>C*q<rsup|\<upsilon\>/s>*\<omega\><rsub|q>\<leqslant\>C.
+      C*q<rsup|-1/2>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<varkappa\><rsub|q>\<leqslant\>C*q<rsup|\<upsilon\>/s>*\<varkappa\><rsub|q>\<leqslant\>C.
     </equation*>
 
     Consequently<nbsp><eqref|eq:tilted-covariance-trace> yields
@@ -3867,7 +3956,7 @@
     <dueto|Exact finite-cutoff scale equation><label|prop:scale-ds>For every
     <math|q\<gtr\>q<rsub|0>> and deterministic direction <math|h>,
 
-    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|b>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|X<rsub|q><rsup|b>|)>>|<cell|=\<bbb-E\><rsub|b><around*|[|G<around|(|X<rsub|q><rsup|b>|)><around|\<langle\>|h,\<eta\><rsub|q><rsup|b>|\<rangle\>>|]>,<eq-number><label|eq:scale-ds>>>|<row|<cell|\<eta\><rsub|q><rsup|b>>|<cell|=K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b.<eq-number><label|eq:scale-ds-force>>>>>>
+    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|b>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|X<rsub|q><rsup|b>|)>>|<cell|=\<bbb-E\><rsub|b><around*|[|G<around|(|X<rsub|q><rsup|b>|)><around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>|]>,<eq-number><label|eq:scale-ds>>>|<row|<cell|\<omega\><rsub|q><rsup|b>>|<cell|=K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b.<eq-number><label|eq:scale-ds-force>>>>>>
 
     Equivalently, for every direction <math|v>,
 
@@ -3881,7 +3970,7 @@
       <label|eq:scale-ds-hierarchy>\<bbb-E\><rsub|b>*<around*|[|<around|\<langle\>|h,K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b|\<rangle\>>*<big|prod><rsub|i=1><rsup|k><around|\<langle\>|X<rsub|q><rsup|b>,f<rsub|i>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k><around|\<langle\>|J<rsub|q>*h,f<rsub|i>|\<rangle\>>*\<bbb-E\><rsub|b>*<big|prod><rsub|j\<ne\>i><around|\<langle\>|X<rsub|q><rsup|b>,f<rsub|j>|\<rangle\>>.
     </equation>
 
-    The empty-product case says <math|\<bbb-E\><rsub|b>*\<eta\><rsub|q><rsup|b>=0>.
+    The empty-product case says <math|\<bbb-E\><rsub|b>*\<omega\><rsub|q><rsup|b>=0>.
   </proposition>
 
   <\proof>
@@ -3926,7 +4015,7 @@
   <math|W> in<nbsp><eqref|eq:exact>. Then
 
   <\equation>
-    <label|eq:ds-common-bridge>X<rsub|q><rsup|b>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+b+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<eta\><rsub|q><rsup|b>=\<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>X<rsub|q><rsup|b>|]>.
+    <label|eq:ds-common-bridge>X<rsub|q><rsup|b>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+b+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<omega\><rsub|q><rsup|b>=\<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>X<rsub|q><rsup|b>|]>.
   </equation>
 
   Indeed the conditional mean is <math|J<rsub|q>*\<varphi\>+C<rsub|q>*b>,
@@ -3947,15 +4036,15 @@
     be a smooth cylinder function of these fields. Then
 
     <\equation>
-      <label|eq:multiscale-ds>\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,\<eta\><rsub|t><rsup|b>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k>\<bbb-E\><rsub|b>*<around|[|\<mathD\><rsup|<around|(|i|)>><rsub|J<rsub|q<rsub|i>>*h>G|]>.
+      <label|eq:multiscale-ds>\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,\<omega\><rsub|t><rsup|b>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k>\<bbb-E\><rsub|b>*<around|[|\<mathD\><rsup|<around|(|i|)>><rsub|J<rsub|q<rsub|i>>*h>G|]>.
     </equation>
 
-    Consequently <math|\<eta\><rsub|q><rsup|b>> is a mean-zero martingale in
-    the filtration <math|\<cal-F\><rsub|q><rsup|X>=\<sigma\>*<around|(|X<rsub|u><rsup|b>:q<rsub|0>\<leqslant\>u\<leqslant\>q|)>>,
+    Consequently <math|\<omega\><rsub|q><rsup|b>> is a mean-zero martingale
+    in the filtration <math|\<cal-F\><rsub|q><rsup|X>=\<sigma\>*<around|(|X<rsub|u><rsup|b>:q<rsub|0>\<leqslant\>u\<leqslant\>q|)>>,
     and
 
     <\equation>
-      <label|eq:ds-noise-bound>\<bbb-E\><rsub|b><around|\||<around|\<langle\>|h,\<eta\><rsub|q><rsup|b>|\<rangle\>>|\|><rsup|2>\<leqslant\>\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>,<space|2em>\<bbb-E\><rsub|b>*e<rsup|<around|\<langle\>|h,\<eta\><rsub|q><rsup|b>|\<rangle\>>>\<leqslant\>e<rsup|\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>/2>.
+      <label|eq:ds-noise-bound>\<bbb-E\><rsub|b><around|\||<around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>|\|><rsup|2>\<leqslant\>\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>,<space|2em>\<bbb-E\><rsub|b>*e<rsup|<around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>>\<leqslant\>e<rsup|\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>/2>.
     </equation>
 
     For a product of linear field observables at the indicated scales, the
@@ -3977,7 +4066,7 @@
     Therefore
 
     <\equation*>
-      \<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|t>>\<mid\>\<cal-F\><rsub|t><rsup|X>|]>=\<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|t>>\<mid\>X<rsub|t><rsup|b>|]>=\<eta\><rsub|t><rsup|b>,<space|2em>\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,\<eta\><rsub|t><rsup|b>|\<rangle\>>|]>=\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,B<rsub|\<cal-R\><rsub|t>>|\<rangle\>>|]>.
+      \<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|t>>\<mid\>\<cal-F\><rsub|t><rsup|X>|]>=\<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|t>>\<mid\>X<rsub|t><rsup|b>|]>=\<omega\><rsub|t><rsup|b>,<space|2em>\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,\<omega\><rsub|t><rsup|b>|\<rangle\>>|]>=\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,B<rsub|\<cal-R\><rsub|t>>|\<rangle\>>|]>.
     </equation*>
 
     Gaussian integration by parts in the joint Brownian variables uses
@@ -3987,7 +4076,7 @@
     This proves<nbsp><eqref|eq:multiscale-ds>. Moreover
     <math|B<rsub|\<cal-R\><rsub|t>>-B<rsub|\<cal-R\><rsub|q>>> is independent
     of <math|<around|(|\<varphi\>,B<rsub|\<cal-R\><rsub|u>>:u\<leqslant\>q|)>>,
-    so the tower property gives <math|\<bbb-E\><rsub|b><around|[|\<eta\><rsub|t><rsup|b>\<mid\>\<cal-F\><rsub|q><rsup|X>|]>=\<eta\><rsub|q><rsup|b>>.
+    so the tower property gives <math|\<bbb-E\><rsub|b><around|[|\<omega\><rsub|t><rsup|b>\<mid\>\<cal-F\><rsub|q><rsup|X>|]>=\<omega\><rsub|q><rsup|b>>.
     Conditional Jensen applied to<nbsp><eqref|eq:ds-common-bridge>
     gives<nbsp><eqref|eq:ds-noise-bound>. Polynomial tests follow by
     truncation and the endpoint and Gaussian moment bounds.
@@ -3999,7 +4088,7 @@
   the drift cancels in<nbsp><eqref|eq:scale-ds-force>, leaving
 
   <\equation>
-    <label|eq:ds-martingale-integrand>\<mathd\>\<eta\><rsub|q><rsup|b>=<around|(|K<rsub|q<rsub|0>>*C<rsub|q>-J<rsub|q>*\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>*C<rsub|q>|)>*\<mathd\>W<rsub|q>.
+    <label|eq:ds-martingale-integrand>\<mathd\>\<omega\><rsub|q><rsup|b>=<around|(|K<rsub|q<rsub|0>>*C<rsub|q>-J<rsub|q>*\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>*C<rsub|q>|)>*\<mathd\>W<rsub|q>.
   </equation>
 
   For each deterministic <math|h>, Itô isometry
@@ -4010,7 +4099,7 @@
   </equation*>
 
   Here we used <math|<around|\<\|\|\>|C<rsub|q>*K<rsub|q<rsub|0>>*h|\<\|\|\>><rsub|2>\<leqslant\><around|\<\|\|\>|h|\<\|\|\>><rsub|2>>
-  and <math|\<eta\><rsub|q<rsub|0>><rsup|b>=0>. This controls the smoothed
+  and <math|\<omega\><rsub|q<rsub|0>><rsup|b>=0>. This controls the smoothed
   force-martingale integrand, not the unsmoothed Hessian of the effective
   potential.
 
@@ -4030,11 +4119,11 @@
   <math|1\<less\>p\<less\>\<infty\>>, with
   <math|p<rprime|'>=p/<around|(|p-1|)>>,
 
-  <align|<tformat|<table|<row|<cell|>|<cell|<around*|\||\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>-\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>-\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>|\|><eq-number>>>|<row|<cell|>|<cell|<space|20mm>\<leqslant\>C<rsub|p>*\<cal-R\><rsub|q>*r<rsub|q>*\<omega\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|1><around|\<\|\|\>|G<around|(|\<Phi\><rsub|q>|)>|\<\|\|\>><rsub|L<rsup|p<rprime|'>>>.<eq-number><label|eq:ds-clipping-error>>>>>>
+  <align|<tformat|<table|<row|<cell|>|<cell|<around*|\||\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>-\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>-\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>|\|><eq-number>>>|<row|<cell|>|<cell|<space|20mm>\<leqslant\>C<rsub|p>*\<cal-R\><rsub|q>*r<rsub|q>*\<varkappa\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|1><around|\<\|\|\>|G<around|(|\<Phi\><rsub|q>|)>|\<\|\|\>><rsub|L<rsup|p<rprime|'>>>.<eq-number><label|eq:ds-clipping-error>>>>>>
 
   This is Hölder's inequality and<nbsp><eqref|eq:remainder-final>. For
   bounded <math|G> the error tends to zero, since
-  <math|\<cal-R\><rsub|q>*r<rsub|q>*\<omega\><rsub|q>=O<around|(|q<rsup|3/2-\<ell\>*\<epsilon\>><around|(|log
+  <math|\<cal-R\><rsub|q>*r<rsub|q>*\<varkappa\><rsub|q>=O<around|(|q<rsup|3/2-\<ell\>*\<epsilon\>><around|(|log
   q|)><rsup|D>|)>> and <math|\<ell\>*\<epsilon\>\<gtr\>2>. More generally it
   tends to zero whenever the displayed <math|L<rsup|p<rprime|'>>> norm stays
   bounded. The unclipped cubic and all retained counterterm contributions
@@ -4057,7 +4146,7 @@
     <math|K<rsub|q<rsub|0>>,C<rsub|q>,J<rsub|q>>, define
 
     <\equation>
-      <label|eq:ds-continuum-definition>\<Phi\><rsub|q>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<eta\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<Phi\><rsub|q>|]>,<space|2em>J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<eta\><rsub|q>.
+      <label|eq:ds-continuum-definition>\<Phi\><rsub|q>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<omega\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<Phi\><rsub|q>|]>,<space|2em>J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>.
     </equation>
 
     Then<nbsp><eqref|eq:scale-ds>,<nbsp><eqref|eq:scale-ds-hierarchy>,<nbsp><eqref|eq:multiscale-ds>
@@ -4142,7 +4231,7 @@
     in<nbsp><eqref|eq:ds-continuum-definition> has a version such that
 
     <\equation*>
-      Z<rsub|q>=C<rsub|q>*<around*|(|\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|)>,<space|2em><around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*r<rsub|q>*\<omega\><rsub|q>.
+      Z<rsub|q>=C<rsub|q>*<around*|(|\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|)>,<space|2em><around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*r<rsub|q>*\<varkappa\><rsub|q>.
     </equation*>
 
     The fixed-scale coefficients in <math|f<rsub|q><rsup|c>> are their
@@ -4183,13 +4272,13 @@
     quadratic energy is needed here. The uniform <math|C<rsup|\<upsilon\>>>
     moments also make <math|<wide|Z|^><rsub|q>> Bochner integrable with
     values in <math|c<rsup|\<upsilon\><rprime|'>>>. Lower semicontinuity
-    gives <math|<around|\<\|\|\>|<wide|Z|^><rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>*r<rsub|q>*\<omega\><rsub|q>>.
+    gives <math|<around|\<\|\|\>|<wide|Z|^><rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>*r<rsub|q>*\<varkappa\><rsub|q>>.
 
     The field identity and<nbsp><eqref|eq:ds-force-insertion-limit> imply,
     for every bounded smooth cylinder <math|G> and smooth <math|h>,
 
     <\equation*>
-      \<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,\<cal-R\><rsub|q>*<wide|Z|^><rsub|q>|\<rangle\>>|]>=\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<eta\><rsub|q>-\<cal-R\><rsub|q>*C<rsub|q>*f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>.
+      \<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,\<cal-R\><rsub|q>*<wide|Z|^><rsub|q>|\<rangle\>>|]>=\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>-\<cal-R\><rsub|q>*C<rsub|q>*f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>.
     </equation*>
 
     Countably many smooth Fourier pairings separate points and generate the
@@ -4213,7 +4302,7 @@
     scale fields and noise observables obeying<nbsp><eqref|eq:scale-ds>
     and<nbsp><eqref|eq:multiscale-ds> for compact smooth directions and
     compactly tested cylinder observables. The corresponding effective-force
-    insertion is <math|\<cal-I\><rsub|q>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<eta\><rsub|q>>,
+    insertion is <math|\<cal-I\><rsub|q>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>>,
     representing <math|J<rsub|q>*\<cal-F\><rsub|q>>. The tested
     finite-volume, finite-cutoff insertions converge to these identities
     along the chosen endpoint subsequence. This assertion requires neither
@@ -4267,9 +4356,9 @@
     </equation*>
 
     the trace is finite because <math|<big|int><rsub|\<bbb-R\><rsup|3>><around|(|1+<around|\||\<xi\>|\|><rsup|2>|)><rsup|-r>*\<mathd\>\<xi\>\<less\>\<infty\>>.
-    Define <math|\<eta\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<sigma\><around|(|\<Phi\><rsub|q>|)>|]>>
+    Define <math|\<omega\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<sigma\><around|(|\<Phi\><rsub|q>|)>|]>>
     in this Hilbert space. For each compact smooth <math|h>, continuity of
-    pairing gives <math|\<eta\><rsub|q><around|(|h|)>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>><around|(|h|)>\<mid\>\<sigma\><around|(|\<Phi\><rsub|q>|)>|]>>,
+    pairing gives <math|\<omega\><rsub|q><around|(|h|)>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>><around|(|h|)>\<mid\>\<sigma\><around|(|\<Phi\><rsub|q>|)>|]>>,
     so its tested value is independent of <math|r,a> and of the partition.
 
     The inverse relation above recovers <math|\<cal-R\><rsub|q>*\<varphi\>+B<rsub|\<cal-R\><rsub|q>>>
@@ -4279,7 +4368,7 @@
     applies in these distribution spaces, and Gaussian integration by parts
     applies to each compactly tested cylinder exactly as before. It gives the
     contact terms <math|<around|\<langle\>|J<rsub|q<rsub|i>>*h,f<rsub|i>|\<rangle\>>>
-    and the bound <math|\<bbb-E\><around|\||\<eta\><rsub|q><around|(|h|)>|\|><rsup|2>\<leqslant\>\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>>.
+    and the bound <math|\<bbb-E\><around|\||\<omega\><rsub|q><around|(|h|)>|\|><rsup|2>\<leqslant\>\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>>.
     Finally use the analogue of<nbsp><eqref|eq:ds-force-insertion-limit>. The
     spatial truncation just described and uniform higher local moments pass
     both its right-hand terms to the endpoint subsequential limit,
@@ -4361,213 +4450,218 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|I|3>>
-    <associate|auto-10|<tuple|6|11>>
-    <associate|auto-11|<tuple|7|13>>
-    <associate|auto-12|<tuple|III|15>>
-    <associate|auto-13|<tuple|8|15>>
-    <associate|auto-14|<tuple|9|16>>
-    <associate|auto-15|<tuple|10|18>>
-    <associate|auto-16|<tuple|11|19>>
-    <associate|auto-17|<tuple|12|21>>
-    <associate|auto-18|<tuple|12.1|23>>
-    <associate|auto-19|<tuple|IV|25>>
-    <associate|auto-2|<tuple|1|3>>
-    <associate|auto-20|<tuple|13|25>>
-    <associate|auto-21|<tuple|14|25>>
-    <associate|auto-22|<tuple|15|28>>
-    <associate|auto-23|<tuple|V|32>>
-    <associate|auto-24|<tuple|16|32>>
-    <associate|auto-25|<tuple|16.1|33>>
-    <associate|auto-26|<tuple|17|35>>
-    <associate|auto-27|<tuple|18|37>>
-    <associate|auto-28|<tuple|19|39>>
-    <associate|auto-29|<tuple|20|43>>
-    <associate|auto-3|<tuple|2|4>>
-    <associate|auto-30|<tuple|20.1|43>>
-    <associate|auto-31|<tuple|20.2|44>>
-    <associate|auto-32|<tuple|20.3|45>>
-    <associate|auto-33|<tuple|20.4|45>>
-    <associate|auto-34|<tuple|20.5|48>>
-    <associate|auto-35|<tuple|20.13|49>>
-    <associate|auto-36|<tuple|20.13|49>>
-    <associate|auto-4|<tuple|II|5>>
-    <associate|auto-5|<tuple|3|5>>
-    <associate|auto-6|<tuple|4|6>>
-    <associate|auto-7|<tuple|4.1|6>>
-    <associate|auto-8|<tuple|4.2|7>>
-    <associate|auto-9|<tuple|5|8>>
+    <associate|auto-1|<tuple|I|2>>
+    <associate|auto-10|<tuple|1|7>>
+    <associate|auto-11|<tuple|6|8>>
+    <associate|auto-12|<tuple|7|10>>
+    <associate|auto-13|<tuple|8|12>>
+    <associate|auto-14|<tuple|III|15>>
+    <associate|auto-15|<tuple|9|15>>
+    <associate|auto-16|<tuple|10|16>>
+    <associate|auto-17|<tuple|11|18>>
+    <associate|auto-18|<tuple|12|19>>
+    <associate|auto-19|<tuple|13|21>>
+    <associate|auto-2|<tuple|1|2>>
+    <associate|auto-20|<tuple|13.1|23>>
+    <associate|auto-21|<tuple|IV|25>>
+    <associate|auto-22|<tuple|14|25>>
+    <associate|auto-23|<tuple|15|25>>
+    <associate|auto-24|<tuple|16|28>>
+    <associate|auto-25|<tuple|V|32>>
+    <associate|auto-26|<tuple|17|32>>
+    <associate|auto-27|<tuple|17.1|33>>
+    <associate|auto-28|<tuple|18|35>>
+    <associate|auto-29|<tuple|19|37>>
+    <associate|auto-3|<tuple|2|3>>
+    <associate|auto-30|<tuple|20|39>>
+    <associate|auto-31|<tuple|21|43>>
+    <associate|auto-32|<tuple|21.1|43>>
+    <associate|auto-33|<tuple|21.2|44>>
+    <associate|auto-34|<tuple|21.3|45>>
+    <associate|auto-35|<tuple|21.4|45>>
+    <associate|auto-36|<tuple|21.5|48>>
+    <associate|auto-37|<tuple|21.13|49>>
+    <associate|auto-38|<tuple|21.13|49>>
+    <associate|auto-4|<tuple|II|4>>
+    <associate|auto-5|<tuple|3|4>>
+    <associate|auto-6|<tuple|4|5>>
+    <associate|auto-7|<tuple|4.1|5>>
+    <associate|auto-8|<tuple|4.2|6>>
+    <associate|auto-9|<tuple|5|6>>
     <associate|bib-HS|<tuple|HS|49>>
-    <associate|eq:Kbounds|<tuple|7.2|13>>
-    <associate|eq:Kfourier|<tuple|11.5|19>>
-    <associate|eq:Wsol|<tuple|6.8|11>>
-    <associate|eq:Wsource|<tuple|6.7|11>>
-    <associate|eq:ZU|<tuple|11.6|20>>
-    <associate|eq:averaged-remainder-trace|<tuple|19.13|42>>
-    <associate|eq:b-bound|<tuple|11.2|19>>
-    <associate|eq:bilinear|<tuple|5.7|10>>
-    <associate|eq:bridge-approximation|<tuple|14.5|28>>
-    <associate|eq:bsde-new|<tuple|10.1|18>>
-    <associate|eq:cap|<tuple|7.1|13>>
-    <associate|eq:centered|<tuple|5.4|8>>
-    <associate|eq:coercive-bound|<tuple|9.2|17>>
-    <associate|eq:combined-weighted-defect|<tuple|12.7|24>>
-    <associate|eq:compose|<tuple|5.8|10>>
-    <associate|eq:counterterms|<tuple|6.3|11>>
-    <associate|eq:defect-global-derivative|<tuple|19.7|41>>
-    <associate|eq:defect-small-derivative|<tuple|19.6|41>>
-    <associate|eq:depth|<tuple|3.1|5>>
-    <associate|eq:ds-clipping-error|<tuple|20.10|45>>
-    <associate|eq:ds-common-bridge|<tuple|20.4|44>>
-    <associate|eq:ds-continuum-definition|<tuple|20.11|45>>
-    <associate|eq:ds-cubic-exact|<tuple|20.8|45>>
-    <associate|eq:ds-endpoint-limit|<tuple|20.13|48>>
-    <associate|eq:ds-force-insertion-limit|<tuple|20.12|46>>
-    <associate|eq:ds-martingale-integrand|<tuple|20.7|44>>
-    <associate|eq:ds-noise-bound|<tuple|20.6|44>>
-    <associate|eq:elliptic-new|<tuple|9.1|17>>
-    <associate|eq:endpoint|<tuple|13.1|25>>
-    <associate|eq:entropy|<tuple|11.7|20>>
-    <associate|eq:eta|<tuple|4.2|7>>
-    <associate|eq:exact|<tuple|4.1|6>>
-    <associate|eq:force-defect|<tuple|7.5|13>>
-    <associate|eq:free|<tuple|5.2|8>>
-    <associate|eq:free-difference|<tuple|5.3|8>>
-    <associate|eq:future-noise-reconstruction|<tuple|18.6|38>>
-    <associate|eq:grad|<tuple|5.6|10>>
-    <associate|eq:hder|<tuple|7.4|13>>
-    <associate|eq:hess|<tuple|7.3|13>>
-    <associate|eq:hierarchy|<tuple|6.13|11>>
-    <associate|eq:holder-propagator|<tuple|19.9|41>>
-    <associate|eq:induction|<tuple|6.9|11>>
-    <associate|eq:innovation-centered|<tuple|18.1|38>>
-    <associate|eq:innovation-correction-form|<tuple|18.4|38>>
-    <associate|eq:innovation-covariance|<tuple|18.3|38>>
-    <associate|eq:innovation-missing-hessian|<tuple|18.5|38>>
-    <associate|eq:localized-coercivity|<tuple|12.1|22>>
-    <associate|eq:localized-noise|<tuple|12.3|22>>
-    <associate|eq:localized-outer|<tuple|12.2|22>>
-    <associate|eq:localized-rem-final|<tuple|15.1|28>>
-    <associate|eq:marked-local-defect|<tuple|12.4|23>>
-    <associate|eq:multiscale-ds|<tuple|20.5|44>>
-    <associate|eq:noise-tail|<tuple|9.5|17>>
-    <associate|eq:normal-bound|<tuple|11.4|19>>
-    <associate|eq:normal-constant|<tuple|11.3|19>>
-    <associate|eq:outer-reduction|<tuple|9.3|17>>
-    <associate|eq:outer-square|<tuple|9.4|17>>
-    <associate|eq:posterior-cubic|<tuple|14.2|25>>
-    <associate|eq:posterior-field|<tuple|14.1|25>>
-    <associate|eq:posterior-value|<tuple|14.3|25>>
-    <associate|eq:propagator|<tuple|10.2|18>>
-    <associate|eq:quadratic-closure|<tuple|19.2|40>>
-    <associate|eq:quadratic-field|<tuple|19.1|39>>
-    <associate|eq:quadratic-norm-laplace|<tuple|19.11|42>>
-    <associate|eq:quadratic-rare-fields|<tuple|19.3|40>>
-    <associate|eq:quartic-dyadic-point|<tuple|17.7|36>>
-    <associate|eq:quartic-holder|<tuple|17.5|36>>
-    <associate|eq:quartic-mixture|<tuple|16.9|34>>
-    <associate|eq:quartic-sharp-sobolev|<tuple|19.10|42>>
-    <associate|eq:quartic-sobolev-improved|<tuple|17.6|36>>
-    <associate|eq:quartic-test|<tuple|16.10|34>>
-    <associate|eq:quartic-weak-norm|<tuple|16.11|34>>
-    <associate|eq:reference-TV|<tuple|14.4|28>>
-    <associate|eq:remainder-final|<tuple|10.4|19>>
-    <associate|eq:residual|<tuple|7.7|13>>
-    <associate|eq:scalar-defect|<tuple|7.6|13>>
-    <associate|eq:scalar-ito|<tuple|11.1|19>>
-    <associate|eq:scale-ds|<tuple|20.1|43>>
-    <associate|eq:scale-ds-force|<tuple|20.2|43>>
-    <associate|eq:scale-ds-hierarchy|<tuple|20.3|43>>
-    <associate|eq:source|<tuple|6.1|11>>
-    <associate|eq:source-centered-response|<tuple|17.4|35>>
-    <associate|eq:source-cubic|<tuple|16.2|32>>
-    <associate|eq:source-endpoint|<tuple|16.7|33>>
-    <associate|eq:source-field|<tuple|16.1|32>>
-    <associate|eq:source-free-scale|<tuple|17.3|35>>
-    <associate|eq:source-laplace|<tuple|16.8|33>>
-    <associate|eq:source-moment|<tuple|16.5|33>>
-    <associate|eq:source-orlicz|<tuple|17.2|35>>
-    <associate|eq:source-rem|<tuple|16.4|33>>
-    <associate|eq:source-response|<tuple|16.6|33>>
-    <associate|eq:source-scale|<tuple|16.3|32>>
-    <associate|eq:source-test-norms|<tuple|17.1|35>>
-    <associate|eq:terminal-bounds|<tuple|8.1|15>>
-    <associate|eq:tilted-covariance-trace|<tuple|19.12|42>>
-    <associate|eq:tilted-defect-holder|<tuple|19.8|41>>
-    <associate|eq:tilted-field-holder|<tuple|19.4|40>>
-    <associate|eq:tilted-remainder-holder|<tuple|19.5|40>>
-    <associate|eq:trace|<tuple|5.5|10>>
-    <associate|eq:tree|<tuple|4.3|7>>
-    <associate|eq:tree-defect|<tuple|4.6|8>>
-    <associate|eq:tree-defect-weighted-Lip|<tuple|12.6|23>>
-    <associate|eq:tree-derivatives|<tuple|4.4|7>>
-    <associate|eq:tree-global|<tuple|4.5|7>>
-    <associate|eq:tree-scalar|<tuple|4.7|8>>
-    <associate|eq:uniform-tail-pairing|<tuple|15.3|30>>
-    <associate|eq:uniform-test-tails|<tuple|15.2|30>>
-    <associate|eq:vac-cancel|<tuple|7.8|14>>
-    <associate|eq:volterra|<tuple|10.3|18>>
-    <associate|eq:weighted-killing|<tuple|12.5|23>>
-    <associate|eq:zeta|<tuple|5.1|8>>
-    <associate|intro:construction|<tuple|1|3>>
-    <associate|intro:main|<tuple|1.1|3>>
-    <associate|intro:strategy|<tuple|2|4>>
-    <associate|lem:HS-normalization|<tuple|16.3|33>>
-    <associate|lem:algebra|<tuple|5.2|10>>
-    <associate|lem:coeff|<tuple|7.1|13>>
-    <associate|lem:entropy|<tuple|11.1|20>>
-    <associate|lem:free|<tuple|5.1|8>>
-    <associate|lem:localized-noise|<tuple|12.3|22>>
-    <associate|lem:noise|<tuple|9.1|17>>
-    <associate|lem:posterior-restart|<tuple|14.1|25>>
-    <associate|lem:quadratic-closure|<tuple|19.2|40>>
-    <associate|lem:quadratic-source|<tuple|19.1|39>>
-    <associate|lem:reference-consistency|<tuple|14.3|26>>
-    <associate|lem:remainder-holder-tilt|<tuple|19.3|40>>
-    <associate|lem:source-identity|<tuple|16.1|32>>
-    <associate|lem:source-test-norms|<tuple|17.1|35>>
-    <associate|lem:terminal|<tuple|8.1|15>>
-    <associate|lem:transport|<tuple|5.3|10>>
-    <associate|lem:uniform-test-tails|<tuple|15.3|30>>
-    <associate|lem:weighted-resolvents|<tuple|12.1|21>>
+    <associate|eq:Kbounds|<tuple|8.2|12>>
+    <associate|eq:Kfourier|<tuple|12.5|19>>
+    <associate|eq:Wsol|<tuple|7.8|11>>
+    <associate|eq:Wsource|<tuple|7.7|11>>
+    <associate|eq:ZU|<tuple|12.6|20>>
+    <associate|eq:averaged-remainder-trace|<tuple|20.13|42>>
+    <associate|eq:b-bound|<tuple|12.2|19>>
+    <associate|eq:bilinear|<tuple|6.7|9>>
+    <associate|eq:bridge-approximation|<tuple|15.5|28>>
+    <associate|eq:bsde-new|<tuple|11.1|18>>
+    <associate|eq:cap|<tuple|8.1|12>>
+    <associate|eq:centered|<tuple|6.4|8>>
+    <associate|eq:coercive-bound|<tuple|10.2|17>>
+    <associate|eq:combined-weighted-defect|<tuple|13.7|24>>
+    <associate|eq:compose|<tuple|6.8|10>>
+    <associate|eq:counterterms|<tuple|7.3|10>>
+    <associate|eq:defect-global-derivative|<tuple|20.7|41>>
+    <associate|eq:defect-small-derivative|<tuple|20.6|41>>
+    <associate|eq:depth|<tuple|3.1|4>>
+    <associate|eq:ds-clipping-error|<tuple|21.10|45>>
+    <associate|eq:ds-common-bridge|<tuple|21.4|44>>
+    <associate|eq:ds-continuum-definition|<tuple|21.11|45>>
+    <associate|eq:ds-cubic-exact|<tuple|21.8|45>>
+    <associate|eq:ds-endpoint-limit|<tuple|21.13|48>>
+    <associate|eq:ds-force-insertion-limit|<tuple|21.12|46>>
+    <associate|eq:ds-martingale-integrand|<tuple|21.7|44>>
+    <associate|eq:ds-noise-bound|<tuple|21.6|44>>
+    <associate|eq:elliptic-new|<tuple|10.1|17>>
+    <associate|eq:endpoint|<tuple|14.1|25>>
+    <associate|eq:entropy|<tuple|12.7|20>>
+    <associate|eq:eta|<tuple|4.2|6>>
+    <associate|eq:exact|<tuple|4.1|5>>
+    <associate|eq:force-defect|<tuple|8.5|13>>
+    <associate|eq:free|<tuple|6.2|8>>
+    <associate|eq:free-difference|<tuple|6.3|8>>
+    <associate|eq:future-noise-reconstruction|<tuple|19.6|38>>
+    <associate|eq:grad|<tuple|6.6|9>>
+    <associate|eq:hder|<tuple|8.4|12>>
+    <associate|eq:hess|<tuple|8.3|12>>
+    <associate|eq:hierarchy|<tuple|7.13|11>>
+    <associate|eq:holder-propagator|<tuple|20.9|41>>
+    <associate|eq:induction|<tuple|7.9|11>>
+    <associate|eq:innovation-centered|<tuple|19.1|38>>
+    <associate|eq:innovation-correction-form|<tuple|19.4|38>>
+    <associate|eq:innovation-covariance|<tuple|19.3|38>>
+    <associate|eq:innovation-missing-hessian|<tuple|19.5|38>>
+    <associate|eq:localized-coercivity|<tuple|13.1|22>>
+    <associate|eq:localized-noise|<tuple|13.3|22>>
+    <associate|eq:localized-outer|<tuple|13.2|22>>
+    <associate|eq:localized-rem-final|<tuple|16.1|28>>
+    <associate|eq:marked-local-defect|<tuple|13.4|23>>
+    <associate|eq:multiscale-ds|<tuple|21.5|44>>
+    <associate|eq:nelson-noise|<tuple|4.3|6>>
+    <associate|eq:noise-tail|<tuple|10.5|17>>
+    <associate|eq:normal-bound|<tuple|12.4|19>>
+    <associate|eq:normal-constant|<tuple|12.3|19>>
+    <associate|eq:outer-reduction|<tuple|10.3|17>>
+    <associate|eq:outer-square|<tuple|10.4|17>>
+    <associate|eq:posterior-cubic|<tuple|15.2|25>>
+    <associate|eq:posterior-field|<tuple|15.1|25>>
+    <associate|eq:posterior-value|<tuple|15.3|25>>
+    <associate|eq:propagator|<tuple|11.2|18>>
+    <associate|eq:quadratic-closure|<tuple|20.2|40>>
+    <associate|eq:quadratic-field|<tuple|20.1|39>>
+    <associate|eq:quadratic-norm-laplace|<tuple|20.11|42>>
+    <associate|eq:quadratic-rare-fields|<tuple|20.3|40>>
+    <associate|eq:quartic-dyadic-point|<tuple|18.7|36>>
+    <associate|eq:quartic-holder|<tuple|18.5|36>>
+    <associate|eq:quartic-mixture|<tuple|17.9|34>>
+    <associate|eq:quartic-sharp-sobolev|<tuple|20.10|42>>
+    <associate|eq:quartic-sobolev-improved|<tuple|18.6|36>>
+    <associate|eq:quartic-test|<tuple|17.10|34>>
+    <associate|eq:quartic-weak-norm|<tuple|17.11|34>>
+    <associate|eq:reference-TV|<tuple|15.4|28>>
+    <associate|eq:remainder-final|<tuple|11.4|19>>
+    <associate|eq:residual|<tuple|8.7|13>>
+    <associate|eq:scalar-defect|<tuple|8.6|13>>
+    <associate|eq:scalar-ito|<tuple|12.1|19>>
+    <associate|eq:scale-ds|<tuple|21.1|43>>
+    <associate|eq:scale-ds-force|<tuple|21.2|43>>
+    <associate|eq:scale-ds-hierarchy|<tuple|21.3|43>>
+    <associate|eq:source|<tuple|7.1|10>>
+    <associate|eq:source-centered-response|<tuple|18.4|35>>
+    <associate|eq:source-cubic|<tuple|17.2|32>>
+    <associate|eq:source-endpoint|<tuple|17.7|33>>
+    <associate|eq:source-field|<tuple|17.1|32>>
+    <associate|eq:source-free-scale|<tuple|18.3|35>>
+    <associate|eq:source-laplace|<tuple|17.8|33>>
+    <associate|eq:source-moment|<tuple|17.5|33>>
+    <associate|eq:source-orlicz|<tuple|18.2|35>>
+    <associate|eq:source-rem|<tuple|17.4|33>>
+    <associate|eq:source-response|<tuple|17.6|33>>
+    <associate|eq:source-scale|<tuple|17.3|32>>
+    <associate|eq:source-test-norms|<tuple|18.1|35>>
+    <associate|eq:terminal-bounds|<tuple|9.1|15>>
+    <associate|eq:tilted-covariance-trace|<tuple|20.12|42>>
+    <associate|eq:tilted-defect-holder|<tuple|20.8|41>>
+    <associate|eq:tilted-field-holder|<tuple|20.4|40>>
+    <associate|eq:tilted-remainder-holder|<tuple|20.5|40>>
+    <associate|eq:trace|<tuple|6.5|9>>
+    <associate|eq:tree|<tuple|5.1|6>>
+    <associate|eq:tree-defect|<tuple|5.4|7>>
+    <associate|eq:tree-defect-weighted-Lip|<tuple|13.6|23>>
+    <associate|eq:tree-derivatives|<tuple|5.2|7>>
+    <associate|eq:tree-global|<tuple|5.3|7>>
+    <associate|eq:tree-scalar|<tuple|5.5|7>>
+    <associate|eq:uniform-tail-pairing|<tuple|16.3|30>>
+    <associate|eq:uniform-test-tails|<tuple|16.2|30>>
+    <associate|eq:vac-cancel|<tuple|8.8|13>>
+    <associate|eq:volterra|<tuple|11.3|18>>
+    <associate|eq:weighted-killing|<tuple|13.5|23>>
+    <associate|eq:zeta|<tuple|6.1|8>>
+    <associate|intro:construction|<tuple|1|2>>
+    <associate|intro:main|<tuple|1.1|2>>
+    <associate|intro:strategy|<tuple|2|3>>
+    <associate|lem:HS-normalization|<tuple|17.3|33>>
+    <associate|lem:algebra|<tuple|6.2|9>>
+    <associate|lem:coeff|<tuple|8.1|12>>
+    <associate|lem:entropy|<tuple|12.1|20>>
+    <associate|lem:free|<tuple|6.1|8>>
+    <associate|lem:localized-noise|<tuple|13.3|22>>
+    <associate|lem:noise|<tuple|10.1|17>>
+    <associate|lem:posterior-restart|<tuple|15.1|25>>
+    <associate|lem:quadratic-closure|<tuple|20.2|40>>
+    <associate|lem:quadratic-source|<tuple|20.1|39>>
+    <associate|lem:reference-consistency|<tuple|15.3|26>>
+    <associate|lem:remainder-holder-tilt|<tuple|20.3|40>>
+    <associate|lem:source-identity|<tuple|17.1|32>>
+    <associate|lem:source-test-norms|<tuple|18.1|35>>
+    <associate|lem:terminal|<tuple|9.1|15>>
+    <associate|lem:transport|<tuple|6.3|10>>
+    <associate|lem:uniform-test-tails|<tuple|16.3|30>>
+    <associate|lem:weighted-resolvents|<tuple|13.1|21>>
     <associate|part:convergence|<tuple|IV|25>>
     <associate|part:estimates|<tuple|III|15>>
     <associate|part:integrability|<tuple|V|32>>
-    <associate|part:model|<tuple|II|5>>
-    <associate|part:strategy|<tuple|I|3>>
-    <associate|prop:defects|<tuple|7.2|13>>
-    <associate|prop:elliptic-innovation|<tuple|18.1|37>>
-    <associate|prop:induction|<tuple|6.1|11>>
-    <associate|prop:local-quartic-norm|<tuple|15.2|29>>
-    <associate|prop:localized-coercivity|<tuple|12.2|22>>
-    <associate|prop:marked-local-defect|<tuple|12.4|23>>
-    <associate|prop:posterior-potential|<tuple|14.2|25>>
-    <associate|prop:scale-ds|<tuple|20.1|43>>
-    <associate|prop:source-response|<tuple|16.2|33>>
-    <associate|prop:tested-eom|<tuple|15.4|31>>
-    <associate|sec:clipping|<tuple|7|13>>
-    <associate|sec:coercivity|<tuple|9|16>>
-    <associate|sec:elliptic-innovation|<tuple|18|37>>
-    <associate|sec:elliptic-norm-tilt|<tuple|19|39>>
-    <associate|sec:finite-uniqueness|<tuple|14|25>>
-    <associate|sec:full-space-limit|<tuple|15|28>>
-    <associate|sec:kernels|<tuple|5|8>>
-    <associate|sec:localized-extension|<tuple|12|21>>
-    <associate|sec:partition|<tuple|11|19>>
-    <associate|sec:quartic-spatial|<tuple|17|35>>
-    <associate|sec:recursion|<tuple|6|11>>
-    <associate|sec:remainder|<tuple|10|18>>
-    <associate|sec:scale-ds|<tuple|20|43>>
-    <associate|sec:source-extension|<tuple|16|32>>
-    <associate|sec:terminal|<tuple|8|15>>
-    <associate|thm:continuum-scale-ds|<tuple|20.3|45>>
-    <associate|thm:finite-unique|<tuple|14.4|28>>
-    <associate|thm:infinite-extension|<tuple|15.1|28>>
-    <associate|thm:main|<tuple|3.1|5>>
-    <associate|thm:multiscale-ds|<tuple|20.2|44>>
-    <associate|thm:quartic-extension|<tuple|16.4|34>>
-    <associate|thm:quartic-sharp-sobolev|<tuple|19.4|42>>
-    <associate|thm:quartic-spatial|<tuple|17.2|36>>
+    <associate|part:model|<tuple|II|4>>
+    <associate|part:strategy|<tuple|I|2>>
+    <associate|prop:defects|<tuple|8.2|13>>
+    <associate|prop:elliptic-innovation|<tuple|19.1|37>>
+    <associate|prop:induction|<tuple|7.1|11>>
+    <associate|prop:local-quartic-norm|<tuple|16.2|29>>
+    <associate|prop:localized-coercivity|<tuple|13.2|22>>
+    <associate|prop:marked-local-defect|<tuple|13.4|23>>
+    <associate|prop:posterior-potential|<tuple|15.2|25>>
+    <associate|prop:scale-ds|<tuple|21.1|43>>
+    <associate|prop:source-response|<tuple|17.2|33>>
+    <associate|prop:tested-eom|<tuple|16.4|31>>
+    <associate|sec:clipping|<tuple|8|12>>
+    <associate|sec:coercivity|<tuple|10|16>>
+    <associate|sec:elliptic-innovation|<tuple|19|37>>
+    <associate|sec:elliptic-norm-tilt|<tuple|20|39>>
+    <associate|sec:finite-uniqueness|<tuple|15|25>>
+    <associate|sec:flowing-cubic|<tuple|5|6>>
+    <associate|sec:full-space-limit|<tuple|16|28>>
+    <associate|sec:kernels|<tuple|6|8>>
+    <associate|sec:localized-extension|<tuple|13|21>>
+    <associate|sec:nelson-noise|<tuple|4.2|6>>
+    <associate|sec:partition|<tuple|12|19>>
+    <associate|sec:quartic-spatial|<tuple|18|35>>
+    <associate|sec:recursion|<tuple|7|10>>
+    <associate|sec:remainder|<tuple|11|18>>
+    <associate|sec:scale-ds|<tuple|21|43>>
+    <associate|sec:source-extension|<tuple|17|32>>
+    <associate|sec:terminal|<tuple|9|15>>
+    <associate|thm:continuum-scale-ds|<tuple|21.3|45>>
+    <associate|thm:finite-unique|<tuple|15.4|28>>
+    <associate|thm:infinite-extension|<tuple|16.1|28>>
+    <associate|thm:main|<tuple|3.1|4>>
+    <associate|thm:multiscale-ds|<tuple|21.2|44>>
+    <associate|thm:quartic-extension|<tuple|17.4|34>>
+    <associate|thm:quartic-sharp-sobolev|<tuple|20.4|42>>
+    <associate|thm:quartic-spatial|<tuple|18.2|36>>
   </collection>
 </references>
 
@@ -4579,162 +4673,171 @@
       HS
     </associate>
     <\associate|toc>
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|I<space|2spc>The
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>The
       construction: statement and proof strategy>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|1fn>
+      <no-break><pageref|auto-1><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>What
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>What
       is being constructed> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-2><vspace|0.5fn>
+      <no-break><pageref|auto-2><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>How
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>How
       the proof is organized> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-3><vspace|0.5fn>
+      <no-break><pageref|auto-3><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|II<space|2spc>The
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|II<space|2spc>The
       model and its renormalization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|1fn>
+      <no-break><pageref|auto-4><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Conventions
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Conventions
       and the result> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-5><vspace|0.5fn>
+      <no-break><pageref|auto-5><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>Exact
-      flow, bridge noise and flowing cubic>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>Exact
+      flow, observation and Nelson's Euclidean noise>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6><vspace|0.5fn>
+      <no-break><pageref|auto-6><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>Observation, forecast, and
       the notation for the error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
-      <with|par-left|<quote|1tab>|4.2<space|2spc>The score identity
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|4.2<space|2spc>Nelson's Euclidean noise and
+      the field equation at every scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Free
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>The
+      flowing cubic, between Polchinski and Wetterich>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-9><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|Goals and strategy for the approximate
+      force. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-10>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Free
       kernels and an analytic kernel algebra>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9><vspace|0.5fn>
+      <no-break><pageref|auto-11><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Renormalization
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Renormalization
       by integrable transport remainders>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.5fn>
+      <no-break><pageref|auto-12><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>The
       clipping rule and its two defects> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11><vspace|0.5fn>
+      <no-break><pageref|auto-13><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|III<space|2spc>A
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>A
       priori estimates and closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12><vspace|1fn>
+      <no-break><pageref|auto-14><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>Terminal
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Terminal
       matching at a fixed cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.5fn>
+      <no-break><pageref|auto-15><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>Elliptic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Elliptic
       coercivity and a rare-noise estimate>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14><vspace|0.5fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>Closing
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Closing
       the remainder under the exact law> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15><vspace|0.5fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|11<space|2spc>Scalar
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Scalar
       normalization and the partition function>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.5fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|12<space|2spc>Localized
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Localized
       estimates for the infinite-volume extension>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.5fn>
+      <no-break><pageref|auto-19><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|12.1<space|2spc>The marked clipping
+      <with|par-left|<quote|1tab>|13.1<space|2spc>The marked clipping
       estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18>>
+      <no-break><pageref|auto-20>>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|IV<space|2spc>Convergence
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|IV<space|2spc>Convergence
       and the full-space limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|1fn>
+      <no-break><pageref|auto-21><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|13<space|2spc>Reconstruction
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Reconstruction
       and initial compactness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20><vspace|0.5fn>
+      <no-break><pageref|auto-22><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|14<space|2spc>Posterior
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Posterior
       estimates and uniqueness on a fixed torus>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.5fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|15<space|2spc>Removing
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Removing
       the volume cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.5fn>
+      <no-break><pageref|auto-24><vspace|0.2fn>
 
-      <vspace*|2fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|V<space|2spc>Integrability,
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|V<space|2spc>Integrability,
       reconstruction, and field equations>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|1fn>
+      <no-break><pageref|auto-25><vspace|0.4fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|16<space|2spc>Linear
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>Linear
       sources and quartic exponential integrability>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24><vspace|0.5fn>
+      <no-break><pageref|auto-26><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|16.1<space|2spc>The Hairer\USteele
+      <with|par-left|<quote|1tab>|17.1<space|2spc>The Hairer\USteele
       bounded-tilt argument <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25>>
+      <no-break><pageref|auto-27>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|17<space|2spc>Spatially
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>Spatially
       resolved sources and quartic norm bounds>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.5fn>
+      <no-break><pageref|auto-28><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|18<space|2spc>Elliptic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Elliptic
       structure of the reconstruction fluctuation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.5fn>
+      <no-break><pageref|auto-29><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|19<space|2spc>Quadratic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>Quadratic
       norm tilts and the elliptic Sobolev threshold>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-28><vspace|0.5fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|20<space|2spc>Dyson\USchwinger
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|21<space|2spc>Dyson\USchwinger
       equations at every scale> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.5fn>
+      <no-break><pageref|auto-31><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|20.1<space|2spc>The marginal identity and
+      <with|par-left|<quote|1tab>|21.1<space|2spc>The marginal identity and
       the correlation hierarchy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30>>
-
-      <with|par-left|<quote|1tab>|20.2<space|2spc>A common bridge and
-      compatibility across scales <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31>>
-
-      <with|par-left|<quote|1tab>|20.3<space|2spc>The flowing cubic and the
-      clipping error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
-      <with|par-left|<quote|1tab>|20.4<space|2spc>The continuum hierarchy
-      without differentiating a limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|21.2<space|2spc>A common bridge and
+      compatibility across scales <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-33>>
 
-      <with|par-left|<quote|1tab>|20.5<space|2spc>The endpoint equation and
-      the order of limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|21.3<space|2spc>The flowing cubic and the
+      clipping error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Provenance>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-35><vspace|0.5fn>
+      <with|par-left|<quote|1tab>|21.4<space|2spc>The continuum hierarchy
+      without differentiating a limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-35>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <with|par-left|<quote|1tab>|21.5<space|2spc>The endpoint equation and
+      the order of limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-36>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Provenance>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-36><vspace|0.5fn>
+      <no-break><pageref|auto-37><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-38><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
