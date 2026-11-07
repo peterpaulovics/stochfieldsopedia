@@ -245,3 +245,23 @@ Files
   SHA256 31c00befe46d61106d4e26511dd04df0fbf9d5d5f98c0dc3a62e8dd288c8ba92
 - long-range-symplectic-fermions.pdf (not committed)
   SHA256 e928303d4ae80fca305b32f7182a9ad1a0c57c1760acdffaf0a13f71cf403f2a
+
+Addendum, 7 November 2026 (evening): package paragraph stops, HTML edition
+------------------------------------------------------------------------
+- stochfieldsopedia.ts now sets paragraph-post-sep, so the document's
+  own assignment was removed from its preamble (paragraph-toc stays).
+- Retypeset with the committed package: three passes, the text of the
+  last two identical, no ?? or [?]; 71 pages.
+- HTML edition: html/long-range-symplectic-fermions.html, built by build-html.sh with the package
+  stochfieldsopedia-html (max-html, as in the SISSA notes).
+  - All formulas of the collection's export (14884) render in MathJax
+    3.2.2.
+  - Every internal link and anchor resolves.
+  - Script letters (Y_R, D, U, S, Z) export as upright text letters in
+    MathJax (exporter limitation, see the verification record).
+
+Files
+- long-range-symplectic-fermions.tm
+  SHA256 06cf24444f690a2d8c47b995a2822034cbd4eb378cca252aa70972985a84662a
+- long-range-symplectic-fermions.pdf (not committed)
+  SHA256 45dab3115e410d0adf735968eb27358f14fa908618ad519fae5f57fcb13c8316

@@ -4,8 +4,6 @@
 
 <\body>
   <\hide-preamble>
-    <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
-
     <assign|paragraph-toc|<macro|name|>>
   </hide-preamble>
 

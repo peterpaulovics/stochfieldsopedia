@@ -125,3 +125,17 @@ Files
   SHA256 31c00befe46d61106d4e26511dd04df0fbf9d5d5f98c0dc3a62e8dd288c8ba92
 - long-range-symplectic-fermions.pdf (not committed)
   SHA256 e928303d4ae80fca305b32f7182a9ad1a0c57c1760acdffaf0a13f71cf403f2a
+
+Addendum, 7 November 2026 (evening)
+-----------------------------------
+- The paragraph full stop now comes from the package (paragraph-post-sep);
+  retypeset, 71 pages, stable.
+- HTML: html/long-range-symplectic-fermions.html from build-html.sh.
+  - Checks: the MathJax check renders every formula; no empty formulas;
+    every internal href has its id; light and dark themes inspected
+    (title, side contents panel, key result, beta functions, ledger
+    table).
+  - Known limitation: letters written <with|mode|text|font|cal*|X>
+    (script X) are exported as \text{X}, so they appear upright in the
+    HTML. The PDF is correct.
+- SHA256 of the .tm: 06cf24444f690a2d8c47b995a2822034cbd4eb378cca252aa70972985a84662a
