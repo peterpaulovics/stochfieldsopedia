@@ -65,7 +65,7 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-9><vspace|0.2fn>
 
-    <with|par-left|2tab|Goals and strategy for the approximate force.
+    <with|par-left|2tab|Goals and strategy for the approximate force
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-10>>
 
@@ -710,7 +710,7 @@
   The second bound follows from <math|C<rsub|q>-G=C<rsub|q>*H*G>, kernel
   domination and<nbsp><eqref|eq:tree-global>.
 
-  <paragraph|Goals and strategy for the approximate force.>The tree force is
+  <paragraph|Goals and strategy for the approximate force>The tree force is
   globally Lipschitz<nbsp><eqref|eq:tree-global>, its Hessian is the positive
   resolvent <math|G<rsub|q>> dominated by <math|C<rsub|q>>, and its defect in
   the force equation is pure diffusion<nbsp><eqref|eq:tree-defect>. Relative
@@ -4713,7 +4713,7 @@
       <no-break><pageref|auto-9><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Goals and strategy for the approximate
-      force. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      force <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Free

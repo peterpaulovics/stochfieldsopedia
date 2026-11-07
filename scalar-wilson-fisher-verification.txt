@@ -149,3 +149,10 @@ page numbers end at 523.6 pt, as in the lecture notes' two-column table of
 contents. 174 pages.
 c87b5397582d8775e336818e5e3aa79fd18afd8d699bb4700b11e22413fbfe6b  scalar-wilson-fisher.tm
 08c42a060030fcba674f3bbcfb24be70ee5cb18e6d8808ccc02e8b05a3e68fa9  scalar-wilson-fisher.pdf (not committed)
+
+Paragraph titles, 7 November 2026: paragraph titles are written without a
+final stop (the TeXmacs convention); the package adds it in the text
+(paragraph-post-sep). Text, labels and numbering unchanged; three
+typesetting passes, text stable, no unresolved references; 174 pages.
+8596d8d4c31a8c5623ca02889e8730e2d1492b26dc7b8d890c9e89f15660b3e7  scalar-wilson-fisher.tm
+d9b03e13a55206da0b6b9d12b97d0219e892117410273577c381cebe056a3f41  scalar-wilson-fisher.pdf (not committed)

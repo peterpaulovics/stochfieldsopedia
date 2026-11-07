@@ -174,3 +174,10 @@ page numbers end at 523.6 pt, as in the lecture notes' two-column table of
 contents. 52 pages.
 69428aadecdeed6aa17500ca521ce889dcc27e264a5e86364c645654841610e0  sine-gordon-full-space.tm
 2040b87a40d13e24f20653c494bb701a7b91258efa27fc14491e4a47a8672603  sine-gordon-full-space.pdf (not committed)
+
+Paragraph titles, 7 November 2026: paragraph titles are written without a
+final stop (the TeXmacs convention); the package adds it in the text
+(paragraph-post-sep). Text, labels and numbering unchanged; three
+typesetting passes, text stable, no unresolved references; 52 pages.
+34966f6eb4c05da6539cc59846ec475250b8d55e6737cee3522f112672f6488f  sine-gordon-full-space.tm
+57cc990aaef0612346bef5e23847a4d197e1cfd3aad636fb808e79e75ab5f209  sine-gordon-full-space.pdf (not committed)

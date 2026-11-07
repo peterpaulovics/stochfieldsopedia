@@ -30,7 +30,7 @@
     equations.
   </abstract>>
 
-  <paragraph|Organization.> Parts<nbsp><reference|part:results>\U<reference|part:massless>
+  <paragraph|Organization> Parts<nbsp><reference|part:results>\U<reference|part:massless>
   present the result, its physical foundations and the construction.
   Parts<nbsp><reference|part:reference>\U<reference|part:cutoffs> contain the
   detailed analytic estimates used there. Every model-specific ingredient of
@@ -711,8 +711,8 @@
   coupling is positive and the bare mass <math|b> is tuned. All limiting laws
   are obtained from these positive finite systems.
 
-  <paragraph|What is constructed.> There are two closely related families.
-  The rescaled, regulated family <math|\<mu\><rsub|t><rsup|<math-up|con>>>,
+  <paragraph|What is constructed> There are two closely related families. The
+  rescaled, regulated family <math|\<mu\><rsub|t><rsup|<math-up|con>>>,
   <math|t\<in\>\<bbb-R\>>, connects the Gaussian law of covariance
   <math|G=K<rsub|1><rsup|-1>> to a non-Gaussian stationary law
   <math|\<mu\><rsub|\<ast\>><rsup|\<varepsilon\>>>. Undoing the dilation and
@@ -738,7 +738,7 @@
   the admitted class stated below. Membership of the constructed limits in
   that class is proved as part of the construction.
 
-  <paragraph|The mechanism of the proof.> At finite cutoff, Polchinski and
+  <paragraph|The mechanism of the proof> At finite cutoff, Polchinski and
   Wetterich describe the same physical law in different field coordinates. A
   scalar covariance comparison supplies uniform control under arbitrary real
   linear tilts. A completed reference interaction captures the slowly
@@ -748,7 +748,7 @@
   condition, while the quartic and stable parts are propagated forward.
   Uniform estimates then pass the actual laws and equations to the continuum.
 
-  <paragraph|Why the stochastic formulation matters.> The forecast is the
+  <paragraph|Why the stochastic formulation matters> The forecast is the
   conditional mean of a terminal field given noisy Gaussian observations.
   This interpretation identifies its response as a conditional covariance and
   gives exact martingale identities. Stochastic characteristic processes also
@@ -759,7 +759,7 @@
   yielding non-Gaussianity. These roles are separated explicitly in
   Section<nbsp><reference|sec:reader-fbsde>.
 
-  <paragraph|The scalar comparison stays inside the proof.> The all-tilt
+  <paragraph|The scalar comparison stays inside the proof> The all-tilt
   covariance bound is proved here, including its heat equation and boundary
   induction. It is a central ingredient: it gives positive spatial carriers,
   centered moment bounds, and the contracted fourth-cumulant sign used in
@@ -767,7 +767,7 @@
   comparison is a different assertion and is not claimed here. The posterior
   covariance witness proves non-Gaussianity without that stronger bound.
 
-  <paragraph|Relation to earlier work.> The Wilson\UFisher mechanism balances
+  <paragraph|Relation to earlier work> The Wilson\UFisher mechanism balances
   the positive engineering growth of a quartic coupling against a negative
   quadratic beta-function term<nbsp><cite|WF72|WK74>. In the fractional
   scalar model, Brydges, Mitter and Scoppola construct a
@@ -799,7 +799,7 @@
   for singular stochastic PDEs<nbsp><cite|Duc25a|Duc25b> provide further
   background.
 
-  <paragraph|Logical order of the proof.> Part<nbsp><reference|part:results>
+  <paragraph|Logical order of the proof> Part<nbsp><reference|part:results>
   gives the result and its proof architecture.
   Part<nbsp><reference|part:physical> derives the finite equations and proves
   the scalar covariance comparison. Parts<nbsp><reference|part:trajectory>
@@ -819,7 +819,7 @@
   orientations. The following dictionary fixes the conventions before the
   proof.
 
-  <paragraph|Kinetic order and quartic normalization.> Here
+  <paragraph|Kinetic order and quartic normalization> Here
   <math|\<beta\>=<around|(|3+\<varepsilon\>|)>/2> is the order of the kinetic
   operator; it is not the sine\UGordon frequency. In the notation of the
   massive quartic account,
@@ -838,7 +838,7 @@
   silently identified with the regulator <math|k> or the microscopic
   coupling.
 
-  <paragraph|Precision, covariance and direction of scale.> Write
+  <paragraph|Precision, covariance and direction of scale> Write
   <math|K<rsub|k>=A+R<rsub|k>>, <math|G<rsub|k>=K<rsub|k><rsup|-1>> and
   <math|J<rsub|k>=\<partial\><rsub|k>*K<rsub|k>>. The precise fractional heat
   regulator is given in<nbsp><eqref|eq:precision>. On tested fields the
@@ -870,7 +870,7 @@
   covariance>|<cell|<math|Q<rsub|q>=C-C<rsub|q>>>|<cell|<math|Q<rsub|t>=C-C<rsub|t>>>|<cell|<math|Q<rsub|k>=A<rsup|-1>-G<rsub|k>>>>|<row|<cell|noise
   coefficient>|<cell|<math|<wide|Q|\<dot\>><rsub|q><rsup|1/2>=C<rsub|q>>>|<cell|<math|\<Sigma\><rsub|t>=<wide|Q|\<dot\>><rsub|t><rsup|1/2>>>|<cell|<math|\<Sigma\><rsub|k>=<wide|Q|\<dot\>><rsub|k><rsup|1/2>>>>>>>>
 
-  <paragraph|Force, forecast and filtration.> At a finite covariance cutoff
+  <paragraph|Force, forecast and filtration> At a finite covariance cutoff
   <math|T>, the Wilson force is <math|F<rsub|s>=-D*V<rsub|s>>, and
   <math|C<rsub|s,T>=Q<rsub|T>-Q<rsub|s>> is written <math|S<rsub|s>> in the
   finite-cutoff derivations. The common forecast identity is
@@ -893,7 +893,7 @@
   auxiliary parameters and tensor norms used later are defined where they
   enter.
 
-  <paragraph|Scope of the stochastic proof.> The finite field\Uforce FBSDE
+  <paragraph|Scope of the stochastic proof> The finite field\Uforce FBSDE
   supplies exact identities, and its stochastic characteristics estimate the
   physical tensor transport. The critical mass is fixed by a future boundary
   condition. After the actual finite laws have converged, their full
@@ -918,7 +918,7 @@
   margin used in Theorem<nbsp><reference|thm:intrinsic-gaussian-stability>.
   It does not by itself give a nonlinear estimate.
 
-  <paragraph|Target.> We construct a mass-tuned entire continuous RG
+  <paragraph|Target> We construct a mass-tuned entire continuous RG
   trajectory connecting the Gaussian theory to a nonzero critical fixed
   point, with a prescribed phase and uniqueness within the stated admitted
   classes. Actual cutoff systems give positive continuum and massless laws
@@ -928,7 +928,7 @@
   strictly negative quantitative fourth-cumulant bound is outside the
   conclusions of this account.
 
-  <paragraph|Three distinct objects.> <math|V<rsub|s>> denotes the Wilson
+  <paragraph|Three distinct objects> <math|V<rsub|s>> denotes the Wilson
   interaction and <math|F<rsub|s>=-D*V<rsub|s>> its force in the original
   field coordinate. The forecast force <math|\<cal-F\><rsub|s>> is defined by
   <math|F<rsub|s><around|(|\<Phi\><rsub|s>|)>=-\<cal-F\><rsub|s><around|(|\<psi\><rsub|s>|)>>,
@@ -5079,10 +5079,10 @@
     for every real dilation.
   </proof>
 
-  <paragraph|Why a separate non-Gaussianity argument is needed.>A
-  non-Gaussian regulated law need not retain a nonzero fourth-cumulant
-  witness when its regulator is removed. Uniform moments and weak convergence
-  alone cannot give such a lower bound. The contracted weak fourth sign in
+  <paragraph|Why a separate non-Gaussianity argument is needed>A non-Gaussian
+  regulated law need not retain a nonzero fourth-cumulant witness when its
+  regulator is removed. Uniform moments and weak convergence alone cannot
+  give such a lower bound. The contracted weak fourth sign in
   Lemma<nbsp><reference|lem:physical-ir-riesz> suffices for regulator
   removal. Quantitative massless non-Gaussianity follows from posterior
   covariance fluctuations in Section<nbsp><reference|sec:physical-heat-nongaussian>.
@@ -6265,7 +6265,7 @@
     positive variance just proved and establishes non-Gaussianity.
   </proof>
 
-  <paragraph|Scope of the quantitative conclusion.> The witness is a
+  <paragraph|Scope of the quantitative conclusion> The witness is a
   fluctuation of conditional covariance. Proposition<nbsp><reference|prop:physical-massless-correlation>
   separately proves a nonpositive massless fourth cumulant for nonnegative
   tests. Neither statement asserts a strictly negative massless fourth
@@ -7196,7 +7196,7 @@
   assert a global nonlinear inverse on an infinite-volume function space; the
   bijection just proved is a finite-core assertion.
 
-  <paragraph|The moving completion has a genuine defect.> When the parameters
+  <paragraph|The moving completion has a genuine defect> When the parameters
   and profile measures are differentiable, the derivative of the last term
   of<nbsp><eqref|eq:completed-reference>, at a fixed field, is exactly
 
@@ -9006,10 +9006,9 @@
     <math|M> proves the carrier assertion.
   </proof>
 
-  <paragraph|The reference defect in the same comparison.> The algebra
-  extends to a physical family labelled <math|1> and an admissible
-  approximate force labelled <math|0>. Let
-  <math|<wide|\<Psi\>|~><rsub|s><around|(|y|)>=K<rsub|s>*y+<wide|f|~><rsub|s><around|(|y|)>>
+  <paragraph|The reference defect in the same comparison> The algebra extends
+  to a physical family labelled <math|1> and an admissible approximate force
+  labelled <math|0>. Let <math|<wide|\<Psi\>|~><rsub|s><around|(|y|)>=K<rsub|s>*y+<wide|f|~><rsub|s><around|(|y|)>>
   be its global coordinate map, <math|<wide|b|~><rsub|s>=<wide|\<Psi\>|~><rsub|s><rsup|-1>>,
   and <math|e<rsub|s>> its Wetterich defect from<nbsp><eqref|eq:defect>.
   Define its tensors by successive total-field differentiation of
@@ -9033,7 +9032,7 @@
   Uniform reception of these defect tensors and removal of the stopping
   require estimates beyond this algebraic identity.
 
-  <paragraph|How this transport enters the construction.> The physical
+  <paragraph|How this transport enters the construction> The physical
   forecast formulation has an exact finite-derivative transport mechanism:
   the apparent higher cumulants are in its diffusion, and the response legs
   have a deterministic positive carrier. Consequently loss of derivatives
@@ -9765,7 +9764,7 @@
     a discrete RG step.
   </proof>
 
-  <paragraph|Comparison and polynomial weights.> The heat transformation also
+  <paragraph|Comparison and polynomial weights> The heat transformation also
   preserves the exact fourth-difference structure of
   Theorem<nbsp><reference|thm:intrinsic-physical-comparison>. For two
   physical flows, the common heated forecast has drift
@@ -11289,7 +11288,7 @@
   the relevant charges to vanish; their smallness is measured by the
   separately stored averaged second kernel and the stored fourth kernel.
 
-  <paragraph|From Gaussian projection to physical feedback.> The projection
+  <paragraph|From Gaussian projection to physical feedback> The projection
   here acts on the intrinsic residual tower. The ordinary-field force charges
   in Corollary<nbsp><reference|cor:full-reference-forcing> are different:
   nonlinear composition with the reference mean map does not preserve
@@ -11480,7 +11479,7 @@
     proves<nbsp><eqref|eq:intrinsic-tensor-gaussian-comparison>.
   </proof>
 
-  <paragraph|Scope of the comparison.> This finite-derivative propagator
+  <paragraph|Scope of the comparison> This finite-derivative propagator
   estimate is conditional on the small Gaussian background and the
   susceptibility strip. The moving Gaussian projection is realized in
   Section<nbsp><reference|sec:intrinsic-moving-gaussian>.

@@ -37,6 +37,16 @@
 
   <\active*>
     <\src-comment>
+      Paragraph titles are written without a final full stop, so that the
+      table of contents shows them bare; the full stop is added here, after
+      the title in the text (as in the SISSA lecture notes).
+    </src-comment>
+  </active*>
+
+  <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
+
+  <\active*>
+    <\src-comment>
       Key results: the most important statements are wrapped in key-result,
       a frame with a coloured rule on the left and a tinted background. It
       may break across pages. Tune its look with the variables below; on

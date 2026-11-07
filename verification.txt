@@ -174,3 +174,10 @@ become 5.1-5.5. Every other label keeps its number (checked against the
 previous typeset). 49 pages.
 0ad89a3d7916a8db27e4123b790f4af2ae31a2157cb7e323b56fba8ba838a62b  fractional-phi4-full-space.tm
 4172dce02a2b5a3f795ae5d7027a8e85f5da5cac918b7e69504ceb6b268fe6dc  fractional-phi4-full-space.pdf (not committed)
+
+Paragraph titles, 7 November 2026: paragraph titles are written without a
+final stop (the TeXmacs convention); the package adds it in the text
+(paragraph-post-sep). Text, labels and numbering unchanged; three
+typesetting passes, text stable, no unresolved references; 49 pages.
+2454d006253dba0ec464e26a02d9e93d721fb4b6a8358f25da932a5f4564f9fb  fractional-phi4-full-space.tm
+df1c4d37fcd2ca07b3520e3d0f6e06be201597960f4cfedc6616e23690443c7c  fractional-phi4-full-space.pdf (not committed)

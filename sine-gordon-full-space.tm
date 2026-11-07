@@ -33,14 +33,14 @@
     scope, and organization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-2><vspace|0.2fn>
 
-    <with|par-left|2tab|What uniqueness means.
+    <with|par-left|2tab|What uniqueness means
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-3>>
 
-    <with|par-left|2tab|What is uniform. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|What is uniform <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-4>>
 
-    <with|par-left|2tab|Provenance. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Provenance <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-5>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>A
@@ -77,23 +77,23 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-13>>
 
-    <with|par-left|2tab|Labels and vertices.
+    <with|par-left|2tab|Labels and vertices
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-14>>
 
-    <with|par-left|2tab|Pairing and raising.
+    <with|par-left|2tab|Pairing and raising
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-15>>
 
-    <with|par-left|2tab|The derivative branches.
+    <with|par-left|2tab|The derivative branches
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-16>>
 
-    <with|par-left|2tab|The Laplacian branches.
+    <with|par-left|2tab|The Laplacian branches
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-17>>
 
-    <with|par-left|2tab|Why the equations are triangular.
+    <with|par-left|2tab|Why the equations are triangular
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-18>>
 
@@ -153,18 +153,18 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-32>>
 
-    <with|par-left|2tab|Smoothed force. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Smoothed force <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-33>>
 
-    <with|par-left|2tab|Explicit mask derivatives.
+    <with|par-left|2tab|Explicit mask derivatives
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-34>>
 
-    <with|par-left|2tab|Differences of undifferentiated masks.
+    <with|par-left|2tab|Differences of undifferentiated masks
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-35>>
 
-    <with|par-left|2tab|Discarded high orders.
+    <with|par-left|2tab|Discarded high orders
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-36>>
 
@@ -196,7 +196,7 @@
     and removal of the heat cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-43><vspace|0.2fn>
 
-    <with|par-left|2tab|Role of the field equation.
+    <with|par-left|2tab|Role of the field equation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-44>>
 
@@ -213,7 +213,7 @@
     resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-47>>
 
-    <with|par-left|2tab|Sobolev exponential moments.
+    <with|par-left|2tab|Sobolev exponential moments
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-48>>
 
@@ -221,7 +221,7 @@
     measure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-49>>
 
-    <with|par-left|2tab|UV and IR are separate.
+    <with|par-left|2tab|UV and IR are separate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-50>>
 
@@ -234,7 +234,7 @@
     equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-52>>
 
-    <with|par-left|2tab|Uniqueness in the large-mass regime.
+    <with|par-left|2tab|Uniqueness in the large-mass regime
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-53>>
 
@@ -258,19 +258,19 @@
     equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-58>>
 
-    <with|par-left|2tab|Local convergence of the reference coefficients.
+    <with|par-left|2tab|Local convergence of the reference coefficients
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-59>>
 
-    <with|par-left|2tab|Joint compactness.
+    <with|par-left|2tab|Joint compactness
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-60>>
 
-    <with|par-left|2tab|The backward martingale survives.
+    <with|par-left|2tab|The backward martingale survives
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-61>>
 
-    <with|par-left|2tab|The remainder form of the FBSDE.
+    <with|par-left|2tab|The remainder form of the FBSDE
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-62>>
 
@@ -278,7 +278,7 @@
     weighted coercivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-63>>
 
-    <with|par-left|2tab|Weighted smooth-space noise estimates.
+    <with|par-left|2tab|Weighted smooth-space noise estimates
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-64>>
 
@@ -436,7 +436,7 @@
     Gibbs family.
   </render-proof>
 
-  <paragraph|What uniqueness means.> The smallness requirement is on coupling
+  <paragraph|What uniqueness means> The smallness requirement is on coupling
   relative to mass, not on <math|\<beta\>> beyond subcriticality. For every
   fixed coupling, sufficiently large mass satisfies it. At arbitrary coupling
   the existence statement is subsequential. No claim of uniqueness of every
@@ -445,7 +445,7 @@
   condition is part of the uniqueness class. These distinctions are retained
   in all limiting arguments below.
 
-  <paragraph|What is uniform.> The full-space bounds are uniform in heat
+  <paragraph|What is uniform> The full-space bounds are uniform in heat
   cutoff and periodic volume at fixed <math|m,\<lambda\>,\<beta\>>. The
   interacting field has weighted second moments; the fixed-torus
   exponential-square estimate is not asserted uniformly in volume. The noise
@@ -453,7 +453,7 @@
   constants is asserted uniform as <math|m*\<downarrow\>*0> or
   <math|\<beta\><rsup|2>*\<uparrow\>*8*\<pi\>>.
 
-  <paragraph|Provenance.> The scale-control framework and multipole
+  <paragraph|Provenance> The scale-control framework and multipole
   organization are related to<nbsp><cite|GM|Meyer>. The finite algebra is
   reconstructed explicitly below, including the cancellation responsible for
   the absence of additional field-dependent counterterms. The periodic
@@ -821,7 +821,7 @@
   All sums below are finite. Positions of removed clusters are integrated
   only after their kernels and any masks have been formed.
 
-  <paragraph|Labels and vertices.> With <math|<wide|\<delta\>|^>> as in
+  <paragraph|Labels and vertices> With <math|<wide|\<delta\>|^>> as in
   Proposition<nbsp><reference|prop:finite-input>, so that
   <math|\<alpha\><rsub|p>\<nin\><around|{|0,1|}>> for every
   <math|p\<geqslant\>2>, put <math|\<alpha\><rsub|p>=2*<around|(|1-p*<wide|\<delta\>|^>|)>>.
@@ -853,7 +853,7 @@
   permutations of identical blocks and over simultaneous charge reversal.
   Every operation below commutes with these averages.
 
-  <paragraph|Pairing and raising.> If concatenating two charged lists gives a
+  <paragraph|Pairing and raising> If concatenating two charged lists gives a
   nonempty neutral list <math|I>, use the exact identity
   <math|E<rsub|I>=<around|(|E<rsub|I>-1|)>+1>. The first term creates a
   degree-zero block; the second deletes <math|I> from the vertex and
@@ -899,7 +899,7 @@
   <math|<around|(|\<alpha\><rsub|p>-1|)>+<around|(|\<alpha\><rsub|p<rprime|'>>-1|)>=\<alpha\><rsub|p+p<rprime|'>>\<leqslant\>\<alpha\><rsub|2>>
   or a single degree <math|<around|(|\<alpha\><rsub|p>-1|)><rsub|+>\<leqslant\>\<alpha\><rsub|2>>.
 
-  <paragraph|The derivative branches.> Write
+  <paragraph|The derivative branches> Write
   <math|S<rsub|I>*h=<big|sum><rsub|i\<in\>I>\<sigma\><rsub|i>*h<around|(|x<rsub|i>|)>>
   and let <math|<wide|\<nu\>|\<bar\>><rsub|I>=<around|(|\<alpha\><rsub|<around|\||I|\|>>-1|)><rsub|+>>
   if <math|\<nu\><rsub|I>=\<alpha\><rsub|<around|\||I|\|>>>, and
@@ -929,7 +929,7 @@
   <math|b,c> is ordered. The reconstruction is therefore exactly
   <math|<frac|1|2>*<around|\<langle\>|\<mathD\>V<rsup|<around|[|b|]>>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>V<rsup|<around|[|c|]>>|\<rangle\>>>.
 
-  <paragraph|The Laplacian branches.> For any two lists set
+  <paragraph|The Laplacian branches> For any two lists set
   <math|c<rsub|t>*<around|(|I,J|)>=-\<beta\><rsup|2>*<big|sum><rsub|i\<in\>I,j\<in\>J>\<sigma\><rsub|i>*\<sigma\><rsub|j>*<wide|Q|\<dot\>><rsub|t>*<around|(|x<rsub|i>-x<rsub|j>|)>>
   and <math|d<rsub|t><around|(|I|)>=c<rsub|t>*<around|(|I,I|)>/2>. If
   <math|J> is the full list of points, the diagonal term in
@@ -956,7 +956,7 @@
   even under charge reversal and need not vanish. It produces the vacuum
   counterterm.
 
-  <paragraph|Why the equations are triangular.> The bilinear map has
+  <paragraph|Why the equations are triangular> The bilinear map has
   <math|L<around|(|a|)>=L<around|(|b|)>+L<around|(|c|)>>, so uses lower
   orders. The linear map preserves <math|L> and deletes at least one neutral
   block. Raising changes no block sizes. At a fixed order solve labels with
@@ -1709,7 +1709,7 @@
   exponent <math|M>, since the expansion and all derivative-action sets are
   finite.
 
-  <paragraph|Smoothed force.> When the derivative hits a vertex, repeat the
+  <paragraph|Smoothed force> When the derivative hits a vertex, repeat the
   rooted force estimate using the local Sobolev bound on the support of its
   mask. This gives <math|<around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\><around|(|\<cal-C\><rsub|t>*V<rsub|t><rsup|<around|[|b|]>>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<delta\><rsub|0>*b>*r<rsup|M>>.
   For a derivative hitting the mask, the density has size
@@ -1722,7 +1722,7 @@
     <around|\<\|\|\>|\<Sigma\><rsub|t>*\<mathD\><wide|U|~><rsub|t>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<delta\><rsub|0>>*r<rsup|M>.<label|ex:eq:clipped-force-candidate>
   </equation>
 
-  <paragraph|Explicit mask derivatives.> The time derivative of a mask is
+  <paragraph|Explicit mask derivatives> The time derivative of a mask is
   <math|O<around|(|t<rsup|-1>|)>> and is supported in <math|E<rsub|t>>. Its
   contracted second derivative is <math|O<around|(|t<rsup|-1>*r<rsup|-2>|)>>.
   For the cross term in <math|\<cal-L\><rsub|t>*<around|(|c*V|)>>, the
@@ -1737,7 +1737,7 @@
   the global smoothed-force bound for the other input. The result is
   <math|C*t<rsup|-\<delta\><rsub|0>*<around|(|b+c|)>>*r<rsup|M><around|\||E<rsub|t>|\|>>.
 
-  <paragraph|Differences of undifferentiated masks.> After unfolding removal
+  <paragraph|Differences of undifferentiated masks> After unfolding removal
   integrals, the remaining commutators contain differences between output
   masks and input masks or products of input masks. Such a difference
   vanishes if all the involved masks are one. If both relevant sides vanish,
@@ -1764,7 +1764,7 @@
   the linear case and by <math|C*t<rsup|-\<delta\><rsub|0>*<around|(|b+c|)>>*r<rsup|M><around|\||E<rsub|t>|\|>>
   in the bilinear case. Their orders are at least two.
 
-  <paragraph|Discarded high orders.> The last sum
+  <paragraph|Discarded high orders> The last sum
   in<nbsp><eqref|ex:eq:clipping-commutator> is bounded directly by the two
   smoothed-force bounds and the finite volume. Its absolute value is at most
   <math|C*t<rsup|-\<delta\><rsub|0>*L<rsub|\<ast\>>>*r<rsup|M>>.
@@ -2260,7 +2260,7 @@
   Dividing proves weak convergence of the normalized measures. This completes
   the proof of Theorem<nbsp><reference|ex:thm:main>.
 
-  <paragraph|Role of the field equation.> The coercive quantity is the
+  <paragraph|Role of the field equation> The coercive quantity is the
   Gaussian control energy of the scale equation. Local spatial integration
   converts a large-field indicator into <math|t<rsup|-1>*r<rsub|t><rsup|-2>*\<cal-E\><rsub|t>>,
   which is what permits absorption for every positive subcritical exponent.
@@ -2481,7 +2481,7 @@
     which proves<nbsp><eqref|ex:eq:uv-score-heat-bound>.
   </proof>
 
-  <paragraph|Sobolev exponential moments.> For any fixed
+  <paragraph|Sobolev exponential moments> For any fixed
   <math|k\<geqslant\>0>, let <math|M<rsub|k,t>=<frac|4|3>*t<math-up|Tr><around|[|K<rsup|k>*e<rsup|-K/<around|(|8*t|)>>|]>\<less\>\<infty\>>.
   The Gaussian conditional-expectation representation also gives
 
@@ -2546,7 +2546,7 @@
   conditional expectations converge under weak convergence, nor does it
   assert strong convergence of the unsmoothed force.
 
-  <paragraph|UV and IR are separate.> The local defect estimate supplies
+  <paragraph|UV and IR are separate> The local defect estimate supplies
   normalization, full-field tails, and convergence; the exact equation now
   also has a vanishing force-error energy tail and a sub-Gaussian score at
   each fixed resolution. All statements here concern fixed positive mass and
@@ -2736,7 +2736,7 @@
     assert uniqueness of that FBSDE from its finite-energy condition alone.
   </theorem>
 
-  <paragraph|Uniqueness in the large-mass regime.> The full-subcritical
+  <paragraph|Uniqueness in the large-mass regime> The full-subcritical
   theorem in Part<nbsp><reference|part:uniqueness> proves uniqueness for the
   stationary terminally selected class and for limits of the same periodic
   cutoff Gibbs measures when the rescaled coupling obeys
@@ -3066,7 +3066,7 @@
   The construction so far gives tight terminal fields. We now retain the
   equations that select their scale processes.
 
-  <paragraph|Local convergence of the reference coefficients.> On every
+  <paragraph|Local convergence of the reference coefficients> On every
   compact heat-time interval in <math|<around|(|0,\<infty\>|)>>, the
   nonconstant coefficient kernels converge as <math|L,T\<to\>\<infty\>> to
   the planar infinite-terminal kernels. To check this, root a configuration
@@ -3105,7 +3105,7 @@
   same argument applies on <math|<around|[|0,1|]>> to the fixed low-time
   interpolation.
 
-  <paragraph|Joint compactness.> Extend <math|v<rsup|L,T>> by zero after
+  <paragraph|Joint compactness> Extend <math|v<rsup|L,T>> by zero after
   <math|T>. Its weighted space-time energy is uniformly bounded in
   expectation. On each compact time interval, the Gaussian fields have
   uniform local smooth-space moment bounds. The control convolution has, for
@@ -3164,7 +3164,7 @@
   to compare terminal fields with a fixed intermediate time identifies its
   law with the selected terminal limit <math|\<nu\>>.
 
-  <paragraph|The backward martingale survives.> On
+  <paragraph|The backward martingale survives> On
   <math|<around|[|u,S|]>\<subset\><around|(|0,\<infty\>|)>>,
   <math|u<rsup|L,T>=u<rsup|0,L,T><around|(|\<Phi\>|)>+v<rsup|L,T>> is
   uniformly bounded in expected <math|L<rsup|2>*<around|(|\<mathd\>t*<space|0.17em>\<omega\><rsub|q>*\<mathd\>x|)>>
@@ -3197,7 +3197,7 @@
   pointwise limit of the unsmoothed force, or Brownian representation
   property of the limiting filtration has been assumed.
 
-  <paragraph|The remainder form of the FBSDE.> At finite <math|L,T>, write
+  <paragraph|The remainder form of the FBSDE> At finite <math|L,T>, write
   <math|R=F-F<rsup|0>>, <math|\<cal-H\><rsub|t>=\<cal-H\><rsub|t><around|(|U|)>>,
   and <math|v=\<Sigma\>*R>. Differentiated Itô calculus gives the exact
   identities
@@ -3336,7 +3336,7 @@
   continuous forward process, extend both statements to every fixed positive
   time. This proves the field-equation part of the theorem.
 
-  <paragraph|Weighted smooth-space noise estimates.> We
+  <paragraph|Weighted smooth-space noise estimates> We
   prove<nbsp><eqref|ex:eq:plane-smooth-noise>, retaining the spatial
   smoothing instead of replacing the covariance by <math|2*t*I>. Let
   <math|\<xi\><rsub|t,T,L>> be the centered Gaussian field with covariance
@@ -4799,15 +4799,15 @@
       scope, and organization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-2><vspace|0.2fn>
 
-      <with|par-left|<quote|2tab>|What uniqueness means.
+      <with|par-left|<quote|2tab>|What uniqueness means
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <with|par-left|<quote|2tab>|What is uniform.
+      <with|par-left|<quote|2tab>|What is uniform
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|<quote|2tab>|Provenance.
+      <with|par-left|<quote|2tab>|Provenance
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
@@ -4846,23 +4846,23 @@
       algebra <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
-      <with|par-left|<quote|2tab>|Labels and vertices.
+      <with|par-left|<quote|2tab>|Labels and vertices
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14>>
 
-      <with|par-left|<quote|2tab>|Pairing and raising.
+      <with|par-left|<quote|2tab>|Pairing and raising
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <with|par-left|<quote|2tab>|The derivative branches.
+      <with|par-left|<quote|2tab>|The derivative branches
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
-      <with|par-left|<quote|2tab>|The Laplacian branches.
+      <with|par-left|<quote|2tab>|The Laplacian branches
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17>>
 
-      <with|par-left|<quote|2tab>|Why the equations are triangular.
+      <with|par-left|<quote|2tab>|Why the equations are triangular
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
 
@@ -4922,19 +4922,19 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
-      <with|par-left|<quote|2tab>|Smoothed force.
+      <with|par-left|<quote|2tab>|Smoothed force
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-33>>
 
-      <with|par-left|<quote|2tab>|Explicit mask derivatives.
+      <with|par-left|<quote|2tab>|Explicit mask derivatives
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34>>
 
-      <with|par-left|<quote|2tab>|Differences of undifferentiated masks.
+      <with|par-left|<quote|2tab>|Differences of undifferentiated masks
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-35>>
 
-      <with|par-left|<quote|2tab>|Discarded high orders.
+      <with|par-left|<quote|2tab>|Discarded high orders
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-36>>
 
@@ -4966,7 +4966,7 @@
       and removal of the heat cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-43><vspace|0.2fn>
 
-      <with|par-left|<quote|2tab>|Role of the field equation.
+      <with|par-left|<quote|2tab>|Role of the field equation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-44>>
 
@@ -4983,7 +4983,7 @@
       fixed resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-47>>
 
-      <with|par-left|<quote|2tab>|Sobolev exponential moments.
+      <with|par-left|<quote|2tab>|Sobolev exponential moments
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-48>>
 
@@ -4991,7 +4991,7 @@
       limiting measure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-49>>
 
-      <with|par-left|<quote|2tab>|UV and IR are separate.
+      <with|par-left|<quote|2tab>|UV and IR are separate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-50>>
 
@@ -5004,7 +5004,7 @@
       coupled equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-52>>
 
-      <with|par-left|<quote|2tab>|Uniqueness in the large-mass regime.
+      <with|par-left|<quote|2tab>|Uniqueness in the large-mass regime
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-53>>
 
@@ -5029,18 +5029,18 @@
       <no-break><pageref|auto-58>>
 
       <with|par-left|<quote|2tab>|Local convergence of the reference
-      coefficients. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      coefficients <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-59>>
 
-      <with|par-left|<quote|2tab>|Joint compactness.
+      <with|par-left|<quote|2tab>|Joint compactness
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-60>>
 
-      <with|par-left|<quote|2tab>|The backward martingale survives.
+      <with|par-left|<quote|2tab>|The backward martingale survives
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-61>>
 
-      <with|par-left|<quote|2tab>|The remainder form of the FBSDE.
+      <with|par-left|<quote|2tab>|The remainder form of the FBSDE
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-62>>
 
@@ -5048,7 +5048,7 @@
       and its weighted coercivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-63>>
 
-      <with|par-left|<quote|2tab>|Weighted smooth-space noise estimates.
+      <with|par-left|<quote|2tab>|Weighted smooth-space noise estimates
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-64>>
 
