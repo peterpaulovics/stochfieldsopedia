@@ -469,9 +469,9 @@
 
   The companion <hlink|fractional quartic
   account|fractional-phi4-full-space.tm> and <hlink|Lectures
-  4\U6|../ai-stochfields/field-equations/lectures-L4-L6/cqft_lecture4.tm> use
-  the same Gaussian observation framework. The covariance decomposition is
-  chosen to suit the interaction. Here <math|K=m<rsup|2>-\<Delta\>> on
+  4\U6|https://mgubi.github.io/docs/teaching/sissa-2026/cqft_lecture_4.html>
+  use the same Gaussian observation framework. The covariance decomposition
+  is chosen to suit the interaction. Here <math|K=m<rsup|2>-\<Delta\>> on
   two-dimensional space and
 
   <\equation*>
