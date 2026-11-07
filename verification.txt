@@ -181,3 +181,28 @@ final stop (the TeXmacs convention); the package adds it in the text
 typesetting passes, text stable, no unresolved references; 49 pages.
 2454d006253dba0ec464e26a02d9e93d721fb4b6a8358f25da932a5f4564f9fb  fractional-phi4-full-space.tm
 df1c4d37fcd2ca07b3520e3d0f6e06be201597960f4cfedc6616e23690443c7c  fractional-phi4-full-space.pdf (not committed)
+
+Reorganization, 8 November 2026: the account is reordered into
+- Part I: the model (lattice model and counterterms) and the main theorem
+  (Theorem 2.1, with the fixed-torus Theorem 2.2) and the proof plan;
+- Part II: scales, the exact flow and Nelson's noise, the approximate
+  force, the a priori estimates on the forward-backward equation, the
+  localized estimates, convergence, integrability and the Dyson-Schwinger
+  equations, all stated without proofs;
+- Part III: the assembly of Theorems 2.1-2.2, then one or two proof modules
+  per section of Part II ("Proof of ...").
+The mathematics is unchanged. Five statements collect displays formerly
+inside proofs: Lemma 6.1 (flowing cubic), Proposition 7.2 (elliptic
+coercivity), Theorem 7.4 (closure of the remainder), Proposition 7.5
+(scalar normalization), Proposition 9.1 (endpoint reconstruction); the
+endpoint equation became Proposition 10.17. Claims previously only in proofs
+were added to the statements of Theorem 9.6 (tempered realizations, bound
+for every limit) and Proposition 9.7 (local tightness for rho > 3/4).
+Checks: every theorem, proposition and lemma of Parts I-II has its proof in
+Part III; no block of the old text dropped or duplicated; independent agent
+read for notation used before definition and stale pointers, all findings
+fixed; tagcheck clean; three typesetting passes, text stable, no unresolved
+references; 52 pages. HTML: every formula renders (MathJax check, 1922
+formulas), no dead internal links. Entry page link updated (Theorem 2.1).
+6eada873ece78ac1e921494acfbb9058b71d8624e1a7e00ffcfce9384f8b7ed9  fractional-phi4-full-space.tm
+4aae7b0150a61821fbf7c8347a77165a49c66899383686c1a77726b9007935d8  fractional-phi4-full-space.pdf (not committed)

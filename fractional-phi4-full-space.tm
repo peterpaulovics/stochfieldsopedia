@@ -19,181 +19,219 @@
     estimates, counterterm recursion, terminal matching, probabilistic
     closure, normalization, and convergence arguments in full. Further
     sections prove quartic exponential bounds, the sharper fixed-volume
-    Sobolev estimate, and the tested field equations. The notation follows
-    the mass-scale and forecast conventions of Lectures<nbsp>4\U6. All
-    arguments needed for the stated construction are developed here;
-    references give provenance.
+    Sobolev estimate, and the tested field equations. The model and the main
+    theorem come first; the stochastic representation, the tools and the
+    intermediate results are then stated, and the proofs follow in separate
+    modules. The notation follows the mass-scale and forecast conventions of
+    Lectures<nbsp>4\U6. All arguments needed for the stated construction are
+    developed here; references give provenance.
   </abstract>>
 
   <surround||<new-page>|<\table-of-contents|toc>
     <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|I<space|2spc>The
-    construction: statement and proof strategy>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    model and the main theorem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-1><vspace|0.4fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>What
-    is being constructed> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>The
+    model> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-2><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>How
+    <with|par-left|2tab|The lattice model
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-3>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>The
+    main theorem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-4><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>How
     the proof is organized> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-3><vspace|0.2fn>
-
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|II<space|2spc>The
-    model and its renormalization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-4><vspace|0.4fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Conventions
-    and the result> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-5><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>Exact
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|II<space|2spc>Stochastic
+    representation, tools and intermediate results>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-6><vspace|0.4fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>Scales
+    and notation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Exact
     flow, observation and Nelson's Euclidean noise>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-6><vspace|0.2fn>
+    <no-break><pageref|auto-8><vspace|0.2fn>
 
-    <with|par-left|1tab|4.1<space|2spc>Observation, forecast, and the
+    <with|par-left|1tab|5.1<space|2spc>Observation, forecast, and the
     notation for the error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-7>>
+    <no-break><pageref|auto-9>>
 
-    <with|par-left|1tab|4.2<space|2spc>Nelson's Euclidean noise and the field
+    <with|par-left|1tab|5.2<space|2spc>Nelson's Euclidean noise and the field
     equation at every scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-8>>
+    <no-break><pageref|auto-10>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>The
-    flowing cubic, between Polchinski and Wetterich>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-9><vspace|0.2fn>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>The
+    approximate force> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-11><vspace|0.2fn>
+
+    <with|par-left|1tab|6.1<space|2spc>The flowing cubic, between Polchinski
+    and Wetterich <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-12>>
 
     <with|par-left|2tab|Goals and strategy for the approximate force
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-10>>
+    <no-break><pageref|auto-13>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Free
-    kernels and an analytic kernel algebra>
+    <with|par-left|1tab|6.2<space|2spc>Free kernels and an analytic kernel
+    algebra <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-14>>
+
+    <with|par-left|1tab|6.3<space|2spc>Renormalization by integrable
+    transport remainders <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15>>
+
+    <with|par-left|1tab|6.4<space|2spc>The clipping rule and its two defects
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-11><vspace|0.2fn>
+    <no-break><pageref|auto-16>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Renormalization
-    by integrable transport remainders> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-12><vspace|0.2fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>The
-    clipping rule and its two defects> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-13><vspace|0.2fn>
-
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>A
-    priori estimates and closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-14><vspace|0.4fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Terminal
-    matching at a fixed cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15><vspace|0.2fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Elliptic
-    coercivity and a rare-noise estimate>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>A
+    priori estimates on the forward\Ubackward equation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16><vspace|0.2fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Closing
-    the remainder under the exact law> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-17><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Scalar
-    normalization and the partition function>
+    <with|par-left|1tab|7.1<space|2spc>Terminal matching at a fixed cutoff
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18><vspace|0.2fn>
+    <no-break><pageref|auto-18>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Localized
-    estimates for the infinite-volume extension>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19><vspace|0.2fn>
+    <with|par-left|1tab|7.2<space|2spc>Elliptic coercivity and a rare-noise
+    estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-19>>
 
-    <with|par-left|1tab|13.1<space|2spc>The marked clipping estimate
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|7.3<space|2spc>Closing the remainder under the exact
+    law <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-20>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|IV<space|2spc>Convergence
-    and the full-space limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.4fn>
+    <with|par-left|1tab|7.4<space|2spc>Scalar normalization and the partition
+    function <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Reconstruction
-    and initial compactness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Localized
+    estimates for the infinite-volume extension>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-22><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Posterior
-    estimates and uniqueness on a fixed torus>
+    <with|par-left|1tab|8.1<space|2spc>The marked clipping estimate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23><vspace|0.2fn>
+    <no-break><pageref|auto-23>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Removing
-    the volume cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Convergence
+    and the full-space limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-24><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|V<space|2spc>Integrability,
-    reconstruction, and field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25><vspace|0.4fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>Linear
-    sources and quartic exponential integrability>
+    <with|par-left|1tab|9.1<space|2spc>Reconstruction and initial compactness
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-25>>
 
-    <with|par-left|1tab|17.1<space|2spc>The Hairer\USteele bounded-tilt
-    argument <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|9.2<space|2spc>Posterior estimates and uniqueness on
+    a fixed torus <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26>>
+
+    <with|par-left|1tab|9.3<space|2spc>Removing the volume cutoff
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-27>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>Spatially
-    resolved sources and quartic norm bounds>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Integrability,
+    reconstruction and field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-28><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Elliptic
-    structure of the reconstruction fluctuation>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29><vspace|0.2fn>
+    <with|par-left|1tab|10.1<space|2spc>Linear sources and quartic
+    exponential integrability <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>Quadratic
-    norm tilts and the elliptic Sobolev threshold>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-30><vspace|0.2fn>
+    <with|par-left|1tab|10.2<space|2spc>Spatially resolved sources and
+    quartic norm bounds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-30>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|21<space|2spc>Dyson\USchwinger
-    equations at every scale> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-31><vspace|0.2fn>
+    <with|par-left|1tab|10.3<space|2spc>Elliptic structure of the
+    reconstruction fluctuation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-31>>
 
-    <with|par-left|1tab|21.1<space|2spc>The marginal identity and the
-    correlation hierarchy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|10.4<space|2spc>Quadratic norm tilts and the elliptic
+    Sobolev threshold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-32>>
 
-    <with|par-left|1tab|21.2<space|2spc>A common bridge and compatibility
-    across scales <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|10.5<space|2spc>Dyson\USchwinger equations at every
+    scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-33>>
 
-    <with|par-left|1tab|21.3<space|2spc>The flowing cubic and the clipping
-    error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|A common bridge <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-34>>
 
-    <with|par-left|1tab|21.4<space|2spc>The continuum hierarchy without
-    differentiating a limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|The flowing cubic and the clipping error
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-35>>
 
-    <with|par-left|1tab|21.5<space|2spc>The endpoint equation and the order
-    of limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-36>>
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>Proofs>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-36><vspace|0.4fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Proof
+    of the main theorems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-37><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Proofs
+    for the approximate force> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-38><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Proofs
+    of the a priori estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-39><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Proofs
+    of the localized estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-40><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Proofs
+    of the convergence results> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-41><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Proofs
+    of integrability and of the field equations>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-42><vspace|0.2fn>
+
+    <with|par-left|1tab|16.1<space|2spc>Sources and quartic exponential tails
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-43>>
+
+    <with|par-left|1tab|16.2<space|2spc>The Hairer\USteele bounded-tilt
+    argument <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-44>>
+
+    <with|par-left|1tab|16.3<space|2spc>Spatial norms
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-45>>
+
+    <with|par-left|1tab|16.4<space|2spc>Elliptic structure and quadratic
+    tilts <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-46>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>Proofs
+    of the Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-47><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Provenance>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-37><vspace|0.2fn>
+    <no-break><pageref|auto-48><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-38><vspace|0.2fn>
+    <no-break><pageref|auto-49><vspace|0.2fn>
   </table-of-contents>>
 
-  <part|The construction: statement and proof strategy><label|part:strategy>
+  <part|The model and the main theorem><label|part:strategy>
 
-  <section|What is being constructed><label|intro:construction>
+  <section|The model><label|intro:construction>
 
   The formal density
 
@@ -208,6 +246,54 @@
   starts with finite lattice probability measures, chooses their
   counterterms, and removes the cutoffs using uniform local estimates. No
   full-space partition function is required.
+
+  Let <math|\<Lambda\><rsub|N>> be the periodic lattice of spacing
+  <math|N<rsup|-1>> on the unit torus, with integration
+  <math|N<rsup|-3>*<big|sum><rsub|x>>; take odd <math|N> to fix a real
+  Fourier interpolation without Nyquist conventions. The same argument works
+  on any fixed rectangular torus, and Section<nbsp><reference|sec:localized-extension>
+  uses tori of growing side length. Kernels, traces, gradients and white
+  noise use this spatial pairing, including the component pairing on
+  <math|\<bbb-R\><rsup|n>>. Explicitly, with mesh <math|h=N<rsup|-1>>,
+
+  <\equation*>
+    \<Delta\><rsub|h>*u<around|(|x|)>=h<rsup|-2>*<big|sum><rsub|i=1><rsup|3><around|[|u*<around|(|x+h*e<rsub|i>|)>+u*<around|(|x-h*e<rsub|i>|)>-2*u<around|(|x|)>|]>,<space|2em><around|\<langle\>|u,v|\<rangle\>>=h<rsup|3>*<big|sum><rsub|x>u<around|(|x|)>\<cdot\>v<around|(|x|)>.
+  </equation*>
+
+  The fractional power is defined by the nonnegative spectral calculus of
+  <math|-\<Delta\><rsub|h>>. On the unit torus its eigenvalue at Fourier
+  frequency <math|k> is <math|<around|[|4*h<rsup|-2>*<big|sum><rsub|i>sin<rsup|2><around|(|\<pi\>*h*k<rsub|i>|)>|]><rsup|\<sigma\>>>.
+  The Brillouin zone consists of the retained frequencies
+  <math|<around|\||k<rsub|i>|\|>\<leqslant\><around|(|N-1|)>/2>. Factors
+  <math|2*\<pi\>> in Sobolev norms are immaterial. A kernel acts using
+  physical integration, so the identity kernel is
+  <math|h<rsup|-3>*<with|math-font-family|bf|1><rsub|x=y>>, not
+  <math|<with|math-font-family|bf|1><rsub|x=y>>. For a positive covariance
+  <math|T>, <math|\<mu\><rsup|T>> denotes the centered Gaussian law
+  characterized by <math|\<bbb-E\><rsub|\<mu\><rsup|T>>*\<varphi\><around|(|f|)>*\<varphi\><around|(|g|)>=<around|\<langle\>|f,T*g|\<rangle\>>>.
+  Spatial white Brownian motion obeys <math|\<bbb-E\>*B<rsub|t><around|(|f|)>*B<rsub|u><around|(|g|)>=min
+  <around|(|t,u|)><around|\<langle\>|f,g|\<rangle\>>>. Functional gradients
+  and traces below use the same scalar product.
+
+  <paragraph|The lattice model>The kinetic operator is
+  <math|m<rsup|2>+<around|(|-\<Delta\><rsub|N>|)><rsup|\<sigma\>>>, with
+  <math|m\<gtr\>0> and <math|3/4\<less\>\<sigma\>\<leqslant\>1>; the free
+  covariance <math|C<rsub|N>> is its inverse at mesh <math|1/N>. Fields take
+  values in <math|\<bbb-R\><rsup|n>>, <math|n\<less\>\<infty\>>. For a
+  coupling <math|\<lambda\>\<gtr\>0> the interaction and the partition
+  function are
+
+  <\equation*>
+    V<rsub|\<infty\>,N><around|(|\<varphi\>|)>=<frac|\<lambda\>|4>*<big|int><around|\||\<varphi\>|\|><rsup|4>+<frac|\<mu\><rsub|N>|2>*<big|int><around|\||\<varphi\>|\|><rsup|2>+e<rsub|N><math-up|Vol>,<space|2em>\<cal-Z\><rsub|N>=\<bbb-E\><rsub|\<mu\><rsup|C<rsub|N>>>*e<rsup|-V<rsub|\<infty\>,N>>,
+  </equation*>
+
+  and the lattice law is <math|\<nu\><rsub|N>=\<cal-Z\><rsub|N><rsup|-1>*e<rsup|-V<rsub|\<infty\>,N>>*\<mu\><rsup|C<rsub|N>>>.
+  The mass and vacuum counterterms <math|\<mu\><rsub|N>,e<rsub|N>> are
+  specified by the finite recursion of Section<nbsp><reference|sec:recursion>,
+  with the physical mass convention that its first-order mass equals a given
+  <math|r\<in\>\<bbb-R\>> at the reference scale. Lattice fields are embedded
+  in distributions by their Fourier series in the Brillouin zone, or by cell
+  interpolation where this is stated.
 
   There are two distinct mass parameters. The reference mass <math|m\<gtr\>0>
   fixes the positive kinetic operator. The finite number
@@ -225,6 +311,8 @@
   compact smooth cutoff lies in that space. The negative Hölder space is
   <math|C<rsup|-a>=B<rsup|-a><rsub|\<infty\>,\<infty\>>>; its dyadic
   definition is given in Section<nbsp><reference|sec:quartic-spatial>.
+
+  <section|The main theorem><label|sec:main-theorem>
 
   <\key-result>
     <\theorem>
@@ -250,7 +338,8 @@
       The corresponding local Sobolev bound holds for
       <math|\<rho\>\<gtr\>3/4>. The laws satisfy the local scale hierarchy
       and combined renormalized endpoint equation proved below
-      (Proposition<nbsp><reference|prop:tested-eom> and
+      (Propositions<nbsp><reference|prop:tested-eom>
+      and<nbsp><reference|prop:endpoint>, and
       Section<nbsp><reference|sec:scale-ds>).
 
       On a fixed torus the entire prescribed ultraviolet sequence converges
@@ -267,6 +356,28 @@
   endpoint cubic appears as a combined renormalized correlation insertion,
   not as a separately constructed random distribution. These distinctions are
   part of the theorem.
+
+  On a fixed torus the construction rests on the following uniform stability
+  statement at finite cutoff.
+
+  <\theorem>
+    <dueto|UV stability on a fixed torus><label|thm:main>On a fixed torus the
+    partition functions and the lattice laws of
+    Section<nbsp><reference|intro:construction> satisfy
+
+    <\equation*>
+      0\<less\>c\<leqslant\>\<cal-Z\><rsub|N>\<leqslant\>C<rsub|0>\<less\>\<infty\>,<space|2em>sup<rsub|N>
+      \<bbb-E\><rsub|\<nu\><rsub|N>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|p>\<less\>\<infty\><space|1em><around|(|\<rho\>\<gtr\>3/2,1\<leqslant\>p\<less\>\<infty\>|)>.
+    </equation*>
+
+    Here lattice fields are embedded by their Fourier series. The laws are
+    tight in <math|H<rsup|-\<rho\>>> for each <math|\<rho\>\<gtr\>3/2>, by
+    first using a strictly smaller admissible exponent. No large lower bound
+    on <math|r> is imposed.
+  </theorem>
+
+  Both theorems are assembled in Section<nbsp><reference|sec:proof-main> from
+  the intermediate results stated in Part<nbsp><reference|part:model>.
 
   <section|How the proof is organized><label|intro:strategy>
 
@@ -296,16 +407,25 @@
   same argument give estimates on each bounded region with constants
   independent of total volume.
 
-  Parts<nbsp><reference|part:model> and<nbsp><reference|part:estimates>
-  provide these deterministic and probabilistic estimates, including the
-  finite-dimensional terminal boundary used in the backward argument.
-  Part<nbsp><reference|part:convergence> uses them to prove convergence on a
-  fixed torus and subsequential convergence in full space.
-  Part<nbsp><reference|part:integrability> proves the stronger integrability
-  and scale identities appearing in the construction theorem. Forward
-  references are internal: in particular the final regularity improvements in
-  Part<nbsp><reference|part:convergence> use the estimates proved in
-  Part<nbsp><reference|part:integrability>.
+  Part<nbsp><reference|part:model> sets up the stochastic representation and
+  states the tools and the intermediate results, without proofs: the
+  approximate force and its bounds (Section<nbsp><reference|sec:approx-force>),
+  the a priori estimates on the forward\Ubackward equation
+  (Section<nbsp><reference|sec:apriori>), their localized versions
+  (Section<nbsp><reference|sec:localized-extension>), convergence on a fixed
+  torus and in full space (Section<nbsp><reference|sec:convergence>), and the
+  integrability and field equations (Section<nbsp><reference|sec:integrability>).
+  Part<nbsp><reference|part:proofs> proves them in modules, one or two for
+  each of these sections, after assembling the main theorems in
+  Section<nbsp><reference|sec:proof-main>; two auxiliary lemmas and a few
+  remarks are stated there, inside the module that uses them. The modules use
+  the statements of Part<nbsp><reference|part:model>. Where an argument
+  repeats a step of another proof with new inputs, it names that proof; in
+  particular the convergence proofs use the integrability results of
+  Section<nbsp><reference|sec:integrability> and steps of their proofs. These
+  forward references involve no circularity: the proofs of the source, norm
+  and tilt estimates use only the a priori estimates, while the
+  Dyson\USchwinger proofs use the convergence results.
 
   There are three strict scale margins. If <math|s=2*\<sigma\>>,
   <math|\<vartheta\>=3/s> and <math|\<epsilon\>=2-\<vartheta\>>, they are:
@@ -339,36 +459,10 @@
 
   <new-page>
 
-  <part|The model and its renormalization><label|part:model>
+  <part|Stochastic representation, tools and intermediate
+  results><label|part:model>
 
-  <section|Conventions and the result>
-
-  Let <math|\<Lambda\><rsub|N>> be the periodic lattice of spacing
-  <math|N<rsup|-1>> on the unit torus, with integration
-  <math|N<rsup|-3>*<big|sum><rsub|x>>; take odd <math|N> to fix a real
-  Fourier interpolation without Nyquist conventions. The same argument works
-  on any fixed rectangular torus. Kernels, traces, gradients and white noise
-  use this spatial pairing, including the component pairing on
-  <math|\<bbb-R\><rsup|n>>. Explicitly, with mesh <math|h=N<rsup|-1>>,
-
-  <\equation*>
-    \<Delta\><rsub|h>*u<around|(|x|)>=h<rsup|-2>*<big|sum><rsub|i=1><rsup|3><around|[|u*<around|(|x+h*e<rsub|i>|)>+u*<around|(|x-h*e<rsub|i>|)>-2*u<around|(|x|)>|]>,<space|2em><around|\<langle\>|u,v|\<rangle\>>=h<rsup|3>*<big|sum><rsub|x>u<around|(|x|)>\<cdot\>v<around|(|x|)>.
-  </equation*>
-
-  The fractional power is defined by the nonnegative spectral calculus of
-  <math|-\<Delta\><rsub|h>>. On the unit torus its eigenvalue at Fourier
-  frequency <math|k> is <math|<around|[|4*h<rsup|-2>*<big|sum><rsub|i>sin<rsup|2><around|(|\<pi\>*h*k<rsub|i>|)>|]><rsup|\<sigma\>>>.
-  The Brillouin zone consists of the retained frequencies
-  <math|<around|\||k<rsub|i>|\|>\<leqslant\><around|(|N-1|)>/2>. Factors
-  <math|2*\<pi\>> in Sobolev norms are immaterial. A kernel acts using
-  physical integration, so the identity kernel is
-  <math|h<rsup|-3>*<with|math-font-family|bf|1><rsub|x=y>>, not
-  <math|<with|math-font-family|bf|1><rsub|x=y>>. For a positive covariance
-  <math|T>, <math|\<mu\><rsup|T>> denotes the centered Gaussian law
-  characterized by <math|\<bbb-E\><rsub|\<mu\><rsup|T>>*\<varphi\><around|(|f|)>*\<varphi\><around|(|g|)>=<around|\<langle\>|f,T*g|\<rangle\>>>.
-  Spatial white Brownian motion obeys <math|\<bbb-E\>*B<rsub|t><around|(|f|)>*B<rsub|u><around|(|g|)>=min
-  <around|(|t,u|)><around|\<langle\>|f,g|\<rangle\>>>. Functional gradients
-  and traces below use the same scalar product.
+  <section|Scales and notation><label|sec:scales>
 
   We follow the lectures' total-mass scale:
 
@@ -408,38 +502,22 @@
     <label|eq:depth>2\<less\>\<ell\>*\<epsilon\>\<leqslant\>5/2,<space|2em>M*\<epsilon\>\<gtr\>1.
   </equation>
 
-  <\theorem>
-    <dueto|UV stability on a fixed torus><label|thm:main> The recursion in
-    Section<nbsp><reference|sec:recursion> specifies finite cutoff constants
-    <math|\<mu\><rsub|N>,e<rsub|N>>, with physical mass convention
-    <math|\<mu\><rsub|1><around|(|q<rsub|0>|)>=r\<in\>\<bbb-R\>>. For
-
-    <\equation*>
-      V<rsub|\<infty\>,N><around|(|\<varphi\>|)>=<frac|\<lambda\>|4>*<big|int><around|\||\<varphi\>|\|><rsup|4>+<frac|\<mu\><rsub|N>|2>*<big|int><around|\||\<varphi\>|\|><rsup|2>+e<rsub|N><math-up|Vol>,<space|2em>\<cal-Z\><rsub|N>=\<bbb-E\><rsub|\<mu\><rsup|C<rsub|N>>>*e<rsup|-V<rsub|\<infty\>,N>>,
-    </equation*>
-
-    one has
-
-    <\equation*>
-      0\<less\>c\<leqslant\>\<cal-Z\><rsub|N>\<leqslant\>C<rsub|0>\<less\>\<infty\>,<space|2em>sup<rsub|N>
-      \<bbb-E\><rsub|\<nu\><rsub|N>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|p>\<less\>\<infty\><space|1em><around|(|\<rho\>\<gtr\>3/2,1\<leqslant\>p\<less\>\<infty\>|)>.
-    </equation*>
-
-    Here <math|\<nu\><rsub|N>=\<cal-Z\><rsub|N><rsup|-1>*e<rsup|-V<rsub|\<infty\>,N>>*\<mu\><rsup|C<rsub|N>>>
-    and lattice fields are embedded by their Fourier series in the Brillouin
-    zone; <math|C<rsub|N>> denotes the free covariance
-    <math|C=K<rsub|q<rsub|0>><rsup|-1>> at mesh <math|1/N>. The laws are
-    tight in <math|H<rsup|-\<rho\>>> for each <math|\<rho\>\<gtr\>3/2>, by
-    first using a strictly smaller admissible exponent. No large lower bound
-    on <math|r> is imposed.
-  </theorem>
-
-  <section|Exact flow, observation and Nelson's Euclidean noise>
+  <section|Exact flow, observation and Nelson's Euclidean
+  noise><label|sec:exact-flow>
 
   At a finite cutoff the quartic density is integrable for every real
-  quadratic coefficient: <math|\<lambda\><around|\||z|\|><rsup|4>/4+c<around|\||z|\|><rsup|2>>
+  quadratic coefficient:
+
+  <\equation*>
+    <frac|\<lambda\>|4><around|\||z|\|><rsup|4>+c<around|\||z|\|><rsup|2>
+  </equation*>
+
   is bounded below and grows quartically. Denote Gaussian convolution by
-  <math|P<rsub|T>*f<around|(|x|)>=<big|int>f*<around|(|x+z|)>*\<mathd\>\<mu\><rsup|T><around|(|z|)>>.
+
+  <\equation*>
+    P<rsub|T>*f<around|(|x|)>=<big|int>f*<around|(|x+z|)>*\<mathd\>\<mu\><rsup|T><around|(|z|)>.
+  </equation*>
+
   Define
 
   <\equation*>
@@ -472,11 +550,17 @@
   <math|h<rsub|q>/\<cal-Z\><rsub|N>>. For a smooth test <math|f>, apply the
   product rule to <math|h<rsub|q>*f> and divide by <math|h<rsub|q>>. The heat
   equation for <math|h<rsub|q>> cancels its zero-order term; the resulting
-  generator is <math|\<cal-L\><rsub|q>*f+<around|\<langle\>|\<mathD\>log
-  h<rsub|q>,C<rsub|q><rsup|2>*\<mathD\>f|\<rangle\>>>. Since
-  <math|\<mathD\>log h<rsub|q>=F<rsub|q>>, this is exactly the displayed SDE
-  generator. This derivation fixes both the sign and the covariance of the
-  drift. The exact law is used throughout the error argument.
+  generator is
+
+  <\equation*>
+    \<cal-L\><rsub|q>*f+<around|\<langle\>|\<mathD\>log
+    h<rsub|q>,C<rsub|q><rsup|2>*\<mathD\>f|\<rangle\>>.
+  </equation*>
+
+  Since <math|\<mathD\>log h<rsub|q>=F<rsub|q>>, this is exactly the
+  displayed SDE generator. This derivation fixes both the sign and the
+  covariance of the drift. The exact law is used throughout the error
+  argument.
 
   <subsection|Observation, forecast, and the notation for the error>
 
@@ -503,7 +587,12 @@
   </equation*>
 
   To check this formula, multiply the endpoint density by the observation
-  likelihood <math|exp <around|{|<around|\<langle\>|P<rsub|q>,z|\<rangle\>>-\<cal-R\><rsub|q><around|\<\|\|\>|z|\<\|\|\>><rsub|2><rsup|2>/2|}>>
+  likelihood
+
+  <\equation*>
+    exp <around|<left|{|3>|<around|\<langle\>|P<rsub|q>,z|\<rangle\>>-\<cal-R\><rsub|q><around|\<\|\|\>|z|\<\|\|\>><rsub|2><rsup|2>/2|<right|}|3>>
+  </equation*>
+
   and complete the quadratic form, whose precision becomes <math|K<rsub|q>>.
   Gaussian integration by parts in that posterior gives
 
@@ -517,7 +606,7 @@
   Substituting it into <math|\<mathd\><around|(|C<rsub|q>*P<rsub|q>|)>>
   recovers<nbsp><eqref|eq:exact>.
 
-  For the approximation constructed in Sections<nbsp><reference|sec:flowing-cubic>\U<reference|sec:clipping>
+  For the approximation constructed in Section<nbsp><reference|sec:approx-force>
   define
 
   <\equation*>
@@ -574,7 +663,9 @@
   <math|\<cal-R\><rsub|q>> holds whatever the interaction; this is the noise
   bound of the error argument.
 
-  <section|The flowing cubic, between Polchinski and
+  <section|The approximate force><label|sec:approx-force>
+
+  <subsection|The flowing cubic, between Polchinski and
   Wetterich><label|sec:flowing-cubic>
 
   The approximate force is built on an explicit potential, the flowing cubic.
@@ -628,87 +719,42 @@
     <label|eq:tree>\<phi\>=y+C<rsub|q>*p<around|(|y|)>,<space|1em>f<rsub|q><rsup|0>=-\<mathD\>U<rsub|q><rsup|0>=-p<around|(|y|)>,<space|2em>\<partial\><rsub|q>*U<rsub|q><rsup|0>=\<cal-B\><rsub|q><around|(|U<rsub|q><rsup|0>,U<rsub|q><rsup|0>|)>.
   </equation>
 
-  Set <math|H<around|(|y|)>=\<lambda\>*<around|(|<around|\||y|\|><rsup|2>*I+2*y\<otimes\>y|)>>
-  and <math|G<rsub|q>=<around|(|K<rsub|q>+H<around|(|y|)>|)><rsup|-1>>.
-  Differentiating in the displayed order gives
+  Its derivatives and its defect in the force equation are explicit.
 
-  <\equation>
-    <label|eq:tree-derivatives>\<mathD\>y=G<rsub|q>*K<rsub|q>,<space|1em>\<mathD\>f<rsub|q><rsup|0>=K<rsub|q>*G<rsub|q>*K<rsub|q>-K<rsub|q>,<space|1em>C<rsub|q>+C<rsub|q>*\<mathD\>f<rsub|q><rsup|0>*C<rsub|q>=G<rsub|q>.
-  </equation>
+  <\lemma>
+    <dueto|The flowing cubic><label|lem:tree>Set
+    <math|H<around|(|y|)>=\<lambda\>*<around|(|<around|\||y|\|><rsup|2>*I+2*y\<otimes\>y|)>>
+    and <math|G<rsub|q>=<around|(|K<rsub|q>+H<around|(|y|)>|)><rsup|-1>>,
+    with <math|y=y<rsub|q><around|(|\<phi\>|)>>. Then <\equation>
+      <label|eq:tree-derivatives>\<mathD\>y=G<rsub|q>*K<rsub|q>,<space|1em>\<mathD\>f<rsub|q><rsup|0>=K<rsub|q>*G<rsub|q>*K<rsub|q>-K<rsub|q>,<space|1em>C<rsub|q>+C<rsub|q>*\<mathD\>f<rsub|q><rsup|0>*C<rsub|q>=G<rsub|q>.
+    </equation>
 
-  Kato's inequality for the vector norm and positivity of the scalar
-  fractional resolvent give
+    and, pointwise for every vector field <math|h>,
 
-  <\equation*>
-    <around|\||G<rsub|q>*h|\|>\<leqslant\><around|(|K<rsub|q>+\<lambda\><around|\||y|\|><rsup|2>|)><rsup|-1><around|\||h|\|>\<leqslant\>C<rsub|q><around|\||h|\|>.
-  </equation*>
+    <\equation*>
+      <around|\||G<rsub|q>*h|\|>\<leqslant\><around|(|K<rsub|q>+\<lambda\><around|\||y|\|><rsup|2>|)><rsup|-1><around|\||h|\|>\<leqslant\>C<rsub|q><around|\||h|\|>.
+    </equation*>
 
-  In particular <math|<around|\<\|\|\>|G<rsub|q>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>q<rsup|-1>>.
-  Since <math|\<mathD\>y=I-G<rsub|q>*H> and
-  <math|<around|(|K<rsub|q>+\<lambda\><around|\||y|\|><rsup|2>|)><rsup|-1>*\<lambda\><around|\||y|\|><rsup|2>\<leqslant\>1>,
+    In particular <math|<around|\<\|\|\>|G<rsub|q>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>q<rsup|-1>>,
+    and
 
-  <\equation>
-    <label|eq:tree-global><around|\<\|\|\>|\<mathD\>y|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>4,<space|1em><around|\<\|\|\>|y|\<\|\|\>><rsub|\<infty\>>\<leqslant\>4<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>,<space|1em><around|\<\|\|\>|<wide|Q|\<dot\>><rsub|q>*f<rsub|q><rsup|0>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>5*q<rsup|-1><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>.
-  </equation>
+    <\equation>
+      <label|eq:tree-global><around|\<\|\|\>|\<mathD\>y|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>4,<space|1em><around|\<\|\|\>|y|\<\|\|\>><rsub|\<infty\>>\<leqslant\>4<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>,<space|1em><around|\<\|\|\>|<wide|Q|\<dot\>><rsub|q>*f<rsub|q><rsup|0>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>5*q<rsup|-1><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>.
+    </equation>
 
-  For completeness, Kato comparison follows directly from the positive jump
-  representation <math|L*u<around|(|x|)>=<big|sum><rsub|z>j<around|(|z|)>*<around|[|u<around|(|x|)>-u*<around|(|x+z|)>|]>>,
-  where <math|L=<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>> and
-  <math|j\<geqslant\>0>. At points where <math|u\<ne\>0>,
-  <math|<around|(|u/<around|\||u|\|>|)>\<cdot\>L*u\<geqslant\>L<around|\||u|\|>>,
-  by Cauchy\USchwarz at every jump. Apply this to
-  <math|<around|(|K<rsub|q>+H|)>*u=h>, using
-  <math|H\<succeq\>\<lambda\><around|\||y|\|><rsup|2>*I>, and then the
-  positive scalar resolvent. At a zero of <math|u>, replace
-  <math|<around|\||u|\|>> by <math|<around|(|<around|\||u|\|><rsup|2>+\<delta\><rsup|2>|)><rsup|1/2>>
-  and let <math|\<delta\>> decrease to zero. The positive jump representation
-  itself follows by subordinating the nearest-neighbor heat semigroup, as
-  shown in the free-kernel proof below.
+    With <math|<math-ss|C><around|(|x|)>=<around|[|G<rsub|q><rsup|2>|]><around|(|x,x|)>>
+    and <math|\<tau\>=\<lambda\>*<around|[|<around|(|<math-up|tr><math-ss|C>|)>*y+2<math-ss|C>y|]>>,
+    the defect of the tree force in the force equation and the diffusion of
+    the tree potential satisfy
 
-  Differentiation of the Euler equation gives
-  <math|\<mathD\>y=G<rsub|q>*K<rsub|q>>; <math|\<mathD\>f<rsub|q><rsup|0>=-H*G<rsub|q>*K<rsub|q>=K<rsub|q>*G<rsub|q>*K<rsub|q>-K<rsub|q>>,
-  with this order of factors. Since <math|\<mathD\>y=I-G<rsub|q>*H> and
-  <math|<around|\<\|\|\>|H<around|(|x|)>|\<\|\|\>>\<leqslant\>3*\<lambda\><around|\||y<around|(|x|)>|\|><rsup|2>>,
-  comparison of the killed scalar resolvent with the constant function one
-  gives <math|<around|\<\|\|\>|G<rsub|q>*H|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>3>.
-  This proves the global derivative bound and the Lipschitz estimate from
-  <math|y<rsub|q><around|(|0|)>=0>. Finally
-  <math|C<rsub|q>*f<rsub|q><rsup|0>=y-\<phi\>> proves the drift bound. These
-  arguments do not commute a field-dependent Hessian with a spatial
-  resolvent.
+    <\equation>
+      <label|eq:tree-defect>C<rsub|q>*\<cal-P\>*f<rsub|q><rsup|0>=-G<rsub|q>*\<tau\>,<space|2em><around|\<\|\|\>|C<rsub|q>*\<cal-P\>*f<rsub|q><rsup|0>|\<\|\|\>><rsub|\<infty\>>\<leqslant\><frac|<around|(|n+2|)>*<sqrt|\<lambda\>>*<space|0.17em>a<rsub|2><around|(|q|)>|2*<sqrt|q>>,<space|1em>a<rsub|2><around|(|q|)>=<around|(|C<rsub|q><rsup|2>|)><around|(|0|)>.
+    </equation>
 
-  Here is the diffusion contraction used repeatedly later. Implicit
-  differentiation gives
-
-  <\equation*>
-    \<mathD\><rsup|2>y*<around|[|h,k|]>=-G<rsub|q>*\<mathD\><rsup|2>p<around|(|y|)><around|[|\<mathD\>y<around|[|h|]>,\<mathD\>y<around|[|k|]>|]>,<space|2em>\<mathD\>y*<space|0.17em>C<rsub|q>=G<rsub|q>.
-  </equation*>
-
-  The vector cubic satisfies <math|\<mathD\><rsup|2>p<around|(|y|)><around|[|u,u|]>=2*\<lambda\>*<around|(|<around|\||u|\|><rsup|2>*y+2*<around|(|y\<cdot\>u|)>*u|)>>.
-  Taking half the trace against the covariance <math|C<rsub|q><rsup|2>>,
-  using an orthonormal basis for the physical pairing, therefore gives
-  <math|\<cal-L\><rsub|q>*y=-G<rsub|q>*\<tau\>> with
-  <math|<math-ss|C><around|(|x|)>=<around|[|G<rsub|q><rsup|2>|]><around|(|x,x|)>>
-  and <math|\<tau\>=\<lambda\>*<around|[|<around|(|<math-up|tr><math-ss|C>|)>*y+2<math-ss|C>y|]>>,
-
-  <\equation>
-    <label|eq:tree-defect>C<rsub|q>*\<cal-P\>*f<rsub|q><rsup|0>=-G<rsub|q>*\<tau\>,<space|2em><around|\<\|\|\>|C<rsub|q>*\<cal-P\>*f<rsub|q><rsup|0>|\<\|\|\>><rsub|\<infty\>>\<leqslant\><frac|<around|(|n+2|)>*<sqrt|\<lambda\>>*<space|0.17em>a<rsub|2><around|(|q|)>|2*<sqrt|q>>,<space|1em>a<rsub|2><around|(|q|)>=<around|(|C<rsub|q><rsup|2>|)><around|(|0|)>.
-  </equation>
-
-  The force transport identity follows by differentiating the tree potential
-  equation; hence <math|\<cal-P\>*f<rsub|q><rsup|0>=\<cal-L\><rsub|q>*f<rsub|q><rsup|0>>.
-  Applying <math|\<cal-L\><rsub|q>> to <math|y=\<phi\>+C<rsub|q>*f<rsub|q><rsup|0>>
-  proves the first formula. Indeed <math|<math-ss|C>\<preceq\>a<rsub|2><around|(|q|)>*I>
-  by kernel domination, and the constant <math|1/<around|(|2*<sqrt|\<lambda\>*q>|)>>
-  is a supersolution for <math|<around|(|K<rsub|q>+\<lambda\><around|\||y|\|><rsup|2>|)><rsup|-1><around|\||y|\|>>.
-  Also
-
-  <\equation>
-    <label|eq:tree-scalar>\<cal-L\><rsub|q>*U<rsub|q><rsup|0>=<tfrac|1|2><math-up|Tr><around|(|C<rsub|q>-G<rsub|q>|)>,<space|2em>0\<leqslant\>\<cal-L\><rsub|q>*U<rsub|q><rsup|0>\<leqslant\>C*\<lambda\>*a<rsub|2><around|(|q|)><math-up|Vol><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>><rsup|2>.
-  </equation>
-
-  The second bound follows from <math|C<rsub|q>-G=C<rsub|q>*H*G>, kernel
-  domination and<nbsp><eqref|eq:tree-global>.
+    <\equation>
+      <label|eq:tree-scalar>\<cal-L\><rsub|q>*U<rsub|q><rsup|0>=<tfrac|1|2><math-up|Tr><around|(|C<rsub|q>-G<rsub|q>|)>,<space|2em>0\<leqslant\>\<cal-L\><rsub|q>*U<rsub|q><rsup|0>\<leqslant\>C*\<lambda\>*a<rsub|2><around|(|q|)><math-up|Vol><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>><rsup|2>.
+    </equation>
+  </lemma>
 
   <paragraph|Goals and strategy for the approximate force>The tree force is
   globally Lipschitz<nbsp><eqref|eq:tree-global>, its Hessian is the positive
@@ -718,7 +764,7 @@
   is of first order, <math|\<lambda\>*a<rsub|2><around|(|q|)>\<leqslant\>C*g<rsub|q>>,
   whereas the error integral needs order <math|\<ell\>>
   (Section<nbsp><reference|intro:strategy>). The goal of the next three
-  sections is a corrected potential <math|U<rsub|q><rsup|c>>, with force
+  subsections is a corrected potential <math|U<rsub|q><rsup|c>>, with force
   <math|f<rsub|q><rsup|c>=-\<mathD\>U<rsub|q><rsup|c>=f<rsub|q><rsup|0>+h<rsub|q><rsup|c>>,
   whose defects are of order <math|\<varkappa\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>
   on the field ball <math|<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<delta\>*r<rsub|q>>
@@ -747,7 +793,7 @@
     all fields and keeps the coercive cubic.
   </enumerate>
 
-  <section|Free kernels and an analytic kernel algebra><label|sec:kernels>
+  <subsection|Free kernels and an analytic kernel algebra><label|sec:kernels>
 
   Fix once and for all
 
@@ -780,7 +826,1406 @@
     </equation>
   </lemma>
 
-  <\proof>
+  We specify the kernel norms because an output-root norm alone is not
+  sufficient for composition. Expand a translation-invariant even potential
+  as <math|P<around|(|\<phi\>|)>=<big|sum><rsub|d><big|int>P<rsub|d><around|(|<math-bf|x>|)>*\<phi\><around|(|x<rsub|1>|)>*\<cdots\>*\<phi\><around|(|x<rsub|d>|)>/d!>,
+  with symmetric component tensors. For each slot <math|r>, fix
+  <math|x<rsub|r>>, sum absolute tensor entries, and integrate total
+  variation in all other variables with weight
+
+  <\equation*>
+    1+<big|sum><rsub|i\<ne\>r><around|(|q<rsup|1/s>*d*<around|(|x<rsub|i>,x<rsub|r>|)>|)><rsup|\<zeta\>>.
+  </equation*>
+
+  Let <math|<around|\||P<rsub|d>|\|><rsub|q>> be the maximum over all roots
+  and fixed root points. Normalized delta kernels are included. Define the
+  analytic norm
+
+  <\equation*>
+    <around|\||P|\|><rsub|q,\<rho\>>=<big|sum><rsub|d><frac|<around|(|\<rho\>*r<rsub|q>|)><rsup|d>|d!><around|\||P<rsub|d>|\|><rsub|q>.
+  </equation*>
+
+  For a vector-valued map use its output slot and all input slots as possible
+  roots, with the same total-variation convention; only inputs contribute
+  powers of <math|\<rho\>*r<rsub|q>>. Norms for functional densities bound
+  the actual potential by <math|<math-up|Vol>> times that norm.
+
+  <\lemma>
+    <dueto|Operations with a loss of analytic radius><label|lem:algebra> For
+    fixed <math|0\<less\>\<rho\><rprime|'>\<less\>\<rho\>>, the following
+    bounds hold, with constants depending on both radii, <math|n> and
+    <math|\<zeta\>>. In the first bound assume that <math|P> starts at degree
+    four, so its trace has no scalar term:
+
+    <align|<tformat|<table|<row|<cell|<around|\||\<cal-L\><rsub|q>*P|\|><rsub|q,\<rho\><rprime|'>>>|<cell|\<leqslant\>C*a<rsub|2><around|(|q|)>*r<rsub|q><rsup|-2><around|\||P|\|><rsub|q,\<rho\>>,<eq-number><label|eq:trace>>>|<row|<cell|<around|\||C<rsub|q>*\<mathD\>P|\|><rsub|q,\<rho\><rprime|'>>>|<cell|\<leqslant\>C*q<rsup|-1>*r<rsub|q><rsup|-1><around|\||P|\|><rsub|q,\<rho\>>,<eq-number><label|eq:grad>>>|<row|<cell|<around|\||\<cal-B\><rsub|q><around|(|P,T|)>|\|><rsub|q,\<rho\><rprime|'>>>|<cell|\<leqslant\>C*q<rsup|-2>*r<rsub|q><rsup|-2><around|\||P|\|><rsub|q,\<rho\>><around|\||T|\|><rsub|q,\<rho\>>.<eq-number><label|eq:bilinear>>>>>>
+
+    For any analytic potential, its quadratic Taylor kernel has weighted norm
+    at most <math|C*r<rsub|q><rsup|-2><around|\||P|\|><rsub|q,\<rho\>>>. In a
+    bilinear expression a quadratic potential with kernel <math|M> may
+    instead be represented by the map <math|C<rsub|q>*M*\<phi\>>, with norm
+    <math|C*r<rsub|q>*<around|\<\|\|\>|C<rsub|q>*M|\<\|\|\>><rsub|1,q,\<zeta\>>>.
+    The constants in derivative estimates may contain inverse powers of the
+    fixed radii; these are harmless at the chosen finite depth.
+  </lemma>
+
+  <\lemma>
+    <dueto|Analytic tree map and transport><label|lem:transport> There is
+    <math|\<rho\><rsub|0>\<gtr\>0>, uniform in <math|q,N>, such that the
+    inverse map <math|y<rsub|q>> and <math|U<rsub|q><rsup|0>> have convergent
+    expansions in these norms for <math|\<rho\>\<less\>\<rho\><rsub|0>>, with
+    <math|<around|\||U<rsub|q><rsup|0>|\|><rsub|q,\<rho\>>\<leqslant\>C*q<rsup|2>/\<lambda\>>.
+    For <math|t\<geqslant\>q> put <math|\<theta\><rsub|q,t><around|(|\<phi\>|)>=y<rsub|q><around|(|\<phi\>|)>+C<rsub|t>*p<around|(|y<rsub|q><around|(|\<phi\>|)>|)>>.
+    If <math|P<rsub|t>> starts at degree four and
+    <math|\<rho\>\<leqslant\>\<rho\><rsub|0>>, then for a sufficiently small
+    fixed ratio <math|\<rho\><rprime|'>/\<rho\>>,
+
+    <\equation>
+      <label|eq:compose><around|\||P<rsub|t>\<circ\>\<theta\><rsub|q,t>|\|><rsub|q,\<rho\><rprime|'>>\<leqslant\>C*<around|(|q/t|)><rsup|2><around|\||P<rsub|t>|\|><rsub|t,\<rho\>>.
+    </equation>
+  </lemma>
+
+  <subsection|Renormalization by integrable transport
+  remainders><label|sec:recursion>
+
+  Set <math|M<rsub|0>=0>, <math|W<rsub|0>=U<rsup|0>> and <math|v<rsub|0>=0>.
+  At order <math|j\<geqslant\>1> write
+
+  <\equation*>
+    U<rsub|j>=v<rsub|j><math-up|Vol>+<tfrac|1|2><around|\<langle\>|\<phi\>,M<rsub|j>*\<phi\>|\<rangle\>>+W<rsub|j>,<space|2em>P<rsub|\<leqslant\>2>*W<rsub|j>=0.
+  </equation*>
+
+  Use <math|P<rsub|2>> for the homogeneous quadratic Taylor projection. Given
+  all smaller orders, define
+
+  <align|<tformat|<table|<row|<cell|H<rsub|j>>|<cell|=-\<cal-L\><rsub|q>*W<rsub|j-1>+<big|sum><rsub|i+k=j,i,k\<geqslant\>1>\<cal-B\><rsub|q><around|(|U<rsub|i>,U<rsub|k>|)>,<eq-number><label|eq:source>>>|<row|<cell|P<rsub|2>*H<rsub|j>>|<cell|=<tfrac|1|2><around|\<langle\>|\<phi\>,<wide|M|\<dot\>><rsub|j>*\<phi\>|\<rangle\>>,<space|2em>b<rsub|j><around|(|q|)>=<big|int><wide|M|\<dot\>><rsub|j>*<around|(|q,z|)>*\<mathd\>z.<eq-number>>>>>>
+
+  By translation, reflection and <math|O<around|(|n|)>> invariance,
+  <math|<wide|M|\<dot\>><rsub|j>> is an even scalar convolution kernel times
+  the component identity. Its dot is a name for this source; the construction
+  makes it the actual derivative of <math|M<rsub|j>>.
+
+  <align|<tformat|<table|<row|<cell|\<Theta\><rsub|j><around|(|q|)>>|<cell|=-<big|int><rsub|q><rsup|\<infty\>><around|[|<wide|M|\<dot\>><rsub|j><around|(|t|)>-b<rsub|j><around|(|t|)>*I|]>*\<mathd\>t,>|<cell|M<rsub|j>>|<cell|=\<mu\><rsub|j>*I+\<Theta\><rsub|j>,<eq-number><label|eq:counterterms>>>|<row|<cell|\<mu\><rsub|j><around|(|q|)>>|<cell|=\<mu\><rsub|j><around|(|q<rsub|0>|)>+<big|int><rsub|q<rsub|0>><rsup|q>b<rsub|j><around|(|t|)>*\<mathd\>t>|<cell|>|<cell|<around|(|j*\<epsilon\>\<leqslant\>1|)>,<eq-number>>>|<row|<cell|\<mu\><rsub|j><around|(|q|)>>|<cell|=-<big|int><rsub|q><rsup|\<infty\>>b<rsub|j><around|(|t|)>*\<mathd\>t>|<cell|>|<cell|<around|(|j*\<epsilon\>\<gtr\>1|)>,<eq-number>>>|<row|<cell|v<rsub|j><rprime|'><around|(|q|)><math-up|Vol>>|<cell|=-<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*M<rsub|j-1>|)>,>|<cell|v<rsub|j><around|(|q<rsub|0>|)>>|<cell|=0.<eq-number>>>>>>
+
+  At a fixed cutoff the integral defining <math|\<Theta\><rsub|j>> converges
+  as a kernel, by Lemma<nbsp><reference|lem:terminal>. When
+  <math|j*\<epsilon\>\<leqslant\>1> it need not converge uniformly in
+  <math|N>; only <math|C<rsub|q>*\<Theta\><rsub|j>> is estimated uniformly.
+
+  Take <math|\<mu\><rsub|1><around|(|q<rsub|0>|)>=r> and all other relevant
+  initial masses zero. With <math|\<cal-T\><rsub|q>=\<partial\><rsub|q>+<around|\<langle\>|<wide|Q|\<dot\>><rsub|q>*f<rsub|q><rsup|0>,\<mathD\>|\<rangle\>>>,
+  the remaining equation is
+
+  <align|<tformat|<table|<row|<cell|\<cal-T\><rsub|q>*W<rsub|j>>|<cell|=T<rsub|j>\<assign\><around|(|I-P<rsub|2>|)>*H<rsub|j>-<around|\<langle\>|C<rsub|q>*f<rsub|q><rsup|0>,C<rsub|q>*M<rsub|j>*\<phi\>|\<rangle\>>,<eq-number><label|eq:Wsource>>>|<row|<cell|W<rsub|j>*<around|(|q,\<phi\>|)>>|<cell|=-<big|int><rsub|q><rsup|\<infty\>>T<rsub|j>*<around|(|t,\<theta\><rsub|q,t><around|(|\<phi\>|)>|)>*\<mathd\>t.<eq-number><label|eq:Wsol>>>>>>
+
+  There is no scalar term in <math|H<rsub|j>>. The last source starts at
+  degree four and involves quadratic kernels only after smoothing. These
+  formulas are triangular in <math|j>.
+
+  <\proposition>
+    <dueto|Analytic induction><label|prop:induction> For every finite depth
+    there are radii <math|\<rho\><rsub|j>\<gtr\>0>, integers <math|D<rsub|j>>
+    and constants <math|C<rsub|j>>, independent of <math|N>, such that
+
+    <align|<tformat|<table|<row|<cell|<around|\||W<rsub|j>|\|><rsub|q,\<rho\><rsub|j>>>|<cell|\<leqslant\>C<rsub|j>*<frac|q<rsup|2>|\<lambda\>>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>,<eq-number><label|eq:induction>>>|<row|<cell|<around|\<\|\|\>|<wide|M|\<dot\>><rsub|j>|\<\|\|\>><rsub|1,q,\<zeta\>>>|<cell|\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>,<eq-number>>>|<row|<cell|<around|\||\<mu\><rsub|j>|\|>/q+<around|\<\|\|\>|C<rsub|q>*\<Theta\><rsub|j>|\<\|\|\>><rsub|1,q,\<zeta\>>>|<cell|\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>,<eq-number>>>|<row|<cell|<around|\||T<rsub|j>|\|><rsub|q,\<rho\><rsub|j>>>|<cell|\<leqslant\>C<rsub|j>*<frac|q|\<lambda\>>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>.<eq-number>>>>>>
+
+    They solve exactly
+
+    <\equation>
+      <label|eq:hierarchy>\<cal-T\><rsub|q>*U<rsub|j>=-\<cal-L\><rsub|q>*U<rsub|j-1>+<big|sum><rsub|i+k=j,i,k\<geqslant\>1>\<cal-B\><rsub|q><around|(|U<rsub|i>,U<rsub|k>|)>.
+    </equation>
+
+    The first centered kernel is zero: <math|\<Theta\><rsub|1>=0>.
+  </proposition>
+
+  For orientation the first terminal mass is
+  <math|\<mu\><rsub|1,N>=r-\<lambda\>*<around|(|n+2|)>*C<rsub|N><around|(|0|)>>.
+  At higher orders the prescription<nbsp><eqref|eq:counterterms>, rather than
+  a list of diagram names, specifies the subtractions. At a finite cutoff put
+  <math|\<mu\><rsub|N>=<big|sum><rsub|j\<leqslant\>M>\<mu\><rsub|j><around|(|\<infty\>|)>>
+  and <math|e<rsub|N>=<big|sum><rsub|j\<leqslant\>M>v<rsub|j><around|(|\<infty\>|)>>;
+  existence of these limits, and of the kernel integrals defining
+  <math|\<Theta\><rsub|j>>, is part of Lemma<nbsp><reference|lem:terminal>.
+  In particular irrelevant orders have zero terminal mass, and the scalar
+  normalization is fixed by <math|v<rsub|j><around|(|q<rsub|0>|)>=0>. This is
+  a specific convention for the finite parts of the counterterms: <math|r> is
+  the freely chosen finite mass input to that convention, not an assertion
+  about the exact infrared two-point mass.
+
+  <subsection|The clipping rule and its two defects><label|sec:clipping>
+
+  Choose <math|\<delta\>\<gtr\>0> small compared with every analytic radius
+  through order <math|M>. Let <math|\<kappa\><rsub|q>> act sitewise on the
+  original field, be the identity for <math|<around|\||\<phi\><around|(|x|)>|\|>\<leqslant\>\<delta\>*r<rsub|q>>,
+  vanish for <math|<around|\||\<phi\><around|(|x|)>|\|>\<geqslant\>2*\<delta\>*r<rsub|q>>,
+  and have
+
+  <\equation*>
+    <around|\||\<mathD\><rsup|b>\<kappa\><rsub|q>|\|>\<leqslant\>C<rsub|b>*r<rsub|q><rsup|1-b>
+  </equation*>
+
+  and
+
+  <\equation*>
+    <around|\||\<partial\><rsub|q>*\<mathD\><rsup|b>\<kappa\><rsub|q>|\|>\<leqslant\>C<rsub|b>*r<rsub|q><rsup|1-b>/q.
+  </equation*>
+
+  Such a smooth radial cap is obtained by multiplying the field by a fixed
+  bump function of <math|<around|\||\<phi\>|\|><rsup|2>/<around|(|\<delta\>*r<rsub|q>|)><rsup|2>>.
+  Set
+
+  <\equation>
+    <label|eq:cap>U<rsub|q><rsup|c>=U<rsub|q><rsup|0>+v<around|(|q|)><math-up|Vol>+<tfrac|1|2><around|\<langle\>|\<phi\>,\<Theta\><around|(|q|)>*\<phi\>|\<rangle\>>+\<cal-W\><rsub|q><around|(|\<kappa\><rsub|q><around|(|\<phi\>|)>|)>,<space|1em>\<cal-W\><rsub|q>=<big|sum><rsub|j=1><rsup|M><around*|(|<tfrac|\<mu\><rsub|j>|2><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|2><rsup|2>+W<rsub|j>|)>,
+  </equation>
+
+  where <math|v=<big|sum><rsub|j>v<rsub|j>> and
+  <math|\<Theta\>=<big|sum><rsub|j>\<Theta\><rsub|j>>. In particular
+  <math|U<rsup|0>> and the centered quadratic forms are not clipped. Write
+
+  <\equation*>
+    f<rsub|q><rsup|c>=-\<mathD\>U<rsub|q><rsup|c>=f<rsub|q><rsup|0>+h<rsub|q><rsup|c>
+  </equation*>
+
+  and
+
+  <\equation*>
+    h<rsub|q><rsup|c>=-\<Theta\>*\<phi\>+h<rsub|q><rsup|<math-up|reg,c>>.
+  </equation*>
+
+  <\lemma>
+    <dueto|Global coefficient bounds><label|lem:coeff> At sufficiently large
+    scales, uniformly in all fields and cutoffs,
+
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>,>|<cell|<around|\<\|\|\>|C<rsub|q>*\<Theta\><rprime|'>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>/q,<eq-number><label|eq:Kbounds>>>|<row|<cell|<around|\<\|\|\>|C<rsub|q>*h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\>C*r<rsub|q>*g<rsub|q>,>|<cell|<around|\<\|\|\>|C<rsub|q>*\<mathD\>h<rsub|q><rsup|c>*C<rsub|q>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q>/q,<eq-number><label|eq:hess>>>|<row|<cell|<around|\<\|\|\>|\<mathD\><rsup|b>h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>>>|<cell|\<leqslant\>C*q*r<rsub|q><rsup|1-b>*g<rsub|q>*<space|1em><around|(|0\<leqslant\>b\<leqslant\>2|)>,>|<cell|<around|\<\|\|\>|\<partial\><rsub|q>*h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\>C*r<rsub|q>*g<rsub|q>.<eq-number><label|eq:hder>>>>>>
+
+    The derivative bounds also hold in the rooted total-variation norms of
+    their spatial kernels, evaluated at arbitrary input fields.
+  </lemma>
+
+  Increase a finite integer <math|D> as needed and put
+  <math|\<varkappa\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>.
+  Let <math|E<rsub|q><rsup|c>=\<cal-P\>*f<rsub|q><rsup|c>> and
+  <math|X=<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>.
+
+  <\proposition>
+    <dueto|Small-field cancellation and outer error><label|prop:defects> For
+    all sufficiently large <math|q>, all <math|N> and all <math|\<phi\>>,
+
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<varkappa\><rsub|q>+g<rsub|q>*<around|(|1+X|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>,<eq-number><label|eq:force-defect>>>|<row|<cell|<around|\||\<cal-H\><rsub|q><around|(|U<rsub|q><rsup|c>|)><around|(|\<phi\>|)>|\|>>|<cell|\<leqslant\>C<math-up|Vol>r<rsub|q><rsup|2>*<around|[|\<varkappa\><rsub|q>+g<rsub|q>*<around|(|1+X<rsup|2>|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>.<eq-number><label|eq:scalar-defect>>>>>>
+  </proposition>
+
+  <new-page>
+
+  <section|A priori estimates on the forward\Ubackward
+  equation><label|sec:apriori>
+
+  The estimates of this section are uniform in the lattice cutoff. They are
+  stated along the exact scale process of
+  Section<nbsp><reference|sec:exact-flow>, with the approximate force of
+  Section<nbsp><reference|sec:approx-force>.
+
+  <subsection|Terminal matching at a fixed cutoff><label|sec:terminal>
+
+  Uniform estimates cannot be inferred from terminal Taylor expansions, but
+  such expansions justify the boundary condition for the uniform bootstrap.
+  All constants in this section may depend on <math|N>.
+
+  <\lemma>
+    <dueto|Finite-dimensional terminal bounds><label|lem:terminal> The limits
+    defining <math|\<mu\><rsub|N>,e<rsub|N>> exist. Under the exact tilted
+    law, for every finite <math|p>,
+
+    <\equation>
+      <label|eq:terminal-bounds><around|\<\|\|\>|\<frak-e\><rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>=O<rsub|N,p><around|(|q<rsup|-1>|)>,<space|2em>\<bbb-E\>*<around|\||V<rsub|q><around|(|\<Phi\><rsub|q>|)>-U<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\|>\<longrightarrow\>0.
+    </equation>
+  </lemma>
+
+  <subsection|Elliptic coercivity and a rare-noise
+  estimate><label|sec:coercivity>
+
+  Along the exact path let
+
+  <\equation*>
+    \<frak-e\><rsub|q>=F<rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>,<space|1em>Z<rsub|q>=C<rsub|q>*\<frak-e\><rsub|q>,<space|1em>Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>,<space|1em>\<zeta\><rsub|q>=C<rsub|q>*\<omega\><rsub|q>.
+  </equation*>
+
+  Substitution of<nbsp><eqref|eq:tree> into<nbsp><eqref|eq:eta> yields
+  exactly
+
+  <\equation>
+    <label|eq:elliptic-new>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>=\<omega\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+\<cal-R\><rsub|q>*Z<rsub|q>.
+  </equation>
+
+  Put <math|z<rsub|q>=<around|\<\|\|\>|\<zeta\><rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>,
+  <math|u<rsub|q>=<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>
+  and <math|X<rsub|q>=<around|\<\|\|\>|\<Phi\><rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>:
+  the normalized sizes of the filtered noise, of the forecast error and of
+  the observed field. The field equation controls the field by the other two.
+
+  <\proposition>
+    <dueto|Elliptic coercivity><label|prop:coercive>There is a constant
+    <math|C> such that, at all sufficiently large scales and with
+    <math|b<rsub|q>=C*g<rsub|q>>,
+
+    <\equation>
+      <label|eq:coercive-bound>X<rsub|q>\<leqslant\>C*<around|{|z<rsub|q>+z<rsub|q><rsup|3>+<around|(|z<rsub|q>+u<rsub|q>+b<rsub|q>|)><rsup|1/3>+u<rsub|q>+b<rsub|q>|}>.
+    </equation>
+
+    For every fixed <math|\<delta\>\<gtr\>0> there are <math|d\<gtr\>0> and
+    <math|q<rsub|\<ast\>>> such that, pointwise for
+    <math|q\<geqslant\>q<rsub|\<ast\>>>,
+
+    <align|<tformat|<table|<row|<cell|<around|(|1+X<rsub|q>|)>*<with|math-font|Bbb|1><rsub|X<rsub|q>\<gtr\>\<delta\>>>|<cell|\<leqslant\>C<rsub|\<delta\>>*<around|[|u<rsub|q>+<around|(|1+z<rsub|q>+z<rsub|q><rsup|3>|)>*<with|math-font|Bbb|1><rsub|z<rsub|q>\<gtr\>d>|]>,<eq-number><label|eq:outer-reduction>>>|<row|<cell|<around|(|1+X<rsub|q><rsup|2>|)>*<with|math-font|Bbb|1><rsub|X<rsub|q>\<gtr\>\<delta\>>>|<cell|\<leqslant\>C<rsub|\<delta\>>*<around|[|u<rsub|q><rsup|2>+<around|(|1+z<rsub|q><rsup|6>|)>*<with|math-font|Bbb|1><rsub|z<rsub|q>\<gtr\>d>|]>.<eq-number><label|eq:outer-square>>>>>>
+  </proposition>
+
+  <\lemma>
+    <dueto|Filtered noise><label|lem:noise> For every fixed
+    <math|p,d\<gtr\>0> and <math|B\<less\>\<infty\>>,
+
+    <\equation>
+      <label|eq:noise-tail><around|\<\|\|\>|<around|(|1+z<rsub|q>+z<rsub|q><rsup|3>|)>*<with|math-font|Bbb|1><rsub|z<rsub|q>\<gtr\>d>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,d,B>*g<rsub|q><rsup|B>*<space|2em><around|(|q\<geqslant\>q<rsub|\<ast\>>|)>,
+    </equation>
+
+    uniformly in the cutoff. Polynomial moments of <math|z<rsub|q>> are
+    uniformly bounded at every fixed positive resolution.
+  </lemma>
+
+  <subsection|Closing the remainder under the exact law><label|sec:remainder>
+
+  The forecast error obeys a backward equation whose coefficient is the
+  resolvent of the flowing cubic, corrected by the clipped regular force. Let
+  <math|\<cal-U\><rsub|q,t>> solve <math|\<partial\><rsub|t>*\<cal-U\><rsub|q,t>=\<cal-U\><rsub|q,t><math-ss|A><rsub|t>>,
+  <math|\<cal-U\><rsub|q,q>=I>, with <math|<math-ss|A><rsub|t>> as below.
+
+  <\theorem>
+    <dueto|Closure of the remainder under the exact
+    law><label|thm:closure>The forecast error satisfies
+
+    <\equation>
+      <label|eq:bsde-new>\<mathd\>Z<rsub|q>=-<math-ss|A><rsub|q>Z<rsub|q>*\<mathd\>q-C<rsub|q>*E<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>*\<mathd\>q+\<mathd\>\<cal-M\><rsub|q>,<space|2em><math-ss|A><rsub|q>=G<rsub|q>+C<rsub|q>*\<mathD\>h<rsub|q><rsup|c>*C<rsub|q>.
+    </equation>
+
+    with a martingale <math|\<cal-M\>>. The propagator obeys, pathwise,
+
+    <\equation>
+      <label|eq:propagator><around|\<\|\|\>|\<cal-U\><rsub|q,t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>C*t/q.
+    </equation>
+
+    There is <math|q<rsub|\<ast\>>> such that, for every finite <math|p>,
+
+    <\equation>
+      <label|eq:remainder-final><frame|sup<rsub|N><around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>*<space|1em><around|(|q\<geqslant\>q<rsub|\<ast\>>|)>.>
+    </equation>
+  </theorem>
+
+  <subsection|Scalar normalization and the partition
+  function><label|sec:partition>
+
+  The force estimates do not control the vacuum normalization. It is
+  controlled by the scalar remainder
+
+  <\equation*>
+    \<frak-b\><rsub|q>=V<rsub|q><around|(|\<Phi\><rsub|q>|)>-U<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>.
+  </equation*>
+
+  <\proposition>
+    <dueto|Scalar normalization and the partition
+    function><label|prop:normalization>The scalar remainder obeys the exact
+    identity
+
+    <\equation>
+      <label|eq:scalar-ito>\<mathd\>\<frak-b\><rsub|q>=-<around|[|\<cal-H\><rsub|q><around|(|U<rsub|q><rsup|c>|)><around|(|\<Phi\><rsub|q>|)>+<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|2><rsup|2>/2|]>*\<mathd\>q-<around|\<langle\>|Z<rsub|q>,\<mathd\>W<rsub|q>|\<rangle\>>.
+    </equation>
+
+    and the bound
+
+    <\equation>
+      <label|eq:b-bound>sup<rsub|N><around|\||\<bbb-E\>*\<frak-b\><rsub|q<rsub|\<ast\>>>|\|>\<less\>\<infty\>.
+    </equation>
+
+    The partition functions satisfy <math|0\<less\>c\<leqslant\>\<cal-Z\><rsub|N>\<leqslant\>C<rsub|0>\<less\>\<infty\>>,
+    uniformly in <math|N>.
+  </proposition>
+
+  <section|Localized estimates for the infinite-volume
+  extension><label|sec:localized-extension>
+
+  This section develops local a priori estimates without a change of scale
+  process. The extra deterministic step is a weighted comparison of the
+  complete force defect with its value at a capped field. Its proof keeps the
+  tree diffusion in the combined form <math|G<rsub|q>*\<tau\><rsub|q>>. No
+  uniqueness in infinite volume is sought or asserted.
+
+  Work on tori of side length <math|L\<geqslant\>1>, with physical, not
+  volume-normalized, spatial pairing. All lattice normalizations are still by
+  the cell volume. For local full-space limits embed endpoint fields by
+  piecewise constant cell interpolation and use cell averages of test
+  functions. This preserves the exact spatial pairing and avoids any unproved
+  local bound for Fourier interpolation on expanding tori. Fix
+
+  <\equation*>
+    0\<less\>3*\<alpha\>\<less\>\<zeta\>\<less\>s,<space|2em>w<rsub|x,L><around|(|y|)>=<around*|(|1+\<ell\><rsub|0><rsup|-2>*<big|sum><rsub|i=1><rsup|3><frac|L<rsup|2>|\<pi\><rsup|2>>*sin<rsup|2>
+    <frac|\<pi\>*<around|(|y<rsub|i>-x<rsub|i>|)>|L>|)><rsup|-\<alpha\>/2>.
+  </equation*>
+
+  Here <math|\<ell\><rsub|0>> is a fixed sufficiently large physical length,
+  allowed to depend on <math|m>. This smooth periodic weight is uniformly
+  comparable to <math|<around|(|1+d<rsub|L>*<around|(|x,y|)>/\<ell\><rsub|0>|)><rsup|-\<alpha\>>>.
+  Using the smooth chordal expression avoids a spurious lattice second
+  derivative at the cut locus of the torus distance. Write
+  <math|<around|\<\|\|\>|a|\<\|\|\>><rsub|w<rsub|x><rsup|b>>=sup<rsub|y>
+  w<rsub|x,L><around|(|y|)><rsup|b><around|\||a<around|(|y|)>|\|>>.
+
+  <\lemma>
+    <dueto|Weighted free and killed resolvents><label|lem:weighted-resolvents>For
+    <math|b=1,3> one can choose <math|\<ell\><rsub|0>> so that, uniformly in
+    mesh, volume and center,
+
+    <\equation*>
+      K<rsub|q<rsub|0>>*w<rsub|x><rsup|-b>\<geqslant\><tfrac|1|2>m<rsup|2>*w<rsub|x><rsup|-b>,<space|2em><around|\<\|\|\>|C<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|b>\<to\>w<rsub|x><rsup|b>>\<leqslant\><around|(|q-c<rsub|b>*\<ell\><rsub|0><rsup|-s>|)><rsup|-1>.
+    </equation*>
+
+    The same bound holds for <math|G<rsub|q>>. Moreover
+
+    <\equation*>
+      <around|\<\|\|\>|G<rsub|q>*H|\<\|\|\>><rsub|w<rsub|x><rsup|b>\<to\>w<rsub|x><rsup|b>>\<leqslant\>3,<space|2em><around|\<\|\|\>|\<mathD\>y<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|b>\<to\>w<rsub|x><rsup|b>>\<leqslant\>4.
+    </equation*>
+
+    These are row estimates in weighted supremum spaces; they do not assert
+    arbitrary unweighted spatial <math|L<rsup|p>> bounds for
+    <math|\<mathD\>y<rsub|q>>.
+  </lemma>
+
+  The weighted coefficient estimates in<nbsp><eqref|eq:Kbounds>
+  and<nbsp><eqref|eq:hess> follow with the same scale powers: the ratio
+  <math|w<rsub|x><around|(|y|)><rsup|3>/w<rsub|x><around|(|z|)><rsup|3>> is
+  bounded by <math|C*<around|(|1+d<rsub|L>*<around|(|y,z|)>/\<ell\><rsub|0>|)><rsup|3*\<alpha\>>>,
+  which is covered by the rooted <math|\<zeta\>>-moment. The finite recursion
+  and free estimates are uniform on <math|L\<geqslant\>1> in these physical
+  norms: Lemma<nbsp><reference|lem:free>,
+  Proposition<nbsp><reference|prop:induction> and
+  Lemma<nbsp><reference|lem:coeff> use only translation-invariant kernel
+  norms and pointwise supremum norms, and a volume factor enters only through
+  the scalar defect.
+
+  Define the following local envelopes along an exact cutoff path:
+
+  <\equation*>
+    <math-ss|X><rsub|x>=<around|\<\|\|\>|\<Phi\><rsub|q>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>,<space|2em><math-ss|Y><rsub|x>=<around|\<\|\|\>|Y<rsub|q><rsup|0>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x>>,<space|2em><math-ss|z><rsub|x>=<around|\<\|\|\>|\<zeta\><rsub|q>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x>>,<space|2em><math-ss|u><rsub|x>=<around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>.
+  </equation*>
+
+  Dependence on <math|q,N,L> is suppressed. The two different powers of the
+  weight are deliberate: a cubic in a field controlled with <math|w<rsub|x>>
+  is controlled with <math|w<rsub|x><rsup|3>>.
+
+  <\proposition>
+    <dueto|Localized cubic coercivity><label|prop:localized-coercivity>At
+    sufficiently high <math|q>, uniformly in <math|N,L,x>,
+
+    <\equation>
+      <label|eq:localized-coercivity><math-ss|X><rsub|x>\<leqslant\>C*<around*|{|<math-ss|z><rsub|x>+<math-ss|z><rsub|x><rsup|3>+<around|(|<math-ss|z><rsub|x>+<math-ss|u><rsub|x>+C*g<rsub|q>|)><rsup|1/3>+<math-ss|z><rsub|x>+<math-ss|u><rsub|x>+C*g<rsub|q>|}>.
+    </equation>
+
+    For any fixed small cap threshold <math|d<rsub|0>\<gtr\>0>, define
+
+    <\equation*>
+      <math-ss|D><rsub|x><around|(|\<phi\>|)>=sup<rsub|y>
+      w<rsub|x><around|(|y|)><rsup|3>*<around|(|1+<around|\||\<phi\><around|(|y|)>|\|>/r<rsub|q>|)>*<with|math-font|Bbb|1><rsub|<around|\||\<phi\><around|(|y|)>|\|>\<gtr\>d<rsub|0>*r<rsub|q>>.
+    </equation*>
+
+    There is <math|d\<gtr\>0> such that
+
+    <\equation>
+      <label|eq:localized-outer><math-ss|D><rsub|x><around|(|\<Phi\><rsub|q>|)>\<leqslant\>C<math-ss|u><rsub|x>+C<math-ss|N><rsub|x>,<space|1em><math-ss|N><rsub|x>=sup<rsub|y>
+      w<rsub|x><around|(|y|)><rsup|3>*<around|(|1+<math-ss|z><rsub|y>+<math-ss|z><rsub|y><rsup|3>|)>*<with|math-font|Bbb|1><rsub|<math-ss|z><rsub|y>\<gtr\>d>.
+    </equation>
+  </proposition>
+
+  <\lemma>
+    <dueto|Local rare-noise bound, uniform in
+    volume><label|lem:localized-noise>For every finite <math|p> and every
+    <math|B\<less\>\<infty\>>,
+
+    <\equation>
+      <label|eq:localized-noise>sup<rsub|N,L,x><around|\<\|\|\>|<math-ss|N><rsub|x>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,B>*g<rsub|q><rsup|B>*<space|2em><around|(|q\<geqslant\>q<rsub|\<ast\>>|)>.
+    </equation>
+
+    The moments of <math|<math-ss|z><rsub|x>> are also bounded uniformly at
+    each fixed positive scale.
+  </lemma>
+
+  <subsection|The marked clipping estimate>
+
+  <\proposition>
+    <dueto|Local force defect><label|prop:marked-local-defect> For a fixed
+    <math|d<rsub|0>\<gtr\>0> sufficiently smaller than the cap's identity
+    radius, the complete force defect satisfies
+
+    <\equation>
+      <label|eq:marked-local-defect><frame|<space|1em><around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<varkappa\><rsub|q>+g<rsub|q><math-ss|D><rsub|x><around|(|\<phi\>|)>|]><space|1em>>
+    </equation>
+
+    for every field, center, volume and mesh, with uniform constants. In
+    particular a large field far from <math|x> is charged its spatial weight.
+    The global bound<nbsp><eqref|eq:force-defect> alone would not imply this
+    assertion.
+  </proposition>
+
+  <new-page>
+
+  <section|Convergence and the full-space limit><label|sec:convergence>
+
+  <subsection|Reconstruction and initial compactness><label|sec:reconstruction>
+
+  <\proposition>
+    <dueto|Endpoint reconstruction and tightness><label|prop:reconstruction>The
+    bridge and the exact field equation give, at every scale
+    <math|q\<gtr\>q<rsub|0>>,
+
+    <\equation>
+      <label|eq:endpoint>\<varphi\>=Y<rsub|q><rsup|0>+C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+Z<rsub|q>+\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
+    </equation>
+
+    At <math|q=q<rsub|\<ast\>>> the first three terms have uniformly bounded
+    spatial <math|L<rsup|2>> moments of every order, and the last two have
+    uniformly bounded <math|H<rsup|-\<rho\>>> moments for
+    <math|\<rho\>\<gtr\>3/2>. Consequently
+    <math|sup<rsub|N>\<bbb-E\><rsub|\<nu\><rsub|N>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|p>\<less\>\<infty\>>
+    for <math|\<rho\>\<gtr\>3/2> and <math|1\<leqslant\>p\<less\>\<infty\>>,
+    and the laws are tight in <math|H<rsup|-\<rho\>>>.
+  </proposition>
+
+  <subsection|Posterior estimates and uniqueness on a fixed
+  torus><label|sec:finite-uniqueness>
+
+  Uniqueness here means convergence of the full prescribed lattice sequence
+  with the counterterm convention of Section<nbsp><reference|sec:recursion>.
+  It does not mean uniqueness of arbitrary solutions of unselected continuum
+  field equations, nor universality under a change of counterterm convention.
+
+  <\lemma>
+    <dueto|Restarted posterior field equation><label|lem:posterior-restart>
+    Fix <math|q\<geqslant\>q<rsub|\<ast\>>> and a deterministic lattice field
+    <math|x>. Start at <math|X<rsub|q>=x> the exact Doob process with
+    remaining covariance <math|C<rsub|q>>. Its endpoint law is proportional
+    to <math|e<rsup|-V<rsub|\<infty\>><around|(|z|)>>*\<mu\><rsup|C<rsub|q>>*<around|(|\<mathd\>z-x|)>>
+    and its drift for <math|t\<geqslant\>q> is still
+    <math|<wide|Q|\<dot\>><rsub|t>*F<rsub|t>>. It satisfies
+
+    <\equation>
+      <label|eq:posterior-field>K<rsub|q>*X<rsub|t>-<around|(|t-q|)>*C<rsub|t>*F<rsub|t><around|(|X<rsub|t>|)>=K<rsub|q>*x+\<omega\><rsub|q,t>,<space|1em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q,t>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|t-q>*<space|0.17em>\<xi\>|)>.
+    </equation>
+
+    With <math|Y<rsub|t><rsup|0>=y<rsub|t><around|(|X<rsub|t>|)>>,
+    <math|\<zeta\><rsub|t>=C<rsub|t>*\<omega\><rsub|q,t>> and
+    <math|v<rsub|t>=Y<rsub|t><rsup|0>-x-\<zeta\><rsub|t>>, this is
+
+    <\equation>
+      <label|eq:posterior-cubic>K<rsub|q>*v<rsub|t>+\<lambda\>*<around|\||v<rsub|t>+x+\<zeta\><rsub|t>|\|><rsup|2>*<around|(|v<rsub|t>+x+\<zeta\><rsub|t>|)>=<around|(|t-q|)>*<around|(|\<zeta\><rsub|t>+C<rsub|t>*h<rsub|t><rsup|c><around|(|X<rsub|t>|)>+Z<rsub|t>|)>.
+    </equation>
+  </lemma>
+
+  <\proposition>
+    <dueto|Uniform potential approximation on small
+    fields><label|prop:posterior-potential>There is a fixed
+    <math|c<rsub|0>\<gtr\>0> such that, for all sufficiently large <math|q>,
+
+    <\equation>
+      <label|eq:posterior-value>sup<rsub|N>
+      sup<rsub|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|0>*r<rsub|q>><around|\||V<rsub|q,N><around|(|x|)>-U<rsub|q,N><rsup|c><around|(|x|)>|\|>\<leqslant\>C<math-up|Vol><big|int><rsub|q><rsup|\<infty\>>r<rsub|t><rsup|2>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C<math-up|Vol><frac|q<rsup|2>|\<lambda\>>*\<varkappa\><rsub|q>=:\<varepsilon\><rsub|q>.
+    </equation>
+
+    Thus <math|\<varepsilon\><rsub|q>\<to\>0> since
+    <math|\<ell\>*\<epsilon\>\<gtr\>2>.
+  </proposition>
+
+  <\lemma>
+    <dueto|Consistency of the fixed-resolution reference
+    laws><label|lem:reference-consistency>Fix sufficiently large <math|q>.
+    After Fourier interpolation, the probabilities
+
+    <\equation*>
+      \<mathd\><wide|\<nu\>|^><rsub|N,q>=<wide|\<cal-Z\>|^><rsub|N,q><rsup|-1>*\<chi\><rsub|q><around|(|x|)>*e<rsup|-U<rsub|q,N><rsup|c><around|(|x|)>>*\<mathd\>\<mu\><rsup|Q<rsub|q,N>><around|(|x|)>
+    </equation*>
+
+    have a unique weak limit on continuous fields. Here
+    <math|\<chi\><rsub|q>> is any continuous function of
+    <math|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>, equal to
+    one on <math|<around|[|0,c<rsub|0>/2|]>>, vanishing on
+    <math|<around|[|c<rsub|0>,\<infty\>|)>>, and taking values in
+    <math|<around|[|0,1|]>>.
+  </lemma>
+
+  <\theorem>
+    <dueto|Unique prescribed finite-volume UV
+    limit><label|thm:finite-unique>On every fixed torus, with fixed
+    <math|\<lambda\>\<gtr\>0>, <math|r\<in\>\<bbb-R\>>, <math|m\<gtr\>0> and
+    <math|3/4\<less\>\<sigma\>\<leqslant\>1>, the lattice laws of
+    Theorem<nbsp><reference|thm:main> converge along the full prescribed
+    sequence in <math|H<rsup|-\<rho\>>> for every <math|\<rho\>\<gtr\>3/2>.
+    Their limit satisfies<nbsp><eqref|eq:quartic-test>,<nbsp><eqref|eq:quartic-holder>
+    and<nbsp><eqref|eq:quartic-sharp-sobolev>. The convergence also holds in
+    <math|H<rsup|-\<rho\>>> for every <math|\<rho\>\<gtr\>3/2-\<sigma\>>.
+  </theorem>
+
+  <subsection|Removing the volume cutoff><label|sec:full-space-limit>
+
+  <\theorem>
+    <dueto|Localized closure and full-space subsequential
+    construction><label|thm:infinite-extension>The same exact-law strategy
+    gives a common <math|q<rsub|\<ast\>>> and, for every finite <math|p>,
+
+    <\equation>
+      <label|eq:localized-rem-final>sup<rsub|N,L,x><around|\<\|\|\>|<math-ss|u><rsub|x><around|(|q|)>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|\<ast\>>.
+    </equation>
+
+    The periodic endpoint laws have translation-invariant thermodynamic/UV
+    subsequential limits in <math|H<rsup|-\<rho\>><rsub|<math-up|loc>><around|(|\<bbb-R\><rsup|3>|)>>
+    for every <math|\<rho\>\<gtr\>3/2>, and these limits have tempered
+    realizations. For every compactly supported smooth real vector test
+    <math|f>,
+
+    <\equation*>
+      sup<rsub|N,L<text| containing ><math-up|supp>f>
+      \<bbb-E\><rsub|\<nu\><rsub|N,L>>*e<rsup|\<beta\><rsub|f><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|4>>\<less\>\<infty\>
+    </equation*>
+
+    for some <math|\<beta\><rsub|f>\<gtr\>0>, and the same bound holds for
+    every full-space subsequential limit. No uniqueness of these full-space
+    limits is asserted.
+  </theorem>
+
+  <\proposition>
+    <dueto|Local quartic norm bounds, uniformly in
+    volume><label|prop:local-quartic-norm>Fix a smooth compactly supported
+    cutoff <math|\<chi\>>, and a fixed torus <math|B> whose interior contains
+    its support. Interpret <math|\<chi\>*<wide|\<varphi\>|~><rsub|N,L>> as a
+    periodic distribution on <math|B>, for all sufficiently large <math|L>.
+    For every <math|\<kappa\>\<gtr\>0>,
+
+    <\equation*>
+      sup<rsub|N,L> \<bbb-E\>*exp <around*|{|\<beta\><rsub|\<chi\>,\<kappa\>>*<around|\<\|\|\>|\<chi\>*<wide|\<varphi\>|~><rsub|N,L>|\<\|\|\>><rsub|C<rsup|-3/4-\<kappa\>><around|(|B|)>><rsup|4>|}>\<leqslant\>C<rsub|\<chi\>,\<kappa\>>
+    </equation*>
+
+    for a sufficiently small <math|\<beta\><rsub|\<chi\>,\<kappa\>>\<gtr\>0>.
+    The analogous bound holds in <math|H<rsup|-\<rho\>><around|(|B|)>> for
+    every <math|\<rho\>\<gtr\>3/4>. Both statements pass to every
+    infinite-volume subsequential limit, and the laws are tight in
+    <math|H<rsup|-\<rho\>><rsub|<math-up|loc>>> for every
+    <math|\<rho\>\<gtr\>3/4>.
+  </proposition>
+
+  <\lemma>
+    <dueto|Uniform tails for nonlocal test
+    functions><label|lem:uniform-test-tails>Let
+    <math|f\<in\>C<rsub|c><rsup|\<infty\>><around|(|\<bbb-R\><rsup|3>|)>>,
+    and periodize it on the torus of side <math|L>. Set
+    <math|h=N<rsup|-1>\<leqslant\>1>. Extend <math|\<Delta\><rsub|h>> to
+    smooth functions by its translation formula, and define
+    <math|K<rsub|q<rsub|0>,h,L>> and <math|C<rsub|q,h,L>> on smooth periodic
+    functions by the same functional calculus as on the lattice. Choose a
+    uniformly locally finite cover by cubes <math|Q<rsub|j>> of side lengths
+    comparable to one and bounded overlap, with centers <math|x<rsub|j>> and
+    associated smooth partition of unity <math|\<psi\><rsub|j>> with uniform
+    derivative bounds. Write <math|<around|\||x<rsub|j>|\|><rsub|L>> for
+    distance to the origin on the torus. For every integer
+    <math|k\<geqslant\>0>, fixed <math|q\<gtr\>q<rsub|0>>, and
+    <math|R\<geqslant\>R<rsub|f>>,
+
+    <\equation>
+      <label|eq:uniform-test-tails><big|sum><rsub|<around|\||x<rsub|j>|\|><rsub|L>\<gtr\>R><around|\<\|\|\>|T<rsub|h,L>*f|\<\|\|\>><rsub|C<rsup|k><around|(|Q<rsub|j>|)>>\<leqslant\>C<rsub|f,k,q>*R<rsup|-s>,<space|2em>T<rsub|h,L>=K<rsub|q<rsub|0>,h,L>*<text|or>C<rsub|q,h,L>,<space|1em>L\<geqslant\>8*R.
+    </equation>
+
+    The same estimate holds in full space, including the continuum operators.
+    The smooth functions <math|T<rsub|h,L>*f> converge locally in every
+    <math|C<rsup|k>> to <math|T*f> as <math|h\<to\>0>,
+    <math|L\<to\>\<infty\>>.
+
+    Let <math|<wide|\<varphi\>|~><rsub|N,L>> denote the cell embedding of the
+    endpoint field. With <math|\<chi\><rsub|R><around|(|x|)>=\<chi\>*<around|(|x/R|)>>,
+    where <math|\<chi\>> is one on the unit ball and supported in the ball of
+    radius two, one has for every finite <math|p\<geqslant\>1>
+
+    <\equation>
+      <label|eq:uniform-tail-pairing><around|\<\|\|\>|<wide|\<varphi\>|~><rsub|N,L>*<around|(|<around|(|1-\<chi\><rsub|R>|)>*T<rsub|h,L>*f|)>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|f,p,q>*R<rsup|-s>.
+    </equation>
+
+    Here and below the norm on a scalar random variable is its
+    <math|L<rsup|p><around|(|\<Omega\>|)>> norm. The analogous full-space
+    pairing exists as an <math|L<rsup|p>> limit of spatial truncations and
+    satisfies this estimate.
+  </lemma>
+
+  <\proposition>
+    <dueto|Tested equation of motion of every full-space
+    limit><label|prop:tested-eom>For compact smooth vector tests
+    <math|f,f<rsub|1>,\<ldots\>,f<rsub|k>> and
+    <math|\<cal-O\><around|(|\<varphi\>|)>=G*<around|(|\<varphi\><around|(|f<rsub|1>|)>,\<ldots\>,\<varphi\><around|(|f<rsub|k>|)>|)>>,
+    <math|G\<in\>C<rsub|b><rsup|1>>, every convergent endpoint subsequence
+    satisfies
+
+    <\equation*>
+      lim<rsub|N,L> \<bbb-E\><around*|[|\<cal-O\><around|(|\<varphi\>|)><around|\<langle\>|\<lambda\><around|\||\<varphi\>|\|><rsup|2>*\<varphi\>+\<mu\><rsub|N,L>*\<varphi\>,f|\<rangle\>>|]>=\<bbb-E\>*<around|[|\<mathD\><rsub|f>\<cal-O\><around|(|\<varphi\>|)>|]>-\<bbb-E\>*<around|[|\<cal-O\><around|(|\<varphi\>|)>*\<varphi\>*<around|(|K<rsub|q<rsub|0>>*f|)>|]>.
+    </equation*>
+
+    Here <math|\<mu\><rsub|N,L>> is the counterterm <math|\<mu\><rsub|N>> of
+    Section<nbsp><reference|intro:construction> computed on the torus of side
+    <math|L>. At finite cutoff tests are paired through their cell averages,
+    and in the limit through the continuum pairing. The left side is the
+    combined renormalized correlation insertion. A random distributional
+    cubic is not asserted.
+  </proposition>
+
+  The infinite-volume conclusion is existence and local quartic exponential
+  integrability, not uniqueness. The norm integrability now includes local
+  <math|H<rsup|-\<rho\>>> with <math|\<rho\>\<gtr\>3/4> and local
+  <math|C<rsup|-3/4-\<kappa\>>>, by Proposition<nbsp><reference|prop:local-quartic-norm>.
+  The stronger Sobolev bound of Theorem<nbsp><reference|thm:quartic-sharp-sobolev>
+  is proved on a fixed torus; its volume-uniform localized version is not
+  established here. Likewise these arguments do not assert pathwise
+  uniqueness of a continuum scale FBSDE or regulator independence.<new-page>
+
+  <section|Integrability, reconstruction and field
+  equations><label|sec:integrability>
+
+  <subsection|Linear sources and quartic exponential
+  integrability><label|sec:source-extension>
+
+  All estimates in this section use the same counterterms and the same
+  Polchinski coefficients as the preceding construction. Constants may depend
+  on the fixed torus. A test <math|f> is a real vector-valued smooth
+  function; at cutoff it is sampled on the lattice. Pairings and norms below
+  use physical spatial measure. No continuum exponential moment is assumed.
+
+  <\lemma>
+    <dueto|The source changes the field equation, not the
+    coefficients><label|lem:source-identity>Let
+
+    <\equation*>
+      \<mathd\>\<nu\><rsub|N><rsup|h,f>=<frac|e<rsup|h*<around|\<langle\>|\<varphi\>,f|\<rangle\>>>|\<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|h*<around|\<langle\>|\<varphi\>,f|\<rangle\>>>>*\<mathd\>\<nu\><rsub|N>,<space|2em>h\<in\>\<bbb-R\>.
+    </equation*>
+
+    There is an exact scale process <math|X<rsup|h>> with this endpoint,
+    satisfying
+
+    <\equation*>
+      X<rsub|q<rsub|0>><rsup|h>=C*h*f,<space|2em>\<mathd\>X<rsub|q><rsup|h>=<wide|Q|\<dot\>><rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|h>|)>*\<mathd\>q+C<rsub|q>*\<mathd\>W<rsub|q>.
+    </equation*>
+
+    Its field equation is
+
+    <\equation>
+      <label|eq:source-field>K<rsub|q<rsub|0>>*X<rsub|q><rsup|h>-\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|h>|)>=h*f+\<omega\><rsub|q><rsup|h>,<space|2em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q><rsup|h>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|\<cal-R\><rsub|q>>*<space|0.17em>\<xi\>|)>
+    </equation>
+
+    for convex <math|\<Psi\>>. In particular the force <math|F<rsub|q>>, its
+    approximation <math|f<rsub|q><rsup|c>> and its defect are the original,
+    source-free functions.
+  </lemma>
+
+  Put <math|Y<rsub|q><rsup|0,h>=y<rsub|q><around|(|X<rsub|q><rsup|h>|)>>,
+  <math|Z<rsub|q><rsup|h>=C<rsub|q>*<around|(|F<rsub|q>-f<rsub|q><rsup|c>|)><around|(|X<rsub|q><rsup|h>|)>>
+  and <math|\<zeta\><rsub|q><rsup|h>=C<rsub|q>*\<omega\><rsub|q><rsup|h>>.
+  The exact equation becomes
+
+  <\equation>
+    <label|eq:source-cubic>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0,h>+\<lambda\><around|\||Y<rsub|q><rsup|0,h>|\|><rsup|2>*Y<rsub|q><rsup|0,h>=h*f+\<omega\><rsub|q><rsup|h>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q><rsup|h>|)>+\<cal-R\><rsub|q>*Z<rsub|q><rsup|h>.
+  </equation>
+
+  After subtracting <math|\<zeta\><rsub|q><rsup|h>>, the only new term in the
+  normalized maximum-principle estimate behind<nbsp><eqref|eq:coercive-bound>
+  is
+
+  <\equation*>
+    b<rsub|h><around|(|q|)>=<frac|<around|\||h|\|><around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>|q*r<rsub|q>>=<sqrt|\<gamma\>><space|0.17em><around|\||h|\|><around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>*q<rsup|-3/2>.
+  </equation*>
+
+  Choose a sufficiently large fixed <math|C<rsub|f>> and set
+
+  <\equation>
+    <label|eq:source-scale>q<rsub|h>=q<rsub|\<ast\>>+C<rsub|f>*<around|(|1+<around|\||h|\|>|)><rsup|2/3>.
+  </equation>
+
+  Then <math|b<rsub|h><around|(|q|)>> is smaller than the absorption
+  threshold <math|d> of Proposition<nbsp><reference|prop:coercive> for every
+  <math|q\<geqslant\>q<rsub|h>>.
+
+  <\proposition>
+    <dueto|Uniform source response><label|prop:source-response> For every
+    finite <math|p> and <math|\<rho\>\<gtr\>3/2>,
+
+    <align|<tformat|<table|<row|<cell|sup<rsub|N><around|\<\|\|\>|Z<rsub|q><rsup|h>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>>|<cell|\<leqslant\>C<rsub|p,f>*\<varkappa\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|h>,<eq-number><label|eq:source-rem>>>|<row|<cell|sup<rsub|N>
+    \<bbb-E\><rsub|\<nu\><rsub|N><rsup|h,f>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|p>>|<cell|\<leqslant\>C<rsub|p,f,\<rho\>>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>,<eq-number><label|eq:source-moment>>>|<row|<cell|sup<rsub|N>
+    \<bbb-E\><rsub|\<nu\><rsub|N><rsup|h,f>><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|p>>|<cell|\<leqslant\>C<rsub|p,f>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>.<eq-number><label|eq:source-response>>>>>>
+
+    On a fixed torus the constants are uniform over tests with bounded
+    <math|L<rsup|\<infty\>>>, <math|L<rsup|1>> and <math|L<rsup|2>> norms; no
+    spatial derivative of <math|f> occurs in these estimates.
+  </proposition>
+
+  <\theorem>
+    <dueto|Quartic exponential tails on a fixed
+    torus><label|thm:quartic-extension>For every smooth real vector test
+    <math|f> there are <math|\<beta\><rsub|f>,C<rsub|f>\<gtr\>0> such that
+
+    <\equation>
+      <label|eq:quartic-test>sup<rsub|N> \<bbb-E\><rsub|\<nu\><rsub|N>>*exp
+      <around|{|\<beta\><rsub|f><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|4>|}>\<leqslant\>C<rsub|f>.
+    </equation>
+
+    For every <math|\<rho\>\<gtr\>3/2> there are
+    <math|\<beta\><rsub|\<rho\>>,C<rsub|\<rho\>>\<gtr\>0> such that
+
+    <\equation>
+      <label|eq:quartic-weak-norm>sup<rsub|N>
+      \<bbb-E\><rsub|\<nu\><rsub|N>>*exp <around|{|\<beta\><rsub|\<rho\>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|4>|}>\<leqslant\>C<rsub|\<rho\>>.
+    </equation>
+
+    Both bounds pass to every UV subsequential limit. The fourth power is the
+    quartic exponential exponent; the asserted Sobolev index is not the sharp
+    spatial regularity threshold.
+  </theorem>
+
+  <subsection|Spatially resolved sources and quartic norm
+  bounds><label|sec:quartic-spatial>
+
+  The Fourier summation in the proof of Theorem<nbsp><reference|thm:quartic-extension>
+  discarded the size of the support of the test. Keeping this information
+  improves the spatial index from <math|-3/2-\<kappa\>> to
+  <math|-3/4-\<kappa\>>, including a negative Hölder norm. All constants
+  below are uniform in the lattice cutoff. They can depend on the fixed torus
+  and model parameters.
+
+  <\lemma>
+    <dueto|A quantitative source bound><label|lem:source-test-norms> For any
+    nonzero real vector lattice test <math|f>, put
+
+    <\equation*>
+      A<rsub|f>=<around|\<\|\|\>|f|\<\|\|\>><rsub|1>,<space|2em>B<rsub|f>=<around|\<\|\|\>|f|\<\|\|\>><rsub|2>,<space|2em>D<rsub|f>=<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>,<space|2em>r<rsub|f>=A<rsub|f>+A<rsub|f><rsup|3/4>*D<rsub|f><rsup|1/4>.
+    </equation*>
+
+    There are constants <math|c,C\<gtr\>0>, independent of <math|f,N>, such
+    that
+
+    <align|<tformat|<table|<row|<cell|log
+    \<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|h*<around|\<langle\>|\<varphi\>,f|\<rangle\>>>>|<cell|\<leqslant\>C*<around*|[|A<rsub|f>*<around|\||h|\|>+A<rsub|f>*D<rsub|f><rsup|1/3>*<around|\||h|\|><rsup|4/3>|]>,<eq-number><label|eq:source-test-norms>>>|<row|<cell|\<bbb-E\><rsub|\<nu\><rsub|N>>*exp
+    <around|{|c*<around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>/r<rsub|f>|\|><rsup|4>|}>>|<cell|\<leqslant\>C.<eq-number><label|eq:source-orlicz>>>>>>
+
+    No derivatives of <math|f> enter the bound.
+  </lemma>
+
+  For clarity about the embedding at the cutoff, write
+  <math|<wide|\<varphi\>|~><rsub|N>> for the field constant on each lattice
+  cell, and <math|\<varphi\><rsub|N><rsup|<math-up|F>>> for the Fourier
+  interpolation used above. The next Hölder statement uses cell
+  interpolation; the Sobolev statement holds for both embeddings. Their
+  distributional limits are the same, as verified below. Use an inhomogeneous
+  smooth periodic Littlewood\UPaley decomposition
+  <math|<around|(|\<Delta\><rsub|j>|)><rsub|j\<geqslant\>0>>, with the
+  constant mode in <math|\<Delta\><rsub|0>>. We write
+  <math|C<rsup|-r>=B<rsup|-r><rsub|\<infty\>,\<infty\>>>, with norm
+  <math|sup<rsub|j\<geqslant\>0> 2<rsup|-r*j>*<around|\<\|\|\>|\<Delta\><rsub|j>\<cdot\>|\<\|\|\>><rsub|\<infty\>>>.
+  One concrete decomposition is obtained by taking a smooth function
+  <math|\<chi\><around|(|\<xi\>|)>> equal to one on
+  <math|<around|\||\<xi\>|\|>\<leqslant\>1> and zero on
+  <math|<around|\||\<xi\>|\|>\<geqslant\>2>. Use multiplier <math|\<chi\>>
+  for <math|\<Delta\><rsub|0>> and <math|\<chi\>*<around|(|2<rsup|-j>*\<xi\>|)>-\<chi\>*<around|(|2<rsup|-j+1>*\<xi\>|)>>
+  for <math|\<Delta\><rsub|j>>, <math|j\<geqslant\>1>. Their sum is one. The
+  kernels on a torus are periodizations of the Euclidean inverse Fourier
+  transforms. Rescaling and repeated integration by parts give
+
+  <\equation*>
+    <around|\||\<cal-K\><rsub|j><around|(|x|)>|\|>\<leqslant\>C<rsub|M>*2<rsup|3*j>*<around|(|1+2<rsup|j><around|\||x|\|>|)><rsup|-M>,<space|2em><around|\<\|\|\>|\<cal-K\><rsub|j>|\<\|\|\>><rsub|1>\<leqslant\>C,<space|2em><around|\<\|\|\>|\<cal-K\><rsub|j>|\<\|\|\>><rsub|2>\<leqslant\>C*2<rsup|3*j/2>.
+  </equation*>
+
+  The periodized estimates follow by summing translates. A second smooth
+  multiplier equal to one on the support of a block reproduces that block by
+  convolution. Its differentiated kernel has <math|L<rsup|1>> norm
+  <math|C*2<rsup|j>>, proving <math|<around|\<\|\|\>|\<nabla\>*\<Delta\><rsub|j>*u|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*2<rsup|j>*<around|\<\|\|\>|\<Delta\><rsub|j>*u|\<\|\|\>><rsub|\<infty\>>>.
+  This is the Bernstein estimate used below. Finally, finite overlap of the
+  Fourier supports and Parseval's identity give
+  <math|<around|\<\|\|\>|u|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|2>\<asymp\><big|sum><rsub|j>2<rsup|-2*\<rho\>*j>*<around|\<\|\|\>|\<Delta\><rsub|j>*u|\<\|\|\>><rsub|2><rsup|2>>.
+  Thus all block estimates used in the proof reduce to these explicit kernel
+  bounds.
+
+  <\theorem>
+    <dueto|Quartic Sobolev and negative Hölder
+    norms><label|thm:quartic-spatial>For every <math|\<kappa\>\<gtr\>0> there
+    are <math|\<beta\><rsub|\<kappa\>>,C<rsub|\<kappa\>>\<gtr\>0> such that
+
+    <\equation>
+      <label|eq:quartic-holder>sup<rsub|N> \<bbb-E\><rsub|\<nu\><rsub|N>>*exp
+      <around*|{|\<beta\><rsub|\<kappa\>><around|\<\|\|\>|<wide|\<varphi\>|~><rsub|N>|\<\|\|\>><rsub|C<rsup|-3/4-\<kappa\>>><rsup|4>|}>\<leqslant\>C<rsub|\<kappa\>>.
+    </equation>
+
+    For every <math|\<rho\>\<gtr\>3/4> there are
+    <math|\<beta\><rsub|\<rho\>>,C<rsub|\<rho\>>\<gtr\>0> such that
+
+    <\equation>
+      <label|eq:quartic-sobolev-improved>sup<rsub|N>
+      \<bbb-E\><rsub|\<nu\><rsub|N>>*exp <around*|{|\<beta\><rsub|\<rho\>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|4>|}>\<leqslant\>C<rsub|\<rho\>>,<space|2em>\<varphi\><rsub|N>\<in\><around|{|<wide|\<varphi\>|~><rsub|N>,\<varphi\><rsub|N><rsup|<math-up|F>>|}>.
+    </equation>
+
+    Both estimates pass to the continuum UV law. In particular its bounded
+    positive quartic norm tilts have uniformly bounded normalizations. These
+    conclusions use the source closure already proved; they require no new
+    force expansion or renormalization.
+  </theorem>
+
+  <\remark>
+    <dueto|What regularity has been gained>This improves the earlier
+    <math|H<rsup|-\<rho\>>> statement from <math|\<rho\>\<gtr\>3/2> to
+    <math|\<rho\>\<gtr\>3/4> and also gives <math|C<rsup|-3/4-\<kappa\>>>.
+    The expected Gaussian spatial threshold is <math|\<sigma\>-3/2>. Since
+    <math|\<sigma\>\<gtr\>3/4>, that threshold is strictly better than
+    <math|-3/4>; it is not reached by this argument. The quartic part
+    of<nbsp><eqref|eq:source-test-norms> still costs
+    <math|A<rsub|f>*D<rsub|f><rsup|1/3><around|\||h|\|><rsup|4/3>>. For a
+    spatial block this is <math|C*2<rsup|j><around|\||h|\|><rsup|4/3>>,
+    giving the size <math|2<rsup|3*j/4>>. The reconstruction noise cancels in
+    the signed source response<nbsp><eqref|eq:source-centered-response> of
+    the proof of Lemma<nbsp><reference|lem:source-test-norms>. Thus the
+    white-noise bound<nbsp><eqref|eq:source-free-scale> is not, by itself,
+    the reason for the remaining loss in quartic norm regularity. Improving
+    that loss requires a better spatial estimate for the source-dependent
+    posterior mean, or a direct norm-tilt coercivity argument.
+    Section<nbsp><reference|sec:elliptic-norm-tilt> improves the Sobolev
+    index using a quadratic norm tilt and the averaged elliptic covariance;
+    it does not rely only on this pointwise source bound. Hairer\USteele's
+    Sobolev assertion (<cite|HS>, Theorem<nbsp>1.2, stated on the unit torus
+    without separate proof) reaches <math|H<rsup|-1/2-\<kappa\>>> for the
+    ordinary model <math|\<sigma\>=1>, the same index that
+    Theorem<nbsp><reference|thm:quartic-sharp-sobolev> gives there. That
+    assertion is not imported into the present fractional construction.
+  </remark>
+
+  <subsection|Elliptic structure of the reconstruction
+  fluctuation><label|sec:elliptic-innovation>
+
+  The white-noise estimate<nbsp><eqref|eq:source-free-scale> in the proof of
+  Lemma<nbsp><reference|lem:source-test-norms> separates two correlated
+  terms. Their combination retains an elliptic structure. This section
+  records it without assuming a new estimate on derivatives of the force
+  remainder.
+
+  <\proposition>
+    <dueto|Posterior fluctuation and its covariance><label|prop:elliptic-innovation>At
+    finite cutoff, under any of the linear-source laws, put
+    <math|\<frak-e\><rsub|q>=F<rsub|q>-f<rsub|q><rsup|c>>, let
+    <math|m<rsub|q><around|(|x|)>=x+C<rsub|q>*F<rsub|q><around|(|x|)>> be the
+    posterior mean and <math|X<rsub|q><rsup|h>=J<rsub|q>*\<varphi\>+C<rsub|q>*h*f+\<beta\><rsup|<math-up|br>><rsub|q>>
+    the bridge decomposition of the source process of
+    Lemma<nbsp><reference|lem:source-identity>, and define
+
+    <\equation*>
+      N<rsub|q>=\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q><rsup|h>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
+    </equation*>
+
+    Then
+
+    <align|<tformat|<table|<row|<cell|N<rsub|q>>|<cell|=\<varphi\>-m<rsub|q><around|(|X<rsub|q><rsup|h>|)>,<space|2em>\<bbb-E\><around|[|N<rsub|q>\<mid\>X<rsub|q><rsup|h>|]>=0,<eq-number><label|eq:innovation-centered>>>|<row|<cell|<math-up|Cov><around|(|\<varphi\>\<mid\>X<rsub|q><rsup|h>=x|)>>|<cell|=C<rsub|q>+C<rsub|q>*\<mathD\>F<rsub|q><around|(|x|)>*C<rsub|q><eq-number>>>|<row|<cell|>|<cell|=G<rsub|q><around|(|y<rsub|q><around|(|x|)>|)>+C<rsub|q>*\<mathD\>h<rsub|q><rsup|c><around|(|x|)>*C<rsub|q>+C<rsub|q>*\<mathD\>\<frak-e\><rsub|q><around|(|x|)>*C<rsub|q>.<eq-number><label|eq:innovation-covariance>>>>>>
+
+    In particular <math|0\<preceq\>G<rsub|q><around|(|y|)>\<preceq\>C<rsub|q>>.
+    The covariance is exactly <math|C<rsub|q>=K<rsub|q><rsup|-1>> in the free
+    model, rather than <math|\<cal-R\><rsub|q><rsup|-1>*I>.
+  </proposition>
+
+  The correction in<nbsp><eqref|eq:innovation-covariance> satisfies the
+  deterministic quadratic-form estimate
+
+  <\equation>
+    <label|eq:innovation-correction-form><around*|\||<around|\<langle\>|v,C<rsub|q>*\<mathD\>h<rsub|q><rsup|c><around|(|x|)>*C<rsub|q>*v|\<rangle\>>|\|>\<leqslant\>C*g<rsub|q>*<around|\<langle\>|v,C<rsub|q>*v|\<rangle\>>.
+  </equation>
+
+  Indeed, the rooted derivative bounds and symmetry give
+  <math|<around|\<\|\|\>|\<mathD\>h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>C*q*g<rsub|q>>
+  by Schur's test; use <math|q*C<rsub|q><rsup|2>\<preceq\>C<rsub|q>>. For the
+  centered quadratic part, <math|\<Theta\>> commutes with <math|C<rsub|q>>
+  and <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>\<leqslant\>C*g<rsub|q>>.
+  Thus an upper form bound
+
+  <\equation>
+    <label|eq:innovation-missing-hessian>C<rsub|q>*\<mathD\>\<frak-e\><rsub|q><around|(|x|)>*C<rsub|q>\<preceq\>\<delta\><rsub|q>*C<rsub|q>*<space|1em><text|uniformly
+    in >x,N
+  </equation>
+
+  would imply <math|<math-up|Cov><around|(|\<varphi\>\<mid\>x|)>\<preceq\><around|(|1+C*g<rsub|q>+\<delta\><rsub|q>|)>*C<rsub|q>>.
+  The existing <math|L<rsup|p>> estimate on
+  <math|C<rsub|q>*\<frak-e\><rsub|q><around|(|X<rsub|q>|)>> does not
+  prove<nbsp><eqref|eq:innovation-missing-hessian>: it controls values along
+  the law, not derivatives at arbitrary centers.
+
+  If<nbsp><eqref|eq:innovation-missing-hessian> held globally, the same bound
+  would in fact give a conditional sub-Gaussian estimate. For a deterministic
+  test <math|l>, Gaussian completion yields exactly
+
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|log
+    \<bbb-E\>*<around|[|e<rsup|<around|\<langle\>|l,N<rsub|q>|\<rangle\>>>\<mid\>X<rsub|q><rsup|h>=x|]>>|<cell|=<tfrac|1|2><around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>-V<rsub|q>*<around|(|x+C<rsub|q>*l|)>+V<rsub|q><around|(|x|)>+<around|\<langle\>|\<mathD\>V<rsub|q><around|(|x|)>,C<rsub|q>*l|\<rangle\>>>>|<row|<cell|>|<cell|\<leqslant\><tfrac|1|2><around|(|1+C*g<rsub|q>+\<delta\><rsub|q>|)>*<around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>.>>>>>
+  </equation*>
+
+  The last line is conditional on the additional Hessian bound; it is not a
+  consequence asserted here of remainder closure alone. It follows by
+  integrating the Hessian along the entire segment <math|x+t*C<rsub|q>*l>,
+  using <math|\<mathD\>F<rsub|q>=-\<mathD\><rsup|2>V<rsub|q>> and the
+  preceding form bounds.
+
+  There is also an exact reconstruction displaying a Gaussian elliptically
+  regularized term without this additional assumption. Integrating the scale
+  SDE at fixed cutoff gives
+
+  <\equation>
+    <label|eq:future-noise-reconstruction>\<varphi\>=X<rsub|q><rsup|h>+\<cal-D\><rsub|q>+\<cal-G\><rsub|q>,<space|2em>\<cal-D\><rsub|q>=<big|int><rsub|q><rsup|\<infty\>>C<rsub|t><rsup|2>*F<rsub|t><around|(|X<rsub|t><rsup|h>|)>*\<mathd\>t,<space|2em>\<cal-G\><rsub|q>=<big|int><rsub|q><rsup|\<infty\>>C<rsub|t>*\<mathd\>W<rsub|t>.
+  </equation>
+
+  Here <math|\<cal-G\><rsub|q>> is Gaussian, independent of the past at
+  <math|q>, with covariance <math|<big|int><rsub|q><rsup|\<infty\>>C<rsub|t><rsup|2>*\<mathd\>t=C<rsub|q>>.
+  Consequently
+
+  <\equation*>
+    N<rsub|q>=\<cal-G\><rsub|q>+\<cal-D\><rsub|q>-\<bbb-E\><around|[|\<cal-D\><rsub|q>\<mid\>X<rsub|q><rsup|h>|]>.
+  </equation*>
+
+  The drift fluctuation is correlated with <math|\<cal-G\><rsub|q>> and
+  cannot be omitted. Uniform spatial estimates for this fluctuation provide
+  an alternative to the Hessian estimate above. At fixed cutoff the integrals
+  are well defined; taking a continuum limit in the drift integral requires
+  further estimates. For a Fourier block at frequency <math|2<rsup|j>>, the
+  Gaussian term alone has pointwise variance bounded by
+  <math|C*2<rsup|3*j>/<around|(|q+2<rsup|2*\<sigma\>*j>|)>>, displaying the
+  expected elliptic regularization. Better Gaussian regularity alone does not
+  upgrade the quartic exponent of the full norm: the spatial source cost
+  identified in the preceding remark must also be improved.
+
+  <subsection|Quadratic norm tilts and the elliptic Sobolev
+  threshold><label|sec:elliptic-norm-tilt>
+
+  The pointwise conditional Hessian bound<nbsp><eqref|eq:innovation-missing-hessian>
+  is unnecessary for the Sobolev norm. An averaged covariance identity
+  suffices. We first extend the existing closure to positive quadratic tilts,
+  and then gain spatial regularity of the remainder under those same laws.
+  This section concerns a fixed torus; its constants may depend on the
+  volume.
+
+  Fix <math|\<rho\>\<gtr\>3/2-\<sigma\>=<around|(|3-s|)>/2>, and set
+
+  <\equation*>
+    B<rsub|N>=<around|(|I-\<Delta\><rsub|N>|)><rsup|-\<rho\>>,<space|2em>H<rsub|N><around|(|\<varphi\>|)>=<around|\<langle\>|\<varphi\>,B<rsub|N>*\<varphi\>|\<rangle\>>,
+  </equation*>
+
+  <\equation*>
+    \<cal-Z\><rsub|N><around|(|\<theta\>|)>=\<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|\<theta\>*H<rsub|N>>,<space|2em>\<mathd\>\<nu\><rsub|N><rsup|\<theta\>>=\<cal-Z\><rsub|N><around|(|\<theta\>|)><rsup|-1>*e<rsup|\<theta\>*H<rsub|N>>*\<mathd\>\<nu\><rsub|N>.
+  </equation*>
+
+  All these objects are first defined at finite cutoff. The positive quartic
+  terminal interaction makes <math|\<cal-Z\><rsub|N><around|(|\<theta\>|)>>
+  finite for every <math|\<theta\>\<geqslant\>0>. The operator
+  <math|B<rsub|N>> is positive self-adjoint and an <math|L<rsup|\<infty\>>>
+  contraction, by its positive heat-kernel representation. It commutes with
+  <math|K<rsub|q<rsub|0>>> and <math|C<rsub|q>>. The form <math|H<rsub|N>> is
+  uniformly equivalent to the squared <math|H<rsup|-\<rho\>>> norm of Fourier
+  interpolation. The constants below are independent of <math|N,\<theta\>>.
+
+  <\lemma>
+    <dueto|Quadratic tilt with the original
+    force><label|lem:quadratic-source>For <math|\<theta\>\<gtr\>0> introduce
+    a finite-dimensional Gaussian source <math|f\<sim\>\<mu\><rsup|2*\<theta\>*B<rsub|N>>>
+    and the joint endpoint law
+
+    <\equation*>
+      <frac|e<rsup|<around|\<langle\>|f,\<varphi\>|\<rangle\>>>|\<cal-Z\><rsub|N><around|(|\<theta\>|)>>*\<nu\><rsub|N>*<around|(|\<mathd\>\<varphi\>|)>*\<mu\><rsup|2*\<theta\>*B<rsub|N>>*<around|(|\<mathd\>f|)>.
+    </equation*>
+
+    Its endpoint marginal is <math|\<nu\><rsub|N><rsup|\<theta\>>>.
+    Conditional on <math|f>, use the source scale process of
+    Lemma<nbsp><reference|lem:source-identity>. The resulting process
+    <math|X> has the original drift <math|C<rsub|q><rsup|2>*F<rsub|q><around|(|X<rsub|q>|)>>,
+    with <math|f> included in its initial sigma-field. Put
+    <math|Y<rsub|q><rsup|0>=y<rsub|q><around|(|X<rsub|q>|)>> and
+    <math|Z<rsub|q>=C<rsub|q>*\<frak-e\><rsub|q><around|(|X<rsub|q>|)>>.
+    There is a noise <math|\<chi\><rsub|q>> such that
+
+    <\equation>
+      <label|eq:quadratic-field><around|(|K<rsub|q<rsub|0>>-2*\<theta\>*B<rsub|N>|)>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>=<math-ss|P><rsub|q>\<chi\><rsub|q>+\<cal-R\><rsub|q><math-ss|P><rsub|q><around*|(|C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q>|)>+Z<rsub|q>|)>,<space|2em><math-ss|P><rsub|q>=I+2*\<theta\>*B<rsub|N>/\<cal-R\><rsub|q>.
+    </equation>
+
+    For <math|q\<geqslant\>q<rsub|0>+c*<around|(|1+\<theta\>|)>>, convex
+    noise estimates for <math|\<chi\><rsub|q>> hold with a Gaussian
+    covariance bounded by <math|C*q*I>; the same is true of
+    <math|<math-ss|P><rsub|q>\<chi\><rsub|q>>.
+  </lemma>
+
+  <\lemma>
+    <dueto|Closure uniformly under quadratic
+    tilts><label|lem:quadratic-closure>There is a fixed sufficiently large
+    <math|C<rsub|0>> such that, for <math|q\<geqslant\>q<rsub|\<theta\>>\<assign\>q<rsub|\<ast\>>+C<rsub|0>*<around|(|1+\<theta\>|)>>
+    and every finite <math|p>,
+
+    <\equation>
+      <label|eq:quadratic-closure><around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em><around|\<\|\|\>|X<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>.
+    </equation>
+
+    For every fixed sufficiently small threshold <math|d<rsub|0>\<gtr\>0>,
+    every finite <math|p,d> and every <math|b\<gtr\>0>, increasing
+    <math|C<rsub|0>,q<rsub|\<ast\>>> if necessary,
+
+    <\equation>
+      <label|eq:quadratic-rare-fields><around|\<\|\|\>|<around|(|1+<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>|)><rsup|d>*<with|math-font|Bbb|1><rsub|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>\<gtr\>d<rsub|0>*r<rsub|q>>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,d,b>*\<varkappa\><rsub|q><rsup|b>.
+    </equation>
+  </lemma>
+
+  For <math|0\<less\>\<upsilon\>\<less\>1>, use the lattice
+  <math|C<rsup|\<upsilon\>>> norm defined by the supremum and spatial
+  difference quotients, with torus distance. All its constants below are
+  uniform in the mesh.
+
+  <\lemma>
+    <dueto|Spatial regularity of the smoothed
+    remainder><label|lem:remainder-holder-tilt>For
+    <math|0\<less\>\<upsilon\>\<less\>s-3/2> and every finite <math|p>, under
+    the joint quadratic-tilt law and for <math|q\<geqslant\>q<rsub|\<theta\>>>,
+
+    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>,<eq-number><label|eq:tilted-field-holder>>>|<row|<cell|<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<varkappa\><rsub|q>.<eq-number><label|eq:tilted-remainder-holder>>>>>>
+  </lemma>
+
+  <\theorem>
+    <dueto|Quartic exponential integrability at the elliptic Sobolev
+    threshold><label|thm:quartic-sharp-sobolev>For every
+    <math|\<rho\>\<gtr\>3/2-\<sigma\>>, there are
+    <math|\<beta\><rsub|\<rho\>>,C<rsub|\<rho\>>\<gtr\>0> such that, on the
+    fixed torus,
+
+    <\equation>
+      <label|eq:quartic-sharp-sobolev>sup<rsub|N>
+      \<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|\<beta\><rsub|\<rho\>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|4>>\<leqslant\>C<rsub|\<rho\>>.
+    </equation>
+
+    This holds for Fourier and cell interpolation and passes to the continuum
+    UV law. More precisely,
+
+    <\equation>
+      <label|eq:quadratic-norm-laplace>log
+      \<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|\<theta\>*H<rsub|N>>\<leqslant\>C<rsub|\<rho\>>*<around|(|\<theta\>+\<theta\><rsup|2>|)>,<space|2em>\<theta\>\<geqslant\>0.
+    </equation>
+  </theorem>
+
+  The result reaches the Gaussian spatial Sobolev threshold with an arbitrary
+  strict loss and retains the fourth exponential power. It strengthens the
+  Sobolev part of Theorem<nbsp><reference|thm:quartic-spatial>. It does not
+  improve the negative Hölder exponent there: the present argument uses a
+  spatially averaged covariance trace. No infinite-volume uniformity for the
+  stronger Sobolev estimate is asserted in this section.
+
+  <subsection|Dyson\USchwinger equations at every scale><label|sec:scale-ds>
+
+  We first work at finite cutoff, with the physical lattice pairing.
+  Directions and tests are real and vector-valued. A cylinder function is a
+  smooth function of finitely many pairings with deterministic tests.
+  Initially it and its first derivatives are bounded; polynomial growth is
+  allowed whenever the moments appearing below are finite. Write
+  <math|\<mathD\><rsub|v>> for the directional derivative in the field
+  variable. The endpoint source <math|b> is deterministic, and
+  <math|\<nu\><rsub|N><rsup|b>\<propto\>e<rsup|<around|\<langle\>|b,\<varphi\>|\<rangle\>>>*\<nu\><rsub|N>>.
+  The source convention is that of Lemma<nbsp><reference|lem:source-identity>:
+  the force is the original <math|F<rsub|q>>, and
+  <math|X<rsub|q<rsub|0>><rsup|b>=C*b>. Set <math|X<rsup|0>=\<Phi\>>.
+
+  <\proposition>
+    <dueto|Exact finite-cutoff scale equation><label|prop:scale-ds>For every
+    <math|q\<gtr\>q<rsub|0>> and deterministic direction <math|h>,
+
+    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|b>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|X<rsub|q><rsup|b>|)>>|<cell|=\<bbb-E\><rsub|b><around*|[|G<around|(|X<rsub|q><rsup|b>|)><around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>|]>,<eq-number><label|eq:scale-ds>>>|<row|<cell|\<omega\><rsub|q><rsup|b>>|<cell|=K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b.<eq-number><label|eq:scale-ds-force>>>>>>
+
+    Equivalently, for every direction <math|v>,
+
+    <\equation*>
+      \<bbb-E\><rsub|b>*\<mathD\><rsub|v>G<around|(|X<rsub|q><rsup|b>|)>=\<bbb-E\><rsub|b><around*|[|G<around|(|X<rsub|q><rsup|b>|)><around|\<langle\>|v,Q<rsub|q><rsup|-1>*<around|(|X<rsub|q><rsup|b>-C*b|)>-F<rsub|q><around|(|X<rsub|q><rsup|b>|)>|\<rangle\>>|]>.
+    </equation*>
+
+    In particular, for <math|G<around|(|x|)>=<big|prod><rsub|i=1><rsup|k><around|\<langle\>|x,f<rsub|i>|\<rangle\>>>,
+
+    <\equation>
+      <label|eq:scale-ds-hierarchy>\<bbb-E\><rsub|b>*<around*|[|<around|\<langle\>|h,K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b|\<rangle\>>*<big|prod><rsub|i=1><rsup|k><around|\<langle\>|X<rsub|q><rsup|b>,f<rsub|i>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k><around|\<langle\>|J<rsub|q>*h,f<rsub|i>|\<rangle\>>*\<bbb-E\><rsub|b>*<big|prod><rsub|j\<ne\>i><around|\<langle\>|X<rsub|q><rsup|b>,f<rsub|j>|\<rangle\>>.
+    </equation>
+
+    The empty-product case says <math|\<bbb-E\><rsub|b>*\<omega\><rsub|q><rsup|b>=0>.
+  </proposition>
+
+  For example, taking <math|G<around|(|x|)>=e<rsup|<around|\<langle\>|j,x|\<rangle\>>>>
+  gives the generating-functional form of the same hierarchy:
+
+  <\equation*>
+    \<bbb-E\><rsub|b>*<around*|[|e<rsup|<around|\<langle\>|j,X<rsub|q><rsup|b>|\<rangle\>>>*<around|\<langle\>|h,K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b|\<rangle\>>|]>=<around|\<langle\>|j,J<rsub|q>*h|\<rangle\>>*\<bbb-E\><rsub|b>*e<rsup|<around|\<langle\>|j,X<rsub|q><rsup|b>|\<rangle\>>>.
+  </equation*>
+
+  Linear exponential moments are finite at fixed cutoff, so this identity may
+  be differentiated in the source <math|j>. The force here is the full
+  effective force. Replacing it by a bare cubic at finite <math|q> would
+  change the equation.
+
+  <paragraph|A common bridge>The bridge can be realized simultaneously at all
+  scales. Let <math|B<rsub|\<cal-R\><rsub|q>>> be spatial white Brownian
+  motion, independent of an endpoint <math|\<varphi\>\<sim\>\<nu\><rsub|N><rsup|b>>.
+  It is an auxiliary Brownian motion, not the driving Brownian motion
+  <math|W> in<nbsp><eqref|eq:exact>. Then
+
+  <\equation>
+    <label|eq:ds-common-bridge>X<rsub|q><rsup|b>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+b+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<omega\><rsub|q><rsup|b>=\<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>X<rsub|q><rsup|b>|]>.
+  </equation>
+
+  Indeed the conditional mean is <math|J<rsub|q>*\<varphi\>+C<rsub|q>*b>,
+  and, for <math|q\<leqslant\>t>,
+
+  <\equation*>
+    <math-up|Cov><around|(|C<rsub|q>*B<rsub|\<cal-R\><rsub|q>>,C<rsub|t>*B<rsub|\<cal-R\><rsub|t>>|)>=\<cal-R\><rsub|q>*C<rsub|q>*C<rsub|t>=Q<rsub|q>-J<rsub|q>*C*J<rsub|t>.
+  </equation*>
+
+  These are exactly the conditional covariances of the Gaussian path given
+  its endpoint. Tilting the endpoint preserves this bridge.
+
+  <\theorem>
+    <dueto|Multiscale hierarchy and martingale
+    consistency><label|thm:multiscale-ds>Let
+    <math|q<rsub|0>\<less\>q<rsub|1>\<leqslant\>\<cdots\>\<leqslant\>q<rsub|k>\<leqslant\>t>,
+    and let <math|G=G*<around|(|X<rsub|q<rsub|1>><rsup|b>,\<ldots\>,X<rsub|q<rsub|k>><rsup|b>|)>>
+    be a smooth cylinder function of these fields. Then
+
+    <\equation>
+      <label|eq:multiscale-ds>\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,\<omega\><rsub|t><rsup|b>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k>\<bbb-E\><rsub|b>*<around|[|\<mathD\><rsup|<around|(|i|)>><rsub|J<rsub|q<rsub|i>>*h>G|]>.
+    </equation>
+
+    Consequently <math|\<omega\><rsub|q><rsup|b>> is a mean-zero martingale
+    in the filtration <math|\<cal-F\><rsub|q><rsup|X>=\<sigma\>*<around|(|X<rsub|u><rsup|b>:q<rsub|0>\<leqslant\>u\<leqslant\>q|)>>,
+    and
+
+    <\equation>
+      <label|eq:ds-noise-bound>\<bbb-E\><rsub|b><around|\||<around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>|\|><rsup|2>\<leqslant\>\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>,<space|2em>\<bbb-E\><rsub|b>*e<rsup|<around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>>\<leqslant\>e<rsup|\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>/2>.
+    </equation>
+
+    For a product of linear field observables at the indicated scales, the
+    right side of<nbsp><eqref|eq:multiscale-ds> is the sum of products with
+    one observable removed, weighted by <math|<around|\<langle\>|J<rsub|q<rsub|i>>*h,f<rsub|i>|\<rangle\>>>.
+  </theorem>
+
+  <paragraph|The flowing cubic and the clipping error>For clarity take
+  <math|b=0> here. Write <math|Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>>
+  and <math|Z<rsub|q>=C<rsub|q>*<around|(|F<rsub|q>-f<rsub|q><rsup|c>|)><around|(|\<Phi\><rsub|q>|)>>
+  as before. Substituting<nbsp><eqref|eq:elliptic-new>
+  into<nbsp><eqref|eq:scale-ds> gives the exact coercive form
+
+  <\equation>
+    <label|eq:ds-cubic-exact>\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>-\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>-\<cal-R\><rsub|q>*Z<rsub|q>|\<rangle\>>|]>=\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>.
+  </equation>
+
+  In particular, for <math|q\<geqslant\>q<rsub|\<ast\>>> and
+  <math|1\<less\>p\<less\>\<infty\>>, with
+  <math|p<rprime|'>=p/<around|(|p-1|)>>,
+
+  <align|<tformat|<table|<row|<cell|>|<cell|<around*|\||\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>-\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>-\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>|\|><eq-number>>>|<row|<cell|>|<cell|<space|20mm>\<leqslant\>C<rsub|p>*\<cal-R\><rsub|q>*r<rsub|q>*\<varkappa\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|1><around|\<\|\|\>|G<around|(|\<Phi\><rsub|q>|)>|\<\|\|\>><rsub|L<rsup|p<rprime|'>>>.<eq-number><label|eq:ds-clipping-error>>>>>>
+
+  This is Hölder's inequality and<nbsp><eqref|eq:remainder-final>. For
+  bounded <math|G> the error tends to zero, since
+  <math|\<cal-R\><rsub|q>*r<rsub|q>*\<varkappa\><rsub|q>=O<around|(|q<rsup|3/2-\<ell\>*\<epsilon\>><around|(|log
+  q|)><rsup|D>|)>> and <math|\<ell\>*\<epsilon\>\<gtr\>2>. More generally it
+  tends to zero whenever the displayed <math|L<rsup|p<rprime|'>>> norm stays
+  bounded. The unclipped cubic and all retained counterterm contributions
+  remain in this identity. For a deterministic source, subtract <math|b> on
+  the left of<nbsp><eqref|eq:ds-cubic-exact>, and
+  use<nbsp><eqref|eq:source-rem> above its source-dependent scale. Multiscale
+  tests obey the same error bound when the force is inserted at the latest
+  scale <math|t>, with the sum of contact derivatives
+  in<nbsp><eqref|eq:multiscale-ds> on the right.
+
+  <\theorem>
+    <dueto|Fixed-volume continuum scale equations><label|thm:continuum-scale-ds>Let
+    <math|\<nu\>> be the fixed-torus limit of
+    Theorem<nbsp><reference|thm:finite-unique>, or any endpoint subsequential
+    limit with the moment bounds used there. Take
+    <math|\<varphi\>\<sim\>\<nu\>> and an independent cylindrical spatial
+    Brownian motion <math|B>. With the continuum operators
+    <math|K<rsub|q<rsub|0>>,C<rsub|q>,J<rsub|q>>, define
+
+    <\equation>
+      <label|eq:ds-continuum-definition>\<Phi\><rsub|q>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<omega\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<Phi\><rsub|q>|]>,<space|2em>J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>.
+    </equation>
+
+    Then<nbsp><eqref|eq:scale-ds>,<nbsp><eqref|eq:scale-ds-hierarchy>,<nbsp><eqref|eq:multiscale-ds>
+    and<nbsp><eqref|eq:ds-noise-bound> hold with <math|b=0> and
+    <math|F<rsub|q>> replaced by <math|\<cal-F\><rsub|q>>, for smooth spatial
+    tests and cylinder functions with polynomial growth, including their
+    first derivatives. The force is a random distribution characterized by
+    these identities. Its correlation insertions are the limits of the
+    finite-cutoff Polchinski-force insertions. No classical differentiability
+    of a continuum <math|V<rsub|q>> is required.
+  </theorem>
+
+  <\proposition>
+    <dueto|Continuum clipped-force remainder><label|prop:continuum-clipped>At
+    each fixed <math|q\<geqslant\>q<rsub|\<ast\>>>, the continuum force
+    in<nbsp><eqref|eq:ds-continuum-definition> has a version such that
+
+    <\equation*>
+      Z<rsub|q>=C<rsub|q>*<around*|(|\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|)>,<space|2em><around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*r<rsub|q>*\<varkappa\><rsub|q>.
+    </equation*>
+
+    The fixed-scale coefficients in <math|f<rsub|q><rsup|c>> are their
+    continuum limits. Equations<nbsp><eqref|eq:ds-cubic-exact>
+    and<nbsp><eqref|eq:ds-clipping-error> therefore also hold in the
+    continuum.
+  </proposition>
+
+  <\proposition>
+    <dueto|Local testing in infinite volume><label|prop:local-testing>For any
+    translation-invariant full-space endpoint limit constructed above, the
+    common bridge defines scale fields and noise observables
+    obeying<nbsp><eqref|eq:scale-ds> and<nbsp><eqref|eq:multiscale-ds> for
+    compact smooth directions and compactly tested cylinder observables. The
+    corresponding effective-force insertion is
+    <math|\<cal-I\><rsub|q>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>>,
+    representing <math|J<rsub|q>*\<cal-F\><rsub|q>>. The tested
+    finite-volume, finite-cutoff insertions converge to these identities
+    along the chosen endpoint subsequence. This assertion requires neither
+    uniqueness of that endpoint limit nor a global unweighted norm estimate
+    in infinite volume.
+  </proposition>
+
+  <\proposition>
+    <dueto|Endpoint equation and the order of limits><label|prop:endpoint>Let
+    <math|\<nu\>> and <math|\<cal-F\><rsub|q>> be as in
+    Theorem<nbsp><reference|thm:continuum-scale-ds>. For every fixed smooth
+    cylinder <math|G> and smooth <math|h>,
+
+    <\equation>
+      <label|eq:ds-endpoint-limit>lim<rsub|q\<to\>\<infty\>>
+      \<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,-J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>=\<bbb-E\>*\<mathD\><rsub|h>G<around|(|\<varphi\>|)>-\<bbb-E\><around*|[|G<around|(|\<varphi\>|)><around|\<langle\>|\<varphi\>,K<rsub|q<rsub|0>>*h|\<rangle\>>|]>.
+    </equation>
+
+    At finite cutoff, letting <math|q\<to\>\<infty\>> first gives the
+    ordinary integration by parts identity with
+    <math|-F<rsub|\<infty\>,N>=\<lambda\><around|\||\<varphi\><rsub|N>|\|><rsup|2>*\<varphi\><rsub|N>+\<mu\><rsub|N>*\<varphi\><rsub|N>>,
+    whose limit as <math|N\<to\>\<infty\>> has the same right side: both
+    orders of limits lead to the same tested identity.
+  </proposition>
+
+  <new-page>
+
+  <part|Proofs><label|part:proofs>
+
+  <section|Proof of the main theorems><label|sec:proof-main>
+
+  This section assembles Theorems<nbsp><reference|intro:main>
+  and<nbsp><reference|thm:main> from the intermediate results of
+  Part<nbsp><reference|part:model>, which are proved in the following
+  sections.
+
+  <\proof-of|of Theorem<nbsp><reference|thm:main>>
+    The bounds on <math|\<cal-Z\><rsub|N>> are
+    Proposition<nbsp><reference|prop:normalization>. The moment bounds and
+    the tightness are Proposition<nbsp><reference|prop:reconstruction>.
+  </proof-of>
+
+  <\proof-of|of Theorem<nbsp><reference|intro:main>>
+    Theorem<nbsp><reference|thm:infinite-extension> gives the
+    translation-invariant subsequential limits on <math|\<bbb-R\><rsup|3>>,
+    their tempered realizations and the quartic exponential bound for
+    <math|\<varphi\><around|(|f|)>>. Proposition<nbsp><reference|prop:local-quartic-norm>
+    gives the local quartic bounds in <math|C<rsup|-3/4-\<kappa\>>> and in
+    <math|H<rsup|-\<rho\>>>, <math|\<rho\>\<gtr\>3/4>, and the local
+    tightness in <math|H<rsup|-\<rho\>><rsub|<math-up|loc>>> for
+    <math|\<rho\>\<gtr\>3/4>. The local scale hierarchy is
+    Proposition<nbsp><reference|prop:local-testing>, and the combined
+    renormalized endpoint equation is Proposition<nbsp><reference|prop:tested-eom>;
+    on a fixed torus both orders of limits give the same endpoint equation,
+    by Proposition<nbsp><reference|prop:endpoint>.
+
+    On a fixed torus, Theorem<nbsp><reference|thm:finite-unique> proves the
+    convergence of the whole prescribed sequence to a unique law,
+    Theorem<nbsp><reference|thm:main> the two-sided bounds on the partition
+    functions, and Theorem<nbsp><reference|thm:quartic-sharp-sobolev> the
+    quartic Sobolev bound for <math|\<rho\>\<gtr\>3/2-\<sigma\>>.
+  </proof-of>
+
+  <section|Proofs for the approximate force><label|sec:proofs-force>
+
+  <\proof-of|of Lemma<nbsp><reference|lem:tree>>
+    Differentiation of the Euler equation gives
+    <math|\<mathD\>y=G<rsub|q>*K<rsub|q>>;
+
+    <\equation*>
+      \<mathD\>f<rsub|q><rsup|0>=-H*G<rsub|q>*K<rsub|q>=K<rsub|q>*G<rsub|q>*K<rsub|q>-K<rsub|q>,
+    </equation*>
+
+    with this order of factors; multiplying by <math|C<rsub|q>> on both sides
+    gives the third identity in<nbsp><eqref|eq:tree-derivatives>. Since
+    <math|\<mathD\>y=I-G<rsub|q>*H> and
+
+    <\equation*>
+      <around|\<\|\|\>|H<around|(|x|)>|\<\|\|\>>\<leqslant\>3*\<lambda\><around|\||y<around|(|x|)>|\|><rsup|2>,
+    </equation*>
+
+    comparison of the killed scalar resolvent with the constant function one
+    gives <math|<around|\<\|\|\>|G<rsub|q>*H|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>3>.
+    This proves the global derivative bound and the Lipschitz estimate from
+    <math|y<rsub|q><around|(|0|)>=0>. Finally
+    <math|C<rsub|q>*f<rsub|q><rsup|0>=y-\<phi\>> proves the drift bound.
+    These arguments do not commute a field-dependent Hessian with a spatial
+    resolvent.
+
+    The pointwise resolvent bound is Kato's inequality for the vector norm,
+    together with positivity of the scalar fractional resolvent. Kato
+    comparison follows directly from the positive jump representation
+
+    <\equation*>
+      L*u<around|(|x|)>=<big|sum><rsub|z>j<around|(|z|)>*<around|[|u<around|(|x|)>-u*<around|(|x+z|)>|]>,
+    </equation*>
+
+    where <math|L=<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>> and
+    <math|j\<geqslant\>0>. At points where <math|u\<ne\>0>,
+    <math|<around|(|u/<around|\||u|\|>|)>\<cdot\>L*u\<geqslant\>L<around|\||u|\|>>,
+    by Cauchy\USchwarz at every jump. Apply this to
+    <math|<around|(|K<rsub|q>+H|)>*u=h>, using
+    <math|H\<succeq\>\<lambda\><around|\||y|\|><rsup|2>*I>, and then the
+    positive scalar resolvent. At a zero of <math|u>, replace
+    <math|<around|\||u|\|>> by <math|<around|(|<around|\||u|\|><rsup|2>+\<delta\><rsup|2>|)><rsup|1/2>>
+    and let <math|\<delta\>> decrease to zero. The positive jump
+    representation itself follows by subordinating the nearest-neighbor heat
+    semigroup, as shown in the free-kernel proof below.
+
+    Here is the diffusion contraction used repeatedly later. Implicit
+    differentiation gives
+
+    <\equation*>
+      \<mathD\><rsup|2>y*<around|[|h,k|]>=-G<rsub|q>*\<mathD\><rsup|2>p<around|(|y|)><around|[|\<mathD\>y<around|[|h|]>,\<mathD\>y<around|[|k|]>|]>,<space|2em>\<mathD\>y*<space|0.17em>C<rsub|q>=G<rsub|q>.
+    </equation*>
+
+    The vector cubic satisfies
+
+    <\equation*>
+      \<mathD\><rsup|2>p<around|(|y|)><around|[|u,u|]>=2*\<lambda\>*<around|(|<around|\||u|\|><rsup|2>*y+2*<around|(|y\<cdot\>u|)>*u|)>.
+    </equation*>
+
+    Taking half the trace against the covariance <math|C<rsub|q><rsup|2>>,
+    using an orthonormal basis for the physical pairing, therefore gives
+    <math|\<cal-L\><rsub|q>*y=-G<rsub|q>*\<tau\>> with
+    <math|<math-ss|C><around|(|x|)>=<around|[|G<rsub|q><rsup|2>|]><around|(|x,x|)>>
+    and <math|\<tau\>=\<lambda\>*<around|[|<around|(|<math-up|tr><math-ss|C>|)>*y+2<math-ss|C>y|]>>.
+
+    The force transport identity follows by differentiating the tree
+    potential equation; hence <math|\<cal-P\>*f<rsub|q><rsup|0>=\<cal-L\><rsub|q>*f<rsub|q><rsup|0>>.
+    Applying <math|\<cal-L\><rsub|q>> to <math|y=\<phi\>+C<rsub|q>*f<rsub|q><rsup|0>>
+    proves the first formula. Indeed <math|<math-ss|C>\<preceq\>a<rsub|2><around|(|q|)>*I>
+    by kernel domination, and the constant
+    <math|1/<around|(|2*<sqrt|\<lambda\>*q>|)>> is a supersolution for
+    <math|<around|(|K<rsub|q>+\<lambda\><around|\||y|\|><rsup|2>|)><rsup|-1><around|\||y|\|>>.
+    This proves<nbsp><eqref|eq:tree-defect>. The identity
+    in<nbsp><eqref|eq:tree-scalar> is <math|<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*\<mathD\><rsup|2>U<rsub|q><rsup|0>|)>>
+    with <math|\<mathD\><rsup|2>U<rsub|q><rsup|0>=-\<mathD\>f<rsub|q><rsup|0>=K<rsub|q>-K<rsub|q>*G<rsub|q>*K<rsub|q>>
+    and <math|<wide|Q|\<dot\>><rsub|q>=C<rsub|q><rsup|2>>.
+
+    The second bound follows from <math|C<rsub|q>-G=C<rsub|q>*H*G>, kernel
+    domination and<nbsp><eqref|eq:tree-global>.
+  </proof-of>
+
+  <\proof-of|of Lemma<nbsp><reference|lem:free>>
     Here are heat-kernel details including lattice times below the mesh
     scale. For the ordinary continuous-time random walk kernel
     <math|p<rsub|u>>, mass is one, <math|<big|int>d<rsup|\<zeta\>>*p<rsub|u>\<leqslant\>C*u<rsup|\<zeta\>/2>>,
@@ -856,51 +2301,9 @@
 
     The gap in<nbsp><eqref|eq:centered> is positive even at <math|j=1>
     by<nbsp><eqref|eq:zeta>. All estimates include <math|q\<gg\>N<rsup|s>>.
-  </proof>
+  </proof-of>
 
-  We specify the kernel norms because an output-root norm alone is not
-  sufficient for composition. Expand a translation-invariant even potential
-  as <math|P<around|(|\<phi\>|)>=<big|sum><rsub|d><big|int>P<rsub|d><around|(|<math-bf|x>|)>*\<phi\><around|(|x<rsub|1>|)>*\<cdots\>*\<phi\><around|(|x<rsub|d>|)>/d!>,
-  with symmetric component tensors. For each slot <math|r>, fix
-  <math|x<rsub|r>>, sum absolute tensor entries, and integrate total
-  variation in all other variables with weight
-
-  <\equation*>
-    1+<big|sum><rsub|i\<ne\>r><around|(|q<rsup|1/s>*d*<around|(|x<rsub|i>,x<rsub|r>|)>|)><rsup|\<zeta\>>.
-  </equation*>
-
-  Let <math|<around|\||P<rsub|d>|\|><rsub|q>> be the maximum over all roots
-  and fixed root points. Normalized delta kernels are included. Define the
-  analytic norm
-
-  <\equation*>
-    <around|\||P|\|><rsub|q,\<rho\>>=<big|sum><rsub|d><frac|<around|(|\<rho\>*r<rsub|q>|)><rsup|d>|d!><around|\||P<rsub|d>|\|><rsub|q>.
-  </equation*>
-
-  For a vector-valued map use its output slot and all input slots as possible
-  roots, with the same total-variation convention; only inputs contribute
-  powers of <math|\<rho\>*r<rsub|q>>. Norms for functional densities bound
-  the actual potential by <math|<math-up|Vol>> times that norm.
-
-  <\lemma>
-    <dueto|Operations with a loss of analytic radius><label|lem:algebra> For
-    fixed <math|0\<less\>\<rho\><rprime|'>\<less\>\<rho\>>, the following
-    bounds hold, with constants depending on both radii, <math|n> and
-    <math|\<zeta\>>. In the first bound assume that <math|P> starts at degree
-    four, so its trace has no scalar term:
-
-    <align|<tformat|<table|<row|<cell|<around|\||\<cal-L\><rsub|q>*P|\|><rsub|q,\<rho\><rprime|'>>>|<cell|\<leqslant\>C*a<rsub|2><around|(|q|)>*r<rsub|q><rsup|-2><around|\||P|\|><rsub|q,\<rho\>>,<eq-number><label|eq:trace>>>|<row|<cell|<around|\||C<rsub|q>*\<mathD\>P|\|><rsub|q,\<rho\><rprime|'>>>|<cell|\<leqslant\>C*q<rsup|-1>*r<rsub|q><rsup|-1><around|\||P|\|><rsub|q,\<rho\>>,<eq-number><label|eq:grad>>>|<row|<cell|<around|\||\<cal-B\><rsub|q><around|(|P,T|)>|\|><rsub|q,\<rho\><rprime|'>>>|<cell|\<leqslant\>C*q<rsup|-2>*r<rsub|q><rsup|-2><around|\||P|\|><rsub|q,\<rho\>><around|\||T|\|><rsub|q,\<rho\>>.<eq-number><label|eq:bilinear>>>>>>
-
-    For any analytic potential, its quadratic Taylor kernel has weighted norm
-    at most <math|C*r<rsub|q><rsup|-2><around|\||P|\|><rsub|q,\<rho\>>>. In a
-    bilinear expression a quadratic potential with kernel <math|M> may
-    instead be represented by the map <math|C<rsub|q>*M*\<phi\>>, with norm
-    <math|C*r<rsub|q>*<around|\<\|\|\>|C<rsub|q>*M|\<\|\|\>><rsub|1,q,\<zeta\>>>.
-    The constants in derivative estimates may contain inverse powers of the
-    fixed radii; these are harmless at the chosen finite depth.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:algebra>>
     For<nbsp><eqref|eq:trace>, root at a surviving argument; the two removed
     slots are still integrated, and <math|<around|\||<wide|Q|\<dot\>><rsub|q>*<around|(|x,x<rprime|'>|)>|\|>\<leqslant\>a<rsub|2><around|(|q|)>>.
     Here <math|<wide|Q|\<dot\>><rsub|q>> is a positive-definite kernel, so
@@ -925,25 +2328,9 @@
     estimate, and the claimed variant for quadratic factors. They also prove
     repeated composition estimates by integrating attached kernels starting
     at their leaves, with the root possibly in any attached factor.
-  </proof>
+  </proof-of>
 
-  <\lemma>
-    <dueto|Analytic tree map and transport><label|lem:transport> There is
-    <math|\<rho\><rsub|0>\<gtr\>0>, uniform in <math|q,N>, such that the
-    inverse map <math|y<rsub|q>> and <math|U<rsub|q><rsup|0>> have convergent
-    expansions in these norms for <math|\<rho\>\<less\>\<rho\><rsub|0>>, with
-    <math|<around|\||U<rsub|q><rsup|0>|\|><rsub|q,\<rho\>>\<leqslant\>C*q<rsup|2>/\<lambda\>>.
-    For <math|t\<geqslant\>q> put <math|\<theta\><rsub|q,t><around|(|\<phi\>|)>=y<rsub|q><around|(|\<phi\>|)>+C<rsub|t>*p<around|(|y<rsub|q><around|(|\<phi\>|)>|)>>.
-    If <math|P<rsub|t>> starts at degree four and
-    <math|\<rho\>\<leqslant\>\<rho\><rsub|0>>, then for a sufficiently small
-    fixed ratio <math|\<rho\><rprime|'>/\<rho\>>,
-
-    <\equation>
-      <label|eq:compose><around|\||P<rsub|t>\<circ\>\<theta\><rsub|q,t>|\|><rsub|q,\<rho\><rprime|'>>\<leqslant\>C*<around|(|q/t|)><rsup|2><around|\||P<rsub|t>|\|><rsub|t,\<rho\>>.
-    </equation>
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:transport>>
     Complexify the cubic as <math|\<lambda\><around|(|<big|sum><rsub|a>y<rsub|a><rsup|2>|)>*y>
     and iterate <math|y=\<phi\>-C<rsub|q>*p<around|(|y|)>> formally. A rooted
     ternary tree with <math|v> internal vertices has degree <math|2*v+1>, an
@@ -970,62 +2357,9 @@
     <math|r<rsub|q>/r<rsub|t>>; since this ratio is at most one, their
     product is bounded by <math|<around|(|q/t|)><rsup|2>>. This
     proves<nbsp><eqref|eq:compose>.
-  </proof>
+  </proof-of>
 
-  <section|Renormalization by integrable transport
-  remainders><label|sec:recursion>
-
-  Set <math|M<rsub|0>=0>, <math|W<rsub|0>=U<rsup|0>> and <math|v<rsub|0>=0>.
-  At order <math|j\<geqslant\>1> write
-
-  <\equation*>
-    U<rsub|j>=v<rsub|j><math-up|Vol>+<tfrac|1|2><around|\<langle\>|\<phi\>,M<rsub|j>*\<phi\>|\<rangle\>>+W<rsub|j>,<space|2em>P<rsub|\<leqslant\>2>*W<rsub|j>=0.
-  </equation*>
-
-  Use <math|P<rsub|2>> for the homogeneous quadratic Taylor projection. Given
-  all smaller orders, define
-
-  <align|<tformat|<table|<row|<cell|H<rsub|j>>|<cell|=-\<cal-L\><rsub|q>*W<rsub|j-1>+<big|sum><rsub|i+k=j,i,k\<geqslant\>1>\<cal-B\><rsub|q><around|(|U<rsub|i>,U<rsub|k>|)>,<eq-number><label|eq:source>>>|<row|<cell|P<rsub|2>*H<rsub|j>>|<cell|=<tfrac|1|2><around|\<langle\>|\<phi\>,<wide|M|\<dot\>><rsub|j>*\<phi\>|\<rangle\>>,<space|2em>b<rsub|j><around|(|q|)>=<big|int><wide|M|\<dot\>><rsub|j>*<around|(|q,z|)>*\<mathd\>z.<eq-number>>>>>>
-
-  By translation, reflection and <math|O<around|(|n|)>> invariance,
-  <math|<wide|M|\<dot\>><rsub|j>> is an even scalar convolution kernel times
-  the component identity. Its dot is a name for this source; the construction
-  makes it the actual derivative of <math|M<rsub|j>>.
-
-  <align|<tformat|<table|<row|<cell|\<Theta\><rsub|j><around|(|q|)>>|<cell|=-<big|int><rsub|q><rsup|\<infty\>><around|[|<wide|M|\<dot\>><rsub|j><around|(|t|)>-b<rsub|j><around|(|t|)>*I|]>*\<mathd\>t,>|<cell|M<rsub|j>>|<cell|=\<mu\><rsub|j>*I+\<Theta\><rsub|j>,<eq-number><label|eq:counterterms>>>|<row|<cell|\<mu\><rsub|j><around|(|q|)>>|<cell|=\<mu\><rsub|j><around|(|q<rsub|0>|)>+<big|int><rsub|q<rsub|0>><rsup|q>b<rsub|j><around|(|t|)>*\<mathd\>t>|<cell|>|<cell|<around|(|j*\<epsilon\>\<leqslant\>1|)>,<eq-number>>>|<row|<cell|\<mu\><rsub|j><around|(|q|)>>|<cell|=-<big|int><rsub|q><rsup|\<infty\>>b<rsub|j><around|(|t|)>*\<mathd\>t>|<cell|>|<cell|<around|(|j*\<epsilon\>\<gtr\>1|)>,<eq-number>>>|<row|<cell|v<rsub|j><rprime|'><around|(|q|)><math-up|Vol>>|<cell|=-<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*M<rsub|j-1>|)>,>|<cell|v<rsub|j><around|(|q<rsub|0>|)>>|<cell|=0.<eq-number>>>>>>
-
-  At a fixed cutoff the integral defining <math|\<Theta\><rsub|j>> converges
-  as a kernel, by Lemma<nbsp><reference|lem:terminal>. When
-  <math|j*\<epsilon\>\<leqslant\>1> it need not converge uniformly in
-  <math|N>; only <math|C<rsub|q>*\<Theta\><rsub|j>> is estimated uniformly.
-
-  Take <math|\<mu\><rsub|1><around|(|q<rsub|0>|)>=r> and all other relevant
-  initial masses zero. With <math|\<cal-T\><rsub|q>=\<partial\><rsub|q>+<around|\<langle\>|<wide|Q|\<dot\>><rsub|q>*f<rsub|q><rsup|0>,\<mathD\>|\<rangle\>>>,
-  the remaining equation is
-
-  <align|<tformat|<table|<row|<cell|\<cal-T\><rsub|q>*W<rsub|j>>|<cell|=T<rsub|j>\<assign\><around|(|I-P<rsub|2>|)>*H<rsub|j>-<around|\<langle\>|C<rsub|q>*f<rsub|q><rsup|0>,C<rsub|q>*M<rsub|j>*\<phi\>|\<rangle\>>,<eq-number><label|eq:Wsource>>>|<row|<cell|W<rsub|j>*<around|(|q,\<phi\>|)>>|<cell|=-<big|int><rsub|q><rsup|\<infty\>>T<rsub|j>*<around|(|t,\<theta\><rsub|q,t><around|(|\<phi\>|)>|)>*\<mathd\>t.<eq-number><label|eq:Wsol>>>>>>
-
-  There is no scalar term in <math|H<rsub|j>>. The last source starts at
-  degree four and involves quadratic kernels only after smoothing. These
-  formulas are triangular in <math|j>.
-
-  <\proposition>
-    <dueto|Analytic induction><label|prop:induction> For every finite depth
-    there are radii <math|\<rho\><rsub|j>\<gtr\>0>, integers <math|D<rsub|j>>
-    and constants <math|C<rsub|j>>, independent of <math|N>, such that
-
-    <align|<tformat|<table|<row|<cell|<around|\||W<rsub|j>|\|><rsub|q,\<rho\><rsub|j>>>|<cell|\<leqslant\>C<rsub|j>*<frac|q<rsup|2>|\<lambda\>>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>,<eq-number><label|eq:induction>>>|<row|<cell|<around|\<\|\|\>|<wide|M|\<dot\>><rsub|j>|\<\|\|\>><rsub|1,q,\<zeta\>>>|<cell|\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>,<eq-number>>>|<row|<cell|<around|\||\<mu\><rsub|j>|\|>/q+<around|\<\|\|\>|C<rsub|q>*\<Theta\><rsub|j>|\<\|\|\>><rsub|1,q,\<zeta\>>>|<cell|\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>,<eq-number>>>|<row|<cell|<around|\||T<rsub|j>|\|><rsub|q,\<rho\><rsub|j>>>|<cell|\<leqslant\>C<rsub|j>*<frac|q|\<lambda\>>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>.<eq-number>>>>>>
-
-    They solve exactly
-
-    <\equation>
-      <label|eq:hierarchy>\<cal-T\><rsub|q>*U<rsub|j>=-\<cal-L\><rsub|q>*U<rsub|j-1>+<big|sum><rsub|i+k=j,i,k\<geqslant\>1>\<cal-B\><rsub|q><around|(|U<rsub|i>,U<rsub|k>|)>.
-    </equation>
-
-    The first centered kernel is zero: <math|\<Theta\><rsub|1>=0>.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:induction>>
     Start with Lemma<nbsp><reference|lem:transport>. Suppose the bounds hold
     below <math|j>. Using Lemma<nbsp><reference|lem:algebra>, including its
     quadratic variant, the source<nbsp><eqref|eq:source> has analytic norm at
@@ -1107,55 +2441,9 @@
     <math|\<lambda\>*<big|int><around|\||\<phi\>|\|><rsup|4>/4>, so
     <math|<wide|M|\<dot\>><rsub|1>=-\<lambda\>*<around|(|n+2|)>*a<rsub|2><around|(|q|)>*I>
     and <math|\<Theta\><rsub|1>=0>.
-  </proof>
+  </proof-of>
 
-  For orientation the first terminal mass is
-  <math|\<mu\><rsub|1,N>=r-\<lambda\>*<around|(|n+2|)>*C<rsub|N><around|(|0|)>>.
-  At higher orders the prescription<nbsp><eqref|eq:counterterms>, rather than
-  a list of diagram names, specifies the subtractions. At a finite cutoff put
-  <math|\<mu\><rsub|N>=<big|sum><rsub|j\<leqslant\>M>\<mu\><rsub|j><around|(|\<infty\>|)>>
-  and <math|e<rsub|N>=<big|sum><rsub|j\<leqslant\>M>v<rsub|j><around|(|\<infty\>|)>>;
-  existence of these limits, and of the kernel integrals defining
-  <math|\<Theta\><rsub|j>>, is part of Lemma<nbsp><reference|lem:terminal>.
-  In particular irrelevant orders have zero terminal mass, and the scalar
-  normalization is fixed by <math|v<rsub|j><around|(|q<rsub|0>|)>=0>. This is
-  a specific convention for the finite parts of the counterterms: <math|r> is
-  the freely chosen finite mass input to that convention, not an assertion
-  about the exact infrared two-point mass.
-
-  <section|The clipping rule and its two defects><label|sec:clipping>
-
-  Choose <math|\<delta\>\<gtr\>0> small compared with every analytic radius
-  through order <math|M>. Let <math|\<kappa\><rsub|q>> act sitewise on the
-  original field, be the identity for <math|<around|\||\<phi\><around|(|x|)>|\|>\<leqslant\>\<delta\>*r<rsub|q>>,
-  vanish for <math|<around|\||\<phi\><around|(|x|)>|\|>\<geqslant\>2*\<delta\>*r<rsub|q>>,
-  and have <math|<around|\||\<mathD\><rsup|b>\<kappa\><rsub|q>|\|>\<leqslant\>C<rsub|b>*r<rsub|q><rsup|1-b>>
-  and <math|<around|\||\<partial\><rsub|q>*\<mathD\><rsup|b>\<kappa\><rsub|q>|\|>\<leqslant\>C<rsub|b>*r<rsub|q><rsup|1-b>/q>.
-  Such a smooth radial cap is obtained by multiplying the field by a fixed
-  bump function of <math|<around|\||\<phi\>|\|><rsup|2>/<around|(|\<delta\>*r<rsub|q>|)><rsup|2>>.
-  Set
-
-  <\equation>
-    <label|eq:cap>U<rsub|q><rsup|c>=U<rsub|q><rsup|0>+v<around|(|q|)><math-up|Vol>+<tfrac|1|2><around|\<langle\>|\<phi\>,\<Theta\><around|(|q|)>*\<phi\>|\<rangle\>>+\<cal-W\><rsub|q><around|(|\<kappa\><rsub|q><around|(|\<phi\>|)>|)>,<space|1em>\<cal-W\><rsub|q>=<big|sum><rsub|j=1><rsup|M><around*|(|<tfrac|\<mu\><rsub|j>|2><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|2><rsup|2>+W<rsub|j>|)>,
-  </equation>
-
-  where <math|v=<big|sum><rsub|j>v<rsub|j>> and
-  <math|\<Theta\>=<big|sum><rsub|j>\<Theta\><rsub|j>>. In particular
-  <math|U<rsup|0>> and the centered quadratic forms are not clipped. Write
-  <math|f<rsub|q><rsup|c>=-\<mathD\>U<rsub|q><rsup|c>=f<rsub|q><rsup|0>+h<rsub|q><rsup|c>>
-  and <math|h<rsub|q><rsup|c>=-\<Theta\>*\<phi\>+h<rsub|q><rsup|<math-up|reg,c>>>.
-
-  <\lemma>
-    <dueto|Global coefficient bounds><label|lem:coeff> At sufficiently large
-    scales, uniformly in all fields and cutoffs,
-
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>,>|<cell|<around|\<\|\|\>|C<rsub|q>*\<Theta\><rprime|'>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>/q,<eq-number><label|eq:Kbounds>>>|<row|<cell|<around|\<\|\|\>|C<rsub|q>*h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\>C*r<rsub|q>*g<rsub|q>,>|<cell|<around|\<\|\|\>|C<rsub|q>*\<mathD\>h<rsub|q><rsup|c>*C<rsub|q>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>|<cell|\<leqslant\>C*g<rsub|q>/q,<eq-number><label|eq:hess>>>|<row|<cell|<around|\<\|\|\>|\<mathD\><rsup|b>h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>>>|<cell|\<leqslant\>C*q*r<rsub|q><rsup|1-b>*g<rsub|q>*<space|1em><around|(|0\<leqslant\>b\<leqslant\>2|)>,>|<cell|<around|\<\|\|\>|\<partial\><rsub|q>*h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\>C*r<rsub|q>*g<rsub|q>.<eq-number><label|eq:hder>>>>>>
-
-    The derivative bounds also hold in the rooted total-variation norms of
-    their spatial kernels, evaluated at arbitrary input fields.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:coeff>>
     The analytic bounds, with one more fixed radius loss, give every finite
     number of field derivatives on the range of the cap. Its chain rule
     inserts local delta kernels and powers of <math|r<rsub|q><rsup|-1>>, so
@@ -1181,21 +2469,9 @@
     with <math|C<rsub|q>>, <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\>*C<rsub|q>|\<\|\|\>>\<leqslant\>q<rsup|-1>*<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>>>.
     The remaining Hessian follows from two factors of
     <math|<around|\<\|\|\>|C<rsub|q>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>1/q>.
-  </proof>
+  </proof-of>
 
-  Increase a finite integer <math|D> as needed and put
-  <math|\<varkappa\><rsub|q>=g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>.
-  Let <math|E<rsub|q><rsup|c>=\<cal-P\>*f<rsub|q><rsup|c>> and
-  <math|X=<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>.
-
-  <\proposition>
-    <dueto|Small-field cancellation and outer error><label|prop:defects> For
-    all sufficiently large <math|q>, all <math|N> and all <math|\<phi\>>,
-
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|\<infty\>>>|<cell|\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<varkappa\><rsub|q>+g<rsub|q>*<around|(|1+X|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>,<eq-number><label|eq:force-defect>>>|<row|<cell|<around|\||\<cal-H\><rsub|q><around|(|U<rsub|q><rsup|c>|)><around|(|\<phi\>|)>|\|>>|<cell|\<leqslant\>C<math-up|Vol>r<rsub|q><rsup|2>*<around|[|\<varkappa\><rsub|q>+g<rsub|q>*<around|(|1+X<rsup|2>|)>*<with|math-font|Bbb|1><rsub|X\<gtr\>\<delta\>>|]>.<eq-number><label|eq:scalar-defect>>>>>>
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:defects>>
     When <math|X\<leqslant\>\<delta\>>, all cap derivatives are those of the
     identity, and the exact hierarchy gives
 
@@ -1266,29 +2542,11 @@
     most quadratically in <math|X>, with coefficient
     <math|C*r<rsub|q><rsup|2>*g<rsub|q>>. These estimates
     prove<nbsp><eqref|eq:scalar-defect> outside the cap.
-  </proof>
+  </proof-of>
 
-  <new-page>
+  <section|Proofs of the a priori estimates><label|sec:proofs-apriori>
 
-  <part|A priori estimates and closure><label|part:estimates>
-
-  <section|Terminal matching at a fixed cutoff><label|sec:terminal>
-
-  Uniform estimates cannot be inferred from terminal Taylor expansions, but
-  such expansions justify the boundary condition for the uniform bootstrap.
-  All constants in this section may depend on <math|N>.
-
-  <\lemma>
-    <dueto|Finite-dimensional terminal bounds><label|lem:terminal> The limits
-    defining <math|\<mu\><rsub|N>,e<rsub|N>> exist. Under the exact tilted
-    law, for every finite <math|p>,
-
-    <\equation>
-      <label|eq:terminal-bounds><around|\<\|\|\>|\<frak-e\><rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>=O<rsub|N,p><around|(|q<rsup|-1>|)>,<space|2em>\<bbb-E\>*<around|\||V<rsub|q><around|(|\<Phi\><rsub|q>|)>-U<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\|>\<longrightarrow\>0.
-    </equation>
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:terminal>>
     We first check the constructed coefficients. Fix <math|N> and the finite
     expansion order <math|M>. All norms below are equivalent
     finite-dimensional norms, and constants and starting scales may depend on
@@ -1435,100 +2693,66 @@
     <math|O<rsub|N,p><around|(|q<rsup|-1>|)>> in any chosen <math|L<rsup|p>>.
     This proves the force claim. The identical split for potentials, using
     <math|v<around|(|\<infty\>|)>=e<rsub|N>>, proves the second claim.
-  </proof>
+  </proof-of>
 
-  <section|Elliptic coercivity and a rare-noise
-  estimate><label|sec:coercivity>
+  <\proof-of|of Proposition<nbsp><reference|prop:coercive>>
+    There is only a fractional second-order spatial operator here. Writing
+    <math|v=Y<rsub|q><rsup|0>-\<zeta\><rsub|q>> and using
+    <math|K<rsub|q<rsub|0>>*\<zeta\><rsub|q>=\<omega\><rsub|q>-\<cal-R\><rsub|q>*\<zeta\><rsub|q>>
+    gives
 
-  Along the exact path let
+    <\equation*>
+      K<rsub|q<rsub|0>>*v+\<lambda\>*<around|\||v+\<zeta\><rsub|q>|\|><rsup|2>*<around|(|v+\<zeta\><rsub|q>|)>=\<cal-R\><rsub|q>*<around|(|\<zeta\><rsub|q>+C<rsub|q>*h<rsub|q><rsup|c>+Z<rsub|q>|)>.
+    </equation*>
 
-  <\equation*>
-    \<frak-e\><rsub|q>=F<rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>,<space|1em>Z<rsub|q>=C<rsub|q>*\<frak-e\><rsub|q>,<space|1em>Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>,<space|1em>\<zeta\><rsub|q>=C<rsub|q>*\<omega\><rsub|q>.
-  </equation*>
+    At a site maximizing <math|<around|\||v|\|>>, put
+    <math|u=v/<around|\||v|\|>>. The Markov-generator property of
+    <math|<around|(|-\<Delta\><rsub|N>|)><rsup|\<sigma\>>> gives
+    <math|u\<cdot\>K<rsub|q<rsub|0>>*v\<geqslant\>m<rsup|2><around|\||v|\|>>.
+    Moreover <math|u\<cdot\><around|\||v+\<zeta\>|\|><rsup|2>*<around|(|v+\<zeta\>|)>\<geqslant\>c<around|\||v|\|><rsup|3>-C<around|\<\|\|\>|\<zeta\>|\<\|\|\>><rsub|\<infty\>><rsup|3>>.
+    This is a vector norm argument, not componentwise positivity of a matrix
+    Hessian.
 
-  Substitution of<nbsp><eqref|eq:tree> into<nbsp><eqref|eq:eta> yields
-  exactly
+    For the radial cubic inequality, if <math|<around|\||\<zeta\>|\|>\<leqslant\><around|\||v|\|>/2>
+    then <math|u\<cdot\><around|(|v+\<zeta\>|)>\<geqslant\><around|\||v|\|>/2>
+    and <math|<around|\||v+\<zeta\>|\|>\<geqslant\><around|\||v|\|>/2>. The
+    product is at least <math|<around|\||v|\|><rsup|3>/8>. In the
+    complementary case <math|<around|\||v|\|><rsup|3>\<leqslant\>8<around|\||\<zeta\>|\|><rsup|3>>,
+    and the negative part of the product is bounded by
+    <math|C<around|\||\<zeta\>|\|><rsup|3>>. This proves the inequality with
+    fixed numerical constants in every component dimension.
 
-  <\equation>
-    <label|eq:elliptic-new>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>=\<omega\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+\<cal-R\><rsub|q>*Z<rsub|q>.
-  </equation>
+    Put <math|Y<rsub|\<ast\>>=<around|\<\|\|\>|Y<rsub|q><rsup|0>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>.
+    Since <math|X<rsub|q>\<leqslant\>Y<rsub|\<ast\>>+Y<rsub|\<ast\>><rsup|3>>,
+    the coefficient <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>>\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>>
+    is absorbed into the cubic at high <math|q>. Its linear contribution is
+    absorbed by Young's inequality. The capped term contributes
+    <math|C*g<rsub|q>>. Increasing a fixed constant, this
+    proves<nbsp><eqref|eq:coercive-bound>.
 
-  There is only a fractional second-order spatial operator here. Writing
-  <math|v=Y<rsub|q><rsup|0>-\<zeta\><rsub|q>> and using
-  <math|K<rsub|q<rsub|0>>*\<zeta\><rsub|q>=\<omega\><rsub|q>-\<cal-R\><rsub|q>*\<zeta\><rsub|q>>
-  gives
+    For example the linear absorption costs
+    <math|C*<around|(|g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>|)><rsup|3/2>>
+    before taking a cube root; this is at most <math|C*g<rsub|q>> at high
+    scales. Only a large scale is selected; the physical mass <math|r>
+    remains arbitrary.
 
-  <\equation*>
-    K<rsub|q<rsub|0>>*v+\<lambda\>*<around|\||v+\<zeta\><rsub|q>|\|><rsup|2>*<around|(|v+\<zeta\><rsub|q>|)>=\<cal-R\><rsub|q>*<around|(|\<zeta\><rsub|q>+C<rsub|q>*h<rsub|q><rsup|c>+Z<rsub|q>|)>.
-  </equation*>
+    For the fixed cap threshold choose <math|d\<gtr\>0> small enough
+    in<nbsp><eqref|eq:coercive-bound>, then <math|q<rsub|\<ast\>>> so that
+    <math|b<rsub|q>\<leqslant\>d> for <math|q\<geqslant\>q<rsub|\<ast\>>>.
+    Splitting into <math|z<rsub|q>\<gtr\>d> or <math|u<rsub|q>\<gtr\>d>
+    gives<nbsp><eqref|eq:outer-reduction> and<nbsp><eqref|eq:outer-square>.
 
-  At a site maximizing <math|<around|\||v|\|>>, put
-  <math|u=v/<around|\||v|\|>>. The Markov-generator property of
-  <math|<around|(|-\<Delta\><rsub|N>|)><rsup|\<sigma\>>> gives
-  <math|u\<cdot\>K<rsub|q<rsub|0>>*v\<geqslant\>m<rsup|2><around|\||v|\|>>.
-  Moreover <math|u\<cdot\><around|\||v+\<zeta\>|\|><rsup|2>*<around|(|v+\<zeta\>|)>\<geqslant\>c<around|\||v|\|><rsup|3>-C<around|\<\|\|\>|\<zeta\>|\<\|\|\>><rsub|\<infty\>><rsup|3>>.
-  This is a vector norm argument, not componentwise positivity of a matrix
-  Hessian.
+    Indeed if both normalized variables are small the event is empty; on
+    <math|u\<gtr\>d> its constant and cube-root terms are bounded by
+    <math|C<rsub|d>*u>. On <math|z\<gtr\>d>, <math|u\<leqslant\>d>, all
+    remaining terms are absorbed into the displayed polynomial in <math|z>.
+    If both <math|z\<gtr\>d> and <math|u\<gtr\>d>, the sum of the two
+    right-hand terms bounds the left side. This is a pointwise estimate, not
+    an assertion that a large-field event has small probability independently
+    of the remainder.
+  </proof-of>
 
-  Put <math|z<rsub|q>=<around|\<\|\|\>|\<zeta\><rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>,
-  <math|u<rsub|q>=<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>,
-  <math|X<rsub|q>=<around|\<\|\|\>|\<Phi\><rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>
-  and <math|Y<rsub|\<ast\>>=<around|\<\|\|\>|Y<rsub|q><rsup|0>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>.
-  Since <math|X<rsub|q>\<leqslant\>Y<rsub|\<ast\>>+Y<rsub|\<ast\>><rsup|3>>,
-  the coefficient <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>>\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>>
-  is absorbed into the cubic at high <math|q>. Its linear contribution is
-  absorbed by Young's inequality. The capped term contributes
-  <math|C*g<rsub|q>>. Thus, increasing a fixed constant and writing
-  <math|b<rsub|q>=C*g<rsub|q>>, we have
-
-  <\equation>
-    <label|eq:coercive-bound>X<rsub|q>\<leqslant\>C*<around|{|z<rsub|q>+z<rsub|q><rsup|3>+<around|(|z<rsub|q>+u<rsub|q>+b<rsub|q>|)><rsup|1/3>+u<rsub|q>+b<rsub|q>|}>.
-  </equation>
-
-  For the radial cubic inequality, if <math|<around|\||\<zeta\>|\|>\<leqslant\><around|\||v|\|>/2>
-  then <math|u\<cdot\><around|(|v+\<zeta\>|)>\<geqslant\><around|\||v|\|>/2>
-  and <math|<around|\||v+\<zeta\>|\|>\<geqslant\><around|\||v|\|>/2>. The
-  product is at least <math|<around|\||v|\|><rsup|3>/8>. In the complementary
-  case <math|<around|\||v|\|><rsup|3>\<leqslant\>8<around|\||\<zeta\>|\|><rsup|3>>,
-  and the negative part of the product is bounded by
-  <math|C<around|\||\<zeta\>|\|><rsup|3>>. This proves the inequality with
-  fixed numerical constants in every component dimension.
-
-  For example the linear absorption costs
-  <math|C*<around|(|g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>|)><rsup|3/2>>
-  before taking a cube root; this is at most <math|C*g<rsub|q>> at high
-  scales. Only a large scale is selected; the physical mass <math|r> remains
-  arbitrary.
-
-  For the fixed cap threshold choose <math|d\<gtr\>0> small enough
-  in<nbsp><eqref|eq:coercive-bound>, then <math|q<rsub|\<ast\>>> so that
-  <math|b<rsub|q>\<leqslant\>d> for <math|q\<geqslant\>q<rsub|\<ast\>>>.
-  Splitting into <math|z<rsub|q>\<gtr\>d> or <math|u<rsub|q>\<gtr\>d> gives
-
-  <align|<tformat|<table|<row|<cell|<around|(|1+X<rsub|q>|)>*<with|math-font|Bbb|1><rsub|X<rsub|q>\<gtr\>\<delta\>>>|<cell|\<leqslant\>C<rsub|\<delta\>>*<around|[|u<rsub|q>+<around|(|1+z<rsub|q>+z<rsub|q><rsup|3>|)>*<with|math-font|Bbb|1><rsub|z<rsub|q>\<gtr\>d>|]>,<eq-number><label|eq:outer-reduction>>>|<row|<cell|<around|(|1+X<rsub|q><rsup|2>|)>*<with|math-font|Bbb|1><rsub|X<rsub|q>\<gtr\>\<delta\>>>|<cell|\<leqslant\>C<rsub|\<delta\>>*<around|[|u<rsub|q><rsup|2>+<around|(|1+z<rsub|q><rsup|6>|)>*<with|math-font|Bbb|1><rsub|z<rsub|q>\<gtr\>d>|]>.<eq-number><label|eq:outer-square>>>>>>
-
-  Indeed if both normalized variables are small the event is empty; on
-  <math|u\<gtr\>d> its constant and cube-root terms are bounded by
-  <math|C<rsub|d>*u>. On <math|z\<gtr\>d>, <math|u\<leqslant\>d>, all
-  remaining terms are absorbed into the displayed polynomial in <math|z>. If
-  both <math|z\<gtr\>d> and <math|u\<gtr\>d>, the sum of the two right-hand
-  terms bounds the left side. This is a pointwise estimate, not an assertion
-  that a large-field event has small probability independently of the
-  remainder.
-
-  <\lemma>
-    <dueto|Filtered noise><label|lem:noise> For every fixed
-    <math|p,d\<gtr\>0> and <math|B\<less\>\<infty\>>,
-
-    <\equation>
-      <label|eq:noise-tail><around|\<\|\|\>|<around|(|1+z<rsub|q>+z<rsub|q><rsup|3>|)>*<with|math-font|Bbb|1><rsub|z<rsub|q>\<gtr\>d>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,d,B>*g<rsub|q><rsup|B>*<space|2em><around|(|q\<geqslant\>q<rsub|\<ast\>>|)>,
-    </equation>
-
-    uniformly in the cutoff. Polynomial moments of <math|z<rsub|q>> are
-    uniformly bounded at every fixed positive resolution.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:noise>>
     By<nbsp><eqref|eq:eta>, <math|\<zeta\><rsub|q>/r<rsub|q>> is convexly
     dominated by a centered Gaussian with covariance
     <math|\<cal-R\><rsub|q>*C<rsub|q><rsup|2>/r<rsub|q><rsup|2>>. Its
@@ -1583,295 +2807,229 @@
     <math|C<rsub|p>*<around|(|2+q|)><rsup|C>*e<rsup|-c<rsub|p>*d<rsup|2>/g<rsub|q>>>
     for its tail moments. This is smaller than every fixed power of
     <math|g<rsub|q>> at high scales.
-  </proof>
+  </proof-of>
 
-  <section|Closing the remainder under the exact law><label|sec:remainder>
+  <\proof-of|of Theorem<nbsp><reference|thm:closure>>
+    Itô's formula and<nbsp><eqref|eq:tree-derivatives>
+    give<nbsp><eqref|eq:bsde-new>.
 
-  Itô's formula and<nbsp><eqref|eq:tree-derivatives> give
+    In particular the coefficient of the unclipped leading force is exactly
+    <math|G<rsub|q>>. It is not bounded by separately estimating a large
+    cubic Hessian. Since <math|<big|int><rsub|q<rsub|\<ast\>>><rsup|\<infty\>>g<rsub|t>*\<mathd\>t/t\<less\>\<infty\>>,<nbsp><eqref|eq:hess>
+    and Kato domination give<nbsp><eqref|eq:propagator>.
 
-  <\equation>
-    <label|eq:bsde-new>\<mathd\>Z<rsub|q>=-<math-ss|A><rsub|q>Z<rsub|q>*\<mathd\>q-C<rsub|q>*E<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>*\<mathd\>q+\<mathd\>\<cal-M\><rsub|q>,<space|2em><math-ss|A><rsub|q>=G<rsub|q>+C<rsub|q>*\<mathD\>h<rsub|q><rsup|c>*C<rsub|q>.
-  </equation>
+    This holds pathwise although the coefficient is random and its matrices
+    at different scales need not commute.
 
-  In particular the coefficient of the unclipped leading force is exactly
-  <math|G<rsub|q>>. It is not bounded by separately estimating a large cubic
-  Hessian. Let <math|\<cal-U\><rsub|q,t>> solve
-  <math|\<partial\><rsub|t>*\<cal-U\><rsub|q,t>=\<cal-U\><rsub|q,t><math-ss|A><rsub|t>>,
-  <math|\<cal-U\><rsub|q,q>=I>. Since <math|<big|int><rsub|q<rsub|\<ast\>>><rsup|\<infty\>>g<rsub|t>*\<mathd\>t/t\<less\>\<infty\>>,<nbsp><eqref|eq:hess>
-  and Kato domination give
-
-  <\equation>
-    <label|eq:propagator><around|\<\|\|\>|\<cal-U\><rsub|q,t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>C*t/q.
-  </equation>
-
-  This holds pathwise although the coefficient is random and its matrices at
-  different scales need not commute.
-
-  Multiply<nbsp><eqref|eq:bsde-new> by this adapted propagator and take
-  conditional expectation. Localization followed by finite-cutoff moment
-  bounds justifies the martingale integral on each finite interval. One
-  obtains
-
-  <\equation*>
-    Z<rsub|q>=\<bbb-E\>*<around*|[|\<cal-U\><rsub|q,T>*Z<rsub|T>+<big|int><rsub|q><rsup|T>\<cal-U\><rsub|q,t>*C<rsub|t>*E<rsub|t><rsup|c><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t<space|0.17em><mid|\|><space|0.17em>\<cal-F\><rsub|q>|]>.
-  </equation*>
-
-  By Lemma<nbsp><reference|lem:terminal>,
-  <math|Z<rsub|T>=O<rsub|N,p><around|(|T<rsup|-2>|)>>, so the propagated
-  terminal term vanishes. Set <math|m<rsub|p><around|(|q|)>=<around|\<\|\|\>|u<rsub|q>|\<\|\|\>><rsub|L<rsup|p>>>.
-  Conditional Jensen, Minkowski,<nbsp><eqref|eq:force-defect>,<nbsp><eqref|eq:outer-reduction>
-  and Lemma<nbsp><reference|lem:noise> give
-
-  <\equation>
-    <label|eq:volterra>m<rsub|p><around|(|q|)>\<leqslant\>C<rsub|p>*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t+C*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*m<rsub|p><around|(|t|)>*\<mathd\>t.
-  </equation>
-
-  The coefficient <math|C> in the second integral is independent of <math|p>;
-  only the inhomogeneous rare-noise bound carries a <math|p>-dependent
-  constant. Because <math|\<ell\>*\<epsilon\>\<gtr\>3/2>, integrating powers
-  and logarithms gives
-
-  <\equation*>
-    q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C*\<varkappa\><rsub|q>,<space|1em>q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C*g<rsub|q>*\<varkappa\><rsub|q>.
-  </equation*>
-
-  At each finite cutoff <math|sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>
-  m<rsub|p><around|(|q|)>/\<varkappa\><rsub|q>\<less\>\<infty\>>: continuity
-  handles bounded intervals and Lemma<nbsp><reference|lem:terminal> gives
-  <math|m<rsub|p><around|(|q|)>=O<rsub|N,p><around|(|\<cal-R\><rsub|q><rsup|-5/2>|)>>,
-  with <math|\<ell\>*\<epsilon\>\<leqslant\>5/2>. Put
-  <math|M<rsub|p,N>=sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>m<rsub|p><around|(|q|)>/\<varkappa\><rsub|q>>.
-  Taking this finite supremum in<nbsp><eqref|eq:volterra> gives
-  <math|M<rsub|p,N>\<leqslant\>C<rsub|p>+C*g<rsub|q<rsub|\<ast\>>>*M<rsub|p,N>>.
-  Increase <math|q<rsub|\<ast\>>> once, independently of <math|p,N>, so
-  <math|C*g<rsub|q<rsub|\<ast\>>>\<less\>1/2>. Therefore
-
-  <\equation>
-    <label|eq:remainder-final><frame|sup<rsub|N><around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>*<space|1em><around|(|q\<geqslant\>q<rsub|\<ast\>>|)>.>
-  </equation>
-
-  Together with<nbsp><eqref|eq:coercive-bound>, this supplies all field
-  supremum moments at each fixed sufficiently high resolution. No small-field
-  event was used as a backward stopping time, and no uniform terminal
-  estimate was assumed to prove this uniform bound.
-
-  <section|Scalar normalization and the partition
-  function><label|sec:partition>
-
-  The force argument alone cannot control the vacuum normalization. Let
-
-  <\equation*>
-    \<frak-b\><rsub|q>=V<rsub|q><around|(|\<Phi\><rsub|q>|)>-U<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>.
-  </equation*>
-
-  Direct Itô subtraction, using<nbsp><eqref|eq:exact>, gives the exact scalar
-  identity
-
-  <\equation>
-    <label|eq:scalar-ito>\<mathd\>\<frak-b\><rsub|q>=-<around|[|\<cal-H\><rsub|q><around|(|U<rsub|q><rsup|c>|)><around|(|\<Phi\><rsub|q>|)>+<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|2><rsup|2>/2|]>*\<mathd\>q-<around|\<langle\>|Z<rsub|q>,\<mathd\>W<rsub|q>|\<rangle\>>.
-  </equation>
-
-  By<nbsp><eqref|eq:scalar-defect>,<nbsp><eqref|eq:outer-square>
-  and<nbsp><eqref|eq:remainder-final>, together with
-  Lemma<nbsp><reference|lem:noise> for the outer term, its drift has an
-  expectation integrable on <math|<around|[|q<rsub|\<ast\>>,\<infty\>|)>>,
-  uniformly in <math|N>. The slowest term is
-  <math|r<rsub|q><rsup|2>*\<varkappa\><rsub|q>=<around|(|q/\<gamma\>|)>*g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>,
-  integrable because <math|\<ell\>*\<epsilon\>\<gtr\>2>.
-  Lemma<nbsp><reference|lem:terminal> removes the terminal value and gives
-
-  <\equation>
-    <label|eq:b-bound>sup<rsub|N><around|\||\<bbb-E\>*\<frak-b\><rsub|q<rsub|\<ast\>>>|\|>\<less\>\<infty\>.
-  </equation>
-
-  We next bound the approximate partition function at this one scale. Define
-  its normal-ordered scalar constant by <math|c<rsub|N><around|(|q|)>=v<around|(|q|)><math-up|Vol>+<frac|1|2><math-up|Tr><around|(|Q<rsub|q>*\<Theta\><around|(|q|)>|)>>.
-  Differentiating and using<nbsp><eqref|eq:vac-cancel> gives
-
-  <\equation>
-    <label|eq:normal-constant>c<rsub|N><rprime|'><around|(|q|)>=<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*\<Theta\><rsub|M>|)>-<tfrac|1|2><math-up|Tr><around*|(|<wide|Q|\<dot\>><rsub|q>*<big|sum><rsub|j\<less\>M>\<mu\><rsub|j>*I|)>+<tfrac|1|2><math-up|Tr><around|(|Q<rsub|q>*\<Theta\><rprime|'>|)>.
-  </equation>
-
-  All terms are uniformly bounded on <math|<around|[|q<rsub|0>,q<rsub|\<ast\>>|]>>:
-  <math|\<Theta\><rsub|M>> is an ordinary kernel by
-  <math|M*\<epsilon\>\<gtr\>1>, the masses are bounded on compact scale
-  intervals, <math|\<Theta\><rsub|j><rprime|'>=<wide|M|\<dot\>><rsub|j>-b<rsub|j>*I>
-  has bounded kernel norm, and <math|Q<rsub|q><around|(|0|)>=<big|int><rsub|q<rsub|0>><rsup|q>a<rsub|2><around|(|t|)>*\<mathd\>t>
-  is uniformly bounded. Since <math|c<rsub|N><around|(|q<rsub|0>|)>=0>,
-
-  <\equation>
-    <label|eq:normal-bound>sup<rsub|N><around|\||c<rsub|N><around|(|q<rsub|\<ast\>>|)>|\|>\<less\>\<infty\>.
-  </equation>
-
-  For completeness the retained centered quadratic form has a small negative
-  part relative to the coarse Gaussian. Centering
-  and<nbsp><eqref|eq:induction> give, for a Fourier mode <math|k>,
-
-  <\equation>
-    <label|eq:Kfourier><around|\||<wide|\<Theta\>|^><rsub|j>*<around|(|q,k|)>|\|>\<leqslant\>C<rsub|j>*<big|int><rsub|q><rsup|\<infty\>>g<rsub|t><rsup|j>*\<frak-l\><rsub|t><rsup|D<rsub|j>>*min
-    <around|{|1,<around|(|<around|\||k|\|>*t<rsup|-1/s>|)><rsup|\<zeta\>>|}>*\<mathd\>t.
-  </equation>
-
-  For <math|<around|\||k|\|>\<leqslant\>q<rsup|1/s>> divide this by
-  <math|m<rsup|2>+c<around|\||k|\|><rsup|s>> and use
-  <math|sup<rsub|k><around|\||k|\|><rsup|\<zeta\>>/<around|(|m<rsup|2>+c<around|\||k|\|><rsup|s>|)>\<less\>\<infty\>>
-  and <math|1-j*\<epsilon\>-\<zeta\>/s\<less\>0>. The result tends to zero as
-  <math|q\<to\>\<infty\>>. For larger <math|k>, split the integral at
-  <math|t=<around|\||k|\|><rsup|s>>. The cases <math|j*\<epsilon\>\<less\>1>,
-  <math|=1> and <math|\<gtr\>1> give bounds tending to zero, respectively of
-  order <math|q<rsup|-j*\<epsilon\>>>, <math|q<rsup|-1>> with logarithms, and
-  <math|q<rsup|-j*\<epsilon\>>> with logarithms. The bounds are uniform over
-  the Brillouin zone; the zero mode vanishes. Since
-  <math|Q<rsub|q>\<preceq\>C>, increasing <math|q<rsub|\<ast\>>> ensures
-
-  <\equation*>
-    <around|\<\|\|\>|Q<rsup|1/2>*\<Theta\>*Q<rsup|1/2>|\<\|\|\>><rsub|<math-up|op>>\<leqslant\>1/2,<space|1em>Q=Q<rsub|q<rsub|\<ast\>>>,<space|1em>\<Theta\>=\<Theta\><around|(|q<rsub|\<ast\>>|)>.
-  </equation*>
-
-  Moreover <math|Q*\<Theta\>=\<cal-R\><rsub|q<rsub|\<ast\>>>*C*<around|(|C<rsub|q<rsub|\<ast\>>>*\<Theta\>|)>>
-  is uniformly Hilbert\USchmidt, because <math|sup<rsub|N><math-up|Tr>C<rsub|N><rsup|2>\<less\>\<infty\>>
-  when <math|2*s\<gtr\>3>.
-
-  The finite-dimensional Gaussian identity now gives
-
-  <\equation*>
-    \<bbb-E\><rsub|\<mu\><rsup|Q>>*e<rsup|-<around|\<langle\>|\<phi\>,\<Theta\>*\<phi\>|\<rangle\>>/2+<math-up|Tr><around|(|Q*\<Theta\>|)>/2>=det
-    <rsub|2><around|(|I+Q<rsup|1/2>*\<Theta\>*Q<rsup|1/2>|)><rsup|-1/2>.
-  </equation*>
-
-  For a self-adjoint matrix <math|T> with eigenvalues
-  <math|t<rsub|i>\<gtr\>-1>, define <math|det<rsub|2><around|(|I+T|)>=<big|prod><rsub|i><around|(|1+t<rsub|i>|)>*e<rsup|-t<rsub|i>>>.
-  Diagonalizing the Gaussian and integrating each real coordinate proves the
-  formula. If <math|<around|\||t<rsub|i>|\|>\<leqslant\>1/2>, Taylor's
-  theorem bounds <math|<around|\||log <around|(|1+t<rsub|i>|)>-t<rsub|i>|\|>\<leqslant\>C*t<rsub|i><rsup|2>>,
-  so its logarithm is bounded by a constant times the squared
-  Hilbert\USchmidt norm. The resulting Gaussian covariance
-  <math|<around|(|Q<rsup|-1>+\<Theta\>|)><rsup|-1>> is at most <math|2*Q>. At
-  the fixed scale, the capped regular potential in<nbsp><eqref|eq:cap> is
-  uniformly bounded, and <math|0\<leqslant\>U<rsup|0><around|(|\<phi\>|)>\<leqslant\>\<lambda\>*<big|int><around|\||\<phi\>|\|><rsup|4>/4>.
-  Jensen's inequality and the Gaussian fourth moment therefore imply
-
-  <\equation>
-    <label|eq:ZU>0\<less\>c<rsub|U>\<leqslant\>\<cal-Z\><rsub|U>\<assign\>\<bbb-E\><rsub|\<mu\><rsup|Q>>*e<rsup|-U<rsub|q<rsub|\<ast\>>><rsup|c>>\<leqslant\>C<rsub|U>\<less\>\<infty\>.
-  </equation>
-
-  The scalar factor is <math|e<rsup|-c<rsub|N><around|(|q<rsub|\<ast\>>|)>>>
-  and is bounded by<nbsp><eqref|eq:normal-bound>; the divergent trace has not
-  been dropped.
-
-  <\lemma>
-    <dueto|Static coercive entropy comparison><label|lem:entropy> Let
+    Multiply<nbsp><eqref|eq:bsde-new> by this adapted propagator and take
+    conditional expectation. Localization followed by finite-cutoff moment
+    bounds justifies the martingale integral on each finite interval. One
+    obtains
 
     <\equation*>
-      \<nu\><rsub|U>=\<cal-Z\><rsub|U><rsup|-1>*e<rsup|-U<rsup|c>>*\<mu\><rsup|Q>
+      Z<rsub|q>=\<bbb-E\>*<around*|[|\<cal-U\><rsub|q,T>*Z<rsub|T>+<big|int><rsub|q><rsup|T>\<cal-U\><rsub|q,t>*C<rsub|t>*E<rsub|t><rsup|c><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t<space|0.17em><mid|\|><space|0.17em>\<cal-F\><rsub|q>|]>.
     </equation*>
 
-    at <math|q<rsub|\<ast\>>> and <math|\<nu\><rsub|V>=\<cal-Z\><rsub|V><rsup|-1>*e<rsup|-V<rsub|q<rsub|\<ast\>>>>*\<mu\><rsup|Q>>,
-    the exact marginal. Then, with a cutoff-independent constant,
+    By Lemma<nbsp><reference|lem:terminal>,
+    <math|Z<rsub|T>=O<rsub|N,p><around|(|T<rsup|-2>|)>>, so the propagated
+    terminal term vanishes. Set <math|m<rsub|p><around|(|q|)>=<around|\<\|\|\>|u<rsub|q>|\<\|\|\>><rsub|L<rsup|p>>>.
+    Conditional Jensen, Minkowski,<nbsp><eqref|eq:force-defect>,<nbsp><eqref|eq:outer-reduction>
+    and Lemma<nbsp><reference|lem:noise> give
 
     <\equation>
-      <label|eq:entropy>D<around|(|\<nu\><rsub|V>\<\|\|\>\<nu\><rsub|U>|)>\<leqslant\>C*\<bbb-E\><rsub|\<nu\><rsub|V>>*<around|\<\|\|\>|Q<rsup|1/2>*\<frak-e\><rsub|q<rsub|\<ast\>>>|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>C*\<cal-R\><rsub|q<rsub|\<ast\>>>*q<rsub|\<ast\>>/q<rsub|0>*\<bbb-E\><around|\<\|\|\>|Z<rsub|q<rsub|\<ast\>>>|\<\|\|\>><rsub|2><rsup|2>.
+      <label|eq:volterra>m<rsub|p><around|(|q|)>\<leqslant\>C<rsub|p>*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t+C*q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*m<rsub|p><around|(|t|)>*\<mathd\>t.
     </equation>
-  </lemma>
 
-  <\proof>
-    The baseline Lebesgue potential <math|\<cal-V\><around|(|\<phi\>|)>=<around|\<langle\>|\<phi\>,<around|(|Q<rsup|-1>+\<Theta\>|)>*\<phi\>|\<rangle\>>/2+U<rsup|0><around|(|\<phi\>|)>>
-    has Hessian at least <math|Q<rsup|-1>/2>, since <math|U<rsup|0>> is
-    convex. Its reversible elliptic generator is
-    <math|\<cal-K\><rsub|q<rsub|0>>*f=<math-up|Tr><around|(|Q*\<mathD\><rsup|2>f|)>-<around|\<langle\>|\<mathD\>\<cal-V\>,Q*\<mathD\>f|\<rangle\>>>.
-    Differentiating its heat equation, the curvature lower bound and
-    Cauchy\USchwarz give gradient decay at rate <math|1/2> in the <math|Q>
-    metric. Integrating the entropy dissipation identity yields, for
-    <math|f\<geqslant\>0>,
+    The coefficient <math|C> in the second integral is independent of
+    <math|p>; only the inhomogeneous rare-noise bound carries a
+    <math|p>-dependent constant. Because <math|\<ell\>*\<epsilon\>\<gtr\>3/2>,
+    integrating powers and logarithms gives
 
     <\equation*>
-      <math-up|Ent><rsub|\<varpi\>><around|(|f|)>\<leqslant\>C*<big|int><frac|<around|\<\|\|\>|Q<rsup|1/2>*\<mathD\>f|\<\|\|\>><rsup|2>|f>*\<mathd\>\<varpi\>,<space|2em>\<mathd\>\<varpi\>\<propto\>e<rsup|-\<cal-V\>>*\<mathd\>\<phi\>.
+      q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C*\<varkappa\><rsub|q>,<space|1em>q<rsup|-3/2>*<big|int><rsub|q><rsup|\<infty\>>t<rsup|1/2>*g<rsub|t>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C*g<rsub|q>*\<varkappa\><rsub|q>.
     </equation*>
 
-    One can see the constant directly by integrating
-    <math|<around|\||Q<rsup|1/2>*\<mathD\>P<rsub|t>*f|\|><rsup|2>/P<rsub|t>*f\<leqslant\>e<rsup|-t>*P<rsub|t>*<around|(|<around|\||Q<rsup|1/2>*\<mathD\>f|\|><rsup|2>/f|)>>;
-    invariance eliminates <math|P<rsub|t>> from its spatial integral. The
-    finite-dimensional uniformly convex diffusion converges to its invariant
-    density, so the entropy at infinite time is zero.
+    At each finite cutoff <math|sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>
+    m<rsub|p><around|(|q|)>/\<varkappa\><rsub|q>\<less\>\<infty\>>:
+    continuity handles bounded intervals and
+    Lemma<nbsp><reference|lem:terminal> gives
+    <math|m<rsub|p><around|(|q|)>=O<rsub|N,p><around|(|\<cal-R\><rsub|q><rsup|-5/2>|)>>,
+    with <math|\<ell\>*\<epsilon\>\<leqslant\>5/2>. Put
+    <math|M<rsub|p,N>=sup<rsub|q\<geqslant\>q<rsub|\<ast\>>>m<rsub|p><around|(|q|)>/\<varkappa\><rsub|q>>.
+    Taking this finite supremum in<nbsp><eqref|eq:volterra> gives
+    <math|M<rsub|p,N>\<leqslant\>C<rsub|p>+C*g<rsub|q<rsub|\<ast\>>>*M<rsub|p,N>>.
+    Increase <math|q<rsub|\<ast\>>> once, independently of <math|p,N>, so
+    <math|C*g<rsub|q<rsub|\<ast\>>>\<less\>1/2>.
+    Therefore<nbsp><eqref|eq:remainder-final> holds.
 
-    The capped regular potential is a bounded perturbation with uniform
-    oscillation. To transfer this inequality, use
-    <math|<math-up|Ent><rsub|\<varpi\>><around|(|f|)>=inf<rsub|a\<gtr\>0>
-    <big|int><around|[|f*log <around|(|f/a|)>-f+a|]>*\<mathd\>\<varpi\>>. The
-    integrand is nonnegative. Comparing the two density bounds in the entropy
-    and in the Dirichlet form multiplies the constant by at most the
-    exponential of that oscillation. This proves the same inequality for
-    <math|\<nu\><rsub|U>>. Apply it to <math|f=\<mathd\>\<nu\><rsub|V>/\<mathd\>\<nu\><rsub|U>>.
-    Its logarithmic gradient is <math|-\<mathD\><around|(|V-U<rsup|c>|)>=\<frak-e\><rsub|q<rsub|\<ast\>>>>,
-    giving the first inequality. Finally <math|Q<rsub|q>\<preceq\><frac|\<cal-R\><rsub|q>*q|q<rsub|0>>*C<rsub|q><rsup|2>>
-    by scalar spectral calculus, which proves the second. All integrations
-    can first be truncated and then passed to the limit; at finite cutoff
-    their polynomial moments are finite. This is a static PDE inequality and
-    introduces no alternative stochastic process into the scale argument.
-  </proof>
+    Together with<nbsp><eqref|eq:coercive-bound>, this supplies all field
+    supremum moments at each fixed sufficiently high resolution. No
+    small-field event was used as a backward stopping time, and no uniform
+    terminal estimate was assumed to prove this uniform bound.
+  </proof-of>
 
-  The normalizing identity for this density ratio is
+  <\proof-of|of Proposition<nbsp><reference|prop:normalization>>
+    Direct Itô subtraction, using<nbsp><eqref|eq:exact>,
+    gives<nbsp><eqref|eq:scalar-ito>.
 
-  <\equation*>
-    log \<cal-Z\><rsub|V>-log \<cal-Z\><rsub|U>=-\<bbb-E\><rsub|\<nu\><rsub|V>>*<around|(|V-U<rsup|c>|)>-D<around|(|\<nu\><rsub|V>\<\|\|\>\<nu\><rsub|U>|)>.
-  </equation*>
+    By<nbsp><eqref|eq:scalar-defect>,<nbsp><eqref|eq:outer-square>
+    and<nbsp><eqref|eq:remainder-final>, together with
+    Lemma<nbsp><reference|lem:noise> for the outer term, its drift has an
+    expectation integrable on <math|<around|[|q<rsub|\<ast\>>,\<infty\>|)>>,
+    uniformly in <math|N>. The slowest term is
+    <math|r<rsub|q><rsup|2>*\<varkappa\><rsub|q>=<around|(|q/\<gamma\>|)>*g<rsub|q><rsup|\<ell\>>*\<frak-l\><rsub|q><rsup|D>>,
+    integrable because <math|\<ell\>*\<epsilon\>\<gtr\>2>.
+    Lemma<nbsp><reference|lem:terminal> removes the terminal value and
+    gives<nbsp><eqref|eq:b-bound>.
 
-  Equations<nbsp><eqref|eq:b-bound>,<nbsp><eqref|eq:ZU>,<nbsp><eqref|eq:entropy>
-  and<nbsp><eqref|eq:remainder-final> give both bounds on <math|log
-  \<cal-Z\><rsub|V>>. Gaussian convolution shows
-  <math|\<cal-Z\><rsub|V>=\<cal-Z\><rsub|N>> at every scale, establishing the
-  partition-function conclusion of Theorem<nbsp><reference|thm:main>.
+    We next bound the approximate partition function at this one scale.
+    Define its normal-ordered scalar constant by
+    <math|c<rsub|N><around|(|q|)>=v<around|(|q|)><math-up|Vol>+<frac|1|2><math-up|Tr><around|(|Q<rsub|q>*\<Theta\><around|(|q|)>|)>>.
+    Differentiating and using<nbsp><eqref|eq:vac-cancel> gives
 
-  <section|Localized estimates for the infinite-volume
-  extension><label|sec:localized-extension>
+    <\equation>
+      <label|eq:normal-constant>c<rsub|N><rprime|'><around|(|q|)>=<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|q>*\<Theta\><rsub|M>|)>-<tfrac|1|2><math-up|Tr><around*|(|<wide|Q|\<dot\>><rsub|q>*<big|sum><rsub|j\<less\>M>\<mu\><rsub|j>*I|)>+<tfrac|1|2><math-up|Tr><around|(|Q<rsub|q>*\<Theta\><rprime|'>|)>.
+    </equation>
 
-  This section develops local a priori estimates without a change of scale
-  process. The extra deterministic step is a weighted comparison of the
-  complete force defect with its value at a capped field. Its proof keeps the
-  tree diffusion in the combined form <math|G<rsub|q>*\<tau\><rsub|q>>. No
-  uniqueness in infinite volume is sought or asserted.
+    All terms are uniformly bounded on <math|<around|[|q<rsub|0>,q<rsub|\<ast\>>|]>>:
+    <math|\<Theta\><rsub|M>> is an ordinary kernel by
+    <math|M*\<epsilon\>\<gtr\>1>, the masses are bounded on compact scale
+    intervals, <math|\<Theta\><rsub|j><rprime|'>=<wide|M|\<dot\>><rsub|j>-b<rsub|j>*I>
+    has bounded kernel norm, and <math|Q<rsub|q><around|(|0|)>=<big|int><rsub|q<rsub|0>><rsup|q>a<rsub|2><around|(|t|)>*\<mathd\>t>
+    is uniformly bounded. Since <math|c<rsub|N><around|(|q<rsub|0>|)>=0>,
 
-  Work on tori of side length <math|L\<geqslant\>1>, with physical, not
-  volume-normalized, spatial pairing. All lattice normalizations are still by
-  the cell volume. For local full-space limits embed endpoint fields by
-  piecewise constant cell interpolation and use cell averages of test
-  functions. This preserves the exact spatial pairing and avoids any unproved
-  local bound for Fourier interpolation on expanding tori. Fix
+    <\equation>
+      <label|eq:normal-bound>sup<rsub|N><around|\||c<rsub|N><around|(|q<rsub|\<ast\>>|)>|\|>\<less\>\<infty\>.
+    </equation>
 
-  <\equation*>
-    0\<less\>3*\<alpha\>\<less\>\<zeta\>\<less\>s,<space|2em>w<rsub|x,L><around|(|y|)>=<around*|(|1+\<ell\><rsub|0><rsup|-2>*<big|sum><rsub|i=1><rsup|3><frac|L<rsup|2>|\<pi\><rsup|2>>*sin<rsup|2>
-    <frac|\<pi\>*<around|(|y<rsub|i>-x<rsub|i>|)>|L>|)><rsup|-\<alpha\>/2>.
-  </equation*>
+    For completeness the retained centered quadratic form has a small
+    negative part relative to the coarse Gaussian. Centering
+    and<nbsp><eqref|eq:induction> give, for a Fourier mode <math|k>,
 
-  Here <math|\<ell\><rsub|0>> is a fixed sufficiently large physical length,
-  allowed to depend on <math|m>. This smooth periodic weight is uniformly
-  comparable to <math|<around|(|1+d<rsub|L>*<around|(|x,y|)>/\<ell\><rsub|0>|)><rsup|-\<alpha\>>>.
-  Using the smooth chordal expression avoids a spurious lattice second
-  derivative at the cut locus of the torus distance. Write
-  <math|<around|\<\|\|\>|a|\<\|\|\>><rsub|w<rsub|x><rsup|b>>=sup<rsub|y>
-  w<rsub|x,L><around|(|y|)><rsup|b><around|\||a<around|(|y|)>|\|>>.
+    <\equation>
+      <label|eq:Kfourier><around|\||<wide|\<Theta\>|^><rsub|j>*<around|(|q,k|)>|\|>\<leqslant\>C<rsub|j>*<big|int><rsub|q><rsup|\<infty\>>g<rsub|t><rsup|j>*\<frak-l\><rsub|t><rsup|D<rsub|j>>*min
+      <around|{|1,<around|(|<around|\||k|\|>*t<rsup|-1/s>|)><rsup|\<zeta\>>|}>*\<mathd\>t.
+    </equation>
 
-  <\lemma>
-    <dueto|Weighted free and killed resolvents><label|lem:weighted-resolvents>For
-    <math|b=1,3> one can choose <math|\<ell\><rsub|0>> so that, uniformly in
-    mesh, volume and center,
+    For <math|<around|\||k|\|>\<leqslant\>q<rsup|1/s>> divide this by
+    <math|m<rsup|2>+c<around|\||k|\|><rsup|s>> and use
+    <math|sup<rsub|k><around|\||k|\|><rsup|\<zeta\>>/<around|(|m<rsup|2>+c<around|\||k|\|><rsup|s>|)>\<less\>\<infty\>>
+    and <math|1-j*\<epsilon\>-\<zeta\>/s\<less\>0>. The result tends to zero
+    as <math|q\<to\>\<infty\>>. For larger <math|k>, split the integral at
+    <math|t=<around|\||k|\|><rsup|s>>. The cases
+    <math|j*\<epsilon\>\<less\>1>, <math|=1> and <math|\<gtr\>1> give bounds
+    tending to zero, respectively of order <math|q<rsup|-j*\<epsilon\>>>,
+    <math|q<rsup|-1>> with logarithms, and <math|q<rsup|-j*\<epsilon\>>> with
+    logarithms. The bounds are uniform over the Brillouin zone; the zero mode
+    vanishes. Since <math|Q<rsub|q>\<preceq\>C>, increasing
+    <math|q<rsub|\<ast\>>> ensures
 
     <\equation*>
-      K<rsub|q<rsub|0>>*w<rsub|x><rsup|-b>\<geqslant\><tfrac|1|2>m<rsup|2>*w<rsub|x><rsup|-b>,<space|2em><around|\<\|\|\>|C<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|b>\<to\>w<rsub|x><rsup|b>>\<leqslant\><around|(|q-c<rsub|b>*\<ell\><rsub|0><rsup|-s>|)><rsup|-1>.
+      <around|\<\|\|\>|Q<rsup|1/2>*\<Theta\>*Q<rsup|1/2>|\<\|\|\>><rsub|<math-up|op>>\<leqslant\>1/2,<space|1em>Q=Q<rsub|q<rsub|\<ast\>>>,<space|1em>\<Theta\>=\<Theta\><around|(|q<rsub|\<ast\>>|)>.
     </equation*>
 
-    The same bound holds for <math|G<rsub|q>>. Moreover
+    Moreover <math|Q*\<Theta\>=\<cal-R\><rsub|q<rsub|\<ast\>>>*C*<around|(|C<rsub|q<rsub|\<ast\>>>*\<Theta\>|)>>
+    is uniformly Hilbert\USchmidt, because
+    <math|sup<rsub|N><math-up|Tr>C<rsub|N><rsup|2>\<less\>\<infty\>> when
+    <math|2*s\<gtr\>3>.
+
+    The finite-dimensional Gaussian identity now gives
 
     <\equation*>
-      <around|\<\|\|\>|G<rsub|q>*H|\<\|\|\>><rsub|w<rsub|x><rsup|b>\<to\>w<rsub|x><rsup|b>>\<leqslant\>3,<space|2em><around|\<\|\|\>|\<mathD\>y<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|b>\<to\>w<rsub|x><rsup|b>>\<leqslant\>4.
+      \<bbb-E\><rsub|\<mu\><rsup|Q>>*e<rsup|-<around|\<langle\>|\<phi\>,\<Theta\>*\<phi\>|\<rangle\>>/2+<math-up|Tr><around|(|Q*\<Theta\>|)>/2>=det
+      <rsub|2><around|(|I+Q<rsup|1/2>*\<Theta\>*Q<rsup|1/2>|)><rsup|-1/2>.
     </equation*>
 
-    These are row estimates in weighted supremum spaces; they do not assert
-    arbitrary unweighted spatial <math|L<rsup|p>> bounds for
-    <math|\<mathD\>y<rsub|q>>.
-  </lemma>
+    For a self-adjoint matrix <math|T> with eigenvalues
+    <math|t<rsub|i>\<gtr\>-1>, define <math|det<rsub|2><around|(|I+T|)>=<big|prod><rsub|i><around|(|1+t<rsub|i>|)>*e<rsup|-t<rsub|i>>>.
+    Diagonalizing the Gaussian and integrating each real coordinate proves
+    the formula. If <math|<around|\||t<rsub|i>|\|>\<leqslant\>1/2>, Taylor's
+    theorem bounds <math|<around|\||log <around|(|1+t<rsub|i>|)>-t<rsub|i>|\|>\<leqslant\>C*t<rsub|i><rsup|2>>,
+    so its logarithm is bounded by a constant times the squared
+    Hilbert\USchmidt norm. The resulting Gaussian covariance
+    <math|<around|(|Q<rsup|-1>+\<Theta\>|)><rsup|-1>> is at most <math|2*Q>.
+    At the fixed scale, the capped regular potential in<nbsp><eqref|eq:cap>
+    is uniformly bounded, and <math|0\<leqslant\>U<rsup|0><around|(|\<phi\>|)>\<leqslant\>\<lambda\>*<big|int><around|\||\<phi\>|\|><rsup|4>/4>.
+    Jensen's inequality and the Gaussian fourth moment therefore imply
 
-  <\proof>
+    <\equation>
+      <label|eq:ZU>0\<less\>c<rsub|U>\<leqslant\>\<cal-Z\><rsub|U>\<assign\>\<bbb-E\><rsub|\<mu\><rsup|Q>>*e<rsup|-U<rsub|q<rsub|\<ast\>>><rsup|c>>\<leqslant\>C<rsub|U>\<less\>\<infty\>.
+    </equation>
+
+    The scalar factor is <math|e<rsup|-c<rsub|N><around|(|q<rsub|\<ast\>>|)>>>
+    and is bounded by<nbsp><eqref|eq:normal-bound>; the divergent trace has
+    not been dropped.
+
+    <\lemma>
+      <dueto|Static coercive entropy comparison><label|lem:entropy> Let
+
+      <\equation*>
+        \<nu\><rsub|U>=\<cal-Z\><rsub|U><rsup|-1>*e<rsup|-U<rsup|c>>*\<mu\><rsup|Q>
+      </equation*>
+
+      at <math|q<rsub|\<ast\>>> and <math|\<nu\><rsub|V>=\<cal-Z\><rsub|V><rsup|-1>*e<rsup|-V<rsub|q<rsub|\<ast\>>>>*\<mu\><rsup|Q>>,
+      the exact marginal. Then, with a cutoff-independent constant,
+
+      <\equation>
+        <label|eq:entropy>D<around|(|\<nu\><rsub|V>\<\|\|\>\<nu\><rsub|U>|)>\<leqslant\>C*\<bbb-E\><rsub|\<nu\><rsub|V>>*<around|\<\|\|\>|Q<rsup|1/2>*\<frak-e\><rsub|q<rsub|\<ast\>>>|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>C*\<cal-R\><rsub|q<rsub|\<ast\>>>*q<rsub|\<ast\>>/q<rsub|0>*\<bbb-E\><around|\<\|\|\>|Z<rsub|q<rsub|\<ast\>>>|\<\|\|\>><rsub|2><rsup|2>.
+      </equation>
+    </lemma>
+
+    <\proof>
+      The baseline Lebesgue potential <math|\<cal-V\><around|(|\<phi\>|)>=<around|\<langle\>|\<phi\>,<around|(|Q<rsup|-1>+\<Theta\>|)>*\<phi\>|\<rangle\>>/2+U<rsup|0><around|(|\<phi\>|)>>
+      has Hessian at least <math|Q<rsup|-1>/2>, since <math|U<rsup|0>> is
+      convex. Its reversible elliptic generator is
+      <math|\<cal-K\><rsub|q<rsub|0>>*f=<math-up|Tr><around|(|Q*\<mathD\><rsup|2>f|)>-<around|\<langle\>|\<mathD\>\<cal-V\>,Q*\<mathD\>f|\<rangle\>>>.
+      Differentiating its heat equation, the curvature lower bound and
+      Cauchy\USchwarz give gradient decay at rate <math|1/2> in the <math|Q>
+      metric. Integrating the entropy dissipation identity yields, for
+      <math|f\<geqslant\>0>,
+
+      <\equation*>
+        <math-up|Ent><rsub|\<varpi\>><around|(|f|)>\<leqslant\>C*<big|int><frac|<around|\<\|\|\>|Q<rsup|1/2>*\<mathD\>f|\<\|\|\>><rsup|2>|f>*\<mathd\>\<varpi\>,<space|2em>\<mathd\>\<varpi\>\<propto\>e<rsup|-\<cal-V\>>*\<mathd\>\<phi\>.
+      </equation*>
+
+      One can see the constant directly by integrating
+      <math|<around|\||Q<rsup|1/2>*\<mathD\>P<rsub|t>*f|\|><rsup|2>/P<rsub|t>*f\<leqslant\>e<rsup|-t>*P<rsub|t>*<around|(|<around|\||Q<rsup|1/2>*\<mathD\>f|\|><rsup|2>/f|)>>;
+      invariance eliminates <math|P<rsub|t>> from its spatial integral. The
+      finite-dimensional uniformly convex diffusion converges to its
+      invariant density, so the entropy at infinite time is zero.
+
+      The capped regular potential is a bounded perturbation with uniform
+      oscillation. To transfer this inequality, use
+      <math|<math-up|Ent><rsub|\<varpi\>><around|(|f|)>=inf<rsub|a\<gtr\>0>
+      <big|int><around|[|f*log <around|(|f/a|)>-f+a|]>*\<mathd\>\<varpi\>>.
+      The integrand is nonnegative. Comparing the two density bounds in the
+      entropy and in the Dirichlet form multiplies the constant by at most
+      the exponential of that oscillation. This proves the same inequality
+      for <math|\<nu\><rsub|U>>. Apply it to
+      <math|f=\<mathd\>\<nu\><rsub|V>/\<mathd\>\<nu\><rsub|U>>. Its
+      logarithmic gradient is <math|-\<mathD\><around|(|V-U<rsup|c>|)>=\<frak-e\><rsub|q<rsub|\<ast\>>>>,
+      giving the first inequality. Finally
+      <math|Q<rsub|q>\<preceq\><frac|\<cal-R\><rsub|q>*q|q<rsub|0>>*C<rsub|q><rsup|2>>
+      by scalar spectral calculus, which proves the second. All integrations
+      can first be truncated and then passed to the limit; at finite cutoff
+      their polynomial moments are finite. This is a static PDE inequality
+      and introduces no alternative stochastic process into the scale
+      argument.
+    </proof>
+
+    The normalizing identity for this density ratio is
+
+    <\equation*>
+      log \<cal-Z\><rsub|V>-log \<cal-Z\><rsub|U>=-\<bbb-E\><rsub|\<nu\><rsub|V>>*<around|(|V-U<rsup|c>|)>-D<around|(|\<nu\><rsub|V>\<\|\|\>\<nu\><rsub|U>|)>.
+    </equation*>
+
+    Equations<nbsp><eqref|eq:b-bound>,<nbsp><eqref|eq:ZU>,<nbsp><eqref|eq:entropy>
+    and<nbsp><eqref|eq:remainder-final> give both bounds on <math|log
+    \<cal-Z\><rsub|V>>. Gaussian convolution shows
+    <math|\<cal-Z\><rsub|V>=\<cal-Z\><rsub|N>> at every scale, which proves
+    the bounds on <math|\<cal-Z\><rsub|N>>.
+  </proof-of>
+
+  <section|Proofs of the localized estimates><label|sec:proofs-localized>
+
+  <\proof-of|of Lemma<nbsp><reference|lem:weighted-resolvents>>
     For the smooth polynomial weight <math|f=w<rsub|x><rsup|-b>>, second
     differences at displacements <math|z> bounded by <math|\<ell\><rsub|0>>
     are bounded below by <math|-C<around|\||z|\|><rsup|2>*\<ell\><rsub|0><rsup|-2>*f>.
@@ -1898,54 +3056,9 @@
     and <math|K<rsub|q>*w<rsub|x><rsup|-b>\<geqslant\>0>, the same
     supersolution yields <math|<around|(|K<rsub|q>+\<lambda\><around|\||y|\|><rsup|2>|)><rsup|-1>*\<lambda\><around|\||y|\|><rsup|2>*w<rsub|x><rsup|-b>\<leqslant\>w<rsub|x><rsup|-b>>.
     Finally <math|\<mathD\>y=I-G*H>.
-  </proof>
+  </proof-of>
 
-  The weighted coefficient estimates in<nbsp><eqref|eq:Kbounds>
-  and<nbsp><eqref|eq:hess> follow with the same scale powers: the ratio
-  <math|w<rsub|x><around|(|y|)><rsup|3>/w<rsub|x><around|(|z|)><rsup|3>> is
-  bounded by <math|C*<around|(|1+d<rsub|L>*<around|(|y,z|)>/\<ell\><rsub|0>|)><rsup|3*\<alpha\>>>,
-  which is covered by the rooted <math|\<zeta\>>-moment. The finite recursion
-  and free estimates are uniform on <math|L\<geqslant\>1> in these physical
-  norms: Lemma<nbsp><reference|lem:free>,
-  Proposition<nbsp><reference|prop:induction> and
-  Lemma<nbsp><reference|lem:coeff> use only translation-invariant kernel
-  norms and pointwise supremum norms, and a volume factor enters only through
-  the scalar defect.
-
-  Define the following local envelopes along an exact cutoff path:
-
-  <\equation*>
-    <math-ss|X><rsub|x>=<around|\<\|\|\>|\<Phi\><rsub|q>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>,<space|2em><math-ss|Y><rsub|x>=<around|\<\|\|\>|Y<rsub|q><rsup|0>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x>>,<space|2em><math-ss|z><rsub|x>=<around|\<\|\|\>|\<zeta\><rsub|q>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x>>,<space|2em><math-ss|u><rsub|x>=<around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>.
-  </equation*>
-
-  Dependence on <math|q,N,L> is suppressed. The two different powers of the
-  weight are deliberate: a cubic in a field controlled with <math|w<rsub|x>>
-  is controlled with <math|w<rsub|x><rsup|3>>.
-
-  <\proposition>
-    <dueto|Localized cubic coercivity><label|prop:localized-coercivity>At
-    sufficiently high <math|q>, uniformly in <math|N,L,x>,
-
-    <\equation>
-      <label|eq:localized-coercivity><math-ss|X><rsub|x>\<leqslant\>C*<around*|{|<math-ss|z><rsub|x>+<math-ss|z><rsub|x><rsup|3>+<around|(|<math-ss|z><rsub|x>+<math-ss|u><rsub|x>+C*g<rsub|q>|)><rsup|1/3>+<math-ss|z><rsub|x>+<math-ss|u><rsub|x>+C*g<rsub|q>|}>.
-    </equation>
-
-    For any fixed small cap threshold <math|d<rsub|0>\<gtr\>0>, define
-
-    <\equation*>
-      <math-ss|D><rsub|x><around|(|\<phi\>|)>=sup<rsub|y>
-      w<rsub|x><around|(|y|)><rsup|3>*<around|(|1+<around|\||\<phi\><around|(|y|)>|\|>/r<rsub|q>|)>*<with|math-font|Bbb|1><rsub|<around|\||\<phi\><around|(|y|)>|\|>\<gtr\>d<rsub|0>*r<rsub|q>>.
-    </equation*>
-
-    There is <math|d\<gtr\>0> such that
-
-    <\equation>
-      <label|eq:localized-outer><math-ss|D><rsub|x><around|(|\<Phi\><rsub|q>|)>\<leqslant\>C<math-ss|u><rsub|x>+C<math-ss|N><rsub|x>,<space|1em><math-ss|N><rsub|x>=sup<rsub|y>
-      w<rsub|x><around|(|y|)><rsup|3>*<around|(|1+<math-ss|z><rsub|y>+<math-ss|z><rsub|y><rsup|3>|)>*<with|math-font|Bbb|1><rsub|<math-ss|z><rsub|y>\<gtr\>d>.
-    </equation>
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:localized-coercivity>>
     Put <math|v=Y<rsup|0>-\<zeta\>>. At a maximum of
     <math|w<rsub|x><around|\||v|\|>>, positivity of the jump kernel and
     comparison with the barrier <math|w<rsub|x><rsup|-1>> imply
@@ -1981,22 +3094,9 @@
     uniformly on all these tori. Thus <math|sup<rsub|y>
     w<rsub|x><around|(|y|)><rsup|3><math-ss|u><rsub|y>\<leqslant\>C<math-ss|u><rsub|x>>,
     which proves<nbsp><eqref|eq:localized-outer>.
-  </proof>
+  </proof-of>
 
-  <\lemma>
-    <dueto|Local rare-noise bound, uniform in
-    volume><label|lem:localized-noise>For every finite <math|p> and every
-    <math|B\<less\>\<infty\>>,
-
-    <\equation>
-      <label|eq:localized-noise>sup<rsub|N,L,x><around|\<\|\|\>|<math-ss|N><rsub|x>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,B>*g<rsub|q><rsup|B>*<space|2em><around|(|q\<geqslant\>q<rsub|\<ast\>>|)>.
-    </equation>
-
-    The moments of <math|<math-ss|z><rsub|x>> are also bounded uniformly at
-    each fixed positive scale.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:localized-noise>>
     Cover the torus by unit physical cubes, using a bounded number of cubes
     per unit volume, independently of the mesh. On any such cube the Gaussian
     comparison for <math|\<zeta\><rsub|q>/r<rsub|q>> has variance
@@ -2029,26 +3129,9 @@
     each fixed-threshold tail smaller than every power of <math|g<rsub|q>>.
     Taking <math|p<rsub|0>> moments and then decreasing to <math|p> proves
     the claim.
-  </proof>
+  </proof-of>
 
-  <subsection|The marked clipping estimate>
-
-  <\proposition>
-    <dueto|Local force defect><label|prop:marked-local-defect> For a fixed
-    <math|d<rsub|0>\<gtr\>0> sufficiently smaller than the cap's identity
-    radius, the complete force defect satisfies
-
-    <\equation>
-      <label|eq:marked-local-defect><frame|<space|1em><around|\<\|\|\>|C<rsub|q>*E<rsub|q><rsup|c><around|(|\<phi\>|)>|\<\|\|\>><rsub|w<rsub|x><rsup|3>>\<leqslant\><frac|C*r<rsub|q>|q>*<around|[|\<varkappa\><rsub|q>+g<rsub|q><math-ss|D><rsub|x><around|(|\<phi\>|)>|]><space|1em>>
-    </equation>
-
-    for every field, center, volume and mesh, with uniform constants. In
-    particular a large field far from <math|x> is charged its spatial weight.
-    The global bound<nbsp><eqref|eq:force-defect> alone would not imply this
-    assertion.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:marked-local-defect>>
     Fix <math|q> and <math|w=w<rsub|x><rsup|3>>. In this proof
     <math|G=G<rsub|q>>, <math|H=\<mathD\>p<around|(|y|)>>, and
     <math|B<around|(|\<phi\>|)>=C<rsub|q>*\<mathD\>h<rsub|q><rsup|c><around|(|\<phi\>|)>*C<rsub|q>>.
@@ -2169,69 +3252,31 @@
     At <math|\<psi\>> the original cap is the identity and the small-field
     cancellation gives <math|<around|\<\|\|\>|C<rsub|q>*E<rsup|c><around|(|\<psi\>|)>|\<\|\|\>><rsub|w>\<leqslant\>C*r<rsub|q>*\<varkappa\><rsub|q>/q>.
     Combining these inequalities proves<nbsp><eqref|eq:marked-local-defect>.
-  </proof>
+  </proof-of>
 
-  <new-page>
+  <section|Proofs of the convergence results><label|sec:proofs-convergence>
 
-  <part|Convergence and the full-space limit><label|part:convergence>
+  <\proof-of|of Proposition<nbsp><reference|prop:reconstruction>>
+    Multiply <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>
+    by <math|J<rsub|q><rsup|-1>>, use <math|K<rsub|q<rsub|0>>*\<Phi\><rsub|q>=\<omega\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q>>,
+    and then <math|\<Phi\><rsub|q>=Y<rsub|q><rsup|0>+C<rsub|q>*p<around|(|Y<rsub|q><rsup|0>|)>>.
+    No independence between the five terms on the right is required. At
+    <math|q=q<rsub|\<ast\>>> the first three terms have uniformly bounded
+    spatial <math|L<rsup|2>> moments of every order,
+    by<nbsp><eqref|eq:coercive-bound>,<nbsp><eqref|eq:hess>
+    and<nbsp><eqref|eq:remainder-final>. The bridge gives
+    <math|J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>\<sim\>N*<around|(|0,\<cal-R\><rsub|q><rsup|-1>*I|)>>;
+    the other noise <math|\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q>> is
+    convexly dominated by <math|\<cal-R\><rsub|q><rsup|-1/2>> times white
+    noise. Both have uniform <math|H<rsup|-\<rho\>>> moments for
+    <math|\<rho\>\<gtr\>3/2>, because <math|<big|sum><rsub|k><around|(|1+<around|\||k|\|><rsup|2>|)><rsup|-\<rho\>>\<less\>\<infty\>>.
+    Equation<nbsp><eqref|eq:endpoint> proves the asserted moments. Using a
+    smaller exponent <math|\<rho\><rprime|'>\<in\><around|(|3/2,\<rho\>|)>>,
+    the compact embedding <math|H<rsup|-\<rho\><rprime|'>>\<hookrightarrow\>H<rsup|-\<rho\>>>
+    gives tightness.
+  </proof-of>
 
-  <section|Reconstruction and initial compactness>
-
-  The bridge and the exact field equation imply
-
-  <\equation>
-    <label|eq:endpoint>\<varphi\>=Y<rsub|q><rsup|0>+C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>+Z<rsub|q>+\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
-  </equation>
-
-  Indeed multiply <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>
-  by <math|J<rsub|q><rsup|-1>>, use <math|K<rsub|q<rsub|0>>*\<Phi\><rsub|q>=\<omega\><rsub|q>+\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q>>,
-  and then <math|\<Phi\><rsub|q>=Y<rsub|q><rsup|0>+C<rsub|q>*p<around|(|Y<rsub|q><rsup|0>|)>>.
-  No independence between the five terms on the right is required. At
-  <math|q=q<rsub|\<ast\>>> the first three terms have uniformly bounded
-  spatial <math|L<rsup|2>> moments of every order,
-  by<nbsp><eqref|eq:coercive-bound>,<nbsp><eqref|eq:hess>
-  and<nbsp><eqref|eq:remainder-final>. The bridge gives
-  <math|J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>\<sim\>N*<around|(|0,\<cal-R\><rsub|q><rsup|-1>*I|)>>;
-  the other noise <math|\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q>> is
-  convexly dominated by <math|\<cal-R\><rsub|q><rsup|-1/2>> times white
-  noise. Both have uniform <math|H<rsup|-\<rho\>>> moments for
-  <math|\<rho\>\<gtr\>3/2>, because <math|<big|sum><rsub|k><around|(|1+<around|\||k|\|><rsup|2>|)><rsup|-\<rho\>>\<less\>\<infty\>>.
-  Equation<nbsp><eqref|eq:endpoint> proves the asserted moments. Using a
-  smaller exponent <math|\<rho\><rprime|'>\<in\><around|(|3/2,\<rho\>|)>>,
-  the compact embedding <math|H<rsup|-\<rho\><rprime|'>>\<hookrightarrow\>H<rsup|-\<rho\>>>
-  gives tightness.
-
-  <section|Posterior estimates and uniqueness on a fixed
-  torus><label|sec:finite-uniqueness>
-
-  Uniqueness here means convergence of the full prescribed lattice sequence
-  with the counterterm convention of Section<nbsp><reference|sec:recursion>.
-  It does not mean uniqueness of arbitrary solutions of unselected continuum
-  field equations, nor universality under a change of counterterm convention.
-
-  <\lemma>
-    <dueto|Restarted posterior field equation><label|lem:posterior-restart>
-    Fix <math|q\<geqslant\>q<rsub|\<ast\>>> and a deterministic lattice field
-    <math|x>. Start at <math|X<rsub|q>=x> the exact Doob process with
-    remaining covariance <math|C<rsub|q>>. Its endpoint law is proportional
-    to <math|e<rsup|-V<rsub|\<infty\>><around|(|z|)>>*\<mu\><rsup|C<rsub|q>>*<around|(|\<mathd\>z-x|)>>
-    and its drift for <math|t\<geqslant\>q> is still
-    <math|<wide|Q|\<dot\>><rsub|t>*F<rsub|t>>. It satisfies
-
-    <\equation>
-      <label|eq:posterior-field>K<rsub|q>*X<rsub|t>-<around|(|t-q|)>*C<rsub|t>*F<rsub|t><around|(|X<rsub|t>|)>=K<rsub|q>*x+\<omega\><rsub|q,t>,<space|1em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q,t>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|t-q>*<space|0.17em>\<xi\>|)>.
-    </equation>
-
-    With <math|Y<rsub|t><rsup|0>=y<rsub|t><around|(|X<rsub|t>|)>>,
-    <math|\<zeta\><rsub|t>=C<rsub|t>*\<omega\><rsub|q,t>> and
-    <math|v<rsub|t>=Y<rsub|t><rsup|0>-x-\<zeta\><rsub|t>>, this is
-
-    <\equation>
-      <label|eq:posterior-cubic>K<rsub|q>*v<rsub|t>+\<lambda\>*<around|\||v<rsub|t>+x+\<zeta\><rsub|t>|\|><rsup|2>*<around|(|v<rsub|t>+x+\<zeta\><rsub|t>|)>=<around|(|t-q|)>*<around|(|\<zeta\><rsub|t>+C<rsub|t>*h<rsub|t><rsup|c><around|(|X<rsub|t>|)>+Z<rsub|t>|)>.
-    </equation>
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:posterior-restart>>
     The accumulated covariance is <math|C<rsub|q>-C<rsub|t>> and
     <math|<around|(|C<rsub|q>-C<rsub|t>|)>*C<rsub|q><rsup|-1>=<around|(|t-q|)>*C<rsub|t>>.
     The bridge covariance equals <math|<around|(|t-q|)>*C<rsub|t><rsup|2>>,
@@ -2241,23 +3286,9 @@
     <math|Y<rsub|t><rsup|0>>; subtracting <math|x+\<zeta\><rsub|t>>
     gives<nbsp><eqref|eq:posterior-cubic>. In particular no derivative of the
     initial field <math|x> occurs on its right side.
-  </proof>
+  </proof-of>
 
-  <\proposition>
-    <dueto|Uniform potential approximation on small
-    fields><label|prop:posterior-potential>There is a fixed
-    <math|c<rsub|0>\<gtr\>0> such that, for all sufficiently large <math|q>,
-
-    <\equation>
-      <label|eq:posterior-value>sup<rsub|N>
-      sup<rsub|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|0>*r<rsub|q>><around|\||V<rsub|q,N><around|(|x|)>-U<rsub|q,N><rsup|c><around|(|x|)>|\|>\<leqslant\>C<math-up|Vol><big|int><rsub|q><rsup|\<infty\>>r<rsub|t><rsup|2>*\<varkappa\><rsub|t>*\<mathd\>t\<leqslant\>C<math-up|Vol><frac|q<rsup|2>|\<lambda\>>*\<varkappa\><rsub|q>=:\<varepsilon\><rsub|q>.
-    </equation>
-
-    Thus <math|\<varepsilon\><rsub|q>\<to\>0> since
-    <math|\<ell\>*\<epsilon\>\<gtr\>2>.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:posterior-potential>>
     Normalize at the running scale: <math|z<rsub|t>=<around|\<\|\|\>|\<zeta\><rsub|t>|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>>,
     <math|u<rsub|t>=<around|\<\|\|\>|Z<rsub|t>|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>>
     and <math|\<cal-X\><rsub|t>=<around|\<\|\|\>|X<rsub|t>|\<\|\|\>><rsub|\<infty\>>/r<rsub|t>>.
@@ -2328,26 +3359,9 @@
     identity and sending the terminal scale to infinity
     proves<nbsp><eqref|eq:posterior-value>. The scale integral converges with
     power margin <math|\<ell\>*\<epsilon\>-2\<gtr\>0>.
-  </proof>
+  </proof-of>
 
-  <\lemma>
-    <dueto|Consistency of the fixed-resolution reference
-    laws><label|lem:reference-consistency>Fix sufficiently large <math|q>.
-    After Fourier interpolation, the probabilities
-
-    <\equation*>
-      \<mathd\><wide|\<nu\>|^><rsub|N,q>=<wide|\<cal-Z\>|^><rsub|N,q><rsup|-1>*\<chi\><rsub|q><around|(|x|)>*e<rsup|-U<rsub|q,N><rsup|c><around|(|x|)>>*\<mathd\>\<mu\><rsup|Q<rsub|q,N>><around|(|x|)>
-    </equation*>
-
-    have a unique weak limit on continuous fields. Here
-    <math|\<chi\><rsub|q>> is any continuous function of
-    <math|<around|\<\|\|\>|x|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>>, equal to
-    one on <math|<around|[|0,c<rsub|0>/2|]>>, vanishing on
-    <math|<around|[|c<rsub|0>,\<infty\>|)>>, and taking values in
-    <math|<around|[|0,1|]>>.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:reference-consistency>>
     We give the consistency steps, including the potentially divergent
     quadratic form. At each fixed scale the lattice free resolvents converge
     to the continuum resolvents. Their kernels converge in <math|L<rsup|1>>
@@ -2454,8 +3468,8 @@
     Finally <math|<around|\<\|\|\>|T<rsub|N,q>|\<\|\|\>><rsub|<math-up|op>>\<leqslant\>1/2>
     for every <math|q\<geqslant\>q<rsub|\<ast\>>>, uniformly in <math|N>:
     this is the centered Fourier estimate following<nbsp><eqref|eq:Kfourier>
-    in Section<nbsp><reference|sec:partition>, whose bound decreases in
-    <math|q>. The determinant formula with any fixed
+    in the proof of Proposition<nbsp><reference|prop:normalization>, whose
+    bound decreases in <math|q>. The determinant formula with any fixed
     <math|1\<less\>p\<less\>2> gives a uniform <math|L<rsup|p>> bound for the
     exponential of the negative centered quadratic form. The tree potential
     is nonnegative and the capped regular potential is uniformly bounded at
@@ -2465,21 +3479,9 @@
     zero, on which <math|\<chi\><rsub|q>=1>, and all limiting potentials are
     finite almost surely. Weighted convergence under the coupling now proves
     the assertion.
-  </proof>
+  </proof-of>
 
-  <\theorem>
-    <dueto|Unique prescribed finite-volume UV
-    limit><label|thm:finite-unique>On every fixed torus, with fixed
-    <math|\<lambda\>\<gtr\>0>, <math|r\<in\>\<bbb-R\>>, <math|m\<gtr\>0> and
-    <math|3/4\<less\>\<sigma\>\<leqslant\>1>, the lattice laws of
-    Theorem<nbsp><reference|thm:main> converge along the full prescribed
-    sequence in <math|H<rsup|-\<rho\>>> for every <math|\<rho\>\<gtr\>3/2>.
-    Their limit satisfies<nbsp><eqref|eq:quartic-test>,<nbsp><eqref|eq:quartic-holder>
-    and<nbsp><eqref|eq:quartic-sharp-sobolev>. The convergence also holds in
-    <math|H<rsup|-\<rho\>>> for every <math|\<rho\>\<gtr\>3/2-\<sigma\>>.
-  </theorem>
-
-  <\proof>
+  <\proof-of|of Theorem<nbsp><reference|thm:finite-unique>>
     Let <math|\<nu\><rsub|N,q>> denote the exact marginal at scale <math|q>.
     For each fixed positive threshold, the outer-field estimate, the
     remainder bound and the rare-noise estimate give
@@ -2542,41 +3544,16 @@
     <math|\<rho\>\<gtr\>3/2-\<sigma\>>, give tightness in this stronger
     Sobolev space. Every subsequential limit there is the already identified
     distributional limit, proving the last claim.
-  </proof>
+  </proof-of>
 
   The order of limits is essential: first remove the lattice cutoff at a
   fixed comparison scale, then send that scale to infinity. This proof uses
   neither a large-scale log-Sobolev constant nor a two-solution FBSDE
-  contraction. The coarse-scale entropy argument in
-  Section<nbsp><reference|sec:partition> remains useful for the absolute
-  partition normalization, but is not the uniqueness mechanism.
+  contraction. The coarse-scale entropy argument in the proof of
+  Proposition<nbsp><reference|prop:normalization> remains useful for the
+  absolute partition normalization, but is not the uniqueness mechanism.
 
-  <section|Removing the volume cutoff><label|sec:full-space-limit>
-
-  <\theorem>
-    <dueto|Localized closure and full-space subsequential
-    construction><label|thm:infinite-extension>The same exact-law strategy
-    gives a common <math|q<rsub|\<ast\>>> and, for every finite <math|p>,
-
-    <\equation>
-      <label|eq:localized-rem-final>sup<rsub|N,L,x><around|\<\|\|\>|<math-ss|u><rsub|x><around|(|q|)>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|\<ast\>>.
-    </equation>
-
-    The periodic endpoint laws have translation-invariant thermodynamic/UV
-    subsequential limits in <math|H<rsup|-\<rho\>><rsub|<math-up|loc>><around|(|\<bbb-R\><rsup|3>|)>>
-    for every <math|\<rho\>\<gtr\>3/2>. For every compactly supported smooth
-    real vector test <math|f>,
-
-    <\equation*>
-      sup<rsub|N,L<text|containing ><math-up|supp>f>
-      \<bbb-E\><rsub|\<nu\><rsub|N,L>>*e<rsup|\<beta\><rsub|f><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|4>>\<less\>\<infty\>
-    </equation*>
-
-    for some <math|\<beta\><rsub|f>\<gtr\>0>. No uniqueness of these
-    full-space limits is asserted.
-  </theorem>
-
-  <\proof>
+  <\proof-of|of Theorem<nbsp><reference|thm:infinite-extension>>
     The weighted norm of the propagator is bounded by <math|C*t/q>. Indeed
     the killed part contributes at most <math|<around|(|t-c*\<ell\><rsub|0><rsup|-s>|)><rsup|-1>>,
     and the correction contributes <math|C*g<rsub|t>/t>; the excess over
@@ -2624,30 +3601,14 @@
     fixed support, not on volume. The local absorption above gives source
     moments on that support. Testing<nbsp><eqref|eq:source-endpoint> against
     <math|f> yields<nbsp><eqref|eq:source-response> uniformly in volume. The
-    finite-cutoff Hairer\USteele bounded-tilt argument applies verbatim to
-    this observable, and lower semicontinuity passes the quartic bound to
-    every full-space subsequential limit.
-  </proof>
+    finite-cutoff Hairer\USteele bounded-tilt argument
+    (Lemma<nbsp><reference|lem:HS-normalization> and its verification in
+    Section<nbsp><reference|sec:proofs-sources>) applies verbatim to this
+    observable, and lower semicontinuity passes the quartic bound to every
+    full-space subsequential limit.
+  </proof-of>
 
-  <\proposition>
-    <dueto|Local quartic norm bounds, uniformly in
-    volume><label|prop:local-quartic-norm>Fix a smooth compactly supported
-    cutoff <math|\<chi\>>, and a fixed torus <math|B> whose interior contains
-    its support. Interpret <math|\<chi\>*<wide|\<varphi\>|~><rsub|N,L>> as a
-    periodic distribution on <math|B>, for all sufficiently large <math|L>.
-    For every <math|\<kappa\>\<gtr\>0>,
-
-    <\equation*>
-      sup<rsub|N,L> \<bbb-E\>*exp <around*|{|\<beta\><rsub|\<chi\>,\<kappa\>>*<around|\<\|\|\>|\<chi\>*<wide|\<varphi\>|~><rsub|N,L>|\<\|\|\>><rsub|C<rsup|-3/4-\<kappa\>><around|(|B|)>><rsup|4>|}>\<leqslant\>C<rsub|\<chi\>,\<kappa\>>
-    </equation*>
-
-    for a sufficiently small <math|\<beta\><rsub|\<chi\>,\<kappa\>>\<gtr\>0>.
-    The analogous bound holds in <math|H<rsup|-\<rho\>><around|(|B|)>> for
-    every <math|\<rho\>\<gtr\>3/4>. Both statements pass to every
-    infinite-volume subsequential limit.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:local-quartic-norm>>
     Choose one of the localization weights centered in a fixed neighborhood
     of <math|<math-up|supp>\<chi\>>. Its reciprocal is uniformly bounded on
     this neighborhood, independently of <math|L>. For tests supported there,
@@ -2677,57 +3638,16 @@
     <math|C<rsub|\<chi\>>*2<rsup|3*j/2>> and
     <math|C<rsub|\<chi\>>*2<rsup|3*j>>. Thus<nbsp><eqref|eq:quartic-dyadic-point>
     holds with constants independent of <math|N,L>. The deterministic block
-    grid, union bound and Sobolev embedding in
+    grid, union bound and Sobolev embedding in the proof of
     Theorem<nbsp><reference|thm:quartic-spatial> are all on the fixed torus
     <math|B>. They prove the assertions uniformly in volume. Lower
     semicontinuity passes them to the limits. Taking a slightly smaller
     admissible exponent also improves the local tightness to
     <math|H<rsup|-\<rho\>><rsub|<math-up|loc>>> for every
     <math|\<rho\>\<gtr\>3/4>.
-  </proof>
+  </proof-of>
 
-  <\lemma>
-    <dueto|Uniform tails for nonlocal test
-    functions><label|lem:uniform-test-tails>Let
-    <math|f\<in\>C<rsub|c><rsup|\<infty\>><around|(|\<bbb-R\><rsup|3>|)>>,
-    and periodize it on the torus of side <math|L>. Set
-    <math|h=N<rsup|-1>\<leqslant\>1>. Extend <math|\<Delta\><rsub|h>> to
-    smooth functions by its translation formula, and define
-    <math|K<rsub|q<rsub|0>,h,L>> and <math|C<rsub|q,h,L>> on smooth periodic
-    functions by the same functional calculus as on the lattice. Choose a
-    uniformly locally finite cover by cubes <math|Q<rsub|j>> of side lengths
-    comparable to one and bounded overlap, with centers <math|x<rsub|j>> and
-    associated smooth partition of unity <math|\<psi\><rsub|j>> with uniform
-    derivative bounds. Write <math|<around|\||x<rsub|j>|\|><rsub|L>> for
-    distance to the origin on the torus. For every integer
-    <math|k\<geqslant\>0>, fixed <math|q\<gtr\>q<rsub|0>>, and
-    <math|R\<geqslant\>R<rsub|f>>,
-
-    <\equation>
-      <label|eq:uniform-test-tails><big|sum><rsub|<around|\||x<rsub|j>|\|><rsub|L>\<gtr\>R><around|\<\|\|\>|T<rsub|h,L>*f|\<\|\|\>><rsub|C<rsup|k><around|(|Q<rsub|j>|)>>\<leqslant\>C<rsub|f,k,q>*R<rsup|-s>,<space|2em>T<rsub|h,L>=K<rsub|q<rsub|0>,h,L>*<text|or>C<rsub|q,h,L>,<space|1em>L\<geqslant\>8*R.
-    </equation>
-
-    The same estimate holds in full space, including the continuum operators.
-    The smooth functions <math|T<rsub|h,L>*f> converge locally in every
-    <math|C<rsup|k>> to <math|T*f> as <math|h\<to\>0>,
-    <math|L\<to\>\<infty\>>.
-
-    Let <math|<wide|\<varphi\>|~><rsub|N,L>> denote the cell embedding of the
-    endpoint field. With <math|\<chi\><rsub|R><around|(|x|)>=\<chi\>*<around|(|x/R|)>>,
-    where <math|\<chi\>> is one on the unit ball and supported in the ball of
-    radius two, one has for every finite <math|p\<geqslant\>1>
-
-    <\equation>
-      <label|eq:uniform-tail-pairing><around|\<\|\|\>|<wide|\<varphi\>|~><rsub|N,L>*<around|(|<around|(|1-\<chi\><rsub|R>|)>*T<rsub|h,L>*f|)>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|f,p,q>*R<rsup|-s>.
-    </equation>
-
-    Here and below the norm on a scalar random variable is its
-    <math|L<rsup|p><around|(|\<Omega\>|)>> norm. The analogous full-space
-    pairing exists as an <math|L<rsup|p>> limit of spatial truncations and
-    satisfies this estimate.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:uniform-test-tails>>
     Let <math|X<rsub|u><rsup|h>> be the lifted nearest-neighbor walk with
     generator <math|\<Delta\><rsub|h>>. Uniformly in <math|h>,
 
@@ -2814,29 +3734,9 @@
     averages. This is precisely the lattice test needed in integration by
     parts; no derivatives of the piecewise constant field embedding are
     taken.
-  </proof>
+  </proof-of>
 
-  <\proposition>
-    <dueto|Tested equation of motion of every full-space
-    limit><label|prop:tested-eom>For compact smooth vector tests
-    <math|f,f<rsub|1>,\<ldots\>,f<rsub|k>> and
-    <math|\<cal-O\><around|(|\<varphi\>|)>=G*<around|(|\<varphi\><around|(|f<rsub|1>|)>,\<ldots\>,\<varphi\><around|(|f<rsub|k>|)>|)>>,
-    <math|G\<in\>C<rsub|b><rsup|1>>, every convergent endpoint subsequence
-    satisfies
-
-    <\equation*>
-      lim<rsub|N,L> \<bbb-E\><around*|[|\<cal-O\><around|(|\<varphi\>|)><around|\<langle\>|\<lambda\><around|\||\<varphi\>|\|><rsup|2>*\<varphi\>+\<mu\><rsub|N,L>*\<varphi\>,f|\<rangle\>>|]>=\<bbb-E\>*<around|[|\<mathD\><rsub|f>\<cal-O\><around|(|\<varphi\>|)>|]>-\<bbb-E\>*<around|[|\<cal-O\><around|(|\<varphi\>|)>*\<varphi\>*<around|(|K<rsub|q<rsub|0>>*f|)>|]>.
-    </equation*>
-
-    Here <math|\<mu\><rsub|N,L>> is the counterterm <math|\<mu\><rsub|N>> of
-    Theorem<nbsp><reference|thm:main> computed on the torus of side <math|L>.
-    At finite cutoff tests are paired through their cell averages, and in the
-    limit through the continuum pairing. The left side is the combined
-    renormalized correlation insertion. A random distributional cubic is not
-    asserted.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:tested-eom>>
     At finite cutoff this is ordinary integration by parts for the specified
     Gibbs density; the vacuum constant cancels. Local convergence and uniform
     local moments pass the derivative term. For the kinetic term use
@@ -2846,56 +3746,15 @@
     in mesh and volume. Higher local moments give uniform integrability when
     multiplying by the bounded cylinder. This passes the kinetic term and
     hence the combined insertion.
-  </proof>
+  </proof-of>
 
-  The infinite-volume conclusion is existence and local quartic exponential
-  integrability, not uniqueness. The norm integrability now includes local
-  <math|H<rsup|-\<rho\>>> with <math|\<rho\>\<gtr\>3/4> and local
-  <math|C<rsup|-3/4-\<kappa\>>>, by Proposition<nbsp><reference|prop:local-quartic-norm>.
-  The stronger Sobolev bound of Theorem<nbsp><reference|thm:quartic-sharp-sobolev>
-  is proved on a fixed torus; its volume-uniform localized version is not
-  established here. Likewise these arguments do not assert pathwise
-  uniqueness of a continuum scale FBSDE or regulator independence.<new-page>
+  <section|Proofs of integrability and of the field
+  equations><label|sec:proofs-integrability>
 
-  <part|Integrability, reconstruction, and field
-  equations><label|part:integrability>
+  <subsection|Sources and quartic exponential
+  tails><label|sec:proofs-sources>
 
-  <section|Linear sources and quartic exponential
-  integrability><label|sec:source-extension>
-
-  All estimates in this section use the same counterterms and the same
-  Polchinski coefficients as the preceding construction. Constants may depend
-  on the fixed torus. A test <math|f> is a real vector-valued smooth
-  function; at cutoff it is sampled on the lattice. Pairings and norms below
-  use physical spatial measure. No continuum exponential moment is assumed.
-
-  <\lemma>
-    <dueto|The source changes the field equation, not the
-    coefficients><label|lem:source-identity>Let
-
-    <\equation*>
-      \<mathd\>\<nu\><rsub|N><rsup|h,f>=<frac|e<rsup|h*<around|\<langle\>|\<varphi\>,f|\<rangle\>>>|\<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|h*<around|\<langle\>|\<varphi\>,f|\<rangle\>>>>*\<mathd\>\<nu\><rsub|N>,<space|2em>h\<in\>\<bbb-R\>.
-    </equation*>
-
-    There is an exact scale process <math|X<rsup|h>> with this endpoint,
-    satisfying
-
-    <\equation*>
-      X<rsub|q<rsub|0>><rsup|h>=C*h*f,<space|2em>\<mathd\>X<rsub|q><rsup|h>=<wide|Q|\<dot\>><rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|h>|)>*\<mathd\>q+C<rsub|q>*\<mathd\>W<rsub|q>.
-    </equation*>
-
-    Its field equation is
-
-    <\equation>
-      <label|eq:source-field>K<rsub|q<rsub|0>>*X<rsub|q><rsup|h>-\<cal-R\><rsub|q>*C<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|h>|)>=h*f+\<omega\><rsub|q><rsup|h>,<space|2em>\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|q><rsup|h>|)>\<leqslant\>\<bbb-E\>*\<Psi\>*<around|(|<sqrt|\<cal-R\><rsub|q>>*<space|0.17em>\<xi\>|)>
-    </equation>
-
-    for convex <math|\<Psi\>>. In particular the force <math|F<rsub|q>>, its
-    approximation <math|f<rsub|q><rsup|c>> and its defect are the original,
-    source-free functions.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:source-identity>>
     At finite cutoff start the Gaussian path at <math|C*h*f> and tilt its
     endpoint by <math|e<rsup|-V<rsub|\<infty\>>>>. Completing the Gaussian
     square gives the displayed endpoint law. The Doob transform uses
@@ -2921,47 +3780,9 @@
     proves<nbsp><eqref|eq:source-field>, with
     <math|\<omega\><rsub|q><rsup|h>=C<rsub|q><rsup|-1>*\<bbb-E\><around|[|\<beta\><rsup|<math-up|br>><rsub|q>\<mid\>X<rsub|q><rsup|h>|]>>.
     Conditional Jensen proves the convex domination.
-  </proof>
+  </proof-of>
 
-  Put <math|Y<rsub|q><rsup|0,h>=y<rsub|q><around|(|X<rsub|q><rsup|h>|)>>,
-  <math|Z<rsub|q><rsup|h>=C<rsub|q>*<around|(|F<rsub|q>-f<rsub|q><rsup|c>|)><around|(|X<rsub|q><rsup|h>|)>>
-  and <math|\<zeta\><rsub|q><rsup|h>=C<rsub|q>*\<omega\><rsub|q><rsup|h>>.
-  The exact equation becomes
-
-  <\equation>
-    <label|eq:source-cubic>K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0,h>+\<lambda\><around|\||Y<rsub|q><rsup|0,h>|\|><rsup|2>*Y<rsub|q><rsup|0,h>=h*f+\<omega\><rsub|q><rsup|h>+\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q><rsup|h>|)>+\<cal-R\><rsub|q>*Z<rsub|q><rsup|h>.
-  </equation>
-
-  After subtracting <math|\<zeta\><rsub|q><rsup|h>>, the only new term in the
-  normalized maximum-principle estimate is
-
-  <\equation*>
-    b<rsub|h><around|(|q|)>=<frac|<around|\||h|\|><around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>|q*r<rsub|q>>=<sqrt|\<gamma\>><space|0.17em><around|\||h|\|><around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>*q<rsup|-3/2>.
-  </equation*>
-
-  Choose a sufficiently large fixed <math|C<rsub|f>> and set
-
-  <\equation>
-    <label|eq:source-scale>q<rsub|h>=q<rsub|\<ast\>>+C<rsub|f>*<around|(|1+<around|\||h|\|>|)><rsup|2/3>.
-  </equation>
-
-  Then <math|b<rsub|h><around|(|q|)>> is smaller than the fixed large-field
-  absorption threshold for every <math|q\<geqslant\>q<rsub|h>>.
-
-  <\proposition>
-    <dueto|Uniform source response><label|prop:source-response> For every
-    finite <math|p> and <math|\<rho\>\<gtr\>3/2>,
-
-    <align|<tformat|<table|<row|<cell|sup<rsub|N><around|\<\|\|\>|Z<rsub|q><rsup|h>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>>|<cell|\<leqslant\>C<rsub|p,f>*\<varkappa\><rsub|q>,<space|2em>q\<geqslant\>q<rsub|h>,<eq-number><label|eq:source-rem>>>|<row|<cell|sup<rsub|N>
-    \<bbb-E\><rsub|\<nu\><rsub|N><rsup|h,f>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|p>>|<cell|\<leqslant\>C<rsub|p,f,\<rho\>>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>,<eq-number><label|eq:source-moment>>>|<row|<cell|sup<rsub|N>
-    \<bbb-E\><rsub|\<nu\><rsub|N><rsup|h,f>><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|p>>|<cell|\<leqslant\>C<rsub|p,f>*<around|(|1+<around|\||h|\|>|)><rsup|p/3>.<eq-number><label|eq:source-response>>>>>>
-
-    On a fixed torus the constants are uniform over tests with bounded
-    <math|L<rsup|\<infty\>>>, <math|L<rsup|1>> and <math|L<rsup|2>> norms; no
-    spatial derivative of <math|f> occurs in these estimates.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:source-response>>
     The proof of<nbsp><eqref|eq:outer-reduction> applies
     to<nbsp><eqref|eq:source-cubic>, with <math|b<rsub|q>> replaced by
     <math|b<rsub|q>+b<rsub|h><around|(|q|)>>. The choice of <math|C<rsub|f>>
@@ -2998,7 +3819,7 @@
     <math|f> instead costs <math|C<rsub|p>*\<cal-R\><rsub|q<rsub|h>><rsup|-1/2><around|\<\|\|\>|f|\<\|\|\>><rsub|2>>.
     Since <math|r<rsub|q<rsub|h>>\<leqslant\>C<rsub|f>*<around|(|1+<around|\||h|\|>|)><rsup|1/3>>,
     the claims follow.
-  </proof>
+  </proof-of>
 
   At finite cutoff differentiation is legitimate and gives
 
@@ -3083,30 +3904,7 @@
   verification of the bounded-tilt input, not an assumption of exponential
   integrability of a continuum field.
 
-  <\theorem>
-    <dueto|Quartic exponential tails on a fixed
-    torus><label|thm:quartic-extension>For every smooth real vector test
-    <math|f> there are <math|\<beta\><rsub|f>,C<rsub|f>\<gtr\>0> such that
-
-    <\equation>
-      <label|eq:quartic-test>sup<rsub|N> \<bbb-E\><rsub|\<nu\><rsub|N>>*exp
-      <around|{|\<beta\><rsub|f><around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>|\|><rsup|4>|}>\<leqslant\>C<rsub|f>.
-    </equation>
-
-    For every <math|\<rho\>\<gtr\>3/2> there are
-    <math|\<beta\><rsub|\<rho\>>,C<rsub|\<rho\>>\<gtr\>0> such that
-
-    <\equation>
-      <label|eq:quartic-weak-norm>sup<rsub|N>
-      \<bbb-E\><rsub|\<nu\><rsub|N>>*exp <around|{|\<beta\><rsub|\<rho\>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|4>|}>\<leqslant\>C<rsub|\<rho\>>.
-    </equation>
-
-    Both bounds pass to every UV subsequential limit. The fourth power is the
-    quartic exponential exponent; the asserted Sobolev index is not the sharp
-    spatial regularity threshold.
-  </theorem>
-
-  <\proof>
+  <\proof-of|of Theorem<nbsp><reference|thm:quartic-extension>>
     Choose <math|K> large in the preceding tilted estimate and apply
     Lemma<nbsp><reference|lem:HS-normalization>. For the norm assertion use a
     real orthonormal Fourier basis, including component labels, with
@@ -3129,36 +3927,11 @@
     <math|\<beta\><rsub|\<rho\>>*W<rsup|2>> below the common test constant.
     Lower semicontinuity, first for finite Fourier sums, passes the bounds to
     limits.
-  </proof>
+  </proof-of>
 
-  <section|Spatially resolved sources and quartic norm
-  bounds><label|sec:quartic-spatial>
+  <subsection|Spatial norms><label|sec:proofs-spatial>
 
-  The preceding Fourier summation discarded the size of the support of the
-  test. Keeping this information improves the spatial index from
-  <math|-3/2-\<kappa\>> to <math|-3/4-\<kappa\>>, including a negative Hölder
-  norm. All constants below are uniform in the lattice cutoff. They can
-  depend on the fixed torus and model parameters.
-
-  <\lemma>
-    <dueto|A quantitative source bound><label|lem:source-test-norms> For any
-    nonzero real vector lattice test <math|f>, put
-
-    <\equation*>
-      A<rsub|f>=<around|\<\|\|\>|f|\<\|\|\>><rsub|1>,<space|2em>B<rsub|f>=<around|\<\|\|\>|f|\<\|\|\>><rsub|2>,<space|2em>D<rsub|f>=<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>,<space|2em>r<rsub|f>=A<rsub|f>+A<rsub|f><rsup|3/4>*D<rsub|f><rsup|1/4>.
-    </equation*>
-
-    There are constants <math|c,C\<gtr\>0>, independent of <math|f,N>, such
-    that
-
-    <align|<tformat|<table|<row|<cell|log
-    \<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|h*<around|\<langle\>|\<varphi\>,f|\<rangle\>>>>|<cell|\<leqslant\>C*<around*|[|A<rsub|f>*<around|\||h|\|>+A<rsub|f>*D<rsub|f><rsup|1/3>*<around|\||h|\|><rsup|4/3>|]>,<eq-number><label|eq:source-test-norms>>>|<row|<cell|\<bbb-E\><rsub|\<nu\><rsub|N>>*exp
-    <around|{|c*<around|\||<around|\<langle\>|\<varphi\>,f|\<rangle\>>/r<rsub|f>|\|><rsup|4>|}>>|<cell|\<leqslant\>C.<eq-number><label|eq:source-orlicz>>>>>>
-
-    No derivatives of <math|f> enter the bound.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:source-test-norms>>
     Retain the test norms in the proof of
     Proposition<nbsp><reference|prop:source-response>. For any
     <math|q\<geqslant\>q<rsub|\<ast\>>> with
@@ -3216,67 +3989,9 @@
     for a common small <math|c\<gtr\>0>. This is the same positive-source
     input to the bounded-tilt argument, now uniform over the normalized
     tests.
-  </proof>
+  </proof-of>
 
-  For clarity about the embedding at the cutoff, write
-  <math|<wide|\<varphi\>|~><rsub|N>> for the field constant on each lattice
-  cell, and <math|\<varphi\><rsub|N><rsup|<math-up|F>>> for the Fourier
-  interpolation used above. The next Hölder statement uses cell
-  interpolation; the Sobolev statement holds for both embeddings. Their
-  distributional limits are the same, as verified below. Use an inhomogeneous
-  smooth periodic Littlewood\UPaley decomposition
-  <math|<around|(|\<Delta\><rsub|j>|)><rsub|j\<geqslant\>0>>, with the
-  constant mode in <math|\<Delta\><rsub|0>>. We write
-  <math|C<rsup|-r>=B<rsup|-r><rsub|\<infty\>,\<infty\>>>, with norm
-  <math|sup<rsub|j\<geqslant\>0> 2<rsup|-r*j>*<around|\<\|\|\>|\<Delta\><rsub|j>\<cdot\>|\<\|\|\>><rsub|\<infty\>>>.
-  One concrete decomposition is obtained by taking a smooth function
-  <math|\<chi\><around|(|\<xi\>|)>> equal to one on
-  <math|<around|\||\<xi\>|\|>\<leqslant\>1> and zero on
-  <math|<around|\||\<xi\>|\|>\<geqslant\>2>. Use multiplier <math|\<chi\>>
-  for <math|\<Delta\><rsub|0>> and <math|\<chi\>*<around|(|2<rsup|-j>*\<xi\>|)>-\<chi\>*<around|(|2<rsup|-j+1>*\<xi\>|)>>
-  for <math|\<Delta\><rsub|j>>, <math|j\<geqslant\>1>. Their sum is one. The
-  kernels on a torus are periodizations of the Euclidean inverse Fourier
-  transforms. Rescaling and repeated integration by parts give
-
-  <\equation*>
-    <around|\||\<cal-K\><rsub|j><around|(|x|)>|\|>\<leqslant\>C<rsub|M>*2<rsup|3*j>*<around|(|1+2<rsup|j><around|\||x|\|>|)><rsup|-M>,<space|2em><around|\<\|\|\>|\<cal-K\><rsub|j>|\<\|\|\>><rsub|1>\<leqslant\>C,<space|2em><around|\<\|\|\>|\<cal-K\><rsub|j>|\<\|\|\>><rsub|2>\<leqslant\>C*2<rsup|3*j/2>.
-  </equation*>
-
-  The periodized estimates follow by summing translates. A second smooth
-  multiplier equal to one on the support of a block reproduces that block by
-  convolution. Its differentiated kernel has <math|L<rsup|1>> norm
-  <math|C*2<rsup|j>>, proving <math|<around|\<\|\|\>|\<nabla\>*\<Delta\><rsub|j>*u|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*2<rsup|j>*<around|\<\|\|\>|\<Delta\><rsub|j>*u|\<\|\|\>><rsub|\<infty\>>>.
-  This is the Bernstein estimate used below. Finally, finite overlap of the
-  Fourier supports and Parseval's identity give
-  <math|<around|\<\|\|\>|u|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|2>\<asymp\><big|sum><rsub|j>2<rsup|-2*\<rho\>*j>*<around|\<\|\|\>|\<Delta\><rsub|j>*u|\<\|\|\>><rsub|2><rsup|2>>.
-  Thus all block estimates used in the proof reduce to these explicit kernel
-  bounds.
-
-  <\theorem>
-    <dueto|Quartic Sobolev and negative Hölder
-    norms><label|thm:quartic-spatial>For every <math|\<kappa\>\<gtr\>0> there
-    are <math|\<beta\><rsub|\<kappa\>>,C<rsub|\<kappa\>>\<gtr\>0> such that
-
-    <\equation>
-      <label|eq:quartic-holder>sup<rsub|N> \<bbb-E\><rsub|\<nu\><rsub|N>>*exp
-      <around*|{|\<beta\><rsub|\<kappa\>><around|\<\|\|\>|<wide|\<varphi\>|~><rsub|N>|\<\|\|\>><rsub|C<rsup|-3/4-\<kappa\>>><rsup|4>|}>\<leqslant\>C<rsub|\<kappa\>>.
-    </equation>
-
-    For every <math|\<rho\>\<gtr\>3/4> there are
-    <math|\<beta\><rsub|\<rho\>>,C<rsub|\<rho\>>\<gtr\>0> such that
-
-    <\equation>
-      <label|eq:quartic-sobolev-improved>sup<rsub|N>
-      \<bbb-E\><rsub|\<nu\><rsub|N>>*exp <around*|{|\<beta\><rsub|\<rho\>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|4>|}>\<leqslant\>C<rsub|\<rho\>>,<space|2em>\<varphi\><rsub|N>\<in\><around|{|<wide|\<varphi\>|~><rsub|N>,\<varphi\><rsub|N><rsup|<math-up|F>>|}>.
-    </equation>
-
-    Both estimates pass to the continuum UV law. In particular its bounded
-    positive quartic norm tilts have uniformly bounded normalizations. These
-    conclusions use the source closure already proved; they require no new
-    force expansion or renormalization.
-  </theorem>
-
-  <\proof>
+  <\proof-of|of Theorem<nbsp><reference|thm:quartic-spatial>>
     Let <math|\<cal-K\><rsub|j>> be the kernel of <math|\<Delta\><rsub|j>>.
     For a point <math|x> and a component <math|a>, the exact lattice test for
     <math|\<Delta\><rsub|j>*<wide|\<varphi\>|~><rsub|N><rsup|a><around|(|x|)>>
@@ -3357,61 +4072,11 @@
     bounded positive norm tilts follow also directly from the exponential
     bound, or from Lemma<nbsp><reference|lem:HS-normalization> and the
     resulting tilted tightness.
-  </proof>
+  </proof-of>
 
-  <\remark>
-    <dueto|What regularity has been gained>This improves the earlier
-    <math|H<rsup|-\<rho\>>> statement from <math|\<rho\>\<gtr\>3/2> to
-    <math|\<rho\>\<gtr\>3/4> and also gives <math|C<rsup|-3/4-\<kappa\>>>.
-    The expected Gaussian spatial threshold is <math|\<sigma\>-3/2>. Since
-    <math|\<sigma\>\<gtr\>3/4>, that threshold is strictly better than
-    <math|-3/4>; it is not reached by this argument. The quartic part
-    of<nbsp><eqref|eq:source-test-norms> still costs
-    <math|A<rsub|f>*D<rsub|f><rsup|1/3><around|\||h|\|><rsup|4/3>>. For a
-    spatial block this is <math|C*2<rsup|j><around|\||h|\|><rsup|4/3>>,
-    giving the size <math|2<rsup|3*j/4>>. The reconstruction noise cancels in
-    the signed source response<nbsp><eqref|eq:source-centered-response>. Thus
-    its earlier white-noise bound is not, by itself, the reason for the
-    remaining loss in quartic norm regularity. Improving that loss requires a
-    better spatial estimate for the source-dependent posterior mean, or a
-    direct norm-tilt coercivity argument.
-    Section<nbsp><reference|sec:elliptic-norm-tilt> improves the Sobolev
-    index using a quadratic norm tilt and the averaged elliptic covariance;
-    it does not rely only on this pointwise source bound. Hairer\USteele's
-    Sobolev assertion (<cite|HS>, Theorem<nbsp>1.2, stated on the unit torus
-    without separate proof) reaches <math|H<rsup|-1/2-\<kappa\>>> for the
-    ordinary model <math|\<sigma\>=1>, the same index that
-    Theorem<nbsp><reference|thm:quartic-sharp-sobolev> gives there. That
-    assertion is not imported into the present fractional construction.
-  </remark>
+  <subsection|Elliptic structure and quadratic tilts><label|sec:proofs-tilts>
 
-  <section|Elliptic structure of the reconstruction
-  fluctuation><label|sec:elliptic-innovation>
-
-  The white-noise estimate used in<nbsp><eqref|eq:source-free-scale>
-  separates two correlated terms. Their combination retains an elliptic
-  structure. This section records it without assuming a new estimate on
-  derivatives of the force remainder.
-
-  <\proposition>
-    <dueto|Posterior fluctuation and its covariance><label|prop:elliptic-innovation>At
-    finite cutoff, under any of the linear-source laws, put
-    <math|\<frak-e\><rsub|q>=F<rsub|q>-f<rsub|q><rsup|c>> and define
-
-    <\equation*>
-      N<rsub|q>=\<cal-R\><rsub|q><rsup|-1>*\<omega\><rsub|q><rsup|h>-J<rsub|q><rsup|-1>*\<beta\><rsup|<math-up|br>><rsub|q>.
-    </equation*>
-
-    Then
-
-    <align|<tformat|<table|<row|<cell|N<rsub|q>>|<cell|=\<varphi\>-m<rsub|q><around|(|X<rsub|q><rsup|h>|)>,<space|2em>\<bbb-E\><around|[|N<rsub|q>\<mid\>X<rsub|q><rsup|h>|]>=0,<eq-number><label|eq:innovation-centered>>>|<row|<cell|<math-up|Cov><around|(|\<varphi\>\<mid\>X<rsub|q><rsup|h>=x|)>>|<cell|=C<rsub|q>+C<rsub|q>*\<mathD\>F<rsub|q><around|(|x|)>*C<rsub|q><eq-number>>>|<row|<cell|>|<cell|=G<rsub|q><around|(|y<rsub|q><around|(|x|)>|)>+C<rsub|q>*\<mathD\>h<rsub|q><rsup|c><around|(|x|)>*C<rsub|q>+C<rsub|q>*\<mathD\>\<frak-e\><rsub|q><around|(|x|)>*C<rsub|q>.<eq-number><label|eq:innovation-covariance>>>>>>
-
-    In particular <math|0\<preceq\>G<rsub|q><around|(|y|)>\<preceq\>C<rsub|q>>.
-    The covariance is exactly <math|C<rsub|q>=K<rsub|q><rsup|-1>> in the free
-    model, rather than <math|\<cal-R\><rsub|q><rsup|-1>*I>.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:elliptic-innovation>>
     The conditional endpoint law given <math|X<rsub|q><rsup|h>=x> has density
     proportional to <math|e<rsup|-V<rsub|\<infty\>><around|(|z|)>>*\<mu\><rsup|C<rsub|q>>*<around|(|\<mathd\>z-x|)>>.
     It does not depend on <math|h>. Gaussian integration by parts gives its
@@ -3425,134 +4090,9 @@
     no commutation with <math|H<around|(|y|)>> is needed.
     Finally<nbsp><eqref|eq:source-endpoint> and the formula for
     <math|m<rsub|q>> give<nbsp><eqref|eq:innovation-centered>.
-  </proof>
+  </proof-of>
 
-  The correction in<nbsp><eqref|eq:innovation-covariance> satisfies the
-  deterministic quadratic-form estimate
-
-  <\equation>
-    <label|eq:innovation-correction-form><around*|\||<around|\<langle\>|v,C<rsub|q>*\<mathD\>h<rsub|q><rsup|c><around|(|x|)>*C<rsub|q>*v|\<rangle\>>|\|>\<leqslant\>C*g<rsub|q>*<around|\<langle\>|v,C<rsub|q>*v|\<rangle\>>.
-  </equation>
-
-  Indeed, the rooted derivative bounds and symmetry give
-  <math|<around|\<\|\|\>|\<mathD\>h<rsub|q><rsup|<math-up|reg,c>>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>C*q*g<rsub|q>>
-  by Schur's test; use <math|q*C<rsub|q><rsup|2>\<preceq\>C<rsub|q>>. For the
-  centered quadratic part, <math|\<Theta\>> commutes with <math|C<rsub|q>>
-  and <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>C*g<rsub|q><rsup|2>*\<frak-l\><rsub|q><rsup|D>\<leqslant\>C*g<rsub|q>>.
-  Thus an upper form bound
-
-  <\equation>
-    <label|eq:innovation-missing-hessian>C<rsub|q>*\<mathD\>\<frak-e\><rsub|q><around|(|x|)>*C<rsub|q>\<preceq\>\<delta\><rsub|q>*C<rsub|q>*<space|1em><text|uniformly
-    in >x,N
-  </equation>
-
-  would imply <math|<math-up|Cov><around|(|\<varphi\>\<mid\>x|)>\<preceq\><around|(|1+C*g<rsub|q>+\<delta\><rsub|q>|)>*C<rsub|q>>.
-  The existing <math|L<rsup|p>> estimate on
-  <math|C<rsub|q>*\<frak-e\><rsub|q><around|(|X<rsub|q>|)>> does not
-  prove<nbsp><eqref|eq:innovation-missing-hessian>: it controls values along
-  the law, not derivatives at arbitrary centers.
-
-  If<nbsp><eqref|eq:innovation-missing-hessian> held globally, the same bound
-  would in fact give a conditional sub-Gaussian estimate. For a deterministic
-  test <math|l>, Gaussian completion yields exactly
-
-  <\equation*>
-    <eq-table|<tformat|<table|<row|<cell|log
-    \<bbb-E\>*<around|[|e<rsup|<around|\<langle\>|l,N<rsub|q>|\<rangle\>>>\<mid\>X<rsub|q><rsup|h>=x|]>>|<cell|=<tfrac|1|2><around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>-V<rsub|q>*<around|(|x+C<rsub|q>*l|)>+V<rsub|q><around|(|x|)>+<around|\<langle\>|\<mathD\>V<rsub|q><around|(|x|)>,C<rsub|q>*l|\<rangle\>>>>|<row|<cell|>|<cell|\<leqslant\><tfrac|1|2><around|(|1+C*g<rsub|q>+\<delta\><rsub|q>|)>*<around|\<langle\>|l,C<rsub|q>*l|\<rangle\>>.>>>>>
-  </equation*>
-
-  The last line is conditional on the additional Hessian bound; it is not a
-  consequence asserted here of remainder closure alone. It follows by
-  integrating the Hessian along the entire segment <math|x+t*C<rsub|q>*l>,
-  using <math|\<mathD\>F<rsub|q>=-\<mathD\><rsup|2>V<rsub|q>> and the
-  preceding form bounds.
-
-  There is also an exact reconstruction displaying a Gaussian elliptically
-  regularized term without this additional assumption. Integrating the scale
-  SDE at fixed cutoff gives
-
-  <\equation>
-    <label|eq:future-noise-reconstruction>\<varphi\>=X<rsub|q><rsup|h>+\<cal-D\><rsub|q>+\<cal-G\><rsub|q>,<space|2em>\<cal-D\><rsub|q>=<big|int><rsub|q><rsup|\<infty\>>C<rsub|t><rsup|2>*F<rsub|t><around|(|X<rsub|t><rsup|h>|)>*\<mathd\>t,<space|2em>\<cal-G\><rsub|q>=<big|int><rsub|q><rsup|\<infty\>>C<rsub|t>*\<mathd\>W<rsub|t>.
-  </equation>
-
-  Here <math|\<cal-G\><rsub|q>> is Gaussian, independent of the past at
-  <math|q>, with covariance <math|<big|int><rsub|q><rsup|\<infty\>>C<rsub|t><rsup|2>*\<mathd\>t=C<rsub|q>>.
-  Consequently
-
-  <\equation*>
-    N<rsub|q>=\<cal-G\><rsub|q>+\<cal-D\><rsub|q>-\<bbb-E\><around|[|\<cal-D\><rsub|q>\<mid\>X<rsub|q><rsup|h>|]>.
-  </equation*>
-
-  The drift fluctuation is correlated with <math|\<cal-G\><rsub|q>> and
-  cannot be omitted. Uniform spatial estimates for this fluctuation provide
-  an alternative to the Hessian estimate above. At fixed cutoff the integrals
-  are well defined; taking a continuum limit in the drift integral requires
-  further estimates. For a Fourier block at frequency <math|2<rsup|j>>, the
-  Gaussian term alone has pointwise variance bounded by
-  <math|C*2<rsup|3*j>/<around|(|q+2<rsup|2*\<sigma\>*j>|)>>, displaying the
-  expected elliptic regularization. Better Gaussian regularity alone does not
-  upgrade the quartic exponent of the full norm: the spatial source cost
-  identified in the preceding remark must also be improved.
-
-  <section|Quadratic norm tilts and the elliptic Sobolev
-  threshold><label|sec:elliptic-norm-tilt>
-
-  The pointwise conditional Hessian bound<nbsp><eqref|eq:innovation-missing-hessian>
-  is unnecessary for the Sobolev norm. An averaged covariance identity
-  suffices. We first extend the existing closure to positive quadratic tilts,
-  and then gain spatial regularity of the remainder under those same laws.
-  This section concerns a fixed torus; its constants may depend on the
-  volume.
-
-  Fix <math|\<rho\>\<gtr\>3/2-\<sigma\>=<around|(|3-s|)>/2>, and set
-
-  <\equation*>
-    B<rsub|N>=<around|(|I-\<Delta\><rsub|N>|)><rsup|-\<rho\>>,<space|2em>H<rsub|N><around|(|\<varphi\>|)>=<around|\<langle\>|\<varphi\>,B<rsub|N>*\<varphi\>|\<rangle\>>,
-  </equation*>
-
-  <\equation*>
-    \<cal-Z\><rsub|N><around|(|\<theta\>|)>=\<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|\<theta\>*H<rsub|N>>,<space|2em>\<mathd\>\<nu\><rsub|N><rsup|\<theta\>>=\<cal-Z\><rsub|N><around|(|\<theta\>|)><rsup|-1>*e<rsup|\<theta\>*H<rsub|N>>*\<mathd\>\<nu\><rsub|N>.
-  </equation*>
-
-  All these objects are first defined at finite cutoff. The positive quartic
-  terminal interaction makes <math|\<cal-Z\><rsub|N><around|(|\<theta\>|)>>
-  finite for every <math|\<theta\>\<geqslant\>0>. The operator
-  <math|B<rsub|N>> is positive self-adjoint and an <math|L<rsup|\<infty\>>>
-  contraction, by its positive heat-kernel representation. It commutes with
-  <math|K<rsub|q<rsub|0>>> and <math|C<rsub|q>>. The form <math|H<rsub|N>> is
-  uniformly equivalent to the squared <math|H<rsup|-\<rho\>>> norm of Fourier
-  interpolation. The constants below are independent of <math|N,\<theta\>>.
-
-  <\lemma>
-    <dueto|Quadratic tilt with the original
-    force><label|lem:quadratic-source>For <math|\<theta\>\<gtr\>0> introduce
-    a finite-dimensional Gaussian source <math|f\<sim\>\<mu\><rsup|2*\<theta\>*B<rsub|N>>>
-    and the joint endpoint law
-
-    <\equation*>
-      <frac|e<rsup|<around|\<langle\>|f,\<varphi\>|\<rangle\>>>|\<cal-Z\><rsub|N><around|(|\<theta\>|)>>*\<nu\><rsub|N>*<around|(|\<mathd\>\<varphi\>|)>*\<mu\><rsup|2*\<theta\>*B<rsub|N>>*<around|(|\<mathd\>f|)>.
-    </equation*>
-
-    Its endpoint marginal is <math|\<nu\><rsub|N><rsup|\<theta\>>>.
-    Conditional on <math|f>, use the source scale process of
-    Lemma<nbsp><reference|lem:source-identity>. The resulting process
-    <math|X> has the original drift <math|C<rsub|q><rsup|2>*F<rsub|q><around|(|X<rsub|q>|)>>,
-    with <math|f> included in its initial sigma-field. Put
-    <math|Y<rsub|q><rsup|0>=y<rsub|q><around|(|X<rsub|q>|)>> and
-    <math|Z<rsub|q>=C<rsub|q>*\<frak-e\><rsub|q><around|(|X<rsub|q>|)>>.
-    There is a noise <math|\<chi\><rsub|q>> such that
-
-    <\equation>
-      <label|eq:quadratic-field><around|(|K<rsub|q<rsub|0>>-2*\<theta\>*B<rsub|N>|)>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>=<math-ss|P><rsub|q>\<chi\><rsub|q>+\<cal-R\><rsub|q><math-ss|P><rsub|q><around*|(|C<rsub|q>*h<rsub|q><rsup|c><around|(|X<rsub|q>|)>+Z<rsub|q>|)>,<space|2em><math-ss|P><rsub|q>=I+2*\<theta\>*B<rsub|N>/\<cal-R\><rsub|q>.
-    </equation>
-
-    For <math|q\<geqslant\>q<rsub|0>+c*<around|(|1+\<theta\>|)>>, convex
-    noise estimates for <math|\<chi\><rsub|q>> hold with a Gaussian
-    covariance bounded by <math|C*q*I>; the same is true of
-    <math|<math-ss|P><rsub|q>\<chi\><rsub|q>>.
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:quadratic-source>>
     Integrating out <math|f> gives <math|e<rsup|\<theta\>*H<rsub|N><around|(|\<varphi\>|)>>>.
     The conditional endpoint law given <math|f> is the usual linear-source
     law, so no force coefficients or counterterms change. At time <math|q>
@@ -3602,28 +4142,9 @@
 
     Multiplication by <math|<around|(|I-L<rsub|q>|)><rsup|-1>=<math-ss|P><rsub|q>>
     proves<nbsp><eqref|eq:quadratic-field>.
-  </proof>
+  </proof-of>
 
-  <\lemma>
-    <dueto|Closure uniformly under quadratic
-    tilts><label|lem:quadratic-closure>There is a fixed sufficiently large
-    <math|C<rsub|0>> such that, for <math|q\<geqslant\>q<rsub|\<theta\>>\<assign\>q<rsub|\<ast\>>+C<rsub|0>*<around|(|1+\<theta\>|)>>
-    and every finite <math|p>,
-
-    <\equation>
-      <label|eq:quadratic-closure><around|\<\|\|\>|Z<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>*\<varkappa\><rsub|q>,<space|2em><around|\<\|\|\>|X<rsub|q>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>/r<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*L<rsup|\<infty\>>>\<leqslant\>C<rsub|p>.
-    </equation>
-
-    For every fixed sufficiently small threshold <math|d<rsub|0>\<gtr\>0>,
-    every finite <math|p,d> and every <math|b\<gtr\>0>, increasing
-    <math|C<rsub|0>,q<rsub|\<ast\>>> if necessary,
-
-    <\equation>
-      <label|eq:quadratic-rare-fields><around|\<\|\|\>|<around|(|1+<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>/r<rsub|q>|)><rsup|d>*<with|math-font|Bbb|1><rsub|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|\<infty\>>\<gtr\>d<rsub|0>*r<rsub|q>>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\>C<rsub|p,d,b>*\<varkappa\><rsub|q><rsup|b>.
-    </equation>
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:quadratic-closure>>
     Put <math|\<zeta\><rsub|q>=C<rsub|q><math-ss|P><rsub|q>\<chi\><rsub|q>>
     and subtract it from<nbsp><eqref|eq:quadratic-field>. The equation for
     <math|v=Y<rsub|q><rsup|0>-\<zeta\><rsub|q>> is
@@ -3669,23 +4190,9 @@
     tail estimate. The same coercive inequality controls polynomial field
     factors on these events. Apply Hölder and Markov with a sufficiently high
     finite moment to obtain any prescribed <math|b>.
-  </proof>
+  </proof-of>
 
-  For <math|0\<less\>\<upsilon\>\<less\>1>, use the lattice
-  <math|C<rsup|\<upsilon\>>> norm defined by the supremum and spatial
-  difference quotients, with torus distance. All its constants below are
-  uniform in the mesh.
-
-  <\lemma>
-    <dueto|Spatial regularity of the smoothed
-    remainder><label|lem:remainder-holder-tilt>For
-    <math|0\<less\>\<upsilon\>\<less\>s-3/2> and every finite <math|p>, under
-    the joint quadratic-tilt law and for <math|q\<geqslant\>q<rsub|\<theta\>>>,
-
-    <align|<tformat|<table|<row|<cell|<around|\<\|\|\>|X<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>+<around|\<\|\|\>|Y<rsub|q><rsup|0>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>,<eq-number><label|eq:tilted-field-holder>>>|<row|<cell|<around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*C<rsup|\<upsilon\>>>>|<cell|\<leqslant\>C<rsub|p,\<upsilon\>>*r<rsub|q>*q<rsup|\<upsilon\>/s>*\<varkappa\><rsub|q>.<eq-number><label|eq:tilted-remainder-holder>>>>>>
-  </lemma>
-
-  <\proof>
+  <\proof-of|of Lemma<nbsp><reference|lem:remainder-holder-tilt>>
     The free heat-kernel estimates imply <math|<around|\<\|\|\>|C<rsub|q>|\<\|\|\>><rsub|L<rsup|\<infty\>>\<to\>C<rsup|\<upsilon\>>>\<leqslant\>C*q<rsup|\<upsilon\>/s-1>>
     for <math|\<upsilon\>\<less\>s>. Gaussian Fourier-block or increment
     estimates, and the noise comparison above, give
@@ -3810,30 +4317,9 @@
     by<nbsp><eqref|eq:holder-propagator> and<nbsp><eqref|eq:tilted-field-holder>.
     Thus neither the stronger endpoint norm nor a pointwise remainder Hessian
     bound has been assumed.
-  </proof>
+  </proof-of>
 
-  <\theorem>
-    <dueto|Quartic exponential integrability at the elliptic Sobolev
-    threshold><label|thm:quartic-sharp-sobolev>For every
-    <math|\<rho\>\<gtr\>3/2-\<sigma\>>, there are
-    <math|\<beta\><rsub|\<rho\>>,C<rsub|\<rho\>>\<gtr\>0> such that, on the
-    fixed torus,
-
-    <\equation>
-      <label|eq:quartic-sharp-sobolev>sup<rsub|N>
-      \<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|\<beta\><rsub|\<rho\>><around|\<\|\|\>|\<varphi\><rsub|N>|\<\|\|\>><rsub|H<rsup|-\<rho\>>><rsup|4>>\<leqslant\>C<rsub|\<rho\>>.
-    </equation>
-
-    This holds for Fourier and cell interpolation and passes to the continuum
-    UV law. More precisely,
-
-    <\equation>
-      <label|eq:quadratic-norm-laplace>log
-      \<bbb-E\><rsub|\<nu\><rsub|N>>*e<rsup|\<theta\>*H<rsub|N>>\<leqslant\>C<rsub|\<rho\>>*<around|(|\<theta\>+\<theta\><rsup|2>|)>,<space|2em>\<theta\>\<geqslant\>0.
-    </equation>
-  </theorem>
-
-  <\proof>
+  <\proof-of|of Theorem<nbsp><reference|thm:quartic-sharp-sobolev>>
     Choose
 
     <\equation*>
@@ -3927,53 +4413,11 @@
     proves the cell assertion as well. Finally finite Fourier sums and lower
     semicontinuity pass the bound to the UV law. A slightly smaller
     admissible exponent also gives tightness in every stated Sobolev space.
-  </proof>
+  </proof-of>
 
-  The result reaches the Gaussian spatial Sobolev threshold with an arbitrary
-  strict loss and retains the fourth exponential power. It strengthens the
-  Sobolev part of Theorem<nbsp><reference|thm:quartic-spatial>. It does not
-  improve the negative Hölder exponent there: the present argument uses a
-  spatially averaged covariance trace. No infinite-volume uniformity for the
-  stronger Sobolev estimate is asserted in this section.
+  <section|Proofs of the Dyson\USchwinger equations><label|sec:proofs-ds>
 
-  <section|Dyson\USchwinger equations at every scale><label|sec:scale-ds>
-
-  We first work at finite cutoff, with the physical lattice pairing.
-  Directions and tests are real and vector-valued. A cylinder function is a
-  smooth function of finitely many pairings with deterministic tests.
-  Initially it and its first derivatives are bounded; polynomial growth is
-  allowed whenever the moments appearing below are finite. Write
-  <math|\<mathD\><rsub|v>> for the directional derivative in the field
-  variable. The endpoint source <math|b> is deterministic, and
-  <math|\<nu\><rsub|N><rsup|b>\<propto\>e<rsup|<around|\<langle\>|b,\<varphi\>|\<rangle\>>>*\<nu\><rsub|N>>.
-  The source convention is that of Lemma<nbsp><reference|lem:source-identity>:
-  the force is the original <math|F<rsub|q>>, and
-  <math|X<rsub|q<rsub|0>><rsup|b>=C*b>. Set <math|X<rsup|0>=\<Phi\>>.
-
-  <subsection|The marginal identity and the correlation hierarchy>
-
-  <\proposition>
-    <dueto|Exact finite-cutoff scale equation><label|prop:scale-ds>For every
-    <math|q\<gtr\>q<rsub|0>> and deterministic direction <math|h>,
-
-    <align|<tformat|<table|<row|<cell|\<bbb-E\><rsub|b>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|X<rsub|q><rsup|b>|)>>|<cell|=\<bbb-E\><rsub|b><around*|[|G<around|(|X<rsub|q><rsup|b>|)><around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>|]>,<eq-number><label|eq:scale-ds>>>|<row|<cell|\<omega\><rsub|q><rsup|b>>|<cell|=K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b.<eq-number><label|eq:scale-ds-force>>>>>>
-
-    Equivalently, for every direction <math|v>,
-
-    <\equation*>
-      \<bbb-E\><rsub|b>*\<mathD\><rsub|v>G<around|(|X<rsub|q><rsup|b>|)>=\<bbb-E\><rsub|b><around*|[|G<around|(|X<rsub|q><rsup|b>|)><around|\<langle\>|v,Q<rsub|q><rsup|-1>*<around|(|X<rsub|q><rsup|b>-C*b|)>-F<rsub|q><around|(|X<rsub|q><rsup|b>|)>|\<rangle\>>|]>.
-    </equation*>
-
-    In particular, for <math|G<around|(|x|)>=<big|prod><rsub|i=1><rsup|k><around|\<langle\>|x,f<rsub|i>|\<rangle\>>>,
-
-    <\equation>
-      <label|eq:scale-ds-hierarchy>\<bbb-E\><rsub|b>*<around*|[|<around|\<langle\>|h,K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b|\<rangle\>>*<big|prod><rsub|i=1><rsup|k><around|\<langle\>|X<rsub|q><rsup|b>,f<rsub|i>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k><around|\<langle\>|J<rsub|q>*h,f<rsub|i>|\<rangle\>>*\<bbb-E\><rsub|b>*<big|prod><rsub|j\<ne\>i><around|\<langle\>|X<rsub|q><rsup|b>,f<rsub|j>|\<rangle\>>.
-    </equation>
-
-    The empty-product case says <math|\<bbb-E\><rsub|b>*\<omega\><rsub|q><rsup|b>=0>.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:scale-ds>>
     The marginal density relative to Lebesgue measure is proportional to
 
     <\equation*>
@@ -3992,67 +4436,9 @@
     endpoint tails and the independent Gaussian bridge give all polynomial
     moments needed to remove compact cutoffs on the test function. No Hessian
     is commuted through <math|J<rsub|q>> or <math|C<rsub|q>>.
-  </proof>
+  </proof-of>
 
-  For example, taking <math|G<around|(|x|)>=e<rsup|<around|\<langle\>|j,x|\<rangle\>>>>
-  gives the generating-functional form of the same hierarchy:
-
-  <\equation*>
-    \<bbb-E\><rsub|b>*<around*|[|e<rsup|<around|\<langle\>|j,X<rsub|q><rsup|b>|\<rangle\>>>*<around|\<langle\>|h,K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-J<rsub|q>*F<rsub|q><around|(|X<rsub|q><rsup|b>|)>-b|\<rangle\>>|]>=<around|\<langle\>|j,J<rsub|q>*h|\<rangle\>>*\<bbb-E\><rsub|b>*e<rsup|<around|\<langle\>|j,X<rsub|q><rsup|b>|\<rangle\>>>.
-  </equation*>
-
-  Linear exponential moments are finite at fixed cutoff, so this identity may
-  be differentiated in the source <math|j>. The force here is the full
-  effective force. Replacing it by a bare cubic at finite <math|q> would
-  change the equation.
-
-  <subsection|A common bridge and compatibility across scales>
-
-  The bridge can be realized simultaneously at all scales. Let
-  <math|B<rsub|\<cal-R\><rsub|q>>> be spatial white Brownian motion,
-  independent of an endpoint <math|\<varphi\>\<sim\>\<nu\><rsub|N><rsup|b>>.
-  It is an auxiliary Brownian motion, not the driving Brownian motion
-  <math|W> in<nbsp><eqref|eq:exact>. Then
-
-  <\equation>
-    <label|eq:ds-common-bridge>X<rsub|q><rsup|b>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+b+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<omega\><rsub|q><rsup|b>=\<bbb-E\><rsub|b><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>X<rsub|q><rsup|b>|]>.
-  </equation>
-
-  Indeed the conditional mean is <math|J<rsub|q>*\<varphi\>+C<rsub|q>*b>,
-  and, for <math|q\<leqslant\>t>,
-
-  <\equation*>
-    <math-up|Cov><around|(|C<rsub|q>*B<rsub|\<cal-R\><rsub|q>>,C<rsub|t>*B<rsub|\<cal-R\><rsub|t>>|)>=\<cal-R\><rsub|q>*C<rsub|q>*C<rsub|t>=Q<rsub|q>-J<rsub|q>*C*J<rsub|t>.
-  </equation*>
-
-  These are exactly the conditional covariances of the Gaussian path given
-  its endpoint. Tilting the endpoint preserves this bridge.
-
-  <\theorem>
-    <dueto|Multiscale hierarchy and martingale
-    consistency><label|thm:multiscale-ds>Let
-    <math|q<rsub|0>\<less\>q<rsub|1>\<leqslant\>\<cdots\>\<leqslant\>q<rsub|k>\<leqslant\>t>,
-    and let <math|G=G*<around|(|X<rsub|q<rsub|1>><rsup|b>,\<ldots\>,X<rsub|q<rsub|k>><rsup|b>|)>>
-    be a smooth cylinder function of these fields. Then
-
-    <\equation>
-      <label|eq:multiscale-ds>\<bbb-E\><rsub|b>*<around|[|G*<around|\<langle\>|h,\<omega\><rsub|t><rsup|b>|\<rangle\>>|]>=<big|sum><rsub|i=1><rsup|k>\<bbb-E\><rsub|b>*<around|[|\<mathD\><rsup|<around|(|i|)>><rsub|J<rsub|q<rsub|i>>*h>G|]>.
-    </equation>
-
-    Consequently <math|\<omega\><rsub|q><rsup|b>> is a mean-zero martingale
-    in the filtration <math|\<cal-F\><rsub|q><rsup|X>=\<sigma\>*<around|(|X<rsub|u><rsup|b>:q<rsub|0>\<leqslant\>u\<leqslant\>q|)>>,
-    and
-
-    <\equation>
-      <label|eq:ds-noise-bound>\<bbb-E\><rsub|b><around|\||<around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>|\|><rsup|2>\<leqslant\>\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>,<space|2em>\<bbb-E\><rsub|b>*e<rsup|<around|\<langle\>|h,\<omega\><rsub|q><rsup|b>|\<rangle\>>>\<leqslant\>e<rsup|\<cal-R\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>/2>.
-    </equation>
-
-    For a product of linear field observables at the indicated scales, the
-    right side of<nbsp><eqref|eq:multiscale-ds> is the sum of products with
-    one observable removed, weighted by <math|<around|\<langle\>|J<rsub|q<rsub|i>>*h,f<rsub|i>|\<rangle\>>>.
-  </theorem>
-
-  <\proof>
+  <\proof-of|of Theorem<nbsp><reference|thm:multiscale-ds>>
     Put <math|<math-ss|O><rsub|u>=C<rsub|u><rsup|-1>*X<rsub|u><rsup|b>-b=\<cal-R\><rsub|u>*\<varphi\>+B<rsub|\<cal-R\><rsub|u>>>.
     For every <math|u\<leqslant\>t>,
 
@@ -4080,86 +4466,33 @@
     Conditional Jensen applied to<nbsp><eqref|eq:ds-common-bridge>
     gives<nbsp><eqref|eq:ds-noise-bound>. Polynomial tests follow by
     truncation and the endpoint and Gaussian moment bounds.
-  </proof>
+  </proof-of>
 
-  There is also a direct check from the Polchinski equation. At finite cutoff
-  Itô's formula gives <math|\<mathd\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>=\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>*C<rsub|q>*\<mathd\>W<rsub|q>>.
-  Since <math|\<partial\><rsub|q>*J<rsub|q>=K<rsub|q<rsub|0>>*C<rsub|q><rsup|2>>,
-  the drift cancels in<nbsp><eqref|eq:scale-ds-force>, leaving
-
-  <\equation>
-    <label|eq:ds-martingale-integrand>\<mathd\>\<omega\><rsub|q><rsup|b>=<around|(|K<rsub|q<rsub|0>>*C<rsub|q>-J<rsub|q>*\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>*C<rsub|q>|)>*\<mathd\>W<rsub|q>.
-  </equation>
-
-  For each deterministic <math|h>, Itô isometry
-  and<nbsp><eqref|eq:ds-noise-bound> imply the cutoff-uniform estimate
-
-  <\equation*>
-    \<bbb-E\><rsub|b>*<big|int><rsub|q<rsub|0>><rsup|t><around|\<\|\|\>|C<rsub|q>*\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)><rsup|\<ast\>>*J<rsub|q>*h|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>q\<leqslant\>4*<around|(|t-q<rsub|0>|)><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>.
-  </equation*>
-
-  Here we used <math|<around|\<\|\|\>|C<rsub|q>*K<rsub|q<rsub|0>>*h|\<\|\|\>><rsub|2>\<leqslant\><around|\<\|\|\>|h|\<\|\|\>><rsub|2>>
-  and <math|\<omega\><rsub|q<rsub|0>><rsup|b>=0>. This controls the smoothed
-  force-martingale integrand, not the unsmoothed Hessian of the effective
-  potential.
-
-  <subsection|The flowing cubic and the clipping error>
-
-  For clarity take <math|b=0> here. Write
-  <math|Y<rsub|q><rsup|0>=y<rsub|q><around|(|\<Phi\><rsub|q>|)>> and
-  <math|Z<rsub|q>=C<rsub|q>*<around|(|F<rsub|q>-f<rsub|q><rsup|c>|)><around|(|\<Phi\><rsub|q>|)>>
-  as before. Substituting<nbsp><eqref|eq:elliptic-new>
-  into<nbsp><eqref|eq:scale-ds> gives the exact coercive form
-
-  <\equation>
-    <label|eq:ds-cubic-exact>\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>-\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>-\<cal-R\><rsub|q>*Z<rsub|q>|\<rangle\>>|]>=\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>.
-  </equation>
-
-  In particular, for <math|q\<geqslant\>q<rsub|\<ast\>>> and
-  <math|1\<less\>p\<less\>\<infty\>>, with
-  <math|p<rprime|'>=p/<around|(|p-1|)>>,
-
-  <align|<tformat|<table|<row|<cell|>|<cell|<around*|\||\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,K<rsub|q<rsub|0>>*Y<rsub|q><rsup|0>+\<lambda\><around|\||Y<rsub|q><rsup|0>|\|><rsup|2>*Y<rsub|q><rsup|0>-\<cal-R\><rsub|q>*C<rsub|q>*h<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>-\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>|\|><eq-number>>>|<row|<cell|>|<cell|<space|20mm>\<leqslant\>C<rsub|p>*\<cal-R\><rsub|q>*r<rsub|q>*\<varkappa\><rsub|q><around|\<\|\|\>|h|\<\|\|\>><rsub|1><around|\<\|\|\>|G<around|(|\<Phi\><rsub|q>|)>|\<\|\|\>><rsub|L<rsup|p<rprime|'>>>.<eq-number><label|eq:ds-clipping-error>>>>>>
-
-  This is Hölder's inequality and<nbsp><eqref|eq:remainder-final>. For
-  bounded <math|G> the error tends to zero, since
-  <math|\<cal-R\><rsub|q>*r<rsub|q>*\<varkappa\><rsub|q>=O<around|(|q<rsup|3/2-\<ell\>*\<epsilon\>><around|(|log
-  q|)><rsup|D>|)>> and <math|\<ell\>*\<epsilon\>\<gtr\>2>. More generally it
-  tends to zero whenever the displayed <math|L<rsup|p<rprime|'>>> norm stays
-  bounded. The unclipped cubic and all retained counterterm contributions
-  remain in this identity. For a deterministic source, subtract <math|b> on
-  the left of<nbsp><eqref|eq:ds-cubic-exact>, and
-  use<nbsp><eqref|eq:source-rem> above its source-dependent scale. Multiscale
-  tests obey the same error bound when the force is inserted at the latest
-  scale <math|t>, with the sum of contact derivatives
-  in<nbsp><eqref|eq:multiscale-ds> on the right.
-
-  <subsection|The continuum hierarchy without differentiating a limit>
-
-  <\theorem>
-    <dueto|Fixed-volume continuum scale equations><label|thm:continuum-scale-ds>Let
-    <math|\<nu\>> be the fixed-torus limit of
-    Theorem<nbsp><reference|thm:finite-unique>, or any endpoint subsequential
-    limit with the moment bounds used there. Take
-    <math|\<varphi\>\<sim\>\<nu\>> and an independent cylindrical spatial
-    Brownian motion <math|B>. With the continuum operators
-    <math|K<rsub|q<rsub|0>>,C<rsub|q>,J<rsub|q>>, define
+  <\remark>
+    <dueto|A direct check from the Polchinski equation>There is also a direct
+    check from the Polchinski equation. At finite cutoff Itô's formula gives
+    <math|\<mathd\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>=\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>*C<rsub|q>*\<mathd\>W<rsub|q>>.
+    Since <math|\<partial\><rsub|q>*J<rsub|q>=K<rsub|q<rsub|0>>*C<rsub|q><rsup|2>>,
+    the drift cancels in<nbsp><eqref|eq:scale-ds-force>, leaving
 
     <\equation>
-      <label|eq:ds-continuum-definition>\<Phi\><rsub|q>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+B<rsub|\<cal-R\><rsub|q>>|)>,<space|2em>\<omega\><rsub|q>=\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>\<Phi\><rsub|q>|]>,<space|2em>J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>.
+      <label|eq:ds-martingale-integrand>\<mathd\>\<omega\><rsub|q><rsup|b>=<around|(|K<rsub|q<rsub|0>>*C<rsub|q>-J<rsub|q>*\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)>*C<rsub|q>|)>*\<mathd\>W<rsub|q>.
     </equation>
 
-    Then<nbsp><eqref|eq:scale-ds>,<nbsp><eqref|eq:scale-ds-hierarchy>,<nbsp><eqref|eq:multiscale-ds>
-    and<nbsp><eqref|eq:ds-noise-bound> hold with <math|b=0> and
-    <math|F<rsub|q>> replaced by <math|\<cal-F\><rsub|q>>, for smooth spatial
-    tests and cylinder functions with polynomial growth, including their
-    first derivatives. The force is a random distribution characterized by
-    these identities. Its correlation insertions are the limits of the
-    finite-cutoff Polchinski-force insertions. No classical differentiability
-    of a continuum <math|V<rsub|q>> is required.
-  </theorem>
+    For each deterministic <math|h>, Itô isometry
+    and<nbsp><eqref|eq:ds-noise-bound> imply the cutoff-uniform estimate
 
-  <\proof>
+    <\equation*>
+      \<bbb-E\><rsub|b>*<big|int><rsub|q<rsub|0>><rsup|t><around|\<\|\|\>|C<rsub|q>*\<mathD\>F<rsub|q><around|(|X<rsub|q><rsup|b>|)><rsup|\<ast\>>*J<rsub|q>*h|\<\|\|\>><rsub|2><rsup|2>*\<mathd\>q\<leqslant\>4*<around|(|t-q<rsub|0>|)><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2>.
+    </equation*>
+
+    Here we used <math|<around|\<\|\|\>|C<rsub|q>*K<rsub|q<rsub|0>>*h|\<\|\|\>><rsub|2>\<leqslant\><around|\<\|\|\>|h|\<\|\|\>><rsub|2>>
+    and <math|\<omega\><rsub|q<rsub|0>><rsup|b>=0>. This controls the
+    smoothed force-martingale integrand, not the unsmoothed Hessian of the
+    effective potential.
+  </remark>
+
+  <\proof-of|of Theorem<nbsp><reference|thm:continuum-scale-ds>>
     For any <math|r\<gtr\>3/2>, <math|B<rsub|\<cal-R\><rsub|q>>> is a
     square-integrable <math|H<rsup|-r>>-valued random variable. Define its
     conditional expectation in that Hilbert space; the definitions for
@@ -4199,48 +4532,36 @@
     insertion at <math|t> against observables at scales at most <math|t>. In
     particular we have not passed conditional expectations through weak
     convergence or assumed convergence of <math|\<mathD\>F<rsub|N,q>>.
-  </proof>
+  </proof-of>
 
-  The same continuum construction works with a smooth deterministic source
-  <math|b>: take <math|\<varphi\>\<sim\>\<nu\><rsup|b>\<propto\>e<rsup|<around|\<langle\>|b,\<varphi\>|\<rangle\>>>*\<nu\>>,
-  put <math|X<rsub|q><rsup|b>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+b+B<rsub|\<cal-R\><rsub|q>>|)>>,
-  and define <math|J<rsub|q>*\<cal-F\><rsub|q><rsup|b>=K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-b-\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>X<rsub|q><rsup|b>|]>>.
-  The source moment bounds justify the limit. In fact this is the same force
-  as in the source-free construction, in the sense of versions under their
-  equivalent marginals. To see this without assuming a continuum Lebesgue
-  density, condition on <math|\<varphi\>> and translate the Gaussian
-  <math|B<rsub|\<cal-R\><rsub|q>>> by <math|b>. The joint Radon\UNikodym
-  factor relative to the source-free <math|<around|(|\<varphi\>,B<rsub|\<cal-R\><rsub|q>>|)>>
-  law is
-
-  <\equation*>
-    <frac|1|\<bbb-E\><rsub|\<nu\>>*e<rsup|<around|\<langle\>|b,\<varphi\>|\<rangle\>>>>*exp
-    <around|{|\<cal-R\><rsub|q><rsup|-1>*<around|\<langle\>|b,C<rsub|q><rsup|-1>*\<Phi\><rsub|q>|\<rangle\>>-<around|\<\|\|\>|b|\<\|\|\>><rsub|2><rsup|2>/<around|(|2*\<cal-R\><rsub|q>|)>|}>.
-  </equation*>
-
-  It depends only on <math|\<Phi\><rsub|q>>. Thus the conditional endpoint
-  law given the scale field is unchanged, and its conditional noise mean
-  shifts by <math|-b>. Substitution in the defining equation gives
-  <math|\<cal-F\><rsub|q><rsup|b>=\<cal-F\><rsub|q>> almost surely under the
-  source marginal. All sourced versions of the hierarchy consequently have
-  the same effective force, as at finite cutoff.
-
-  <\proposition>
-    <dueto|Continuum clipped-force remainder>At each fixed
-    <math|q\<geqslant\>q<rsub|\<ast\>>>, the continuum force
-    in<nbsp><eqref|eq:ds-continuum-definition> has a version such that
+  <\remark>
+    <dueto|The sourced continuum force>The same continuum construction works
+    with a smooth deterministic source <math|b>: take
+    <math|\<varphi\>\<sim\>\<nu\><rsup|b>\<propto\>e<rsup|<around|\<langle\>|b,\<varphi\>|\<rangle\>>>*\<nu\>>,
+    put <math|X<rsub|q><rsup|b>=C<rsub|q>*<around|(|\<cal-R\><rsub|q>*\<varphi\>+b+B<rsub|\<cal-R\><rsub|q>>|)>>,
+    and define <math|J<rsub|q>*\<cal-F\><rsub|q><rsup|b>=K<rsub|q<rsub|0>>*X<rsub|q><rsup|b>-b-\<bbb-E\><around|[|B<rsub|\<cal-R\><rsub|q>>\<mid\>X<rsub|q><rsup|b>|]>>.
+    The source moment bounds justify the limit. In fact this is the same
+    force as in the source-free construction, in the sense of versions under
+    their equivalent marginals. To see this without assuming a continuum
+    Lebesgue density, condition on <math|\<varphi\>> and translate the
+    Gaussian <math|B<rsub|\<cal-R\><rsub|q>>> by <math|b>. The joint
+    Radon\UNikodym factor relative to the source-free
+    <math|<around|(|\<varphi\>,B<rsub|\<cal-R\><rsub|q>>|)>> law is
 
     <\equation*>
-      Z<rsub|q>=C<rsub|q>*<around*|(|\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>-f<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>|)>,<space|2em><around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|L<rsup|p>*<around|(|\<Omega\>;L<rsup|\<infty\>>|)>>\<leqslant\>C<rsub|p>*r<rsub|q>*\<varkappa\><rsub|q>.
+      <frac|1|\<bbb-E\><rsub|\<nu\>>*e<rsup|<around|\<langle\>|b,\<varphi\>|\<rangle\>>>>*exp
+      <around|{|\<cal-R\><rsub|q><rsup|-1>*<around|\<langle\>|b,C<rsub|q><rsup|-1>*\<Phi\><rsub|q>|\<rangle\>>-<around|\<\|\|\>|b|\<\|\|\>><rsub|2><rsup|2>/<around|(|2*\<cal-R\><rsub|q>|)>|}>.
     </equation*>
 
-    The fixed-scale coefficients in <math|f<rsub|q><rsup|c>> are their
-    continuum limits. Equations<nbsp><eqref|eq:ds-cubic-exact>
-    and<nbsp><eqref|eq:ds-clipping-error> therefore also hold in the
-    continuum.
-  </proposition>
+    It depends only on <math|\<Phi\><rsub|q>>. Thus the conditional endpoint
+    law given the scale field is unchanged, and its conditional noise mean
+    shifts by <math|-b>. Substitution in the defining equation gives
+    <math|\<cal-F\><rsub|q><rsup|b>=\<cal-F\><rsub|q>> almost surely under
+    the source marginal. All sourced versions of the hierarchy consequently
+    have the same effective force, as at finite cutoff.
+  </remark>
 
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:continuum-clipped>>
     Fix <math|0\<less\>\<upsilon\><rprime|'>\<less\>\<upsilon\>\<less\>s-3/2>.
     At <math|\<theta\>=0> there is no tilt and no source, and the proofs of
     Lemmas<nbsp><reference|lem:quadratic-closure>\U<reference|lem:remainder-holder-tilt>
@@ -4294,23 +4615,9 @@
     convergence of the finite-cutoff force as a function of its argument. The
     continuum tree equation and the same algebra as
     in<nbsp><eqref|eq:elliptic-new> now prove the asserted identities.
-  </proof>
+  </proof-of>
 
-  <\proposition>
-    <dueto|Local testing in infinite volume>For any translation-invariant
-    full-space endpoint limit constructed above, the common bridge defines
-    scale fields and noise observables obeying<nbsp><eqref|eq:scale-ds>
-    and<nbsp><eqref|eq:multiscale-ds> for compact smooth directions and
-    compactly tested cylinder observables. The corresponding effective-force
-    insertion is <math|\<cal-I\><rsub|q>=K<rsub|q<rsub|0>>*\<Phi\><rsub|q>-\<omega\><rsub|q>>,
-    representing <math|J<rsub|q>*\<cal-F\><rsub|q>>. The tested
-    finite-volume, finite-cutoff insertions converge to these identities
-    along the chosen endpoint subsequence. This assertion requires neither
-    uniqueness of that endpoint limit nor a global unweighted norm estimate
-    in infinite volume.
-  </proposition>
-
-  <\proof>
+  <\proof-of|of Proposition<nbsp><reference|prop:local-testing>>
     Lemma<nbsp><reference|lem:uniform-test-tails> defines
     <math|\<varphi\>*<around|(|C<rsub|q>*f|)>> for compact smooth <math|f>,
     by spatial truncation in every finite <math|L<rsup|p>>, uniformly along
@@ -4374,38 +4681,34 @@
     both its right-hand terms to the endpoint subsequential limit,
     identifying the force insertion. No infinite-volume density or functional
     determinant is used in this passage.
-  </proof>
+  </proof-of>
 
-  <subsection|The endpoint equation and the order of limits>
+  <\proof-of|of Proposition<nbsp><reference|prop:endpoint>>
+    For a fixed smooth cylinder <math|G> and smooth <math|h>, rearranging the
+    continuum scale identity gives
 
-  For a fixed smooth cylinder <math|G> and smooth <math|h>, rearranging the
-  continuum scale identity gives
+    <\equation*>
+      \<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,-J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>=\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>-\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|\<Phi\><rsub|q>,K<rsub|q<rsub|0>>*h|\<rangle\>>|]>.
+    </equation*>
 
-  <\equation*>
-    \<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,-J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>=\<bbb-E\>*\<mathD\><rsub|J<rsub|q>*h>G<around|(|\<Phi\><rsub|q>|)>-\<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|\<Phi\><rsub|q>,K<rsub|q<rsub|0>>*h|\<rangle\>>|]>.
-  </equation*>
+    As <math|q\<to\>\<infty\>>, <math|J<rsub|q>*h\<to\>h> smoothly and
+    <math|\<Phi\><rsub|q>\<to\>\<varphi\>> on every smooth test in every
+    finite <math|L<rsup|p>>. For the latter claim use
+    <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+C<rsub|q>*B<rsub|\<cal-R\><rsub|q>>>,
+    the endpoint moments and <math|\<cal-R\><rsub|q>*<around|\<\|\|\>|C<rsub|q>*f|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>\<cal-R\><rsub|q><rsup|-1><around|\<\|\|\>|f|\<\|\|\>><rsub|2><rsup|2>>
+    for fixed <math|f>. Consequently<nbsp><eqref|eq:ds-endpoint-limit> holds.
 
-  As <math|q\<to\>\<infty\>>, <math|J<rsub|q>*h\<to\>h> smoothly and
-  <math|\<Phi\><rsub|q>\<to\>\<varphi\>> on every smooth test in every finite
-  <math|L<rsup|p>>. For the latter claim use
-  <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+C<rsub|q>*B<rsub|\<cal-R\><rsub|q>>>,
-  the endpoint moments and <math|\<cal-R\><rsub|q>*<around|\<\|\|\>|C<rsub|q>*f|\<\|\|\>><rsub|2><rsup|2>\<leqslant\>\<cal-R\><rsub|q><rsup|-1><around|\<\|\|\>|f|\<\|\|\>><rsub|2><rsup|2>>
-  for fixed <math|f>. Consequently
-
-  <\equation>
-    <label|eq:ds-endpoint-limit>lim<rsub|q\<to\>\<infty\>>
-    \<bbb-E\><around*|[|G<around|(|\<Phi\><rsub|q>|)><around|\<langle\>|h,-J<rsub|q>*\<cal-F\><rsub|q><around|(|\<Phi\><rsub|q>|)>|\<rangle\>>|]>=\<bbb-E\>*\<mathD\><rsub|h>G<around|(|\<varphi\>|)>-\<bbb-E\><around*|[|G<around|(|\<varphi\>|)><around|\<langle\>|\<varphi\>,K<rsub|q<rsub|0>>*h|\<rangle\>>|]>.
-  </equation>
-
-  At finite cutoff, letting <math|q\<to\>\<infty\>> instead gives the usual
-  equation with <math|-F<rsub|\<infty\>,N>=\<lambda\><around|\||\<varphi\><rsub|N>|\|><rsup|2>*\<varphi\><rsub|N>+\<mu\><rsub|N>*\<varphi\><rsub|N>>.
-  Its contact and kinetic terms converge as <math|N\<to\>\<infty\>>, giving
-  exactly the right side of<nbsp><eqref|eq:ds-endpoint-limit>. Thus both
-  orders of limits lead to the same tested identity. This identifies the
-  combined renormalized cubic correlation, including the mass counterterm; it
-  does not assert convergence of the bare cube or of the endpoint force as a
-  random distribution. All identities at positive scale precede this endpoint
-  passage and require no correlation inequalities or large physical mass.
+    At finite cutoff, letting <math|q\<to\>\<infty\>> instead gives the usual
+    equation with <math|-F<rsub|\<infty\>,N>=\<lambda\><around|\||\<varphi\><rsub|N>|\|><rsup|2>*\<varphi\><rsub|N>+\<mu\><rsub|N>*\<varphi\><rsub|N>>.
+    Its contact and kinetic terms converge as <math|N\<to\>\<infty\>>, giving
+    exactly the right side of<nbsp><eqref|eq:ds-endpoint-limit>. Thus both
+    orders of limits lead to the same tested identity. This identifies the
+    combined renormalized cubic correlation, including the mass counterterm;
+    it does not assert convergence of the bare cube or of the endpoint force
+    as a random distribution. All identities at positive scale precede this
+    endpoint passage and require no correlation inequalities or large
+    physical mass.
+  </proof-of>
 
   <new-page>
 
@@ -4451,217 +4754,255 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|I|2>>
-    <associate|auto-10|<tuple|1|7>>
-    <associate|auto-11|<tuple|6|8>>
-    <associate|auto-12|<tuple|7|10>>
-    <associate|auto-13|<tuple|8|12>>
-    <associate|auto-14|<tuple|III|15>>
-    <associate|auto-15|<tuple|9|15>>
-    <associate|auto-16|<tuple|10|16>>
-    <associate|auto-17|<tuple|11|18>>
-    <associate|auto-18|<tuple|12|19>>
-    <associate|auto-19|<tuple|13|21>>
+    <associate|auto-10|<tuple|5.2|6>>
+    <associate|auto-11|<tuple|6|7>>
+    <associate|auto-12|<tuple|6.1|7>>
+    <associate|auto-13|<tuple|1|8>>
+    <associate|auto-14|<tuple|6.2|8>>
+    <associate|auto-15|<tuple|6.3|9>>
+    <associate|auto-16|<tuple|6.4|10>>
+    <associate|auto-17|<tuple|7|12>>
+    <associate|auto-18|<tuple|7.1|12>>
+    <associate|auto-19|<tuple|7.2|12>>
     <associate|auto-2|<tuple|1|2>>
-    <associate|auto-20|<tuple|13.1|23>>
-    <associate|auto-21|<tuple|IV|25>>
-    <associate|auto-22|<tuple|14|25>>
-    <associate|auto-23|<tuple|15|25>>
-    <associate|auto-24|<tuple|16|28>>
-    <associate|auto-25|<tuple|V|32>>
-    <associate|auto-26|<tuple|17|32>>
-    <associate|auto-27|<tuple|17.1|33>>
-    <associate|auto-28|<tuple|18|35>>
-    <associate|auto-29|<tuple|19|37>>
-    <associate|auto-3|<tuple|2|3>>
-    <associate|auto-30|<tuple|20|39>>
-    <associate|auto-31|<tuple|21|43>>
-    <associate|auto-32|<tuple|21.1|43>>
-    <associate|auto-33|<tuple|21.2|44>>
-    <associate|auto-34|<tuple|21.3|45>>
-    <associate|auto-35|<tuple|21.4|45>>
-    <associate|auto-36|<tuple|21.5|48>>
-    <associate|auto-37|<tuple|21.13|49>>
-    <associate|auto-38|<tuple|21.13|49>>
-    <associate|auto-4|<tuple|II|4>>
-    <associate|auto-5|<tuple|3|4>>
-    <associate|auto-6|<tuple|4|5>>
-    <associate|auto-7|<tuple|4.1|5>>
-    <associate|auto-8|<tuple|4.2|6>>
-    <associate|auto-9|<tuple|5|6>>
-    <associate|bib-HS|<tuple|HS|49>>
-    <associate|eq:Kbounds|<tuple|8.2|12>>
-    <associate|eq:Kfourier|<tuple|12.5|19>>
-    <associate|eq:Wsol|<tuple|7.8|11>>
-    <associate|eq:Wsource|<tuple|7.7|11>>
-    <associate|eq:ZU|<tuple|12.6|20>>
-    <associate|eq:averaged-remainder-trace|<tuple|20.13|42>>
-    <associate|eq:b-bound|<tuple|12.2|19>>
-    <associate|eq:bilinear|<tuple|6.7|9>>
-    <associate|eq:bridge-approximation|<tuple|15.5|28>>
-    <associate|eq:bsde-new|<tuple|11.1|18>>
-    <associate|eq:cap|<tuple|8.1|12>>
-    <associate|eq:centered|<tuple|6.4|8>>
-    <associate|eq:coercive-bound|<tuple|10.2|17>>
-    <associate|eq:combined-weighted-defect|<tuple|13.7|24>>
-    <associate|eq:compose|<tuple|6.8|10>>
-    <associate|eq:counterterms|<tuple|7.3|10>>
-    <associate|eq:defect-global-derivative|<tuple|20.7|41>>
-    <associate|eq:defect-small-derivative|<tuple|20.6|41>>
-    <associate|eq:depth|<tuple|3.1|4>>
-    <associate|eq:ds-clipping-error|<tuple|21.10|45>>
-    <associate|eq:ds-common-bridge|<tuple|21.4|44>>
-    <associate|eq:ds-continuum-definition|<tuple|21.11|45>>
-    <associate|eq:ds-cubic-exact|<tuple|21.8|45>>
-    <associate|eq:ds-endpoint-limit|<tuple|21.13|48>>
-    <associate|eq:ds-force-insertion-limit|<tuple|21.12|46>>
-    <associate|eq:ds-martingale-integrand|<tuple|21.7|44>>
-    <associate|eq:ds-noise-bound|<tuple|21.6|44>>
-    <associate|eq:elliptic-new|<tuple|10.1|17>>
-    <associate|eq:endpoint|<tuple|14.1|25>>
-    <associate|eq:entropy|<tuple|12.7|20>>
-    <associate|eq:eta|<tuple|4.2|6>>
-    <associate|eq:exact|<tuple|4.1|5>>
-    <associate|eq:force-defect|<tuple|8.5|13>>
-    <associate|eq:free|<tuple|6.2|8>>
-    <associate|eq:free-difference|<tuple|6.3|8>>
-    <associate|eq:future-noise-reconstruction|<tuple|19.6|38>>
-    <associate|eq:grad|<tuple|6.6|9>>
-    <associate|eq:hder|<tuple|8.4|12>>
-    <associate|eq:hess|<tuple|8.3|12>>
-    <associate|eq:hierarchy|<tuple|7.13|11>>
-    <associate|eq:holder-propagator|<tuple|20.9|41>>
-    <associate|eq:induction|<tuple|7.9|11>>
-    <associate|eq:innovation-centered|<tuple|19.1|38>>
-    <associate|eq:innovation-correction-form|<tuple|19.4|38>>
-    <associate|eq:innovation-covariance|<tuple|19.3|38>>
-    <associate|eq:innovation-missing-hessian|<tuple|19.5|38>>
-    <associate|eq:localized-coercivity|<tuple|13.1|22>>
-    <associate|eq:localized-noise|<tuple|13.3|22>>
-    <associate|eq:localized-outer|<tuple|13.2|22>>
-    <associate|eq:localized-rem-final|<tuple|16.1|28>>
-    <associate|eq:marked-local-defect|<tuple|13.4|23>>
-    <associate|eq:multiscale-ds|<tuple|21.5|44>>
-    <associate|eq:nelson-noise|<tuple|4.3|6>>
-    <associate|eq:noise-tail|<tuple|10.5|17>>
-    <associate|eq:normal-bound|<tuple|12.4|19>>
-    <associate|eq:normal-constant|<tuple|12.3|19>>
-    <associate|eq:outer-reduction|<tuple|10.3|17>>
-    <associate|eq:outer-square|<tuple|10.4|17>>
-    <associate|eq:posterior-cubic|<tuple|15.2|25>>
-    <associate|eq:posterior-field|<tuple|15.1|25>>
-    <associate|eq:posterior-value|<tuple|15.3|25>>
-    <associate|eq:propagator|<tuple|11.2|18>>
-    <associate|eq:quadratic-closure|<tuple|20.2|40>>
-    <associate|eq:quadratic-field|<tuple|20.1|39>>
-    <associate|eq:quadratic-norm-laplace|<tuple|20.11|42>>
-    <associate|eq:quadratic-rare-fields|<tuple|20.3|40>>
-    <associate|eq:quartic-dyadic-point|<tuple|18.7|36>>
-    <associate|eq:quartic-holder|<tuple|18.5|36>>
-    <associate|eq:quartic-mixture|<tuple|17.9|34>>
-    <associate|eq:quartic-sharp-sobolev|<tuple|20.10|42>>
-    <associate|eq:quartic-sobolev-improved|<tuple|18.6|36>>
-    <associate|eq:quartic-test|<tuple|17.10|34>>
-    <associate|eq:quartic-weak-norm|<tuple|17.11|34>>
-    <associate|eq:reference-TV|<tuple|15.4|28>>
-    <associate|eq:remainder-final|<tuple|11.4|19>>
-    <associate|eq:residual|<tuple|8.7|13>>
-    <associate|eq:scalar-defect|<tuple|8.6|13>>
-    <associate|eq:scalar-ito|<tuple|12.1|19>>
-    <associate|eq:scale-ds|<tuple|21.1|43>>
-    <associate|eq:scale-ds-force|<tuple|21.2|43>>
-    <associate|eq:scale-ds-hierarchy|<tuple|21.3|43>>
-    <associate|eq:source|<tuple|7.1|10>>
-    <associate|eq:source-centered-response|<tuple|18.4|35>>
-    <associate|eq:source-cubic|<tuple|17.2|32>>
-    <associate|eq:source-endpoint|<tuple|17.7|33>>
-    <associate|eq:source-field|<tuple|17.1|32>>
-    <associate|eq:source-free-scale|<tuple|18.3|35>>
-    <associate|eq:source-laplace|<tuple|17.8|33>>
-    <associate|eq:source-moment|<tuple|17.5|33>>
-    <associate|eq:source-orlicz|<tuple|18.2|35>>
-    <associate|eq:source-rem|<tuple|17.4|33>>
-    <associate|eq:source-response|<tuple|17.6|33>>
-    <associate|eq:source-scale|<tuple|17.3|32>>
-    <associate|eq:source-test-norms|<tuple|18.1|35>>
-    <associate|eq:terminal-bounds|<tuple|9.1|15>>
-    <associate|eq:tilted-covariance-trace|<tuple|20.12|42>>
-    <associate|eq:tilted-defect-holder|<tuple|20.8|41>>
-    <associate|eq:tilted-field-holder|<tuple|20.4|40>>
-    <associate|eq:tilted-remainder-holder|<tuple|20.5|40>>
-    <associate|eq:trace|<tuple|6.5|9>>
-    <associate|eq:tree|<tuple|5.1|6>>
-    <associate|eq:tree-defect|<tuple|5.4|7>>
-    <associate|eq:tree-defect-weighted-Lip|<tuple|13.6|23>>
-    <associate|eq:tree-derivatives|<tuple|5.2|7>>
-    <associate|eq:tree-global|<tuple|5.3|7>>
-    <associate|eq:tree-scalar|<tuple|5.5|7>>
-    <associate|eq:uniform-tail-pairing|<tuple|16.3|30>>
-    <associate|eq:uniform-test-tails|<tuple|16.2|30>>
-    <associate|eq:vac-cancel|<tuple|8.8|13>>
-    <associate|eq:volterra|<tuple|11.3|18>>
-    <associate|eq:weighted-killing|<tuple|13.5|23>>
-    <associate|eq:zeta|<tuple|6.1|8>>
+    <associate|auto-20|<tuple|7.3|12>>
+    <associate|auto-21|<tuple|7.4|13>>
+    <associate|auto-22|<tuple|8|13>>
+    <associate|auto-23|<tuple|8.1|14>>
+    <associate|auto-24|<tuple|9|15>>
+    <associate|auto-25|<tuple|9.1|15>>
+    <associate|auto-26|<tuple|9.2|15>>
+    <associate|auto-27|<tuple|9.3|15>>
+    <associate|auto-28|<tuple|10|17>>
+    <associate|auto-29|<tuple|10.1|17>>
+    <associate|auto-3|<tuple|1|2>>
+    <associate|auto-30|<tuple|10.2|18>>
+    <associate|auto-31|<tuple|10.3|19>>
+    <associate|auto-32|<tuple|10.4|20>>
+    <associate|auto-33|<tuple|10.5|21>>
+    <associate|auto-34|<tuple|1|22>>
+    <associate|auto-35|<tuple|2|22>>
+    <associate|auto-36|<tuple|III|24>>
+    <associate|auto-37|<tuple|11|24>>
+    <associate|auto-38|<tuple|12|24>>
+    <associate|auto-39|<tuple|13|28>>
+    <associate|auto-4|<tuple|2|3>>
+    <associate|auto-40|<tuple|14|33>>
+    <associate|auto-41|<tuple|15|36>>
+    <associate|auto-42|<tuple|16|41>>
+    <associate|auto-43|<tuple|16.1|41>>
+    <associate|auto-44|<tuple|16.2|42>>
+    <associate|auto-45|<tuple|16.3|43>>
+    <associate|auto-46|<tuple|16.4|44>>
+    <associate|auto-47|<tuple|17|48>>
+    <associate|auto-48|<tuple|17.2|52>>
+    <associate|auto-49|<tuple|17.2|52>>
+    <associate|auto-5|<tuple|3|3>>
+    <associate|auto-6|<tuple|II|5>>
+    <associate|auto-7|<tuple|4|5>>
+    <associate|auto-8|<tuple|5|5>>
+    <associate|auto-9|<tuple|5.1|6>>
+    <associate|bib-HS|<tuple|HS|52>>
+    <associate|eq:Kbounds|<tuple|6.28|11>>
+    <associate|eq:Kfourier|<tuple|13.4|32>>
+    <associate|eq:Wsol|<tuple|6.21|10>>
+    <associate|eq:Wsource|<tuple|6.20|10>>
+    <associate|eq:ZU|<tuple|13.5|32>>
+    <associate|eq:averaged-remainder-trace|<tuple|16.12|47>>
+    <associate|eq:b-bound|<tuple|7.11|13>>
+    <associate|eq:bilinear|<tuple|6.12|9>>
+    <associate|eq:bridge-approximation|<tuple|15.2|38>>
+    <associate|eq:bsde-new|<tuple|7.7|12>>
+    <associate|eq:cap|<tuple|6.27|11>>
+    <associate|eq:centered|<tuple|6.9|9>>
+    <associate|eq:coercive-bound|<tuple|7.3|12>>
+    <associate|eq:combined-weighted-defect|<tuple|14.3|35>>
+    <associate|eq:compose|<tuple|6.13|9>>
+    <associate|eq:counterterms|<tuple|6.16|10>>
+    <associate|eq:defect-global-derivative|<tuple|16.8|46>>
+    <associate|eq:defect-small-derivative|<tuple|16.7|46>>
+    <associate|eq:depth|<tuple|4.1|5>>
+    <associate|eq:ds-clipping-error|<tuple|10.34|22>>
+    <associate|eq:ds-common-bridge|<tuple|10.29|22>>
+    <associate|eq:ds-continuum-definition|<tuple|10.35|22>>
+    <associate|eq:ds-cubic-exact|<tuple|10.32|22>>
+    <associate|eq:ds-endpoint-limit|<tuple|10.36|23>>
+    <associate|eq:ds-force-insertion-limit|<tuple|17.2|49>>
+    <associate|eq:ds-martingale-integrand|<tuple|17.1|48>>
+    <associate|eq:ds-noise-bound|<tuple|10.31|22>>
+    <associate|eq:elliptic-new|<tuple|7.2|12>>
+    <associate|eq:endpoint|<tuple|9.1|15>>
+    <associate|eq:entropy|<tuple|13.6|32>>
+    <associate|eq:eta|<tuple|5.2|6>>
+    <associate|eq:exact|<tuple|5.1|5>>
+    <associate|eq:force-defect|<tuple|6.31|11>>
+    <associate|eq:free|<tuple|6.7|8>>
+    <associate|eq:free-difference|<tuple|6.8|8>>
+    <associate|eq:future-noise-reconstruction|<tuple|10.18|20>>
+    <associate|eq:grad|<tuple|6.11|9>>
+    <associate|eq:hder|<tuple|6.30|11>>
+    <associate|eq:hess|<tuple|6.29|11>>
+    <associate|eq:hierarchy|<tuple|6.26|10>>
+    <associate|eq:holder-propagator|<tuple|16.10|47>>
+    <associate|eq:induction|<tuple|6.22|10>>
+    <associate|eq:innovation-centered|<tuple|10.13|19>>
+    <associate|eq:innovation-correction-form|<tuple|10.16|19>>
+    <associate|eq:innovation-covariance|<tuple|10.15|19>>
+    <associate|eq:innovation-missing-hessian|<tuple|10.17|19>>
+    <associate|eq:localized-coercivity|<tuple|8.1|14>>
+    <associate|eq:localized-noise|<tuple|8.3|14>>
+    <associate|eq:localized-outer|<tuple|8.2|14>>
+    <associate|eq:localized-rem-final|<tuple|9.5|15>>
+    <associate|eq:marked-local-defect|<tuple|8.4|14>>
+    <associate|eq:multiscale-ds|<tuple|10.30|22>>
+    <associate|eq:nelson-noise|<tuple|5.3|7>>
+    <associate|eq:noise-tail|<tuple|7.6|12>>
+    <associate|eq:normal-bound|<tuple|13.3|32>>
+    <associate|eq:normal-constant|<tuple|13.2|32>>
+    <associate|eq:outer-reduction|<tuple|7.4|12>>
+    <associate|eq:outer-square|<tuple|7.5|12>>
+    <associate|eq:posterior-cubic|<tuple|9.3|15>>
+    <associate|eq:posterior-field|<tuple|9.2|15>>
+    <associate|eq:posterior-value|<tuple|9.4|15>>
+    <associate|eq:propagator|<tuple|7.8|13>>
+    <associate|eq:quadratic-closure|<tuple|10.20|20>>
+    <associate|eq:quadratic-field|<tuple|10.19|20>>
+    <associate|eq:quadratic-norm-laplace|<tuple|10.25|21>>
+    <associate|eq:quadratic-rare-fields|<tuple|10.21|21>>
+    <associate|eq:quartic-dyadic-point|<tuple|16.6|44>>
+    <associate|eq:quartic-holder|<tuple|10.11|18>>
+    <associate|eq:quartic-mixture|<tuple|16.3|42>>
+    <associate|eq:quartic-sharp-sobolev|<tuple|10.24|21>>
+    <associate|eq:quartic-sobolev-improved|<tuple|10.12|18>>
+    <associate|eq:quartic-test|<tuple|10.7|17>>
+    <associate|eq:quartic-weak-norm|<tuple|10.8|18>>
+    <associate|eq:reference-TV|<tuple|15.1|38>>
+    <associate|eq:remainder-final|<tuple|7.9|13>>
+    <associate|eq:residual|<tuple|12.1|28>>
+    <associate|eq:scalar-defect|<tuple|6.32|11>>
+    <associate|eq:scalar-ito|<tuple|7.10|13>>
+    <associate|eq:scale-ds|<tuple|10.26|21>>
+    <associate|eq:scale-ds-force|<tuple|10.27|21>>
+    <associate|eq:scale-ds-hierarchy|<tuple|10.28|21>>
+    <associate|eq:source|<tuple|6.14|9>>
+    <associate|eq:source-centered-response|<tuple|16.5|43>>
+    <associate|eq:source-cubic|<tuple|10.2|17>>
+    <associate|eq:source-endpoint|<tuple|16.1|41>>
+    <associate|eq:source-field|<tuple|10.1|17>>
+    <associate|eq:source-free-scale|<tuple|16.4|43>>
+    <associate|eq:source-laplace|<tuple|16.2|42>>
+    <associate|eq:source-moment|<tuple|10.5|17>>
+    <associate|eq:source-orlicz|<tuple|10.10|18>>
+    <associate|eq:source-rem|<tuple|10.4|17>>
+    <associate|eq:source-response|<tuple|10.6|17>>
+    <associate|eq:source-scale|<tuple|10.3|17>>
+    <associate|eq:source-test-norms|<tuple|10.9|18>>
+    <associate|eq:terminal-bounds|<tuple|7.1|12>>
+    <associate|eq:tilted-covariance-trace|<tuple|16.11|47>>
+    <associate|eq:tilted-defect-holder|<tuple|16.9|46>>
+    <associate|eq:tilted-field-holder|<tuple|10.22|21>>
+    <associate|eq:tilted-remainder-holder|<tuple|10.23|21>>
+    <associate|eq:trace|<tuple|6.10|9>>
+    <associate|eq:tree|<tuple|6.1|7>>
+    <associate|eq:tree-defect|<tuple|6.4|8>>
+    <associate|eq:tree-defect-weighted-Lip|<tuple|14.2|35>>
+    <associate|eq:tree-derivatives|<tuple|6.2|7>>
+    <associate|eq:tree-global|<tuple|6.3|8>>
+    <associate|eq:tree-scalar|<tuple|6.5|8>>
+    <associate|eq:uniform-tail-pairing|<tuple|9.7|16>>
+    <associate|eq:uniform-test-tails|<tuple|9.6|16>>
+    <associate|eq:vac-cancel|<tuple|12.2|28>>
+    <associate|eq:volterra|<tuple|13.1|31>>
+    <associate|eq:weighted-killing|<tuple|14.1|34>>
+    <associate|eq:zeta|<tuple|6.6|8>>
     <associate|intro:construction|<tuple|1|2>>
-    <associate|intro:main|<tuple|1.1|2>>
-    <associate|intro:strategy|<tuple|2|3>>
-    <associate|lem:HS-normalization|<tuple|17.3|33>>
-    <associate|lem:algebra|<tuple|6.2|9>>
-    <associate|lem:coeff|<tuple|8.1|12>>
-    <associate|lem:entropy|<tuple|12.1|20>>
-    <associate|lem:free|<tuple|6.1|8>>
-    <associate|lem:localized-noise|<tuple|13.3|22>>
-    <associate|lem:noise|<tuple|10.1|17>>
-    <associate|lem:posterior-restart|<tuple|15.1|25>>
-    <associate|lem:quadratic-closure|<tuple|20.2|40>>
-    <associate|lem:quadratic-source|<tuple|20.1|39>>
-    <associate|lem:reference-consistency|<tuple|15.3|26>>
-    <associate|lem:remainder-holder-tilt|<tuple|20.3|40>>
-    <associate|lem:source-identity|<tuple|17.1|32>>
-    <associate|lem:source-test-norms|<tuple|18.1|35>>
-    <associate|lem:terminal|<tuple|9.1|15>>
-    <associate|lem:transport|<tuple|6.3|10>>
-    <associate|lem:uniform-test-tails|<tuple|16.3|30>>
-    <associate|lem:weighted-resolvents|<tuple|13.1|21>>
+    <associate|intro:main|<tuple|2.1|3>>
+    <associate|intro:strategy|<tuple|3|3>>
+    <associate|lem:HS-normalization|<tuple|16.1|42>>
+    <associate|lem:algebra|<tuple|6.3|9>>
+    <associate|lem:coeff|<tuple|6.6|11>>
+    <associate|lem:entropy|<tuple|13.1|32>>
+    <associate|lem:free|<tuple|6.2|8>>
+    <associate|lem:localized-noise|<tuple|8.3|14>>
+    <associate|lem:noise|<tuple|7.3|12>>
+    <associate|lem:posterior-restart|<tuple|9.2|15>>
+    <associate|lem:quadratic-closure|<tuple|10.9|20>>
+    <associate|lem:quadratic-source|<tuple|10.8|20>>
+    <associate|lem:reference-consistency|<tuple|9.4|15>>
+    <associate|lem:remainder-holder-tilt|<tuple|10.10|21>>
+    <associate|lem:source-identity|<tuple|10.1|17>>
+    <associate|lem:source-test-norms|<tuple|10.4|18>>
+    <associate|lem:terminal|<tuple|7.1|12>>
+    <associate|lem:transport|<tuple|6.4|9>>
+    <associate|lem:tree|<tuple|6.1|7>>
+    <associate|lem:uniform-test-tails|<tuple|9.8|16>>
+    <associate|lem:weighted-resolvents|<tuple|8.1|13>>
     <associate|part:convergence|<tuple|IV|25>>
     <associate|part:estimates|<tuple|III|15>>
     <associate|part:integrability|<tuple|V|32>>
-    <associate|part:model|<tuple|II|4>>
+    <associate|part:model|<tuple|II|5>>
+    <associate|part:proofs|<tuple|III|24>>
     <associate|part:strategy|<tuple|I|2>>
-    <associate|prop:defects|<tuple|8.2|13>>
-    <associate|prop:elliptic-innovation|<tuple|19.1|37>>
-    <associate|prop:induction|<tuple|7.1|11>>
-    <associate|prop:local-quartic-norm|<tuple|16.2|29>>
-    <associate|prop:localized-coercivity|<tuple|13.2|22>>
-    <associate|prop:marked-local-defect|<tuple|13.4|23>>
-    <associate|prop:posterior-potential|<tuple|15.2|25>>
-    <associate|prop:scale-ds|<tuple|21.1|43>>
-    <associate|prop:source-response|<tuple|17.2|33>>
-    <associate|prop:tested-eom|<tuple|16.4|31>>
-    <associate|sec:clipping|<tuple|8|12>>
-    <associate|sec:coercivity|<tuple|10|16>>
-    <associate|sec:elliptic-innovation|<tuple|19|37>>
-    <associate|sec:elliptic-norm-tilt|<tuple|20|39>>
-    <associate|sec:finite-uniqueness|<tuple|15|25>>
-    <associate|sec:flowing-cubic|<tuple|5|6>>
-    <associate|sec:full-space-limit|<tuple|16|28>>
-    <associate|sec:kernels|<tuple|6|8>>
-    <associate|sec:localized-extension|<tuple|13|21>>
-    <associate|sec:nelson-noise|<tuple|4.2|6>>
-    <associate|sec:partition|<tuple|12|19>>
-    <associate|sec:quartic-spatial|<tuple|18|35>>
-    <associate|sec:recursion|<tuple|7|10>>
-    <associate|sec:remainder|<tuple|11|18>>
-    <associate|sec:scale-ds|<tuple|21|43>>
-    <associate|sec:source-extension|<tuple|17|32>>
-    <associate|sec:terminal|<tuple|9|15>>
-    <associate|thm:continuum-scale-ds|<tuple|21.3|45>>
-    <associate|thm:finite-unique|<tuple|15.4|28>>
-    <associate|thm:infinite-extension|<tuple|16.1|28>>
-    <associate|thm:main|<tuple|3.1|4>>
-    <associate|thm:multiscale-ds|<tuple|21.2|44>>
-    <associate|thm:quartic-extension|<tuple|17.4|34>>
-    <associate|thm:quartic-sharp-sobolev|<tuple|20.4|42>>
-    <associate|thm:quartic-spatial|<tuple|18.2|36>>
+    <associate|prop:coercive|<tuple|7.2|12>>
+    <associate|prop:continuum-clipped|<tuple|10.15|23>>
+    <associate|prop:defects|<tuple|6.7|11>>
+    <associate|prop:elliptic-innovation|<tuple|10.7|19>>
+    <associate|prop:endpoint|<tuple|10.17|23>>
+    <associate|prop:induction|<tuple|6.5|10>>
+    <associate|prop:local-quartic-norm|<tuple|9.7|16>>
+    <associate|prop:local-testing|<tuple|10.16|23>>
+    <associate|prop:localized-coercivity|<tuple|8.2|14>>
+    <associate|prop:marked-local-defect|<tuple|8.4|14>>
+    <associate|prop:normalization|<tuple|7.5|13>>
+    <associate|prop:posterior-potential|<tuple|9.3|15>>
+    <associate|prop:reconstruction|<tuple|9.1|15>>
+    <associate|prop:scale-ds|<tuple|10.12|21>>
+    <associate|prop:source-response|<tuple|10.2|17>>
+    <associate|prop:tested-eom|<tuple|9.9|16>>
+    <associate|sec:approx-force|<tuple|6|7>>
+    <associate|sec:apriori|<tuple|7|12>>
+    <associate|sec:clipping|<tuple|6.4|10>>
+    <associate|sec:coercivity|<tuple|7.2|12>>
+    <associate|sec:convergence|<tuple|9|15>>
+    <associate|sec:elliptic-innovation|<tuple|10.3|19>>
+    <associate|sec:elliptic-norm-tilt|<tuple|10.4|20>>
+    <associate|sec:exact-flow|<tuple|5|5>>
+    <associate|sec:finite-uniqueness|<tuple|9.2|15>>
+    <associate|sec:flowing-cubic|<tuple|6.1|7>>
+    <associate|sec:full-space-limit|<tuple|9.3|15>>
+    <associate|sec:integrability|<tuple|10|17>>
+    <associate|sec:kernels|<tuple|6.2|8>>
+    <associate|sec:localized-extension|<tuple|8|13>>
+    <associate|sec:main-theorem|<tuple|2|3>>
+    <associate|sec:nelson-noise|<tuple|5.2|6>>
+    <associate|sec:partition|<tuple|7.4|13>>
+    <associate|sec:proof-main|<tuple|11|24>>
+    <associate|sec:proofs-apriori|<tuple|13|28>>
+    <associate|sec:proofs-convergence|<tuple|15|36>>
+    <associate|sec:proofs-ds|<tuple|17|48>>
+    <associate|sec:proofs-force|<tuple|12|24>>
+    <associate|sec:proofs-integrability|<tuple|16|41>>
+    <associate|sec:proofs-localized|<tuple|14|33>>
+    <associate|sec:proofs-sources|<tuple|16.1|41>>
+    <associate|sec:proofs-spatial|<tuple|16.3|43>>
+    <associate|sec:proofs-tilts|<tuple|16.4|44>>
+    <associate|sec:quartic-spatial|<tuple|10.2|18>>
+    <associate|sec:reconstruction|<tuple|9.1|15>>
+    <associate|sec:recursion|<tuple|6.3|9>>
+    <associate|sec:remainder|<tuple|7.3|12>>
+    <associate|sec:scale-ds|<tuple|10.5|21>>
+    <associate|sec:scales|<tuple|4|5>>
+    <associate|sec:source-extension|<tuple|10.1|17>>
+    <associate|sec:terminal|<tuple|7.1|12>>
+    <associate|thm:closure|<tuple|7.4|12>>
+    <associate|thm:continuum-scale-ds|<tuple|10.14|22>>
+    <associate|thm:finite-unique|<tuple|9.5|15>>
+    <associate|thm:infinite-extension|<tuple|9.6|15>>
+    <associate|thm:main|<tuple|2.2|3>>
+    <associate|thm:multiscale-ds|<tuple|10.13|22>>
+    <associate|thm:quartic-extension|<tuple|10.3|17>>
+    <associate|thm:quartic-sharp-sobolev|<tuple|10.11|21>>
+    <associate|thm:quartic-spatial|<tuple|10.5|18>>
   </collection>
 </references>
 
@@ -4674,170 +5015,206 @@
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>The
-      construction: statement and proof strategy>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      model and the main theorem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-1><vspace|0.4fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>What
-      is being constructed> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
+      model> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-2><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>How
+      <with|par-left|<quote|2tab>|The lattice model
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-3>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>The
+      main theorem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-4><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>How
       the proof is organized> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-3><vspace|0.2fn>
-
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|II<space|2spc>The
-      model and its renormalization> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|0.4fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Conventions
-      and the result> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>Exact
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|II<space|2spc>Stochastic
+      representation, tools and intermediate results>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-6><vspace|0.4fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>Scales
+      and notation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-7><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Exact
       flow, observation and Nelson's Euclidean noise>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6><vspace|0.2fn>
+      <no-break><pageref|auto-8><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|4.1<space|2spc>Observation, forecast, and
+      <with|par-left|<quote|1tab>|5.1<space|2spc>Observation, forecast, and
       the notation for the error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <no-break><pageref|auto-9>>
 
-      <with|par-left|<quote|1tab>|4.2<space|2spc>Nelson's Euclidean noise and
+      <with|par-left|<quote|1tab>|5.2<space|2spc>Nelson's Euclidean noise and
       the field equation at every scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8>>
+      <no-break><pageref|auto-10>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>The
-      flowing cubic, between Polchinski and Wetterich>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9><vspace|0.2fn>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>The
+      approximate force> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-11><vspace|0.2fn>
+
+      <with|par-left|<quote|1tab>|6.1<space|2spc>The flowing cubic, between
+      Polchinski and Wetterich <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-12>>
 
       <with|par-left|<quote|2tab>|Goals and strategy for the approximate
       force <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10>>
+      <no-break><pageref|auto-13>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Free
-      kernels and an analytic kernel algebra>
+      <with|par-left|<quote|1tab>|6.2<space|2spc>Free kernels and an analytic
+      kernel algebra <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-14>>
+
+      <with|par-left|<quote|1tab>|6.3<space|2spc>Renormalization by
+      integrable transport remainders <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15>>
+
+      <with|par-left|<quote|1tab>|6.4<space|2spc>The clipping rule and its
+      two defects <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-16>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>A
+      priori estimates on the forward\Ubackward equation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Renormalization
-      by integrable transport remainders>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>The
-      clipping rule and its two defects> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.2fn>
-
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>A
-      priori estimates and closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14><vspace|0.4fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Terminal
-      matching at a fixed cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Elliptic
-      coercivity and a rare-noise estimate>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Closing
-      the remainder under the exact law> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Scalar
-      normalization and the partition function>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.2fn>
+      <with|par-left|<quote|1tab>|7.1<space|2spc>Terminal matching at a fixed
+      cutoff <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-18>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Localized
-      estimates for the infinite-volume extension>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|0.2fn>
+      <with|par-left|<quote|1tab>|7.2<space|2spc>Elliptic coercivity and a
+      rare-noise estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-19>>
 
-      <with|par-left|<quote|1tab>|13.1<space|2spc>The marked clipping
-      estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|7.3<space|2spc>Closing the remainder under
+      the exact law <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|IV<space|2spc>Convergence
-      and the full-space limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.4fn>
+      <with|par-left|<quote|1tab>|7.4<space|2spc>Scalar normalization and the
+      partition function <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-21>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Reconstruction
-      and initial compactness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Localized
+      estimates for the infinite-volume extension>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Posterior
-      estimates and uniqueness on a fixed torus>
+      <with|par-left|<quote|1tab>|8.1<space|2spc>The marked clipping estimate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|0.2fn>
+      <no-break><pageref|auto-23>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Removing
-      the volume cutoff> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Convergence
+      and the full-space limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|V<space|2spc>Integrability,
-      reconstruction, and field equations>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25><vspace|0.4fn>
+      <with|par-left|<quote|1tab>|9.1<space|2spc>Reconstruction and initial
+      compactness <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-25>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>Linear
-      sources and quartic exponential integrability>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <with|par-left|<quote|1tab>|9.2<space|2spc>Posterior estimates and
+      uniqueness on a fixed torus <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-26>>
 
-      <with|par-left|<quote|1tab>|17.1<space|2spc>The Hairer\USteele
-      bounded-tilt argument <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|9.3<space|2spc>Removing the volume cutoff
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-27>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>Spatially
-      resolved sources and quartic norm bounds>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Integrability,
+      reconstruction and field equations>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Elliptic
-      structure of the reconstruction fluctuation>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.2fn>
+      <with|par-left|<quote|1tab>|10.1<space|2spc>Linear sources and quartic
+      exponential integrability <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>Quadratic
-      norm tilts and the elliptic Sobolev threshold>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30><vspace|0.2fn>
+      <with|par-left|<quote|1tab>|10.2<space|2spc>Spatially resolved sources
+      and quartic norm bounds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-30>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|21<space|2spc>Dyson\USchwinger
-      equations at every scale> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31><vspace|0.2fn>
+      <with|par-left|<quote|1tab>|10.3<space|2spc>Elliptic structure of the
+      reconstruction fluctuation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-31>>
 
-      <with|par-left|<quote|1tab>|21.1<space|2spc>The marginal identity and
-      the correlation hierarchy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|10.4<space|2spc>Quadratic norm tilts and
+      the elliptic Sobolev threshold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
-      <with|par-left|<quote|1tab>|21.2<space|2spc>A common bridge and
-      compatibility across scales <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|10.5<space|2spc>Dyson\USchwinger equations
+      at every scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-33>>
 
-      <with|par-left|<quote|1tab>|21.3<space|2spc>The flowing cubic and the
-      clipping error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|2tab>|A common bridge
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34>>
 
-      <with|par-left|<quote|1tab>|21.4<space|2spc>The continuum hierarchy
-      without differentiating a limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|2tab>|The flowing cubic and the clipping error
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-35>>
 
-      <with|par-left|<quote|1tab>|21.5<space|2spc>The endpoint equation and
-      the order of limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-36>>
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>Proofs>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-36><vspace|0.4fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Proof
+      of the main theorems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-37><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Proofs
+      for the approximate force> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-38><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Proofs
+      of the a priori estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-39><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Proofs
+      of the localized estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-40><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Proofs
+      of the convergence results> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-41><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Proofs
+      of integrability and of the field equations>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-42><vspace|0.2fn>
+
+      <with|par-left|<quote|1tab>|16.1<space|2spc>Sources and quartic
+      exponential tails <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-43>>
+
+      <with|par-left|<quote|1tab>|16.2<space|2spc>The Hairer\USteele
+      bounded-tilt argument <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-44>>
+
+      <with|par-left|<quote|1tab>|16.3<space|2spc>Spatial norms
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-45>>
+
+      <with|par-left|<quote|1tab>|16.4<space|2spc>Elliptic structure and
+      quadratic tilts <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-46>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>Proofs
+      of the Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-47><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Provenance>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37><vspace|0.2fn>
+      <no-break><pageref|auto-48><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-38><vspace|0.2fn>
+      <no-break><pageref|auto-49><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -91,7 +91,7 @@
   fractional quartic field in three dimensions, for every finite component
   number and the whole strictly subcritical range
   <math|3/4\<less\>\<sigma\>\<leqslant\>1>
-  (<hlink|Theorem<nbsp>1.1|fractional-phi4-full-space.tm#intro:main>). The
+  (<hlink|Theorem<nbsp>2.1|fractional-phi4-full-space.tm#intro:main>). The
   approximate force is a flowing cubic, an interpolation between the
   Polchinski and Wetterich descriptions, corrected by a finite recursion of
   counterterms. Further parts prove quartic exponential bounds, the sharp
@@ -134,6 +134,16 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|8 November 2026> \<cdot\>
+    <with|font-shape|italic|revision><next-line><with|font-series|bold|<hlink|The
+    massive fractional quartic field|fractional-phi4-full-space.tm>>
+
+    The account is reorganized: the model and the main theorem come first,
+    then the stochastic representation, the tools and the intermediate
+    results, stated without proofs; the proofs follow in separate modules.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|7 November 2026> \<cdot\>
