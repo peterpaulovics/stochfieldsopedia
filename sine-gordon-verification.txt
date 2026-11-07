@@ -151,3 +151,14 @@ Changed pages rendered and inspected. Text bounds on all 53 pages
 within 72-523 pt horizontally (one inline formula at 71.9 pt, as before).
 cad3f023a5e12dc70f97585cf2503be5bee1b976a041ec6d502ef222cb02b446  sine-gordon-full-space.tm
 bca281d153f6f32e5c20759412d2e18ba3bcdb94892f11e8d5bd19dbaf72a144  sine-gordon-full-space.pdf (not committed)
+
+Notation correction, 7 November 2026. Section 2 said that the quartic
+account uses Q_q, C_q, Sigma_q along a decreasing mass parameter q. The
+quartic account has no Sigma_q: its noise coefficient is
+Qdot_q^(1/2) = C_q (dPhi_q = ... + C_q dW_q), and its total-mass parameter
+q runs over [m^2, infinity), increasing toward full resolution like t. The
+sentence now says so; the record entry above about the "decreasing mass
+scale q" is superseded. Labels and equation numbers unchanged; three
+typesetting passes, text stable, no unresolved references; 53 pages.
+c0ff13e387e0b23819f0f6ffef8d185f2baefeaf30e129da1ac6a3330824b324  sine-gordon-full-space.tm
+c5ab942d059a42caf1e48bfe1d7c9f727a633e9cde632864639d4e5061fe8581  sine-gordon-full-space.pdf (not committed)

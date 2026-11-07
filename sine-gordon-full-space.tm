@@ -482,9 +482,11 @@
   the covariance still to be revealed, and <math|\<Sigma\><rsub|t>> the noise
   coefficient. The heat parameter <math|t> increases from <math|0> to
   <math|\<infty\>>; it is not physical time. In the quartic account the same
-  roles are played by <math|Q<rsub|q>,C<rsub|q>,\<Sigma\><rsub|q>> along a
-  decreasing mass parameter <math|q>. The identities below depend on these
-  roles, not on identifying the two parameters.
+  roles are played by <math|Q<rsub|q>> and <math|C<rsub|q>>, the noise
+  coefficient being <math|<wide|Q|\<dot\>><rsub|q><rsup|1/2>=C<rsub|q>>,
+  along the total-mass parameter <math|q\<in\><around|[|m<rsup|2>,\<infty\>|)>>,
+  which also increases toward full resolution. The identities below depend on
+  these roles, not on identifying the two parameters.
 
   We use <math|<around|\<langle\>|x|\<rangle\>>=<around|(|1+<around|\||x|\|><rsup|2>|)><rsup|1/2>>
   and the real spatial pairing <math|<around|\<langle\>|f,h|\<rangle\>>=<big|int>f<around|(|x|)>*h<around|(|x|)>*\<mathd\>x>.
@@ -4631,7 +4633,7 @@
     <associate|auto-33|<tuple|1|20>>
     <associate|auto-34|<tuple|2|20>>
     <associate|auto-35|<tuple|3|20>>
-    <associate|auto-36|<tuple|4|20>>
+    <associate|auto-36|<tuple|4|21>>
     <associate|auto-37|<tuple|9|21>>
     <associate|auto-38|<tuple|9|21>>
     <associate|auto-39|<tuple|10|22>>
@@ -4691,7 +4693,7 @@
     <associate|ex:eq:exact-field-terminal-tail|<tuple|12.3|27>>
     <associate|ex:eq:field-tail|<tuple|11.4|26>>
     <associate|ex:eq:force-limit|<tuple|11.1|25>>
-    <associate|ex:eq:linear-rooted-power|<tuple|8.2|18>>
+    <associate|ex:eq:linear-rooted-power|<tuple|8.2|19>>
     <associate|ex:eq:local-D|<tuple|7.1|15>>
     <associate|ex:eq:local-control-integrated|<tuple|7.2|15>>
     <associate|ex:eq:local-defect-hypothesis|<tuple|10.1|22>>
@@ -4766,8 +4768,8 @@
     <associate|un:eq:moment|<tuple|16.1|44>>
     <associate|un:eq:order|<tuple|14.1|40>>
     <associate|un:eq:selected|<tuple|14.3|41>>
-    <associate|un:eq:tail|<tuple|17.1|49>>
-    <associate|un:eq:terminal|<tuple|20.1|52>>
+    <associate|un:eq:tail|<tuple|17.1|48>>
+    <associate|un:eq:terminal|<tuple|20.1|51>>
     <associate|un:eq:weightedB|<tuple|16.4|48>>
     <associate|un:eq:weightedH|<tuple|16.3|48>>
     <associate|un:lem:atoms|<tuple|15.1|43>>
