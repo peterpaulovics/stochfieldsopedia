@@ -39,7 +39,16 @@ each account) is the "Stochfieldsopedia" section of
 - Digests (`*.tm` at the top level): style
   `<style|<tuple|article|number-long-article|british|preview-ref>>`, TeX Gyre
   Pagella 11pt, A4, 26mm margins; parts carry labels `part:…` and are cited
-  as `Part<nbsp><reference|part:…>`. Bibliography as `<section*|References>`
+  as `Part<nbsp><reference|part:…>`.
+- Style package `stochfieldsopedia.ts` (at the top level, next to the
+  digests; add `stochfieldsopedia` to the style tuple to use it): the
+  formatting macros of the SISSA lecture package `cqft-notes.ts`.
+  `key-result` frames a main statement; `eq-table` is a multi-line display
+  with one equation number, written inside an `equation` as
+  `<eq-table|<tformat|<table|<row|<cell|a>|<cell|=b>>|…>>>` (first column
+  right, the others left, no horizontal padding); `data-table` is a text
+  table with a header row and booktabs-style rules, in a smaller font. Prefer
+  them to hand-formatted tabulars. Bibliography as `<section*|References>`
   with `<\bib-list|99>` and short alphabetic keys (`<bibitem*|BMS03><label|bib-BMS03>`).
   The curated bibliography for the scalar critical model is
   `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
