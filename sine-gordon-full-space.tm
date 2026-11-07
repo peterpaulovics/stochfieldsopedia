@@ -3893,7 +3893,7 @@
     to its ratio exponent. Including screening, the strictly positive margins
     are
 
-    <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-halign|l>|<table|<row|<cell|Cluster>|<cell|Margin>>|<row|<cell|selected
+    <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-halign|l>|<table|<row|<cell|Cluster>|<cell|Margin>>|<row|<cell|selected
     neutral <math|C>>|<cell|<math|2<around|\||C|\|>*\<delta\>>>>|<row|<cell|unselected
     neutral <math|C>>|<cell|<math|2+2*<around|(|<around|\||C|\|>-2|)>*\<delta\>>>>|<row|<cell|charged
     <math|C>>|<cell|<math|\<geqslant\>2*<around|(|<around|\||C|\|>-1|)>*\<delta\>>>>>>>>

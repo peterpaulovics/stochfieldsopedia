@@ -56,8 +56,8 @@ each account) is the "Stochfieldsopedia" section of
     `<eq-number>`), so that the existing equation numbers, cited in the
     audits, do not change.
   - **Tables of text or values** (margins, notation dictionaries, recaps):
-    `data-table` with a header row, centred as
-    `<with|par-mode|center|<data-table|…>>`, or inside an `equation` when
+    `data-table` with a header row, centred with 1fn of space above and
+    below as `<padded-centered|1fn|1fn|<data-table|…>>`, or inside an `equation` when
     it carries a number. Not `tabular*` with hand-set borders.
   - **`key-result`** around the headline theorem of each digest only.
   - **Palette:** `palette-accent` (red, `#8c1c13`), `palette-tint`
@@ -87,12 +87,28 @@ each account) is the "Stochfieldsopedia" section of
   adds the package `stochfieldsopedia-html.ts` (max-html, stylesheets
   `max-html.css` and `stochfieldsopedia.css`) to a copy of each document
   for the export only, so the PDF style is unchanged. It also copies the
-  resources and the `.txt` records next to the pages, and links
+  resources and `html-assets/` next to the pages, and links
   `x.tm#label` become `x.html#label`. Typeset the documents first. Check
   the result with the skill's `mathjax-check` and a link/anchor check.
   Script letters `<with|mode|text|font|cal*|X>` would export as
   `\text{X}` (upright); the script rewrites them in its copies as
-  `<with|math-font|cal*|X>`, which exports as `\mathscr{X}`.
+  `<with|math-font|cal*|X>`, which exports as `\mathscr{X}`. It also
+  inserts `<sfo-backlink>` (defined in `stochfieldsopedia-html.ts`) at the
+  top of each account: a link back to `index.html`.
+- **Entry page (`index.tm`):** its header is the macro `index-header`
+  (`stochfieldsopedia.ts`): the logo `stochfields-logo.png` on the left,
+  title, grey subtitle, authors and affiliation left aligned, in Source
+  Sans 3 (the TeXmacs name that resolves for Source Sans Pro; install the
+  font for TeXmacs and rebuild its font database if the PDF falls back to
+  a serif). The page title of the HTML is `html-title` in its initial
+  environment. The support of the project is a `framed-note`.
+- **What's new:** the last section of `index.tm` lists the important
+  events of the collection, most recent first, as `news-item`s (bold date,
+  a dot, the kind in italics, the title on a new line, a short
+  description), like the author's website. **Keep it updated:** when an
+  account is added, substantially extended or corrected, or the edition
+  changes, add an item at the top, retypeset `index.tm` and rebuild the
+  HTML. Routine fixes need no item.
 - Every digest has an audit record and a verification record
   (`*audit.txt`, `*verification.txt`; `audit.txt` and `verification.txt`
   belong to the fractional quartic digest). After a change: typeset

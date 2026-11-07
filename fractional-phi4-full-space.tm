@@ -310,7 +310,7 @@
   There are three strict scale margins. If <math|s=2*\<sigma\>>,
   <math|\<vartheta\>=3/s> and <math|\<epsilon\>=2-\<vartheta\>>, they are:
 
-  <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-halign|l>|<table|<row|<cell|Step>|<cell|Margin>>|<row|<cell|centered
+  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|2|2|cell-halign|l>|<table|<row|<cell|Step>|<cell|Margin>>|<row|<cell|centered
   quadratic integration>|<cell|<math|j*\<epsilon\>+\<zeta\>/s\<gtr\>1>, where
   <math|3-s\<less\>\<zeta\>\<less\>s>>>|<row|<cell|error
   integral>|<cell|<math|\<ell\>*\<epsilon\>\<gtr\>3/2>>>|<row|<cell|scalar

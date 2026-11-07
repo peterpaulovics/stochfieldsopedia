@@ -5,7 +5,7 @@
 #
 # Each document is copied to a build folder with stochfieldsopedia-html added
 # to its style, exported to html/<name>.html, and the max-html resources,
-# stochfieldsopedia.css and the review records (*.txt) are copied next to the
+# stochfieldsopedia.css and html-assets/ (fonts) are copied next to the
 # pages. Links "x.tm#label" between the documents become "x.html#label".
 # Typeset the documents first (their stored references give the numbers).
 #
@@ -27,7 +27,7 @@ mkdir -p "$H" "$OUT"           # clean each other's system/tmp
 for d in fonts plugins packages styles progs; do
   [ -e "$HOME/.TeXmacs/$d" ] && ln -s "$HOME/.TeXmacs/$d" "$H/$d"
 done
-cp *.tm stochfieldsopedia.ts stochfieldsopedia-html.ts "$B/"
+cp *.tm *.png stochfieldsopedia.ts stochfieldsopedia-html.ts "$B/"
 python3 - "$B" <<'EOF'
 import sys, glob, re
 for f in glob.glob(sys.argv[1] + '/*.tm'):
@@ -40,6 +40,11 @@ for f in glob.glob(sys.argv[1] + '/*.tm'):
     # writes as \text{X}; <with|math-font|cal*|X> exports as \mathscr{X}.
     t = re.sub(r'<with\|mode\|text\|font\|cal\*\|([^<>|]*)>',
                r'<with|math-font|cal*|\1>', t)
+    # link back to the entry page, at the top of each account
+    if not f.endswith('/index.tm'):
+        t, n = re.subn(r'(<\\body>\n)', r'\1  <sfo-backlink>\n\n', t, count=1)
+        if n != 1:
+            sys.exit('no body in ' + f)
     open(f, 'w', encoding='latin-1', newline='').write(t)
 EOF
 
@@ -54,5 +59,6 @@ for f in "$@"; do
 done
 
 cp "$PLUGIN/resources/max-html.css" "$PLUGIN/resources/max-html.js" stochfieldsopedia.css "$OUT/"
-cp *.txt "$OUT/"
+cp -R html-assets/. "$OUT/"   # fonts of the entry page header
+cp *.png "$OUT/"               # images referenced by the documents (logo)
 echo "build folder: $B"

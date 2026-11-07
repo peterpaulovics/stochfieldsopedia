@@ -1884,7 +1884,7 @@
     and real coefficients <math|g,z,r>, the quadratic local coefficients are
     as follows.
 
-    <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|input>|<cell|Laplacian
+    <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|input>|<cell|Laplacian
     jet>|<cell|mass jet>>|<row|<cell|<math|P<rsub|s>*<around|(|g*U<rsup|4>|)>>>|<cell|<math|0>>|<cell|<math|c<rsub|<math-up|tad>>*g*s<rsup|-2+\<sigma\>>>>>|<row|<cell|<math|P<rsub|s>*<around|[|s*B<rsub|s>*<around|(|g*U<rsup|4>,g*U<rsup|4>|)>|]>>>|<cell|<math|c<rsub|44,\<Delta\>>*g<rsup|2>*s<rsup|3*\<sigma\>>>>|<cell|<math|c<rsub|44,0>*g<rsup|2>*s<rsup|-2+3*\<sigma\>>>>>|<row|<cell|<math|P<rsub|s>*<around|[|s*B<rsub|s>*<around|(|g*U<rsup|4>,z*U<rsup|2><rsub|\<Delta\>>|)>|]>>>|<cell|<math|0>>|<cell|<math|c<rsub|4*\<Delta\>,0>*g*z*s<rsup|-2+2*\<sigma\>>>>>|<row|<cell|<math|P<rsub|s>*<around|[|s*B<rsub|s>*<around|(|g*U<rsup|4>,r*U<rsup|2>|)>|]>>>|<cell|<math|0>>|<cell|<math|c<rsub|40,0>*g*r*s<rsup|2*\<sigma\>>>>>|<row|<cell|<math|P<rsub|s>*<around|[|s*B<rsub|s>*<around|(|Q,Q<rprime|'>|)>|]>>,
     <math|Q,Q<rprime|'>\<in\><around|{|U<rsup|2>,U<rsup|2><rsub|\<Delta\>>|}>>>|<cell|<math|0>>|<cell|<math|0>>>>>>>
 
@@ -2338,7 +2338,7 @@
     Numerical quadrature of the formulas of
     Lemma<nbsp><reference|p1b:lem:integrals> gives
 
-    <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|<math|\<sigma\>>>|<cell|<math|I<rsub|\<sigma\>>>>|<cell|<math|J<rsub|\<sigma\>>>>|<cell|<math|4*C<rsub|\<theta\>><around|\||I<rsub|\<sigma\>>|\|>/<around|(|C<rprime|'><rsub|\<theta\>><around|\||J<rsub|\<sigma\>>|\|>|)>>>>|<row|<cell|<math|0>>|<cell|<math|-2.580\<cdot\>10<rsup|-5>>>|<cell|<math|-1.0694\<cdot\>10<rsup|-4>>>|<cell|<math|1.716>>>|<row|<cell|<math|0.01>>|<cell|<math|-2.627\<cdot\>10<rsup|-5>>>|<cell|<math|-1.068\<cdot\>10<rsup|-4>>>|<cell|<math|1.750>>>|<row|<cell|<math|0.1>>|<cell|<math|-3.099\<cdot\>10<rsup|-5>>>|<cell|<math|-1.015\<cdot\>10<rsup|-4>>>|<cell|<math|2.17>>>|<row|<cell|<math|0.2>>|<cell|<math|-3.734\<cdot\>10<rsup|-5>>>|<cell|<math|-0.837\<cdot\>10<rsup|-4>>>|<cell|<math|3.17>>>>>>>
+    <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|<math|\<sigma\>>>|<cell|<math|I<rsub|\<sigma\>>>>|<cell|<math|J<rsub|\<sigma\>>>>|<cell|<math|4*C<rsub|\<theta\>><around|\||I<rsub|\<sigma\>>|\|>/<around|(|C<rprime|'><rsub|\<theta\>><around|\||J<rsub|\<sigma\>>|\|>|)>>>>|<row|<cell|<math|0>>|<cell|<math|-2.580\<cdot\>10<rsup|-5>>>|<cell|<math|-1.0694\<cdot\>10<rsup|-4>>>|<cell|<math|1.716>>>|<row|<cell|<math|0.01>>|<cell|<math|-2.627\<cdot\>10<rsup|-5>>>|<cell|<math|-1.068\<cdot\>10<rsup|-4>>>|<cell|<math|1.750>>>|<row|<cell|<math|0.1>>|<cell|<math|-3.099\<cdot\>10<rsup|-5>>>|<cell|<math|-1.015\<cdot\>10<rsup|-4>>>|<cell|<math|2.17>>>|<row|<cell|<math|0.2>>|<cell|<math|-3.734\<cdot\>10<rsup|-5>>>|<cell|<math|-0.837\<cdot\>10<rsup|-4>>>|<cell|<math|3.17>>>>>>>
 
     where the last column is the threshold value of
     <math|<around|(|N-2|)>/<around|(|N-8|)>> above which
@@ -5167,7 +5167,7 @@
     <math|\<cal-W\>>-norm is at most <math|C> times this. We use the
     following norms, at grades <math|1>, <math|1/2>, <math|1>, <math|1>:
 
-    <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|input>|<cell|grade>|<cell|norm
+    <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<table|<row|<cell|input>|<cell|grade>|<cell|norm
     size>|<cell|norm difference>>|<row|<cell|<math|G>>|<cell|<math|1>>|<cell|<math|C*\<sigma\><rsup|1-8*\<kappa\>>>>|<cell|<math|C*\<sigma\><rsup|1-8*\<kappa\>>*\<varepsilon\>*D>>>|<row|<cell|<math|Z>>|<cell|<math|1/2>>|<cell|<math|C*\<sigma\><rsup|1-4*\<kappa\>><around|\<\|\|\>|X|\<\|\|\>>>>|<cell|<math|C*\<sigma\><rsup|1-4*\<kappa\>>*D>>>|<row|<cell|<math|R<rsub|0>>>|<cell|<math|1>>|<cell|<math|C*\<sigma\><rsup|1-4*\<kappa\>>*<around|(|1+\<varepsilon\><around|\<\|\|\>|X|\<\|\|\>>|)>>>|<cell|<math|C*\<sigma\><rsup|1-4*\<kappa\>>*\<varepsilon\>*S*D>>>|<row|<cell|<math|W>>|<cell|<math|1>>|<cell|<math|\<varepsilon\><rsub|W><around|\<\|\|\>|X|\<\|\|\>>>>|<cell|<math|\<varepsilon\><rsub|W>*D>>>>>>>
 
     <em|Row <math|G>:> <math|\<rho\><rsub|1><around|(|4|)>=1>,

@@ -32,6 +32,17 @@
   <assign|html-extra-css|<tuple|max-html.css|stochfieldsopedia.css>>
 
   <assign|html-extra-javascript-src|<tuple|max-html.js>>
+
+  <\active*>
+    <\src-comment>
+      Link back to the entry page of the collection (index.html), inserted
+      by build-html.sh at the top of each account.
+    </src-comment>
+  </active*>
+
+  <assign|sfo-backlink|<macro|<hlink|Stochfieldsopedia|index.tm>>>
+
+  <assign|tmhtml-sfo-backlink|<macro|<html-div-class|sfo-back|<hlink|Stochfieldsopedia|index.tm>>>>
 </body>
 
 <\initial>

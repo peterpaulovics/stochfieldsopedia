@@ -74,6 +74,71 @@
 
   <\active*>
     <\src-comment>
+      Framed notes (for instance the support of the project on the entry
+      page): the frame of key-result, a rule on the left and a tinted
+      background, around ordinary text. On export it becomes a block of
+      class framed-note.
+    </src-comment>
+  </active*>
+
+  <assign|framed-note|<\macro|body>
+    <surround|<vspace*|0.5fn><no-indent>|<vspace|0.5fn>|<with|framed-note-old-color|<value|color>|color|<value|key-result-color>|<tabular|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-width|1par>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|1|1|cell-lborder|<value|key-result-rule>>|<cwith|1|1|1|1|cell-lsep|<value|key-result-hsep>>|<cwith|1|1|1|1|cell-rsep|<value|key-result-hsep>>|<cwith|1|1|1|1|cell-tsep|<value|key-result-vsep>>|<cwith|1|1|1|1|cell-bsep|<value|key-result-vsep>>|<cwith|1|1|1|1|cell-background|<value|key-result-background>>|<table|<row|<\cell>
+      <with|color|<value|framed-note-old-color>|<arg|body>>
+    </cell>>>>>>>
+  </macro>>
+
+  <assign|tmhtml-framed-note|<macro|body|<html-div-class|framed-note|<arg|body>>>>
+
+  <\active*>
+    <\src-comment>
+      Header of the entry page: the logo on the left; title, subtitle (in
+      grey), authors and affiliation beside it, left aligned, in the
+      sans-serif font of the website (Source Sans 3, the current name of
+      Source Sans Pro). The logo is the first
+      argument, given as <index-logo|file>; its HTML rendering is a span of
+      class sfo-logo-img, so the stylesheet can treat it apart from figures
+      (no white background). On export it becomes a block of
+      class sfo-header (styled in stochfieldsopedia.css).
+    </src-comment>
+  </active*>
+
+  <\active*>
+    <\src-comment>
+      News items of the What's new section of the entry page, as on the
+      author's website: a thin grey rule on the left of each item. An item
+      starts with a bold date, a dot and the kind of event in italics, then
+      the title on a new line and a short description.
+    </src-comment>
+  </active*>
+
+  <assign|news-item|<\macro|body>
+    <\padded>
+      <\with|color|grey>
+        <\wide-tabular>
+          <tformat|<twith|table-width|1par>|<twith|table-hyphen|y>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|1|1|cell-lborder|1ln>|<cwith|1|1|1|1|cell-rborder|0ln>|<cwith|1|1|1|1|cell-tborder|0ln>|<cwith|1|1|1|1|cell-bborder|0ln>|<cwith|1|1|1|1|cell-lsep|1em>|<cwith|1|1|1|1|cell-rsep|0em>|<cwith|1|1|1|1|cell-tsep|0.3em>|<cwith|1|1|1|1|cell-bsep|0.3em>|<table|<row|<\cell>
+            <with|color|black|<arg|body>>
+          </cell>>>>
+        </wide-tabular>
+      </with>
+    </padded>
+  </macro>>
+
+  <assign|tmhtml-news-item|<macro|body|<html-div-class|whats-new-item|<arg|body>>>>
+
+  <assign|index-logo-width|4.2cm>
+
+  <assign|index-logo|<macro|file|<image|<arg|file>|<value|index-logo-width>|||>>>
+
+  <assign|tmhtml-index-logo|<macro|file|<html-class|sfo-logo-img|<image|<arg|file>|176px|||>>>>
+
+  <assign|index-header-font|Source Sans 3>
+
+  <assign|index-header|<macro|logo|title|subtitle|authors|affiliation|<surround|<no-indent><assign|page-this-header|>|<vspace|2fn>|<with|font|<value|index-header-font>|par-mode|left|par-first|0fn|<tabular|<tformat|<twith|table-width|1par>|<cwith|1|1|1|-1|cell-valign|c>|<cwith|1|1|2|2|cell-hpart|1>|<cwith|1|1|2|2|cell-lsep|1.5em>|<cwith|1|1|2|2|cell-hyphen|t>|<table|<row|<cell|<arg|logo>>|<cell|<document|<with|font-size|2.38|font-series|bold|color|<value|palette-accent>|<arg|title>>|<with|font-size|1.19|color|<value|palette-muted>|<arg|subtitle>>|<surround|<vspace*|0.6fn>||<with|font-series|bold|<arg|authors>>>|<arg|affiliation>>>>>>>>>>>
+
+  <assign|tmhtml-index-header|<macro|logo|title|subtitle|authors|affiliation|<html-div-class|sfo-header|<concat|<html-div-class|sfo-logo|<arg|logo>>|<html-div-class|sfo-head-text|<concat|<html-div-class|sfo-title|<arg|title>>|<html-div-class|sfo-subtitle|<arg|subtitle>>|<html-div-class|sfo-authors|<arg|authors>>|<html-div-class|sfo-affiliation|<arg|affiliation>>>>>>>>
+
+  <\active*>
+    <\src-comment>
       Multi-line displays with one equation number: a table inside an
       equation, so that the number is centred vertically. eq-table takes a
       tformat whose table has the rows; the first column is aligned right,
@@ -94,7 +159,8 @@
       and below the last row, centres the cells vertically, and uses the
       padding data-table-hsep, data-table-vsep, the rule width
       data-table-rule and the relative font size data-table-size. Extra
-      cwith's in the argument (e.g. column widths) are kept.
+      cwith's in the argument (e.g. column widths) are kept. In documents,
+      place it as <padded-centered\|1fn\|1fn\|<data-table\|...>>.
     </src-comment>
   </active*>
 

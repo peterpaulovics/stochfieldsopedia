@@ -22,8 +22,8 @@ Other files:
 
 - `stochfieldsopedia.ts`: the style package of the documents (palette,
   key results, `eq-table`, `data-table`, two-column contents).
-- `stochfieldsopedia-html.ts`, `stochfieldsopedia.css`, `build-html.sh`:
-  the HTML edition (see below).
+- `stochfieldsopedia-html.ts`, `stochfieldsopedia.css`, `html-assets/`,
+  `build-html.sh`: the HTML edition (see below).
 - `skills/stochfieldsopedia-texmacs/`: the conventions of this repository,
   for agents working on the documents.
 
@@ -49,6 +49,9 @@ PDFs and the HTML edition are generated, not committed (`.gitignore`).
 ## PDF
 
 Open a document in TeXmacs and export it to PDF, or typeset it headless.
+The header of `index.tm` uses the font Source Sans 3 (Source Sans Pro) and
+the logo `stochfields-logo.png`; install the font for TeXmacs
+(`~/.TeXmacs/fonts/truetype`, then rebuild the font database).
 A fresh document needs several typesetting passes before every reference
 resolves. Use three, deleting the PDF before each one:
 
@@ -88,11 +91,14 @@ The script, for each document:
 3. rewrites the script letters `<with|mode|text|font|cal*|X>` (used because
    the PDF fonts have no script alphabet) as `<with|math-font|cal*|X>`,
    which the MathJax export writes as `\mathscr{X}`;
-4. exports it with MathJax to `html/<name>.html`. Links `x.tm#label`
+4. puts a link back to the entry page (`index.html`) at the top of each
+   account;
+5. exports it with MathJax to `html/<name>.html`. Links `x.tm#label`
    between the documents become `x.html#label`.
 
 It then copies `max-html.css`, `max-html.js` (from the plugin),
-`stochfieldsopedia.css` and the review records (`*.txt`) into `html/`.
+`stochfieldsopedia.css` and `html-assets/` (the Source Sans Pro fonts of
+the entry page header, under the SIL Open Font License) into `html/`.
 TeXmacs runs headless with a private home folder, so the build does not
 interfere with an open TeXmacs.
 

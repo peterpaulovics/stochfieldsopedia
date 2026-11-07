@@ -3,37 +3,42 @@
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
-  <doc-data|<doc-title|Stochfieldsopedia>|<doc-subtitle|Euclidean fields
-  constructed in one stochastic framework>|<doc-author|<author-data|<author-name|Massimiliano
-  Gubinelli>>>|<doc-author|<author-data|<author-name|Sarah-Jean
-  Meyer>>>|<doc-date|7 November 2026>>
+  <index-header|<index-logo|stochfields-logo.png>|Stochfieldsopedia|Euclidean
+  fields constructed in one stochastic framework|Massimiliano Gubinelli and
+  Sarah-Jean Meyer|Mathematical Institute, University of Oxford>
 
-  <abstract-data|<\abstract>
-    Stochfieldsopedia is a collection of constructions of Euclidean field
-    theories, carried out in a single framework. Each model has a
-    self-contained account with complete proofs and an explicit statement of
-    the scope of its results. The accounts share their notation and the same
-    stochastic description of the field by resolution. This document
-    introduces the project and is the entry point to the accounts, to their
-    review records, and to the HTML edition.
-  </abstract>>
+  <\framed-note>
+    The project is supported by UK Research and Innovation via the grant
+    <hlink|\PStochFields\Q EP/Z534328/1|https://gtr.ukri.org/projects?ref=EP%2FZ534328%2F1>,
+    and by the <hlink|Simons Collaboration on Probabilistic Paths to
+    QFT|https://probabilistic-qft.org/>.
+  </framed-note>
 
   <section*|The project>
 
   The goal of the project is a comprehensive construction of various models
-  of Euclidean fields in a unified framework. In every account the field is
-  revealed by resolution. A Gaussian observation process of the field defines
-  a filtration; the interacting law tilts the Gaussian path, whose drift is
-  the exact force, minus the gradient of the effective potential of
-  Polchinski's renormalization group. The conditional mean of the field given
-  the observations, the forecast, is the variable of Wetterich's description.
-  Observables are martingales of the filtration: the stochastic observables.
-  Conditioning Nelson's Euclidean noise on the resolution gives a field
-  equation at every scale, with a noise that is sub-Gaussian whatever the
-  interaction. This is the a priori estimate on which the constructions rest.
-  On this common ground each account develops the estimates its model
-  requires. For fermions the noise is a bounded Grassmann noise on a Fock
-  space.
+  of Euclidean fields in a unified framework.\ 
+
+  \;
+
+  In every account the field is revealed by resolution. A Gaussian
+  observation process of the field defines a filtration; the interacting law
+  tilts the Gaussian path, whose drift is the exact force, minus the gradient
+  of the effective potential of Polchinski's renormalization group. The
+  conditional mean of the field given the observations, the forecast, is the
+  variable of Wetterich's description. Observables are martingales of the
+  filtration: the stochastic observables. Conditioning Nelson's Euclidean
+  noise on the resolution gives a field equation at every scale, with a noise
+  that is sub-Gaussian whatever the interaction. This is the a priori
+  estimate on which the constructions rest. On this common ground each
+  account develops the estimates its model requires. For fermions the noise
+  is a bounded Grassmann noise on a Fock space.
+
+  \;
+
+  The accounts are written in GNU TeXmacs. This document is the entry point
+  of the collection. The sources are in the <hlink|GitHub
+  repository|https://github.com/mgubi/stochfieldsopedia> of the collection.
 
   <section*|Introductory material>
 
@@ -54,7 +59,7 @@
 
   <section*|The accounts>
 
-  <with|par-mode|center|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|3|3|cell-hyphen|t>|<cwith|1|-1|3|3|cell-width|0.42par>|<table|<row|<cell|Model>|<cell|Setting>|<cell|Main
+  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|3|3|cell-hyphen|t>|<cwith|1|-1|3|3|cell-width|0.42par>|<table|<row|<cell|Model>|<cell|Setting>|<cell|Main
   results>>|<row|<cell|<hlink|Massive fractional quartic
   field|fractional-phi4-full-space.tm>>|<cell|<math|d=3>,
   <math|3/4\<less\>\<sigma\>\<leqslant\>1>,
@@ -90,8 +95,7 @@
   approximate force is a flowing cubic, an interpolation between the
   Polchinski and Wetterich descriptions, corrected by a finite recursion of
   counterterms. Further parts prove quartic exponential bounds, the sharp
-  Sobolev estimate and the field equations at every scale. Review records:
-  <hlink|audit|audit.txt>, <hlink|verification|verification.txt>.
+  Sobolev estimate and the field equations at every scale.
 
   <subsection*|The massive sine-Gordon field in full space>
 
@@ -101,8 +105,7 @@
   (<hlink|Theorem<nbsp>1.1|sine-gordon-full-space.tm#thm:consolidated>). The
   finite multipole renormalization is given by explicit rules. At small
   rescaled coupling a terminal selection argument gives uniqueness and the
-  convergence of the whole family. Review records:
-  <hlink|audit|sine-gordon-audit.txt>, <hlink|verification|sine-gordon-verification.txt>.
+  convergence of the whole family.
 
   <subsection*|The scalar Wilson\UFisher field at small epsilon>
 
@@ -113,9 +116,7 @@
   It selects the bare mass, proves uniqueness in an explicit admitted class,
   removes the infrared regulator, and identifies the massless fields through
   a heat-precision field\Uforce FBSDE. Non-Gaussianity follows from the
-  fluctuations of the posterior covariance. Review records:
-  <hlink|audit|scalar-wilson-fisher-audit.txt>,
-  <hlink|verification|scalar-wilson-fisher-verification.txt>.
+  fluctuations of the posterior covariance.
 
   <subsection*|Long-range symplectic fermions>
 
@@ -129,39 +130,60 @@
   potentials to the fields: the forward\Ubackward field equation and the
   fermionic correlation functionals converge to a dilation-invariant field
   law (<hlink|Theorem<nbsp>2.1|long-range-symplectic-fermions.tm#thm:global>).
-  Review records: <hlink|audit|long-range-symplectic-fermions-audit.txt>,
-  <hlink|verification|long-range-symplectic-fermions-verification.txt>.
 
-  <section*|Common notation>
+  <section*|What's new>
 
-  The accounts coordinate their covariance, precision, revealed field, force
-  and forecast notation. The <hlink|dictionary of the sine-Gordon
-  account|sine-gordon-full-space.tm#sec:dictionary> relates it to the quartic
-  account, and the <hlink|common notation of the Wilson\UFisher
-  account|scalar-wilson-fisher.tm#sec:corpus-notation> compares the three
-  bosonic accounts in a table.
+  Important events of the collection, most recent first.
 
-  <section*|Status of the accounts>
+  <\news-item>
+    <with|font-series|bold|7 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|Long-range
+    symplectic fermions|long-range-symplectic-fermions.tm>>
 
-  Each account records its reviews: the audits list the findings and repairs,
-  the verification records the checks of typesetting, numbering and layout,
-  with the checksums of each edition. The accounts and their audits were
-  produced with the use of AI. These are internal reviews, not independent
-  refereeing or formal verification, and each account states the scope of its
-  results explicitly.
+    A new account, joint work with Paweª Duch and Martin Peev: the continuous
+    renormalization group for four-dimensional long-range symplectic
+    fermions, from the beta functions to the scaling limit of the fermionic
+    field law.
+  </news-item>
 
-  <section*|Formats and website>
+  <\news-item>
+    <with|font-series|bold|7 November 2026> \<cdot\>
+    <with|font-shape|italic|edition><next-line><with|font-series|bold|The
+    collection and its HTML edition>
 
-  The accounts are written in GNU TeXmacs. This document is the entry point
-  of the collection: of its TeXmacs sources, of the PDF files, and of the
-  HTML edition, which will be generated from the same sources and published
-  on the <hlink|website|https://mgubi.github.io/> of M.<nbsp>Gubinelli.
+    The accounts move to their own repository, with a common style, this
+    entry page and an HTML edition of every document.
+  </news-item>
 
-  <section*|Acknowledgements>
+  <\news-item>
+    <with|font-series|bold|4 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    scalar Wilson\UFisher field at small epsilon|scalar-wilson-fisher.tm>>
 
-  The project is supported by UK Research and Innovation via the grant
-  \PStochFields\Q EP/Z534328/1, and by the Simons Collaboration on
-  Probabilistic Paths to QFT.
+    The critical trajectory from the Gaussian theory to the Wilson\UFisher
+    fixed point, its massless fields and their non-Gaussianity.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|3 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    massive sine-Gordon field in full space|sine-gordon-full-space.tm>>
+
+    Construction in the whole subcritical range, with uniqueness at small
+    rescaled coupling.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|3 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    massive fractional quartic field in full
+    space|fractional-phi4-full-space.tm>>
+
+    The first account of the collection: ultraviolet convergence on the torus
+    and full-space limits.
+  </news-item>
+
+  <section*|References>
 
   <\bib-list|99>
     <bibitem*|BCG26><label|bib-BCG26>I.<nbsp>Bailleul, I.<nbsp>Chevyrev,
@@ -178,6 +200,7 @@
   <\collection>
     <associate|font|TeX Gyre Pagella>
     <associate|font-base-size|11>
+    <associate|html-title|Stochfieldsopedia>
     <associate|math-font|TeX Gyre Pagella>
     <associate|page-bot|26mm>
     <associate|page-even|26mm>
@@ -195,13 +218,14 @@
     <associate|auto-1|<tuple|?|1>>
     <associate|auto-10|<tuple|?|3>>
     <associate|auto-11|<tuple|?|3>>
+    <associate|auto-12|<tuple|?|4>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|2>>
     <associate|auto-5|<tuple|?|2>>
     <associate|auto-6|<tuple|?|2>>
     <associate|auto-7|<tuple|?|2>>
-    <associate|auto-8|<tuple|?|3>>
+    <associate|auto-8|<tuple|?|2>>
     <associate|auto-9|<tuple|?|3>>
     <associate|bib-BCG26|<tuple|BCG26|3>>
     <associate|bib-Gub26|<tuple|Gub26|3>>
@@ -244,21 +268,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Common
-      notation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
+      new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Status
-      of the accounts> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Formats
-      and website> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Acknowledgements>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11><vspace|0.2fn>
+      <no-break><pageref|auto-9><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
