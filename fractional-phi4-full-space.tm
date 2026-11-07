@@ -499,6 +499,9 @@
   Substituting it into <math|\<mathd\><around|(|C<rsub|q>*P<rsub|q>|)>>
   recovers<nbsp><eqref|eq:exact>.
 
+  <todo|introduce a specific section for the approximation below and observe
+  that it provides an interpolation between Polchinsi and Wetterich>
+
   For the approximation constructed below define
 
   <\equation*>
@@ -516,6 +519,10 @@
   <math|\<zeta\><rsub|q>>.
 
   <subsection|The score identity>
+
+  <todo|rename Nelson's euclidean noise <math|\<omega\><rsub|q>> not
+  <math|\<eta\><rsub|q>> and rename the section with Nelson's Euclidean
+  noise>
 
   Its bridge decomposition at a fixed <math|q\<gtr\>q<rsub|0>> is
   <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>,
@@ -637,6 +644,10 @@
 
   The second bound follows from <math|C<rsub|q>-G=C<rsub|q>*H*G>, kernel
   domination and<nbsp><eqref|eq:tree-global>.
+
+  \;
+
+  <todo|state the goals and the strategy to analyse the approximate force>
 
   <section|Free kernels and an analytic kernel algebra><label|sec:kernels>
 
@@ -1548,7 +1559,11 @@
   function><label|sec:partition>
 
   The force argument alone cannot control the vacuum normalization. Let
-  <math|\<frak-b\><rsub|q>=V<rsub|q><around|(|\<Phi\><rsub|q>|)>-U<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>>.
+
+  <\equation*>
+    \<frak-b\><rsub|q>=V<rsub|q><around|(|\<Phi\><rsub|q>|)>-U<rsub|q><rsup|c><around|(|\<Phi\><rsub|q>|)>.
+  </equation*>
+
   Direct Itô subtraction, using<nbsp><eqref|eq:exact>, gives the exact scalar
   identity
 
@@ -1646,7 +1661,11 @@
 
   <\lemma>
     <dueto|Static coercive entropy comparison><label|lem:entropy> Let
-    <math|\<nu\><rsub|U>=\<cal-Z\><rsub|U><rsup|-1>*e<rsup|-U<rsup|c>>*\<mu\><rsup|Q>>
+
+    <\equation*>
+      \<nu\><rsub|U>=\<cal-Z\><rsub|U><rsup|-1>*e<rsup|-U<rsup|c>>*\<mu\><rsup|Q>
+    </equation*>
+
     at <math|q<rsub|\<ast\>>> and <math|\<nu\><rsub|V>=\<cal-Z\><rsub|V><rsup|-1>*e<rsup|-V<rsub|q<rsub|\<ast\>>>>*\<mu\><rsup|Q>>,
     the exact marginal. Then, with a cutoff-independent constant,
 
@@ -1702,8 +1721,6 @@
   \<cal-Z\><rsub|V>>. Gaussian convolution shows
   <math|\<cal-Z\><rsub|V>=\<cal-Z\><rsub|N>> at every scale, establishing the
   partition-function conclusion of Theorem<nbsp><reference|thm:main>.
-
-  <new-page>
 
   <section|Localized estimates for the infinite-volume
   extension><label|sec:localized-extension>
@@ -4309,6 +4326,7 @@
   <\collection>
     <associate|font|TeX Gyre Pagella>
     <associate|font-base-size|11>
+    <associate|info-flag|detailed>
     <associate|math-font|TeX Gyre Pagella>
     <associate|page-bot|26mm>
     <associate|page-even|26mm>
