@@ -63,3 +63,9 @@ Follow-up (same day): zero-mode note in [FQ] and refined remark here;
 both documents retypeset (stable, no unresolved references).
 823d3e0495d9afbf2b5976817cf7354b6625939b047579ac3edff89468c7237d  fractional-phi4-uniqueness.tm
 ce74af6f4674ecb574dd0bb256eb33807273b125bf3d6c522930c65f98e3f853  fractional-phi4-full-space.tm
+
+Addendum (audit A5, 9 November 2026): Section 7.1 added; typeset three
+times, stable, 19 pages, no unresolved references. Numerics:
+numerics/fractional-phi4-uniqueness/strip.py, strip-run.txt.
+10801bc92ecc9f8be980caf6d163b7b8db03cbba1d6f564cc49a87efbc2691ee  fractional-phi4-uniqueness.tm
+59edb1eafb5906b4824d48e48fafb69be59e658a7b08e927dddc7f7954b49198  numerics/fractional-phi4-uniqueness/source.tex

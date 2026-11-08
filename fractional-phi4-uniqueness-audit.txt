@@ -96,3 +96,18 @@ claim there is correct; a note after Lemma 6.2 and in Section 7.1 of [FQ]
 now says that the constant depends on m through the zero mode and is
 m-independent when L^3 q0^(2-eps) >= 1. Here c_2 must not depend on q0,
 hence (1.2).
+
+Audit A5 (complex strip, 9 November 2026). New Section 7.1: Lemma 7.3
+(domination of the resolvent at complex backgrounds y+z, |z| <= r_q/4, by
+the killed resolvent (K_{2q_b} + V/2)^{-1}), Theorem 7.4 (one- and two-loop
+Hessian bounds on the strip), Proposition 7.5 (Cauchy: strip Hessian bound
+=> third-derivative bound (L2)), Corollary 7.6. Hypothesis 8.1: (L1) now
+includes the strip form; (L2) is a consequence. An independent referee
+checked every constant and every case of the transfer of Theorems 6.1(2) and
+7.2. No error. Fixed: scope of "only through (F1)-(F6)" (the calculus of
+Section 5 is also used, valid for any potential; the pairing produces the
+potential that kills the majorant); constant 36 -> 12 in Lemma 7.3(3);
+bilinear products in H and Kato for C^n-valued functions stated; Schur step
+and analytic extension at general order spelled out in Corollary 7.6; c_L
+enlarged in (L2); numerical paragraph corrected (sampled shifts, which
+backgrounds give the extreme ratios, growth with N).

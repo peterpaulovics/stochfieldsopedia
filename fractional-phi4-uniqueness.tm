@@ -36,14 +36,17 @@
     the same noise, coincide: an exact energy identity, a forward estimate in
     which convexity of the flowing cubic replaces smallness, and a relative
     curvature bound. The hypothesis asks for field-uniform bounds on the
-    coefficients up to order <math|M> and on their third derivatives, kernel
-    moments of the coefficients, a field-uniform bound on the defect of the
-    truncated hierarchy, and locality of the reference and of its resolvent
-    in infinite volume. We prove the Hessian bounds at orders one and two and
-    the third-derivative bound at order one; the rest is open, and the defect
-    bound is supported by numerical tests at orders two and three. The
-    uniqueness theorem and the convergence of all lattice laws are therefore
-    conditional. The status of each step is stated explicitly.
+    coefficients up to order <math|M>, kernel moments of the coefficients, a
+    field-uniform bound on the defect of the truncated hierarchy, and
+    locality of the reference and of its resolvent in infinite volume. We
+    prove the Hessian bounds at orders one and two, also for complex
+    backgrounds in a strip of width proportional to the field radius, and
+    deduce the third-derivative bounds at these orders by Cauchy's formula;
+    at every order the third-derivative bound follows in the same way from
+    the Hessian bound; the rest is open, and the defect bound is supported by
+    numerical tests at orders two and three. The uniqueness theorem and the
+    convergence of all lattice laws are therefore conditional. The status of
+    each step is stated explicitly.
   </abstract>>
 
   <\table-of-contents|toc>
@@ -100,50 +103,54 @@
     bounds at two loops> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-14><vspace|0.2fn>
 
+    <with|par-left|1tab|7.1<space|2spc>Complex backgrounds and the third
+    derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15>>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>The
     hypothesis at higher orders> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15><vspace|0.2fn>
+    <no-break><pageref|auto-16><vspace|0.2fn>
 
     <with|par-left|2tab|Numerical evidence
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16>>
+    <no-break><pageref|auto-17>>
 
     <with|par-left|2tab|Expected route <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17>>
+    <no-break><pageref|auto-18>>
 
     <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>Uniqueness>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18><vspace|0.4fn>
+    <no-break><pageref|auto-19><vspace|0.4fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>The
     reference in field coordinates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19><vspace|0.2fn>
+    <no-break><pageref|auto-20><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>The
     selected class> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-20><vspace|0.2fn>
+    <no-break><pageref|auto-21><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Synchronous
     coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.2fn>
+    <no-break><pageref|auto-22><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Coupling
     of laws and existence> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-22><vspace|0.2fn>
+    <no-break><pageref|auto-23><vspace|0.2fn>
 
     <with|par-left|2tab|Coupling of laws <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23>>
+    <no-break><pageref|auto-24>>
 
     <with|par-left|2tab|Existence <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24>>
+    <no-break><pageref|auto-25>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Scope
     and open points> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25><vspace|0.2fn>
+    <no-break><pageref|auto-26><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-27><vspace|0.2fn>
   </table-of-contents>
 
   <part|Statement and strategy><label|part:statement>
@@ -281,16 +288,18 @@
     Legendre form of the flow (Section<nbsp><reference|sec:legendre>), the
     killed-resolvent calculus (Section<nbsp><reference|sec:calculus>), the
     one-loop bounds (Theorem<nbsp><reference|thm:one-loop>), the two-loop
-    bounds (Theorem<nbsp><reference|thm:two-loop>) and the counterterm
-    identities (Proposition<nbsp><reference|prop:counterterms>). Proved under
+    bounds (Theorems<nbsp><reference|thm:two-loop>
+    and<nbsp><reference|thm:strip>) and the counterterm identities
+    (Proposition<nbsp><reference|prop:counterterms>). Proved under
     Hypothesis<nbsp><reference|hyp:L>: the properties of the reference
     (Lemma<nbsp><reference|lem:reference>) and the coupling argument
     (Section<nbsp><reference|sec:coupling>); given
     Lemma<nbsp><reference|lem:reference>, (L4) and (L5), the energy identity,
-    the forward estimate and the curvature reduction are unconditional. Not
-    proved: the <math|\<Psi\>> part of (L1) at orders
-    <math|3\<leqslant\>j\<leqslant\>M>, (L2) at orders
-    <math|2\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the kernel
+    the forward estimate and the curvature reduction are unconditional. The
+    third-derivative bound (L2) follows from the Hessian bounds on a complex
+    strip (Section<nbsp><reference|sec:strip>) and is proved at orders one
+    and two. Not proved: the <math|\<Psi\>> part of (L1) at orders
+    <math|3\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the kernel
     moments (L4) of the coefficients, and the infinite-volume extension and
     locality (L5) of the reference; Section<nbsp><reference|sec:evidence>
     records the numerical evidence and the expected route. The existence part
@@ -1206,6 +1215,217 @@
   single subgraph that needs its counterterm, the sunset, is handled by
   Lemma<nbsp><reference|lem:sunset>.
 
+  <subsection|Complex backgrounds and the third derivative><label|sec:strip>
+
+  The third-derivative bound (L2) of Hypothesis<nbsp><reference|hyp:L> costs
+  a factor <math|<around|(|\<lambda\>/q|)><rsup|1/2>\<sim\>r<rsub|q><rsup|-1>>
+  per bounded direction. It follows from the Hessian bounds on a complex
+  neighbourhood of the real backgrounds of width
+  <math|\<rho\><rsub|0>*r<rsub|q>>, by Cauchy's formula. The background
+  dependence is analytic: <math|H<around|(|y|)>> is a quadratic polynomial in
+  <math|y>, and every coefficient below is a function of the resolvent
+  <math|G<rsub|q><around|(|y|)>> and of <math|y>.
+
+  <\lemma>
+    <dueto|Complex backgrounds><label|lem:complex> Let
+    <math|0\<less\>\<rho\>\<leqslant\><frac|1|4>>, let <math|y> be real and
+    <math|z\<in\><around|(|\<bbb-C\><rsup|n>|)><rsup|\<Lambda\>>> with
+    <math|<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<rho\>*<space|0.17em>r<rsub|q>>,
+    and <math|y<rprime|'>=y+z>. Put <math|V=\<lambda\><around|\||y|\|><rsup|2>>,
+    <math|q<rsub|\<flat\>>=<frac|1|2>*q*<around|(|1-7*\<rho\><rsup|2>|)>>,
+    <math|V<rsub|\<flat\>>=<frac|1|2>*V+q<rsub|\<flat\>>> and
+    <math|<wide|G|~><rsub|\<flat\>>=<around|(|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>|)><rsup|-1>=<around|(|K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V|)><rsup|-1>>.
+    Then <math|K<rsub|q>+H<around|(|y<rprime|'>|)>> is invertible and, for
+    <math|G<rsub|q><around|(|y<rprime|'>|)>=<around|(|K<rsub|q>+H<around|(|y<rprime|'>|)>|)><rsup|-1>>,
+    kernelwise:
+
+    <\enumerate>
+      <item><math|<around|\||G<rsub|q><around|(|y<rprime|'>|)>|\|>\<leqslant\><wide|G|~><rsub|\<flat\>>>;
+
+      <item><math|\<lambda\><around|\||y<rprime|'>|\|><rsup|2>\<leqslant\>4*V<rsub|\<flat\>>>,
+      <math|<around|\<\|\|\>|H<around|(|y<rprime|'>|)><around|(|x|)>|\<\|\|\>>\<leqslant\>12*V<rsub|\<flat\>><around|(|x|)>>,
+      <math|<around|\<\|\|\>|X<rsub|u><around|(|y<rprime|'>|)><around|(|x|)>|\<\|\|\>>\<leqslant\>6*\<lambda\>*<around|\||y<rprime|'><around|(|x|)><around|\|||\|>*u<around|(|x|)>|\|>>
+      and <math|\<lambda\><rsup|2>*<around|\||y<rprime|'><around|(|x|)><around|\|||\|>*y<rprime|'><around|(|a|)>|\|>\<leqslant\>2*\<lambda\>*<around|(|V<rsub|\<flat\>><around|(|x|)>+V<rsub|\<flat\>><around|(|a|)>|)>>;
+
+      <item><math|<around|\||C<rsub|q>-G<rsub|q><around|(|y<rprime|'>|)>|\|>\<leqslant\>12*<around|(|C<rsub|q<rsub|\<flat\>>>-<wide|G|~><rsub|\<flat\>>|)>>,
+      <math|<around|\||C<rsub|q><rsup|2>-G<rsub|q><around|(|y<rprime|'>|)><rsup|2>|\|>\<leqslant\>12*<around|(|C<rsub|q<rsub|\<flat\>>><rsup|2>-<wide|G|~><rsub|\<flat\>><rsup|2>|)>>
+      and <math|<around|\||C<rsub|q><rsup|\<otimes\>3>-G<rsub|q><around|(|y<rprime|'>|)><rsup|\<otimes\>3>|\|>\<leqslant\>12*<around|(|C<rsub|q<rsub|\<flat\>>><rsup|3>-<wide|G|~><rsub|\<flat\>><rsup|3>|)>>,
+      the last with pointwise cubes.
+    </enumerate>
+
+    In <math|H<around|(|y<rprime|'>|)>=\<lambda\>*<around|(|y<rprime|'>\<cdot\>y<rprime|'>*<space|0.17em>I+2*y<rprime|'>\<otimes\>y<rprime|'>|)>>
+    the products are bilinear, without conjugation, so <math|H> is analytic
+    in <math|y<rprime|'>>; <math|<around|\||y<rprime|'>|\|>> is the Hermitian
+    norm and <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>>> the operator norm
+    of complex matrices. Kato domination (Lemma<nbsp><reference|lem:elementary>(4))
+    applies to <math|\<bbb-C\><rsup|n>>-valued functions, identifying
+    <math|\<bbb-C\><rsup|n>> with <math|\<bbb-R\><rsup|2*n>>, on which the
+    real matrix <math|H<around|(|y|)>> acts blockwise and is still
+    <math|\<succeq\>V>.
+  </lemma>
+
+  <\proof>
+    (1) Let <math|G=G<rsub|q><around|(|y|)>> and
+    <math|<wide|G|~>=<around|(|K<rsub|q>+V|)><rsup|-1>>. Since
+    <math|y<rprime|'>\<cdot\>y<rprime|'>-y\<cdot\>y=2*y\<cdot\>z+z\<cdot\>z>
+    and <math|y<rprime|'>\<otimes\>y<rprime|'>-y\<otimes\>y=y\<otimes\>z+z\<otimes\>y+z\<otimes\>z>,
+    the multiplication operator <math|\<Delta\>*H=H<around|(|y<rprime|'>|)>-H<around|(|y|)>>
+    satisfies <math|<around|\<\|\|\>|\<Delta\>*H<around|(|x|)>|\<\|\|\>>\<leqslant\>\<eta\><around|(|x|)>\<assign\>6*\<lambda\><around|\||y|\|><around|\||z*<around|\||+3*\<lambda\><around|\||z|\|><rsup|2>\<leqslant\>6*\<rho\>*r<rsub|q>*\<lambda\>|\|>*y|\|>+\<rho\><rsup|2>*q>,
+    because <math|3*\<lambda\>*r<rsub|q><rsup|2>=q>. By
+    Lemma<nbsp><reference|lem:elementary>(3) and (1),
+    <math|<around|\<\|\|\>|<wide|G|~>*\<eta\>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>3*\<rho\>*r<rsub|q>*<around|(|\<lambda\>/q|)><rsup|1/2>+\<rho\><rsup|2>=<sqrt|3>*\<rho\>+\<rho\><rsup|2>\<less\><frac|1|2>>.
+    By Kato domination <math|<around|\||G*\<Delta\>*H*u|\|>\<leqslant\><wide|G|~>*\<eta\><around|\||u|\|>>,
+    so the Neumann series <math|G<rsub|q><around|(|y<rprime|'>|)>=<big|sum><rsub|k\<geqslant\>0><around|(|-G*\<Delta\>*H|)><rsup|k>*G>
+    converges in <math|\<infty\>\<to\>\<infty\>> norm and
+
+    <\equation*>
+      <around|\||G<rsub|q><around|(|y<rprime|'>|)>|\|>\<leqslant\><big|sum><rsub|k\<geqslant\>0><around|(|<wide|G|~>*\<eta\>|)><rsup|k>*<wide|G|~>=<around|(|K<rsub|q>+V-\<eta\>|)><rsup|-1>.
+    </equation*>
+
+    By the arithmetic\Ugeometric inequality
+    <math|6*\<rho\>*r<rsub|q>*\<lambda\><around|\||y|\|>\<leqslant\><frac|1|2>*V+18*\<rho\><rsup|2>*\<lambda\>*r<rsub|q><rsup|2>=<frac|1|2>*V+6*\<rho\><rsup|2>*q>,
+    so <math|K<rsub|q>+V-\<eta\>=K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V+W>
+    with <math|W\<geqslant\>0>, and Feynman\UKac monotonicity gives
+    <math|<around|(|K<rsub|q>+V-\<eta\>|)><rsup|-1>\<leqslant\><around|(|K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V|)><rsup|-1>=<wide|G|~><rsub|\<flat\>>>.
+    (2) <math|<around|\||y<rprime|'>|\|>\<leqslant\><around|\||y|\|>+\<rho\>*r<rsub|q>>
+    gives <math|\<lambda\><around|\||y<rprime|'>|\|><rsup|2>\<leqslant\>2*V+<frac|2|3>*\<rho\><rsup|2>*q\<leqslant\>2*V+4*q<rsub|\<flat\>>=4*V<rsub|\<flat\>>>.
+    The bounds on <math|H<around|(|y<rprime|'>|)>=\<lambda\>*<around|(|y<rprime|'>\<cdot\>y<rprime|'>*<space|0.17em>I+2*y<rprime|'>\<otimes\>y<rprime|'>|)>>
+    and on <math|X<rsub|u><around|(|y<rprime|'>|)>> follow as for real
+    backgrounds, and the last is the arithmetic\Ugeometric inequality. (3)
+    <math|C<rsub|q>-G<rsub|q><around|(|y<rprime|'>|)>=G<rsub|q><around|(|y<rprime|'>|)>*H<around|(|y<rprime|'>|)>*C<rsub|q>>,
+    and <math|C<rsub|q>\<leqslant\>C<rsub|q<rsub|\<flat\>>>> kernelwise; with
+    (1), (2) and <math|<wide|G|~><rsub|\<flat\>>*V<rsub|\<flat\>>*C<rsub|q<rsub|\<flat\>>>=C<rsub|q<rsub|\<flat\>>>-<wide|G|~><rsub|\<flat\>>>
+    (Lemma<nbsp><reference|lem:elementary>) this gives the first bound. Then
+    <math|C<rsup|2>-G<rsup|2>=C*<around|(|C-G|)>+<around|(|C-G|)>*G> gives
+    the second, and <math|<around|\<\|\|\>|C<rsup|\<otimes\>3>-G<rsup|\<otimes\>3>|\<\|\|\>>\<leqslant\><around|\<\|\|\>|C-G|\<\|\|\>>*<around|(|<around|\<\|\|\>|C*<around|\<\|\|\>|<rsup|2>+<around|\<\|\|\>|C|\<\|\|\>>|\<\|\|\>>*G|\<\|\|\>>+<around|\<\|\|\>|G|\<\|\|\>><rsup|2>|)>>
+    pointwise, bounded by <math|12*<around|(|C<rsub|\<flat\>>-<wide|G|~><rsub|\<flat\>>|)>*<around|(|C<rsub|\<flat\>><rsup|2>+C<rsub|\<flat\>>*<wide|G|~><rsub|\<flat\>>+<wide|G|~><rsub|\<flat\>><rsup|2>|)>=12*<around|(|C<rsub|\<flat\>><rsup|3>-<wide|G|~><rsub|\<flat\>><rsup|3>|)>>,
+    gives the third.
+  </proof>
+
+  The killed resolvent <math|<wide|G|~><rsub|\<flat\>>> has mass
+  <math|q<rsub|\<flat\>>\<geqslant\><frac|9|32>*q> and potential
+  <math|V<rsub|\<flat\>>\<geqslant\>0>, so the calculus of
+  Section<nbsp><reference|sec:calculus> applies to it. Masses down to
+  <math|q<rsub|0>/4> only change constants:
+  <math|a<rsub|2><around|(|t|)>\<leqslant\>16*a<rsub|2>*<around|(|4*t|)>>
+  gives <math|a<rsub|2><around|(|t|)>\<leqslant\>16*c<rsub|2>*t<rsup|-\<epsilon\>>>
+  for <math|t\<geqslant\>q<rsub|0>/4>, and<nbsp><eqref|eq:volume> gives
+  <math|<around|\<\|\|\>|\<cal-R\><rsub|t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\><around|(|c<rsub|H>+16|)>*t<rsup|-\<epsilon\>>>
+  there.
+
+  <\theorem>
+    <dueto|Hessians on a complex strip><label|thm:strip> Let
+    <math|\<rho\><rsub|0>=<frac|1|4>>. There is <math|c>, depending only on
+    <math|n>, <math|\<sigma\>>, <math|c<rsub|2>> and <math|c<rsub|p>>, such
+    that for <math|j=1,2>, every <math|q\<geqslant\>q<rsub|0>>, every mesh,
+    every volume<nbsp><eqref|eq:volume>, every real <math|y>, every complex
+    <math|z> with <math|<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<rho\><rsub|0>*r<rsub|q>>
+    and <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>:
+
+    <\equation*>
+      <around|\<\|\|\>|<wide|G|~><rsub|\<flat\>>*<around|\||\<Psi\><rsub|j>*<around|(|q,y+z|)>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c*<space|0.17em>g<rsub|q><rsup|j>,<space|2em><around|\||<around|\<langle\>|u,\<Psi\><rsub|j>*<around|(|q,y+z|)>*u|\<rangle\>>|\|>\<leqslant\>c*<space|0.17em>g<rsub|q><rsup|j>*<around|\<langle\>|u,<around|(|K<rsub|q>+H<around|(|y|)>|)>*u|\<rangle\>>
+    </equation*>
+
+    for real <math|u>, with <math|<wide|G|~><rsub|\<flat\>>> as in
+    Lemma<nbsp><reference|lem:complex>.
+  </theorem>
+
+  <\proof>
+    The formulas<nbsp><eqref|eq:one-loop-derivatives>
+    and<nbsp><eqref|eq:two-loop> for <math|\<Psi\><rsub|1>> and
+    <math|\<Psi\><rsub|2>> hold on the strip: they are compositions of
+    <math|G<rsub|q><around|(|y<rprime|'>|)>>, <math|C<rsub|q>> and
+    polynomials in <math|y<rprime|'>>, analytic in <math|y<rprime|'>>, and
+    they agree with the real formulas for real <math|y<rprime|'>>. The proofs
+    of Theorem<nbsp><reference|thm:one-loop>(2) and of
+    Theorem<nbsp><reference|thm:two-loop>(1) use the background only through
+    the bounds (F1)\U(F6) and the calculus of
+    Section<nbsp><reference|sec:calculus> (the sandwiches, Hadamard
+    domination, <math|d<rsup|<around|(|2|)>>\<leqslant\>d>, the sunset
+    inequality and the commutation of functions of <math|B<rsub|V>>), all
+    valid for an arbitrary potential. By Lemma<nbsp><reference|lem:complex>
+    the bounds hold for <math|y<rprime|'>> with
+    <math|<around|(|q,V,<wide|G|~>,w|)>> replaced by
+    <math|<around|(|q<rsub|\<flat\>>,V<rsub|\<flat\>>,<wide|G|~><rsub|\<flat\>>,\<lambda\><around|\||y<rprime|'>|\|>|)>>,
+    and the calculus applies to the scalar resolvent
+    <math|<wide|G|~><rsub|\<flat\>>=<around|(|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>|)><rsup|-1>>.
+    The point is that the pairing of Lemma<nbsp><reference|lem:complex>(2)
+    produces exactly the potential <math|V<rsub|\<flat\>>> that kills
+    <math|<wide|G|~><rsub|\<flat\>>>, so absorption at the root
+    (<math|<wide|G|~><rsub|\<flat\>>*V<rsub|\<flat\>>*1\<leqslant\>1>) and
+    the sandwiches survive. The constants of (F2) and (F3) are multiplied by
+    <math|4> or <math|12>; <math|d>, <math|d<rsup|<around|(|2|)>>>,
+    <math|d<rsub|3>> and <math|f> are defined with
+    <math|<wide|G|~><rsub|\<flat\>>> and <math|C<rsub|q<rsub|\<flat\>>>>;
+    <math|\<cal-R\>>, <math|\<cal-R\><rprime|'>> and
+    <math|<wide|G|~><rprime|'>> become <math|\<cal-R\><rsub|q<rsub|\<flat\>>><around|[|V<rsub|\<flat\>>|]>>,
+    <math|\<cal-R\><rsub|q<rsub|\<flat\>>>*<around|[|V<rsub|\<flat\>>/2|]>>
+    and <math|<around|(|q<rsub|\<flat\>>+B<rsub|V<rsub|\<flat\>>/2>|)><rsup|-1>>;
+    <math|a<rsub|2><around|(|q|)>\<leqslant\>a<rsub|2><around|(|q<rsub|\<flat\>>|)>>,
+    with the constants <math|16*c<rsub|2>> and <math|c<rsub|H>+16> of the
+    remark above. The objects at mass <math|q>
+    (<math|\<mu\><rsub|1><around|(|q|)>>, <math|a<rsub|2><around|(|q|)>>,
+    <math|C<rsub|q><rsup|\<otimes\>3>>) enter only through the differences of
+    Lemma<nbsp><reference|lem:complex>(3) and the weight
+    <math|<around|\||\<mu\><rsub|1><around|(|q|)>|\|>\<leqslant\>c*g<rsub|q>*q>.
+    The same case analysis gives the first bound with <math|q<rsub|\<flat\>>>
+    in place of <math|q>, and <math|q<rsub|\<flat\>>\<geqslant\><frac|9|32>*q>.
+    The Hessians are complex symmetric, so the proof of
+    Lemma<nbsp><reference|lem:schur> gives
+    <math|<around|\||<around|\<langle\>|u,\<Psi\>*u|\<rangle\>>|\|>\<leqslant\><around|\<\|\|\>|<wide|G|~><rsub|\<flat\>><around|\||\<Psi\>|\|>|\<\|\|\>><around|\<langle\>|<around|\||u|\|>,<around|(|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>|)><around|\||u|\|>|\<rangle\>>>,
+    and <math|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>=K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V\<preceq\>K<rsub|q>+V>;
+    the Markov property and <math|H<around|(|y|)>\<succeq\>V> conclude.
+  </proof>
+
+  <\proposition>
+    <dueto|Third derivatives from the strip><label|prop:cauchy> Let
+    <math|j\<geqslant\>1> and suppose that
+    <math|y<rprime|'>\<mapsto\>\<Psi\><rsub|j>*<around|(|q,y<rprime|'>|)>> is
+    analytic on <math|<around|{|y+z:<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<less\>\<rho\><rsub|0>*r<rsub|q>|}>>
+    and that <math|<around|\||<around|\<langle\>|u,\<Psi\><rsub|j>*<around|(|q,y+z|)>*u|\<rangle\>>|\|>\<leqslant\>B*<around|\<langle\>|u,<around|(|K<rsub|q>+H<around|(|y|)>|)>*u|\<rangle\>>>
+    there, for real <math|u>. Then, for real <math|u> and bounded real
+    <math|z>,
+
+    <\equation*>
+      <around|\||\<mathD\><rsup|3>\<cal-A\><rsub|j><around|(|q,y|)><around|[|u,u,z|]>|\|>\<leqslant\><frac|<sqrt|3>*B|\<rho\><rsub|0>><around*|(|<frac|\<lambda\>|q>|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>><around|\<langle\>|u,<around|(|K<rsub|q>+H<around|(|y|)>|)>*u|\<rangle\>>.
+    </equation*>
+  </proposition>
+
+  <\proof>
+    The quadratic part <math|\<cal-M\><rsub|j><around|(|q|)>> does not depend
+    on <math|y>, so <math|\<mathD\><rsup|3>\<cal-A\><rsub|j><around|[|u,u,z|]>=\<varphi\><rprime|'><around|(|0|)>>
+    with <math|\<varphi\><around|(|\<zeta\>|)>=<around|\<langle\>|u,\<Psi\><rsub|j>*<around|(|q,y+\<zeta\>*z|)>*u|\<rangle\>>>,
+    analytic for <math|<around|\||\<zeta\>|\|>\<less\>\<rho\><rsub|0>*r<rsub|q>/<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>.
+    Cauchy's estimate on the circles of radius
+    <math|R\<less\>\<rho\><rsub|0>*r<rsub|q>/<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>
+    gives <math|<around|\||\<varphi\><rprime|'><around|(|0|)>|\|>\<leqslant\>B*<around|\<langle\>|u,<around|(|K<rsub|q>+H|)>*u|\<rangle\>>/R>,
+    and <math|r<rsub|q><rsup|-1>=<around|(|3*\<lambda\>/q|)><rsup|1/2>>.
+  </proof>
+
+  <\corollary>
+    <label|cor:L2>(L2) holds for <math|j=1> and <math|j=2>, in the
+    volumes<nbsp><eqref|eq:volume> and for
+    <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>. At every
+    order, (L2) follows from the strip form of the Hessian bound in (L1).
+  </corollary>
+
+  <\proof>
+    For <math|j=1,2>: Theorem<nbsp><reference|thm:strip> and
+    Proposition<nbsp><reference|prop:cauchy>. At a general order,
+    <math|\<Psi\><rsub|j>*<around|(|q,y<rprime|'>|)>> is complex symmetric,
+    being the Hessian of an analytic function, so the Schur step at the end
+    of the proof of Theorem<nbsp><reference|thm:strip> turns the strip form
+    of (L1) into the form bound required by
+    Proposition<nbsp><reference|prop:cauchy>, with
+    <math|B=c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>>; this
+    gives (L2) with <math|c<rsub|L>> replaced by <math|4*<sqrt|3>*c<rsub|L>>.
+    The analytic extension of <math|\<Psi\><rsub|j>*<around|(|q,\<cdot\>|)>>
+    is given by the hierarchy<nbsp><eqref|eq:hierarchy>\U<eqref|eq:terminal-legendre>:
+    at finite mesh the integral over <math|t\<geqslant\>q> converges, and
+    Lemma<nbsp><reference|lem:complex> applies at every mass
+    <math|t\<geqslant\>q>, since <math|\<rho\><rsub|0>*r<rsub|q>\<leqslant\>\<rho\><rsub|0>*r<rsub|t>>.
+  </proof>
+
   <section|The hypothesis at higher orders><label|sec:evidence>
 
   <\hypothesis>
@@ -1221,10 +1441,15 @@
     <\enumerate>
       <item*|(L1)><math|<around|\||\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|\|>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*q*<space|0.17em>\<frak-l\><rsub|q><rsup|D>>,
       <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|\<\|\|\>><rsub|1,q,\<zeta\>>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>>,
-      and <math|<around|\<\|\|\>|<wide|G|~><rsub|q><around|\||\<Psi\><rsub|j>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>>;
+      and <math|<around|\<\|\|\>|<wide|G|~><rsub|q><around|\||\<Psi\><rsub|j>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>>,
+      and the same bound for <math|<around|\<\|\|\>|<wide|G|~><rsub|\<flat\>>*<around|\||\<Psi\><rsub|j>*<around|(|q,y+z|)>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>
+      for complex <math|z> with <math|<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<rho\><rsub|0>*r<rsub|q>>,
+      with <math|\<Psi\><rsub|j>*<around|(|q,\<cdot\>|)>> analytic there
+      (notation of Lemma<nbsp><reference|lem:complex>);
 
-      <item*|(L2)>for all <math|u> and bounded <math|z>,
-      <math|<around|\||\<mathD\><rsup|3>\<cal-A\><rsub|j><around|[|u,u,z|]>|\|>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>*<around|(|\<lambda\>/q|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>><around|\<langle\>|u,<around|(|K<rsub|q>+H|)>*u|\<rangle\>>>;
+      <item*|(L2)>(a consequence of (L1), after enlarging <math|c<rsub|L>>;
+      Corollary<nbsp><reference|cor:L2>) for all <math|u> and bounded
+      <math|z>, <math|<around|\||\<mathD\><rsup|3>\<cal-A\><rsub|j><around|[|u,u,z|]>|\|>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>*<around|(|\<lambda\>/q|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>><around|\<langle\>|u,<around|(|K<rsub|q>+H|)>*u|\<rangle\>>>;
 
       <item*|(L3)>for <math|\<cal-A\>=\<cal-A\><rsup|\<leqslant\>M>>,
       <math|A=H+A<rsub|c>>: <math|<around|\<\|\|\>|<around|(|K<rsub|q>+A|)><rsup|-1>\<mathD\><rsub|y>\<cal-D\><rsup|\<cal-A\>>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|L>*r<rsub|q>*\<varkappa\><rsub|q>/q>
@@ -1250,15 +1475,15 @@
     </enumerate>
   </hypothesis>
 
-  Theorem<nbsp><reference|thm:one-loop> and
-  Proposition<nbsp><reference|prop:counterterms> prove (L1) and (L2) for
-  <math|j=1> (using <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>),
-  and Theorem<nbsp><reference|thm:two-loop> proves (L1) for <math|j=2>; the
-  <math|\<mu\><rsup|\<cal-A\>>> and <math|\<Theta\><rsup|\<cal-A\>>> parts of
-  (L1) hold at every order by Proposition<nbsp><reference|prop:counterterms>.
-  What remains are the <math|\<Psi\>> part of (L1) for
-  <math|3\<leqslant\>j\<leqslant\>M>, (L2) for
-  <math|2\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the moments (L4)
+  Theorems<nbsp><reference|thm:one-loop>,<nbsp><reference|thm:two-loop>
+  and<nbsp><reference|thm:strip> and Proposition<nbsp><reference|prop:counterterms>
+  prove (L1) for <math|j=1,2>, including its strip form, and
+  Corollary<nbsp><reference|cor:L2> gives (L2) for <math|j=1,2> and reduces
+  (L2) at every order to (L1); the <math|\<mu\><rsup|\<cal-A\>>> and
+  <math|\<Theta\><rsup|\<cal-A\>>> parts of (L1) hold at every order by
+  Proposition<nbsp><reference|prop:counterterms>. What remains are the
+  <math|\<Psi\>> part of (L1), with its strip form, for
+  <math|3\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the moments (L4)
   at every order (including <math|j=1>), and (L5). For (L5) the natural route
   is the Neumann series <math|<math-ss|A><rsub|q>=<around|(|I+G*A<rsub|c>|)><rsup|-1>*G>
   with the Kato domination <math|<around|\||G|\|>\<leqslant\><wide|G|~>\<leqslant\>C<rsub|q>>,
@@ -1299,9 +1524,20 @@
   <math|a<rsub|2>> and of the diagonal of <math|C-<wide|G|~>>, which in this
   one-dimensional analogue converge only like <math|N<rsup|-1/4>>. The
   numbers are pre-asymptotic; uniformity in the mesh comes from the proofs,
-  not from them. The form bounds of Theorem<nbsp><reference|thm:one-loop>(1)
-  were also tested against adversarially optimized backgrounds; pointwise
-  substitutes for them fail near spikes, which is why the proof goes through
+  not from them. On the complex strip of Theorem<nbsp><reference|thm:strip>
+  (<math|\<rho\><rsub|0>=<frac|1|4>>, sampled at the shifts
+  <math|\<pm\>\<rho\><rsub|0>*r<rsub|q>>,
+  <math|\<pm\>i*\<rho\><rsub|0>*r<rsub|q>> in four directions) the two-loop
+  Hessian stays below <math|0.73*<space|0.17em>g<rsub|q><rsup|2>> in the form
+  sense, and the third derivative of Proposition<nbsp><reference|prop:cauchy>
+  below <math|1.9*<space|0.17em>g<rsub|q><rsup|2>*<around|(|\<lambda\>/q|)><rsup|1/2>>,
+  for <math|N\<leqslant\>128> and <math|g<rsub|q>\<in\><around|{|0.1,1|}>>.
+  The constant background gives the smallest ratios and the Gaussian
+  background the largest; the latter grow by about <math|45%> from
+  <math|N=64> to <math|N=128>, the same pre-asymptotic trend as above. The
+  form bounds of Theorem<nbsp><reference|thm:one-loop>(1) were also tested
+  against adversarially optimized backgrounds; pointwise substitutes for them
+  fail near spikes, which is why the proof goes through
   Lemma<nbsp><reference|lem:scale>.
 
   <paragraph|Expected route> Every term of <math|S<rsub|j>> and of its
@@ -1315,17 +1551,17 @@
   lemmas<nbsp><reference|lem:scale>,<nbsp><reference|lem:scale-R>
   and<nbsp><reference|lem:sunset>. At order <math|j> the same rules should
   apply once the weights are paired so that each factor <math|V> sits at the
-  root or between two killed lines. Three points remain to be organized: a
+  root or between two killed lines. Two points remain to be organized: a
   general reduction lemma for graphs of order <math|j>, choosing the
-  sandwiches so that no simple line is left over; the two-point subgraphs
-  with more than three lines between two vertices, whose field-dependent part
-  (one background insertion on four lines) is superficially divergent at
-  three loops for <math|\<sigma\>\<less\>0.9>, that is
-  <math|s\<leqslant\>9/5>, and must be handled with their counterterms (the
-  melon without insertions diverges for every <math|\<sigma\>> but does not
-  depend on the field), like the sunset; and (L2), which adds one vertex to
-  each graph and at order two should follow from the same rules, but is not
-  written here.
+  sandwiches so that no simple line is left over, and written for the
+  majorants of Lemma<nbsp><reference|lem:complex> so that it also covers the
+  strip; and the two-point subgraphs with more than three lines between two
+  vertices, whose field-dependent part (one background insertion on four
+  lines) is superficially divergent at three loops for
+  <math|\<sigma\>\<less\>0.9>, that is <math|s\<leqslant\>9/5>, and must be
+  handled with their counterterms (the melon without insertions diverges for
+  every <math|\<sigma\>> but does not depend on the field), like the sunset.
+  The bound (L2) then follows by Corollary<nbsp><reference|cor:L2>.
 
   <part|Uniqueness><label|part:uniqueness>
 
@@ -1715,13 +1951,12 @@
   <section|Scope and open points><label|sec:scope>
 
   The proof of Theorem<nbsp><reference|thm:main> is complete up to: the
-  <math|\<Psi\>> part of (L1) at orders <math|3\<leqslant\>j\<leqslant\>M>
-  and (L2) at orders <math|2\<leqslant\>j\<leqslant\>M>; the defect bound
-  (L3); the kernel moments (L4) at every order; the infinite-volume extension
-  and the locality (L5) of the reference and of
-  <math|<around|(|K<rsub|q>+A|)><rsup|-1>>; and the steps of
-  Section<nbsp><reference|sec:coupling-laws> that transcribe the sine-Gordon
-  argument, which on <math|\<bbb-R\><rsup|3>> also rely on (L5).
+  <math|\<Psi\>> part of (L1) at orders <math|3\<leqslant\>j\<leqslant\>M>,
+  with its strip form (which gives (L2)); the defect bound (L3); the kernel
+  moments (L4) at every order; the infinite-volume extension and the locality
+  (L5) of the reference and of <math|<around|(|K<rsub|q>+A|)><rsup|-1>>; and
+  the steps of Section<nbsp><reference|sec:coupling-laws> that transcribe the
+  sine-Gordon argument, which on <math|\<bbb-R\><rsup|3>> also rely on (L5).
   Hypothesis<nbsp><reference|hyp:L> is the analogue of the coefficient bounds
   of the sine-Gordon account, Sections<nbsp>16\U17, where the boundedness of
   the cosine makes field-uniform bounds automatic; for the quartic
@@ -1766,87 +2001,93 @@
     <associate|auto-12|<tuple|5|7>>
     <associate|auto-13|<tuple|6|9>>
     <associate|auto-14|<tuple|7|10>>
-    <associate|auto-15|<tuple|8|12>>
-    <associate|auto-16|<tuple|6|12>>
-    <associate|auto-17|<tuple|7|13>>
-    <associate|auto-18|<tuple|III|13>>
-    <associate|auto-19|<tuple|9|13>>
+    <associate|auto-15|<tuple|7.1|12>>
+    <associate|auto-16|<tuple|8|14>>
+    <associate|auto-17|<tuple|1|15>>
+    <associate|auto-18|<tuple|2|15>>
+    <associate|auto-19|<tuple|III|15>>
     <associate|auto-2|<tuple|1|2>>
-    <associate|auto-20|<tuple|10|14>>
-    <associate|auto-21|<tuple|11|14>>
-    <associate|auto-22|<tuple|12|16>>
-    <associate|auto-23|<tuple|8|16>>
-    <associate|auto-24|<tuple|9|16>>
-    <associate|auto-25|<tuple|13|17>>
-    <associate|auto-26|<tuple|13|17>>
+    <associate|auto-20|<tuple|9|15>>
+    <associate|auto-21|<tuple|10|16>>
+    <associate|auto-22|<tuple|11|17>>
+    <associate|auto-23|<tuple|12|19>>
+    <associate|auto-24|<tuple|3|19>>
+    <associate|auto-25|<tuple|4|19>>
+    <associate|auto-26|<tuple|13|19>>
+    <associate|auto-27|<tuple|13|19>>
     <associate|auto-3|<tuple|1|2>>
     <associate|auto-4|<tuple|2|2>>
     <associate|auto-5|<tuple|2|3>>
-    <associate|auto-6|<tuple|II|3>>
-    <associate|auto-7|<tuple|3|3>>
-    <associate|auto-8|<tuple|4|4>>
+    <associate|auto-6|<tuple|II|4>>
+    <associate|auto-7|<tuple|3|4>>
+    <associate|auto-8|<tuple|4|5>>
     <associate|auto-9|<tuple|3|5>>
-    <associate|bib-FQ|<tuple|FQ|17>>
-    <associate|bib-SG|<tuple|SG|17>>
-    <associate|def:class|<tuple|10.1|14>>
+    <associate|bib-FQ|<tuple|FQ|19>>
+    <associate|bib-SG|<tuple|SG|19>>
+    <associate|cor:L2|<tuple|7.6|14>>
+    <associate|def:class|<tuple|10.1|16>>
     <associate|eq:CE|<tuple|3.4|4>>
-    <associate|eq:Z-deterministic|<tuple|10.3|14>>
+    <associate|eq:Z-deterministic|<tuple|10.3|17>>
     <associate|eq:a2|<tuple|1.1|2>>
-    <associate|eq:class-backward|<tuple|10.4|14>>
-    <associate|eq:class-forward|<tuple|10.1|14>>
+    <associate|eq:class-backward|<tuple|10.4|17>>
+    <associate|eq:class-forward|<tuple|10.1|16>>
     <associate|eq:depth-u|<tuple|1.3|2>>
-    <associate|eq:energy-identity|<tuple|11.1|15>>
-    <associate|eq:hierarchy|<tuple|4.1|4>>
+    <associate|eq:energy-identity|<tuple|11.1|17>>
+    <associate|eq:hierarchy|<tuple|4.1|5>>
     <associate|eq:legendre-identities|<tuple|3.2|4>>
     <associate|eq:legendre-map|<tuple|3.1|4>>
     <associate|eq:one-loop|<tuple|4.4|5>>
     <associate|eq:one-loop-derivatives|<tuple|6.1|9>>
     <associate|eq:quadratic-legendre|<tuple|4.5|5>>
-    <associate|eq:scale|<tuple|5.1|6>>
+    <associate|eq:scale|<tuple|5.1|7>>
     <associate|eq:second-variations|<tuple|3.5|4>>
-    <associate|eq:selection|<tuple|10.2|14>>
-    <associate|eq:terminal-legendre|<tuple|4.2|4>>
+    <associate|eq:selection|<tuple|10.2|16>>
+    <associate|eq:terminal-legendre|<tuple|4.2|5>>
     <associate|eq:truncation-defect|<tuple|4.3|5>>
     <associate|eq:two-loop|<tuple|7.1|10>>
     <associate|eq:volume|<tuple|1.2|2>>
     <associate|eq:wetterich|<tuple|3.3|4>>
-    <associate|hyp:L|<tuple|8.1|12>>
+    <associate|hyp:L|<tuple|8.1|14>>
+    <associate|lem:complex|<tuple|7.3|12>>
     <associate|lem:defect-identities|<tuple|3.2|4>>
-    <associate|lem:difference|<tuple|11.1|15>>
+    <associate|lem:difference|<tuple|11.1|17>>
     <associate|lem:elementary|<tuple|5.1|6>>
     <associate|lem:fk|<tuple|5.4|7>>
-    <associate|lem:forward|<tuple|11.2|15>>
+    <associate|lem:forward|<tuple|11.2|17>>
     <associate|lem:legendre|<tuple|3.1|4>>
-    <associate|lem:localization|<tuple|11.3|15>>
-    <associate|lem:reference|<tuple|9.1|13>>
-    <associate|lem:scale|<tuple|5.3|6>>
+    <associate|lem:localization|<tuple|11.3|18>>
+    <associate|lem:reference|<tuple|9.1|16>>
+    <associate|lem:scale|<tuple|5.3|7>>
     <associate|lem:scale-R|<tuple|5.5|8>>
     <associate|lem:schur|<tuple|5.2|6>>
     <associate|lem:sunset|<tuple|5.6|8>>
     <associate|lem:two-loop-closed|<tuple|7.1|10>>
-    <associate|part:legendre|<tuple|II|3>>
+    <associate|part:legendre|<tuple|II|4>>
     <associate|part:statement|<tuple|I|2>>
-    <associate|part:uniqueness|<tuple|III|13>>
+    <associate|part:uniqueness|<tuple|III|15>>
+    <associate|prop:cauchy|<tuple|7.5|14>>
     <associate|prop:counterterms|<tuple|4.1|5>>
-    <associate|prop:curvature|<tuple|11.4|16>>
+    <associate|prop:curvature|<tuple|11.4|18>>
     <associate|rem:status|<tuple|1.2|3>>
     <associate|sec:calculus|<tuple|5|6>>
-    <associate|sec:class|<tuple|10|14>>
-    <associate|sec:coupling|<tuple|11|14>>
-    <associate|sec:coupling-laws|<tuple|12|16>>
-    <associate|sec:evidence|<tuple|8|12>>
-    <associate|sec:existence|<tuple|9|16>>
-    <associate|sec:hierarchy|<tuple|4|4>>
-    <associate|sec:legendre|<tuple|3|3>>
+    <associate|sec:class|<tuple|10|16>>
+    <associate|sec:coupling|<tuple|11|17>>
+    <associate|sec:coupling-laws|<tuple|12|19>>
+    <associate|sec:evidence|<tuple|8|14>>
+    <associate|sec:existence|<tuple|4|19>>
+    <associate|sec:hierarchy|<tuple|4|5>>
+    <associate|sec:legendre|<tuple|3|4>>
     <associate|sec:one-loop|<tuple|6|9>>
-    <associate|sec:reference|<tuple|9|13>>
+    <associate|sec:reference|<tuple|9|15>>
     <associate|sec:results|<tuple|1|2>>
-    <associate|sec:scope|<tuple|13|17>>
+    <associate|sec:scope|<tuple|13|19>>
     <associate|sec:strategy|<tuple|2|3>>
+    <associate|sec:strip|<tuple|7.1|12>>
     <associate|sec:two-loop|<tuple|7|10>>
     <associate|thm:main|<tuple|1.1|3>>
     <associate|thm:one-loop|<tuple|6.1|9>>
-    <associate|thm:sync|<tuple|11.5|16>>
+    <associate|thm:strip|<tuple|7.4|13>>
+    <associate|thm:sync|<tuple|11.5|18>>
     <associate|thm:two-loop|<tuple|7.2|10>>
   </collection>
 </references>
@@ -1910,53 +2151,57 @@
       bounds at two loops> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14><vspace|0.2fn>
 
+      <with|par-left|<quote|1tab>|7.1<space|2spc>Complex backgrounds and the
+      third derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>The
       hypothesis at higher orders> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15><vspace|0.2fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Numerical evidence
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16>>
+      <no-break><pageref|auto-17>>
 
       <with|par-left|<quote|2tab>|Expected route
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17>>
+      <no-break><pageref|auto-18>>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>Uniqueness>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.4fn>
+      <no-break><pageref|auto-19><vspace|0.4fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>The
       reference in field coordinates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|0.2fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>The
       selected class> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20><vspace|0.2fn>
+      <no-break><pageref|auto-21><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Synchronous
       coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.2fn>
+      <no-break><pageref|auto-22><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Coupling
       of laws and existence> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.2fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Coupling of laws
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23>>
+      <no-break><pageref|auto-24>>
 
       <with|par-left|<quote|2tab>|Existence
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24>>
+      <no-break><pageref|auto-25>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Scope
       and open points> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25><vspace|0.2fn>
+      <no-break><pageref|auto-26><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

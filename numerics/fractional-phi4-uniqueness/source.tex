@@ -38,11 +38,14 @@ of the scale forward--backward equation in a selected class, driven by the
 same noise, coincide: an exact energy identity, a forward estimate in which
 convexity of the flowing cubic replaces smallness, and a relative curvature
 bound. The hypothesis asks for field-uniform bounds on the coefficients up to
-order $M$ and on their third derivatives, kernel moments of the
+order $M$, kernel moments of the
 coefficients, a field-uniform bound on the defect of the truncated
 hierarchy, and locality of the reference and of its resolvent in infinite
-volume. We prove the Hessian bounds at orders one and two and the
-third-derivative bound at order one; the rest is open, and the defect bound
+volume. We prove the Hessian bounds at orders one and two, also for complex
+backgrounds in a strip of width proportional to the field radius, and
+deduce the third-derivative bounds at these orders by Cauchy's formula;
+at every order the third-derivative bound follows in the same way from the
+Hessian bound; the rest is open, and the defect bound
 is supported by numerical tests at orders two and three. The uniqueness
 theorem and the convergence of all lattice laws are therefore conditional.
 The status of each step is stated explicitly.
@@ -151,14 +154,15 @@ for the two-loop bounds with $|r|\leqslant g_{q_0}q_0$): the Legendre form of th
 (Section~\ref{sec:legendre}), the killed-resolvent calculus
 (Section~\ref{sec:calculus}), the one-loop bounds
 (Theorem~\ref{thm:one-loop}), the two-loop bounds
-(Theorem~\ref{thm:two-loop}) and the counterterm identities
+(Theorems~\ref{thm:two-loop} and~\ref{thm:strip}) and the counterterm identities
 (Proposition~\ref{prop:counterterms}). Proved under
 Hypothesis~\ref{hyp:L}: the properties of the reference
 (Lemma~\ref{lem:reference}) and the coupling argument
 (Section~\ref{sec:coupling}); given Lemma~\ref{lem:reference}, (L4) and (L5), the
 energy identity, the forward estimate and the curvature reduction are
-unconditional. Not proved: the $\Psi$ part of (L1) at orders $3\leqslant j\leqslant M$, (L2) at orders
-$2\leqslant j\leqslant M$,
+unconditional. The third-derivative bound (L2) follows from the Hessian bounds on a complex
+strip (Section~\ref{sec:strip}) and is proved at orders one and two. Not proved:
+the $\Psi$ part of (L1) at orders $3\leqslant j\leqslant M$,
 the defect bound (L3), the kernel moments (L4) of the coefficients, and the
 infinite-volume extension and locality (L5) of the reference;
 Section~\ref{sec:evidence} records the numerical evidence and the expected
@@ -868,6 +872,148 @@ two points is either a composite line or is replaced by $\mathcal{R}$. The
 single subgraph that needs its counterterm, the sunset, is handled by
 Lemma~\ref{lem:sunset}.
 
+\subsection{Complex backgrounds and the third derivative}\label{sec:strip}
+
+The third-derivative bound (L2) of Hypothesis~\ref{hyp:L} costs a factor
+$(\lambda/q)^{1/2}\sim r_q^{-1}$ per bounded direction. It follows from the
+Hessian bounds on a complex neighbourhood of the real backgrounds of width
+$\rho_0r_q$, by Cauchy's formula. The background dependence is analytic: $H(y)$
+is a quadratic polynomial in $y$, and every coefficient below is a function
+of the resolvent $G_q(y)$ and of $y$.
+
+\begin{lemma}[Complex backgrounds]\label{lem:complex}
+Let $0<\rho\leqslant\frac14$, let $y$ be real and $z\in(\mathbb{C}^n)^{\Lambda}$ with
+$\|z\|_\infty\leqslant\rho\,r_q$, and $y'=y+z$. Put $V=\lambda|y|^2$, $q_\flat=\frac12q(1-7\rho^2)$,
+$V_\flat=\frac12V+q_\flat$ and $\tilde G_\flat=(K_{q_\flat}+V_\flat)^{-1}=(K_{2q_\flat}+\frac12V)^{-1}$.
+Then $K_q+H(y')$ is invertible and, for $G_q(y')=(K_q+H(y'))^{-1}$, kernelwise:
+\begin{enumerate}
+\item $|G_q(y')|\leqslant\tilde G_\flat$;
+\item $\lambda|y'|^2\leqslant4V_\flat$, $\|H(y')(x)\|\leqslant12V_\flat(x)$,
+  $\|X_u(y')(x)\|\leqslant6\lambda|y'(x)||u(x)|$ and
+  $\lambda^2|y'(x)||y'(a)|\leqslant2\lambda(V_\flat(x)+V_\flat(a))$;
+\item $|C_q-G_q(y')|\leqslant12(C_{q_\flat}-\tilde G_\flat)$,
+  $|C_q^2-G_q(y')^2|\leqslant12(C_{q_\flat}^2-\tilde G_\flat^2)$ and
+  $|C_q^{\otimes3}-G_q(y')^{\otimes3}|\leqslant12(C_{q_\flat}^3-\tilde G_\flat^3)$,
+  the last with pointwise cubes.
+\end{enumerate}
+In $H(y')=\lambda(y'\cdot y'\,I+2y'\otimes y')$ the products are bilinear, without
+conjugation, so $H$ is analytic in $y'$; $|y'|$ is the Hermitian norm and
+$\|\cdot\|$ the operator norm of complex matrices. Kato domination
+(Lemma~\ref{lem:elementary}(4)) applies to $\mathbb{C}^n$-valued functions, identifying
+$\mathbb{C}^n$ with $\mathbb{R}^{2n}$, on which the real matrix $H(y)$ acts blockwise
+and is still $\succeq V$.
+\end{lemma}
+
+\begin{proof}
+(1) Let $G=G_q(y)$ and $\tilde G=(K_q+V)^{-1}$. Since
+$y'\cdot y'-y\cdot y=2y\cdot z+z\cdot z$ and
+$y'\otimes y'-y\otimes y=y\otimes z+z\otimes y+z\otimes z$,
+the multiplication operator $\Delta H=H(y')-H(y)$ satisfies
+$\|\Delta H(x)\|\leqslant\eta(x):=6\lambda|y||z|+3\lambda|z|^2\leqslant6\rho r_q\lambda|y|+\rho^2q$,
+because $3\lambda r_q^2=q$. By Lemma~\ref{lem:elementary}(3) and (1),
+$\|\tilde G\eta\|_{\infty\to\infty}\leqslant3\rho r_q(\lambda/q)^{1/2}+\rho^2=\sqrt3\rho+\rho^2<\frac12$.
+By Kato domination $|G\Delta Hu|\leqslant\tilde G\eta|u|$, so the Neumann series
+$G_q(y')=\sum_{k\geqslant0}(-G\Delta H)^kG$ converges in $\infty\to\infty$ norm and
+\[
+|G_q(y')|\leqslant\sum_{k\geqslant0}(\tilde G\eta)^k\tilde G=(K_q+V-\eta)^{-1}.
+\]
+By the arithmetic--geometric inequality $6\rho r_q\lambda|y|\leqslant\frac12V+18\rho^2\lambda r_q^2=\frac12V+6\rho^2q$,
+so $K_q+V-\eta=K_{2q_\flat}+\frac12V+W$ with $W\geqslant0$, and Feynman--Kac
+monotonicity gives $(K_q+V-\eta)^{-1}\leqslant(K_{2q_\flat}+\frac12V)^{-1}=\tilde G_\flat$.
+(2) $|y'|\leqslant|y|+\rho r_q$ gives $\lambda|y'|^2\leqslant2V+\frac23\rho^2q\leqslant2V+4q_\flat=4V_\flat$.
+The bounds on $H(y')=\lambda(y'\cdot y'\,I+2y'\otimes y')$ and on $X_u(y')$ follow as for real
+backgrounds, and the last is the arithmetic--geometric inequality.
+(3) $C_q-G_q(y')=G_q(y')H(y')C_q$, and $C_q\leqslant C_{q_\flat}$ kernelwise; with (1),
+(2) and $\tilde G_\flat V_\flat C_{q_\flat}=C_{q_\flat}-\tilde G_\flat$ (Lemma~\ref{lem:elementary}) this
+gives the first bound. Then $C^2-G^2=C(C-G)+(C-G)G$ gives the second, and
+$\|C^{\otimes3}-G^{\otimes3}\|\leqslant\|C-G\|(\|C\|^2+\|C\|\|G\|+\|G\|^2)$ pointwise,
+bounded by $12(C_\flat-\tilde G_\flat)(C_\flat^2+C_\flat\tilde G_\flat+\tilde G_\flat^2)=12(C_\flat^3-\tilde G_\flat^3)$,
+gives the third.
+\end{proof}
+
+The killed resolvent $\tilde G_\flat$ has mass $q_\flat\geqslant\frac9{32}q$ and
+potential $V_\flat\geqslant0$, so the calculus of Section~\ref{sec:calculus}
+applies to it. Masses down to $q_0/4$ only change constants: $a_2(t)\leqslant16a_2(4t)$
+gives $a_2(t)\leqslant16c_2t^{-\epsilon}$ for $t\geqslant q_0/4$, and \eqref{eq:volume}
+gives $\|\mathcal{R}_t\|_{\infty\to\infty}\leqslant(c_H+16)t^{-\epsilon}$ there.
+
+\begin{theorem}[Hessians on a complex strip]\label{thm:strip}
+Let $\rho_0=\frac14$. There is $c$, depending only on $n$, $\sigma$, $c_2$ and
+$c_p$, such that for $j=1,2$, every $q\geqslant q_0$, every mesh, every volume
+\eqref{eq:volume}, every real $y$, every complex $z$ with
+$\|z\|_\infty\leqslant\rho_0r_q$ and $|r|\leqslant g_{q_0}q_0$:
+\[
+\|\tilde G_\flat|\Psi_j(q,y+z)|\|_{\infty\to\infty}\leqslant c\,g_q^j,\qquad
+|\langle u,\Psi_j(q,y+z)u\rangle|\leqslant c\,g_q^j\langle u,(K_q+H(y))u\rangle
+\]
+for real $u$, with $\tilde G_\flat$ as in Lemma~\ref{lem:complex}.
+\end{theorem}
+
+\begin{proof}
+The formulas \eqref{eq:one-loop-derivatives} and \eqref{eq:two-loop} for
+$\Psi_1$ and $\Psi_2$ hold on the strip: they are compositions of $G_q(y')$,
+$C_q$ and polynomials in $y'$, analytic in $y'$, and they agree with the real
+formulas for real $y'$. The proofs of Theorem~\ref{thm:one-loop}(2) and of
+Theorem~\ref{thm:two-loop}(1) use the background only through the bounds
+(F1)--(F6) and the calculus of Section~\ref{sec:calculus} (the sandwiches,
+Hadamard domination, $d^{(2)}\leqslant d$, the sunset inequality and the commutation of
+functions of $B_V$), all valid for an arbitrary potential. By
+Lemma~\ref{lem:complex} the bounds hold for $y'$ with $(q,V,\tilde G,w)$
+replaced by $(q_\flat,V_\flat,\tilde G_\flat,\lambda|y'|)$, and the calculus applies to
+the scalar resolvent $\tilde G_\flat=(K_{q_\flat}+V_\flat)^{-1}$. The point is that
+the pairing of Lemma~\ref{lem:complex}(2) produces exactly the potential
+$V_\flat$ that kills $\tilde G_\flat$, so absorption at the root
+($\tilde G_\flat V_\flat1\leqslant1$) and the sandwiches survive. The constants of (F2) and (F3)
+are multiplied by $4$ or $12$; $d$, $d^{(2)}$, $d_3$ and $f$ are defined with
+$\tilde G_\flat$ and $C_{q_\flat}$; $\mathcal{R}$, $\mathcal{R}'$ and $\tilde G'$ become
+$\mathcal{R}_{q_\flat}[V_\flat]$, $\mathcal{R}_{q_\flat}[V_\flat/2]$ and $(q_\flat+B_{V_\flat/2})^{-1}$;
+$a_2(q)\leqslant a_2(q_\flat)$, with the constants $16c_2$ and $c_H+16$ of the remark above.
+The objects at mass $q$ ($\mu_1(q)$, $a_2(q)$, $C_q^{\otimes3}$) enter only through
+the differences of Lemma~\ref{lem:complex}(3) and the weight $|\mu_1(q)|\leqslant cg_qq$. The same case analysis
+gives the first bound with $q_\flat$ in place of $q$, and $q_\flat\geqslant\frac9{32}q$.
+The Hessians are complex symmetric, so the proof of Lemma~\ref{lem:schur}
+gives $|\langle u,\Psi u\rangle|\leqslant\|\tilde G_\flat|\Psi|\|\langle|u|,(K_{q_\flat}+V_\flat)|u|\rangle$, and
+$K_{q_\flat}+V_\flat=K_{2q_\flat}+\frac12V\preceq K_q+V$; the Markov property and $H(y)\succeq V$
+conclude.
+\end{proof}
+
+\begin{proposition}[Third derivatives from the strip]\label{prop:cauchy}
+Let $j\geqslant1$ and suppose that $y'\mapsto\Psi_j(q,y')$ is analytic on
+$\{y+z:\|z\|_\infty<\rho_0r_q\}$ and that
+$|\langle u,\Psi_j(q,y+z)u\rangle|\leqslant B\langle u,(K_q+H(y))u\rangle$ there,
+for real $u$. Then, for real $u$ and bounded real $z$,
+\[
+|\mathrm{D}^3\mathcal{A}_j(q,y)[u,u,z]|\leqslant\frac{\sqrt3B}{\rho_0}\Bigl(\frac{\lambda}{q}\Bigr)^{1/2}
+\|z\|_\infty\langle u,(K_q+H(y))u\rangle .
+\]
+\end{proposition}
+
+\begin{proof}
+The quadratic part $\mathcal{M}_j(q)$ does not depend on $y$, so
+$\mathrm{D}^3\mathcal{A}_j[u,u,z]=\varphi'(0)$ with $\varphi(\zeta)=\langle u,\Psi_j(q,y+\zeta z)u\rangle$,
+analytic for $|\zeta|<\rho_0r_q/\|z\|_\infty$. Cauchy's estimate on the circles of radius
+$R<\rho_0r_q/\|z\|_\infty$ gives $|\varphi'(0)|\leqslant B\langle u,(K_q+H)u\rangle/R$, and
+$r_q^{-1}=(3\lambda/q)^{1/2}$.
+\end{proof}
+
+\begin{corollary}\label{cor:L2}
+(L2) holds for $j=1$ and $j=2$, in the volumes \eqref{eq:volume} and for
+$|r|\leqslant g_{q_0}q_0$. At every order, (L2) follows from the strip form of
+the Hessian bound in (L1).
+\end{corollary}
+
+\begin{proof}
+For $j=1,2$: Theorem~\ref{thm:strip} and Proposition~\ref{prop:cauchy}. At a
+general order, $\Psi_j(q,y')$ is complex symmetric, being the Hessian of an
+analytic function, so the Schur step at the end of the proof of
+Theorem~\ref{thm:strip} turns the strip form of (L1) into the form bound
+required by Proposition~\ref{prop:cauchy}, with $B=c_Lg_q^j\mathfrak{l}_q^D$; this gives
+(L2) with $c_L$ replaced by $4\sqrt3c_L$. The analytic extension of $\Psi_j(q,\cdot)$
+is given by the hierarchy \eqref{eq:hierarchy}--\eqref{eq:terminal-legendre}: at
+finite mesh the integral over $t\geqslant q$ converges, and Lemma~\ref{lem:complex}
+applies at every mass $t\geqslant q$, since $\rho_0r_q\leqslant\rho_0r_t$.
+\end{proof}
+
 \section{The hypothesis at higher orders}\label{sec:evidence}
 
 \begin{hypothesis}[Field-uniform Legendre bounds]\label{hyp:L}
@@ -878,8 +1024,11 @@ polynomial growth, in the Legendre decomposition of Section~\ref{sec:hierarchy}:
 \begin{enumerate}
 \item[(L1)] $|\mu^{\mathcal{A}}_j(q)|\leqslant c_Lg_q^jq\,\mathfrak{l}_q^D$,
   $\|C_q\Theta^{\mathcal{A}}_j(q)\|_{1,q,\zeta}\leqslant c_Lg_q^j\mathfrak{l}_q^D$, and
-  $\|\tilde G_q|\Psi_j|\|_{\infty\to\infty}\leqslant c_Lg_q^j\mathfrak{l}_q^D$;
-\item[(L2)] for all $u$ and bounded $z$,
+  $\|\tilde G_q|\Psi_j|\|_{\infty\to\infty}\leqslant c_Lg_q^j\mathfrak{l}_q^D$, and the same bound for
+  $\|\tilde G_\flat|\Psi_j(q,y+z)|\|_{\infty\to\infty}$ for complex $z$ with
+  $\|z\|_\infty\leqslant\rho_0r_q$, with $\Psi_j(q,\cdot)$ analytic there
+  (notation of Lemma~\ref{lem:complex});
+\item[(L2)] (a consequence of (L1), after enlarging $c_L$; Corollary~\ref{cor:L2}) for all $u$ and bounded $z$,
   $|\mathrm{D}^3\mathcal{A}_j[u,u,z]|\leqslant c_Lg_q^j\mathfrak{l}_q^D(\lambda/q)^{1/2}\|z\|_\infty
   \langle u,(K_q+H)u\rangle$;
 \item[(L3)] for $\mathcal{A}=\mathcal{A}^{\leqslant M}$, $A=H+A_c$:
@@ -898,12 +1047,13 @@ polynomial growth, in the Legendre decomposition of Section~\ref{sec:hierarchy}:
 \end{enumerate}
 \end{hypothesis}
 
-Theorem~\ref{thm:one-loop} and Proposition~\ref{prop:counterterms} prove (L1)
-and (L2) for $j=1$ (using $|r|\leqslant g_{q_0}q_0$), and Theorem~\ref{thm:two-loop}
-proves (L1) for $j=2$; the $\mu^{\mathcal{A}}$ and
+Theorems~\ref{thm:one-loop}, \ref{thm:two-loop} and~\ref{thm:strip} and
+Proposition~\ref{prop:counterterms} prove (L1) for $j=1,2$, including its
+strip form, and Corollary~\ref{cor:L2} gives (L2) for $j=1,2$ and reduces (L2) at
+every order to (L1); the $\mu^{\mathcal{A}}$ and
 $\Theta^{\mathcal{A}}$ parts of (L1) hold at every order by
-Proposition~\ref{prop:counterterms}. What remains are the $\Psi$ part of (L1)
-for $3\leqslant j\leqslant M$, (L2) for $2\leqslant j\leqslant M$, the defect bound (L3), the moments
+Proposition~\ref{prop:counterterms}. What remains are the $\Psi$ part of (L1), with its strip form,
+for $3\leqslant j\leqslant M$, the defect bound (L3), the moments
 (L4) at every order (including $j=1$), and (L5). For (L5) the natural route is
 the Neumann series $\mathsf{A}_q=(I+GA_c)^{-1}G$ with the Kato domination
 $|G|\leqslant\tilde G\leqslant C_q$, the decay of $C_q$, and (L4) for $A_c$; it is not
@@ -935,6 +1085,13 @@ ratio reaches $1.3\,g_q^2$ at $N=768$): the local terms are bounded by
 multiples of $a_2$ and of the diagonal of $C-\tilde G$, which in this
 one-dimensional analogue converge only like $N^{-1/4}$. The numbers are
 pre-asymptotic; uniformity in the mesh comes from the proofs, not from them.
+On the complex strip of Theorem~\ref{thm:strip} ($\rho_0=\frac14$, sampled at the
+shifts $\pm\rho_0r_q$, $\pm i\rho_0r_q$ in four directions) the two-loop Hessian stays
+below $0.73\,g_q^2$ in the form sense, and the third derivative of
+Proposition~\ref{prop:cauchy} below $1.9\,g_q^2(\lambda/q)^{1/2}$, for $N\leqslant128$ and
+$g_q\in\{0.1,1\}$. The constant background gives the smallest ratios
+and the Gaussian background the largest; the latter grow by about $45\%$
+from $N=64$ to $N=128$, the same pre-asymptotic trend as above.
 The form bounds of Theorem~\ref{thm:one-loop}(1) were also tested against
 adversarially optimized backgrounds; pointwise substitutes for them fail near
 spikes, which is why the proof goes through Lemma~\ref{lem:scale}.
@@ -949,15 +1106,14 @@ Hadamard domination of Lemma~\ref{lem:fk}, the commutation of functions of
 $B_V$, and the scale lemmas \ref{lem:scale}, \ref{lem:scale-R} and
 \ref{lem:sunset}. At order $j$ the same rules should apply once the weights are
 paired so that each factor $V$ sits at the root or between two killed lines.
-Three points remain to be organized: a general reduction lemma for graphs
-of order $j$, choosing the sandwiches so that no simple line is left over;
-the two-point subgraphs with more than three lines between two vertices,
+Two points remain to be organized: a general reduction lemma for graphs
+of order $j$, choosing the sandwiches so that no simple line is left over,
+and written for the majorants of Lemma~\ref{lem:complex} so that it also
+covers the strip; and the two-point subgraphs with more than three lines between two vertices,
 whose field-dependent part (one background insertion on four lines) is
 superficially divergent at three loops for $\sigma<0.9$, that is $s\leqslant9/5$, and must be
 handled with their counterterms (the melon without insertions diverges for
-every $\sigma$ but does not depend on the field), like the sunset; and (L2), which adds one
-vertex to each graph and at order two should follow from the same rules,
-but is not written here.
+every $\sigma$ but does not depend on the field), like the sunset. The bound (L2) then follows by Corollary~\ref{cor:L2}.
 
 \part{Uniqueness}\label{part:uniqueness}
 
@@ -1254,7 +1410,7 @@ Theorem~\ref{thm:main}.
 \section{Scope and open points}\label{sec:scope}
 
 The proof of Theorem~\ref{thm:main} is complete up to: the $\Psi$ part of
-(L1) at orders $3\leqslant j\leqslant M$ and (L2) at orders $2\leqslant j\leqslant M$; the defect bound (L3); the
+(L1) at orders $3\leqslant j\leqslant M$, with its strip form (which gives (L2)); the defect bound (L3); the
 kernel moments (L4) at every order; the infinite-volume extension and the
 locality (L5) of the reference and of $(K_q+A)^{-1}$; and the steps of
 Section~\ref{sec:coupling-laws} that transcribe the sine-Gordon argument,

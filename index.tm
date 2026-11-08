@@ -72,7 +72,7 @@
   <math|\<lambda\>*m<rsup|-2*\<epsilon\>>>>|<\cell>
     <with|par-mode|left|Conditional: uniqueness of the full-space limit at
     large mass, under a stated hypothesis on the Legendre reference; proved
-    one- and two-loop bounds and coupling argument>
+    one- and two-loop bounds (also on a complex strip) and coupling argument>
   </cell>>|<row|<cell|<hlink|Massive sine-Gordon
   field|sine-gordon-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
@@ -155,6 +155,19 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|9 November 2026> \<cdot\>
+    <with|font-shape|italic|revision><next-line><with|font-series|bold|<hlink|Uniqueness
+    of the fractional quartic field at large
+    mass|fractional-phi4-uniqueness.tm#sec:strip>>
+
+    The one- and two-loop Hessian bounds now hold for complex backgrounds in
+    a strip of width proportional to the field radius. By Cauchy's formula
+    this gives the third-derivative bounds at these orders, and reduces them
+    to the Hessian bounds at every order, so they are no longer a separate
+    assumption.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|8 November 2026> \<cdot\>
