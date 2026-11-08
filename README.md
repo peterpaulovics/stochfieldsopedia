@@ -14,6 +14,7 @@ the project, the common notation and the status of each account.
 | Account | Document | Review records |
 |---|---|---|
 | Massive fractional quartic field in full space | `fractional-phi4-full-space.tm` | `audit.txt`, `verification.txt` |
+| Uniqueness of the fractional quartic field at large mass (conditional) | `fractional-phi4-uniqueness.tm` | `fractional-phi4-uniqueness-audit.txt`, `fractional-phi4-uniqueness-verification.txt` |
 | Massive sine-Gordon field in full space | `sine-gordon-full-space.tm` | `sine-gordon-audit.txt`, `sine-gordon-verification.txt` |
 | Scalar Wilson–Fisher field at small ε | `scalar-wilson-fisher.tm` | `scalar-wilson-fisher-audit.txt`, `scalar-wilson-fisher-verification.txt` |
 | Long-range symplectic fermions | `long-range-symplectic-fermions.tm` | `long-range-symplectic-fermions-audit.txt`, `long-range-symplectic-fermions-verification.txt` |
@@ -24,6 +25,9 @@ Other files:
   key results, `eq-table`, `data-table`, two-column contents).
 - `stochfieldsopedia-html.ts`, `stochfieldsopedia.css`, `html-assets/`,
   `build-html.sh`: the HTML edition (see below).
+- `numerics/fractional-phi4-uniqueness/`: the numerical tests of the uniqueness
+  account (one- and two-loop field-uniform bounds on lattice models) and its
+  LaTeX draft.
 - `skills/stochfieldsopedia-texmacs/`: the conventions of this repository,
   for agents working on the documents.
 

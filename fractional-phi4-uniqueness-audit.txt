@@ -1,0 +1,66 @@
+Audit record: Uniqueness of the massive fractional quartic field at large mass
+(fractional-phi4-uniqueness.tm)
+
+8 November 2026. New account, conditional. It adapts the terminal-selection
+uniqueness argument of the sine-Gordon account to the fractional quartic
+model of fractional-phi4-full-space.tm.
+
+Audit A1 (proof plan, before writing). An independent agent recomputed the
+Legendre form of the Polchinski operator, the defect and coefficient
+identities, the coupled difference system and energy identity, the forward
+energy estimate, the curvature reduction, the boundary exponent and the
+first-order mass. All correct. Findings adopted:
+- the depth needed is l*eps > 3/2, not l*eps > 2;
+- absorbing the cubic vertex lambda|y| to the LEFT of the killed resolvent is
+  false uniformly in the background (narrow tall spike); all sup-norm bounds
+  are written with background factors to the right of a resolvent;
+- pointwise bounds on renormalized diagonals such as (C-G)(x,x) fail near
+  spikes; form statements must be nonlocal;
+- counterterms: the Legendre hierarchy with the terminal masses of the
+  construction reproduces the construction order by order (inverse Moreau
+  transform); a large finite mass r must be small relative to m^2 or
+  absorbed in the Gaussian part (the account assumes |r| <= g_{q0} q0);
+- class: forecast error Z as backward unknown, terminal identification.
+
+Audit A2 (the typeset document). An independent referee recomputed every
+proof claimed complete, by hand, and checked the scale lemma numerically
+(1D lattice, sigma = 0.8, 20 random/spike/step backgrounds, q up to 1000:
+worst ratio to the bound 0.16; d^(2) <= d always). Verdict: Lemmas 3.1, 3.2,
+the hierarchy (4.1)-(4.4), Lemmas 5.1-5.3, Theorem 6.1 correct up to minor
+slips; Proposition 4.1 correct; the algebra of Part III correct. Fixed:
+- overclaims: (L2) is now the form bound actually proved at one loop; the
+  abstract, Remark 1.2 and Section 12 now list as unproved the Psi part of
+  (L1) and (L2) at orders 2..M, the defect bound (L3), the kernel moments
+  (L4) at every order, and the new item (L5) (infinite-volume extension and
+  locality of the reference and of (K+A)^{-1}); Section 10 is stated as
+  proved under the hypothesis;
+- Legendre decomposition defined (mu^A_j, Theta^A_j, W_j) and distinguished
+  from the masses and kernels of the construction; norms specified;
+  logarithms and the assumption on r stated in (L1);
+- depth mismatch with the construction explained (orders j > M have
+  vanishing terminal mass);
+- definition of the per-volume pairing of the difference of force errors
+  (via v = C rho), finiteness of K h, mass-transport principle under (L5);
+- typos and constants; symbol clashes (r, kappa, theta, zeta, gamma) removed.
+
+Audit A3 (two-loop bounds, 8 November 2026). New material: Lemma 5.4
+(Feynman-Kac bounds: heat kernel, the sandwiches GVG <= C - G and
+GVG <= (2/e)(q+B_{V/2})^{-1}, Hadamard domination of products of killed
+resolvents by R_t[V] = c_H (t+B_V)^{-eps} + torus term), Lemma 5.5 (scale lemma
+with a fractional resolvent), Lemma 5.6 (sunset lemma), Lemma 7.1 (closed
+form of the two-loop coefficient: mass insertion, figure eight, sunset) and
+Theorem 7.2 (field-uniform sup and form bounds c g_q^2 for the two-loop
+Hessian, hence (L1) at j = 2). An independent referee checked every lemma,
+the completeness of the list of Hessian terms and every case of the proof,
+and verified the closed form numerically for n = 2 (7-site chain,
+numerics/fractional-phi4-uniqueness/twoloop_vector_check.py). No error that
+breaks a claim. Fixed:
+- the volume condition L^3 q0^(2-eps) >= 1, needed for the row sums of R_t,
+  is now in the statements of Lemmas 5.4(3), 5.5, 5.6, Theorem 7.2 and the
+  (L1) claim at j = 2 (it holds for all large volumes);
+- the majorant is stated as a kernel bound |Psi_2| <= c(M + M^T)/2;
+- the pairings of the background weights are named;
+- (C^2 - G^2)(b,b) <= a_2 (trivial bound) in case (a);
+- status: the open part is the Psi part of (L1) at orders 3..M; the abstract
+  now says what the hypothesis asks and what is proved (Hessian bounds at
+  orders one and two, third-derivative bound at order one).

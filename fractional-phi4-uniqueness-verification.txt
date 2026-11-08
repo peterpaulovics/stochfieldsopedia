@@ -1,0 +1,55 @@
+Verification record: Uniqueness of the massive fractional quartic field at
+large mass (fractional-phi4-uniqueness.tm)
+
+8 November 2026. First version.
+- Source: written in LaTeX (numerics/fractional-phi4-uniqueness/source.tex),
+  imported with the texmacs skill's pipeline (tm-latex, post_notes.py,
+  fixaround.py, bars.py, nbsp.py), then: subtitle, bibliography as bibitem*
+  with labels, theorem names as dueto, key-result around Theorem 1.1, nbsp in
+  numbered names. Style tuple and page settings as the other accounts.
+- Checks: labels unique, every reference defined; no <leq>/<geq>; three
+  typesetting passes, text stable, no unresolved references; 12 pages;
+  rendered pages inspected.
+- HTML: 610 formulas render (MathJax check), no dead internal links, all
+  cross-document anchors (fractional-phi4-full-space.html,
+  sine-gordon-full-space.html) exist.
+- Numerics (numerics/fractional-phi4-uniqueness/, numpy only): lattice tori
+  in d = 1 and d = 2 with singularity index theta = d/s in {4/3, 1.6, 1.9},
+  scalar model n = 1. landscape.py, adversary.py, schur.py, schur2.py: the
+  one-loop form bounds hold with constants 0.2-0.8 for all backgrounds tried,
+  including adversarially optimized ones; pointwise substitutes fail near
+  single-site spikes. order2.py, order2b.py, order2c.py: ||G A_1|| <= 0.9 g,
+  q||(K+A)^{-1}|| <= 1.075 at g = 0.086, renormalized order-two source
+  <= 0.40 r g^2/q (N up to 384), order >= 3 remainder <= 0.1 r g^3/q. These
+  are evidence for Hypothesis 7.1, not part of the proof.
+- Status (as stated in the account): Theorem 1.1 is conditional on
+  Hypothesis 7.1; proved unconditionally are Sections 3-6 (Legendre form,
+  counterterms, killed-resolvent calculus, one-loop bounds).
+f89c32a78c022b0fd518df1870944d902f1ab56d780c3d1269e697ed056cb235  fractional-phi4-uniqueness.tm
+0515155ce0624c02f34469084965f115f80fa05d5fa70ab2a6a8a2016df5f61d  fractional-phi4-uniqueness.pdf (not committed)
+
+8 November 2026, addendum: two-loop bounds (audit A3).
+- Source: numerics/fractional-phi4-uniqueness/source.tex, same pipeline.
+  New: Lemmas 5.4-5.6 (Feynman-Kac bounds, scale lemma with a fractional
+  resolvent, sunset lemma), Section 7 (closed form of the two-loop
+  coefficient, Theorem 7.2: (L1) at j = 2). The hypothesis is now
+  Hypothesis 8.1.
+- Checks: three typesetting passes, text stable, no unresolved references;
+  17 pages; new pages inspected. HTML: 913 formulas render (MathJax check),
+  no dead internal or cross-document links. index.tm retypeset, no ??.
+- Numerics (numpy, d = 1 lattice tori, theta = 1.6):
+  localized.py, localized2.py: left absorption fails only on narrow
+  excursions over a quiet background; bubble and frozen-mass split bounded
+  for all backgrounds. sandwich.py: bubble/scale-lemma bound ratio <= 0.41.
+  hadamard.py: Hadamard ratio <= 1.34, largest at zero background (lattice
+  convergence in N); R-scale quantity <= 0.11 q^(-2eps); sandwich ratio
+  GVG/G_{V/2} <= 0.63 < 2/e. sunset_const.py: the sunset drift in N is the
+  lattice convergence of constant backgrounds. twoloop.py: closed form of
+  A_2 matches the hierarchy to 1e-8 (n = 1); full two-loop Hessian
+  ||G|Psi_2||| <= 0.85 g^2, form ratio <= 0.6 g^2, N <= 256. twoloop_local.py:
+  local parts flat in N once normalized by the lattice a_2^2.
+  twoloop_vector_check.py (referee): closed form for n = 2.
+- Status: Theorem 1.1 conditional on Hypothesis 8.1; proved unconditionally
+  are Sections 3-7 (with L^3 q0^(2-eps) >= 1 for the two-loop bounds).
+50082d7a54efcd571514fe4624ff50e3aeeb92ddd3df4ebab12565f6f9d04211  fractional-phi4-uniqueness.tm
+d0afd953d6ee34e6012d244202173176d421722db47e7d98fe3f2c86619fee56  fractional-phi4-uniqueness.pdf (not committed)

@@ -67,6 +67,12 @@
     <with|par-mode|left|UV convergence on a fixed torus;
     translation-invariant full-space limits; quartic exponential and Sobolev
     bounds; field equations>
+  </cell>>|<row|<cell|<hlink|Fractional quartic field:
+  uniqueness|fractional-phi4-uniqueness.tm>>|<cell|as above, small
+  <math|\<lambda\>*m<rsup|-2*\<epsilon\>>>>|<\cell>
+    <with|par-mode|left|Conditional: uniqueness of the full-space limit at
+    large mass, under a stated hypothesis on the Legendre reference; proved
+    one- and two-loop bounds and coupling argument>
   </cell>>|<row|<cell|<hlink|Massive sine-Gordon
   field|sine-gordon-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
@@ -96,6 +102,21 @@
   Polchinski and Wetterich descriptions, corrected by a finite recursion of
   counterterms. Further parts prove quartic exponential bounds, the sharp
   Sobolev estimate and the field equations at every scale.
+
+  <subsection*|Uniqueness of the fractional quartic field at large mass>
+
+  <hlink|The account|fractional-phi4-uniqueness.tm> adapts the uniqueness
+  argument of the sine-Gordon account to the fractional quartic field. It
+  builds a reference in Legendre coordinates, where the flowing cubic is the
+  tree level, proves field-uniform bounds for the one-loop and two-loop
+  coefficients with a calculus for resolvents killed by the background, and
+  proves that two solutions of the scale forward\Ubackward equation driven by
+  the same noise coincide. <strong|The uniqueness theorem is conditional>
+  (<hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>): it
+  assumes the field-uniform bounds of the Legendre coefficients of higher
+  order and of the truncation defect, and the locality of the reference in
+  infinite volume (<hlink|Hypothesis<nbsp>8.1|fractional-phi4-uniqueness.tm#hyp:L>),
+  which are proved only in part.
 
   <subsection*|The massive sine-Gordon field in full space>
 
@@ -137,12 +158,27 @@
 
   <\news-item>
     <with|font-series|bold|8 November 2026> \<cdot\>
+    <with|font-shape|italic|account, conditional><next-line><with|font-series|bold|<hlink|Uniqueness
+    of the fractional quartic field at large
+    mass|fractional-phi4-uniqueness.tm>>
+
+    A new account: a Legendre reference with field-uniform one- and two-loop
+    bounds and a synchronous coupling argument give uniqueness of the
+    full-space limit at large mass, under a stated hypothesis on the higher
+    orders.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|8 November 2026> \<cdot\>
     <with|font-shape|italic|revision><next-line><with|font-series|bold|<hlink|The
     massive fractional quartic field|fractional-phi4-full-space.tm>>
 
     The account is reorganized: the model and the main theorem come first,
     then the stochastic representation, the tools and the intermediate
     results, stated without proofs; the proofs follow in separate modules.
+    The a priori estimates are proved once, in weighted norms on the full
+    lattice, for the fixed torus and uniformly in volume; the field equations
+    have their own section.
   </news-item>
 
   <\news-item>
@@ -226,7 +262,7 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|?|1>>
-    <associate|auto-10|<tuple|?|3>>
+    <associate|auto-10|<tuple|?|4>>
     <associate|auto-11|<tuple|?|3>>
     <associate|auto-12|<tuple|?|4>>
     <associate|auto-2|<tuple|?|1>>
@@ -235,10 +271,10 @@
     <associate|auto-5|<tuple|?|2>>
     <associate|auto-6|<tuple|?|2>>
     <associate|auto-7|<tuple|?|2>>
-    <associate|auto-8|<tuple|?|2>>
+    <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|3>>
-    <associate|bib-BCG26|<tuple|BCG26|3>>
-    <associate|bib-Gub26|<tuple|Gub26|3>>
+    <associate|bib-BCG26|<tuple|BCG26|4>>
+    <associate|bib-Gub26|<tuple|Gub26|4>>
   </collection>
 </references>
 
@@ -266,25 +302,29 @@
       full space <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
+      <with|par-left|<quote|1tab>|Uniqueness of the fractional quartic field
+      at large mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-5>>
+
       <with|par-left|<quote|1tab>|The massive sine-Gordon field in full space
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-5>>
+      <no-break><pageref|auto-6>>
 
       <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
       epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6>>
+      <no-break><pageref|auto-7>>
 
       <with|par-left|<quote|1tab>|Long-range symplectic fermions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <no-break><pageref|auto-8>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8><vspace|0.2fn>
+      <no-break><pageref|auto-9><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9><vspace|0.2fn>
+      <no-break><pageref|auto-10><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

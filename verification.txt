@@ -206,3 +206,58 @@ references; 52 pages. HTML: every formula renders (MathJax check, 1922
 formulas), no dead internal links. Entry page link updated (Theorem 2.1).
 6eada873ece78ac1e921494acfbb9058b71d8624e1a7e00ffcfce9384f8b7ed9  fractional-phi4-full-space.tm
 4aae7b0150a61821fbf7c8347a77165a49c66899383686c1a77726b9007935d8  fractional-phi4-full-space.pdf (not committed)
+
+Full-space localization, 8 November 2026: the localized estimates
+(Section 8) are now proved on the infinite lattice. A torus field is read
+as an L-periodic field on hZ^3; every operator of the construction acts on
+periodic fields as the corresponding full-lattice operator (local
+Laplacian; positive kernels with tails C|z|^{-3-s} whose periodizations are
+the torus kernels; G_q and the tree map by uniqueness of bounded solutions,
+via Kato's inequality). The chordal torus weights are replaced by
+w_x(y) = (1+|y-x|^2/l_0^2)^{-alpha/2} on R^3, with Peetre's inequalities;
+the cut-locus and periodization remarks are gone and the constants are
+visibly independent of L. Lemma 8.1 proof: explicit supersolution argument
+(C_q K_q f = f for growth of order b*alpha < s). Lemma 9.8: stated for the
+full-space operators T_h, without the condition L >= 8R; the identity
+between the full-space pairing of the periodic cell field and the torus
+pairing with the periodized test is now explicit. Statements and the rest
+of the account unchanged; three typesetting passes, stable, no unresolved
+references; 53 pages; MathJax check clean.
+970507ace48819ace0c60215cbb613e24a27e493e1fdb74b1d2976357cfb2e1a  fractional-phi4-full-space.tm
+7a1afd7b6b2b52574e010aa049d18e34ba2a8f21cd2cb0c7415862035daf268c  fractional-phi4-full-space.pdf (not committed)
+
+Simplified exposition, 8 November 2026 (same day, after the full-space
+localization). The mathematics is unchanged; the presentation is shorter
+(49 pages instead of 53).
+- One "Scope" remark after Theorem 2.2 collects the statements of what is
+  not claimed; the disclaimers scattered in the text are removed.
+- Section 4 defines every scale parameter once (the margin table moved
+  there); Section 3 is a roadmap.
+- The a priori estimates are stated and proved once, in weighted norms with
+  w_x = (1+|y-x|^2/l_0^2)^{-alpha/2}, 0 <= 3 alpha < zeta. alpha = 0 (global
+  case) gives the fixed-torus estimates, alpha > 0 the volume-uniform ones.
+  The old Section 8 is merged into Section 7: Lemma 7.1 (weighted
+  resolvents), Proposition 7.3 (coercivity; old 7.2 and 8.2), Lemma 7.4
+  (filtered noise; old 7.3 and 8.3), Proposition 7.5 (force defect; old 8.4,
+  whose global case replaces the outer part of old (6.31), now with
+  threshold d_0 < delta), Theorem 7.6 (closure; old 7.4 and the first part of
+  the proof of old 9.6). Proposition 6.7 keeps the small-field bound and the
+  scalar defect. Downstream thresholds adjusted (Proposition 8.3: d_0).
+- Section 9 (integrability): old Section 10.3 and Remark 10.6 removed, and
+  the superseded H^{-rho}, rho > 3/2 bound of old Theorem 10.3 dropped; the
+  posterior covariance identity and form bound used by Theorem 9.10 are
+  Lemma 9.6.
+- Section 10 (field equations): old Theorem 10.14, Propositions 10.15 and
+  10.17 form Theorem 10.3 (a)-(c); old Propositions 9.9 and 10.16 form
+  Proposition 10.5 (a)-(b); Lemma 10.4 is old Lemma 9.8. The
+  generating-functional example and Remarks 17.1-17.2 are removed.
+Checks: labels unique, every reference defined, tags balanced; three
+typesetting passes, stable, no unresolved references. An independent agent
+compared old and new versions: alpha = 0 reproduces the old global
+statements, the thresholds are consistent downstream, nothing needed by a
+later proof was lost. Its findings were fixed: b_q redefined, free threshold
+renamed d_1, stale pointers, two remaining disclaimers. HTML: 1896 formulas
+render (MathJax check), no dead internal links. What's new item of
+8 November extended.
+8f1fa8cbac5374ef2e853530a259141f37542cb24220872dd4f1f050052b4046  fractional-phi4-full-space.tm
+02b6643bc2694f496448cbaeab3776f3ec5c21cd7d8a1b8dd8df69fe02de2fee  fractional-phi4-full-space.pdf (not committed)

@@ -1,0 +1,1246 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Uniqueness of the massive fractional quartic field at large mass}
+\date{8 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study uniqueness of the full-space limits of the massive fractional
+quartic field constructed in the companion account, at small rescaled
+coupling $3\lambda m^{-2\epsilon}$, by adapting the terminal-selection
+argument of the sine-Gordon account. The argument needs a reference
+potential whose defect and derivatives are bounded uniformly in the field.
+We build it in Legendre coordinates, where the exact renormalization group
+equation becomes Wetterich's equation with the identity regulator and the
+flowing cubic is the tree level. We develop a calculus for resolvents of the
+fractional operator killed by the background, based on positivity, a
+decomposition over scales and a Schur lemma that turns supremum bounds into
+form bounds, and prove with it field-uniform form and supremum bounds for
+the one-loop and the two-loop coefficients. At two loops three further
+consequences of the Feynman--Kac formula enter: a background factor between
+two killed resolvents is dominated by a resolvent killed by half the
+background, the pointwise square of a killed resolvent is dominated by a
+fractional power of the same operator, and the renormalized sunset becomes
+small after one killed resolvent. We show that the Legendre hierarchy with the
+terminal masses of the construction has mesh-uniform quadratic coefficients.
+Under a hypothesis on the Legendre reference we then prove that two solutions
+of the scale forward--backward equation in a selected class, driven by the
+same noise, coincide: an exact energy identity, a forward estimate in which
+convexity of the flowing cubic replaces smallness, and a relative curvature
+bound. The hypothesis asks for field-uniform bounds on the coefficients up to
+order $M$ and on their third derivatives, kernel moments of the
+coefficients, a field-uniform bound on the defect of the truncated
+hierarchy, and locality of the reference and of its resolvent in infinite
+volume. We prove the Hessian bounds at orders one and two and the
+third-derivative bound at order one; the rest is open, and the defect bound
+is supported by numerical tests at orders two and three. The uniqueness
+theorem and the convergence of all lattice laws are therefore conditional.
+The status of each step is stated explicitly.
+\end{abstract}
+
+\tableofcontents
+
+\part{Statement and strategy}\label{part:statement}
+
+\section{Setting and results}\label{sec:results}
+
+We use the notation of the companion account
+\href{fractional-phi4-full-space.tm}{The massive fractional quartic field in
+full space}, cited below as [FQ]. Fields take values in $\mathbb{R}^n$; the
+kinetic operator is $K_q=q+(-\Delta_h)^\sigma$ with $3/4<\sigma\leqslant 1$,
+$s=2\sigma$, $\vartheta=3/s$ and $\epsilon=2-\vartheta\in(0,1/2]$. We write
+$C_q=K_q^{-1}$, $q_0=m^2$, $\mathcal{R}_q=q-q_0$, $\gamma=3\lambda$,
+$r_q=(q/\gamma)^{1/2}$, $g_q=\gamma q^{-\epsilon}$,
+$\mathfrak{l}_q=\log(2+q/q_0)$ and $\varkappa_q=g_q^{\ell}\mathfrak{l}_q^{D}$.
+The quartic force is $p(y)=\lambda|y|^2y$, its Jacobian is
+\[
+H(y)=\lambda\bigl(|y|^2I+2\,y\otimes y\bigr),\qquad
+\lambda|y|^2I\preceq H(y)\preceq 3\lambda|y|^2I,
+\]
+and $G_q(y)=(K_q+H(y))^{-1}$. The diagonal of the squared covariance is
+$a_2(q)=(C_q^2)(0)$; by \href{fractional-phi4-full-space.tm#lem:free}{[FQ,
+Lemma 6.2]} there is $c_2$, independent of the mesh, with
+\begin{equation}\label{eq:a2}
+a_2(q)\leqslant c_2\,q^{-\epsilon}\qquad(q\geqslant q_0).
+\end{equation}
+Kernels are taken with respect to the physical spatial measure, as in [FQ].
+For an operator $B$ with matrix-valued kernel $B(x,z)$ we write $|B|$ for the
+scalar kernel $\|B(x,z)\|$.
+
+The model is the lattice law $\nu_{N,L}$ of
+\href{fractional-phi4-full-space.tm#intro:construction}{[FQ, Section 1]} on
+the torus of side $L$ and mesh $h=1/N$, with the counterterms of
+\href{fractional-phi4-full-space.tm#sec:recursion}{[FQ, Section 6.3]}.
+By \href{fractional-phi4-full-space.tm#thm:infinite-extension}{[FQ, Theorem 8.6]}
+these laws have translation-invariant subsequential limits on
+$\mathcal{D}'(\mathbb{R}^3)$. The question is whether all limits coincide.
+
+\paragraph{Depth}
+Uniqueness needs a reference of depth $M=\ell-1$ with
+\begin{equation}\label{eq:depth-u}
+\ell\epsilon>3/2 .
+\end{equation}
+This is the margin of the error integral in [FQ]; the stronger margin
+$\ell\epsilon>2$ of [FQ] serves the scalar normalization, which is not used
+here. For $\sigma=1$ one needs $\ell=4$.
+
+\paragraph{Results}
+The main new estimate is Theorem~\ref{thm:one-loop}: the one-loop Legendre
+coefficient obeys bounds that are uniform in the background field, in
+supremum norm after absorption by the killed resolvent and as quadratic
+forms relative to $K_q+H(y)$. Its proof rests on the scale lemma
+(Lemma~\ref{lem:scale}): the diagonal of $C_q-G_q(y)$, which is not bounded
+pointwise uniformly in $y$ and in the mesh, becomes small after one
+application of the killed resolvent. Theorem~\ref{thm:two-loop} proves the
+same supremum and form bounds for the two-loop coefficient, computed in
+closed form in Lemma~\ref{lem:two-loop-closed}, using the Feynman--Kac bounds
+of Lemma~\ref{lem:fk}, a scale lemma for fractional resolvents
+(Lemma~\ref{lem:scale-R}) and the sunset lemma (Lemma~\ref{lem:sunset}).
+
+Proposition~\ref{prop:counterterms} shows that the Legendre hierarchy with
+the terminal masses of [FQ] has mesh-uniform quadratic coefficients, so the
+Legendre reference describes the same lattice laws.
+
+The coupling theorem, Theorem~\ref{thm:sync}, is proved under
+Hypothesis~\ref{hyp:L}, which asks for the bounds of
+Theorem~\ref{thm:one-loop} at all orders $j\leqslant M$ together with a
+field-uniform bound on the defect of the truncated hierarchy.
+
+\begin{theorem}[Uniqueness at large mass, conditional]\label{thm:main}
+Fix $n$, $3/4<\sigma\leqslant 1$, and assume $|r|\leqslant g_{q_0}q_0$.
+Assume Hypothesis~\ref{hyp:L} for the depth \eqref{eq:depth-u}. There is
+$g_*>0$, depending on $\sigma$, $n$, $c_2$, $\ell$, $D$ and the constants of
+Hypothesis~\ref{hyp:L}, such that if $g_{q_0}=3\lambda m^{-2\epsilon}<g_*$:
+\begin{enumerate}
+\item the selected class of Definition~\ref{def:class} has at most one law;
+\item every limit of the lattice scale processes as $N,L\to\infty$ lies in
+  the selected class;
+\item consequently the lattice laws $\nu_{N,L}$ converge, without extracting
+  subsequences, to a single translation-invariant law on
+  $\mathcal{D}'(\mathbb{R}^3)$, the full-space law of
+  \href{fractional-phi4-full-space.tm#intro:main}{[FQ, Theorem 2.1]}.
+\end{enumerate}
+\end{theorem}
+
+By scaling the condition $g_{q_0}<g_*$ is a large-mass condition: for fixed
+$\lambda$ it holds for $m$ large.
+
+\begin{remark}[Status]\label{rem:status}
+Proved here without further assumption: the Legendre form of the flow
+(Section~\ref{sec:legendre}), the killed-resolvent calculus
+(Section~\ref{sec:calculus}), the one-loop bounds
+(Theorem~\ref{thm:one-loop}), the two-loop bounds
+(Theorem~\ref{thm:two-loop}, in volumes with $L^3q_0^{2-\epsilon}\geqslant1$) and the counterterm identities
+(Proposition~\ref{prop:counterterms}). Proved under
+Hypothesis~\ref{hyp:L}: the properties of the reference
+(Lemma~\ref{lem:reference}) and the coupling argument
+(Section~\ref{sec:coupling}); given Lemma~\ref{lem:reference} and (L5), the
+energy identity, the forward estimate and the curvature reduction are
+unconditional. Not proved: the $\Psi$ part of (L1) at orders $3\leqslant j\leqslant M$, (L2) at orders
+$2\leqslant j\leqslant M$,
+the defect bound (L3), the kernel moments (L4) of the coefficients, and the
+infinite-volume extension and locality (L5) of the reference;
+Section~\ref{sec:evidence} records the numerical evidence and the expected
+route. The existence part (Section~\ref{sec:coupling-laws}) follows the
+sine-Gordon account, Sections 19--20, step by step; the steps that only
+transcribe that argument are indicated as such.
+\end{remark}
+
+\section{How the proof is organized}\label{sec:strategy}
+
+The argument is that of
+\href{sine-gordon-full-space.tm#part:uniqueness}{the uniqueness part of the
+sine-Gordon account}. A reference potential $U_q$ with force $f=-\mathrm{D}U$
+is fixed; along any solution the force error $R=F-f$ and the forecast error
+$Z=C_qR$ obey a backward equation driven by the defect of the reference.
+Two solutions with the same noise are compared through the pairing of their
+differences. Its derivative is the energy of the difference of the forecast
+errors plus a curvature term; the curvature term is small relative to that
+energy, and the boundary terms vanish, so the difference is zero.
+
+For the quartic interaction the reference must control fields of every size,
+since the bare force grows cubically. The clipped reference of [FQ] is
+useless here: outside its analytic ball its defect is only of first order
+and grows with the field, and the difference of two solutions is correlated
+with the field size. We therefore pass to Legendre coordinates, in which the
+flowing cubic is the tree level and the loop corrections involve only the
+resolvent $G_q(y)$ of the operator killed by the background. All bounds
+are organized so that every factor growing with the background stands to the
+right of a killed resolvent.
+
+\part{The Legendre reference}\label{part:legendre}
+
+\section{Legendre coordinates}\label{sec:legendre}
+
+Recall from \href{fractional-phi4-full-space.tm#sec:exact-flow}{[FQ,
+Section 5]} the Polchinski operator
+\[
+\mathcal{H}_q(U)=\partial_qU+\tfrac12\operatorname{Tr}\bigl(C_q^2\mathrm{D}^2U\bigr)
+-\tfrac12\bigl\langle \mathrm{D}U,C_q^2\,\mathrm{D}U\bigr\rangle ,
+\]
+with $\mathcal{H}_q(V_q)=0$ for the exact effective potential, and the force
+defect $\mathcal{P}f=\partial_qf+\tfrac12\operatorname{Tr}(C_q^2\mathrm{D}^2f)
++\mathrm{D}f[C_q^2f]$.
+
+\begin{lemma}[Legendre form of the Polchinski operator]\label{lem:legendre}
+Let $\mathcal{A}_q$ be a smooth functional with $K_q+\mathrm{D}^2\mathcal{A}_q\succ0$
+and let $y=y_q(\phi)$ solve
+\begin{equation}\label{eq:legendre-map}
+\phi=y+C_q\,\mathrm{D}\mathcal{A}_q(y).
+\end{equation}
+Put $U_q(\phi)=\mathcal{A}_q(y)+\frac12\langle \mathrm{D}\mathcal{A}_q(y),
+C_q\mathrm{D}\mathcal{A}_q(y)\rangle$ and $A=\mathrm{D}^2\mathcal{A}_q(y)$. Then
+\begin{equation}\label{eq:legendre-identities}
+\mathrm{D}U_q(\phi)=\mathrm{D}\mathcal{A}_q(y),\qquad
+\mathrm{D}y=(K_q+A)^{-1}K_q,\qquad
+\mathrm{D}^2U_q=K_q-K_q(K_q+A)^{-1}K_q,
+\end{equation}
+and
+\begin{equation}\label{eq:wetterich}
+\mathcal{H}_q(U_q)(\phi)=\mathcal{D}^{\mathcal{A}}_q(y),\qquad
+\mathcal{D}^{\mathcal{A}}_q:=\partial_q\mathcal{A}_q
++\tfrac12\operatorname{Tr}\bigl[C_q-(K_q+\mathrm{D}^2\mathcal{A}_q)^{-1}\bigr].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The map \eqref{eq:legendre-map} is the Euler equation of
+$y\mapsto\mathcal{A}_q(y)+\frac12\langle\phi-y,K_q(\phi-y)\rangle$, and
+$U_q(\phi)$ is the value at the critical point, since
+$\phi-y=C_q\mathrm{D}\mathcal{A}_q(y)$. Differentiating the value in $\phi$
+at the critical point gives $\mathrm{D}U_q=K_q(\phi-y)=\mathrm{D}\mathcal{A}_q(y)$.
+Differentiating \eqref{eq:legendre-map} gives $I=(I+C_qA)\mathrm{D}y$, that is
+$\mathrm{D}y=(I+C_qA)^{-1}=(K_q+A)^{-1}K_q$, and then
+$\mathrm{D}^2U_q=A\,\mathrm{D}y=A(K_q+A)^{-1}K_q=K_q-K_q(K_q+A)^{-1}K_q$.
+At fixed $\phi$, $\partial_q$ of the value at the critical point is the
+partial derivative of the functional, $\partial_q\mathcal{A}_q(y)
++\frac12\|\phi-y\|_2^2$, because $\partial_qK_q=I$; this equals
+$\partial_q\mathcal{A}_q(y)+\frac12\langle\mathrm{D}\mathcal{A}_q,C_q^2\mathrm{D}\mathcal{A}_q\rangle$.
+The last term cancels the quadratic term of $\mathcal{H}_q$. Finally
+$C_q^2\mathrm{D}^2U_q=C_q-C_q^2K_q(K_q+A)^{-1}K_q$ and, by cyclicity,
+$\operatorname{Tr}[C_q^2K_q(K_q+A)^{-1}K_q]=\operatorname{Tr}[(K_q+A)^{-1}]$.
+\end{proof}
+
+The exact flow $\mathcal{H}_q(V_q)=0$ is therefore Wetterich's equation
+$\partial_q\mathcal{A}=\frac12\operatorname{Tr}[(K_q+\mathrm{D}^2\mathcal{A})^{-1}-C_q]$
+with the identity regulator $\partial_qK_q=I$. The tree level
+$\mathcal{A}^{(0)}(y)=\frac{\lambda}{4}\int|y|^4$ is independent of $q$; its
+Legendre potential is the flowing cubic $U^0_q$ of
+\href{fractional-phi4-full-space.tm#lem:tree}{[FQ, Lemma 6.1]} and
+$\mathcal{D}^{\mathcal{A}^{(0)}}=\frac12\operatorname{Tr}(C_q-G_q)$, which is
+[FQ, (6.5)].
+
+\begin{lemma}[Defect, coefficient and second variations]\label{lem:defect-identities}
+In the setting of Lemma~\ref{lem:legendre}, with $f=-\mathrm{D}U_q$ and
+$w=\mathrm{D}y[h]$:
+\begin{equation}\label{eq:CE}
+C_q\,\mathcal{P}f(\phi)=-(K_q+A)^{-1}\mathrm{D}_y\mathcal{D}^{\mathcal{A}}_q(y),
+\qquad
+C_q-C_q\mathrm{D}^2U_qC_q=(K_q+A)^{-1},
+\end{equation}
+\begin{equation}\label{eq:second-variations}
+\mathrm{D}^2y[h,h]=-(K_q+A)^{-1}\mathrm{D}^3\mathcal{A}_q[w,w],\qquad
+\mathrm{D}^3U_q[h,h,z]=\mathrm{D}^3\mathcal{A}_q\bigl[w,w,\mathrm{D}y[z]\bigr].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Differentiating $\mathcal{H}_q(U)$ gives
+$\mathrm{D}\mathcal{H}_q(U)=-\mathcal{P}f$, as in the proof of
+\href{fractional-phi4-full-space.tm#prop:defects}{[FQ, Proposition 6.7]}.
+By \eqref{eq:wetterich} and the chain rule,
+$\mathcal{P}f=-(\mathrm{D}y)^{*}\mathrm{D}_y\mathcal{D}^{\mathcal{A}}$ with
+$(\mathrm{D}y)^{*}=K_q(K_q+A)^{-1}$, which gives the first identity. The
+second follows from \eqref{eq:legendre-identities}. Differentiating
+$\phi=y+C_q\mathrm{D}\mathcal{A}(y)$ twice gives
+$0=(I+C_qA)\mathrm{D}^2y[h,h]+C_q\mathrm{D}^3\mathcal{A}[w,w]$. Differentiating
+$\mathrm{D}^2U=K-K(K+A)^{-1}K$ in the direction $z$ gives
+$K(K+A)^{-1}\mathrm{D}^3\mathcal{A}[\cdot,\cdot,\mathrm{D}y[z]](K+A)^{-1}K$,
+and $(K+A)^{-1}Kh=\mathrm{D}y[h]=w$.
+\end{proof}
+
+\section{The loop hierarchy and its counterterms}\label{sec:hierarchy}
+
+Write $\mathcal{A}=\mathcal{A}^{(0)}+\sum_{j\geqslant1}\mathcal{A}_j$, with
+$\mathcal{A}_j$ of loop order $j$, $A_j=\mathrm{D}^2\mathcal{A}_j$ and
+$A_c=\sum_{j\leqslant M}A_j$. Expanding
+$(K+H+A_c)^{-1}=\sum_{k\geqslant0}(-1)^kG(A_cG)^k$ and collecting orders gives
+the triangular hierarchy, at fixed $y$,
+\begin{equation}\label{eq:hierarchy}
+\partial_q\mathcal{A}_j=S_j,\qquad
+S_j=\tfrac12\sum_{k\geqslant0}(-1)^k\!\!\sum_{i_1+\cdots+i_k=j-1}\!\!
+\operatorname{Tr}\bigl[G\,A_{i_1}G\cdots A_{i_k}G\bigr]-\tfrac12\delta_{j1}\operatorname{Tr}C_q ,
+\end{equation}
+with $i_1,\ldots,i_k\geqslant1$. There is no transport term: in Legendre
+coordinates the tree has absorbed it. The solution is fixed by the terminal
+values at $q=\infty$ at finite cutoff,
+\begin{equation}\label{eq:terminal-legendre}
+\mathcal{A}_j(\infty,y)=\tfrac12\mu_j(\infty)\|y\|_2^2
++v_j(\infty)\mathrm{Vol},
+\qquad
+\mathcal{A}_j(q,y)=\mathcal{A}_j(\infty,y)-\int_q^\infty S_j(t,y)\,\mathrm{d}t ,
+\end{equation}
+where $\mu_j(\infty)$ and $v_j(\infty)$ are the terminal masses and vacuum
+constants of [FQ]. The depth $M$ of \eqref{eq:depth-u} may be smaller than
+the depth used in [FQ] (where $\ell\epsilon>2$); this is harmless: every order
+$j>M$ has $j\epsilon\geqslant\ell\epsilon>1$, so its terminal mass vanishes by
+[FQ, (6.18)], and only vacuum constants differ. At finite mesh $C_t\to0$ as $t\to\infty$ and the integrals
+converge. The truncation defect of $\mathcal{A}^{\leqslant M}=\mathcal{A}^{(0)}
++\sum_{j\leqslant M}\mathcal{A}_j$ is, exactly,
+\begin{equation}\label{eq:truncation-defect}
+\mathcal{D}^{\leqslant M}=-\tfrac12\operatorname{Tr}\Bigl[(K+H+A_c)^{-1}
+-\sum_{\text{orders}\leqslant M}(-1)^kG(A_cG)^k\Bigr],
+\end{equation}
+where the sum keeps the terms of the expansion of total order at most $M$.
+It is a resolvent remainder all of whose terms have order larger than $M$,
+as in the sine-Gordon account, (17.1).
+
+\paragraph{The first order}
+Since $\partial_tG_t=-G_t^2$ at fixed $y$, the first equation integrates in
+closed form. With $\mu_1(\infty)=r-\lambda(n+2)C_N(0)$, the terminal mass of
+[FQ], and $Q_q(0)=C_{q_0}(0)-C_q(0)$,
+\begin{equation}\label{eq:one-loop}
+\mathcal{A}_1(q,y)=\tfrac12\mu_1(q)\|y\|_2^2+W_1(q,y)+v_1(\infty)\mathrm{Vol},\quad
+\mu_1(q)=r-\lambda(n+2)Q_q(0),\quad
+W_1=\tfrac12\operatorname{Tr}\bigl[\log(I+C_qH)-C_qH\bigr].
+\end{equation}
+Indeed $\int_q^\infty\operatorname{Tr}(G_t-C_t)\,\mathrm{d}t=-\operatorname{Tr}\log(I+C_qH)$
+and $\frac12\operatorname{Tr}(C_qH)=\frac12\lambda(n+2)C_q(0)\|y\|_2^2$. The
+first-order Legendre mass equals the first-order mass of [FQ].
+
+\paragraph{Legendre decomposition}
+For every order we split
+$\mathcal{A}_j(q,y)=\frac12\langle y,\mathcal{M}_j(q)y\rangle+W_j(q,y)+\text{const}$,
+where $\mathcal{M}_j(q)=\mathrm{D}^2\mathcal{A}_j(q,0)$ is translation invariant
+and $W_j$ vanishes to fourth order at $y=0$. We write
+$\mathcal{M}_j=\mu^{\mathcal{A}}_jI+\Theta^{\mathcal{A}}_j$, with
+$\mu^{\mathcal{A}}_j$ the value of the multiplier at zero momentum, and
+$\Psi_j=\mathrm{D}^2W_j$. For $j=1$, $\mathcal{M}_1=\mu_1(q)I$ and
+$W_1$ is as in \eqref{eq:one-loop}. For $j\geqslant2$ the Legendre
+quantities differ from the masses $\mu_j$ and kernels $\Theta_j$ of [FQ]: for
+instance $\mathcal{M}_2=\mu_2+\Theta_2+\mu_1^2C_q$.
+
+\begin{proposition}[Counterterms]\label{prop:counterterms}
+Let $U_j$, $j\leqslant M$, be the unclipped coefficients of
+\href{fractional-phi4-full-space.tm#sec:recursion}{[FQ, Section 6.3]}, and let
+$\mathcal{A}_j$ solve \eqref{eq:hierarchy}--\eqref{eq:terminal-legendre}.
+Then, order by order in the loop grading, the Legendre transform of
+$U^0+\sum_{j\leqslant M}U_j$ is $\mathcal{A}^{(0)}+\sum_{j\leqslant M}\mathcal{A}_j$
+near $y=0$. In particular the quadratic coefficients at zero background are
+\begin{equation}\label{eq:quadratic-legendre}
+\sum_{j\geqslant1}\mathcal{M}_j(q)
+=\Bigl[\mathcal{M}^V(q)\bigl(I-C_q\mathcal{M}^V(q)\bigr)^{-1}\Bigr]_{\leqslant M},
+\qquad \mathcal{M}^V=\sum_{j\geqslant1}\bigl(\mu_jI+\Theta_j\bigr),
+\end{equation}
+expanded by orders, where $\mu_j,\Theta_j$ are those of [FQ]; and
+$|\mu^{\mathcal{A}}_j(q)|\leqslant C_jg_q^jq\,\mathfrak{l}_q^{D_j}$ (for $j=1$, add $|r|$) and
+$\|C_q\Theta^{\mathcal{A}}_j(q)\|_{1,q,\zeta}\leqslant C_jg_q^j\mathfrak{l}_q^{D_j}$
+uniformly in the mesh, in the rooted norm of [FQ, Section 6.2], which controls
+the $\infty\to\infty$ and $2\to2$ norms. The Legendre reference has the bare
+interaction $V_{\infty,N}$ of [FQ] at every cutoff.
+\end{proposition}
+
+\begin{proof}
+Grade the loop operator by a formal parameter $\hbar$:
+$\mathcal{H}^\hbar_q(U)=\partial_qU+\hbar\mathcal{L}_qU-\mathcal{B}_q(U,U)$. The
+proof of Lemma~\ref{lem:legendre} is algebraic and gives, for formal power
+series $U=U^0+\sum_j\hbar^jU_j$ and their order-by-order Legendre transforms
+$\mathcal{A}=\mathcal{A}^{(0)}+\sum_j\hbar^j\tilde{\mathcal{A}}_j$ (the map
+\eqref{eq:legendre-map} is inverted by orders around the tree map, which is
+global by \href{fractional-phi4-full-space.tm#lem:tree}{[FQ, Lemma 6.1]}),
+$\mathcal{H}^\hbar(U)=\partial_q\mathcal{A}+\frac{\hbar}2\operatorname{Tr}[C-(K+\mathrm{D}^2\mathcal{A})^{-1}]$.
+The coefficients of [FQ] solve the Polchinski hierarchy exactly through order
+$M$ ([FQ, (6.26)]), so $\tilde{\mathcal{A}}_j$ solve \eqref{eq:hierarchy}. At
+$q=\infty$ and fixed mesh $C_\infty=0$, the Legendre map is the identity and
+$\tilde{\mathcal{A}}_j(\infty)=U_j(\infty)$, which is
+$\frac12\mu_j(\infty)\|y\|^2+v_j(\infty)\mathrm{Vol}$ because the transport
+remainders and the centered kernels vanish at $q=\infty$. The triangular
+hierarchy with these terminal values has a unique solution, so
+$\tilde{\mathcal{A}}_j=\mathcal{A}_j$. At $y=0$ all coefficients are
+translation-invariant quadratic forms, and inverting
+$\mathrm{D}^2U=A(I+CA)^{-1}$ gives $A=\mathrm{D}^2U(I-C\,\mathrm{D}^2U)^{-1}$,
+which is \eqref{eq:quadratic-legendre}; the bounds follow from
+\href{fractional-phi4-full-space.tm#prop:induction}{[FQ, Proposition 6.5]}
+and the commutation of $\Theta_j$ with $C_q$. Finally
+$\mathcal{A}(\infty)=\frac{\lambda}{4}\int|y|^4+\frac12\mu_N\|y\|^2$ up to a
+constant, which is $V_{\infty,N}$.
+\end{proof}
+
+\begin{remark}
+Proposition~\ref{prop:counterterms} fixes the Legendre counterterms by their
+terminal values, order by order; no choice of initial masses is involved.
+For $|r|$ comparable to $m^2$ the mass $\mu_1(q_0)=r$ is not small relative
+to $K_{q_0}$; this is why Theorem~\ref{thm:main} assumes
+$|r|\leqslant g_{q_0}q_0$. Absorbing $r$ in the Gaussian part would remove
+this restriction and requires a comparison of counterterms for two base
+masses, which is not done here.
+\end{remark}
+
+\section{A calculus for killed resolvents}\label{sec:calculus}
+
+Fix a nonnegative function $V$ (below $V=\lambda|y|^2$) and write
+$\tilde G_t=(K_t+V)^{-1}$ for the scalar killed resolvent, $t\geqslant q_0$.
+The generator $-(-\Delta_h)^\sigma$ is a Markov generator with a positive
+jump kernel, so $\tilde G_t$ has a positive kernel and
+$0\leqslant\tilde G_t(x,z)\leqslant C_t(x,z)$.
+
+\begin{lemma}[Elementary identities]\label{lem:elementary}
+For $t\geqslant q\geqslant q_0$:
+\begin{enumerate}
+\item $\tilde G_t(t+V)1=1$; in particular $\tilde G_tV1\leqslant1$ and $\tilde G_t1\leqslant1/t$.
+\item $\tilde G_q-\tilde G_t=(t-q)\tilde G_q\tilde G_t$.
+\item (right absorption) $\|\tilde G_tM_{\lambda|y|}\|_{\infty\to\infty}\leqslant\frac12(\lambda/t)^{1/2}$
+  for $V=\lambda|y|^2$, where $M_a$ is multiplication by $a$.
+\item (Kato domination) For the matrix resolvent $G_t=(K_t+H(y))^{-1}$,
+  $\|G_t(x,z)\|\leqslant\tilde G_t(x,z)$ with $V=\lambda|y|^2$, and
+  $\|G_tH\|_{\infty\to\infty}\leqslant3$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) $(K_t+V)1=t+V$ since $(-\Delta_h)^\sigma1=0$. (2) is the resolvent
+identity, since $K_t-K_q=t-q$. (3) $\lambda|y|\leqslant\frac12(\lambda/t)^{1/2}(t+\lambda|y|^2)$
+by the arithmetic--geometric inequality, and (1). (4) is Kato's inequality for
+the vector norm, as in the proof of
+\href{fractional-phi4-full-space.tm#lem:tree}{[FQ, Lemma 6.1]}:
+$|G_tu|\leqslant\tilde G_t|u|$ pointwise, applied to $u=e\,\delta_z$; and
+$\|H(x)\|\leqslant3V(x)$ with (1).
+\end{proof}
+
+The left version of (3), with the multiplication to the left of the
+resolvent, is false uniformly in $y$: for a narrow tall spike
+$V=M\mathbb{1}_{B_\delta}$ with $M\delta^s\ll1$, $\tilde G_t1\approx1/t$ on
+the spike and $\|M_{\lambda|y|}\tilde G_t\|\approx(M\lambda)^{1/2}/t$. All
+bounds below keep background factors to the right of a killed resolvent.
+
+\begin{lemma}[Schur lemma]\label{lem:schur}
+Let $d\geqslant0$ be a function. Then, for every $f$ in $L^2$ (vector-valued),
+\[
+\langle f,M_df\rangle\leqslant\|\tilde G_qd\|_\infty\,\langle |f|,(K_q+V)|f|\rangle
+\leqslant\|\tilde G_qd\|_\infty\,\langle f,(K_q+H(y))f\rangle .
+\]
+If $B$ has a symmetric kernel, $|\langle f,Bf\rangle|\leqslant
+\|\tilde G_q|B|\|_{\infty\to\infty}\langle f,(K_q+H(y))f\rangle$.
+\end{lemma}
+
+\begin{proof}
+On $\{d>0\}$ the kernel $T=d^{1/2}\tilde G_qd^{1/2}$ is symmetric and
+nonnegative, and with $p=d^{1/2}$ one has $Tp=d^{1/2}\tilde G_qd\leqslant
+\|\tilde G_qd\|_\infty\,p$. Schur's test gives $\|T\|_{2\to2}\leqslant\|\tilde G_qd\|_\infty$.
+Then $\langle g,M_dg\rangle=\|d^{1/2}\tilde G_q^{1/2}(K_q+V)^{1/2}g\|^2\leqslant
+\|T\|\langle g,(K_q+V)g\rangle$ for $g\geqslant0$ (approximate $d$ by bounded
+functions). Apply this to $g=|f|$; the Markov property gives
+$\langle|f|,(-\Delta_h)^\sigma|f|\rangle\leqslant\langle f,(-\Delta_h)^\sigma f\rangle$,
+and $\langle f,Hf\rangle\geqslant\langle|f|,V|f|\rangle$. For the kernel $B$,
+$2|f(x)\cdot B(x,z)f(z)|\leqslant|B|(x,z)(|f(x)|^2+|f(z)|^2)$, so
+$|\langle f,Bf\rangle|\leqslant\langle f,M_{|B|1}f\rangle$, and
+$\tilde G_q(|B|1)=(\tilde G_q|B|)1$.
+\end{proof}
+
+\begin{lemma}[Scale lemma]\label{lem:scale}
+Let $V\geqslant0$, $\tilde G_t=(K_t+V)^{-1}$, $d_q(x)=(C_q-\tilde G_q)(x,x)$ and
+$d^{(2)}_q(x)=(\tilde G_qV\tilde G_q)(x,x)$. Then $0\leqslant d^{(2)}_q\leqslant d_q$ and
+\begin{equation}\label{eq:scale}
+\|\tilde G_qd_q\|_\infty\leqslant2\int_q^\infty a_2(t)\min\Bigl(\frac1q,\frac1{t-q}\Bigr)\mathrm{d}t
+\leqslant c_S\,q^{-\epsilon},\qquad c_S=2c_2\bigl(1+2/\epsilon\bigr).
+\end{equation}
+The same bound holds for $\|\tilde G_q d'_q\|_\infty$ with
+$d'_q(x)=(C_q-(K_q+3V)^{-1})(x,x)$, with $c_S$ replaced by $3c_S$.
+\end{lemma}
+
+\begin{proof}
+Since $\partial_t\tilde G_t=-\tilde G_t^2$ and $\partial_tC_t=-C_t^2$, and
+both tend to zero,
+$C_q-\tilde G_q=\int_q^\infty(C_t^2-\tilde G_t^2)\,\mathrm{d}t$. Write
+$C_t^2-\tilde G_t^2=C_t(C_t-\tilde G_t)+(C_t-\tilde G_t)\tilde G_t$ and
+$C_t-\tilde G_t=C_tV\tilde G_t=\tilde G_tVC_t$: all kernels are nonnegative. For
+the first term,
+\[
+\bigl(C_t\,C_tV\tilde G_t\bigr)(x,x)=\sum_a(C_t^2)(x,a)V(a)\tilde G_t(a,x)
+\leqslant a_2(t)\,(\tilde G_tV1)(x),
+\]
+since the translation-invariant positive-definite kernel $C_t^2$ is bounded by
+its value at the origin, and $\tilde G_t$ is symmetric. For the second,
+\[
+\bigl(\tilde G_tVC_t\tilde G_t\bigr)(x,x)=\sum_a\tilde G_t(x,a)V(a)\,(C_t\tilde G_t)(a,x)
+\leqslant a_2(t)\,(\tilde G_tV1)(x),
+\]
+since $C_t\tilde G_t\leqslant C_t^2$. Hence $d_t:=(C_t^2-\tilde G_t^2)(x,x)\leqslant
+2a_2(t)\tilde G_tV1$, and $d_q=\int_q^\infty d_t\,\mathrm{d}t$. Apply $\tilde G_q$:
+by Lemma~\ref{lem:elementary}(2) and (1),
+\[
+\tilde G_q\tilde G_tV1=\frac{\tilde G_qV1-\tilde G_tV1}{t-q}\leqslant\frac1{t-q},
+\qquad \tilde G_q\tilde G_tV1\leqslant\|\tilde G_q\|_{\infty\to\infty}\|\tilde G_tV1\|_\infty\leqslant\frac1q .
+\]
+This proves the first inequality in \eqref{eq:scale}; \eqref{eq:a2} gives the
+second, splitting at $t=2q$. Next $\tilde G_qV\tilde G_q\leqslant\tilde G_qVC_q=C_q-\tilde G_q$
+kernel-wise, so $d^{(2)}_q\leqslant d_q$. For $d'_q$ repeat the argument
+with $\tilde G'_t=(K_t+3V)^{-1}\leqslant\tilde G_t$: the bound becomes
+$d'_t\leqslant2a_2(t)\tilde G'_t3V1\leqslant6a_2(t)\tilde G_tV1$.
+\end{proof}
+
+The diagonal $d_q$ itself is not bounded uniformly in the background and the
+mesh: next to a large single-site spike it is of the order of $C_q(0)$. The
+lemma shows that it is harmless after one killed resolvent, which is all the
+argument needs.
+
+
+\paragraph{Feynman--Kac bounds}
+Write $B_V=(-\Delta_h)^\sigma+V$, so that $\tilde G_t=(t+B_V)^{-1}$, and
+$p_r$ for the kernel of $e^{-r(-\Delta_h)^\sigma}$. The operator
+$(-\Delta_h)^\sigma$ is a Bernstein function of the generator of the simple
+random walk, so it generates a Markov jump process $X$ on the lattice, and by
+the Feynman--Kac formula $e^{-rB_V}$ has the kernel
+$\mathbb{E}_x[e^{-\int_0^rV(X_\tau)\mathrm{d}\tau};X_r=a]$, in the normalization of kernels
+used throughout. On the torus of side $L$ we assume $L^3q_0^{2-\epsilon}\geqslant1$,
+which holds for all large volumes.
+
+\begin{lemma}[Feynman--Kac bounds]\label{lem:fk}
+There is $c_p$, depending only on $\sigma$, such that for $t\geqslant q_0$ and
+every $V\geqslant0$:
+\begin{enumerate}
+\item $p_r(x)\leqslant p_r(0)\leqslant c_pr^{-\vartheta}+L^{-3}$ for $r>0$;
+\item (sandwiches) kernelwise, $\tilde G_tV\tilde G_t\leqslant C_t-\tilde G_t$ and
+  $\tilde G_tV\tilde G_t\leqslant\frac2e\,(t+B_{V/2})^{-1}$;
+\item (Hadamard domination) if $V_1,V_2\geqslant V_*\geqslant0$, then kernelwise
+  \[
+  (t+B_{V_1})^{-1}(x,a)\,(t+B_{V_2})^{-1}(x,a)\leqslant\mathcal{R}_t[V_*](x,a),\qquad
+  \mathcal{R}_t[V]:=c_H(t+B_V)^{-\epsilon}+\frac{2}{tL^3}(2t+B_V)^{-1},
+  \]
+  with $c_H=2\Gamma(\epsilon)c_p/(\vartheta-1)$. The operator $\mathcal{R}_t[V]$
+  is a function of $B_V$ with a nonnegative kernel,
+  $\mathcal{R}_t[V]\leqslant\mathcal{R}_t[0]$ kernelwise, and, if $L^3q_0^{2-\epsilon}\geqslant1$,
+  $\|\mathcal{R}_t[V]\|_{\infty\to\infty}\leqslant\rho_t:=(c_H+1)t^{-\epsilon}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) $p_r(x)=L^{-3}\sum_ke^{ik\cdot x}e^{-r\omega_h(k)^\sigma}$ over the dual
+torus, with $\omega_h(k)=\sum_i(2/h)^2\sin^2(hk_i/2)\geqslant(2/\pi)^2|k|^2$ on
+the Brillouin zone. The coefficients are positive, so $p_r(x)\leqslant p_r(0)$;
+the term $k=0$ gives $L^{-3}$, and comparing the sum over $k\neq0$ with an
+integral gives $c_pr^{-3/s}$.
+(2) The first bound is $\tilde G_tVC_t=C_t-\tilde G_t$ together with
+$\tilde G_t\leqslant C_t$. For the second,
+$\tilde G_tV\tilde G_t=\int_0^\infty e^{-tT}\int_0^Te^{-\tau B_V}Ve^{-(T-\tau)B_V}\,\mathrm{d}\tau\,\mathrm{d}T$,
+and by the Markov property the kernel of the inner integral is
+$\mathbb{E}_x[\mathcal{V}_Te^{-\mathcal{V}_T};X_T=a]$ with
+$\mathcal{V}_T=\int_0^TV(X_\tau)\mathrm{d}\tau$. Since $ve^{-v}\leqslant\frac2ee^{-v/2}$
+for $v\geqslant0$, it is at most $\frac2e$ times the kernel of $e^{-TB_{V/2}}$.
+(3) Write $(t+B_{V_i})^{-1}=\int_0^\infty e^{-tr}e^{-rB_{V_i}}\mathrm{d}r$. On the
+part $r_1\leqslant r_2$ of the double integral for the product of the kernels,
+bound $e^{-r_2B_{V_2}}(x,a)\leqslant p_{r_2}(x-a)\leqslant p_{r_2}(0)$ and
+$e^{-r_1B_{V_1}}\leqslant e^{-r_1B_{V_*}}$ (Feynman--Kac). By (1) and
+$1-\vartheta=\epsilon-1$,
+$\int_{r_1}^\infty e^{-tr_2}p_{r_2}(0)\mathrm{d}r_2\leqslant\frac{c_p}{\vartheta-1}r_1^{\epsilon-1}+\frac{e^{-tr_1}}{tL^3}$.
+Integrating against $e^{-tr_1}e^{-r_1B_{V_*}}(x,a)$ gives
+$\frac{c_p\Gamma(\epsilon)}{\vartheta-1}(t+B_{V_*})^{-\epsilon}(x,a)+\frac1{tL^3}(2t+B_{V_*})^{-1}(x,a)$;
+the part $r_2<r_1$ gives the same. Both terms are Laplace transforms of
+$e^{-rB_V}$ against positive weights, hence have nonnegative kernels that
+decrease in $V$, and $\mathcal{R}_t[V]1\leqslant c_Ht^{-\epsilon}+t^{-2}L^{-3}\leqslant\rho_t$.
+\end{proof}
+
+The sandwiches say that a background factor between two killed resolvents
+costs nothing: it returns a free resolvent, or a resolvent that is still
+killed, by half the background. Hadamard domination says that two killed
+lines between the same points act as one killed line of fractional order
+$\epsilon$. For instance
+$\sum_x\tilde G_q(w,x)\tilde G_t(x,a)^2\leqslant(\tilde G_q\mathcal{R}_t[V])(w,a)$, a kernel
+that is still killed by $V$, and
+$\sum_a\tilde G_t(x,a)^2V(a)=(\tilde G_tV\tilde G_t)(x,x)=d^{(2)}_t(x)$: the
+background factor of a bubble is always sandwiched. Since
+$\tilde G_tV1\leqslant2(t+B_{V/2})^{-1}\tfrac V2 1$, the proof of
+Lemma~\ref{lem:scale} also gives $\|(q+B_{V/2})^{-1}d_q\|_\infty\leqslant2c_Sq^{-\epsilon}$.
+
+\begin{lemma}[Scale lemma with a fractional resolvent]\label{lem:scale-R}
+Assume $L^3q_0^{2-\epsilon}\geqslant1$. Let $V\geqslant0$, $\tilde G'=(q+B_{V/2})^{-1}$, $\mathcal{R}'=\mathcal{R}_q[V/2]$ and
+$f(b)=(\tilde G'V\tilde G'\mathcal{R}')(b,b)\geqslant0$. Then
+$\|\tilde G'f\|_\infty\leqslant c_Rq^{-2\epsilon}$ with $c_R=2(c_H+1)c_S$. The same
+function is the diagonal of $\mathcal{R}'\tilde G'V\tilde G'$, by symmetry, and of
+$\tilde G'V\mathcal{R}'\tilde G'$, since $\mathcal{R}'$ and $\tilde G'$ commute.
+\end{lemma}
+
+\begin{proof}
+Put $V'=V/2$, $\tilde G'_t=(t+B_{V'})^{-1}$. By Lemma~\ref{lem:fk}(2) and the
+positivity of $\mathcal{R}'$, $f\leqslant2((C_q-\tilde G'_q)\mathcal{R}')(b,b)$. As in the
+proof of Lemma~\ref{lem:scale},
+$C_q-\tilde G'_q=\int_q^\infty(C_t^2V'\tilde G'_t+\tilde G'_tV'C_t\tilde G'_t)\,\mathrm{d}t$
+kernelwise. For the first term, $(C_t^2V'\tilde G'_t\mathcal{R}')(b,b)
+\leqslant a_2(t)\sum_aV'(a)(\tilde G'_t\mathcal{R}')(a,b)=a_2(t)(\mathcal{R}'\tilde G'_tV'1)(b)$.
+For the second, the kernel of $C_t\tilde G'_t\mathcal{R}'$ is at most that of the
+translation-invariant operator $C_t^2\mathcal{R}_q[0]$, whose Fourier multiplier
+is nonnegative and bounded by $\rho_q(t+\omega_h^\sigma)^{-2}$; so it is at most
+$\rho_qa_2(t)$ and $(\tilde G'_tV'C_t\tilde G'_t\mathcal{R}')(b,b)\leqslant\rho_qa_2(t)(\tilde G'_tV'1)(b)$.
+Apply $\tilde G'=\tilde G'_q$: it commutes with $\mathcal{R}'$, and
+$\tilde G'_q\tilde G'_tV'1\leqslant\min(1/q,1/(t-q))$ by Lemma~\ref{lem:elementary}.
+Hence $\|\tilde G'f\|_\infty\leqslant4\rho_q\int_q^\infty a_2(t)\min(1/q,1/(t-q))\,\mathrm{d}t\leqslant2\rho_qc_Sq^{-\epsilon}$.
+\end{proof}
+
+\begin{lemma}[Sunset lemma]\label{lem:sunset}
+Assume $L^3q_0^{2-\epsilon}\geqslant1$. Let $V\geqslant0$ and $d_3(x)=\sum_a\bigl(C_q(x,a)^3-\tilde G_q(x,a)^3\bigr)$. Then
+$d_3\geqslant0$, $\sum_a\tilde G_q(x,a)^2(C_q-\tilde G_q)(x,a)\leqslant d_3(x)$, and
+\[
+\|\tilde G_qd_3\|_\infty\leqslant c_3q^{-2\epsilon},\qquad c_3=3c_2(3c_2+c_H+1)(1+1/\epsilon).
+\]
+\end{lemma}
+
+\begin{proof}
+The first two claims follow from $0\leqslant\tilde G_q\leqslant C_q$ and
+$C^3-\tilde G^3=(C-\tilde G)(C^2+C\tilde G+\tilde G^2)$ pointwise. For $u\geqslant q$ write
+$P=C_u$, $Q=\tilde G_u$; $P(x,a)^2$ denotes a pointwise square and $(PP)(x,a)$
+the kernel of the product. Since $\partial_uP=-PP$ and $\partial_uQ=-QQ$, and
+at finite mesh both sums vanish as $u\to\infty$,
+$d_3=3\int_q^\infty D_u\,\mathrm{d}u$ with
+$D_u(x)=\sum_a[P(x,a)^2(PP)(x,a)-Q(x,a)^2(QQ)(x,a)]=I+II_a+II_b$, where we used
+$PP-QQ=(P-Q)P+Q(P-Q)=QVPP+QPVQ$:
+\begin{itemize}
+\item $I=\sum_a(P^2-Q^2)(x,a)(PP)(x,a)\leqslant2a_2(u)\sum_aP(x,a)(QVP)(x,a)
+  =2a_2(u)\sum_bQ(x,b)V(b)(PP)(x,b)\leqslant2a_2(u)^2(QV1)(x)$;
+\item $II_a=\sum_bQ(x,b)V(b)\sum_aQ(x,a)^2(PP)(b,a)\leqslant a_2(u)^2(QV1)(x)$;
+\item $II_b=\sum_aQ(x,a)^2\sum_b(QP)(x,b)V(b)Q(b,a)\leqslant a_2(u)\sum_aQ(x,a)^2(QV1)(a)
+  \leqslant a_2(u)(\mathcal{R}_u[V]QV1)(x)$ by Lemma~\ref{lem:fk}(3).
+\end{itemize}
+Here $(PP)(x,a)\leqslant a_2(u)$ and $\sum_aQ(x,a)^2\leqslant a_2(u)$. Apply
+$\tilde G_q$; it commutes with $\mathcal{R}_u[V]$, and $\tilde G_qQV1\leqslant\min(1/q,1/(u-q))$.
+With $a_2(u)\leqslant c_2u^{-\epsilon}$ and $\rho_u=(c_H+1)u^{-\epsilon}$,
+$\|\tilde G_qd_3\|_\infty\leqslant3c_2(3c_2+c_H+1)\int_q^\infty u^{-2\epsilon}\min(1/q,1/(u-q))\,\mathrm{d}u$,
+and the integral is at most $(1+1/\epsilon)q^{-2\epsilon}$.
+\end{proof}
+
+\section{Field-uniform bounds at one loop}\label{sec:one-loop}
+
+\begin{theorem}[One loop]\label{thm:one-loop}
+There is $c_1$, depending only on $n$, $\sigma$ and $c_2$, such that for
+every $q\geqslant q_0$, every mesh and every background $y$, with
+$A_1=\mathrm{D}^2\mathcal{A}_1(q,y)=\mu_1(q)+\Psi_1$, $\Psi_1=\mathrm{D}^2W_1$:
+\begin{enumerate}
+\item $-c_1g_q\,(K_q+H(y))\preceq\Psi_1\preceq0$;
+\item $\|\tilde G_q|\Psi_1|\|_{\infty\to\infty}\leqslant c_1g_q$, where $\tilde G_q=(K_q+\lambda|y|^2)^{-1}$;
+\item $|\mu_1(q)|\leqslant|r|+c_1g_qq$;
+\item for all $u$ and all bounded $z$,
+  $|\mathrm{D}^3\mathcal{A}_1[u,u,z]|\leqslant c_1g_q(\lambda/q)^{1/2}\|z\|_\infty
+  \langle u,(K_q+H(y))u\rangle$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Differentiating \eqref{eq:one-loop}, with $X_u=\mathrm{D}H[u]=2\lambda((y\cdot u)I+u\otimes y+y\otimes u)$,
+$\mathrm{D}^2H[u,v]=2\lambda((u\cdot v)I+u\otimes v+v\otimes u)$ and
+$\mathrm{D}G[u]=-GX_uG$,
+\[
+\mathrm{D}W_1[u]=\tfrac12\operatorname{Tr}[(G-C)X_u],
+\]
+\begin{equation}\label{eq:one-loop-derivatives}
+\Psi_1[u,u]=-\tfrac12\operatorname{Tr}\bigl[(C-G)\mathrm{D}^2H[u,u]\bigr]
+-\tfrac12\operatorname{Tr}\bigl[(G^{1/2}X_uG^{1/2})^2\bigr].
+\end{equation}
+Both terms are nonpositive: $C-G\succeq0$ and $\mathrm{D}^2H[u,u]\succeq0$.
+Note $\|X_u(x)\|\leqslant6\lambda|y(x)||u(x)|$ and
+$\|\mathrm{D}^2H[u,v](x)\|\leqslant6\lambda|u(x)||v(x)|$.
+
+(1) Since $H\preceq3\lambda|y|^2$, $C-G\preceq C-(K+3V)^{-1}$, so the diagonal
+blocks satisfy $0\preceq(C-G)(x,x)\preceq d'_q(x)I$. Hence the first term is
+at most $3n\lambda\sum_xd'_q(x)|u(x)|^2$, and by Lemmas~\ref{lem:schur}
+and~\ref{lem:scale} at most $9nc_S\lambda q^{-\epsilon}\langle u,(K+H)u\rangle$.
+For the second, by Lemma~\ref{lem:elementary}(4) and the arithmetic--geometric
+inequality,
+\[
+\operatorname{Tr}[GX_uGX_u]\leqslant n\sum_{x,a}\tilde G(x,a)^2\,36\lambda^2|y(a)||u(a)||y(x)||u(x)|
+\leqslant36n\lambda\sum_x|u(x)|^2\,d^{(2)}_q(x),
+\]
+using $\sum_a\tilde G(x,a)^2\lambda|y(a)|^2=d^{(2)}_q(x)$. Lemmas~\ref{lem:schur}
+and~\ref{lem:scale} conclude.
+
+(2) The kernel of $\Psi_1$ is the sum of a multiplication by a matrix of norm
+at most $(n+2)\lambda\,d'_q(x)$ and of a nonlocal part with
+$\|N(x,a)\|\leqslant18n\lambda^2|y(x)||y(a)|\tilde G(x,a)^2$. The first
+contributes at most $3(n+2)c_S\lambda q^{-\epsilon}$ by Lemma~\ref{lem:scale}.
+For the second, $2\lambda|y(x)||y(a)|\leqslant V(x)+V(a)$ gives
+\[
+\sum_{x,a}\tilde G(w,x)\lambda^2|y(x)||y(a)|\tilde G(x,a)^2\leqslant
+\tfrac{\lambda}{2}\sum_x\tilde G(w,x)V(x)(\tilde G^2)(x,x)+\tfrac{\lambda}2\sum_x\tilde G(w,x)d^{(2)}_q(x),
+\]
+which is at most $\frac{\lambda}2a_2(q)+\frac{\lambda}2c_Sq^{-\epsilon}$, since
+$(\tilde G^2)(x,x)\leqslant(C^2)(x,x)=a_2(q)$ and $\tilde GV1\leqslant1$.
+
+(3) $Q_q(0)=\int_{q_0}^qa_2(t)\,\mathrm{d}t\leqslant c_2q^{1-\epsilon}/(1-\epsilon)$.
+
+(4) $\mathrm{D}^3H=0$, so
+\[
+\mathrm{D}^3W_1[u,u,z]=-\tfrac12\operatorname{Tr}[GX_zG\,\mathrm{D}^2H[u,u]]
++\operatorname{Tr}[GX_zGX_uGX_u]-\operatorname{Tr}[G\,\mathrm{D}^2H[u,z]\,GX_u].
+\]
+For the first term, $\|X_z(a)\|\leqslant6\|z\|_\infty\lambda|y(a)|$ and
+$\lambda|y(a)|\leqslant\frac12(\lambda/q)^{1/2}(q+V(a))$, so it is at most
+$9n\lambda(\lambda/q)^{1/2}\|z\|_\infty\sum_x|u(x)|^2\sum_a\tilde G(x,a)^2(q+V(a))$, and
+$\sum_a\tilde G(x,a)^2(q+V(a))\leqslant qa_2(q)+d^{(2)}_q(x)$; Lemmas~\ref{lem:schur}
+and~\ref{lem:scale} give the bound. For the second, cyclicity gives
+$\operatorname{Tr}[GX_zGX_uGX_u]=\operatorname{Tr}[P_zP_uP_u]$ with $P=G^{1/2}XG^{1/2}$, so it is at most
+$\|P_z\|_{2\to2}\|P_u\|_{\mathrm{HS}}^2$. Here $\|P_u\|^2_{\mathrm{HS}}=\operatorname{Tr}[GX_uGX_u]$
+is bounded in (1), and $|\langle f,X_zf\rangle|\leqslant3(\lambda/q)^{1/2}\|z\|_\infty\langle f,(q+V)f\rangle$
+gives $\|P_z\|\leqslant3(\lambda/q)^{1/2}\|z\|_\infty$. For the third,
+$|\operatorname{Tr}[G\mathrm{D}^2H[u,z]GX_u]|\leqslant\|G^{1/2}\mathrm{D}^2H[u,z]G^{1/2}\|_{\mathrm{HS}}\|P_u\|_{\mathrm{HS}}$
+and $\|G^{1/2}\mathrm{D}^2H[u,z]G^{1/2}\|^2_{\mathrm{HS}}\leqslant36n\lambda^2\|z\|^2_\infty a_2(q)\|u\|_2^2$;
+since $\|u\|_2^2\leqslant q^{-1}\langle u,Ku\rangle$, the product is at most
+$c\,(\lambda^2a_2(q)\,\lambda q^{-\epsilon}/q)^{1/2}\|z\|_\infty\langle u,(K+H)u\rangle$, and
+$\lambda^3a_2(q)q^{-\epsilon}/q\leqslant c\,g_q^2\lambda/q$ by \eqref{eq:a2}.
+\end{proof}
+
+\section{Field-uniform bounds at two loops}\label{sec:two-loop}
+
+The second equation of the hierarchy integrates in closed form. Write
+$D(x)=(C_q-G_q)(x,x)\in\mathbb{R}^{n\times n}$ and
+$\mathsf{V}(x)=\mathrm{D}^3\bigl(\tfrac\lambda4|y|^4\bigr)(y(x))$, that is
+$\mathsf{V}_{ijk}=2\lambda(y_i\delta_{jk}+y_j\delta_{ik}+y_k\delta_{ij})$, so that
+$X_u=\mathsf{V}[u]$, and $\mathsf{V}\mathsf{V}G^{\otimes3}(x,a)=
+\sum\mathsf{V}_{ijk}(x)\mathsf{V}_{lmn}(a)G_{il}(x,a)G_{jm}(x,a)G_{kn}(x,a)$.
+
+\begin{lemma}[The two-loop coefficient]\label{lem:two-loop-closed}
+Up to a constant independent of $y$,
+\begin{equation}\label{eq:two-loop}
+\mathcal{A}_2(q,y)=\tfrac12\mu_2(\infty)\|y\|_2^2-\tfrac12\mu_1(q)\operatorname{Tr}(C_q-G_q)
++\tfrac\lambda4\sum_x\Bigl[(\operatorname{tr}D)^2+2\operatorname{tr}(D^2)\Bigr]
+-\tfrac1{12}\sum_{x,a}\mathsf{V}\mathsf{V}G^{\otimes3}(x,a).
+\end{equation}
+Consequently $W_2=-\tfrac12\mu_1(q)\bigl[\operatorname{Tr}(C_q-G_q)-\lambda(n+2)a_2(q)\|y\|_2^2\bigr]
++\tfrac\lambda4\sum_x[(\operatorname{tr}D)^2+2\operatorname{tr}(D^2)]
+-\tfrac1{12}\sum_{x,a}\mathsf{V}\mathsf{V}(G^{\otimes3}-C_q^{\otimes3})(x,a)$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:hierarchy}--\eqref{eq:terminal-legendre},
+$\mathcal{A}_2(q)=\mathcal{A}_2(\infty)+\frac12\int_q^\infty\operatorname{Tr}[G_t^2A_1(t)]\,\mathrm{d}t$,
+and by \eqref{eq:one-loop-derivatives} $A_1=\mu_1+\Lambda+N$ with the local part
+$\Lambda(x)=-\lambda(\operatorname{tr}D_t\,I+2D_t)$ and the kernel
+$N_{il}(x,a)=-\frac12\sum\mathsf{V}_{ijk}(x)G_{jm}(x,a)G_{kn}(x,a)\mathsf{V}_{lmn}(a)$.
+Since $\partial_tG_t=-G_t^2$, $(G_t^2)(x,x)=\partial_tD_t(x)+a_2(t)I$. The local
+part gives
+$-\frac\lambda2\int_q^\infty\sum_x\bigl[\frac12\partial_t\bigl((\operatorname{tr}D_t)^2+2\operatorname{tr}D_t^2\bigr)+(n+2)a_2(t)\operatorname{tr}D_t\bigr]\mathrm{d}t$,
+and $D_\infty=0$ at finite mesh. The mass part gives
+$\frac12\int_q^\infty\mu_1(t)\sum_x(\partial_t\operatorname{tr}D_t+na_2(t))\,\mathrm{d}t$; integrating by
+parts with $\partial_t\mu_1=-\lambda(n+2)a_2$ gives $-\frac12\mu_1(q)\operatorname{Tr}(C_q-G_q)$
+plus $\frac\lambda2(n+2)\int a_2\sum_x\operatorname{tr}D_t$, which cancels the last
+term of the local part, plus a constant. Finally, by the symmetry of
+$\mathsf{V}$, $\partial_t\sum\mathsf{V}\mathsf{V}G_t^{\otimes3}=-3\sum\mathsf{V}\mathsf{V}(G_t^2)\otimes G_t\otimes G_t$,
+so $\frac12\operatorname{Tr}[G_t^2N_t]=\frac1{12}\partial_t\sum\mathsf{V}\mathsf{V}G_t^{\otimes3}$,
+which integrates to the last term of \eqref{eq:two-loop}. The quadratic part
+at $y=0$ comes from the first, second and last terms; the third is quartic.
+\end{proof}
+
+For $n=1$ the closed form was checked numerically against the hierarchy
+($\partial_q\mathcal{A}_2=S_2$ to relative precision $10^{-8}$).
+
+\begin{theorem}[Two loops]\label{thm:two-loop}
+There is $c$, depending only on $n$, $\sigma$, $c_2$ and $c_p$, such that for
+every $q\geqslant q_0$, every mesh, every volume with $L^3q_0^{2-\epsilon}\geqslant1$,
+and every background $y$, with $\Psi_2=\mathrm{D}^2W_2(q,y)$ and $|r|\leqslant g_{q_0}q_0$:
+\begin{enumerate}
+\item $\|\tilde G_q|\Psi_2|\|_{\infty\to\infty}\leqslant c\,g_q^2$;
+\item $|\langle u,\Psi_2u\rangle|\leqslant c\,g_q^2\langle u,(K_q+H(y))u\rangle$.
+\end{enumerate}
+Together with Proposition~\ref{prop:counterterms}, (L1) holds for $j=2$ in
+these volumes.
+\end{theorem}
+
+\begin{proof}
+Write $w=\lambda|y|$, $V=\lambda|y|^2$, $\tilde G=\tilde G_q$,
+$\tilde G'=(q+B_{V/2})^{-1}$, $\mathcal{R}=\mathcal{R}_q[V]$, $\mathcal{R}'=\mathcal{R}_q[V/2]$,
+$d=d_q$, $d^{(2)}=d^{(2)}_q$, $d_3$ as in Lemma~\ref{lem:sunset}, and
+$f=(\tilde G'V\tilde G'\mathcal{R}')(b,b)$ as in Lemma~\ref{lem:scale-R}. We use:
+\begin{itemize}
+\item[(F1)] $|G|\leqslant\tilde G\leqslant\tilde G'\leqslant C_q$ and $\mathcal{R}\leqslant\mathcal{R}'$
+  kernelwise, by Kato domination and Lemma~\ref{lem:fk}(3);
+\item[(F2)] $|C_q-G|\leqslant|G|\,|H|\,C_q\leqslant3\tilde GVC_q=3(C_q-\tilde G)$, hence
+  $\|D(x)\|\leqslant3d(x)$, $|C_q^2-G^2|\leqslant3(C_q^2-\tilde G^2)$ and
+  $|C_q^{\otimes3}-G^{\otimes3}|\leqslant3(C_q^3-\tilde G^3)$;
+\item[(F3)] $\|X_u(x)\|\leqslant6w(x)|u(x)|$, $\|\mathrm{D}^2H[u,v](x)\|\leqslant6\lambda|u(x)||v(x)|$,
+  $|\mathsf{V}(x)|\leqslant6w(x)$, and $w(x)w(a)\leqslant\frac\lambda2(V(x)+V(a))$;
+\item[(F4)] composite lines are bounded: $(\tilde G\tilde G)(x,a)\leqslant(C_q^2)(0)=a_2(q)$,
+  $\sum_a\tilde G(x,a)^2\leqslant a_2(q)$, $\sum_a\tilde G(x,a)C_q(x,a)\leqslant a_2(q)$; and
+  $\tilde G1\leqslant1/q$, $\tilde GV1\leqslant1$;
+\item[(F5)] $\|\tilde Gd\|_\infty,\|\tilde Gd^{(2)}\|_\infty\leqslant c_Sq^{-\epsilon}$,
+  $\|\tilde G'd\|_\infty\leqslant2c_Sq^{-\epsilon}$, $\|\tilde Gd_3\|_\infty\leqslant c_3q^{-2\epsilon}$,
+  $\|\tilde Gf\|_\infty\leqslant c_Rq^{-2\epsilon}$;
+\item[(F6)] for $\phi\geqslant0$, $\tilde G\mathcal{R}\phi\leqslant\tilde G'\mathcal{R}'\phi=\mathcal{R}'\tilde G'\phi\leqslant\rho_q\|\tilde G'\phi\|_\infty$.
+\end{itemize}
+Differentiate \eqref{eq:two-loop} twice, with $\mathrm{D}G[u]=-GX_uG$,
+$\mathrm{D}^2G[u,u]=2GX_uGX_uG-G\,\mathrm{D}^2H[u,u]\,G$, $\mathrm{D}D[u](x)=(GX_uG)(x,x)$
+and the linearity of $\mathsf{V}$ in $y$. By (F1)--(F3), each term of $\Psi_2$ is a bilinear form whose kernel is
+bounded by one of the following kernels or by its transpose, so that
+$|\Psi_2|(b,b')\leqslant\frac c2(M+M^{\mathsf T})(b,b')$, where $M$ is the sum of the
+following kernels (local terms are written as
+functions $m(b)$ on the diagonal):
+\begin{itemize}
+\item[(a)] mass part: $m_a=|\mu_1|\lambda(C_q^2-\tilde G^2)(b,b)$ and
+  $M_a=|\mu_1|w(b)w(b')\tilde G(b,b')(\tilde G\tilde G)(b,b')$;
+\item[(b)] figure eight: $M_{b1}=\lambda w(b)w(b')\sum_x\tilde G(x,b)^2\tilde G(x,b')^2$,
+  $m_{b2}=\lambda^2\sum_xd(x)\tilde G(x,b)^2$ and
+  $M_{b3}=\lambda w(b)w(b')\tilde G(b,b')(\tilde GM_d\tilde G)(b,b')$;
+\item[(c)] sunset: $M_{c1}=\lambda^2(C_q^3-\tilde G^3)(b,b')$;
+  $M_{c2}=\lambda w(b')\sum_aw(a)\tilde G(b,a)^2\tilde G(b,b')\tilde G(b',a)$ and its transpose;
+  $M_{c3}=w(b)w(b')\sum_{x,a}w(x)w(a)\tilde G(x,a)\tilde G(x,b)\tilde G(b,a)\tilde G(x,b')\tilde G(b',a)$;
+  $M_{c4}=w(b)w(b')\tilde G(b,b')\sum_{x,a}w(x)w(a)\tilde G(x,a)^2\tilde G(x,b)\tilde G(b',a)$;
+  $m_{c5}=\lambda\sum_{x,a}w(x)w(a)\tilde G(x,a)^2\tilde G(x,b)\tilde G(b,a)$.
+\end{itemize}
+By the Schur lemma, (2) follows from (1), and (1) follows from
+$\sup_z\sum_b\tilde G(z,b)\sum_{b'}M(b,b')\leqslant cg_q^2$ for each kernel above (and
+for the transpose of $M_{c2}$; the others are symmetric). We pair the weights by the
+arithmetic--geometric inequality of (F3): $(b,b')$ in $M_a$, $M_{b1}$ and
+$M_{b3}$; $(b',a)$ in $M_{c2}$ and $(b,a)$ in its transpose; $(b,b')$ and
+$(x,a)$ in $M_{c3}$ and $M_{c4}$; $(x,a)$ in $m_{c5}$. Each pairing leaves
+$\lambda$ and one factor $V$ at one of the two points; we bound each
+case, calling $b$ the root. All bounds below are of the form
+$c(\lambda^2a_2^2+\lambda^2a_2q^{-\epsilon}+\lambda^2q^{-2\epsilon})\leqslant c\,g_q^2$, or
+$c|\mu_1|\lambda a_2/q\leqslant cg_q^2$ since $|\mu_1(q)|\leqslant|r|+\lambda(n+2)Q_q(0)\leqslant cg_qq$.
+\begin{itemize}
+\item[(a)] $(C_q^2-\tilde G^2)(b,b)\leqslant a_2(q)$ and
+  $\tilde G1\leqslant1/q$. For $M_a$: with $V(b)$, the root absorbs it and
+  $\sum_{b'}\tilde G(b,b')a_2\leqslant a_2/q$; with $V(b')$,
+  $(\tilde GV\tilde G\tilde G)(b,b)\leqslant((C_q-\tilde G)\tilde G)(b,b)\leqslant a_2$, then
+  $\tilde G1\leqslant1/q$.
+\item[(b1)] With $V(b)$: $\sum_{x,b'}\tilde G(x,b)^2\tilde G(x,b')^2\leqslant a_2^2$. With
+  $V(b')$: $\sum_{b'}\tilde G(x,b')^2V(b')=d^{(2)}(x)\leqslant d(x)$ and
+  $\sum_x\tilde G(x,b)^2d(x)\leqslant(\mathcal{R}d)(b)$; by (F6) and (F5),
+  $\tilde G\mathcal{R}d\leqslant2\rho_qc_Sq^{-\epsilon}$. The same bounds $m_{b2}$.
+\item[(b3)] With $V(b)$: $(\tilde G\tilde GM_d\tilde G)(b,b)\leqslant a_2(\tilde Gd)(b)$. With
+  $V(b')$: by Lemma~\ref{lem:fk}(2),
+  $(\tilde GV\tilde GM_d\tilde G)(b,b)\leqslant\frac2e\sum_x\tilde G'(b,x)^2d(x)\leqslant\frac2e(\mathcal{R}'d)(b)$,
+  and (F6).
+\item[(c1)] $\sum_{b'}(C_q^3-\tilde G^3)(b,b')=d_3(b)$.
+\item[(c2)] With $V(b')$: $\sum_{b'}\tilde G(b,b')V(b')\tilde G(b',a)\leqslant(C_q-\tilde G)(b,a)$, and
+  $\sum_a\tilde G(b,a)^2(C_q-\tilde G)(b,a)\leqslant d_3(b)$. With $V(a)$:
+  $(\tilde G\tilde G)(b,a)\leqslant a_2$ and $\sum_a\tilde G(b,a)^2V(a)=d^{(2)}(b)$. For the
+  transpose, with $V(b)$ at the root,
+  $\sum_{b',a}\tilde G(b,b')\tilde G(b',a)^2\tilde G(b,a)\leqslant(C_q^2\mathcal{R}_q[0])(0)\leqslant\rho_qa_2$;
+  with $V(a)$, $\sum_{b',a}\tilde G(b,b')\tilde G(b',a)^2V(a)\tilde G(a,b)\leqslant
+  (\tilde G\mathcal{R}V\tilde G)(b,b)\leqslant f(b)$.
+\item[(c3)] The kernel is symmetric under $x\leftrightarrow a$. With $V(b),V(x)$:
+  $(\tilde G\tilde G)(x,a)\leqslant a_2$ (sum over $b'$), then
+  $\sum_x\tilde G(b,x)V(x)\tilde G(x,a)\leqslant C_q(b,a)$ and
+  $\sum_aC_q(b,a)\tilde G(b,a)\leqslant a_2$. With $V(b'),V(x)$:
+  $\sum_{b'}\tilde G(x,b')V(b')\tilde G(b',a)\leqslant\frac2e\tilde G'(x,a)$,
+  $\tilde G(x,a)\tilde G'(x,a)\leqslant\mathcal{R}'(x,a)$, and what remains is at most
+  $(\tilde G'V\mathcal{R}'\tilde G')(b,b)=f(b)$.
+\item[(c4)] With $V(b),V(x)$: $\sum_{b'}\tilde G(b,b')\tilde G(b',a)\leqslant a_2$,
+  $\sum_a\tilde G(x,a)^2\leqslant a_2$, $\tilde GV1\leqslant1$. With $V(b),V(a)$:
+  $(\tilde G\tilde G)(b,a)\leqslant a_2$ and $\sum_x\tilde G(b,x)d^{(2)}(x)\leqslant c_Sq^{-\epsilon}$.
+  With $V(b')$ and $V(x)$ or $V(a)$: $\sum_{b'}\tilde G(b,b')V(b')\tilde G(b',a)\leqslant
+  \frac2e\tilde G'(b,a)$, $\tilde G(x,a)^2\leqslant\mathcal{R}'(x,a)$, and what remains is
+  at most $(\tilde G'\mathcal{R}'V\tilde G')(b,b)$ or $(\tilde G'V\mathcal{R}'\tilde G')(b,b)$, both
+  equal to $f(b)$.
+\item[(c5)] With $V(x)$ (or $V(a)$, by symmetry):
+  $\sum_{x,a}\tilde G(b,x)V(x)\tilde G(x,a)^2\tilde G(a,b)\leqslant(\tilde G'V\mathcal{R}'\tilde G')(b,b)=f(b)$.
+\end{itemize}
+In the cases with a factor $V$ at the root, $\tilde GV1\leqslant1$ and the
+remaining supremum is bounded as stated; in the other cases the stated
+function is absorbed by the root through (F5) and (F6), with
+$\tilde G\leqslant\tilde G'$.
+\end{proof}
+
+The proof uses no pointwise bound on the background and no smallness of
+it: every background factor is either absorbed at the root, or sandwiched
+between two killed resolvents, and every pair of lines between the same
+two points is either a composite line or is replaced by $\mathcal{R}$. The
+single subgraph that needs its counterterm, the sunset, is handled by
+Lemma~\ref{lem:sunset}.
+
+\section{The hypothesis at higher orders}\label{sec:evidence}
+
+\begin{hypothesis}[Field-uniform Legendre bounds]\label{hyp:L}
+Assume $|r|\leqslant g_{q_0}q_0$. For the depth $M$ of \eqref{eq:depth-u}
+there are constants $c_L$ and $D$ such that, for $1\leqslant j\leqslant M$,
+every $q\geqslant q_0$, every mesh and volume, and every background $y$ of
+polynomial growth, in the Legendre decomposition of Section~\ref{sec:hierarchy}:
+\begin{enumerate}
+\item[(L1)] $|\mu^{\mathcal{A}}_j(q)|\leqslant c_Lg_q^jq\,\mathfrak{l}_q^D$,
+  $\|C_q\Theta^{\mathcal{A}}_j(q)\|_{1,q,\zeta}\leqslant c_Lg_q^j\mathfrak{l}_q^D$, and
+  $\|\tilde G_q|\Psi_j|\|_{\infty\to\infty}\leqslant c_Lg_q^j\mathfrak{l}_q^D$;
+\item[(L2)] for all $u$ and bounded $z$,
+  $|\mathrm{D}^3\mathcal{A}_j[u,u,z]|\leqslant c_Lg_q^j\mathfrak{l}_q^D(\lambda/q)^{1/2}\|z\|_\infty
+  \langle u,(K_q+H)u\rangle$;
+\item[(L3)] for $\mathcal{A}=\mathcal{A}^{\leqslant M}$, $A=H+A_c$:
+  $\|(K_q+A)^{-1}\mathrm{D}_y\mathcal{D}^{\mathcal{A}}\|_\infty\leqslant c_Lr_q\varkappa_q/q$ and
+  $\|\tilde G_q|\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}|\|_{\infty\to\infty}\leqslant c_L\varkappa_q/q$;
+\item[(L4)] the kernels of $\Psi_j$, $\mathrm{D}^3\mathcal{A}_j[\cdot,\cdot,z]$ and
+  $\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}$ have the rooted $\zeta$-moments of [FQ,
+  Section 6.2] at scale $q^{-1/s}$, with $\zeta\in(\max(1,3-s),s)$, uniformly
+  in the volume, and converge locally as the mesh tends to zero;
+\item[(L5)] the Legendre map \eqref{eq:legendre-map}, $U_q$, $f_q$,
+  $\mathsf{A}_q=(K_q+A)^{-1}$ and $\mathrm{D}^2U_q$ extend to stationary fields on
+  $\mathbb{R}^3$ with polynomially weighted supremum moments, as local
+  limits of their periodic versions; the kernels of $\mathsf{A}_q$ and
+  $\mathrm{D}^2U_q$ have rooted moments as in (L4), and the bounds of
+  Lemma~\ref{lem:reference} hold for these extensions.
+\end{enumerate}
+\end{hypothesis}
+
+Theorem~\ref{thm:one-loop} and Proposition~\ref{prop:counterterms} prove (L1)
+and (L2) for $j=1$ (using $|r|\leqslant g_{q_0}q_0$), and Theorem~\ref{thm:two-loop}
+proves (L1) for $j=2$ (in volumes with $L^3q_0^{2-\epsilon}\geqslant1$, which
+include all large volumes); the $\mu^{\mathcal{A}}$ and
+$\Theta^{\mathcal{A}}$ parts of (L1) hold at every order by
+Proposition~\ref{prop:counterterms}. What remains are the $\Psi$ part of (L1)
+for $3\leqslant j\leqslant M$, (L2) for $2\leqslant j\leqslant M$, the defect bound (L3), the moments
+(L4) at every order (including $j=1$), and (L5). For (L5) the natural route is
+the Neumann series $\mathsf{A}_q=(I+GA_c)^{-1}G$ with the Kato domination
+$|G|\leqslant\tilde G\leqslant C_q$, the decay of $C_q$, and (L4) for $A_c$; it is not
+written here.
+
+\paragraph{Numerical evidence}
+In a scalar model ($n=1$) on lattice tori in one dimension, with the
+singularity index $\vartheta=d/s$ equal to $1.6$ and to $4/3$ as in the
+three-dimensional range, and backgrounds that are constant, random,
+bumps, single-site spikes and steps of size up to $30r_q$, on meshes up to
+$N=384$:
+\begin{itemize}
+\item $\|\tilde G_q|A_1|\|_{\infty\to\infty}/g_q\leqslant0.9$, and
+  $q\|(K_q+H+A_1)^{-1}\|_{\infty\to\infty}\leqslant1.075$ at $g_q=0.086$;
+\item the renormalized order-two source, with its quadratic part at zero
+  background removed as the counterterms of order two do, satisfies
+  $\|(K+A)^{-1}\mathrm{D}_y(S_2-P_2S_2)\|_\infty/(r_qg_q^2/q)\leqslant0.40$,
+  with a slow increase in $N$ that fits a near-critical lattice convergence;
+\item the remainder of order at least three satisfies
+  $\|(K+A)^{-1}\mathrm{D}_y(\mathcal{D}+S_2)\|_\infty/(r_qg_q^3/q)\leqslant0.1$.
+\end{itemize}
+The inequalities of Lemma~\ref{lem:fk} were checked on the same lattices
+(the Hadamard ratio is largest at zero background, and the sandwich ratio
+stays below $0.63<2/e$), and the full two-loop Hessian computed from
+\eqref{eq:two-loop} satisfies $\|\tilde G_q|\Psi_2|\|_{\infty\to\infty}\leqslant0.85\,g_q^2$
+over the same backgrounds for $N\leqslant256$.
+The form bounds of Theorem~\ref{thm:one-loop}(1) were also tested against
+adversarially optimized backgrounds; pointwise substitutes for them fail near
+spikes, which is why the proof goes through Lemma~\ref{lem:scale}.
+
+\paragraph{Expected route}
+Every term of $S_j$ and of its derivatives is a sum over graphs whose lines
+are killed resolvents $G_t$ and whose vertices carry background weights,
+external legs or lower-order coefficients. The proof of
+Theorem~\ref{thm:two-loop} reduces every graph of order two with a few rules:
+absorption at the root, bounded composite lines, the two sandwiches and the
+Hadamard domination of Lemma~\ref{lem:fk}, the commutation of functions of
+$B_V$, and the scale lemmas \ref{lem:scale}, \ref{lem:scale-R} and
+\ref{lem:sunset}. At order $j$ the same rules should apply once the weights are
+paired so that each factor $V$ sits at the root or between two killed lines.
+Three points remain to be organized: a general reduction lemma for graphs
+of order $j$, choosing the sandwiches so that no simple line is left over;
+the two-point subgraphs with more than three lines between two vertices,
+which are superficially divergent at three loops for $\sigma<0.9$ and must be
+handled with their counterterms, like the sunset; and (L2), which adds one
+vertex to each graph and at order two should follow from the same rules,
+but is not written here.
+
+\part{Uniqueness}\label{part:uniqueness}
+
+\section{The reference in field coordinates}\label{sec:reference}
+
+Assume Hypothesis~\ref{hyp:L}. Write
+$A=H+A_c$ for the Legendre Hessian and $\mathsf{A}_q=(K_q+A)^{-1}$.
+
+\begin{lemma}[Reference]\label{lem:reference}
+There is $g_1>0$ such that for $g_{q_0}<g_1$ and all $q\geqslant q_0$, with
+constants independent of the mesh, the volume and the field:
+\begin{enumerate}
+\item $K_q+A\succeq\frac12(K_q+H)$ as forms, and the map
+  \eqref{eq:legendre-map} is a global diffeomorphism; $U_q$, $f_q=-\mathrm{D}U_q$
+  are defined for all fields;
+\item $\mathrm{D}^2U_q\succeq-c\,g_qK_q$;
+\item $\|\mathsf{A}_q\|_{\infty\to\infty}\leqslant(1+cg_q)/q$, and the
+  propagator $\partial_t\mathcal{U}_{q,t}=\mathcal{U}_{q,t}\mathsf{A}_t$,
+  $\mathcal{U}_{q,q}=I$, satisfies $\|\mathcal{U}_{q,t}\|_{\infty\to\infty}\leqslant c\,t/q$;
+\item $\|C_q\mathcal{P}f_q\|_\infty\leqslant c\,r_q\varkappa_q/q$;
+\item for all $w$ and bounded $z$,
+  $|\mathrm{D}^3\mathcal{A}[w,w,z]|\leqslant c(\lambda/q)^{1/2}\|z\|_\infty\langle w,(K_q+H)w\rangle$,
+  and $|\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}[w,w]|\leqslant c(\varkappa_q/q)\langle w,(K_q+H)w\rangle$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) By (L1) and Lemma~\ref{lem:schur}, $|\langle u,A_cu\rangle|\leqslant cg_q\langle u,(K+H)u\rangle$
+plus the contribution of $\mu^{\mathcal{A}}_1(q)=\mu_1(q)$, which is at most
+$(|r|/q+cg_q)\langle u,K_qu\rangle$. For $g_{q_0}$ small this gives $K+A\succeq\frac12(K+H)$.
+The functional $y\mapsto\mathcal{A}(y)+\frac12\langle y,K_qy\rangle-\langle K_q\phi,y\rangle$
+is then strongly convex on each torus, so \eqref{eq:legendre-map} has a unique
+solution, smooth in $\phi$.
+(2) By \eqref{eq:legendre-identities},
+$\mathrm{D}^2U=K-K(K+A)^{-1}K$, and $K+A\succeq(1-cg)K$ gives
+$(K+A)^{-1}\preceq(1-cg)^{-1}K^{-1}$.
+(3) $(K+A)^{-1}=(I+GA_c)^{-1}G$ with $G=(K+H)^{-1}$, $\|G\|_{\infty\to\infty}\leqslant1/q$ by
+Lemma~\ref{lem:elementary}, and $\|GA_c\|_{\infty\to\infty}\leqslant\|\tilde G|A_c|\|\leqslant cg_q$
+by Kato domination and (L1); for $\Theta^{\mathcal{A}}_j$ use $G\Theta^{\mathcal{A}}_j=(I-GH)C\Theta^{\mathcal{A}}_j$ and
+$\|GH\|\leqslant3$. The propagator bound follows as
+\href{fractional-phi4-full-space.tm#thm:closure}{[FQ, (7.12)]}:
+$\|\mathsf{A}_t\|\leqslant(1+cg_t)/t$ and $\int^\infty g_t\,\mathrm{d}t/t<\infty$.
+(4) is (L3) and \eqref{eq:CE}. (5) The tree part of $\mathrm{D}^3\mathcal{A}$ is
+$\mathrm{D}^3\mathcal{A}^{(0)}[w,w,z]=\sum_x z\cdot\mathrm{D}H[w](x)w$, bounded
+by $6\lambda\sum_x|y||w|^2|z|\leqslant3(\lambda/q)^{1/2}\|z\|_\infty\langle w,(q+V)w\rangle$; the
+other parts are (L2) and (L3) with Lemma~\ref{lem:schur}.
+\end{proof}
+
+\section{The selected class}\label{sec:class}
+
+We work on $\mathbb{R}^3$ (or on $h\mathbb{Z}^3$ at fixed mesh) with the
+continuum limits of the coefficients, which exist by (L4). For jointly
+stationary random fields $a,b$ with finite second moments we write $\langle\!\langle a,b\rangle\!\rangle=\mathbb{E}[a(0)\cdot b(0)]$ for the pairing per
+unit volume. By (L5) the reference objects are defined on such fields.
+
+\begin{definition}[Selected class]\label{def:class}
+A record $(\Phi,Z,B)$ on a filtered probability space belongs to the selected
+class if:
+\begin{enumerate}
+\item it is jointly stationary under spatial translations; $B$ is a
+  cylindrical Brownian motion in the filtration, whose future increments are
+  independent of the present (Brownian compatibility);
+\item $\Phi_{q_0}=0$, $\Phi_q$ is continuous with stationary weighted
+  supremum moments of every order on compact scale intervals, and
+  \begin{equation}\label{eq:class-forward}
+  \mathrm{d}\Phi_q=\bigl(C_q^2f_q(\Phi_q)+C_qZ_q\bigr)\mathrm{d}q+C_q\,\mathrm{d}B_q ;
+  \end{equation}
+\item $Z$ is adapted, bounded on compact scale intervals, and satisfies the
+  selection identity
+  \begin{equation}\label{eq:selection}
+  Z_q=\mathbb{E}\Bigl[\int_q^\infty\mathcal{U}_{q,t}C_t\mathcal{P}f_t(\Phi_t)\,\mathrm{d}t\Bigm|\mathcal{F}_q\Bigr],
+  \qquad\partial_t\mathcal{U}_{q,t}=\mathcal{U}_{q,t}\mathsf{A}_t(\Phi_t);
+  \end{equation}
+\item $\Phi_q$ converges in law, locally in $H^{-\rho}$, to a field $\Phi_\infty$
+  as $q\to\infty$ (terminal identification).
+\end{enumerate}
+\end{definition}
+
+By Lemma~\ref{lem:reference}(3)--(4), the selection identity implies the
+deterministic bound
+\begin{equation}\label{eq:Z-deterministic}
+\|Z_q\|_\infty\leqslant\frac{c}{q}\int_q^\infty r_t\varkappa_t\,\mathrm{d}t\leqslant c\,r_q\varkappa_q ,
+\end{equation}
+since $r_t\varkappa_t$ is integrable exactly because $\ell\epsilon>3/2$. Itô's
+formula and \eqref{eq:selection} show that
+$\mathrm{d}Z_q=-(\mathsf{A}_qZ_q+C_q\mathcal{P}f_q)\mathrm{d}q+\mathrm{d}\mathcal{M}_q$ with a
+martingale $\mathcal{M}$, and $R=K_qZ$ satisfies
+\begin{equation}\label{eq:class-backward}
+\mathrm{d}R_q=\bigl(-\mathcal{P}f_q(\Phi_q)+\mathrm{D}^2U_q(\Phi_q)C_q^2R_q\bigr)\mathrm{d}q+\mathrm{d}N_q .
+\end{equation}
+
+\section{Synchronous coupling}\label{sec:coupling}
+
+Let $(\Phi^i,Z^i)$, $i=1,2$, be two members of the class driven by the same
+noise $B$ in a common filtration; Section~\ref{sec:coupling-laws} shows how
+to produce them from two laws. Put $h=\Phi^1-\Phi^2$, $\varrho=R^1-R^2$,
+$v=C_q\varrho=Z^1-Z^2$ and $\Phi^\theta=\Phi^2+\theta h$, $R^\theta=R^2+\theta\varrho$.
+
+\begin{lemma}[Difference system]\label{lem:difference}
+With $\mathcal{B}_q=\int_0^1\mathrm{D}^2U_q(\Phi^\theta_q)\,\mathrm{d}\theta$,
+\[
+\mathrm{d}h=C^2(-\mathcal{B}h+\varrho)\,\mathrm{d}q,\qquad
+\mathrm{d}\varrho=(\mathcal{B}C^2\varrho+\mathcal{K}h)\,\mathrm{d}q+\mathrm{d}N,
+\]
+\[
+\mathcal{K}h=\int_0^1\Bigl(-\mathrm{D}\mathcal{P}f(\Phi^\theta)[h]
++\mathrm{D}^3U(\Phi^\theta)[h,\cdot,C^2R^\theta]\Bigr)\mathrm{d}\theta ,
+\]
+and, per unit volume,
+\begin{equation}\label{eq:energy-identity}
+\frac{\mathrm{d}}{\mathrm{d}q}\langle\!\langle \varrho_q,h_q\rangle\!\rangle=\langle\!\langle v_q,v_q\rangle\!\rangle+\mathfrak{c}(q),
+\qquad\mathfrak{c}(q)=\langle\!\langle\mathcal{K}h_q,h_q\rangle\!\rangle .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Subtract \eqref{eq:class-forward} and \eqref{eq:class-backward} and
+differentiate along the straight interpolation in $(\Phi,R)$; the noise
+cancels in the forward difference, so $h$ has finite variation and the product
+rule has no quadratic covariation. Then
+$\mathrm{d}\langle\!\langle \varrho,h\rangle\!\rangle=\langle\!\langle\mathcal{B}C^2\varrho+\mathcal{K}h,h\rangle\!\rangle+\langle\!\langle \varrho,C^2(\varrho-\mathcal{B}h)\rangle\!\rangle$
+plus a martingale of mean zero, and the two terms with $\mathcal{B}$ cancel
+because $\mathcal{B}$ has a symmetric kernel and $C$ is translation invariant,
+by the mass-transport identity for jointly stationary kernels. The pairings
+are defined because $Z$ is bounded and $h$ has stationary moments; the
+martingale has mean zero by the moment bounds. Since $\varrho=K_qv$ is a
+distribution, $\langle\!\langle\varrho,h\rangle\!\rangle$ means $\langle\!\langle v,K_qh\rangle\!\rangle$. It is
+finite: $K_q\,\mathrm{d}h=(v-C_q\mathcal{B}h)\,\mathrm{d}q$, and (L5) bounds the kernel
+of $C_q\mathcal{B}$, so $K_qh_q$ has finite stationary second moments on compact
+scale intervals; this also justifies the differentiation of $e_q$ in
+Lemma~\ref{lem:forward}. The identity of the cross terms uses the
+mass-transport principle, which needs the kernel moments of
+$\mathrm{D}^2U$ provided by (L5).
+\end{proof}
+
+\begin{lemma}[Forward response]\label{lem:forward}
+Let $e_q=\langle\!\langle K_qh_q,K_qh_q\rangle\!\rangle/q^2$. Then, for
+$g_{q_0}<g_1$,
+\[
+\sqrt{e_q}\leqslant\exp\Bigl(c\int_{q_0}^\infty g_t\frac{\mathrm{d}t}t\Bigr)\int_{q_0}^q
+\langle\!\langle v_t,v_t\rangle\!\rangle^{1/2}\frac{\mathrm{d}t}{t},
+\qquad\text{hence}\qquad e_q\leqslant c\,\mathcal{J}/q_0,
+\quad\mathcal{J}=\int_{q_0}^\infty\langle\!\langle v_t,v_t\rangle\!\rangle\,\mathrm{d}t .
+\]
+Moreover $w=\mathrm{D}y[h]$ satisfies $\langle\!\langle w,(K+H)w\rangle\!\rangle\leqslant c\,q\,e_q$.
+\end{lemma}
+
+\begin{proof}
+Since $\partial_qK_q^2=2K_q$ and $K_qC_q^2K_q=I$,
+\[
+\frac{\mathrm{d}e}{\mathrm{d}q}=-\frac2{q^3}\langle\!\langle h,K(-\Delta)^\sigma h\rangle\!\rangle
+-\frac2{q^2}\langle\!\langle h,\mathcal{B}h\rangle\!\rangle+\frac2{q^2}\langle\!\langle Kh,v\rangle\!\rangle .
+\]
+The first term is nonpositive. By Lemma~\ref{lem:reference}(2),
+$-\langle\!\langle h,\mathcal{B}h\rangle\!\rangle\leqslant cg_q\langle\!\langle h,Kh\rangle\!\rangle\leqslant cg_qqe_q$,
+using the per-volume form of the Schur lemma (Lemma~\ref{lem:localization}).
+Hence $\mathrm{d}\sqrt e/\mathrm{d}q\leqslant cg_q\sqrt e/q+\langle\!\langle v,v\rangle\!\rangle^{1/2}/q$ and
+$e_{q_0}=0$. For $w=(K+A)^{-1}Kh$:
+$\langle\!\langle w,(K+A)w\rangle\!\rangle=\langle\!\langle Kh,(K+A)^{-1}Kh\rangle\!\rangle\leqslant2\langle\!\langle h,Kh\rangle\!\rangle$
+and $K+H\preceq2(K+A)$.
+\end{proof}
+
+The convexity of the flowing cubic, $\mathrm{D}^2U^0=K-KGK\succeq0$, is what
+makes the normalized energy nonincreasing apart from the source: in the
+sine-Gordon account the reference Hessian is small instead.
+
+\begin{lemma}[Localization]\label{lem:localization}
+Let $\chi_R(x)=\chi(x/R)$ with $\chi$ smooth, compactly supported, equal
+to one near the origin. For jointly stationary $f$ with finite second
+moments and a covariant kernel $B$ with
+$\|\tilde G_q|B|\|_{\infty\to\infty}\leqslant b$ and rooted $\zeta$-moments as in (L4), with $\tilde G_q$ and $H$ evaluated at the background $y(\Phi)$ of $B$,
+\[
+\langle\!\langle f,Bf\rangle\!\rangle=\lim_{R\to\infty}\frac{\langle\chi_Rf,B\chi_Rf\rangle}{\|\chi_R\|_2^2},\qquad
+|\langle\!\langle f,Bf\rangle\!\rangle|\leqslant b\,\langle\!\langle f,(K_q+H)f\rangle\!\rangle .
+\]
+\end{lemma}
+
+\begin{proof}
+The first identity is stationarity and the moment bound of the kernel. For
+the inequality apply Lemma~\ref{lem:schur} to $\chi_Rf$ and use
+\[
+\langle\chi_Rf,(-\Delta)^\sigma\chi_Rf\rangle-\langle\chi_R^2f,(-\Delta)^\sigma f\rangle
+=\tfrac12\sum_{x,z}J(x-z)(\chi_R(x)-\chi_R(z))^2f(x)\cdot f(z),
+\]
+where $J\geqslant0$ is the jump kernel, with $J(x)\leqslant c|x|^{-3-s}$. Since
+$|\chi_R(x)-\chi_R(z)|\leqslant c\min(1,|x-z|/R)$, the right side divided by
+$\|\chi_R\|_2^2$ is $O(R^{-\min(s,2)})\langle\!\langle f,f\rangle\!\rangle$, which vanishes as
+$R\to\infty$.
+\end{proof}
+
+\begin{proposition}[Curvature]\label{prop:curvature}
+For $g_{q_0}<g_1$, $|\mathfrak{c}(q)|\leqslant c\,\varkappa_q\,e_q$ and
+\[
+\int_{q_0}^\infty|\mathfrak{c}(q)|\,\mathrm{d}q\leqslant\theta_*\,\mathcal{J},\qquad
+\theta_*=\frac{c}{q_0}\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q\leqslant c(\ell\epsilon,D)\,\varkappa_{q_0}.
+\]
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:defect-identities}, with $w^\theta=\mathrm{D}y(\Phi^\theta)[h]$,
+\[
+\langle\mathrm{D}\mathcal{P}f[h],h\rangle=-\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}[w,w]
+-\mathrm{D}^3\mathcal{A}\bigl[w,w,C\mathcal{P}f\bigr],\qquad
+\mathrm{D}^3U[h,h,C^2R^\theta]=\mathrm{D}^3\mathcal{A}\bigl[w,w,\mathsf{A}Z^\theta\bigr].
+\]
+The third slots are bounded in supremum norm by $cr_q\varkappa_q/q$, by
+Lemma~\ref{lem:reference}(3)--(4) and \eqref{eq:Z-deterministic}. Lemma~\ref{lem:reference}(5),
+Lemma~\ref{lem:localization} and Lemma~\ref{lem:forward} give, per unit volume,
+\[
+|\mathfrak{c}(q)|\leqslant c\Bigl(\frac{\varkappa_q}q+\Bigl(\frac{\lambda}q\Bigr)^{1/2}\frac{r_q\varkappa_q}q\Bigr)\,q\,e_q\leqslant c\,\varkappa_qe_q ,
+\]
+because $(\lambda/q)^{1/2}r_q$ is a constant. Then
+$\int\varkappa_qe_q\,\mathrm{d}q\leqslant(c\mathcal{J}/q_0)\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q$
+and $\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q\leqslant c(\ell\epsilon,D)\,q_0\varkappa_{q_0}$, with $c(\ell\epsilon,D)$ of order $(\ell\epsilon-1)^{-D-1}$ because of the logarithms.
+\end{proof}
+
+\begin{theorem}[Synchronous uniqueness]\label{thm:sync}
+Assume Hypothesis~\ref{hyp:L}. There is $g_*>0$
+such that, for $g_{q_0}<g_*$, two members of the selected class driven by the
+same noise in a common filtration coincide.
+\end{theorem}
+
+\begin{proof}
+$\mathcal{J}<\infty$ by \eqref{eq:Z-deterministic}, since
+$\langle\!\langle v_q,v_q\rangle\!\rangle\leqslant4c^2r_q^2\varkappa_q^2$ is integrable ($\ell\epsilon>1$).
+The boundary term at $q_0$ vanishes because $h_{q_0}=0$. At large $q$,
+\[
+|\langle\!\langle \varrho_q,h_q\rangle\!\rangle|=|\langle\!\langle v_q,K_qh_q\rangle\!\rangle|\leqslant2cr_q\varkappa_q\,q\,e_q^{1/2}
+\leqslant c\,q^{3/2-\ell\epsilon}\mathfrak{l}_q^D(\mathcal{J}/q_0)^{1/2}\longrightarrow0,
+\]
+by \eqref{eq:depth-u}. Integrating \eqref{eq:energy-identity} over
+$[q_0,\infty)$ gives $0=\mathcal{J}+\int\mathfrak{c}$, and
+Proposition~\ref{prop:curvature} gives $\mathcal{J}\leqslant\theta_*\mathcal{J}$. Choose $g_*$
+so that $\theta_*<1$; then $\mathcal{J}=0$, so $v=0$, hence $e\equiv0$ by
+Lemma~\ref{lem:forward} and $h=0$. Finally $C^2\varrho=\frac{\mathrm{d}h}{\mathrm{d}q}+C^2\mathcal{B}h=0$
+gives $\varrho=0$.
+\end{proof}
+
+\section{Coupling of laws and existence}\label{sec:coupling-laws}
+
+\paragraph{Coupling of laws}
+Given two laws in the class, disintegrate each record with respect to the
+whole Brownian path, $P_i(\mathrm{d}y,\mathrm{d}b)=\pi_i(b,\mathrm{d}y)\mathbb{W}(\mathrm{d}b)$, and
+take $\pi_1(b,\mathrm{d}y_1)\pi_2(b,\mathrm{d}y_2)\mathbb{W}(\mathrm{d}b)$. Brownian
+compatibility says that the conditional law of an own-past variable given the
+whole Brownian path depends only on its past; testing with products of the
+two pasts preserves both forward equations, the backward martingales and
+the conditional expectations in \eqref{eq:selection} in the joint
+filtration. Spatial covariance of the disintegration gives joint
+stationarity. This is the argument of the sine-Gordon account, Section 19,
+without change. Theorem~\ref{thm:sync} then gives uniqueness in law.
+
+\paragraph{Existence}\label{sec:existence}
+At finite mesh and volume let $\Phi$ be the exact Gibbs scale process of
+\href{fractional-phi4-full-space.tm#sec:exact-flow}{[FQ, Section 5]}, with
+force $F$, and put $R=F-f$, $Z=C_qR$, where $f$ is the force of the
+Legendre reference.
+\begin{enumerate}
+\item The forward equation \eqref{eq:class-forward} holds with the original
+  Brownian motion: it is [FQ, (5.1)] rewritten.
+\item Since $\mathcal{P}F=0$, Itô's formula gives \eqref{eq:class-backward},
+  hence $\mathrm{d}Z=-(\mathsf{A}Z+C\mathcal{P}f)\mathrm{d}q+\mathrm{d}\mathcal{M}$, and
+  $Z_q=\mathbb{E}[\mathcal{U}_{q,T}Z_T+\int_q^T\mathcal{U}_{q,t}C_t\mathcal{P}f_t\,\mathrm{d}t\mid\mathcal{F}_q]$.
+\item Terminal matching: by Proposition~\ref{prop:counterterms} the reference
+  has the bare interaction at $q=\infty$, so $F_T-f_T=O_N(T^{-1})$ in every
+  $L^p$, as in \href{fractional-phi4-full-space.tm#lem:terminal}{[FQ, Lemma 7.2]},
+  and $T\|Z_T\|_{L^p}\to0$. With Lemma~\ref{lem:reference}(3) the propagated
+  terminal term vanishes and \eqref{eq:selection} holds; then
+  \eqref{eq:Z-deterministic} holds uniformly in mesh and volume. This
+  replaces the coercivity and rare-noise arguments of [FQ, Section 7].
+\item Tightness of the records, locally in space and on compact scale
+  intervals, follows from [FQ, Section 8] for $\Phi$ and from
+  \eqref{eq:Z-deterministic} for $Z$; record the Brownian evaluations on a
+  countable family of tests as in the sine-Gordon account, Section 20.
+\item Passage to the limit: the forward equation passes by local convergence
+  of the coefficients (L4); the identity $\mathcal{W}=\int C\,\mathrm{d}B$, Brownian
+  compatibility and the selection identity pass as in the sine-Gordon
+  account, Section 20, using the deterministic bound and the propagator bound.
+  The terminal identification is [FQ, Theorem 8.6] and the reconstruction
+  of the endpoint field, [FQ, Proposition 8.1].
+\end{enumerate}
+Every limit of the lattice records therefore lies in the class. By
+Theorem~\ref{thm:sync} and the coupling of laws, all such limits have the
+same law, and so do their terminal fields: this proves
+Theorem~\ref{thm:main}.
+
+\section{Scope and open points}\label{sec:scope}
+
+The proof of Theorem~\ref{thm:main} is complete up to: the $\Psi$ part of
+(L1) at orders $3\leqslant j\leqslant M$ and (L2) at orders $2\leqslant j\leqslant M$; the defect bound (L3); the
+kernel moments (L4) at every order; the infinite-volume extension and the
+locality (L5) of the reference and of $(K_q+A)^{-1}$; and the steps of
+Section~\ref{sec:coupling-laws} that transcribe the sine-Gordon argument,
+which on $\mathbb{R}^3$ also rely on (L5). Hypothesis~\ref{hyp:L} is the analogue
+of the coefficient bounds of the sine-Gordon account, Sections 16--17,
+where the boundedness of the cosine makes field-uniform bounds automatic;
+for the quartic interaction they must come from the killing by the
+background. The restriction $|r|\leqslant g_{q_0}q_0$ can presumably be
+removed by absorbing $r$ in the Gaussian part. Uniqueness is meant in the
+selected class, not among all infinite-volume Gibbs states.
+
+\begin{thebibliography}{9}
+\bibitem{FQ} The massive fractional quartic field in full space, this collection.
+\bibitem{SG} The massive sine-Gordon field in full space, this collection.
+\end{thebibliography}
+\end{document}
