@@ -53,3 +53,9 @@ f89c32a78c022b0fd518df1870944d902f1ab56d780c3d1269e697ed056cb235  fractional-phi
   are Sections 3-7 (with L^3 q0^(2-eps) >= 1 for the two-loop bounds).
 50082d7a54efcd571514fe4624ff50e3aeeb92ddd3df4ebab12565f6f9d04211  fractional-phi4-uniqueness.tm
 d0afd953d6ee34e6012d244202173176d421722db47e7d98fe3f2c86619fee56  fractional-phi4-uniqueness.pdf (not committed)
+
+Addendum (audit A4, 8 November 2026): document revised per audit A4,
+typeset three times, stable, 17 pages, no unresolved references.
+SHA256:
+b5da04384ff7cc0769b993414b403880bb07ea0d6f88be3cfb7f8bd72d439ff9  fractional-phi4-uniqueness.tm
+aee90953eb6d18f4f39b3907305a269903ad65cd8f1bb52a5f556bcf8e976b53  numerics/fractional-phi4-uniqueness/source.tex

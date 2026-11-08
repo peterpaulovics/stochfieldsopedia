@@ -64,3 +64,29 @@ breaks a claim. Fixed:
 - status: the open part is the Psi part of (L1) at orders 3..M; the abstract
   now says what the hypothesis asks and what is proved (Hessian bounds at
   orders one and two, third-derivative bound at order one).
+
+Audit A4 (full re-audit, 8 November 2026). An independent referee read the
+whole document fresh and re-derived Lemmas 3.1-3.2, Proposition 4.1,
+Lemmas 5.1-5.6, Theorems 6.1 and 7.2 (every Hessian term and pairing case),
+Lemma 7.1, Lemma 9.1 and Section 11, with all constants; reran the n = 2
+check. No error that breaks a claimed proof. Fixed:
+- volume condition L^3 q0^(2-eps) >= 1 now stated once, as (1.2), next to
+  the bound on a_2 (the zero mode L^-3 q^-2 needs it already at one loop),
+  and built into Hypothesis 8.1; [FQ, Lemma 6.2] has the same issue for
+  q0 < 1 (noted in the text; FQ itself not yet changed);
+- Proposition 4.1: assumption |r| <= g_{q0} q0 stated (else C_j depends on it);
+- Remark 1.2: two-loop bounds use |r| <= g_{q0} q0; the energy identity etc.
+  are unconditional given Lemma 9.1, (L4) and (L5);
+- Section 1 "Results": the hypothesis also asks for (L4) and (L5);
+- Lemma 11.2: the per-volume transfer of the form bound rests on the
+  localization of (K+A)^{-1} from (L5), now said explicitly;
+- numerics: theta = 4/3 is outside the 3D range (comparison only); the
+  two-loop and Hadamard ratios still grow slowly with N (pre-asymptotic,
+  N^-1/4 lattice convergence of a_2 and d in 1D); mesh uniformity comes
+  from the proofs;
+- n = 2 check of the closed form mentioned after Lemma 7.1;
+- Lemma 9.1(3): mass part and log factors made explicit;
+- Definition 10.1(4): H^-rho, rho > 3/2, as in [FQ, Section 1];
+- melon threshold sigma < 0.9 is for the part with one background insertion;
+- notation: Laplace time tau (was r) in Lemma 5.4, difference field eta
+  (was h) in Section 11, curvature constant kappa_* (was theta_*).

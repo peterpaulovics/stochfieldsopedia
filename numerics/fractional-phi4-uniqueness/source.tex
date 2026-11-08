@@ -69,10 +69,19 @@ H(y)=\lambda\bigl(|y|^2I+2\,y\otimes y\bigr),\qquad
 \]
 and $G_q(y)=(K_q+H(y))^{-1}$. The diagonal of the squared covariance is
 $a_2(q)=(C_q^2)(0)$; by \href{fractional-phi4-full-space.tm#lem:free}{[FQ,
-Lemma 6.2]} there is $c_2$, independent of the mesh, with
+Lemma 6.2]} and Lemma~\ref{lem:fk}(1) there is $c_2$, independent of the mesh, with
 \begin{equation}\label{eq:a2}
 a_2(q)\leqslant c_2\,q^{-\epsilon}\qquad(q\geqslant q_0).
 \end{equation}
+On the torus $a_2$ contains the zero mode $L^{-3}q^{-2}$, so \eqref{eq:a2} is
+uniform in the volume only for $L^3q^{2-\epsilon}\gtrsim1$. Throughout we
+therefore consider only volumes with
+\begin{equation}\label{eq:volume}
+L^3q_0^{2-\epsilon}\geqslant1 ,
+\end{equation}
+which include all large volumes; every bound below is uniform over them.
+(The uniformity in $L\geqslant1$ claimed in [FQ, Lemma 6.2] needs the same
+restriction when $q_0<1$.)
 Kernels are taken with respect to the physical spatial measure, as in [FQ].
 For an operator $B$ with matrix-valued kernel $B(x,z)$ we write $|B|$ for the
 scalar kernel $\|B(x,z)\|$.
@@ -113,8 +122,9 @@ Legendre reference describes the same lattice laws.
 
 The coupling theorem, Theorem~\ref{thm:sync}, is proved under
 Hypothesis~\ref{hyp:L}, which asks for the bounds of
-Theorem~\ref{thm:one-loop} at all orders $j\leqslant M$ together with a
-field-uniform bound on the defect of the truncated hierarchy.
+Theorem~\ref{thm:one-loop} at all orders $j\leqslant M$, a
+field-uniform bound on the defect of the truncated hierarchy, the kernel
+moments (L4) and the infinite-volume extension (L5).
 
 \begin{theorem}[Uniqueness at large mass, conditional]\label{thm:main}
 Fix $n$, $3/4<\sigma\leqslant 1$, and assume $|r|\leqslant g_{q_0}q_0$.
@@ -136,15 +146,16 @@ By scaling the condition $g_{q_0}<g_*$ is a large-mass condition: for fixed
 $\lambda$ it holds for $m$ large.
 
 \begin{remark}[Status]\label{rem:status}
-Proved here without further assumption: the Legendre form of the flow
+Proved here without further assumption (in the volumes \eqref{eq:volume}, and
+for the two-loop bounds with $|r|\leqslant g_{q_0}q_0$): the Legendre form of the flow
 (Section~\ref{sec:legendre}), the killed-resolvent calculus
 (Section~\ref{sec:calculus}), the one-loop bounds
 (Theorem~\ref{thm:one-loop}), the two-loop bounds
-(Theorem~\ref{thm:two-loop}, in volumes with $L^3q_0^{2-\epsilon}\geqslant1$) and the counterterm identities
+(Theorem~\ref{thm:two-loop}) and the counterterm identities
 (Proposition~\ref{prop:counterterms}). Proved under
 Hypothesis~\ref{hyp:L}: the properties of the reference
 (Lemma~\ref{lem:reference}) and the coupling argument
-(Section~\ref{sec:coupling}); given Lemma~\ref{lem:reference} and (L5), the
+(Section~\ref{sec:coupling}); given Lemma~\ref{lem:reference}, (L4) and (L5), the
 energy identity, the forward estimate and the curvature reduction are
 unconditional. Not proved: the $\Psi$ part of (L1) at orders $3\leqslant j\leqslant M$, (L2) at orders
 $2\leqslant j\leqslant M$,
@@ -342,7 +353,8 @@ near $y=0$. In particular the quadratic coefficients at zero background are
 =\Bigl[\mathcal{M}^V(q)\bigl(I-C_q\mathcal{M}^V(q)\bigr)^{-1}\Bigr]_{\leqslant M},
 \qquad \mathcal{M}^V=\sum_{j\geqslant1}\bigl(\mu_jI+\Theta_j\bigr),
 \end{equation}
-expanded by orders, where $\mu_j,\Theta_j$ are those of [FQ]; and
+expanded by orders, where $\mu_j,\Theta_j$ are those of [FQ]; and, if
+$|r|\leqslant g_{q_0}q_0$ (otherwise $C_j$ depends on $|r|/(g_{q_0}q_0)$),
 $|\mu^{\mathcal{A}}_j(q)|\leqslant C_jg_q^jq\,\mathfrak{l}_q^{D_j}$ (for $j=1$, add $|r|$) and
 $\|C_q\Theta^{\mathcal{A}}_j(q)\|_{1,q,\zeta}\leqslant C_jg_q^j\mathfrak{l}_q^{D_j}$
 uniformly in the mesh, in the rooted norm of [FQ, Section 6.2], which controls
@@ -497,11 +509,11 @@ argument needs.
 
 \paragraph{Feynman--Kac bounds}
 Write $B_V=(-\Delta_h)^\sigma+V$, so that $\tilde G_t=(t+B_V)^{-1}$, and
-$p_r$ for the kernel of $e^{-r(-\Delta_h)^\sigma}$. The operator
+$p_\tau$ for the kernel of $e^{-\tau (-\Delta_h)^\sigma}$. The operator
 $(-\Delta_h)^\sigma$ is a Bernstein function of the generator of the simple
 random walk, so it generates a Markov jump process $X$ on the lattice, and by
-the Feynman--Kac formula $e^{-rB_V}$ has the kernel
-$\mathbb{E}_x[e^{-\int_0^rV(X_\tau)\mathrm{d}\tau};X_r=a]$, in the normalization of kernels
+the Feynman--Kac formula $e^{-\tau B_V}$ has the kernel
+$\mathbb{E}_x[e^{-\int_0^\tau V(X_\varsigma)\mathrm{d}\varsigma};X_\tau =a]$, in the normalization of kernels
 used throughout. On the torus of side $L$ we assume $L^3q_0^{2-\epsilon}\geqslant1$,
 which holds for all large volumes.
 
@@ -509,7 +521,7 @@ which holds for all large volumes.
 There is $c_p$, depending only on $\sigma$, such that for $t\geqslant q_0$ and
 every $V\geqslant0$:
 \begin{enumerate}
-\item $p_r(x)\leqslant p_r(0)\leqslant c_pr^{-\vartheta}+L^{-3}$ for $r>0$;
+\item $p_\tau (x)\leqslant p_\tau (0)\leqslant c_p\tau^{-\vartheta}+L^{-3}$ for $\tau >0$;
 \item (sandwiches) kernelwise, $\tilde G_tV\tilde G_t\leqslant C_t-\tilde G_t$ and
   $\tilde G_tV\tilde G_t\leqslant\frac2e\,(t+B_{V/2})^{-1}$;
 \item (Hadamard domination) if $V_1,V_2\geqslant V_*\geqslant0$, then kernelwise
@@ -525,28 +537,28 @@ every $V\geqslant0$:
 \end{lemma}
 
 \begin{proof}
-(1) $p_r(x)=L^{-3}\sum_ke^{ik\cdot x}e^{-r\omega_h(k)^\sigma}$ over the dual
+(1) $p_\tau (x)=L^{-3}\sum_ke^{ik\cdot x}e^{-\tau \omega_h(k)^\sigma}$ over the dual
 torus, with $\omega_h(k)=\sum_i(2/h)^2\sin^2(hk_i/2)\geqslant(2/\pi)^2|k|^2$ on
-the Brillouin zone. The coefficients are positive, so $p_r(x)\leqslant p_r(0)$;
+the Brillouin zone. The coefficients are positive, so $p_\tau (x)\leqslant p_\tau (0)$;
 the term $k=0$ gives $L^{-3}$, and comparing the sum over $k\neq0$ with an
-integral gives $c_pr^{-3/s}$.
+integral gives $c_p\tau^{-3/s}$.
 (2) The first bound is $\tilde G_tVC_t=C_t-\tilde G_t$ together with
 $\tilde G_t\leqslant C_t$. For the second,
-$\tilde G_tV\tilde G_t=\int_0^\infty e^{-tT}\int_0^Te^{-\tau B_V}Ve^{-(T-\tau)B_V}\,\mathrm{d}\tau\,\mathrm{d}T$,
+$\tilde G_tV\tilde G_t=\int_0^\infty e^{-tT}\int_0^Te^{-\varsigma B_V}Ve^{-(T-\varsigma)B_V}\,\mathrm{d}\varsigma\,\mathrm{d}T$,
 and by the Markov property the kernel of the inner integral is
 $\mathbb{E}_x[\mathcal{V}_Te^{-\mathcal{V}_T};X_T=a]$ with
-$\mathcal{V}_T=\int_0^TV(X_\tau)\mathrm{d}\tau$. Since $ve^{-v}\leqslant\frac2ee^{-v/2}$
+$\mathcal{V}_T=\int_0^TV(X_\varsigma)\mathrm{d}\varsigma$. Since $ve^{-v}\leqslant\frac2ee^{-v/2}$
 for $v\geqslant0$, it is at most $\frac2e$ times the kernel of $e^{-TB_{V/2}}$.
-(3) Write $(t+B_{V_i})^{-1}=\int_0^\infty e^{-tr}e^{-rB_{V_i}}\mathrm{d}r$. On the
-part $r_1\leqslant r_2$ of the double integral for the product of the kernels,
-bound $e^{-r_2B_{V_2}}(x,a)\leqslant p_{r_2}(x-a)\leqslant p_{r_2}(0)$ and
-$e^{-r_1B_{V_1}}\leqslant e^{-r_1B_{V_*}}$ (Feynman--Kac). By (1) and
+(3) Write $(t+B_{V_i})^{-1}=\int_0^\infty e^{-t\tau}e^{-\tau B_{V_i}}\mathrm{d}\tau$. On the
+part $\tau_1\leqslant \tau_2$ of the double integral for the product of the kernels,
+bound $e^{-\tau_2B_{V_2}}(x,a)\leqslant p_{\tau_2}(x-a)\leqslant p_{\tau_2}(0)$ and
+$e^{-\tau_1B_{V_1}}\leqslant e^{-\tau_1B_{V_*}}$ (Feynman--Kac). By (1) and
 $1-\vartheta=\epsilon-1$,
-$\int_{r_1}^\infty e^{-tr_2}p_{r_2}(0)\mathrm{d}r_2\leqslant\frac{c_p}{\vartheta-1}r_1^{\epsilon-1}+\frac{e^{-tr_1}}{tL^3}$.
-Integrating against $e^{-tr_1}e^{-r_1B_{V_*}}(x,a)$ gives
+$\int_{\tau_1}^\infty e^{-t\tau_2}p_{\tau_2}(0)\mathrm{d}\tau_2\leqslant\frac{c_p}{\vartheta-1}\tau_1^{\epsilon-1}+\frac{e^{-t\tau_1}}{tL^3}$.
+Integrating against $e^{-t\tau_1}e^{-\tau_1B_{V_*}}(x,a)$ gives
 $\frac{c_p\Gamma(\epsilon)}{\vartheta-1}(t+B_{V_*})^{-\epsilon}(x,a)+\frac1{tL^3}(2t+B_{V_*})^{-1}(x,a)$;
-the part $r_2<r_1$ gives the same. Both terms are Laplace transforms of
-$e^{-rB_V}$ against positive weights, hence have nonnegative kernels that
+the part $\tau_2<\tau_1$ gives the same. Both terms are Laplace transforms of
+$e^{-\tau B_V}$ against positive weights, hence have nonnegative kernels that
 decrease in $V$, and $\mathcal{R}_t[V]1\leqslant c_Ht^{-\epsilon}+t^{-2}L^{-3}\leqslant\rho_t$.
 \end{proof}
 
@@ -737,8 +749,10 @@ which integrates to the last term of \eqref{eq:two-loop}. The quadratic part
 at $y=0$ comes from the first, second and last terms; the third is quartic.
 \end{proof}
 
-For $n=1$ the closed form was checked numerically against the hierarchy
-($\partial_q\mathcal{A}_2=S_2$ to relative precision $10^{-8}$).
+The closed form was checked numerically against the hierarchy, for $n=1$
+($\partial_q\mathcal{A}_2=S_2$ to relative precision $10^{-8}$) and for $n=2$,
+which tests the tensor combinatorics of $\mathsf{V}$ (there
+$\partial_q\mathcal{A}_2-S_2$ is the expected $y$-independent constant).
 
 \begin{theorem}[Two loops]\label{thm:two-loop}
 There is $c$, depending only on $n$, $\sigma$, $c_2$ and $c_p$, such that for
@@ -859,7 +873,7 @@ Lemma~\ref{lem:sunset}.
 \begin{hypothesis}[Field-uniform Legendre bounds]\label{hyp:L}
 Assume $|r|\leqslant g_{q_0}q_0$. For the depth $M$ of \eqref{eq:depth-u}
 there are constants $c_L$ and $D$ such that, for $1\leqslant j\leqslant M$,
-every $q\geqslant q_0$, every mesh and volume, and every background $y$ of
+every $q\geqslant q_0$, every mesh and every volume \eqref{eq:volume}, and every background $y$ of
 polynomial growth, in the Legendre decomposition of Section~\ref{sec:hierarchy}:
 \begin{enumerate}
 \item[(L1)] $|\mu^{\mathcal{A}}_j(q)|\leqslant c_Lg_q^jq\,\mathfrak{l}_q^D$,
@@ -886,8 +900,7 @@ polynomial growth, in the Legendre decomposition of Section~\ref{sec:hierarchy}:
 
 Theorem~\ref{thm:one-loop} and Proposition~\ref{prop:counterterms} prove (L1)
 and (L2) for $j=1$ (using $|r|\leqslant g_{q_0}q_0$), and Theorem~\ref{thm:two-loop}
-proves (L1) for $j=2$ (in volumes with $L^3q_0^{2-\epsilon}\geqslant1$, which
-include all large volumes); the $\mu^{\mathcal{A}}$ and
+proves (L1) for $j=2$; the $\mu^{\mathcal{A}}$ and
 $\Theta^{\mathcal{A}}$ parts of (L1) hold at every order by
 Proposition~\ref{prop:counterterms}. What remains are the $\Psi$ part of (L1)
 for $3\leqslant j\leqslant M$, (L2) for $2\leqslant j\leqslant M$, the defect bound (L3), the moments
@@ -898,8 +911,8 @@ written here.
 
 \paragraph{Numerical evidence}
 In a scalar model ($n=1$) on lattice tori in one dimension, with the
-singularity index $\vartheta=d/s$ equal to $1.6$ and to $4/3$ as in the
-three-dimensional range, and backgrounds that are constant, random,
+singularity index $\vartheta=d/s$ equal to $1.6$, in the
+three-dimensional range $[3/2,2)$ (and, for comparison only, to $4/3$, outside it), and backgrounds that are constant, random,
 bumps, single-site spikes and steps of size up to $30r_q$, on meshes up to
 $N=384$:
 \begin{itemize}
@@ -916,7 +929,12 @@ The inequalities of Lemma~\ref{lem:fk} were checked on the same lattices
 (the Hadamard ratio is largest at zero background, and the sandwich ratio
 stays below $0.63<2/e$), and the full two-loop Hessian computed from
 \eqref{eq:two-loop} satisfies $\|\tilde G_q|\Psi_2|\|_{\infty\to\infty}\leqslant0.85\,g_q^2$
-over the same backgrounds for $N\leqslant256$.
+over the same backgrounds for $N\leqslant256$. These ratios, and the Hadamard
+ratio, still increase slowly with $N$ (for a smooth background the two-loop
+ratio reaches $1.3\,g_q^2$ at $N=768$): the local terms are bounded by
+multiples of $a_2$ and of the diagonal of $C-\tilde G$, which in this
+one-dimensional analogue converge only like $N^{-1/4}$. The numbers are
+pre-asymptotic; uniformity in the mesh comes from the proofs, not from them.
 The form bounds of Theorem~\ref{thm:one-loop}(1) were also tested against
 adversarially optimized backgrounds; pointwise substitutes for them fail near
 spikes, which is why the proof goes through Lemma~\ref{lem:scale}.
@@ -934,8 +952,10 @@ paired so that each factor $V$ sits at the root or between two killed lines.
 Three points remain to be organized: a general reduction lemma for graphs
 of order $j$, choosing the sandwiches so that no simple line is left over;
 the two-point subgraphs with more than three lines between two vertices,
-which are superficially divergent at three loops for $\sigma<0.9$ and must be
-handled with their counterterms, like the sunset; and (L2), which adds one
+whose field-dependent part (one background insertion on four lines) is
+superficially divergent at three loops for $\sigma<0.9$, that is $s\leqslant9/5$, and must be
+handled with their counterterms (the melon without insertions diverges for
+every $\sigma$ but does not depend on the field), like the sunset; and (L2), which adds one
 vertex to each graph and at order two should follow from the same rules,
 but is not written here.
 
@@ -976,7 +996,9 @@ $\mathrm{D}^2U=K-K(K+A)^{-1}K$, and $K+A\succeq(1-cg)K$ gives
 $(K+A)^{-1}\preceq(1-cg)^{-1}K^{-1}$.
 (3) $(K+A)^{-1}=(I+GA_c)^{-1}G$ with $G=(K+H)^{-1}$, $\|G\|_{\infty\to\infty}\leqslant1/q$ by
 Lemma~\ref{lem:elementary}, and $\|GA_c\|_{\infty\to\infty}\leqslant\|\tilde G|A_c|\|\leqslant cg_q$
-by Kato domination and (L1); for $\Theta^{\mathcal{A}}_j$ use $G\Theta^{\mathcal{A}}_j=(I-GH)C\Theta^{\mathcal{A}}_j$ and
+by Kato domination and (L1), where the mass part uses
+$|\mu_1|/q\leqslant|r|/q+cg_q\leqslant(1+c)g_q$ by $|r|\leqslant g_{q_0}q_0$, and the factors
+$\mathfrak{l}_q^D$ are absorbed since $g_q^{j-1}\mathfrak{l}_q^D$ is bounded for $j\geqslant2$; for $\Theta^{\mathcal{A}}_j$ use $G\Theta^{\mathcal{A}}_j=(I-GH)C\Theta^{\mathcal{A}}_j$ and
 $\|GH\|\leqslant3$. The propagator bound follows as
 \href{fractional-phi4-full-space.tm#thm:closure}{[FQ, (7.12)]}:
 $\|\mathsf{A}_t\|\leqslant(1+cg_t)/t$ and $\int^\infty g_t\,\mathrm{d}t/t<\infty$.
@@ -1011,7 +1033,8 @@ class if:
   Z_q=\mathbb{E}\Bigl[\int_q^\infty\mathcal{U}_{q,t}C_t\mathcal{P}f_t(\Phi_t)\,\mathrm{d}t\Bigm|\mathcal{F}_q\Bigr],
   \qquad\partial_t\mathcal{U}_{q,t}=\mathcal{U}_{q,t}\mathsf{A}_t(\Phi_t);
   \end{equation}
-\item $\Phi_q$ converges in law, locally in $H^{-\rho}$, to a field $\Phi_\infty$
+\item $\Phi_q$ converges in law, locally in $H^{-\rho}$ for some $\rho>3/2$ (the space of
+\href{fractional-phi4-full-space.tm#intro:construction}{[FQ, Section 1]}), to a field $\Phi_\infty$
   as $q\to\infty$ (terminal identification).
 \end{enumerate}
 \end{definition}
@@ -1033,40 +1056,40 @@ martingale $\mathcal{M}$, and $R=K_qZ$ satisfies
 
 Let $(\Phi^i,Z^i)$, $i=1,2$, be two members of the class driven by the same
 noise $B$ in a common filtration; Section~\ref{sec:coupling-laws} shows how
-to produce them from two laws. Put $h=\Phi^1-\Phi^2$, $\varrho=R^1-R^2$,
-$v=C_q\varrho=Z^1-Z^2$ and $\Phi^\theta=\Phi^2+\theta h$, $R^\theta=R^2+\theta\varrho$.
+to produce them from two laws. Put $\eta =\Phi^1-\Phi^2$, $\varrho=R^1-R^2$,
+$v=C_q\varrho=Z^1-Z^2$ and $\Phi^\theta=\Phi^2+\theta \eta$, $R^\theta=R^2+\theta\varrho$.
 
 \begin{lemma}[Difference system]\label{lem:difference}
 With $\mathcal{B}_q=\int_0^1\mathrm{D}^2U_q(\Phi^\theta_q)\,\mathrm{d}\theta$,
 \[
-\mathrm{d}h=C^2(-\mathcal{B}h+\varrho)\,\mathrm{d}q,\qquad
-\mathrm{d}\varrho=(\mathcal{B}C^2\varrho+\mathcal{K}h)\,\mathrm{d}q+\mathrm{d}N,
+\mathrm{d}\eta =C^2(-\mathcal{B}\eta +\varrho)\,\mathrm{d}q,\qquad
+\mathrm{d}\varrho=(\mathcal{B}C^2\varrho+\mathcal{K}\eta)\,\mathrm{d}q+\mathrm{d}N,
 \]
 \[
-\mathcal{K}h=\int_0^1\Bigl(-\mathrm{D}\mathcal{P}f(\Phi^\theta)[h]
-+\mathrm{D}^3U(\Phi^\theta)[h,\cdot,C^2R^\theta]\Bigr)\mathrm{d}\theta ,
+\mathcal{K}\eta =\int_0^1\Bigl(-\mathrm{D}\mathcal{P}f(\Phi^\theta)[\eta]
++\mathrm{D}^3U(\Phi^\theta)[\eta,\cdot,C^2R^\theta]\Bigr)\mathrm{d}\theta ,
 \]
 and, per unit volume,
 \begin{equation}\label{eq:energy-identity}
-\frac{\mathrm{d}}{\mathrm{d}q}\langle\!\langle \varrho_q,h_q\rangle\!\rangle=\langle\!\langle v_q,v_q\rangle\!\rangle+\mathfrak{c}(q),
-\qquad\mathfrak{c}(q)=\langle\!\langle\mathcal{K}h_q,h_q\rangle\!\rangle .
+\frac{\mathrm{d}}{\mathrm{d}q}\langle\!\langle \varrho_q,\eta_q\rangle\!\rangle=\langle\!\langle v_q,v_q\rangle\!\rangle+\mathfrak{c}(q),
+\qquad\mathfrak{c}(q)=\langle\!\langle\mathcal{K}\eta_q,\eta_q\rangle\!\rangle .
 \end{equation}
 \end{lemma}
 
 \begin{proof}
 Subtract \eqref{eq:class-forward} and \eqref{eq:class-backward} and
 differentiate along the straight interpolation in $(\Phi,R)$; the noise
-cancels in the forward difference, so $h$ has finite variation and the product
+cancels in the forward difference, so $\eta$ has finite variation and the product
 rule has no quadratic covariation. Then
-$\mathrm{d}\langle\!\langle \varrho,h\rangle\!\rangle=\langle\!\langle\mathcal{B}C^2\varrho+\mathcal{K}h,h\rangle\!\rangle+\langle\!\langle \varrho,C^2(\varrho-\mathcal{B}h)\rangle\!\rangle$
+$\mathrm{d}\langle\!\langle \varrho,\eta \rangle\!\rangle=\langle\!\langle\mathcal{B}C^2\varrho+\mathcal{K}\eta,\eta \rangle\!\rangle+\langle\!\langle \varrho,C^2(\varrho-\mathcal{B}\eta)\rangle\!\rangle$
 plus a martingale of mean zero, and the two terms with $\mathcal{B}$ cancel
 because $\mathcal{B}$ has a symmetric kernel and $C$ is translation invariant,
 by the mass-transport identity for jointly stationary kernels. The pairings
-are defined because $Z$ is bounded and $h$ has stationary moments; the
+are defined because $Z$ is bounded and $\eta$ has stationary moments; the
 martingale has mean zero by the moment bounds. Since $\varrho=K_qv$ is a
-distribution, $\langle\!\langle\varrho,h\rangle\!\rangle$ means $\langle\!\langle v,K_qh\rangle\!\rangle$. It is
-finite: $K_q\,\mathrm{d}h=(v-C_q\mathcal{B}h)\,\mathrm{d}q$, and (L5) bounds the kernel
-of $C_q\mathcal{B}$, so $K_qh_q$ has finite stationary second moments on compact
+distribution, $\langle\!\langle\varrho,\eta \rangle\!\rangle$ means $\langle\!\langle v,K_q\eta \rangle\!\rangle$. It is
+finite: $K_q\,\mathrm{d}\eta =(v-C_q\mathcal{B}\eta)\,\mathrm{d}q$, and (L5) bounds the kernel
+of $C_q\mathcal{B}$, so $K_q\eta_q$ has finite stationary second moments on compact
 scale intervals; this also justifies the differentiation of $e_q$ in
 Lemma~\ref{lem:forward}. The identity of the cross terms uses the
 mass-transport principle, which needs the kernel moments of
@@ -1074,7 +1097,7 @@ $\mathrm{D}^2U$ provided by (L5).
 \end{proof}
 
 \begin{lemma}[Forward response]\label{lem:forward}
-Let $e_q=\langle\!\langle K_qh_q,K_qh_q\rangle\!\rangle/q^2$. Then, for
+Let $e_q=\langle\!\langle K_q\eta_q,K_q\eta_q\rangle\!\rangle/q^2$. Then, for
 $g_{q_0}<g_1$,
 \[
 \sqrt{e_q}\leqslant\exp\Bigl(c\int_{q_0}^\infty g_t\frac{\mathrm{d}t}t\Bigr)\int_{q_0}^q
@@ -1082,21 +1105,25 @@ $g_{q_0}<g_1$,
 \qquad\text{hence}\qquad e_q\leqslant c\,\mathcal{J}/q_0,
 \quad\mathcal{J}=\int_{q_0}^\infty\langle\!\langle v_t,v_t\rangle\!\rangle\,\mathrm{d}t .
 \]
-Moreover $w=\mathrm{D}y[h]$ satisfies $\langle\!\langle w,(K+H)w\rangle\!\rangle\leqslant c\,q\,e_q$.
+Moreover $w=\mathrm{D}y[\eta]$ satisfies $\langle\!\langle w,(K+H)w\rangle\!\rangle\leqslant c\,q\,e_q$.
 \end{lemma}
 
 \begin{proof}
 Since $\partial_qK_q^2=2K_q$ and $K_qC_q^2K_q=I$,
 \[
-\frac{\mathrm{d}e}{\mathrm{d}q}=-\frac2{q^3}\langle\!\langle h,K(-\Delta)^\sigma h\rangle\!\rangle
--\frac2{q^2}\langle\!\langle h,\mathcal{B}h\rangle\!\rangle+\frac2{q^2}\langle\!\langle Kh,v\rangle\!\rangle .
+\frac{\mathrm{d}e}{\mathrm{d}q}=-\frac2{q^3}\langle\!\langle \eta,K(-\Delta)^\sigma \eta \rangle\!\rangle
+-\frac2{q^2}\langle\!\langle \eta,\mathcal{B}\eta \rangle\!\rangle+\frac2{q^2}\langle\!\langle K\eta,v\rangle\!\rangle .
 \]
 The first term is nonpositive. By Lemma~\ref{lem:reference}(2),
-$-\langle\!\langle h,\mathcal{B}h\rangle\!\rangle\leqslant cg_q\langle\!\langle h,Kh\rangle\!\rangle\leqslant cg_qqe_q$,
-using the per-volume form of the Schur lemma (Lemma~\ref{lem:localization}).
+$-\langle\!\langle \eta,\mathcal{B}\eta \rangle\!\rangle\leqslant cg_q\langle\!\langle \eta,K\eta \rangle\!\rangle\leqslant cg_qqe_q$,
+per unit volume; this transfer of the form bound of Lemma~\ref{lem:reference}(2),
+and of the bound on $(K+A)^{-1}$ used below, needs the localization of the
+kernel of $\mathsf{A}_q=(K_q+A)^{-1}$ given by (L5) (commute with a cutoff
+$\chi_R$ and use the rooted moments of its kernel), as in
+Lemma~\ref{lem:localization} for operators bounded through $\tilde G|B|$.
 Hence $\mathrm{d}\sqrt e/\mathrm{d}q\leqslant cg_q\sqrt e/q+\langle\!\langle v,v\rangle\!\rangle^{1/2}/q$ and
-$e_{q_0}=0$. For $w=(K+A)^{-1}Kh$:
-$\langle\!\langle w,(K+A)w\rangle\!\rangle=\langle\!\langle Kh,(K+A)^{-1}Kh\rangle\!\rangle\leqslant2\langle\!\langle h,Kh\rangle\!\rangle$
+$e_{q_0}=0$. For $w=(K+A)^{-1}K\eta$:
+$\langle\!\langle w,(K+A)w\rangle\!\rangle=\langle\!\langle K\eta,(K+A)^{-1}K\eta \rangle\!\rangle\leqslant2\langle\!\langle \eta,K\eta \rangle\!\rangle$
 and $K+H\preceq2(K+A)$.
 \end{proof}
 
@@ -1131,17 +1158,17 @@ $R\to\infty$.
 \begin{proposition}[Curvature]\label{prop:curvature}
 For $g_{q_0}<g_1$, $|\mathfrak{c}(q)|\leqslant c\,\varkappa_q\,e_q$ and
 \[
-\int_{q_0}^\infty|\mathfrak{c}(q)|\,\mathrm{d}q\leqslant\theta_*\,\mathcal{J},\qquad
-\theta_*=\frac{c}{q_0}\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q\leqslant c(\ell\epsilon,D)\,\varkappa_{q_0}.
+\int_{q_0}^\infty|\mathfrak{c}(q)|\,\mathrm{d}q\leqslant\kappa_*\,\mathcal{J},\qquad
+\kappa_*=\frac{c}{q_0}\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q\leqslant c(\ell\epsilon,D)\,\varkappa_{q_0}.
 \]
 \end{proposition}
 
 \begin{proof}
-By Lemma~\ref{lem:defect-identities}, with $w^\theta=\mathrm{D}y(\Phi^\theta)[h]$,
+By Lemma~\ref{lem:defect-identities}, with $w^\theta=\mathrm{D}y(\Phi^\theta)[\eta]$,
 \[
-\langle\mathrm{D}\mathcal{P}f[h],h\rangle=-\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}[w,w]
+\langle\mathrm{D}\mathcal{P}f[\eta],\eta \rangle=-\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}[w,w]
 -\mathrm{D}^3\mathcal{A}\bigl[w,w,C\mathcal{P}f\bigr],\qquad
-\mathrm{D}^3U[h,h,C^2R^\theta]=\mathrm{D}^3\mathcal{A}\bigl[w,w,\mathsf{A}Z^\theta\bigr].
+\mathrm{D}^3U[\eta,\eta,C^2R^\theta]=\mathrm{D}^3\mathcal{A}\bigl[w,w,\mathsf{A}Z^\theta\bigr].
 \]
 The third slots are bounded in supremum norm by $cr_q\varkappa_q/q$, by
 Lemma~\ref{lem:reference}(3)--(4) and \eqref{eq:Z-deterministic}. Lemma~\ref{lem:reference}(5),
@@ -1163,16 +1190,16 @@ same noise in a common filtration coincide.
 \begin{proof}
 $\mathcal{J}<\infty$ by \eqref{eq:Z-deterministic}, since
 $\langle\!\langle v_q,v_q\rangle\!\rangle\leqslant4c^2r_q^2\varkappa_q^2$ is integrable ($\ell\epsilon>1$).
-The boundary term at $q_0$ vanishes because $h_{q_0}=0$. At large $q$,
+The boundary term at $q_0$ vanishes because $\eta_{q_0}=0$. At large $q$,
 \[
-|\langle\!\langle \varrho_q,h_q\rangle\!\rangle|=|\langle\!\langle v_q,K_qh_q\rangle\!\rangle|\leqslant2cr_q\varkappa_q\,q\,e_q^{1/2}
+|\langle\!\langle \varrho_q,\eta_q\rangle\!\rangle|=|\langle\!\langle v_q,K_q\eta_q\rangle\!\rangle|\leqslant2cr_q\varkappa_q\,q\,e_q^{1/2}
 \leqslant c\,q^{3/2-\ell\epsilon}\mathfrak{l}_q^D(\mathcal{J}/q_0)^{1/2}\longrightarrow0,
 \]
 by \eqref{eq:depth-u}. Integrating \eqref{eq:energy-identity} over
 $[q_0,\infty)$ gives $0=\mathcal{J}+\int\mathfrak{c}$, and
-Proposition~\ref{prop:curvature} gives $\mathcal{J}\leqslant\theta_*\mathcal{J}$. Choose $g_*$
-so that $\theta_*<1$; then $\mathcal{J}=0$, so $v=0$, hence $e\equiv0$ by
-Lemma~\ref{lem:forward} and $h=0$. Finally $C^2\varrho=\frac{\mathrm{d}h}{\mathrm{d}q}+C^2\mathcal{B}h=0$
+Proposition~\ref{prop:curvature} gives $\mathcal{J}\leqslant\kappa_*\mathcal{J}$. Choose $g_*$
+so that $\kappa_*<1$; then $\mathcal{J}=0$, so $v=0$, hence $e\equiv0$ by
+Lemma~\ref{lem:forward} and $\eta =0$. Finally $C^2\varrho=\frac{\mathrm{d}\eta}{\mathrm{d}q}+C^2\mathcal{B}\eta =0$
 gives $\varrho=0$.
 \end{proof}
 

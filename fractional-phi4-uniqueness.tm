@@ -172,17 +172,30 @@
   and <math|G<rsub|q><around|(|y|)>=<around|(|K<rsub|q>+H<around|(|y|)>|)><rsup|-1>>.
   The diagonal of the squared covariance is
   <math|a<rsub|2><around|(|q|)>=<around|(|C<rsub|q><rsup|2>|)><around|(|0|)>>;
-  by <hlink|[FQ, Lemma<nbsp>6.2]|fractional-phi4-full-space.tm#lem:free>
-  there is <math|c<rsub|2>>, independent of the mesh, with
+  by <hlink|[FQ, Lemma<nbsp>6.2]|fractional-phi4-full-space.tm#lem:free> and
+  Lemma<nbsp><reference|lem:fk>(1) there is <math|c<rsub|2>>, independent of
+  the mesh, with
 
   <\equation>
     <label|eq:a2>a<rsub|2><around|(|q|)>\<leqslant\>c<rsub|2>*<space|0.17em>q<rsup|-\<epsilon\>>*<space|2em><around|(|q\<geqslant\>q<rsub|0>|)>.
   </equation>
 
-  Kernels are taken with respect to the physical spatial measure, as in [FQ].
-  For an operator <math|B> with matrix-valued kernel
-  <math|B*<around|(|x,z|)>> we write <math|<around|\||B|\|>> for the scalar
-  kernel <math|<around|\<\|\|\>|B*<around|(|x,z|)>|\<\|\|\>>>.
+  On the torus <math|a<rsub|2>> contains the zero mode
+  <math|L<rsup|-3>*q<rsup|-2>>, so<nbsp><eqref|eq:a2> is uniform in the
+  volume only for <math|L<rsup|3>*q<rsup|2-\<epsilon\>>\<gtrsim\>1>.
+  Throughout we therefore consider only volumes with
+
+  <\equation>
+    <label|eq:volume>L<rsup|3>*q<rsub|0><rsup|2-\<epsilon\>>\<geqslant\>1,
+  </equation>
+
+  which include all large volumes; every bound below is uniform over them.
+  (The uniformity in <math|L\<geqslant\>1> claimed in [FQ, Lemma<nbsp>6.2]
+  needs the same restriction when <math|q<rsub|0>\<less\>1>.) Kernels are
+  taken with respect to the physical spatial measure, as in [FQ]. For an
+  operator <math|B> with matrix-valued kernel <math|B*<around|(|x,z|)>> we
+  write <math|<around|\||B|\|>> for the scalar kernel
+  <math|<around|\<\|\|\>|B*<around|(|x,z|)>|\<\|\|\>>>.
 
   The model is the lattice law <math|\<nu\><rsub|N,L>> of <hlink|[FQ,
   Section<nbsp>1]|fractional-phi4-full-space.tm#intro:construction> on the
@@ -225,9 +238,9 @@
 
   The coupling theorem, Theorem<nbsp><reference|thm:sync>, is proved under
   Hypothesis<nbsp><reference|hyp:L>, which asks for the bounds of
-  Theorem<nbsp><reference|thm:one-loop> at all orders <math|j\<leqslant\>M>
-  together with a field-uniform bound on the defect of the truncated
-  hierarchy.
+  Theorem<nbsp><reference|thm:one-loop> at all orders <math|j\<leqslant\>M>,
+  a field-uniform bound on the defect of the truncated hierarchy, the kernel
+  moments (L4) and the infinite-volume extension (L5).
 
   <\key-result>
     <\theorem>
@@ -261,18 +274,19 @@
   large.
 
   <\remark>
-    <dueto|Status><label|rem:status> Proved here without further assumption:
-    the Legendre form of the flow (Section<nbsp><reference|sec:legendre>),
-    the killed-resolvent calculus (Section<nbsp><reference|sec:calculus>),
-    the one-loop bounds (Theorem<nbsp><reference|thm:one-loop>), the two-loop
-    bounds (Theorem<nbsp><reference|thm:two-loop>, in volumes with
-    <math|L<rsup|3>*q<rsub|0><rsup|2-\<epsilon\>>\<geqslant\>1>) and the
-    counterterm identities (Proposition<nbsp><reference|prop:counterterms>).
-    Proved under Hypothesis<nbsp><reference|hyp:L>: the properties of the
-    reference (Lemma<nbsp><reference|lem:reference>) and the coupling
-    argument (Section<nbsp><reference|sec:coupling>); given
-    Lemma<nbsp><reference|lem:reference> and (L5), the energy identity, the
-    forward estimate and the curvature reduction are unconditional. Not
+    <dueto|Status><label|rem:status> Proved here without further assumption
+    (in the volumes<nbsp><eqref|eq:volume>, and for the two-loop bounds with
+    <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>): the
+    Legendre form of the flow (Section<nbsp><reference|sec:legendre>), the
+    killed-resolvent calculus (Section<nbsp><reference|sec:calculus>), the
+    one-loop bounds (Theorem<nbsp><reference|thm:one-loop>), the two-loop
+    bounds (Theorem<nbsp><reference|thm:two-loop>) and the counterterm
+    identities (Proposition<nbsp><reference|prop:counterterms>). Proved under
+    Hypothesis<nbsp><reference|hyp:L>: the properties of the reference
+    (Lemma<nbsp><reference|lem:reference>) and the coupling argument
+    (Section<nbsp><reference|sec:coupling>); given
+    Lemma<nbsp><reference|lem:reference>, (L4) and (L5), the energy identity,
+    the forward estimate and the curvature reduction are unconditional. Not
     proved: the <math|\<Psi\>> part of (L1) at orders
     <math|3\<leqslant\>j\<leqslant\>M>, (L2) at orders
     <math|2\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the kernel
@@ -493,7 +507,10 @@
     </equation>
 
     expanded by orders, where <math|\<mu\><rsub|j>,\<Theta\><rsub|j>> are
-    those of [FQ]; and <math|<around|\||\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|\|>\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*q*<space|0.17em>\<frak-l\><rsub|q><rsup|D<rsub|j>>>
+    those of [FQ]; and, if <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>
+    (otherwise <math|C<rsub|j>> depends on
+    <math|<around|\||r|\|>/<around|(|g<rsub|q<rsub|0>>*q<rsub|0>|)>>),
+    <math|<around|\||\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|\|>\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*q*<space|0.17em>\<frak-l\><rsub|q><rsup|D<rsub|j>>>
     (for <math|j=1>, add <math|<around|\||r|\|>>) and
     <math|<around|\<\|\|\>|C<rsub|q>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|\<\|\|\>><rsub|1,q,\<zeta\>>\<leqslant\>C<rsub|j>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D<rsub|j>>>
     uniformly in the mesh, in the rooted norm of [FQ, Section<nbsp>6.2],
@@ -690,12 +707,13 @@
 
   <paragraph|Feynman\UKac bounds> Write <math|B<rsub|V>=<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>+V>,
   so that <math|<wide|G|~><rsub|t>=<around|(|t+B<rsub|V>|)><rsup|-1>>, and
-  <math|p<rsub|r>> for the kernel of <math|e<rsup|-r*<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>>>.
+  <math|p<rsub|\<tau\>>> for the kernel of
+  <math|e<rsup|-\<tau\>*<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>>>.
   The operator <math|<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>> is a
   Bernstein function of the generator of the simple random walk, so it
   generates a Markov jump process <math|X> on the lattice, and by the
-  Feynman\UKac formula <math|e<rsup|-r*B<rsub|V>>> has the kernel
-  <math|\<bbb-E\><rsub|x><around|[|e<rsup|-<big|int><rsub|0><rsup|r>V<around|(|X<rsub|\<tau\>>|)>\<mathd\>\<tau\>>;X<rsub|r>=a|]>>,
+  Feynman\UKac formula <math|e<rsup|-\<tau\>*B<rsub|V>>> has the kernel
+  <math|\<bbb-E\><rsub|x><around|[|e<rsup|-<big|int><rsub|0><rsup|\<tau\>>V<around|(|X<rsub|\<varsigma\>>|)>\<mathd\>\<varsigma\>>;X<rsub|\<tau\>>=a|]>>,
   in the normalization of kernels used throughout. On the torus of side
   <math|L> we assume <math|L<rsup|3>*q<rsub|0><rsup|2-\<epsilon\>>\<geqslant\>1>,
   which holds for all large volumes.
@@ -706,8 +724,8 @@
     <math|t\<geqslant\>q<rsub|0>> and every <math|V\<geqslant\>0>:
 
     <\enumerate>
-      <item><math|p<rsub|r><around|(|x|)>\<leqslant\>p<rsub|r><around|(|0|)>\<leqslant\>c<rsub|p>*r<rsup|-\<vartheta\>>+L<rsup|-3>>
-      for <math|r\<gtr\>0>;
+      <item><math|p<rsub|\<tau\>><around|(|x|)>\<leqslant\>p<rsub|\<tau\>><around|(|0|)>\<leqslant\>c<rsub|p>*\<tau\><rsup|-\<vartheta\>>+L<rsup|-3>>
+      for <math|\<tau\>\<gtr\>0>;
 
       <item>(sandwiches) kernelwise, <math|<wide|G|~><rsub|t>*V*<wide|G|~><rsub|t>\<leqslant\>C<rsub|t>-<wide|G|~><rsub|t>>
       and <math|<wide|G|~><rsub|t>*V*<wide|G|~><rsub|t>\<leqslant\><frac|2|e>*<space|0.17em><around|(|t+B<rsub|V/2>|)><rsup|-1>>;
@@ -729,34 +747,35 @@
   </lemma>
 
   <\proof>
-    (1) <math|p<rsub|r><around|(|x|)>=L<rsup|-3>*<big|sum><rsub|k>e<rsup|i*k\<cdot\>x>*e<rsup|-r*\<omega\><rsub|h><around|(|k|)><rsup|\<sigma\>>>>
+    (1) <math|p<rsub|\<tau\>><around|(|x|)>=L<rsup|-3>*<big|sum><rsub|k>e<rsup|i*k\<cdot\>x>*e<rsup|-\<tau\>*\<omega\><rsub|h><around|(|k|)><rsup|\<sigma\>>>>
     over the dual torus, with <math|\<omega\><rsub|h><around|(|k|)>=<big|sum><rsub|i><around|(|2/h|)><rsup|2>*sin<rsup|2><around|(|h*k<rsub|i>/2|)>\<geqslant\><around|(|2/\<pi\>|)><rsup|2><around|\||k|\|><rsup|2>>
     on the Brillouin zone. The coefficients are positive, so
-    <math|p<rsub|r><around|(|x|)>\<leqslant\>p<rsub|r><around|(|0|)>>; the
-    term <math|k=0> gives <math|L<rsup|-3>>, and comparing the sum over
-    <math|k\<neq\>0> with an integral gives <math|c<rsub|p>*r<rsup|-3/s>>.
-    (2) The first bound is <math|<wide|G|~><rsub|t>*V*C<rsub|t>=C<rsub|t>-<wide|G|~><rsub|t>>
+    <math|p<rsub|\<tau\>><around|(|x|)>\<leqslant\>p<rsub|\<tau\>><around|(|0|)>>;
+    the term <math|k=0> gives <math|L<rsup|-3>>, and comparing the sum over
+    <math|k\<neq\>0> with an integral gives
+    <math|c<rsub|p>*\<tau\><rsup|-3/s>>. (2) The first bound is
+    <math|<wide|G|~><rsub|t>*V*C<rsub|t>=C<rsub|t>-<wide|G|~><rsub|t>>
     together with <math|<wide|G|~><rsub|t>\<leqslant\>C<rsub|t>>. For the
-    second, <math|<wide|G|~><rsub|t>*V*<wide|G|~><rsub|t>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*T>*<big|int><rsub|0><rsup|T>e<rsup|-\<tau\>*B<rsub|V>>*V*e<rsup|-<around|(|T-\<tau\>|)>*B<rsub|V>>\<mathd\>\<tau\>\<mathd\>T>,
+    second, <math|<wide|G|~><rsub|t>*V*<wide|G|~><rsub|t>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*T>*<big|int><rsub|0><rsup|T>e<rsup|-\<varsigma\>*B<rsub|V>>*V*e<rsup|-<around|(|T-\<varsigma\>|)>*B<rsub|V>>\<mathd\>\<varsigma\>\<mathd\>T>,
     and by the Markov property the kernel of the inner integral is
     <math|\<bbb-E\><rsub|x><around|[|\<cal-V\><rsub|T>*e<rsup|-\<cal-V\><rsub|T>>;X<rsub|T>=a|]>>
-    with <math|\<cal-V\><rsub|T>=<big|int><rsub|0><rsup|T>V<around|(|X<rsub|\<tau\>>|)>\<mathd\>\<tau\>>.
+    with <math|\<cal-V\><rsub|T>=<big|int><rsub|0><rsup|T>V<around|(|X<rsub|\<varsigma\>>|)>\<mathd\>\<varsigma\>>.
     Since <math|v*e<rsup|-v>\<leqslant\><frac|2|e>*e<rsup|-v/2>> for
     <math|v\<geqslant\>0>, it is at most <math|<frac|2|e>> times the kernel
     of <math|e<rsup|-T*B<rsub|V/2>>>. (3) Write
-    <math|<around|(|t+B<rsub|V<rsub|i>>|)><rsup|-1>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*r>*e<rsup|-r*B<rsub|V<rsub|i>>>\<mathd\>r>.
-    On the part <math|r<rsub|1>\<leqslant\>r<rsub|2>> of the double integral
-    for the product of the kernels, bound
-    <math|e<rsup|-r<rsub|2>*B<rsub|V<rsub|2>>>*<around|(|x,a|)>\<leqslant\>p<rsub|r<rsub|2>>*<around|(|x-a|)>\<leqslant\>p<rsub|r<rsub|2>><around|(|0|)>>
-    and <math|e<rsup|-r<rsub|1>*B<rsub|V<rsub|1>>>\<leqslant\>e<rsup|-r<rsub|1>*B<rsub|V<rsub|\<ast\>>>>>
+    <math|<around|(|t+B<rsub|V<rsub|i>>|)><rsup|-1>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*\<tau\>>*e<rsup|-\<tau\>*B<rsub|V<rsub|i>>>\<mathd\>\<tau\>>.
+    On the part <math|\<tau\><rsub|1>\<leqslant\>\<tau\><rsub|2>> of the
+    double integral for the product of the kernels, bound
+    <math|e<rsup|-\<tau\><rsub|2>*B<rsub|V<rsub|2>>>*<around|(|x,a|)>\<leqslant\>p<rsub|\<tau\><rsub|2>>*<around|(|x-a|)>\<leqslant\>p<rsub|\<tau\><rsub|2>><around|(|0|)>>
+    and <math|e<rsup|-\<tau\><rsub|1>*B<rsub|V<rsub|1>>>\<leqslant\>e<rsup|-\<tau\><rsub|1>*B<rsub|V<rsub|\<ast\>>>>>
     (Feynman\UKac). By (1) and <math|1-\<vartheta\>=\<epsilon\>-1>,
-    <math|<big|int><rsub|r<rsub|1>><rsup|\<infty\>>e<rsup|-t*r<rsub|2>>*p<rsub|r<rsub|2>><around|(|0|)>\<mathd\>r<rsub|2>\<leqslant\><frac|c<rsub|p>|\<vartheta\>-1>*r<rsub|1><rsup|\<epsilon\>-1>+<frac|e<rsup|-t*r<rsub|1>>|t*L<rsup|3>>>.
-    Integrating against <math|e<rsup|-t*r<rsub|1>>*e<rsup|-r<rsub|1>*B<rsub|V<rsub|\<ast\>>>>*<around|(|x,a|)>>
+    <math|<big|int><rsub|\<tau\><rsub|1>><rsup|\<infty\>>e<rsup|-t*\<tau\><rsub|2>>*p<rsub|\<tau\><rsub|2>><around|(|0|)>\<mathd\>\<tau\><rsub|2>\<leqslant\><frac|c<rsub|p>|\<vartheta\>-1>*\<tau\><rsub|1><rsup|\<epsilon\>-1>+<frac|e<rsup|-t*\<tau\><rsub|1>>|t*L<rsup|3>>>.
+    Integrating against <math|e<rsup|-t*\<tau\><rsub|1>>*e<rsup|-\<tau\><rsub|1>*B<rsub|V<rsub|\<ast\>>>>*<around|(|x,a|)>>
     gives <math|<frac|c<rsub|p>*\<Gamma\><around|(|\<epsilon\>|)>|\<vartheta\>-1>*<around|(|t+B<rsub|V<rsub|\<ast\>>>|)><rsup|-\<epsilon\>>*<around|(|x,a|)>+<frac|1|t*L<rsup|3>>*<around|(|2*t+B<rsub|V<rsub|\<ast\>>>|)><rsup|-1>*<around|(|x,a|)>>;
-    the part <math|r<rsub|2>\<less\>r<rsub|1>> gives the same. Both terms are
-    Laplace transforms of <math|e<rsup|-r*B<rsub|V>>> against positive
-    weights, hence have nonnegative kernels that decrease in <math|V>, and
-    <math|\<cal-R\><rsub|t><around|[|V|]>*1\<leqslant\>c<rsub|H>*t<rsup|-\<epsilon\>>+t<rsup|-2>*L<rsup|-3>\<leqslant\>\<rho\><rsub|t>>.
+    the part <math|\<tau\><rsub|2>\<less\>\<tau\><rsub|1>> gives the same.
+    Both terms are Laplace transforms of <math|e<rsup|-\<tau\>*B<rsub|V>>>
+    against positive weights, hence have nonnegative kernels that decrease in
+    <math|V>, and <math|\<cal-R\><rsub|t><around|[|V|]>*1\<leqslant\>c<rsub|H>*t<rsup|-\<epsilon\>>+t<rsup|-2>*L<rsup|-3>\<leqslant\>\<rho\><rsub|t>>.
   </proof>
 
   The sandwiches say that a background factor between two killed resolvents
@@ -999,9 +1018,12 @@
     the third is quartic.
   </proof>
 
-  For <math|n=1> the closed form was checked numerically against the
-  hierarchy (<math|\<partial\><rsub|q>*\<cal-A\><rsub|2>=S<rsub|2>> to
-  relative precision <math|10<rsup|-8>>).
+  The closed form was checked numerically against the hierarchy, for
+  <math|n=1> (<math|\<partial\><rsub|q>*\<cal-A\><rsub|2>=S<rsub|2>> to
+  relative precision <math|10<rsup|-8>>) and for <math|n=2>, which tests the
+  tensor combinatorics of <math|<math-ss|V>> (there
+  <math|\<partial\><rsub|q>*\<cal-A\><rsub|2>-S<rsub|2>> is the expected
+  <math|y>-independent constant).
 
   <\theorem>
     <dueto|Two loops><label|thm:two-loop> There is <math|c>, depending only
@@ -1191,8 +1213,8 @@
     depth <math|M> of<nbsp><eqref|eq:depth-u> there are constants
     <math|c<rsub|L>> and <math|D> such that, for
     <math|1\<leqslant\>j\<leqslant\>M>, every <math|q\<geqslant\>q<rsub|0>>,
-    every mesh and volume, and every background <math|y> of polynomial
-    growth, in the Legendre decomposition of
+    every mesh and every volume<nbsp><eqref|eq:volume>, and every background
+    <math|y> of polynomial growth, in the Legendre decomposition of
     Section<nbsp><reference|sec:hierarchy>:
 
     <\enumerate>
@@ -1230,24 +1252,24 @@
   Theorem<nbsp><reference|thm:one-loop> and
   Proposition<nbsp><reference|prop:counterterms> prove (L1) and (L2) for
   <math|j=1> (using <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>),
-  and Theorem<nbsp><reference|thm:two-loop> proves (L1) for <math|j=2> (in
-  volumes with <math|L<rsup|3>*q<rsub|0><rsup|2-\<epsilon\>>\<geqslant\>1>,
-  which include all large volumes); the <math|\<mu\><rsup|\<cal-A\>>> and
-  <math|\<Theta\><rsup|\<cal-A\>>> parts of (L1) hold at every order by
-  Proposition<nbsp><reference|prop:counterterms>. What remains are the
-  <math|\<Psi\>> part of (L1) for <math|3\<leqslant\>j\<leqslant\>M>, (L2)
-  for <math|2\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the moments
-  (L4) at every order (including <math|j=1>), and (L5). For (L5) the natural
-  route is the Neumann series <math|<math-ss|A><rsub|q>=<around|(|I+G*A<rsub|c>|)><rsup|-1>*G>
+  and Theorem<nbsp><reference|thm:two-loop> proves (L1) for <math|j=2>; the
+  <math|\<mu\><rsup|\<cal-A\>>> and <math|\<Theta\><rsup|\<cal-A\>>> parts of
+  (L1) hold at every order by Proposition<nbsp><reference|prop:counterterms>.
+  What remains are the <math|\<Psi\>> part of (L1) for
+  <math|3\<leqslant\>j\<leqslant\>M>, (L2) for
+  <math|2\<leqslant\>j\<leqslant\>M>, the defect bound (L3), the moments (L4)
+  at every order (including <math|j=1>), and (L5). For (L5) the natural route
+  is the Neumann series <math|<math-ss|A><rsub|q>=<around|(|I+G*A<rsub|c>|)><rsup|-1>*G>
   with the Kato domination <math|<around|\||G|\|>\<leqslant\><wide|G|~>\<leqslant\>C<rsub|q>>,
   the decay of <math|C<rsub|q>>, and (L4) for <math|A<rsub|c>>; it is not
   written here.
 
   <paragraph|Numerical evidence> In a scalar model (<math|n=1>) on lattice
   tori in one dimension, with the singularity index <math|\<vartheta\>=d/s>
-  equal to <math|1.6> and to <math|4/3> as in the three-dimensional range,
-  and backgrounds that are constant, random, bumps, single-site spikes and
-  steps of size up to <math|30*r<rsub|q>>, on meshes up to <math|N=384>:
+  equal to <math|1.6>, in the three-dimensional range
+  <math|<around|[|3/2,2|)>> (and, for comparison only, to <math|4/3>, outside
+  it), and backgrounds that are constant, random, bumps, single-site spikes
+  and steps of size up to <math|30*r<rsub|q>>, on meshes up to <math|N=384>:
 
   <\itemize>
     <item><math|<around|\<\|\|\>|<wide|G|~><rsub|q><around|\||A<rsub|1>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>/g<rsub|q>\<leqslant\>0.9>,
@@ -1269,10 +1291,16 @@
   sandwich ratio stays below <math|0.63\<less\>2/e>), and the full two-loop
   Hessian computed from<nbsp><eqref|eq:two-loop> satisfies
   <math|<around|\<\|\|\>|<wide|G|~><rsub|q><around|\||\<Psi\><rsub|2>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>0.85*<space|0.17em>g<rsub|q><rsup|2>>
-  over the same backgrounds for <math|N\<leqslant\>256>. The form bounds of
-  Theorem<nbsp><reference|thm:one-loop>(1) were also tested against
-  adversarially optimized backgrounds; pointwise substitutes for them fail
-  near spikes, which is why the proof goes through
+  over the same backgrounds for <math|N\<leqslant\>256>. These ratios, and
+  the Hadamard ratio, still increase slowly with <math|N> (for a smooth
+  background the two-loop ratio reaches <math|1.3*<space|0.17em>g<rsub|q><rsup|2>>
+  at <math|N=768>): the local terms are bounded by multiples of
+  <math|a<rsub|2>> and of the diagonal of <math|C-<wide|G|~>>, which in this
+  one-dimensional analogue converge only like <math|N<rsup|-1/4>>. The
+  numbers are pre-asymptotic; uniformity in the mesh comes from the proofs,
+  not from them. The form bounds of Theorem<nbsp><reference|thm:one-loop>(1)
+  were also tested against adversarially optimized backgrounds; pointwise
+  substitutes for them fail near spikes, which is why the proof goes through
   Lemma<nbsp><reference|lem:scale>.
 
   <paragraph|Expected route> Every term of <math|S<rsub|j>> and of its
@@ -1289,11 +1317,14 @@
   root or between two killed lines. Three points remain to be organized: a
   general reduction lemma for graphs of order <math|j>, choosing the
   sandwiches so that no simple line is left over; the two-point subgraphs
-  with more than three lines between two vertices, which are superficially
-  divergent at three loops for <math|\<sigma\>\<less\>0.9> and must be
-  handled with their counterterms, like the sunset; and (L2), which adds one
-  vertex to each graph and at order two should follow from the same rules,
-  but is not written here.
+  with more than three lines between two vertices, whose field-dependent part
+  (one background insertion on four lines) is superficially divergent at
+  three loops for <math|\<sigma\>\<less\>0.9>, that is
+  <math|s\<leqslant\>9/5>, and must be handled with their counterterms (the
+  melon without insertions diverges for every <math|\<sigma\>> but does not
+  depend on the field), like the sunset; and (L2), which adds one vertex to
+  each graph and at order two should follow from the same rules, but is not
+  written here.
 
   <part|Uniqueness><label|part:uniqueness>
 
@@ -1348,8 +1379,13 @@
     <math|<around|\<\|\|\>|G|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>1/q>
     by Lemma<nbsp><reference|lem:elementary>, and
     <math|<around|\<\|\|\>|G*A<rsub|c>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\><around|\<\|\|\>|<wide|G|~><around|\||A<rsub|c>|\|>|\<\|\|\>>\<leqslant\>c*g<rsub|q>>
-    by Kato domination and (L1); for <math|\<Theta\><rsup|\<cal-A\>><rsub|j>>
-    use <math|G*\<Theta\><rsup|\<cal-A\>><rsub|j>=<around|(|I-G*H|)>*C*\<Theta\><rsup|\<cal-A\>><rsub|j>>
+    by Kato domination and (L1), where the mass part uses
+    <math|<around|\||\<mu\><rsub|1>|\|>/q\<leqslant\><around|\||r|\|>/q+c*g<rsub|q>\<leqslant\><around|(|1+c|)>*g<rsub|q>>
+    by <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>, and
+    the factors <math|\<frak-l\><rsub|q><rsup|D>> are absorbed since
+    <math|g<rsub|q><rsup|j-1>*\<frak-l\><rsub|q><rsup|D>> is bounded for
+    <math|j\<geqslant\>2>; for <math|\<Theta\><rsup|\<cal-A\>><rsub|j>> use
+    <math|G*\<Theta\><rsup|\<cal-A\>><rsub|j>=<around|(|I-G*H|)>*C*\<Theta\><rsup|\<cal-A\>><rsub|j>>
     and <math|<around|\<\|\|\>|G*H|\<\|\|\>>\<leqslant\>3>. The propagator
     bound follows as <hlink|[FQ, (7.12)]|fractional-phi4-full-space.tm#thm:closure>:
     <math|<around|\<\|\|\>|<math-ss|A><rsub|t>|\<\|\|\>>\<leqslant\><around|(|1+c*g<rsub|t>|)>/t>
@@ -1395,8 +1431,10 @@
       </equation>
 
       <item><math|\<Phi\><rsub|q>> converges in law, locally in
-      <math|H<rsup|-\<rho\>>>, to a field <math|\<Phi\><rsub|\<infty\>>> as
-      <math|q\<to\>\<infty\>> (terminal identification).
+      <math|H<rsup|-\<rho\>>> for some <math|\<rho\>\<gtr\>3/2> (the space of
+      <hlink|[FQ, Section<nbsp>1]|fractional-phi4-full-space.tm#intro:construction>),
+      to a field <math|\<Phi\><rsub|\<infty\>>> as <math|q\<to\>\<infty\>>
+      (terminal identification).
     </enumerate>
   </definition>
 
@@ -1422,9 +1460,9 @@
   Let <math|<around|(|\<Phi\><rsup|i>,Z<rsup|i>|)>>, <math|i=1,2>, be two
   members of the class driven by the same noise <math|B> in a common
   filtration; Section<nbsp><reference|sec:coupling-laws> shows how to produce
-  them from two laws. Put <math|h=\<Phi\><rsup|1>-\<Phi\><rsup|2>>,
+  them from two laws. Put <math|\<eta\>=\<Phi\><rsup|1>-\<Phi\><rsup|2>>,
   <math|\<varrho\>=R<rsup|1>-R<rsup|2>>, <math|v=C<rsub|q>*\<varrho\>=Z<rsup|1>-Z<rsup|2>>
-  and <math|\<Phi\><rsup|\<theta\>>=\<Phi\><rsup|2>+\<theta\>*h>,
+  and <math|\<Phi\><rsup|\<theta\>>=\<Phi\><rsup|2>+\<theta\>*\<eta\>>,
   <math|R<rsup|\<theta\>>=R<rsup|2>+\<theta\>*\<varrho\>>.
 
   <\lemma>
@@ -1432,17 +1470,17 @@
     <math|\<cal-B\><rsub|q>=<big|int><rsub|0><rsup|1>\<mathD\><rsup|2>U<rsub|q><around|(|\<Phi\><rsup|\<theta\>><rsub|q>|)>\<mathd\>\<theta\>>,
 
     <\equation*>
-      \<mathd\>h=C<rsup|2>*<around|(|-\<cal-B\>*h+\<varrho\>|)>\<mathd\>q,<space|2em>\<mathd\>\<varrho\>=<around|(|\<cal-B\>*C<rsup|2>*\<varrho\>+\<cal-K\>*h|)>\<mathd\>q+\<mathd\>N,
+      \<mathd\>\<eta\>=C<rsup|2>*<around|(|-\<cal-B\>*\<eta\>+\<varrho\>|)>\<mathd\>q,<space|2em>\<mathd\>\<varrho\>=<around|(|\<cal-B\>*C<rsup|2>*\<varrho\>+\<cal-K\>*\<eta\>|)>\<mathd\>q+\<mathd\>N,
     </equation*>
 
     <\equation*>
-      \<cal-K\>*h=<big|int><rsub|0><rsup|1><around*|(|-\<mathD\>\<cal-P\>*f<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h|]>+\<mathD\><rsup|3>U<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h,\<cdot\>,C<rsup|2>*R<rsup|\<theta\>>|]>|)>\<mathd\>\<theta\>,
+      \<cal-K\>*\<eta\>=<big|int><rsub|0><rsup|1><around*|(|-\<mathD\>\<cal-P\>*f<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|\<eta\>|]>+\<mathD\><rsup|3>U<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|\<eta\>,\<cdot\>,C<rsup|2>*R<rsup|\<theta\>>|]>|)>\<mathd\>\<theta\>,
     </equation*>
 
     and, per unit volume,
 
     <\equation>
-      <label|eq:energy-identity><frac|\<mathd\>|\<mathd\>q><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\><rsub|q>,h<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|q>,v<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>+\<frak-c\><around|(|q|)>,<space|2em>\<frak-c\><around|(|q|)>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<cal-K\>*h<rsub|q>,h<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>.
+      <label|eq:energy-identity><frac|\<mathd\>|\<mathd\>q><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\><rsub|q>,\<eta\><rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|q>,v<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>+\<frak-c\><around|(|q|)>,<space|2em>\<frak-c\><around|(|q|)>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<cal-K\>*\<eta\><rsub|q>,\<eta\><rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>.
     </equation>
   </lemma>
 
@@ -1450,19 +1488,19 @@
     Subtract<nbsp><eqref|eq:class-forward> and<nbsp><eqref|eq:class-backward>
     and differentiate along the straight interpolation in
     <math|<around|(|\<Phi\>,R|)>>; the noise cancels in the forward
-    difference, so <math|h> has finite variation and the product rule has no
-    quadratic covariation. Then <math|\<mathd\><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\>,h|\<rangle\>><space|-0.17em>|\<rangle\>>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<cal-B\>*C<rsup|2>*\<varrho\>+\<cal-K\>*h,h|\<rangle\>><space|-0.17em>|\<rangle\>>+<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\>,C<rsup|2>*<around|(|\<varrho\>-\<cal-B\>*h|)>|\<rangle\>><space|-0.17em>|\<rangle\>>>
+    difference, so <math|\<eta\>> has finite variation and the product rule
+    has no quadratic covariation. Then <math|\<mathd\><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\>,\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<cal-B\>*C<rsup|2>*\<varrho\>+\<cal-K\>*\<eta\>,\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>+<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\>,C<rsup|2>*<around|(|\<varrho\>-\<cal-B\>*\<eta\>|)>|\<rangle\>><space|-0.17em>|\<rangle\>>>
     plus a martingale of mean zero, and the two terms with <math|\<cal-B\>>
     cancel because <math|\<cal-B\>> has a symmetric kernel and <math|C> is
     translation invariant, by the mass-transport identity for jointly
     stationary kernels. The pairings are defined because <math|Z> is bounded
-    and <math|h> has stationary moments; the martingale has mean zero by the
-    moment bounds. Since <math|\<varrho\>=K<rsub|q>*v> is a distribution,
-    <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\>,h|\<rangle\>><space|-0.17em>|\<rangle\>>>
-    means <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|v,K<rsub|q>*h|\<rangle\>><space|-0.17em>|\<rangle\>>>.
-    It is finite: <math|K<rsub|q>\<mathd\>h=<around|(|v-C<rsub|q>*\<cal-B\>*h|)>\<mathd\>q>,
+    and <math|\<eta\>> has stationary moments; the martingale has mean zero
+    by the moment bounds. Since <math|\<varrho\>=K<rsub|q>*v> is a
+    distribution, <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\>,\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>>
+    means <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|v,K<rsub|q>*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>>.
+    It is finite: <math|K<rsub|q>\<mathd\>\<eta\>=<around|(|v-C<rsub|q>*\<cal-B\>*\<eta\>|)>\<mathd\>q>,
     and (L5) bounds the kernel of <math|C<rsub|q>*\<cal-B\>>, so
-    <math|K<rsub|q>*h<rsub|q>> has finite stationary second moments on
+    <math|K<rsub|q>*\<eta\><rsub|q>> has finite stationary second moments on
     compact scale intervals; this also justifies the differentiation of
     <math|e<rsub|q>> in Lemma<nbsp><reference|lem:forward>. The identity of
     the cross terms uses the mass-transport principle, which needs the kernel
@@ -1471,14 +1509,14 @@
 
   <\lemma>
     <dueto|Forward response><label|lem:forward> Let
-    <math|e<rsub|q>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|K<rsub|q>*h<rsub|q>,K<rsub|q>*h<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>/q<rsup|2>>.
+    <math|e<rsub|q>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|K<rsub|q>*\<eta\><rsub|q>,K<rsub|q>*\<eta\><rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>/q<rsup|2>>.
     Then, for <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>,
 
     <\equation*>
       <sqrt|e<rsub|q>>\<leqslant\>exp <around*|(|c*<big|int><rsub|q<rsub|0>><rsup|\<infty\>>g<rsub|t>*<frac|\<mathd\>t|t>|)>*<big|int><rsub|q<rsub|0>><rsup|q><around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|t>,v<rsub|t>|\<rangle\>><space|-0.17em>|\<rangle\>><rsup|1/2><frac|\<mathd\>t|t>,<space|2em><text|hence><space|2em>e<rsub|q>\<leqslant\>c*<space|0.17em>\<cal-J\>/q<rsub|0>,<space|1em>\<cal-J\>=<big|int><rsub|q<rsub|0>><rsup|\<infty\>><around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|t>,v<rsub|t>|\<rangle\>><space|-0.17em>|\<rangle\>>\<mathd\>t.
     </equation*>
 
-    Moreover <math|w=\<mathD\>y<around|[|h|]>> satisfies
+    Moreover <math|w=\<mathD\>y<around|[|\<eta\>|]>> satisfies
     <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|w,<around|(|K+H|)>*w|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>c*<space|0.17em>q*<space|0.17em>e<rsub|q>>.
   </lemma>
 
@@ -1487,16 +1525,21 @@
     <math|K<rsub|q>*C<rsub|q><rsup|2>*K<rsub|q>=I>,
 
     <\equation*>
-      <frac|\<mathd\>e|\<mathd\>q>=-<frac|2|q<rsup|3>><around|\<langle\>|<space|-0.17em><around|\<langle\>|h,K*<around|(|-\<Delta\>|)><rsup|\<sigma\>>*h|\<rangle\>><space|-0.17em>|\<rangle\>>-<frac|2|q<rsup|2>><around|\<langle\>|<space|-0.17em><around|\<langle\>|h,\<cal-B\>*h|\<rangle\>><space|-0.17em>|\<rangle\>>+<frac|2|q<rsup|2>><around|\<langle\>|<space|-0.17em><around|\<langle\>|K*h,v|\<rangle\>><space|-0.17em>|\<rangle\>>.
+      <frac|\<mathd\>e|\<mathd\>q>=-<frac|2|q<rsup|3>><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<eta\>,K*<around|(|-\<Delta\>|)><rsup|\<sigma\>>*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>-<frac|2|q<rsup|2>><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<eta\>,\<cal-B\>*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>+<frac|2|q<rsup|2>><around|\<langle\>|<space|-0.17em><around|\<langle\>|K*\<eta\>,v|\<rangle\>><space|-0.17em>|\<rangle\>>.
     </equation*>
 
     The first term is nonpositive. By Lemma<nbsp><reference|lem:reference>(2),
-    <math|-<around|\<langle\>|<space|-0.17em><around|\<langle\>|h,\<cal-B\>*h|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>c*g<rsub|q><around|\<langle\>|<space|-0.17em><around|\<langle\>|h,K*h|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>c*g<rsub|q>*q*e<rsub|q>>,
-    using the per-volume form of the Schur lemma
-    (Lemma<nbsp><reference|lem:localization>). Hence
+    <math|-<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<eta\>,\<cal-B\>*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>c*g<rsub|q><around|\<langle\>|<space|-0.17em><around|\<langle\>|\<eta\>,K*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>c*g<rsub|q>*q*e<rsub|q>>,
+    per unit volume; this transfer of the form bound of
+    Lemma<nbsp><reference|lem:reference>(2), and of the bound on
+    <math|<around|(|K+A|)><rsup|-1>> used below, needs the localization of
+    the kernel of <math|<math-ss|A><rsub|q>=<around|(|K<rsub|q>+A|)><rsup|-1>>
+    given by (L5) (commute with a cutoff <math|\<chi\><rsub|R>> and use the
+    rooted moments of its kernel), as in Lemma<nbsp><reference|lem:localization>
+    for operators bounded through <math|<wide|G|~><around|\||B|\|>>. Hence
     <math|\<mathd\><sqrt|e>/\<mathd\>q\<leqslant\>c*g<rsub|q>*<sqrt|e>/q+<around|\<langle\>|<space|-0.17em><around|\<langle\>|v,v|\<rangle\>><space|-0.17em>|\<rangle\>><rsup|1/2>/q>
-    and <math|e<rsub|q<rsub|0>>=0>. For <math|w=<around|(|K+A|)><rsup|-1>*K*h>:
-    <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|w,<around|(|K+A|)>*w|\<rangle\>><space|-0.17em>|\<rangle\>>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|K*h,<around|(|K+A|)><rsup|-1>*K*h|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>2<around|\<langle\>|<space|-0.17em><around|\<langle\>|h,K*h|\<rangle\>><space|-0.17em>|\<rangle\>>>
+    and <math|e<rsub|q<rsub|0>>=0>. For <math|w=<around|(|K+A|)><rsup|-1>*K*\<eta\>>:
+    <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|w,<around|(|K+A|)>*w|\<rangle\>><space|-0.17em>|\<rangle\>>=<around|\<langle\>|<space|-0.17em><around|\<langle\>|K*\<eta\>,<around|(|K+A|)><rsup|-1>*K*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>2<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<eta\>,K*\<eta\>|\<rangle\>><space|-0.17em>|\<rangle\>>>
     and <math|K+H\<preceq\>2*<around|(|K+A|)>>.
   </proof>
 
@@ -1545,16 +1588,16 @@
     and
 
     <\equation*>
-      <big|int><rsub|q<rsub|0>><rsup|\<infty\>><around|\||\<frak-c\><around|(|q|)>|\|>\<mathd\>q\<leqslant\>\<theta\><rsub|\<ast\>>*<space|0.17em>\<cal-J\>,<space|2em>\<theta\><rsub|\<ast\>>=<frac|c|q<rsub|0>>*<big|int><rsub|q<rsub|0>><rsup|\<infty\>>\<varkappa\><rsub|q>\<mathd\>q\<leqslant\>c*<around|(|\<ell\>*\<epsilon\>,D|)>*<space|0.17em>\<varkappa\><rsub|q<rsub|0>>.
+      <big|int><rsub|q<rsub|0>><rsup|\<infty\>><around|\||\<frak-c\><around|(|q|)>|\|>\<mathd\>q\<leqslant\>\<kappa\><rsub|\<ast\>>*<space|0.17em>\<cal-J\>,<space|2em>\<kappa\><rsub|\<ast\>>=<frac|c|q<rsub|0>>*<big|int><rsub|q<rsub|0>><rsup|\<infty\>>\<varkappa\><rsub|q>\<mathd\>q\<leqslant\>c*<around|(|\<ell\>*\<epsilon\>,D|)>*<space|0.17em>\<varkappa\><rsub|q<rsub|0>>.
     </equation*>
   </proposition>
 
   <\proof>
     By Lemma<nbsp><reference|lem:defect-identities>, with
-    <math|w<rsup|\<theta\>>=\<mathD\>y<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|h|]>>,
+    <math|w<rsup|\<theta\>>=\<mathD\>y<around|(|\<Phi\><rsup|\<theta\>>|)><around|[|\<eta\>|]>>,
 
     <\equation*>
-      <around|\<langle\>|\<mathD\>\<cal-P\>*f<around|[|h|]>,h|\<rangle\>>=-\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<cal-A\>><around|[|w,w|]>-\<mathD\><rsup|3>\<cal-A\><around*|[|w,w,C*\<cal-P\>*f|]>,<space|2em>\<mathD\><rsup|3>U*<around|[|h,h,C<rsup|2>*R<rsup|\<theta\>>|]>=\<mathD\><rsup|3>\<cal-A\><around*|[|w,w,<math-ss|A>Z<rsup|\<theta\>>|]>.
+      <around|\<langle\>|\<mathD\>\<cal-P\>*f<around|[|\<eta\>|]>,\<eta\>|\<rangle\>>=-\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<cal-A\>><around|[|w,w|]>-\<mathD\><rsup|3>\<cal-A\><around*|[|w,w,C*\<cal-P\>*f|]>,<space|2em>\<mathD\><rsup|3>U*<around|[|\<eta\>,\<eta\>,C<rsup|2>*R<rsup|\<theta\>>|]>=\<mathD\><rsup|3>\<cal-A\><around*|[|w,w,<math-ss|A>Z<rsup|\<theta\>>|]>.
     </equation*>
 
     The third slots are bounded in supremum norm by
@@ -1588,22 +1631,22 @@
     <math|\<cal-J\>\<less\>\<infty\>> by<nbsp><eqref|eq:Z-deterministic>,
     since <math|<around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|q>,v<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>\<leqslant\>4*c<rsup|2>*r<rsub|q><rsup|2>*\<varkappa\><rsub|q><rsup|2>>
     is integrable (<math|\<ell\>*\<epsilon\>\<gtr\>1>). The boundary term at
-    <math|q<rsub|0>> vanishes because <math|h<rsub|q<rsub|0>>=0>. At large
-    <math|q>,
+    <math|q<rsub|0>> vanishes because <math|\<eta\><rsub|q<rsub|0>>=0>. At
+    large <math|q>,
 
     <\equation*>
-      <around|\||<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\><rsub|q>,h<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>|\|>=<around|\||<around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|q>,K<rsub|q>*h<rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>|\|>\<leqslant\>2*c*r<rsub|q>*\<varkappa\><rsub|q>*<space|0.17em>q*<space|0.17em>e<rsub|q><rsup|1/2>\<leqslant\>c*<space|0.17em>q<rsup|3/2-\<ell\>*\<epsilon\>>*\<frak-l\><rsub|q><rsup|D>*<around|(|\<cal-J\>/q<rsub|0>|)><rsup|1/2>\<longrightarrow\>0,
+      <around|\||<around|\<langle\>|<space|-0.17em><around|\<langle\>|\<varrho\><rsub|q>,\<eta\><rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>|\|>=<around|\||<around|\<langle\>|<space|-0.17em><around|\<langle\>|v<rsub|q>,K<rsub|q>*\<eta\><rsub|q>|\<rangle\>><space|-0.17em>|\<rangle\>>|\|>\<leqslant\>2*c*r<rsub|q>*\<varkappa\><rsub|q>*<space|0.17em>q*<space|0.17em>e<rsub|q><rsup|1/2>\<leqslant\>c*<space|0.17em>q<rsup|3/2-\<ell\>*\<epsilon\>>*\<frak-l\><rsub|q><rsup|D>*<around|(|\<cal-J\>/q<rsub|0>|)><rsup|1/2>\<longrightarrow\>0,
     </equation*>
 
     by<nbsp><eqref|eq:depth-u>. Integrating<nbsp><eqref|eq:energy-identity>
     over <math|<around|[|q<rsub|0>,\<infty\>|)>> gives
     <math|0=\<cal-J\>+<big|int>\<frak-c\>>, and
     Proposition<nbsp><reference|prop:curvature> gives
-    <math|\<cal-J\>\<leqslant\>\<theta\><rsub|\<ast\>>*\<cal-J\>>. Choose
-    <math|g<rsub|\<ast\>>> so that <math|\<theta\><rsub|\<ast\>>\<less\>1>;
+    <math|\<cal-J\>\<leqslant\>\<kappa\><rsub|\<ast\>>*\<cal-J\>>. Choose
+    <math|g<rsub|\<ast\>>> so that <math|\<kappa\><rsub|\<ast\>>\<less\>1>;
     then <math|\<cal-J\>=0>, so <math|v=0>, hence <math|e\<equiv\>0> by
-    Lemma<nbsp><reference|lem:forward> and <math|h=0>. Finally
-    <math|C<rsup|2>*\<varrho\>=<frac|\<mathd\>h|\<mathd\>q>+C<rsup|2>*\<cal-B\>*h=0>
+    Lemma<nbsp><reference|lem:forward> and <math|\<eta\>=0>. Finally
+    <math|C<rsup|2>*\<varrho\>=<frac|\<mathd\>\<eta\>|\<mathd\>q>+C<rsup|2>*\<cal-B\>*\<eta\>=0>
     gives <math|\<varrho\>=0>.
   </proof>
 
@@ -1729,41 +1772,42 @@
     <associate|auto-19|<tuple|9|13>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-20|<tuple|10|14>>
-    <associate|auto-21|<tuple|11|14>>
-    <associate|auto-22|<tuple|12|16>>
-    <associate|auto-23|<tuple|8|16>>
-    <associate|auto-24|<tuple|9|16>>
+    <associate|auto-21|<tuple|11|15>>
+    <associate|auto-22|<tuple|12|17>>
+    <associate|auto-23|<tuple|8|17>>
+    <associate|auto-24|<tuple|9|17>>
     <associate|auto-25|<tuple|13|17>>
     <associate|auto-26|<tuple|13|17>>
     <associate|auto-3|<tuple|1|2>>
     <associate|auto-4|<tuple|2|2>>
     <associate|auto-5|<tuple|2|3>>
-    <associate|auto-6|<tuple|II|3>>
-    <associate|auto-7|<tuple|3|3>>
-    <associate|auto-8|<tuple|4|4>>
+    <associate|auto-6|<tuple|II|4>>
+    <associate|auto-7|<tuple|3|4>>
+    <associate|auto-8|<tuple|4|5>>
     <associate|auto-9|<tuple|3|5>>
     <associate|bib-FQ|<tuple|FQ|17>>
     <associate|bib-SG|<tuple|SG|17>>
     <associate|def:class|<tuple|10.1|14>>
     <associate|eq:CE|<tuple|3.4|4>>
-    <associate|eq:Z-deterministic|<tuple|10.3|14>>
+    <associate|eq:Z-deterministic|<tuple|10.3|15>>
     <associate|eq:a2|<tuple|1.1|2>>
-    <associate|eq:class-backward|<tuple|10.4|14>>
+    <associate|eq:class-backward|<tuple|10.4|15>>
     <associate|eq:class-forward|<tuple|10.1|14>>
-    <associate|eq:depth-u|<tuple|1.2|2>>
+    <associate|eq:depth-u|<tuple|1.3|2>>
     <associate|eq:energy-identity|<tuple|11.1|15>>
-    <associate|eq:hierarchy|<tuple|4.1|4>>
+    <associate|eq:hierarchy|<tuple|4.1|5>>
     <associate|eq:legendre-identities|<tuple|3.2|4>>
-    <associate|eq:legendre-map|<tuple|3.1|3>>
+    <associate|eq:legendre-map|<tuple|3.1|4>>
     <associate|eq:one-loop|<tuple|4.4|5>>
     <associate|eq:one-loop-derivatives|<tuple|6.1|9>>
     <associate|eq:quadratic-legendre|<tuple|4.5|5>>
-    <associate|eq:scale|<tuple|5.1|6>>
+    <associate|eq:scale|<tuple|5.1|7>>
     <associate|eq:second-variations|<tuple|3.5|4>>
     <associate|eq:selection|<tuple|10.2|14>>
-    <associate|eq:terminal-legendre|<tuple|4.2|4>>
+    <associate|eq:terminal-legendre|<tuple|4.2|5>>
     <associate|eq:truncation-defect|<tuple|4.3|5>>
     <associate|eq:two-loop|<tuple|7.1|10>>
+    <associate|eq:volume|<tuple|1.2|2>>
     <associate|eq:wetterich|<tuple|3.3|4>>
     <associate|hyp:L|<tuple|8.1|12>>
     <associate|lem:defect-identities|<tuple|3.2|4>>
@@ -1771,15 +1815,15 @@
     <associate|lem:elementary|<tuple|5.1|6>>
     <associate|lem:fk|<tuple|5.4|7>>
     <associate|lem:forward|<tuple|11.2|15>>
-    <associate|lem:legendre|<tuple|3.1|3>>
-    <associate|lem:localization|<tuple|11.3|15>>
-    <associate|lem:reference|<tuple|9.1|13>>
-    <associate|lem:scale|<tuple|5.3|6>>
+    <associate|lem:legendre|<tuple|3.1|4>>
+    <associate|lem:localization|<tuple|11.3|16>>
+    <associate|lem:reference|<tuple|9.1|14>>
+    <associate|lem:scale|<tuple|5.3|7>>
     <associate|lem:scale-R|<tuple|5.5|8>>
     <associate|lem:schur|<tuple|5.2|6>>
-    <associate|lem:sunset|<tuple|5.6|8>>
+    <associate|lem:sunset|<tuple|5.6|9>>
     <associate|lem:two-loop-closed|<tuple|7.1|10>>
-    <associate|part:legendre|<tuple|II|3>>
+    <associate|part:legendre|<tuple|II|4>>
     <associate|part:statement|<tuple|I|2>>
     <associate|part:uniqueness|<tuple|III|13>>
     <associate|prop:counterterms|<tuple|4.1|5>>
@@ -1787,22 +1831,22 @@
     <associate|rem:status|<tuple|1.2|3>>
     <associate|sec:calculus|<tuple|5|6>>
     <associate|sec:class|<tuple|10|14>>
-    <associate|sec:coupling|<tuple|11|14>>
-    <associate|sec:coupling-laws|<tuple|12|16>>
+    <associate|sec:coupling|<tuple|11|15>>
+    <associate|sec:coupling-laws|<tuple|12|17>>
     <associate|sec:evidence|<tuple|8|12>>
-    <associate|sec:existence|<tuple|9|16>>
-    <associate|sec:hierarchy|<tuple|4|4>>
-    <associate|sec:legendre|<tuple|3|3>>
+    <associate|sec:existence|<tuple|9|17>>
+    <associate|sec:hierarchy|<tuple|4|5>>
+    <associate|sec:legendre|<tuple|3|4>>
     <associate|sec:one-loop|<tuple|6|9>>
     <associate|sec:reference|<tuple|9|13>>
     <associate|sec:results|<tuple|1|2>>
     <associate|sec:scope|<tuple|13|17>>
     <associate|sec:strategy|<tuple|2|3>>
     <associate|sec:two-loop|<tuple|7|10>>
-    <associate|thm:main|<tuple|1.1|2>>
+    <associate|thm:main|<tuple|1.1|3>>
     <associate|thm:one-loop|<tuple|6.1|9>>
     <associate|thm:sync|<tuple|11.5|16>>
-    <associate|thm:two-loop|<tuple|7.2|10>>
+    <associate|thm:two-loop|<tuple|7.2|11>>
   </collection>
 </references>
 
