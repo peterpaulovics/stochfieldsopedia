@@ -90,3 +90,9 @@ check. No error that breaks a claimed proof. Fixed:
 - melon threshold sigma < 0.9 is for the part with one background insertion;
 - notation: Laplace time tau (was r) in Lemma 5.4, difference field eta
   (was h) in Section 11, curvature constant kappa_* (was theta_*).
+Follow-up to A4: the remark on [FQ, Lemma 6.2] was refined. In [FQ] the
+constants may depend on m, so the zero mode is absorbed for L >= 1 and the
+claim there is correct; a note after Lemma 6.2 and in Section 7.1 of [FQ]
+now says that the constant depends on m through the zero mode and is
+m-independent when L^3 q0^(2-eps) >= 1. Here c_2 must not depend on q0,
+hence (1.2).

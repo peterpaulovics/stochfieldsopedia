@@ -190,8 +190,9 @@
   </equation>
 
   which include all large volumes; every bound below is uniform over them.
-  (The uniformity in <math|L\<geqslant\>1> claimed in [FQ, Lemma<nbsp>6.2]
-  needs the same restriction when <math|q<rsub|0>\<less\>1>.) Kernels are
+  (In [FQ], whose constants may depend on <math|m>, the zero mode is absorbed
+  for <math|L\<geqslant\>1> with a constant depending on <math|q<rsub|0>>;
+  here <math|c<rsub|2>> must not depend on <math|q<rsub|0>>.) Kernels are
   taken with respect to the physical spatial measure, as in [FQ]. For an
   operator <math|B> with matrix-valued kernel <math|B*<around|(|x,z|)>> we
   write <math|<around|\||B|\|>> for the scalar kernel
@@ -1766,45 +1767,45 @@
     <associate|auto-13|<tuple|6|9>>
     <associate|auto-14|<tuple|7|10>>
     <associate|auto-15|<tuple|8|12>>
-    <associate|auto-16|<tuple|6|13>>
+    <associate|auto-16|<tuple|6|12>>
     <associate|auto-17|<tuple|7|13>>
     <associate|auto-18|<tuple|III|13>>
     <associate|auto-19|<tuple|9|13>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-20|<tuple|10|14>>
-    <associate|auto-21|<tuple|11|15>>
-    <associate|auto-22|<tuple|12|17>>
-    <associate|auto-23|<tuple|8|17>>
-    <associate|auto-24|<tuple|9|17>>
+    <associate|auto-21|<tuple|11|14>>
+    <associate|auto-22|<tuple|12|16>>
+    <associate|auto-23|<tuple|8|16>>
+    <associate|auto-24|<tuple|9|16>>
     <associate|auto-25|<tuple|13|17>>
     <associate|auto-26|<tuple|13|17>>
     <associate|auto-3|<tuple|1|2>>
     <associate|auto-4|<tuple|2|2>>
     <associate|auto-5|<tuple|2|3>>
-    <associate|auto-6|<tuple|II|4>>
-    <associate|auto-7|<tuple|3|4>>
-    <associate|auto-8|<tuple|4|5>>
+    <associate|auto-6|<tuple|II|3>>
+    <associate|auto-7|<tuple|3|3>>
+    <associate|auto-8|<tuple|4|4>>
     <associate|auto-9|<tuple|3|5>>
     <associate|bib-FQ|<tuple|FQ|17>>
     <associate|bib-SG|<tuple|SG|17>>
     <associate|def:class|<tuple|10.1|14>>
     <associate|eq:CE|<tuple|3.4|4>>
-    <associate|eq:Z-deterministic|<tuple|10.3|15>>
+    <associate|eq:Z-deterministic|<tuple|10.3|14>>
     <associate|eq:a2|<tuple|1.1|2>>
-    <associate|eq:class-backward|<tuple|10.4|15>>
+    <associate|eq:class-backward|<tuple|10.4|14>>
     <associate|eq:class-forward|<tuple|10.1|14>>
     <associate|eq:depth-u|<tuple|1.3|2>>
     <associate|eq:energy-identity|<tuple|11.1|15>>
-    <associate|eq:hierarchy|<tuple|4.1|5>>
+    <associate|eq:hierarchy|<tuple|4.1|4>>
     <associate|eq:legendre-identities|<tuple|3.2|4>>
     <associate|eq:legendre-map|<tuple|3.1|4>>
     <associate|eq:one-loop|<tuple|4.4|5>>
     <associate|eq:one-loop-derivatives|<tuple|6.1|9>>
     <associate|eq:quadratic-legendre|<tuple|4.5|5>>
-    <associate|eq:scale|<tuple|5.1|7>>
+    <associate|eq:scale|<tuple|5.1|6>>
     <associate|eq:second-variations|<tuple|3.5|4>>
     <associate|eq:selection|<tuple|10.2|14>>
-    <associate|eq:terminal-legendre|<tuple|4.2|5>>
+    <associate|eq:terminal-legendre|<tuple|4.2|4>>
     <associate|eq:truncation-defect|<tuple|4.3|5>>
     <associate|eq:two-loop|<tuple|7.1|10>>
     <associate|eq:volume|<tuple|1.2|2>>
@@ -1816,14 +1817,14 @@
     <associate|lem:fk|<tuple|5.4|7>>
     <associate|lem:forward|<tuple|11.2|15>>
     <associate|lem:legendre|<tuple|3.1|4>>
-    <associate|lem:localization|<tuple|11.3|16>>
-    <associate|lem:reference|<tuple|9.1|14>>
-    <associate|lem:scale|<tuple|5.3|7>>
+    <associate|lem:localization|<tuple|11.3|15>>
+    <associate|lem:reference|<tuple|9.1|13>>
+    <associate|lem:scale|<tuple|5.3|6>>
     <associate|lem:scale-R|<tuple|5.5|8>>
     <associate|lem:schur|<tuple|5.2|6>>
-    <associate|lem:sunset|<tuple|5.6|9>>
+    <associate|lem:sunset|<tuple|5.6|8>>
     <associate|lem:two-loop-closed|<tuple|7.1|10>>
-    <associate|part:legendre|<tuple|II|4>>
+    <associate|part:legendre|<tuple|II|3>>
     <associate|part:statement|<tuple|I|2>>
     <associate|part:uniqueness|<tuple|III|13>>
     <associate|prop:counterterms|<tuple|4.1|5>>
@@ -1831,12 +1832,12 @@
     <associate|rem:status|<tuple|1.2|3>>
     <associate|sec:calculus|<tuple|5|6>>
     <associate|sec:class|<tuple|10|14>>
-    <associate|sec:coupling|<tuple|11|15>>
-    <associate|sec:coupling-laws|<tuple|12|17>>
+    <associate|sec:coupling|<tuple|11|14>>
+    <associate|sec:coupling-laws|<tuple|12|16>>
     <associate|sec:evidence|<tuple|8|12>>
-    <associate|sec:existence|<tuple|9|17>>
-    <associate|sec:hierarchy|<tuple|4|5>>
-    <associate|sec:legendre|<tuple|3|4>>
+    <associate|sec:existence|<tuple|9|16>>
+    <associate|sec:hierarchy|<tuple|4|4>>
+    <associate|sec:legendre|<tuple|3|3>>
     <associate|sec:one-loop|<tuple|6|9>>
     <associate|sec:reference|<tuple|9|13>>
     <associate|sec:results|<tuple|1|2>>
@@ -1846,7 +1847,7 @@
     <associate|thm:main|<tuple|1.1|3>>
     <associate|thm:one-loop|<tuple|6.1|9>>
     <associate|thm:sync|<tuple|11.5|16>>
-    <associate|thm:two-loop|<tuple|7.2|11>>
+    <associate|thm:two-loop|<tuple|7.2|10>>
   </collection>
 </references>
 

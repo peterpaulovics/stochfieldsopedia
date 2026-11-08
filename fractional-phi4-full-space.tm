@@ -828,6 +828,15 @@
     </equation>
   </lemma>
 
+  On a torus of side <math|L> the diagonal <math|a<rsub|2><around|(|q|)>>
+  contains the zero mode <math|L<rsup|-3>*q<rsup|-2>\<leqslant\>q<rsub|0><rsup|\<vartheta\>-2>*L<rsup|-3>*q<rsup|\<vartheta\>-2>>.
+  For <math|L\<geqslant\>1> it is absorbed in (<reference|eq:free>), with a
+  constant that depends on <math|m> through this term; the constant is
+  independent of <math|m> in the volumes with
+  <math|L<rsup|3>*q<rsub|0><rsup|2-\<vartheta\>>\<geqslant\>1>, and on the
+  infinite lattice there is no zero mode. The other bounds of the lemma have
+  no such term.
+
   We specify the kernel norms because an output-root norm alone is not
   sufficient for composition. Expand a translation-invariant even potential
   as
@@ -1128,7 +1137,9 @@
   Proposition<nbsp><reference|prop:induction> and
   Lemma<nbsp><reference|lem:coeff> use only translation-invariant kernel
   norms and pointwise supremum norms, and a volume factor enters only through
-  the scalar defect.
+  the scalar defect. (The zero mode of <math|a<rsub|2>> on the torus is
+  absorbed for <math|L\<geqslant\>1> with a constant depending on <math|m>,
+  as noted after Lemma<nbsp><reference|lem:free>.)
 
   <subsection|Terminal matching at a fixed cutoff><label|sec:terminal>
 

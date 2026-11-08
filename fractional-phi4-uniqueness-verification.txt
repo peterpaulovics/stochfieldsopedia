@@ -59,3 +59,7 @@ typeset three times, stable, 17 pages, no unresolved references.
 SHA256:
 b5da04384ff7cc0769b993414b403880bb07ea0d6f88be3cfb7f8bd72d439ff9  fractional-phi4-uniqueness.tm
 aee90953eb6d18f4f39b3907305a269903ad65cd8f1bb52a5f556bcf8e976b53  numerics/fractional-phi4-uniqueness/source.tex
+Follow-up (same day): zero-mode note in [FQ] and refined remark here;
+both documents retypeset (stable, no unresolved references).
+823d3e0495d9afbf2b5976817cf7354b6625939b047579ac3edff89468c7237d  fractional-phi4-uniqueness.tm
+ce74af6f4674ecb574dd0bb256eb33807273b125bf3d6c522930c65f98e3f853  fractional-phi4-full-space.tm
