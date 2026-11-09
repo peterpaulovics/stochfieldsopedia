@@ -95,10 +95,19 @@
         in a weighted supremum norm. The rate \(1 / T\) matches the growth of
         the propagator; the quartic field meets it with a polynomial margin
         \(T^{3 / 2 - \ell \varepsilon}\), which is positive exactly because
-        \(\ell \varepsilon > 3 / 2\). Whether the Dyson&ndash;Schwinger
-        equation with a mollified cubic suffices is reduced to a quantitative
-        form of that equation together with a regularization-independence
-        statement, as for the sine&ndash;Gordon field above \(4 \pi\).</font>
+        \(\ell \varepsilon > 3 / 2\). A moment bound on the forecast error in
+        a local Sobolev norm suffices. The Dyson&ndash;Schwinger equation with
+        a mollified cubic leaves the finite part of its mass counterterm free,
+        although the measure determines it. The quartic fields with different
+        mass parameters are distinct (proved here modulo a first-order
+        estimate on the mass dependence of the reference), so the mollified
+        equation can imply the quantitative one for at most one mass
+        parameter, and the open question carries a mass condition: a
+        prescribed finite part of the counterterm, or a prescribed
+        susceptibility. We conjecture, as for the sine&ndash;Gordon field
+        above \(4 \pi\), that a weak regularization independence with a bound
+        without rate suffices; this displaces the open question to the
+        regularization independence.</font>
       </p>
     </div>
     <div class="max-toc">
@@ -115,39 +124,48 @@
       <p>
         Why the regulator is the reference one <span style="margin-left: 5mm"></span> <a href="#auto-3">2</a>
       </p>
+      <p>
+        The mass and the open question <span style="margin-left: 5mm"></span> <a href="#auto-4">3</a>
+      </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Notation and
-        hypotheses</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-4">2</a>
+        hypotheses</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-5">3</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Scale filtering and the field
-        equation at every scale</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-5">3</a>
+        equation at every scale</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">3</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>Reduction to the selected
-        class</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">4</a>
+        class</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">5</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The quantitative renormalized
-        equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">6</a>
+        equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">7</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Remarks</font></b> <span style="margin-left: 5mm"></span>
-        <a href="#auto-8">8</a>
+        <a href="#auto-9">9</a>
       </p>
       <p>
         From the mollifier to the reference regularization <span style="margin-left: 5mm"></span>
-        <a href="#auto-9">8</a>
+        <a href="#auto-10">9</a>
+      </p>
+      <p>
+        The finite part of the mass <span style="margin-left: 5mm"></span> <a href="#auto-11">9</a>
+      </p>
+      <p>
+        Weak regularization independence <span style="margin-left: 5mm"></span> <a href="#auto-12">11</a>
       </p>
       <p>
         Synchronous coupling and the mass counterterm <span style="margin-left: 5mm"></span> <a
-        href="#auto-10">8</a>
+        href="#auto-13">12</a>
       </p>
       <p>
-        Scope <span style="margin-left: 5mm"></span> <a href="#auto-11">8</a>
+        Scope <span style="margin-left: 5mm"></span> <a href="#auto-14">12</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">8</a>
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-15">12</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="fu:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
@@ -249,7 +267,11 @@
         class from the selection identity, and uses It&ocirc;'s formula only
         at finite mesh; the smoothness of the continuum reference in the field
         that the formula needs is not stated there. Only the implication from
-        the quantitative equation to the selected class uses it.
+        the quantitative equation to the selected class uses it. Section <a
+        href="#fu:sec:remarks">6</a> assumes in addition a first-order estimate on the
+        dependence of the reference on its mass parameter (Hypothesis <a href="#fu:hyp:mass">6.2</a>),
+        used only to show that the quartic fields with different mass
+        parameters are distinct.
       </div>
     </p>
     <p>
@@ -266,13 +288,36 @@
         10.5]</a>, and a Dyson&ndash;Schwinger equation with a mollified cubic
         defines the interaction only after averaging. This is the situation of
         the sine&ndash;Gordon field above \(4 \pi\) <a href="sine-gordon-ds-fbsde.html#ds:sec:renorm">[DS, Section
-        11]</a>, and the remedy is the same: the closing hypothesis
+        10]</a>, and the remedy is the same: the closing hypothesis
         regularizes the interaction by the reference force of <a href="fractional-phi4-uniqueness.html">[FQU]</a>
         at the scale of observation. Section <a href="#fu:sec:remarks">6</a> explains what
         separates it from the mollified equation.
       </div>
     </p>
-    <h2 id="auto-4"><a id="fu:sec:notation"></a>2<span style="margin-left: 1em"></span>Notation and hypotheses<span
+    <p>
+      <div style="display: inline">
+        <a id="auto-4"></a>
+      </div>
+      <h5>The mass and the open question.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The masses \(\mu_j\) of the mollified equation (Hypothesis <a href="#fu:hyp:DS">2.2</a>)
+        are free real numbers, but the measure determines them up to \(o (1)\)
+        (Lemma <a href="#fu:lem:mass">6.1</a>), while the reference fixes the mass parameter
+        \(r\). The quartic fields with different mass parameters are distinct
+        (Lemma <a href="#fu:lem:distinct">6.3</a>, under the first-order estimate of Hypothesis
+        <a href="#fu:hyp:mass">6.2</a>), so the implication from the mollified equation to
+        Hypothesis <a href="#fu:hyp:QDS">5.1</a> can hold for at most one \(r\)
+        (Proposition <a href="#fu:prop:one-mass">6.4</a>): the open question carries a mass
+        condition (Remark <a href="#fu:rem:mass">6.5</a>). Two further results bear on it. A
+        moment bound on the forecast error in a local Sobolev norm implies
+        Hypothesis <a href="#fu:hyp:QDS">5.1</a> (Corollary <a href="#fu:cor:sobolev">5.4</a>). And,
+        conjecturally, a weak regularization independence with a bound without
+        rate gives the selected class, as in <a href="sine-gordon-ds-fbsde.html#ds:thm:renorm">[DS, Theorem 10.4]</a>
+        (Conjecture <a href="#fu:conj:wri">6.6</a>); this displaces the open question to the
+        regularization independence, and does not answer it.
+      </div>
+    </p>
+    <h2 id="auto-5"><a id="fu:sec:notation"></a>2<span style="margin-left: 1em"></span>Notation and hypotheses<span
     style="margin-left: 1em"></span></h2>
     <p>
       The operators are those of <a href="fractional-phi4-full-space.html#sec:scales">[FQ, Section 4]</a> on
@@ -326,14 +371,14 @@ J_q . \)</td>
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Hypothesis <class style="font-style: normal">2.2</class>.
         </strong><i><class style="font-style: normal"><strong>(Dyson&ndash;Schwinger equation)
-        </strong></class><a id="fu:hyp:DS"></a>Let \(\rho_j\) be a smooth approximate
-        identity, \(\varphi_j = \rho_j \varphi\), and let \(\mu_j\) be real
-        numbers. Put \(F_j (\varphi) = - (\lambda | \varphi_j |^2 \varphi_j +
-        \mu_j \varphi_j)\). For every cylindrical \(G\) and compactly
-        supported smooth \(h\), the limit \(\ell_h (G) = \lim_{j \to \infty}
-        \mathbb{E}_{\nu} [G (\varphi) \langle h, F_j
-(\varphi) \rangle]\)
-        exists and</i>
+        </strong></class><a id="fu:hyp:DS"></a>Let \(\rho_j\) be a smooth compactly
+        supported approximate identity, \(\varphi_j = \rho_j \varphi\), and
+        let \(\mu_j\) be real numbers. Put \(F_j (\varphi) = - (\lambda |
+        \varphi_j |^2 \varphi_j + \mu_j \varphi_j)\). For every cylindrical
+        \(G\) and compactly supported smooth \(h\), the limit \(\ell_h (G) =
+        \lim_{j \to \infty} \mathbb{E}_{\nu} [G (\varphi) \langle h,
+        F_j
+(\varphi) \rangle]\) exists and</i>
       </p>
       <div style="margin-bottom: 1em">
         <i><table width="100%">
@@ -368,7 +413,7 @@ J_q . \)</td>
       enters the identification of Theorem <a href="#fu:thm:scale">3.6</a> and the remarks of
       Section <a href="#fu:sec:remarks">6</a>.
     </p>
-    <h2 id="auto-5"><a id="fu:sec:filtering"></a>3<span style="margin-left: 1em"></span>Scale filtering and the field
+    <h2 id="auto-6"><a id="fu:sec:filtering"></a>3<span style="margin-left: 1em"></span>Scale filtering and the field
     equation at every scale<span style="margin-left: 1em"></span></h2>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -562,7 +607,7 @@ C_T P_q = C_T  (K_q \psi_q -
       arbitrary measure: the force at scale \(q\) has, against the past, the
       averages of the interaction term of the equation of \(\nu\).
     </p>
-    <h2 id="auto-6"><a id="fu:sec:reduction"></a>4<span style="margin-left: 1em"></span>Reduction to the selected
+    <h2 id="auto-7"><a id="fu:sec:reduction"></a>4<span style="margin-left: 1em"></span>Reduction to the selected
     class<span style="margin-left: 1em"></span></h2>
     <p>
       Let \(g_{q_0} < g_1\) and let \(U_q\), \(f_q = - \mathrm{D} U_q\),
@@ -788,7 +833,7 @@ x\mathbb{E} [\| \psi_T \|_{w_0^3} \mid
       0\) along almost every \(T\); since the limit \(\Lambda_q (h)\) exists,
       it vanishes for every \(q\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
-    <h2 id="auto-7"><a id="fu:sec:qds"></a>5<span style="margin-left: 1em"></span>The quantitative renormalized
+    <h2 id="auto-8"><a id="fu:sec:qds"></a>5<span style="margin-left: 1em"></span>The quantitative renormalized
     equation<span style="margin-left: 1em"></span></h2>
     <p>
       The selection identity needs the terminal identification against the
@@ -981,10 +1026,99 @@ w_x^3}  \|Z_T \|_{w_x^3}\). By Lemma <a href="#fu:lem:propagator">4.1</a> and
       equation in the mollified form of Hypothesis <a href="#fu:hyp:DS">2.2</a> is not
       used.
     </p>
-    <h2 id="auto-8"><a id="fu:sec:remarks"></a>6<span style="margin-left: 1em"></span>Remarks<span style="margin-left: 1em"></span></h2>
+    <p>
+      The supremum norm in Hypothesis <a href="#fu:hyp:QDS">5.1</a> is a norm in space,
+      inside an expectation, and it is implied by moments of a local Sobolev
+      norm. Here \(\alpha\) is the exponent of the weights fixed in Section <a
+      href="#fu:sec:notation">2</a>.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">5.4</class>. </strong><i><class
+        style="font-style: normal"><strong>(A sufficient condition in a local Sobolev norm)
+        </strong></class><a id="fu:cor:sobolev"></a>Let \(\nu\) be translation invariant on
+        \(\mathbb{R}^3\) with Hypothesis <a href="#fu:hyp:M">2.1</a>, and \(g_{q_0} <
+        g_1\). Assume that there are \(p > 1 / \alpha\), \(\theta > 3 / p\)
+        and a smooth compactly supported \(\chi\) equal to \(1\) on a
+        neighbourhood of the unit cube \(Q = [0, 1]^3\) such that</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="fu:eq:sobolev"></a>\(\displaystyle \lim \inf_{T \to
+          \infty} T (\mathbb{E}\| \chi Z_T \|^p_{W^{\theta, p}})^{1 /
+p} = 0,
+          \)</td>
+          <td align="right">(5.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>the norm being \(+ \infty\) when \(\chi Z_T \not\in W^{\theta,
+        p}\). Then Hypothesis <a href="#fu:hyp:QDS">5.1</a> holds; hence (c) of Theorem <a
+        href="#fu:thm:qds">5.3</a> holds under Hypothesis <a href="#fu:hyp:ito">4.2</a>, and (d) if
+        moreover \(g_{q_0} < g_{\ast}\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>For \(x \in \mathbb{Z}^3\) put \(Q_x = x
+      + Q\), \(\chi_x = \chi (\cdot - x)\) and \(\omega_x = \sup_{y \in Q_x}
+      w_0 (y)^3\). Since \(w_0 (y)^3 \leqslant c (1 + |y|)^{- 3 \alpha}\) and
+      \(3 \alpha p > 3\), \(S_p = \sum_x \omega_x^p < \infty\). As \(\theta p
+      > 3\), the Sobolev embedding gives \(\sup_{\mathbb{R}^3} |u| \leqslant
+      C_S  \|u\|_{W^{\theta, p}}\) for continuous \(u \in W^{\theta, p}\), and
+      \(\chi_x = 1\) on \(Q_x\). If every \(\chi_x Z_T\) lies in \(W^{\theta,
+      p}\), then \(Z_T\) is a continuous function, its norm in Lemma <a href="#fu:lem:defect">5.2</a>
+      is its weighted supremum, and
+    </p>
+    <center>
+      \(\displaystyle \|Z_T \|_{w_0^3} = \sup_x \sup_{Q_x} w_0^3  |Z_T |
+      \leqslant C_S \sup_x
+\omega_x  \| \chi_x Z_T \|_{W^{\theta, p}}
+      \leqslant C_S  \left( \sum_x
+\omega_x^p \| \chi_x Z_T \|^p_{W^{\theta,
+      p}} \right)^{1 / p} ;\)
+    </center>
+    <p>
+      otherwise the right side is infinite. The record is jointly stationary
+      (Proposition <a href="#fu:prop:reduction">4.3</a>(1)) and the \(W^{\theta, p}\) norm is
+      translation invariant, so \(\mathbb{E} \| \chi_x Z_T \|^p_{W^{\theta,
+      p}} =\mathbb{E} \| \chi Z_T
+\|^p_{W^{\theta, p}}\) for every \(x\). By
+      Jensen's inequality for the concave function \(t \mapsto t^{1 / p}\) and
+      Lemma <a href="#fu:lem:defect">5.2</a>,
+    </p>
+    <center>
+      \(\displaystyle \delta (T) =\mathbb{E} \|Z_T \|_{w_0^3} \leqslant C_S
+      S_p^{1 / p} 
+(\mathbb{E}\| \chi Z_T \|^p_{W^{\theta, p}})^{1 / p},\)
+    </center>
+    <p style="margin-bottom: 1em">
+      and <class style="font-style: normal">(<a href="#fu:eq:sobolev">5.2</a>)</class> gives \(\lim \inf_T T
+      \delta (T) = 0\). The rest is Theorem <a href="#fu:thm:qds">5.3</a>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Remark <class style="font-style: normal">5.5</class>. </strong><a id="fu:rem:lp"></a>The
+      condition is on a Sobolev norm, not on \(L^p\) moments of \(Z_T\). If
+      \(Z_T\) varied only on the length \(T^{- 1 / s}\), in the sense of an
+      inverse (Bernstein) inequality \(\| \chi Z_T \|_{W^{\theta, p}}
+      \leqslant CT^{\theta / s}  \| \tilde{\chi} Z_T
+\|_{L^p}\) with
+      \(\tilde{\chi} = 1\) on the support of \(\chi\), then <class style="font-style: normal">(<a
+      href="#fu:eq:sobolev">5.2</a>)</class> would follow from \(\lim \inf_T T^{1 + \theta /
+      s}  (\mathbb{E}\| \tilde{\chi} Z_T \|^p_{L^p})^{1
+/ p} = 0\): a loss
+      \(T^{\theta / s}\), with \(\theta / s\) just above \(3 / (ps)\), which
+      is small for large \(p\). Such an inequality is a regularity hypothesis
+      on \(Z_T\) at scale \(T\): the smoothing by \(C_T\) does not band-limit
+      \(Z_T\), and nothing above provides it. So the \(L^p\) condition is not
+      known to imply Hypothesis <a href="#fu:hyp:QDS">5.1</a>. In either form the
+      obstruction is not the supremum norm of Hypothesis <a href="#fu:hyp:QDS">5.1</a>: the
+      Dyson&ndash;Schwinger equation gives no known bound on \(Z_T\) in any
+      \(L^p\).
+    </p>
+    <h2 id="auto-9"><a id="fu:sec:remarks"></a>6<span style="margin-left: 1em"></span>Remarks<span style="margin-left: 1em"></span></h2>
     <p>
       <div style="display: inline">
-        <a id="auto-9"></a>
+        <a id="auto-10"></a>
       </div>
       <h5>From the mollifier to the reference regularization.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -1015,18 +1149,407 @@ C_T h, F_j
       \(|x|^{- 3 (3 - s)}\) and is not locally integrable for \(s \leqslant
       2\). The cancellations that make the averaged limit exist are the ones
       that the counterterms of <a href="fractional-phi4-full-space.html#sec:recursion">[FQ, Section 6.3]</a> and the Legendre
-      corrections of the reference organize scale by scale. Whether Hypothesis
-      <a href="#fu:hyp:DS">2.2</a> alone implies Hypothesis <a href="#fu:hyp:QDS">5.1</a> is open, as
-      for the sine&ndash;Gordon field above \(4 \pi\) <a href="sine-gordon-ds-fbsde.html#ds:sec:open">[DS, Section
-      12]</a>.
+      corrections of the reference organize scale by scale. Without a
+      condition on the masses the question is not well posed: they are free in
+      Hypothesis <a href="#fu:hyp:DS">2.2</a>, and, under Hypotheses <a href="#fu:hyp:ito">4.2</a> and
+      <a href="#fu:hyp:mass">6.2</a>, the implication can hold for at most one mass
+      parameter of the reference (Proposition <a href="#fu:prop:one-mass">6.4</a>). Whether
+      Hypothesis <a href="#fu:hyp:DS">2.2</a> with a mass condition (Remark <a href="#fu:rem:mass">6.5</a>)
+      implies Hypothesis <a href="#fu:hyp:QDS">5.1</a> is open, as is the regularization
+      independence for the sine&ndash;Gordon field above \(4 \pi\) <a href="sine-gordon-ds-fbsde.html#ds:sec:open">[DS,
+      Section 13]</a>, where no mass is free.
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-10"></a>
+        <a id="auto-11"></a>
+      </div>
+      <h5>The finite part of the mass.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Hypothesis <a href="#fu:hyp:DS">2.2</a> quantifies the masses \(\mu_j\) as free
+        real numbers. They are nevertheless determined by the measure.
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">6.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(The masses are determined by the measure)
+        </strong></class><a id="fu:lem:mass"></a>Let \(\nu\) satisfy Hypothesis <a href="#fu:hyp:M">2.1</a>,
+        and Hypothesis <a href="#fu:hyp:DS">2.2</a> with an approximate identity
+        \(\rho_j\) and masses \(\mu_j\), and also with the same \(\rho_j\) and
+        masses \(\mu'_j\). Then \(\mu_j - \mu'_j \to 0\). In particular, for a
+        fixed sequence \(\mu^{\circ}_j\) and \(m \in \mathbb{R}\), the classes
+        \(\mathfrak{M} (m)\) of the measures satisfying Hypotheses <a href="#fu:hyp:M">2.1</a>
+        and <a href="#fu:hyp:DS">2.2</a> with \(\rho_j\) and \(\mu_j - \mu^{\circ}_j \to
+        m\) are pairwise disjoint.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>By <class style="font-style: normal">(<a href="#fu:eq:DS">2.2</a>)</class>
+      both limits, \(\ell\) and \(\ell'\), equal \(\ell^{\nu}\) of <class
+      style="font-style: normal">(<a href="#fu:eq:ell-nu">2.3</a>)</class>. The cubic terms of \(F_j\) and
+      \(F'_j\) coincide, so for every cylindrical \(G\) and compactly
+      supported smooth \(h\)
+    </p>
+    <center>
+      \(\displaystyle (\mu_j - \mu'_j) \mathbb{E} [G (\varphi) \langle h,
+      \varphi_j \rangle]
+=\mathbb{E} [G (\varphi) \langle h, F'_j (\varphi) -
+      F_j (\varphi) \rangle]
+\longrightarrow \ell'_h (G) - \ell_h (G) = 0.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Take \(h \neq 0\) and \(G (\varphi) = \arctan \langle h, \varphi
+      \rangle\), a cylindrical function. Since \(\langle h, \varphi_j \rangle
+      = \langle \rho^{\vee}_j \ast h, \varphi \rangle\), with the reflected
+      mollifier, and \(\rho^{\vee}_j \ast h \to h\) in every \(C^k\) with
+      supports in a fixed compact set, Hypothesis <a href="#fu:hyp:M">2.1</a> gives
+      \(\langle h, \varphi_j \rangle \to \langle h, \varphi \rangle\) in \(L^2
+      (\nu)\), hence \(\mathbb{E} [G \langle h, \varphi_j \rangle] \to e
+      =\mathbb{E} [\langle h,
+\varphi \rangle \arctan \langle h, \varphi
+      \rangle] \geqslant 0\). If \(e = 0\), then \(\langle h, \varphi \rangle
+      = 0\) almost surely, so \(G = 0\) almost surely and the right side of
+      <class style="font-style: normal">(<a href="#fu:eq:DS">2.2</a>)</class> vanishes, while its left side
+      is \(\mathbb{E} [\mathrm{D}_h G] = \langle h, h \rangle > 0\). Hence \(e
+      > 0\) and \(\mu_j - \mu'_j \to 0\). If \(\nu \in \mathfrak{M} (m) \cap
+      \mathfrak{M} (m')\), this applied to the two sequences gives \(m =
+      m'\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      So prescribing the finite part of the masses, \(\mu_j - \mu^{\circ}_j
+      \to m\), is a condition on \(\nu\), not on its representation. Which
+      finite part belongs to which quartic field is another matter (Remark <a
+      href="#fu:rem:mass">6.5</a>).
+    </p>
+    <p>
+      In the rest of this section the mass parameter of the reference is shown
+      as a superscript: \(f^r_q\), the Legendre coordinate \(y^r_q (\Phi) =
+      \Phi + C_q f^r_q (\Phi)\) of <a href="fractional-phi4-uniqueness.html#eq:legendre-map">[FQU, (3.1)]</a>, the forecast
+      error \(Z^r_q = \psi_q - y^r_q (\Phi_q)\) (as in the proof of
+      Proposition <a href="#fu:prop:reduction">4.3</a>), and \(\nu_{\text{FQ}} (r)\), the law of
+      <a href="fractional-phi4-uniqueness.html#thm:main">[FQU, Theorem 1.1]</a> with parameter \(r\). Sections <a href="#fu:sec:reduction">4</a>
+      and <a href="#fu:sec:qds">5</a> hold for every \(|r| \leqslant g_{q_0} q_0\), and the
+      constants \(g_1\), \(g_{\ast}\) and \(c\) of <a href="fractional-phi4-uniqueness.html">[FQU]</a> depend
+      only on \(\sigma\), \(n\), \(\ell\) and an upper bound for \(g_{q_0}\)
+      <a href="fractional-phi4-uniqueness.html#rem:scaling">[FQU, Remark 1.2]</a>, not on \(r\). Differentiating \(\Phi = y
+      + C_q \mathrm{D} \mathcal{A}_q (y)\) in \(r\) at fixed \(\Phi\) gives
+      \(\partial_r y^r_q = - A_q (y) \partial_r \mathrm{D} \mathcal{A}_q
+      (y)\). By <a href="fractional-phi4-uniqueness.html#eq:one-loop">[FQU, (4.4)]</a>, the one-loop coefficient has the
+      mass \(\mu_1 (q) = r - \lambda (n + 2) Q_q (0)\) and a remainder \(W_1\)
+      independent of \(r\), so the one-loop part of \(\partial_r \mathrm{D}
+      \mathcal{A}_q (y)\) is \(y\); the orders \(j \geqslant 2\) depend on
+      \(r\) through their anchors and through the hierarchy: for \(j
+      \varepsilon \leqslant 1\) the anchor is \(\mu^{\mathcal{A}}_j (q_0) =
+      r^j q_0^{1 - j}\), while for \(j \varepsilon > 1\) it is at infinity,
+      \(\mu^{\mathcal{A}}_j (\infty) = 0\) <a href="fractional-phi4-uniqueness.html#prop:masses">[FQU, Proposition
+      9.1(2)]</a>, and \(r\) enters only through the hierarchy. At zeroth
+      order in the coupling \(A_q = C_q\) and \(y = \Phi\), so \(y^r_q -
+      y^{r'}_q \approx - (r - r') C_q \Phi\). Put
+    </p>
+    <center>
+      \(\displaystyle c_{\sigma} = (b_s / \pi)^{1 / 2}, \qquad b_s = (2
+      \pi)^{- 3} 
+\int_{\mathbb{R}^3} (1 + |u|^s)^{- 4} \mathrm{d} u.\)
+    </center>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">6.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Mass response of the reference)
+        </strong></class><a id="fu:hyp:mass"></a>Let \(g_{q_0} < g_{\ast}\), \(|r|, |r' |
+        \leqslant g_{q_0} q_0\) and let \(\Phi\) be the scale filtering of
+        \(\nu_{\text{FQ}} (r)\). There is \(\eta < c_{\sigma}\) such that, for
+        \(T \geqslant 2 q_0\),</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="fu:eq:mass-response"></a>\(\displaystyle \mathbb{E} | (y^r_T
+            (\Phi_T) - y^{r'}_T (\Phi_T) + (r - r') C_T \Phi_T) (0)
+            |
+\leqslant \eta |r - r' | T^{- (1 + \varepsilon) / 2} . \)</td>
+            <td align="right">(6.1)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p>
+      First-order perturbation theory gives <class style="font-style: normal">(<a href="#fu:eq:mass-response">6.1</a>)</class>
+      with \(\eta = O (g_{q_0})\): the corrections \(A_T - C_T\), \(y - \Phi\)
+      and the dependence of the orders \(j \geqslant 2\) on \(r\) are each of
+      relative order \(g_{q_0}\) on typical fields. A proof would be the power
+      counting of <a href="fractional-phi4-uniqueness.html#sec:zero">[FQU, Section 9]</a> with one anchor differentiated
+      in \(r\), together with moments of \(\Phi_T\); it is not stated in <a
+      href="fractional-phi4-uniqueness.html">[FQU]</a>, and we assume it. The scale \(T^{- (1 + \varepsilon) /
+      2}\) is that of the Gaussian part of \(C_T \Phi_T\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">6.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Distinct masses give distinct fields)
+        </strong></class><a id="fu:lem:distinct"></a>Let \(g_{q_0} < g_{\ast}\), \(|r|, |r' |
+        \leqslant g_{q_0} q_0\) with \(r \neq r'\), and assume Hypothesis <a
+        href="#fu:hyp:mass">6.2</a>. Then \(\nu_{\text{FQ}} (r) \neq \nu_{\text{FQ}}
+        (r')\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>The Gaussian part.</em> Let \(\Phi\)
+      be the scale filtering of a measure with Hypothesis <a href="#fu:hyp:M">2.1</a>. By
+      Definition <a href="#fu:def:filtering">3.1</a>, \((C_T \Phi_T) (0) = X + Y\) with \(X =
+      (C_T J_T \varphi) (0)\) and \(Y = (C_T^2 B_{\mathcal{R}_T}) (0)\), a
+      centred Gaussian vector independent of \(X\) with covariance \(vI\), \(v
+      =\mathcal{R}_T  (2 \pi)^{- 3}  \int \hat{C}_T (k)^4 \mathrm{d} k\),
+      \(\hat{C}_T (k) = (T + |k|^s)^{- 1}\). The substitution \(k = T^{1 / s}
+      u\) and \(\mathcal{R}_T \geqslant T / 2\) give \(v \geqslant (b_s / 2)
+      T^{1 + 3 / s - 4} = (b_s / 2) T^{- 1 - \varepsilon}\), since \(3 / s = 2
+      - \varepsilon\). For fixed \(x\), \(|x + Y| + |x - Y| \geqslant 2 |Y|\)
+      and \(Y\) is symmetric, so \(\mathbb{E} |x + Y| \geqslant \mathbb{E} |Y|
+      \geqslant \mathbb{E} |Y_1 | = (2 v
+/ \pi)^{1 / 2}\). By independence,
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} | (C_T \Phi_T) (0) | \geqslant c_{\sigma}
+      T^{- (1 + \varepsilon) /
+2}, \qquad T \geqslant 2 q_0 .\)
+    </center>
+    <p>
+      <em>Contradiction.</em> Suppose \(\nu_{\text{FQ}} (r) = \nu_{\text{FQ}}
+      (r') = \nu\). Its scale filtering \(\Phi\), its filtration and its
+      forecast \(\psi\) depend only on \(\nu\). By Theorem <a href="#fu:thm:qds">5.3</a>,
+      (d) implies (c), applied with each of the two references (the proof of
+      this implication gives the selection identity for almost every \(q\)
+      without Hypothesis <a href="#fu:hyp:ito">4.2</a>, and <a href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a> then
+      applies), the records with forecast errors \(Z^r\) and \(Z^{r'}\) lie in
+      the respective selected classes, and <a href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a> gives
+      \(\|Z^r_T \|_{\infty} + \|Z^{r'}_T \|_{\infty} \leqslant 2 cr_T
+      \varkappa_T\) almost surely, for almost every \(T\). Since \(Z^{r'}_T -
+      Z^r_T = y^r_T (\Phi_T) - y^{r'}_T (\Phi_T)\), the Gaussian bound, <class
+      style="font-style: normal">(<a href="#fu:eq:mass-response">6.1</a>)</class> and the triangle inequality give, for
+      almost every \(T \geqslant 2 q_0\),
+    </p>
+    <center>
+      \(\displaystyle (c_{\sigma} - \eta)  |r - r' | T^{- (1 + \varepsilon) /
+      2} \leqslant 2 cr_T
+\varkappa_T = 2 c \gamma^{\ell - 1 / 2} T^{1 / 2 -
+      \ell \varepsilon}
+\mathfrak{l}_T^D .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      As \(\ell \varepsilon > 3 / 2\) and \(\varepsilon \leqslant 1 / 2\), \(-
+      (1 + \varepsilon) / 2 > - 1 > 1 / 2 - \ell \varepsilon\), and letting
+      \(T \to \infty\) gives \(r = r'\), a contradiction.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">6.4</class>.
+        </strong><i><class style="font-style: normal"><strong>(At most one mass parameter)
+        </strong></class><a id="fu:prop:one-mass"></a>Let \(g_{q_0} < g_{\ast}\), assume
+        Hypotheses <a href="#fu:hyp:ito">4.2</a> and <a href="#fu:hyp:mass">6.2</a> for all mass
+        parameters \(|r| \leqslant g_{q_0} q_0\), and let \(\mathcal{S}\) be
+        the set of translation-invariant measures with Hypotheses <a href="#fu:hyp:M">2.1</a>
+        and <a href="#fu:hyp:DS">2.2</a>. If \(\mathcal{S}\) is not empty, there is at
+        most one such \(r\) for which every \(\nu \in \mathcal{S}\) satisfies
+        Hypothesis <a href="#fu:hyp:QDS">5.1</a> for the reference with mass parameter
+        \(r\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>If \(r \neq r'\) both have this property
+      and \(\nu \in \mathcal{S}\), Theorem <a href="#fu:thm:qds">5.3</a>, (a) implies (d),
+      applied with each reference, gives \(\nu = \nu_{\text{FQ}} (r)\) and
+      \(\nu = \nu_{\text{FQ}} (r')\), against Lemma <a href="#fu:lem:distinct">6.3</a>.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Remark <class style="font-style: normal">6.5</class>. </strong><a id="fu:rem:mass"></a>Proposition
+      <a href="#fu:prop:one-mass">6.4</a> does not say that Hypothesis <a href="#fu:hyp:DS">2.2</a> fails to
+      imply Hypothesis <a href="#fu:hyp:QDS">5.1</a>. That would need a measure in
+      \(\mathcal{S}\) outside the class of Hypothesis <a href="#fu:hyp:QDS">5.1</a> for the
+      reference \(r\), such as \(\nu_{\text{FQ}} (r')\) with \(r' \neq r\),
+      and whether \(\nu_{\text{FQ}} (r')\) satisfies Hypothesis <a href="#fu:hyp:DS">2.2</a>
+      is not proved: <a href="fractional-phi4-full-space.html">[FQ]</a> gives its field equation only through a
+      renormalized insertion <a href="fractional-phi4-full-space.html#prop:tested-eom">[FQ, Proposition 10.5]</a>. If it does
+      for two values of \(r'\), the implication fails for every \(r\) (under
+      Hypotheses <a href="#fu:hyp:ito">4.2</a> and <a href="#fu:hyp:mass">6.2</a>). Either way the
+      question must carry a mass condition, in one of two forms.
+    </p>
+    <ul>
+      <li>
+        <p>
+          <em>A prescribed finite part:</em> \(\mu_j - \mu^{\circ}_j (r) \to
+          0\) for an explicit sequence, for instance the mass counterterms of
+          the Legendre hierarchy of <a href="fractional-phi4-uniqueness.html#sec:hierarchy">[FQU, Section 4]</a> computed
+          with the covariance \(\rho_j C \rho_j\) and the anchor \(r\). By
+          Lemma <a href="#fu:lem:mass">6.1</a> this is a condition on \(\nu\); matching it
+          with \(\nu_{\text{FQ}} (r)\) needs \(\nu_{\text{FQ}} (r)\) to
+          satisfy Hypothesis <a href="#fu:hyp:DS">2.2</a> with this sequence, which is not
+          proved.
+        </p>
+      </li>
+      <li>
+        <p>
+          <em>A prescribed susceptibility:</em> \(\int \mathbb{E}_{\nu}
+          [\varphi (0) \cdot \varphi (x)] \mathrm{d} x = n
+\chi_{\text{FQ}}
+          (r)\), a two-point quantity of \(\nu\) at zero momentum. It singles
+          out one \(r\) if \(r \mapsto \chi_{\text{FQ}} (r)\) is injective,
+          which holds at first order, where \(\partial_r \chi_{\text{FQ}}
+          (r)^{- 1} = 1 + O (g_{q_0})\), and is not proved in general.
+        </p>
+      </li>
+    </ul>
+    <p style="margin-bottom: 1em">
+      For the sine&ndash;Gordon field the Wick constant of <a href="sine-gordon-ds-fbsde.html#ds:hyp:DS">[DS,
+      Hypothesis 2.2]</a> is fixed, and no parameter is free.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-12"></a>
+      </div>
+      <h5>Weak regularization independence.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The analogue of <a href="sine-gordon-ds-fbsde.html#ds:thm:renorm">[DS, Theorem 10.4]</a> replaces the rate of
+        Hypothesis <a href="#fu:hyp:QDS">5.1</a> by a weak limit and a bound without rate:
+      </div>
+    </p>
+    <dl>
+      <p>
+        <dt>
+          (WRI)
+        </dt>
+        <dd>
+          <p>
+            weak regularization independence: for every \(s \geqslant q_0\),
+            every cylindrical function \(\xi\) of \((P_t)_{t \leqslant s}\) as
+            in Theorem <a href="#fu:thm:scale">3.6</a> and every compactly supported smooth
+            \(h\), \(\lim_{T \to \infty} \mathbb{E} [\xi \langle h, R_T
+            \rangle] = 0\);
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          (BRF)
+        </dt>
+        <dd>
+          <p>
+            bounded renormalized force: \(\sup_{T \geqslant q_0} T \delta (T)
+            < \infty\), with \(\delta (T) =\mathbb{E} \|Z_T \|_{w_0^3}\) the
+            error of Hypothesis <a href="#fu:hyp:QDS">5.1</a> (Lemma <a href="#fu:lem:defect">5.2</a>).
+          </p>
+        </dd>
+      </p>
+    </dl>
+    <p>
+      By Theorem <a href="#fu:thm:scale">3.6</a>, \(\mathbb{E} [\xi \langle h, F_T \rangle] =
+      \ell^{\nu}_h (G_{\xi})\) for \(T \geqslant s\), so (WRI) says \(\lim_T
+      \mathbb{E} [\xi \langle h, f_T (\Phi_T) \rangle] =
+      \ell^{\nu}_h
+(G_{\xi})\): the interaction is the averaged limit of the
+      reference force on the observation. Under Hypothesis <a href="#fu:hyp:DS">2.2</a> it
+      reads \(\lim_T \mathbb{E} [\xi \langle h, f_T (\Phi_T) \rangle] = \lim_j
+      \mathbb{E}
+[\xi \langle h, F_j (\varphi) \rangle]\), the analogue of <a
+      href="sine-gordon-ds-fbsde.html#ds:eq:RI">[DS, (10.5)]</a>.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Conjecture <class style="font-style: normal">6.6</class>.
+        </strong><i><class style="font-style: normal"><strong>(Selection from weak regularization
+        independence) </strong></class><a id="fu:conj:wri"></a>There is \(g_2 \in (0,
+        g_1]\) such that, for \(g_{q_0} < g_2\) and every
+        translation-invariant \(\nu\) with Hypotheses <a href="#fu:hyp:M">2.1</a> and <a
+        href="#fu:hyp:ito">4.2</a>, (WRI) and (BRF) imply \(\Lambda \equiv 0\); hence
+        Hypothesis <a href="#fu:hyp:QDS">5.1</a> holds, and \(\nu = \nu_{\text{FQ}}\) if
+        moreover \(g_{q_0} < g_{\ast}\).</i>
+      </p>
+    </div>
+    <p>
+      The converse holds: if \(\Lambda \equiv 0\), <a href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a>
+      gives \(\|Z_T \|_{\infty} \leqslant cr_T \varkappa_T\), hence (BRF), and
+      \(|\mathbb{E}[\xi \langle h, R_T \rangle] | = |\mathbb{E}[\xi \langle
+      K_T h, Z_T
+\rangle] | \leqslant \| \xi \|_{\infty}  (T\|h\|_{L^1} +\|(-
+      \Delta)^{\sigma}
+h\|_{L^1}) cr_T \varkappa_T \to 0\), hence (WRI). The
+      norm in (BRF) is that of Hypothesis <a href="#fu:hyp:QDS">5.1</a>, which asks for
+      \(\lim \inf_T T \delta (T) = 0\); one may instead use a local dual norm
+      at scale \(T\), as in <a href="sine-gordon-ds-fbsde.html#ds:hyp:B">[DS, Hypothesis 10.3]</a>, the supremum
+      of \(| \langle R_T, k \rangle |\) over tests \(k\) supported in the ball
+      \(B (0, 2)\) with \(\sum_{i \leqslant 2} T^{- i / s}  \| \nabla^i
+      k\|_{\infty} \leqslant 1\).
+    </p>
+    <p>
+      <em>No mass condition.</em> In either norm (BRF) excludes the mass
+      shifts, so the conjecture carries no renormalization condition, unlike
+      Proposition <a href="#fu:prop:one-mass">6.4</a>. Indeed, under Hypothesis <a href="#fu:hyp:mass">6.2</a>,
+      the measure \(\nu_{\text{FQ}} (r')\), \(r' \neq r\), has against the
+      reference \(r\) the forecast error \(Z^r_T = Z^{r'}_T + y^{r'}_T
+      (\Phi_T) - y^r_T (\Phi_T)\), and the proof of Lemma <a href="#fu:lem:distinct">6.3</a>
+      gives \(T \delta (T) \geqslant T\mathbb{E} |Z^r_T (0) | \geqslant
+      (c_{\sigma} - \eta) 
+|r - r' | T^{(1 - \varepsilon) / 2} - cTr_T
+      \varkappa_T \to \infty\); heuristically, in the dual norm the shift adds
+      about \((r - r') \Phi_T\) to \(R_T\), whose local norm grows like
+      \(T^{(1 - \varepsilon) / 2}\). The infrared deformations, which at first
+      order are \(Z_q = C_q M \psi_q\) with \(M\) a smoothing symmetric
+      translation-invariant multiplier (for instance with compactly supported
+      symbol, since \(\psi_T\) is rough) and have \(T \delta (T)\) bounded,
+      are excluded by (WRI), since then \(\mathbb{E} [\xi \langle h, R_T
+      \rangle] =\mathbb{E} [\xi \langle Mh, \varphi
+\rangle]\) for \(T
+      \geqslant s\).
+    </p>
+    <p>
+      <em>Route and missing estimates.</em> As in <a href="sine-gordon-ds-fbsde.html#ds:thm:renorm">[DS, Theorem
+      10.4]</a>, write \(\mathcal{U}_{s, t} = C_s K_t +\mathcal{E}_{s, t}\),
+      where \(C_s K_t\) is the propagator with \(A_u\) replaced by \(C_u\) and
+      \(\mathcal{E}_{s, t} = \int_s^t C_s K_u  (A_u - C_u) \mathcal{U}_{u,
+      t}
+\mathrm{d} u\). In the homogeneous identity for \(\Lambda\) between
+      scales \(s < t\), the free part pairs \(K_t \Lambda_t\) with the
+      \(\mathcal{F}_s\)-measurable test \(C_s h\); (WRI) applies to it after
+      approximation by cylindrical sums, the error being controlled by (BRF)
+      and the selected part by <a href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a>. A contraction on
+      \(\sup_t t\mathbb{E} \| \Lambda_t \|\) as in that theorem would then
+      give \(\Lambda \equiv 0\) if \(\|\mathcal{E}_{s, t} \| \leqslant
+      \varepsilon_0 t / s\) pathwise with \(\varepsilon_0 \to 0\) as \(g_{q_0}
+      \to 0\). Two estimates are missing.
+    </p>
+    <ol>
+      <li>
+        <p>
+          Propagator bounds on test functions, in norms of \(\mathcal{C}^2\)
+          type at scale \(t\), the analogue of <a href="sine-gordon-ds-fbsde.html#ds:cor:propagator">[DS, Lemma 7.2 and
+          Corollary 7.3]</a>, giving this bound on \(\mathcal{E}_{s, t}\).
+          Lemma <a href="#fu:lem:propagator">4.1</a> and <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU, Lemma 14.1]</a> bound
+          \(\mathcal{U}_{s, t}\) only on fields, in supremum norms, and \(A_u
+          - C_u\) contains the Hessian \(H (\Phi_u)\) of the quartic term, of
+          size \(\lambda | \Phi_u |^2\), which is small relative to \(u\) on
+          typical fields only, not uniformly.
+        </p>
+      </li>
+      <li>
+        <p>
+          The defect bound in the same norm, the analogue of <a href="sine-gordon-ds-fbsde.html#ds:eq:Rsel">[DS,
+          (10.1)]</a>, to separate \(\Lambda\) from the selected part; <a
+          href="fractional-phi4-uniqueness.html#lem:reference">[FQU, Lemma 14.1(3)]</a> gives it in supremum norm.
+        </p>
+      </li>
+    </ol>
+    <p>
+      The conjecture would not answer the open question: (WRI) is the
+      regularization independence in weak form, and whether Hypothesis <a
+      href="#fu:hyp:DS">2.2</a>, with a mass condition, implies it is the open question,
+      displaced.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-13"></a>
       </div>
       <h5>Synchronous coupling and the mass counterterm.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
-        The coupling identity <a href="sine-gordon-ds-fbsde.html#ds:prop:coupling">[DS, Proposition 11.6]</a> holds here
+        The coupling identity <a href="sine-gordon-ds-fbsde.html#ds:prop:coupling">[DS, Proposition 10.6]</a> holds here
         with the same proof: for two measures with Hypothesis <a href="#fu:hyp:M">2.1</a>
         whose per-unit-volume moments below are finite, glued conditionally
         independently given a common innovation, and \(\eta = \Phi^1 -
@@ -1054,7 +1577,7 @@ C_T h, F_j
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-11"></a>
+        <a id="auto-14"></a>
       </div>
       <h5>Scope.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -1063,14 +1586,22 @@ C_T h, F_j
         estimates behind <a href="fractional-phi4-uniqueness.html#L:Aq">[FQU, Proposition 13.5]</a>, used in Lemma
         <a href="#fu:lem:propagator">4.1</a>. The constants \(g_1\) and \(g_{\ast}\) are those of
         <a href="fractional-phi4-uniqueness.html">[FQU]</a>, and the large-mass condition is the only smallness
-        used. Open are the implication from Hypothesis <a href="#fu:hyp:DS">2.2</a> to
-        Hypothesis <a href="#fu:hyp:QDS">5.1</a>, and a version with an energy
-        (Fisher-information) tail of \(Z\), which would follow the
-        sine&ndash;Gordon pattern but needs a pairing of \(Z_T\) with the
-        transported tests in \(L^2\) rather than in a weighted supremum norm.
+        used. Open are: the implication from Hypothesis <a href="#fu:hyp:DS">2.2</a>,
+        together with a mass condition (a prescribed finite part of the masses
+        \(\mu_j\), or a prescribed susceptibility; Remark <a href="#fu:rem:mass">6.5</a>),
+        to Hypothesis <a href="#fu:hyp:QDS">5.1</a>, which without such a condition can
+        hold, under Hypotheses <a href="#fu:hyp:ito">4.2</a> and <a href="#fu:hyp:mass">6.2</a>, for at
+        most one mass parameter (Proposition <a href="#fu:prop:one-mass">6.4</a>); Conjecture <a
+        href="#fu:conj:wri">6.6</a>, which would reduce it to the weak regularization
+        independence (WRI); the estimate of Hypothesis <a href="#fu:hyp:mass">6.2</a> behind
+        the distinctness of the quartic fields with different masses; and a
+        version with an energy (Fisher-information) tail of \(Z\), which would
+        follow the sine&ndash;Gordon pattern but needs a pairing of \(Z_T\)
+        with the transported tests in \(L^2\) rather than in a weighted
+        supremum norm.
       </div>
     </p>
-    <h2 id="auto-12">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-15">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>

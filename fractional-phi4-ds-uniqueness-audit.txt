@@ -81,3 +81,24 @@ citations confirmed. Findings, all fixed:
 SHA256 (after A2):
   fractional-phi4-ds-uniqueness.tm  600fb6abc67befeab5f6c651cf6e96a5543bf4344599d4260d085e2fe142a985
   fractional-phi4-ds-uniqueness.pdf 63bea313ae10a8fbb1055f2e55594673ab0ef815d9d138ff6fdd02dc19b5ac85
+
+Revision (10 November 2026): the mass and the open question. A research
+note (numerics/fractional-phi4-uniqueness/drafts/ds-legendre-route.md,
+audited) examined a Legendre/parabolic route from the mollified
+Dyson-Schwinger equation to Hypothesis 5.1. The route does not close, but it
+showed that the equation, whose counterterms mu_j are free real numbers, does
+not see the finite mass. Added: Corollary 5.4 (Sobolev sufficient condition
+for Hypothesis 5.1) and Remark 5.5 (an L^p version needs an extra inverse
+inequality); Section 6 "The finite part of the mass": Lemma 6.1 (the mu_j are
+determined by nu up to o(1)), Hypothesis 6.2 (first-order dependence of the
+reference on r; proof sketched, not given), Lemma 6.3 (distinctness of
+nu_FQ(r) under Hypothesis 6.2), Proposition 6.4 (the implication from
+Hypothesis 2.2 to Hypothesis 5.1 holds for at most one r, under Hypotheses
+4.2 and 6.2), Remark 6.5 (falsity not asserted); "Weak regularization
+independence": Conjecture 6.6 (analogue of [DS, Thm 10.4]) with its proved
+converse. Abstract, Section 1 and Scope state the open question with a mass
+condition. Three stale [DS] cross-references corrected; Hypothesis 2.2 now
+asks for a compactly supported approximate identity. Independent check: no
+mathematical error; eight fixes applied (dependence on Hypothesis 6.2 named
+wherever Proposition 6.4 is summarized, wording, a table-of-contents entry).
+12 pages (was 8).

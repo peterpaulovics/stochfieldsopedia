@@ -29,3 +29,8 @@ Addendum (10 November 2026, after audit A2).
 SHA256:
   fractional-phi4-ds-uniqueness.tm  600fb6abc67befeab5f6c651cf6e96a5543bf4344599d4260d085e2fe142a985
   fractional-phi4-ds-uniqueness.pdf 63bea313ae10a8fbb1055f2e55594673ab0ef815d9d138ff6fdd02dc19b5ac85
+
+Addendum (revision, 10 November 2026): 12 pages, stable, no unresolved
+references; HTML 716 formulas, no MathJax errors, no dead internal or
+cross-document links.
+d33b0a2490097928efdccc9a831c6ab5ca045ebfe615429ae28bd5b7a99cd4f8  fractional-phi4-ds-uniqueness.tm
