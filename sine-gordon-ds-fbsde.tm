@@ -1256,28 +1256,49 @@
     Hypothesis<nbsp><reference|ds:hyp:M>. For <math|u\<gtr\>0> the law
     <math|\<nu\><rsub|u>> of <math|\<Phi\><rsub|u>> is absolutely continuous
     with respect to <math|\<mu\><rsub|Q<rsub|u>>>, and its density
-    <math|\<rho\><rsub|u>> satisfies <math|F<rsub|u>=\<mathD\> log
-    \<rho\><rsub|u><around|(|\<Phi\><rsub|u>|)>>, tested against
-    trigonometric polynomials.
+    <math|\<rho\><rsub|u>> satisfies
+
+    <\equation*>
+      F<rsub|u>=\<mathD\> log \<rho\><rsub|u><around|(|\<Phi\><rsub|u>|)>,
+    </equation*>
+
+    tested against trigonometric polynomials.
   </lemma>
 
   <\proof>
     Conditionally on <math|\<varphi\>>, <math|\<Phi\><rsub|u>> is
     <math|N<around|(|J<rsub|u>*\<varphi\>,\<frak-C\><rsub|u>|)>>. By the
     second identity of<nbsp><eqref|ds:eq:identities>,
-    <math|Q<rsub|u><rsup|-1/2>*\<frak-C\><rsub|u>*Q<rsub|u><rsup|-1/2>-1=-J<rsub|u>>
+
+    <\equation*>
+      Q<rsub|u><rsup|-1/2>*\<frak-C\><rsub|u>*Q<rsub|u><rsup|-1/2>-1=-J<rsub|u>
+    </equation*>
+
     is trace class, and <math|<around|\<\|\|\>|Q<rsub|u><rsup|-1/2>*J<rsub|u>*\<varphi\>|\<\|\|\>><rsup|2>=<around|\<langle\>|\<varphi\>,K*e<rsup|-K/u>*\<varphi\>|\<rangle\>>\<less\>\<infty\>>,
     so each conditional law is equivalent to <math|\<mu\><rsub|Q<rsub|u>>> by
     the Feldman\UHájek theorem, and so is the mixture. For cylindrical
     <math|g>, Gaussian integration by parts under
-    <math|\<mu\><rsub|Q<rsub|u>>> gives <math|\<bbb-E\><around|[|g*<around|\<langle\>|h,\<mathD\>
-    log \<rho\><rsub|u>|\<rangle\>>|]>=\<bbb-E\><around|[|g*<around|\<langle\>|Q<rsub|u><rsup|-1>*h,\<Phi\><rsub|u>|\<rangle\>>|]>-\<bbb-E\><around|[|\<mathD\><rsub|h>g|]>>,
+    <math|\<mu\><rsub|Q<rsub|u>>> gives
+
+    <\equation*>
+      \<bbb-E\><around|[|g*<around|\<langle\>|h,\<mathD\> log
+      \<rho\><rsub|u>|\<rangle\>>|]>=\<bbb-E\><around|[|g*<around|\<langle\>|Q<rsub|u><rsup|-1>*h,\<Phi\><rsub|u>|\<rangle\>>|]>-\<bbb-E\><around|[|\<mathD\><rsub|h>g|]>,
+    </equation*>
+
     and conditionally on <math|\<varphi\>>, integration by parts in
     <math|\<zeta\><rsub|u>=\<Phi\><rsub|u>-J<rsub|u>*\<varphi\>> gives
-    <math|\<bbb-E\><around|[|\<mathD\><rsub|h>g|]>=\<bbb-E\><around|[|g*<around|\<langle\>|\<frak-C\><rsub|u><rsup|-1>*h,\<Phi\><rsub|u>-J<rsub|u>*\<varphi\>|\<rangle\>>|]>>.
+
+    <\equation*>
+      \<bbb-E\><around|[|\<mathD\><rsub|h>g|]>=\<bbb-E\><around|[|g*<around|\<langle\>|\<frak-C\><rsub|u><rsup|-1>*h,\<Phi\><rsub|u>-J<rsub|u>*\<varphi\>|\<rangle\>>|]>.
+    </equation*>
+
     Since <math|Q<rsub|u><rsup|-1>-\<frak-C\><rsub|u><rsup|-1>=-C<rsub|u><rsup|-1>>
     and <math|\<frak-C\><rsub|u><rsup|-1>*J<rsub|u>=C<rsub|u><rsup|-1>>, the
-    result is <math|\<bbb-E\><around|[|g*<around|\<langle\>|C<rsub|u><rsup|-1>*h,\<varphi\>-\<Phi\><rsub|u>|\<rangle\>>|]>=\<bbb-E\><around|[|g*<around|\<langle\>|h,F<rsub|u>|\<rangle\>>|]>>.
+    result is
+
+    <\equation*>
+      \<bbb-E\><around|[|g*<around|\<langle\>|C<rsub|u><rsup|-1>*h,\<varphi\>-\<Phi\><rsub|u>|\<rangle\>>|]>=\<bbb-E\><around|[|g*<around|\<langle\>|h,F<rsub|u>|\<rangle\>>|]>.
+    </equation*>
   </proof>
 
   <\lemma>
@@ -1287,8 +1308,11 @@
     <math|h<rprime|'>> and <math|\<tau\>\<gtr\>0>. For <math|T\<geqslant\>
     max <around|(|t,\<tau\>,1|)>>, every field path, and a constant depending
     on <math|t>, <math|\<tau\>> and <math|h<rprime|'>>,
-    <math|<around|\<\|\|\>|\<Sigma\><rsub|T><rsup|-1>*P<rsub|T,t>*h|\<\|\|\>><rsub|\<infty\>>\<leqslant\>
-    C*T>.
+
+    <\equation*>
+      <around|\<\|\|\>|\<Sigma\><rsub|T><rsup|-1>*P<rsub|T,t>*h|\<\|\|\>><rsub|\<infty\>>\<leqslant\>
+      C*T.
+    </equation*>
   </lemma>
 
   <\proof>
@@ -1395,8 +1419,12 @@
     C*t<rsup|1-L*\<delta\>>> pathwise. Uniqueness of the semimartingale
     decomposition of <math|\<Phi\>> in its own filtration, compared
     with<nbsp><eqref|ds:eq:forward> and the injectivity of
-    <math|\<Gamma\><rsub|t>>, gives <math|F<rsub|t>+\<mathD\>
-    U<rsub|t><around|(|\<Phi\><rsub|t>|)>=\<bbb-E\><around|[|R<rsup|<math-up|sel>><rsub|t>\<mid\>\<cal-F\><rsub|t>|]>>,
+    <math|\<Gamma\><rsub|t>>, gives
+
+    <\equation*>
+      F<rsub|t>+\<mathD\> U<rsub|t><around|(|\<Phi\><rsub|t>|)>=\<bbb-E\><around|[|R<rsup|<math-up|sel>><rsub|t>\<mid\>\<cal-F\><rsub|t>|]>,
+    </equation*>
+
     so the <math|R> of<nbsp><eqref|ds:eq:R> obeys the same bound by Jensen's
     inequality for the convex <math|\<cal-A\><rsub|t><rsup|\<ast\>>> norm.
     Now <math|v<rsub|t><around|(|x|)>=<around|\<langle\>|R<rsub|t>,\<Sigma\><rsub|t>*\<delta\><rsub|x>|\<rangle\>>>,
