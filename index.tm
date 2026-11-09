@@ -79,6 +79,14 @@
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
     <with|par-mode|left|Full-space construction at every coupling; uniqueness
     and convergence of the whole family at small rescaled coupling>
+  </cell>>|<row|<cell|<hlink|Sine-Gordon: from the Dyson\USchwinger equation
+  to the FBSDE|sine-gordon-ds-fbsde.tm>>|<cell|torus and plane,
+  <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>>|<\cell>
+    <with|par-mode|left|The Gaussian scale filtering of a measure solves the
+    FBSDE; the Dyson\USchwinger equation identifies its averaged terminal
+    value; selected class below <math|4*\<pi\>> from a free-field coupling,
+    and in the whole range from a Fisher-information tail, which
+    characterizes the sine-Gordon measure at small coupling>
   </cell>>|<row|<cell|<hlink|Scalar Wilson\UFisher
   field|scalar-wilson-fisher.tm>>|<cell|<math|d=3>,
   <math|\<beta\>=<around|(|3+\<varepsilon\>|)>/2>, small
@@ -130,6 +138,26 @@
   rescaled coupling a terminal selection argument gives uniqueness and the
   convergence of the whole family.
 
+  <subsection*|Sine-Gordon: from the Dyson\USchwinger equation to the FBSDE>
+
+  <hlink|The companion account|sine-gordon-ds-fbsde.tm> starts from a measure
+  that satisfies the Dyson\USchwinger equation of the sine-Gordon model and
+  filters it along the heat scales. The filtered process always solves the
+  forward equation with a martingale force, and the Dyson\USchwinger equation
+  identifies the averaged terminal value of that force. Membership in the
+  selected class of the uniqueness theorem follows below <math|4*\<pi\>> from
+  a coupling with the free field, and in the whole subcritical range from a
+  renormalized Fisher-information tail, which at small coupling characterizes
+  the sine-Gordon measure. The field-uniform bounds on the reference
+  potential that these arguments need are derived from the estimates of the
+  sine-Gordon account, and all results hold on the torus and on the plane.
+  Above <math|4*\<pi\>> the question whether the Dyson\USchwinger equation
+  alone gives the Fisher-information tail is reduced to a
+  regularization-independence statement: the equation regularized by the
+  reference potential, with a bounded renormalized force, characterizes the
+  sine-Gordon measure in the whole subcritical range
+  (<hlink|Theorem<nbsp>1.1|sine-gordon-ds-fbsde.tm#ds:thm:main>).
+
   <subsection*|The scalar Wilson\UFisher field at small epsilon>
 
   <hlink|The account|scalar-wilson-fisher.tm> constructs the entire
@@ -169,6 +197,17 @@
     profiles and marked majorants, together with lattice estimates and the
     infinite-volume and continuum limits. The uniqueness of the full-space
     limit at large mass no longer depends on an unproved hypothesis.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|9 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|Sine-Gordon:
+    from the Dyson\USchwinger equation to the FBSDE|sine-gordon-ds-fbsde.tm>>
+
+    A companion to the sine-Gordon account: the Gaussian scale filtering of a
+    measure solving the Dyson\USchwinger equation solves the FBSDE with an
+    averaged terminal condition; regularity or Fisher-information properties
+    of the measure place it in the selected class of the uniqueness theorem.
   </news-item>
 
   <\news-item>
@@ -290,15 +329,15 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|?|1>>
-    <associate|auto-10|<tuple|?|4>>
-    <associate|auto-11|<tuple|?|3>>
+    <associate|auto-10|<tuple|?|3>>
+    <associate|auto-11|<tuple|?|4>>
     <associate|auto-12|<tuple|?|4>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|2>>
     <associate|auto-5|<tuple|?|2>>
     <associate|auto-6|<tuple|?|2>>
-    <associate|auto-7|<tuple|?|2>>
+    <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|3>>
     <associate|bib-BCG26|<tuple|BCG26|4>>
@@ -338,21 +377,25 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
+      <with|par-left|<quote|1tab>|Sine-Gordon: from the Dyson\USchwinger
+      equation to the FBSDE <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-7>>
+
       <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
       epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <no-break><pageref|auto-8>>
 
       <with|par-left|<quote|1tab>|Long-range symplectic fermions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8>>
+      <no-break><pageref|auto-9>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9><vspace|0.2fn>
+      <no-break><pageref|auto-10><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.2fn>
+      <no-break><pageref|auto-11><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

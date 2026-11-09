@@ -1,0 +1,80 @@
+Verification record: From the Dyson-Schwinger equation to the sine-Gordon
+FBSDE (sine-gordon-ds-fbsde.tm)
+
+9 November 2026. First version.
+- Source: written natively in TeXmacs markup (generated from an ASCII
+  source with symbol shorthands, Latin-1/Cork output). Style tuple, page
+  settings and bibliography as the other accounts; key-result around
+  Theorem 1.1; hypotheses as a hide-preamble new-theorem, as in
+  fractional-phi4-uniqueness.tm. Cross-references to the companion account
+  as hlinks [SG, ...] to its labels (37 links; numbers checked against its
+  stored references).
+- Checks: angle brackets balanced per paragraph; no <leq>/<geq>; scan.py: no
+  bare delimiters in maths; nbsp.py: 0 missing; tagcheck: no undefined
+  tags; three typesetting passes in separate processes, last two texts
+  identical, no ?? or [?]; 10 pages; rendered pages inspected.
+- HTML (build-html.sh): 571 formulas render (mathjax-check, no errors), no
+  empty formulas, no dead internal or cross-document links.
+- index.tm: recap row, entry and news item added; retypeset (3 passes, stable,
+  no unresolved references).
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  312995ed0807c1c4a3dd43bd4ae14aad27e0f9474cd92107a83b162742938278
+  sine-gordon-ds-fbsde.pdf 00e8fa74efe7c484c168ed61ecf768365ca3c406ef2fa98d7158bbe5de12ea70
+
+Addendum (9 November 2026, after audit A2): Hypothesis 2.5 replaced by the
+proved Section 7.
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ??
+  or [?]; 12 pages; the new pages rendered and inspected. 54 [SG] links.
+- HTML: 713 formulas render (mathjax-check, no errors); no dead internal or
+  cross-document links. index.tm entry and news item updated (no longer
+  conditional); retypeset, 3 passes stable.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  6d61dddb90b6aa969ef4101c84144b972410334c1fd251069ec47e8abc63ba63
+  sine-gordon-ds-fbsde.pdf 6b3829428c5c63c4110c0afd53bcfa757b11e5598d7e15bae7d44d438ad9de73
+
+Addendum (9 November 2026, after audit A3): extension to the plane.
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ??
+  or [?]; 14 pages; Section 10 rendered and inspected. 62 [SG] links.
+- HTML: 845 formulas render (mathjax-check, no errors); no dead internal or
+  cross-document links. index.tm and the README rows updated (torus and
+  plane); index retypeset, 3 passes stable.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  379cb51294ac0e5c9264e808c4d277c158765bdb44e1dc2681c707bdb4ff2c2e
+  sine-gordon-ds-fbsde.pdf d891477bfc0e0bfba5ee7ff3589d7b9225a6ba0b4b59f0b1c27dce44f3e9a314
+
+Addendum (9 November 2026, after audit A4): Section 11.
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ??
+  or [?]; 17 pages; Section 11 rendered and inspected. 67 [SG] links.
+- HTML: 993 formulas render (mathjax-check, no errors); no dead internal or
+  cross-document links. index.tm entry and the sibling README row updated;
+  index retypeset, 3 passes stable.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  23191826836a5d46024e2052a8661b875ac9327e1a3e345d92d13baf21dcf644
+  sine-gordon-ds-fbsde.pdf 157cd20d510a313d74174341f96999b51b9ac3537915a4860789630b6b89d023
+
+Addendum (9 November 2026, after audit A5).
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ??
+  or [?]; 17 pages. 72 [SG] links, new targets (20.1) and Section 20.
+- HTML: formulas render (mathjax-check, no errors); no dead links.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  b67a3f48ad7037bdd77149340577cc1dad8a8efae3b009359d0ab50436bb1679
+  sine-gordon-ds-fbsde.pdf 4f94e3c5a8e74a28bf27e6153def657113c20bdebf9619c4e944057287fe25d7
+
+Addendum (9 November 2026, after audit A6): Subsection 11.1.
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ??
+  or [?]; 18 pages. 80 [SG] links.
+- HTML: 1121 formulas render (mathjax-check, no errors); no dead links.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  1dec1e56254044bf207069ec755aa1f7adf7b1499d98ef0ed3810f39479b0012
+  sine-gordon-ds-fbsde.pdf 28172c1a929941ebaf8245a12704b842707d8544a0488366befd1a1d40b42d9c

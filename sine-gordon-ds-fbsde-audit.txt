@@ -1,0 +1,216 @@
+Audit record: From the Dyson-Schwinger equation to the sine-Gordon FBSDE
+(sine-gordon-ds-fbsde.tm)
+
+9 November 2026. New companion account of sine-gordon-full-space.tm.
+(A first version was conditional on a Hypothesis 2.5; see Addendum A2.)
+
+Question (from the user): given a measure nu satisfying the Dyson-Schwinger
+equation of massive sine-Gordon (interaction regularized inside the sine,
+Wick renormalized, limit after the average), does its Gaussian scale
+filtering satisfy the sine-Gordon FBSDE?
+
+Audit A1 (the typeset document). An independent referee agent recomputed by
+hand every identity and proof and checked every [SG] citation against the
+labels and stored numbers of sine-gordon-full-space.tm. Verdict: no error
+that breaks a stated result; two gaps and eight imprecisions, all fixed:
+- Theorem 7.2: the continuity claim "F_T has moments in H^{-s'}" was
+  unjustified (F_T is a priori only in H^{-2-s0-eps}). Replaced by the
+  identification F_T = E[F(phi)|F_T] as distributions (Theorem 5.1 with
+  Lemma 7.1 on a countable test family) and contraction of Bochner
+  conditional expectation.
+- Proposition 8.4: the selected record may live on a larger filtration.
+  Added: uniqueness of the semimartingale decomposition gives
+  F_t + DU_t(Phi_t) = E[R^sel_t | F_t], and the (18.1) bound passes to the
+  projection by Jensen (convex A_t^* norm).
+- nu_SG on a fixed torus defined as the T -> infty limit at fixed ell;
+  unit-mass rescaling of Part V stated (m = 1, rescaled g and ell).
+- Proposition 6.1: norms made explicit (force in H^{-2-s0-eps}, propagated
+  test in H^{2+s0+eps}); propagator bound quoted as
+  ||P_{u,t}h||_{A_u} <= G_N ||h||_{A_t}.
+- Theorem 8.3: density argument replaced (trigonometric polynomials are
+  already of the form e^{-K/tau}h'), avoiding circular use of (18.1).
+- Theorem 7.2 and Lemma 8.2: low-scale contributions on [t,1] separated;
+  e_N sums from j = 1.
+- Smallness: Theorems 7.2, 8.3 need the small-g definition of U and its
+  defect/propagator bounds; stated in Section 1 and Section 9.
+- Remark after Corollary 8.5: replaced the misattributed plane energy tail
+  [SG, (13.5)] by the bound from Proposition 8.4.
+- Hypothesis 2.3 remark: the [SG, Theorem 14.1] coupling restated on the
+  torus after rescaling.
+Checked correct by the referee: identities (2.1); Lemma 3.2; Propositions
+4.2, 4.3; Theorem 5.1 (signs agree with F = -DV and with [SG, (13.10)-(13.11)]);
+the Ito computation and sign agreement with [SG, (14.2)-(14.3)]; Lemma 7.1
+(threshold beta^2 < 4 pi, product and embedding, law of (W#, W)); Lemmas
+8.1, 8.2; the averaging in Theorem 8.3; the A_t-norm estimate
+||Sigma_t delta_x||_{A_t} <= C t^{-1}; Corollary 8.5; all cited numbers.
+
+Open items (Section 9 of the account): Hypothesis 2.5; the plane; whether
+the Dyson-Schwinger equation implies Hypothesis 2.4 for 4 pi <= beta^2 < 8 pi;
+small coupling for the characterization.
+
+SHA256 (after A1):
+  sine-gordon-ds-fbsde.tm  312995ed0807c1c4a3dd43bd4ae14aad27e0f9474cd92107a83b162742938278
+  sine-gordon-ds-fbsde.pdf 00e8fa74efe7c484c168ed61ecf768365ca3c406ef2fa98d7158bbe5de12ea70
+
+Addendum A2 (9 November 2026): Hypothesis 2.5 replaced by proofs.
+- The user asked to prove Hypothesis 2.5 (field-uniform bounds on the
+  reference potential: unscaled H^s -> H^s curvature bound down to s = 0,
+  and DU_u - DV_u -> 0 in H^{-s} below 4 pi).
+- Finding: item 1 as stated is likely false for beta^2 >= 6 pi. Beyond
+  first order, D^2 A_j has neutral-pair parts of order 2 - 4 delta that need
+  upsilon input regularity ([SG, Lemma 16.4] is H^upsilon_t -> H^{-upsilon}_t),
+  and the smoothing Gamma only acts on the output. The proofs never needed
+  it: they need sup-norm bounds on smooth inputs.
+- New Section 7 "Bounds on the reference potential", proved from [SG]:
+  Lemma 7.1 (weighted curvature, from [SG, (16.3), Lemma 16.3, Section 17]
+  and a Neumann series for J^{-1}); Lemma 7.2 (sup-norm curvature
+  ||grad^i Gamma_u' D^2U_u k||_inf <= C u^{i/2} e_N(u)/u ||k||_{C^1_u}, by
+  pairing with the weighted Gamma column); Corollary 7.3 (propagator in
+  C^2_u, in Hoelder C^s uniformly in T for s < min(1, 2 delta), smooth on
+  compact intervals); Lemma 7.4 (coefficient moments without the root
+  factor for beta^2 < 4 pi: in the proof of [SG, Lemma 16.2] the factor
+  enters only at the neutral root, margin 2 n delta - 2 > 0); Lemma 7.5
+  (||DU_u - DV_u||_inf <= C(g^2 u^{1-2 delta} + sum_{j>=2} |g|^j u^{1-j delta})).
+- Uses updated: Prop 6.1 (martingale term), Theorem 8.2 (propagator in
+  Hoelder, bare force in sup norm), Lemma 9.2 (sup norm, pairing with
+  ||v_u||_{L^1}), Theorem 9.3, Corollary 9.5, Theorem 1.1, abstract,
+  Section 10. Smallness: g_0(beta), with g_* <= g_0.
+- Audit A2: an independent referee agent checked Section 7 and every changed
+  proof by hand against [SG] (including the full proof and margin table of
+  [SG, Lemma 16.2]) and all 22 [SG] citation numbers. No errors; one minor
+  gap (g_0 must also cover the [SG, Section 18] defect and propagator
+  bounds) and seven imprecisions/typos, all fixed: conjugation of J^{-1}
+  justified on the torus; Corollary 7.3 item 3 input norm C^{max(i,2)};
+  "Given s', fix s" in Theorem 8.2; "the pairing tends to zero"; Hoelder
+  order s < min(1, 2 delta); fields in the domain of the reconstruction;
+  g_* <= g_0 recalled in Theorem 1.1.
+
+SHA256 (after A2):
+  sine-gordon-ds-fbsde.tm  6d61dddb90b6aa969ef4101c84144b972410334c1fd251069ec47e8abc63ba63
+  sine-gordon-ds-fbsde.pdf 6b3829428c5c63c4110c0afd53bcfa757b11e5598d7e15bae7d44d438ad9de73
+
+Addendum A3 (9 November 2026): extension to the plane (small coupling).
+- Requested by the user. New Section 10 "The plane", Theorem 10.1: all
+  results (Props 4.2, 4.3, Thm 5.1; for |g| < g_0 Prop 6.1, Thms 8.2, 9.3;
+  for |g| < g_* Prop 9.4, Cor 9.5) hold on R^2 with Schwartz tests,
+  stationary local moments and the plane selected class and plane nu_SG of
+  [SG, Theorem 14.1]. Theorem 1.1 item 5; abstract and Section 1 updated;
+  the plane removed from the open questions.
+- Lemma 3.2: proof rewritten by the covariance decomposition
+  Phi_s = Q_s Q_t^{-1} Phi_t + Y_s, Y independent of phi and the future;
+  valid on torus and plane.
+- Plane changes: innovation adapted via band-limited tests and extended by
+  isometry; energies per unit volume; Lemma 7.1 with a positive weight
+  power (M(w^b x) = w^b k); Lemma 7.2 and Corollary 7.3 with weights
+  varpi = exp(-c<x>), c < a; chaos statements local with stationarity;
+  Lemma 9.1 replaced by the local score identity (no absolute continuity);
+  Lemma 9.2 in varpi-weighted sup norm; E|X_u| <= C u (int varpi) E|v_u(0)|;
+  compact tests as limits of e^{-K/tau} h; identification of the plane
+  selected law as the scale filtering of the plane nu_SG.
+- Audit A3: an independent referee agent checked Section 10, the new
+  Lemma 3.2 proof and all new [SG] citations. No errors; two overclaims and
+  five imprecisions, all fixed: energy bound of Prop 4.2 and the energy tail
+  after Cor 9.5 per unit volume on the plane; tests k_T in Theorem 8.2
+  bounded in the dual weighted space on the plane; low-scale columns
+  controlled by the weight rate a (not c); the DU term in the h_tau -> h
+  approximation; p large depending on q when summing local chaos bounds;
+  innovation extended to L^2 by isometry; L^2 integrability of the Brownian
+  part of the martingale term by summing Lemma 7.1 over centers.
+
+SHA256 (after A3):
+  sine-gordon-ds-fbsde.tm  379cb51294ac0e5c9264e808c4d277c158765bdb44e1dc2681c707bdb4ff2c2e
+  sine-gordon-ds-fbsde.pdf d891477bfc0e0bfba5ee7ff3589d7b9225a6ba0b4b59f0b1c27dce44f3e9a314
+
+Addendum A4 (9 November 2026): the Dyson-Schwinger equation above 4 pi.
+- Requested by the user: does the DS equation alone give the Fisher tail
+  for 4 pi <= beta^2 < 8 pi? New Section 11 "Above 4 pi: the renormalized
+  Dyson-Schwinger equation"; Theorem 1.1 item 6; Section 12 item 1 updated.
+- Findings. (i) Proposition 11.1: for |g| < g_0, Hypothesis 2.4 (Fisher
+  tail) <=> selection (Lambda = 0), without uniqueness; so for |g| < g_*
+  "DS implies the tail" is uniqueness of DS solutions. (ii) Theorem 11.4:
+  for |g| < g_1(beta) <= g_0 and every beta^2 < 8 pi, the tail <=> the DS
+  equation regularized by the reference potential on the scale-t
+  observation (Hyp 11.2) + a bounded renormalized force without rate
+  (Hyp 11.3). Proof: Lambda solves the homogeneous linear backward
+  equation (11.2); weak terminal vanishing from Hyp 11.2; contraction with
+  epsilon_0 = C G_N sum |g|^j/(j delta) controlling the curvature
+  correction. Corollary 11.5: characterization of nu_SG. (iii) The
+  mollifier DS (Hyp 2.2) + Hyp 11.2 <=> regularization independence (11.4).
+  Below 4 pi it follows from Hyp 2.3; above 4 pi it is open: the reference
+  force differs from the bare force by the degree-one coordinate shift and
+  the Legendre terms j >= 2, of order |g|^j t^{1-j delta}, which do not
+  vanish when j delta <= 1, and DS tested on cylindrical functions gives no
+  control. Whether nu_SG satisfies Hyp 2.2 above 4 pi is not proved in [SG].
+- Audit A4: an independent referee agent checked Section 11 by hand. Sound,
+  nothing circular. One inconsistency (Theorem 1.1 item 6 now requires
+  |g| < min(g_1, g_*)), one inaccurate assertion (only neutral pairs need
+  the root moment; the coordinate shift added), one removable unsourced
+  low-scale constant (contraction now run for s >= 1 and propagated to
+  s < 1 by (11.2); Hyp 11.3 needed only for t >= 1), and imprecisions, all
+  fixed: unproved free-field vanishing claim weakened to an expectation;
+  relation between Hyp 2.2 for nu_SG and (11.4) stated precisely; pathwise
+  version of R^sel; tests in (11.2) restricted; Corollary 11.5 proof via
+  Theorem 11.4; quantifier order; "force" not "forecast"; G_N notation;
+  form of xi; Theorem 11.4 restated as an equivalence.
+
+SHA256 (after A4):
+  sine-gordon-ds-fbsde.tm  23191826836a5d46024e2052a8661b875ac9327e1a3e345d92d13baf21dcf644
+  sine-gordon-ds-fbsde.pdf 157cd20d510a313d74174341f96999b51b9ac3537915a4860789630b6b89d023
+
+Addendum A5 (9 November 2026): full re-audit by one independent referee.
+- Requested by the user ("audit"; one agent). The referee recomputed the
+  whole main chain (Lemma 3.2 to Corollary 11.5) and all [SG] citations.
+  No mathematical error. Findings, all fixed:
+  - typos: orphan line after the epsilon_0 display in Theorem 11.4; garbled
+    sentence in the Section 9 paragraph of the proof of Theorem 10.1;
+  - gap (citation): [SG, Theorem 14.1] states accumulation as ell, T -> inf
+    jointly, not at fixed ell. New paragraph "The sine-Gordon measure on a
+    fixed torus" in Section 1: [SG, Section 20] estimates, incl. (20.1),
+    are uniform in T and volume and its identification argument applies at
+    fixed ell; the limit is in the torus class (one law by Theorem 14.1);
+    nu_SG is its terminal law, with Xi in H^alpha, alpha < 2 delta, by
+    (20.1). Cited in the Hypothesis 2.3 remark and Proposition 9.4;
+  - reference built with the periodic covariance on the torus (Section 7);
+  - coupling convention: smallness refers to the rescaled coupling, the
+    coupling at mass m being m^2 times it;
+  - abstract no longer claims Section 11 on the plane;
+  - Proposition 9.4 states that the scale process of the selected law is
+    the scale filtering of nu_SG (the record's R is a projection);
+  - "not a random distribution under any W + regular" restricted to
+    remainders in C^1, and the open question reworded;
+  - "nu_SG as its only solution" replaced by "every solution equals nu_SG"
+    (nu_SG solving Hyp 2.2 above 4 pi is open);
+  - sign in the below-4-pi remark of Section 11.
+
+SHA256 (after A5):
+  sine-gordon-ds-fbsde.tm  b67a3f48ad7037bdd77149340577cc1dad8a8efae3b009359d0ab50436bb1679
+  sine-gordon-ds-fbsde.pdf 4f94e3c5a8e74a28bf27e6153def657113c20bdebf9619c4e944057287fe25d7
+
+Addendum A6 (9 November 2026): Subsection 11.1, synchronous coupling.
+- Requested by the user: use the scale-by-scale equations (regulator-free
+  at each finite scale) and a synchronous coupling of two solutions.
+  New Subsection 11.1: Proposition 11.6, the exact coupling identity
+  E int_0^T ||Sigma_t (F^1_t - F^2_t)||^2 dt = E<h_T, f_T>, for two
+  solutions glued conditionally independently given a common Brownian
+  motion (immersion; B Brownian and F^i martingales in the joint
+  filtration). Uniqueness follows if liminf of the endpoint term is <= 0.
+  Remarks: formal monotonicity argument for convex interactions; why
+  sine-Gordon needs the reference (bare curvature |g| t^{1-delta},
+  reference-free energy finite only for beta^2 < 4 pi, unsigned endpoint);
+  with the reference the endpoint is the renormalized force at scale T
+  against the coupled difference; the neutral-pair self-energy
+  n^{beta^2/4pi - 1} of the mollified vertex operator.
+- Audit A6: one independent referee. Proposition 11.6 correct. Fixed: the
+  below-4-pi endpoint claim now goes through selection (Theorem 8.2 needs
+  Hyp 2.2 and 2.3); conditional independence step made explicit
+  (B up to t is F^1_t-measurable); B independent of H_t (wording); the
+  martingale property applied mode by mode to the random test; joint
+  filtration renamed H_t (clash with G_t of Prop 4.2); the leftover term
+  is the quadratic curvature term <h, K h> of [SG, Sections 18-19];
+  mollifier scale n^{-1/2} stated for the self-energy exponent; the
+  self-energy described as an L^2 size |g| T^{(1-2 delta)/2}, not as a
+  proved growth of the error.
+
+SHA256 (after A6):
+  sine-gordon-ds-fbsde.tm  1dec1e56254044bf207069ec755aa1f7adf7b1499d98ef0ed3810f39479b0012
+  sine-gordon-ds-fbsde.pdf 28172c1a929941ebaf8245a12704b842707d8544a0488366befd1a1d40b42d9c
