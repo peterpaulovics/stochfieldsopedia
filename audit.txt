@@ -269,3 +269,17 @@ redundant thin space before each converted differential was dropped. Labels,
 references and equation numbers are unchanged. Three genuine typesetting
 passes, text stable, no unresolved references or citations, no undefined
 non-primitive tags; sample pages rendered and inspected.
+
+Review and revision (10 November 2026). Independent review of the whole
+account: no error breaking a stated theorem. Fixed: the zero-mode note after
+Lemma 6.2 (L^{-3}q^{-2} <= q0^{-theta}L^{-3}q^{theta-2}; m-independent when
+L^3 q0^theta >= 1); the L-uniformity argument in Section 7.1 (proofs of
+Lemmas 6.3-6.4 run verbatim with the torus distance; coefficients and
+mu_{N,L} depend on L); Lemma 7.2 states the coefficient asymptotics O_{N,L}
+and mu_j(inf) = 0 for j eps > 1; Lemma 8.4(b) states mesh convergence of
+mu_{j,N}(q) and C_q Theta_{j,N}(q) in L^1 and ||.||_{1,q,zeta'}, zeta' < zeta;
+terminal masses need not converge; Theorem 7.6 for q_* <= q <= t; chi_q via
+the lattice sup; Lemma 15.1 reduced to a remark (direct mixture bound);
+Theorem 2.1 states the lattice convention (h | L, L/h odd, torus
+counterterms mu_{N,L}); equation reference (6.23) in the proof of Prop. 7.7.
+Re-audit: accept; numbering of cited results unchanged. 49 pages, stable.

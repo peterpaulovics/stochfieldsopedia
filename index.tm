@@ -118,7 +118,7 @@
   argument of the sine-Gordon account to the fractional quartic field. It
   builds a reference in Legendre coordinates, where the flowing cubic is the
   tree level, and proves field-uniform bounds for its coefficients at every
-  order (<hlink|Theorem<nbsp>8.1|fractional-phi4-uniqueness.tm#thm:L>) by an
+  order (<hlink|Theorem<nbsp>6.1|fractional-phi4-uniqueness.tm#thm:L>) by an
   induction over the loop order: a calculus for resolvents killed by the
   background, a killing profile that makes the scale integrals converge,
   marked majorants that pair the background weights, and power counting at
@@ -185,6 +185,23 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|revision><next-line><with|font-series|bold|<hlink|Uniqueness
+    of the fractional quartic field at large
+    mass|fractional-phi4-uniqueness.tm>> and
+    <with|font-series|bold|<hlink|the massive fractional quartic
+    field|fractional-phi4-full-space.tm>>
+
+    Both accounts revised after independent reviews. The uniqueness account
+    now proves its mass bounds, the terminal identification and the limiting
+    selection identity itself, so the large-mass threshold does not depend on
+    the mass; it is reorganized, with the explicit low orders in an appendix
+    and a closing proof of the main theorem. The construction account
+    corrects the zero-mode note, the volume-uniformity argument, and states
+    the coefficient asymptotics and their mesh convergence explicitly.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|10 November 2026> \<cdot\>
@@ -330,7 +347,7 @@
   <\collection>
     <associate|auto-1|<tuple|?|1>>
     <associate|auto-10|<tuple|?|3>>
-    <associate|auto-11|<tuple|?|4>>
+    <associate|auto-11|<tuple|?|5>>
     <associate|auto-12|<tuple|?|4>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
@@ -340,8 +357,8 @@
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|3>>
-    <associate|bib-BCG26|<tuple|BCG26|4>>
-    <associate|bib-Gub26|<tuple|Gub26|4>>
+    <associate|bib-BCG26|<tuple|BCG26|5>>
+    <associate|bib-Gub26|<tuple|Gub26|5>>
   </collection>
 </references>
 

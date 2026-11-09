@@ -74,3 +74,14 @@ Addendum (audit A6, 10 November 2026): general induction integrated; typeset
 three times, stable, 46 pages, no unresolved references.
 8bcbe506cf37e399ecf1145996e55af94d9730932585846a19cf07c17b2c1951  fractional-phi4-uniqueness.tm
 ba566541f3d442ffc43638767ddc72f3524a4b244483e3d79665e4155bf5f3cf  numerics/fractional-phi4-uniqueness/source.tex
+
+Addendum (audit A7, 10 November 2026): revised; typeset three times, stable,
+60 pages (construction account 49 pages), no unresolved references.
+4f30114fab7da58965e05979447536970121ca3d769ab875aa32379f3ea02528  fractional-phi4-uniqueness.tm
+a4b1d7f2a7f7eb7f1cd7ebe759d5b9130052ce6c9ce062e02b1292e76af9fffa  numerics/fractional-phi4-uniqueness/source.tex
+b34101bedac0c59a2b36ae6f1be60d79ea02db255f9a8122432aaaaa23b6b445  fractional-phi4-full-space.tm
+Final checksums after the MathJax fixes (four formulas rewritten without
+small text; HTML: 4820 formulas, no errors, no dead links):
+7c68ec87f9e30abdcad37210f8ee82360a295e39308908a4467b5598e9f3f3a1  fractional-phi4-uniqueness.tm
+369c78664498d9c5757e296d1348b8c1d9cd2aa847303243483efac64b86c808  numerics/fractional-phi4-uniqueness/source.tex
+b34101bedac0c59a2b36ae6f1be60d79ea02db255f9a8122432aaaaa23b6b445  fractional-phi4-full-space.tm
