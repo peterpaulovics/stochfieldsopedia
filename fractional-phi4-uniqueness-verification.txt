@@ -97,3 +97,10 @@ built from fig/*.tex); HTML 4589 formulas, no MathJax errors, figures
 exported as PNG.
 b21730394e195395e01a283ae69e68a033966bd3d54713619ba561459c34f8c4  fractional-phi4-uniqueness.tm
 dc697f972af60cd9a763bcb31d45d50170cfac91cb1108a94ac3894daa2aeb93  numerics/fractional-phi4-uniqueness/source.tex
+
+Addendum (Section 16 replaced, 10 November 2026): 57 pages, stable, no
+unresolved references; PDF text checked for the new Section 16 and for the
+absence of the energy identity and of class stationarity; HTML 4642 formulas,
+no MathJax errors, no dead links.
+d8ed1d88e0621206ddc1b7eb9307511837e3911c7f3f991c1b991324c1993e15  fractional-phi4-uniqueness.tm
+9c23e35bb916ec1abff3c9d7a65bf7bc9d32c916239c65ae27073ba3ad09720b  numerics/fractional-phi4-uniqueness/source.tex

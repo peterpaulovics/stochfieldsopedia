@@ -38,9 +38,11 @@ order, on the defect of the truncated hierarchy and on kernel moments, and,
 with lattice heat-kernel estimates uniform in the mesh, the infinite-volume
 and continuum limits of the reference. We then prove that two solutions of
 the scale forward--backward equation in a selected class, driven by the same
-noise, coincide: an exact energy identity, a forward estimate in which
-convexity of the flowing cubic replaces smallness, and a relative curvature
-bound. Together with tightness of the lattice records this shows that the
+noise, coincide, by a contraction in supremum norm: the noise cancels in
+the difference, the averaged inverse Hessian costs only a factor
+$(1+O(g_q\mathfrak l_q^D))/q$, and the selected forecast is Lipschitz in the path with a
+constant summable over scales, a bound proved on tori and passed to the
+continuum. Together with tightness of the lattice records this shows that the
 lattice laws converge, without extracting subsequences, for
 $3/4<\sigma\leqslant1$, a renormalized mass input $|r|\leqslant 3\lambda m^{2-2\epsilon}$ and small rescaled coupling,
 along tori whose side $L$ satisfies the volume condition $L^3m^{4-2\epsilon}\geqslant1$, which
@@ -132,8 +134,9 @@ Proposition~\ref{prop:counterterms} shows that the Legendre hierarchy, with the 
 masses of [FQ], reproduces the counterterms of [FQ], so the Legendre reference describes
 the same lattice laws; Proposition~\ref{prop:masses} bounds its quadratic coefficients
 uniformly in the mesh and the volume, from the anchors of the masses alone, with
-constants that do not depend on $m$. The coupling theorem, Theorem~\ref{thm:sync}, and
-the tightness of the lattice records (Lemma~\ref{lem:tight}) then give the main result;
+constants that do not depend on $m$. The coupling theorem, Theorem~\ref{thm:sync}, a
+contraction in supremum norm showing that two solutions driven by the same noise
+coincide, and the tightness of the lattice records (Lemma~\ref{lem:tight}) then give the main result;
 its proof is assembled in Section~\ref{sec:proof-main}.
 
 \begin{theorem}[Uniqueness at large mass]\label{thm:main}
@@ -168,8 +171,8 @@ heat-kernel bounds of Sections~\ref{sec:calculus} and~\ref{sec:lattice} (functio
 the identities of [FQ] used in Propositions~\ref{prop:counterterms} and~\ref{prop:masses},
 the anchors $\mu_1(q_0)=r$ with $|r|\leqslant g_{q_0}q_0$, and integrals of $g_t^j\mathfrak l_t^D$ in the variable
 $t/q_0$. Every constant in the chain Proposition~\ref{prop:masses}
-$\to$ Theorems~\ref{thm:L} and~\ref{thm:Llim} $\to$ Lemma~\ref{lem:reference} $\to$ Theorem~\ref{thm:sync}, which fixes $g_*$, is of
-this kind. The constants that do depend on $m$, $h$ or $L$ (as in Lemma~\ref{L:dom},
+$\to$ Theorems~\ref{thm:L} and~\ref{thm:Llim} $\to$ Lemma~\ref{lem:reference} $\to$ Theorem~\ref{thm:sync}, which fixes $g_*$
+through $c_3\varkappa_{q_0}<1$, is of this kind. The constants that do depend on $m$, $h$ or $L$ (as in Lemma~\ref{L:dom},
 Lemma~\ref{lem:winding} or Lemma~\ref{lem:tight}) enter only qualitative limits.
 \end{remark}
 
@@ -188,10 +191,11 @@ The argument is that of
 sine-Gordon account}. A reference potential $U_q$ with force $f=-\mathrm{D}U$
 is fixed; along any solution the force error $R=F-f$ and the forecast error
 $Z=C_qR$ obey a backward equation driven by the defect of the reference.
-Two solutions with the same noise are compared through the pairing of their
-differences. Its derivative is the energy of the difference of the forecast
-errors plus a curvature term; the curvature term is small relative to that
-energy, and the boundary terms vanish, so the difference is zero.
+Two solutions with the same noise are compared directly. Here, unlike in the
+sine-Gordon account, the comparison is a contraction in supremum norm: the noise
+cancels in the difference, the forward equation bounds the difference of the
+fields by that of the forecast errors, and the selection identity bounds the
+latter by the former with a small factor, so the difference is zero.
 
 For the quartic interaction the reference must control fields of every size,
 since the bare force grows cubically. The clipped reference of [FQ] is
@@ -1979,7 +1983,7 @@ On $h\mathbb Z^3$, and on every torus uniformly, for $g_{q_0}<g_1$:
 \begin{enumerate}
 \item $\bar{\mathsf A}=(K_q+\bar A)^{-1}=\sum_{n\geqslant0}(-\bar G\bar A_c)^n\bar G$ converges in $\infty\to\infty$ norm and on the
   weighted spaces of [FQ, Section 7.1] with weight order $\leqslant\zeta/2$;
-  $\|\bar{\mathsf A}\|_{\infty\to\infty}\leqslant4/q$, and $\|\mathsf A_q\|_{\infty\to\infty}\leqslant(1+cg_q\mathfrak l_q^{D_1})/q$ if $y_0=y_1$; it is the
+  $\|\bar{\mathsf A}\|_{\infty\to\infty}\leqslant q^{-1}/(1-6\eta)\leqslant(1+24\eta)/q\leqslant4/q$, and $\|\mathsf A_q\|_{\infty\to\infty}\leqslant(1+cg_q\mathfrak l_q^{D_1})/q$ if $y_0=y_1$; it is the
   unique inverse of $K_q+\bar A$ on fields of growth less than $\zeta/2$.
 \item $\sup_x\sum_{x'}|\bar{\mathsf A}|(x,x')\omega_x(x')\leqslant c/q$, and $\bar{\mathsf A}$ is symmetric.
 \item $\mathfrak D:=\bar{\mathsf A}K_q=I-\bar{\mathsf A}\bar A$, and $\sup_x\sum_{x'}|\bar{\mathsf A}\bar A|(x,x')\omega_x(x')\leqslant c$.
@@ -1987,7 +1991,8 @@ On $h\mathbb Z^3$, and on every torus uniformly, for $g_{q_0}<g_1$:
 \end{enumerate}
 \end{proposition}
 \begin{proof}
-(1) Neumann series by \eqref{L:avgbound} and $\|\bar G\|_{\infty\to\infty}\leqslant1/q$; the sharper bound for $y_0=y_1$
+(1) Neumann series by \eqref{L:avgbound} and $\|\bar G\|_{\infty\to\infty}\leqslant1/q$: $\|\bar{\mathsf A}\|\leqslant q^{-1}\sum_n(6\eta)^n$, and
+$1/(1-x)\leqslant1+4x$ on $[0,3/4]$; the sharper bound for $y_0=y_1$
 keeps the factor $\eta\leqslant cg_q\mathfrak l_q^{D_1}$ of the first term. On the weighted spaces, Peetre's
 inequality bounds the ratio of weights by $c\,\omega_x(x')$, and (2) applied to each factor gives
 the same convergence. Uniqueness: if $(K+\bar A)u=0$ with $u$ of growth less than $\zeta/2$, then
@@ -2047,9 +2052,7 @@ and pass to the limit by Propositions~\ref{L:per} and~\ref{L:leg}(2). $U_q$ itse
 extensive; its increments $U_q(\phi+\delta)-U_q(\phi)=-\int_0^1\langle f_q(\phi+\theta\delta),\delta\rangle\mathrm d\theta$ are defined for
 compactly supported $\delta$, which is all that is used. All maps are covariant under
 lattice translations and continuous for pointwise convergence with uniform growth,
-so on a stationary field with polynomially weighted supremum moments they give
-jointly stationary fields with moments of the same kind ($|y|\leqslant|\mathfrak D||\phi|$,
-$|C_qf_q|\leqslant|y|+|\phi|$).
+and they preserve polynomial growth ($|y|\leqslant|\mathfrak D||\phi|$, $|C_qf_q|\leqslant|y|+|\phi|$).
 
 \subsection{The continuum limit}\label{sec:continuum}
 
@@ -2334,7 +2337,7 @@ Let $y^h\to y$ (and $y^h_0\to y_0$, $y^h_1\to y_1$) in $\mathsf Y_\alpha$ and $g
 (1) $C_q\mathrm D\mathcal A_j(q,y^h)\to C_q\mathrm D\mathcal A_j(q,y)$ locally uniformly, with growth $\leqslant c(1+|x|)^{3\alpha}$;
 (2) $\mathsf A^h_q\to\mathsf A_q$, $\bar{\mathsf A}^h\to\bar{\mathsf A}$ and $\mathfrak D^h\to\mathfrak D$ locally in rows and columns, tight of order
 $\zeta/2$; the limits are the unique inverses on fields of growth less than $\zeta/2$ and have the
-moments and bounds of Proposition~\ref{L:Aq};
+moments and bounds of Proposition~\ref{L:Aq}, in particular $\|\bar{\mathsf A}\|_{\infty\to\infty}\leqslant q^{-1}/(1-6\eta)\leqslant(1+24\eta)/q$;
 (3) $C_q\mathrm D^2U_q=\mathsf A_qA$ converges locally in rows, and $C_q\mathcal Pf_q=-\mathsf A_q\mathrm D_y\mathcal D^{\leqslant M}$ locally uniformly.
 \end{proposition}
 \begin{proof}
@@ -2342,7 +2345,8 @@ moments and bounds of Proposition~\ref{L:Aq};
 leg: $\tilde G_q\Psi_j[y]$ converges locally uniformly (Theorem~\ref{F:ind}), and
 $C_q\Psi_j[y]=(I+C_qV)\tilde G_q\Psi_j[y]$; dominated convergence in $\theta$; $\mathcal M_j$ by Lemma~\ref{F:zero}. (2) Neumann
 series of units $GA_i$ with $\||GA_c|\|_{\mathfrak B}\leqslant\eta$ (resp.\ \eqref{L:avgbound}), partial sums by Lemma~\ref{F:alg},
-tightness from the moment bound of Proposition~\ref{L:Aq}(2); uniqueness as there.
+tightness from the moment bound of Proposition~\ref{L:Aq}(2); uniqueness as there. The bounds pass
+by Fatou: for $x$ in a compact $K$, $\int|\bar{\mathsf A}|(x,\cdot)\leqslant\|\bar{\mathsf A}-\bar{\mathsf A}^h\|_K+\|\bar{\mathsf A}^h\|_{\mathfrak B}$, and $h\to0$.
 (3) $\mathsf A_qA=\mathsf A_q(H+\mu^{\mathcal A}+\Psi)+\mathfrak D\,(C_q\Theta^{\mathcal A})$ with $\mathfrak D=\mathsf A_qK_q$ from (2), so the kernel $\Theta^{\mathcal A}$
 never appears undressed; Lemma~\ref{F:alg}, Lemma~\ref{F:zero} and Corollary~\ref{F:L4}.
 \end{proof}
@@ -2683,172 +2687,50 @@ Assume $|r|\leqslant g_{q_0}q_0$. Write $A=H+A_c$ for the Legendre Hessian and
 $\mathsf{A}_q=(K_q+A)^{-1}$. On $\mathbb R^3$ (or on $h\mathbb Z^3$) the reference objects are those of
 Theorem~\ref{thm:Llim}(L5), evaluated on fields of growth at most $\alpha_*$.
 
-\paragraph{Per-unit-volume forms}
-$\Lambda$ is $\mathbb R^3$ or $\Lambda_h$. For jointly stationary random fields $a,b$ with finite second
-moments, $\langle\!\langle a,b\rangle\!\rangle=\mathbb E[a(0)\cdot b(0)]$ (on $\Lambda_h$, the cell average). Fields below are
-jointly stationary with the background $y=y_q(\Phi)$ and with all kernels, which are
-covariant. For a vector field $f$ with $\mathbb E|f(0)|^2<\infty$ put
-\[
-\mathcal E(f)=q\,\mathbb E|f(0)|^2+\tfrac12\mathbb E\!\int\!J(x)|f(x)-f(0)|^2\mathrm dx+\mathbb E[f(0)\cdot H(y(0))f(0)]\in[0,\infty],
-\]
-the per-unit-volume form of $K_q+H$ (sums with $h^3$ on the lattice, $J$ the jump kernel of
-Lemma~\ref{F:J}), $\mathcal E^V$ the same with $V$ in place of $H$, and
-$\mathcal H=\{f:\mathbb E|f|^2<\infty,\ \mathcal E(f)<\infty\}$. Then $\mathcal E^V(|f|)\leqslant\mathcal E(f)$, and $\langle\!\langle f,(K_q+H)f\rangle\!\rangle=\mathcal E(f)$ by
-mass transport for the jump part.
-
 \begin{lemma}[Reference]\label{lem:reference}
 There is $g_1>0$ such that for $g_{q_0}<g_1$ and all $q\geqslant q_0$, with constants independent
 of the mesh, the volume and the field:
 \begin{enumerate}
-\item $K_q+A\succeq\frac12(K_q+H)$ as forms (on finitely supported fields on $h\mathbb Z^3$ and
-  $\mathbb R^3$), and per unit volume $\langle\!\langle f,(K_q+A)f\rangle\!\rangle\geqslant\frac12\mathcal E(f)$ for $f\in\mathcal H$; the map
-  \eqref{eq:legendre-map} is a global diffeomorphism on each torus and a bijection
-  on fields of growth at most $\alpha_*$; $f_q=-\mathrm{D}U_q$ is defined for all such fields;
-\item $\mathrm{D}^2U_q\succeq-c\,g_q\mathfrak l_q^DK_q$, and per unit volume
-  $\langle\!\langle\phi,\mathrm D^2U_q\phi\rangle\!\rangle\geqslant-cg_q\mathfrak l_q^D\langle\!\langle\phi,K_q\phi\rangle\!\rangle$ for jointly stationary $\phi$ with
-  $\mathbb E|\phi|^2+\mathbb E|K_q\phi|^2<\infty$; moreover $\dot y=\mathsf A_qK_q\phi$ satisfies $\mathcal E(\dot y)\leqslant2\langle\!\langle\phi,K_q\phi\rangle\!\rangle$;
+\item on each torus $K_q+A\succeq(1-\eta)(K_q+H)$ as forms, with $\eta=\eta(q)\leqslant1/8$ and $\eta(q)\leqslant cg_q\mathfrak l_q^D$,
+  and the map \eqref{eq:legendre-map} is a global diffeomorphism, smooth in the field; on $h\mathbb Z^3$
+  and $\mathbb R^3$ it is a bijection on fields of growth at most $\alpha_*$; $f_q=-\mathrm{D}U_q$ is defined for all
+  such fields;
 \item $\|\mathsf{A}_q\|_{\infty\to\infty}\leqslant(1+cg_q\mathfrak l_q^{D})/q$, and the propagator
   $\partial_t\mathcal{U}_{q,t}=\mathcal{U}_{q,t}\mathsf{A}_t$, $\mathcal{U}_{q,q}=I$, satisfies $\|\mathcal{U}_{q,t}\|_{\infty\to\infty}\leqslant c\,t/q$;
-\item $\|C_q\mathcal{P}f_q\|_\infty\leqslant c\,r_q\varkappa_q/q$;
-\item for bounded $z$, $|\mathrm{D}^3\mathcal{A}[u,u,z]|\leqslant c(\lambda/q)^{1/2}\|z\|_\infty\langle u,(K_q+H)u\rangle$
-  and $|\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}[u,u]|\leqslant c(\varkappa_q/q)\langle u,(K_q+H)u\rangle$, and the same per unit
-  volume with $\mathcal E(u)$ on the right, for jointly stationary bounded $z$.
+\item $\|C_q\mathcal{P}f_q\|_\infty\leqslant c\,r_q\varkappa_q/q$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-On a torus. (1) By Lemma~\ref{L:eta}, $|\langle u,A_cu\rangle|\leqslant\eta\langle u,(K+H)u\rangle$ with $\eta\leqslant1/8$; the mass
+On a torus. (1) By Lemma~\ref{L:eta}, $|\langle u,A_cu\rangle|\leqslant\eta\langle u,(K+H)u\rangle$ with $\eta\leqslant1/8$, and
+$\eta\leqslant c\,g_q\mathfrak l_q^D$ by the size list of Section~\ref{sec:L3}; the mass
 part uses $|\mu_1(q)|/q\leqslant|r|/q+cg_q\leqslant cg_q$. The functional
 $y\mapsto\mathcal{A}(y)+\frac12\langle y,K_qy\rangle-\langle K_q\phi,y\rangle$ is then strongly convex, so
 \eqref{eq:legendre-map} has a unique solution, smooth in $\phi$.
-(2) $\mathrm{D}^2U=K-K(K+A)^{-1}K$ and $K+A\succeq(1-\eta)K$, so $\mathrm D^2U\succeq-\frac\eta{1-\eta}K$, with
-$\eta\leqslant c\,g_q\mathfrak l_q^D$ by the size list of Section~\ref{sec:L3}.
-(3) Proposition~\ref{L:Aq}(1). For the propagator, $\partial_t\mathcal U_{q,t}=\mathcal U_{q,t}\mathsf A_t$ and
+(2) Proposition~\ref{L:Aq}(1). For the propagator, $\partial_t\mathcal U_{q,t}=\mathcal U_{q,t}\mathsf A_t$ and
 $\|\mathsf A_t\|_{\infty\to\infty}\leqslant(1+cg_t\mathfrak l_t^D)/t$ give, by Gr\"onwall's inequality, $\|\mathcal U_{q,t}\|_{\infty\to\infty}\leqslant\exp\int_q^t(1+cg_u\mathfrak l_u^D)\,\mathrm du/u\leqslant
 (t/q)\exp\bigl(c\int_{q_0}^\infty g_u\mathfrak l_u^D\,\mathrm du/u\bigr)\leqslant c\,t/q$, the last integral being finite since $\epsilon>0$.
-(4) is (L3) and \eqref{eq:CE}. (5) The tree part of $\mathrm{D}^3\mathcal{A}$ is
-$\sum_x z\cdot\mathrm{D}H[u](x)u$, bounded by $6\lambda\sum_x|y||u|^2|z|\leqslant3(\lambda/q)^{1/2}\|z\|_\infty\langle u,(q+V)u\rangle$; the
-other parts are (L2) and (L3) with Lemma~\ref{lem:schur}.
+(3) is (L3) and \eqref{eq:CE}.
 
-On $h\mathbb Z^3$ and $\mathbb R^3$ the form statements hold on finitely supported fields by the same
-proofs, with Lemma~\ref{lem:schur} on $h\mathbb Z^3$ and Lemma~\ref{lem:schur-cont} on $\mathbb R^3$, (3) and (4) by Theorems~\ref{thm:L} and~\ref{thm:Llim} and Fatou, and
-bijectivity by Propositions~\ref{L:leg} and~\ref{F:leg}. The per-unit-volume statements are
-Propositions~\ref{F:15} and~\ref{F:2} below.
+On $h\mathbb Z^3$ and $\mathbb R^3$, (2) and (3) follow by Theorems~\ref{thm:L} and~\ref{thm:Llim} and Fatou, and
+bijectivity by Propositions~\ref{L:leg} and~\ref{F:leg}. Only supremum norms are used on
+$h\mathbb Z^3$ and $\mathbb R^3$: no form bound and no pairing per unit volume is needed there.
 \end{proof}
 
-\begin{lemma}[Continuum Schur lemma]\label{lem:schur-cont}
-Let $y$ be a continuous background on $\mathbb R^3$ of growth at most $\alpha_*$, $V=\lambda|y|^2$, let
-$\tilde G_q$ be the killed resolvent of Proposition~\ref{F:C0}, and let $d\geqslant0$ be measurable with
-$b:=\|\tilde G_qd\|_\infty<\infty$. Then for every $f\in L^2(\mathbb R^3;\mathbb R^n)$ in the form domain of $K_q+H$,
-\[
-\langle f,M_df\rangle\leqslant b\,\langle|f|,(K_q+V)|f|\rangle\leqslant b\,\langle f,(K_q+H)f\rangle ,
-\]
-the forms being taken in the quadratic-form sense. If $B$ has a symmetric kernel,
-$|\langle f,Bf\rangle|\leqslant\|\tilde G_q|B|\|_{\infty\to\infty}\langle f,(K_q+H)f\rangle$.
-\end{lemma}
-
-\begin{proof}
-\emph{Forms.} Let $\mathcal E_0(g)=\frac12\iint J(x-z)|g(x)-g(z)|^2\mathrm dx\,\mathrm dz$ with $J=c_{3,s}|\cdot|^{-3-s}$ if $\sigma<1$,
-and $\mathcal E_0(g)=\int|\nabla g|^2$ if $\sigma=1$; it is the form of $(-\Delta)^\sigma$. Since
-$\bigl||g(x)|-|g(z)|\bigr|\leqslant|g(x)-g(z)|$ and $|\nabla|g||\leqslant|\nabla g|$ a.e., $\mathcal E_0(|g|)\leqslant\mathcal E_0(g)$ (Beurling--Deny);
-also $\langle g,Hg\rangle\geqslant\langle|g|,V|g|\rangle$. Let $\mathfrak e(g)=q\|g\|_2^2+\mathcal E_0(g)+\int V|g|^2$ be the maximal form, on
-$\mathrm{Dom}\,\mathfrak e=\{g\in L^2:\mathcal E_0(g)+\int V|g|^2<\infty\}$; as a sum of closed nonnegative forms it is closed,
-its domain contains $C^\infty_c$, and $|g|\in\mathrm{Dom}\,\mathfrak e$ whenever $g\in\mathrm{Dom}\,\mathfrak e$. Let $\hat G$ be the inverse of the
-associated operator. As $\mathfrak e(|g|)\leqslant\mathfrak e(g)$, the
-first Beurling--Deny criterion makes $\hat G$ positivity preserving; it is symmetric,
-with a nonnegative kernel.
-
-\emph{Identification.} With $y_R$ as in Lemma~\ref{F:loc}, $V(y_R)=\chi(\cdot/R)^2V$ increases to $V$ as
-$R\to\infty$, since $\chi$ is radial and nonincreasing. The forms with $V(y_R)$ (maximal forms likewise) increase, and their supremum is the maximal
-form $\mathfrak e$, so
-$(K_q+V(y_R))^{-1}\to\hat G$ strongly by monotone convergence of forms. By Lemma~\ref{F:bdd}
-the operators $(K_q+V(y_R))^{-1}$ are the continuum limits of the lattice resolvents at $y_R$,
-and by Proposition~\ref{F:C0} they converge, as $R\to\infty$, to $\tilde G_q$ locally in rows. Testing
-against $C^\infty_c$ functions, $\hat G=\tilde G_q$.
-
-\emph{Schur.} First let $d$ be bounded with compact support. The operator
-$T=d^{1/2}\tilde G_qd^{1/2}$ is bounded, symmetric, with nonnegative kernel, vanishes off $\{d>0\}$,
-and $p=d^{1/2}$ satisfies $Tp=d^{1/2}\tilde G_qd\leqslant b\,p$, with $p>0$ on $\{d>0\}$; Schur's test gives
-$\|T\|_{2\to2}\leqslant b$. For $g\geqslant0$ in the form domain,
-$\langle g,M_dg\rangle=\|d^{1/2}\tilde G_q^{1/2}\,\tilde G_q^{-1/2}g\|_2^2\leqslant\|T\|\,\mathfrak e(g)$, since
-$\|d^{1/2}\tilde G_q^{1/2}\|^2=\|T\|$ and $\mathfrak e(g)=\|\tilde G_q^{-1/2}g\|_2^2$. For general $d$ apply this to
-$d_n=\min(d,n)\mathbb 1_{B_n}$, for which $\tilde G_qd_n\leqslant\tilde G_qd$, and let $n\to\infty$ by monotone
-convergence. Take $g=|f|$, which lies in the form domain by the first step, and use
-$\mathfrak e(|f|)\leqslant\langle f,(K_q+H)f\rangle$. The kernel statement follows as in Lemma~\ref{lem:schur}.
-\end{proof}
-
-\begin{lemma}[Per-unit-volume Schur lemma]\label{F:P}
-Let $f\in\mathcal H$. (1) If $d\geqslant0$ is jointly stationary with $\|\tilde G_qd\|_\infty\leqslant b$ a.s., then
-$\mathbb E[d(0)|f(0)|^2]\leqslant b\,\mathcal E^V(|f|)\leqslant b\,\mathcal E(f)$. (2) If $B$ is a covariant kernel with symmetric $|B|$ and
-$\|\tilde G_q|B|\|_{\infty\to\infty}\leqslant b$ a.s., then $\mathbb E\int|B|(0,x)|f(0)||f(x)|\mathrm dx\leqslant b\,\mathcal E(f)$; in particular
-$|\langle\!\langle f,Bf\rangle\!\rangle|\leqslant b\,\mathcal E(f)$. No moment of $B$ is needed.
-\end{lemma}
-\begin{proof}
-(1) Pathwise, Lemma~\ref{lem:schur} (on $\Lambda_h$) or Lemma~\ref{lem:schur-cont} (on $\mathbb R^3$) applied to $g=\chi_R|f|$ with a Lipschitz cutoff gives
-$\int\chi_R^2d|f|^2\leqslant b\langle g,(K_q+V)g\rangle$; take expectations. By stationarity the left side is
-$\|\chi_R\|_2^2\mathbb E[d|f|^2]$. On the right, for $\delta>0$,
-$\mathbb E\langle g,(K+V)g\rangle\leqslant\|\chi_R\|_2^2[(1+\delta)\mathcal E^V(|f|)+(1+\delta^{-1})c_JR^{-\min(s,2)}\mathbb E|f|^2]$, using
-$\iint J(x-z)(\chi_R(x)-\chi_R(z))^2\leqslant c\|\chi_R\|_2^2R^{-\min(s,2)}$ (Lemma~\ref{F:J}). Let $R\to\infty$, then $\delta\to0$.
-(2) $|f(0)||f(x)|\leqslant\frac12(|f(0)|^2+|f(x)|^2)$, and by stationarity and symmetry (the mass-transport
-identity) $\mathbb E\int|B|(0,x)|f(x)|^2\mathrm dx=\mathbb E\int|B|(x,0)|f(0)|^2\mathrm dx$; apply (1) with $d=|B|1$.
-\end{proof}
-
-\begin{proposition}[Lemma~\ref{lem:reference}(1), (5) per unit volume]\label{F:15}
-For $g_{q_0}<g_1$ and $f\in\mathcal H$: $|\langle\!\langle f,A_cf\rangle\!\rangle|\leqslant\eta\,\mathcal E(f)$, hence
-$\langle\!\langle f,(K_q+A)f\rangle\!\rangle\geqslant(1-\eta)\mathcal E(f)$; and for $z$ bounded and jointly stationary,
-$|\mathrm D^3\mathcal A[f,f,z]|_{\rm pv}\leqslant c(\lambda/q)^{1/2}\|z\|_\infty\mathcal E(f)$, $|\langle\!\langle f,\mathrm D^2_y\mathcal D^{\leqslant M}f\rangle\!\rangle|\leqslant c(\varkappa_q/q)\mathcal E(f)$.
-\end{proposition}
-\begin{proof}
-$\Psi_i$: Lemma~\ref{F:P}(2) with $b=\gamma_i(q)$. $\mu$: $|\mu|\mathbb E|f|^2\leqslant(|\mu|/q)\mathcal E(f)$. $\Theta$ (translation
-invariant): with the spectral measure $F_f$ of the stationary field $f$,
-$\langle\!\langle f,\Theta f\rangle\!\rangle=\int\hat\Theta\,\mathrm{tr}F_f(\mathrm dk)$, the form of $K_q$ is $\int(q+|k|^s)\mathrm{tr}F_f(\mathrm dk)$ ($\omega_h(k)^\sigma$ on the
-lattice), and $|\hat\Theta|\leqslant\|C_q\Theta\|_1(q+|k|^s)$. The constants add up to $\eta$ as in
-Lemma~\ref{L:eta}. For (5), $\mathrm D^3\mathcal A[\cdot,\cdot,z]$ is a covariant kernel with symmetric absolute
-value: its tree part is the multiplication by $6\lambda|y|\|z\|_\infty$, with
-$\tilde G_q(6\lambda|y|)\leqslant3(\lambda/q)^{1/2}$, and the higher orders have $\|\tilde G_q|B_z|\|\leqslant c\gamma_j(\lambda/q)^{1/2}\|z\|_\infty$
-(Corollary~\ref{cor:L1L2}); $\mathrm D^2_y\mathcal D$: Proposition~\ref{L:hess}. Lemma~\ref{F:P}(2).
-\end{proof}
-
-\begin{proposition}[Lemma~\ref{lem:reference}(2) per unit volume]\label{F:2}
-Let $g_{q_0}<g_1$ and $\phi$ jointly stationary with $\mathbb E|\phi|^2+\mathbb E|K_q\phi|^2<\infty$. Define
-$\langle\!\langle\phi,\mathrm D^2U_q\phi\rangle\!\rangle:=\langle\!\langle\phi,K_q\phi\rangle\!\rangle-\langle\!\langle K_q\phi,\mathsf A_qK_q\phi\rangle\!\rangle$. Then
-$\langle\!\langle\phi,\mathrm D^2U_q\phi\rangle\!\rangle\geqslant-\frac{\eta}{1-\eta}\langle\!\langle\phi,K_q\phi\rangle\!\rangle$, and $\dot y=\mathsf A_qK_q\phi$ satisfies
-$\mathcal E(\dot y)\leqslant(1-\eta)^{-2}\langle\!\langle\phi,K_q\phi\rangle\!\rangle$.
-\end{proposition}
-\begin{proof}
-\emph{At fixed mesh, with fourth moments of $\phi$, $K_q\phi$ and $y$.} Put $g=K_q\phi$, $\dot y=\mathsf A_qg$. By
-Jensen and mass transport ($\mathsf A$ symmetric with rows bounded by $c/q$),
-$\mathbb E|\dot y|^p\leqslant(c/q)^p\mathbb E|g|^p$; at fixed mesh the jump part of $\mathcal E(\dot y)$ is $\leqslant ch^{-s}\mathbb E|\dot y|^2$ and
-$\mathbb E[\dot y\cdot H\dot y]\leqslant3\lambda(\mathbb E|y|^4)^{1/2}(\mathbb E|\dot y|^4)^{1/2}$, so $\dot y\in\mathcal H$. Since $(K_q+A)\dot y=g$ and all terms are
-absolutely integrable (Lemma~\ref{F:P}(2)), Proposition~\ref{F:15} gives
-$X:=\langle\!\langle g,\dot y\rangle\!\rangle=\langle\!\langle \dot y,(K+A)\dot y\rangle\!\rangle\geqslant(1-\eta)\mathcal E(\dot y)\geqslant(1-\eta)\langle\!\langle \dot y,K\dot y\rangle\!\rangle$. On the other hand
-$X=\langle\!\langle\phi,K\dot y\rangle\!\rangle\leqslant P^{1/2}\langle\!\langle \dot y,K\dot y\rangle\!\rangle^{1/2}$ with $P=\langle\!\langle\phi,K\phi\rangle\!\rangle$. Hence $X\leqslant P/(1-\eta)$,
-$\langle\!\langle\phi,\mathrm D^2U\phi\rangle\!\rangle=P-X\geqslant-\frac\eta{1-\eta}P$, and $\mathcal E(\dot y)\leqslant X/(1-\eta)\leqslant P/(1-\eta)^2$. The constants are
-mesh-uniform; only the integrability used $h$.
-
-\emph{Continuum.} Both sides are continuous in the norm $(\mathbb E|\phi|^2+\mathbb E|K\phi|^2)^{1/2}$, since
-$|\langle\!\langle g,\mathsf Ag\rangle\!\rangle|\leqslant\||\mathsf A|\|_{\mathfrak B}\mathbb E|g|^2$. Mollify $\phi$, so that it is smooth with moments of all orders,
-restrict $\phi$ and $\Phi$ to $\Lambda_h$ (with a uniform random shift for stationarity): then $\Phi^h\to\Phi$ in
-$\mathsf Y_\alpha$, $K^h\phi^h\to K\phi$ locally uniformly with uniform moments (Lemma~\ref{F:free}(d)), and
-$\mathsf A^h_q\to\mathsf A_q$ locally in rows, tightly (Proposition~\ref{F:L5coef}(2): this is where the locality
-of $\mathsf A_q$ enters). By Lemma~\ref{F:alg} and dominated convergence the lattice inequalities
-pass to the limit; for $\mathcal E(\dot y)$ use Fatou.
-\end{proof}
 \section{The selected class}\label{sec:class}
 
-We work on $\mathbb{R}^3$ (or on $h\mathbb{Z}^3$ at fixed mesh) with the continuum reference of
+We work on $\mathbb{R}^3$ with the continuum reference of
 Theorems~\ref{thm:L}(L4) and~\ref{thm:Llim}, evaluated on fields of growth at most $\alpha\leqslant\alpha_*$.
 
 \begin{definition}[Selected class]\label{def:class}
 A record $(\Phi,Z,B)$ on a filtered probability space belongs to the selected
 class if:
 \begin{enumerate}
-\item it is jointly stationary under spatial translations; $B$ is a
-  cylindrical Brownian motion in the filtration, whose future increments are
-  independent of the present (Brownian compatibility);
-\item $\Phi_{q_0}=0$, $(q,x)\mapsto\Phi_q(x)$ is continuous, with stationary weighted supremum
-  moments of every order on compact scale intervals (so that $\Phi\in C([q_0,Q];\mathsf Y_\alpha)$
-  for every $\alpha\in(0,\alpha_*]$ and $Q$, almost surely), and
+\item $B$ is a cylindrical Brownian motion in the filtration, whose future
+  increments are independent of the present (Brownian compatibility);
+\item $\Phi_{q_0}=0$, $(q,x)\mapsto\Phi_q(x)$ is continuous, with weighted supremum moments
+  $\mathbb E\sup_{q_0\leqslant q\leqslant Q}\|\Phi_q\|_\alpha^p<\infty$, $\|\phi\|_\alpha=\sup_x(1+|x|)^{-\alpha}|\phi(x)|$, for every $p<\infty$, $Q$ and
+  $\alpha\in(0,\alpha_*]$ (so that $\Phi\in C([q_0,Q];\mathsf Y_\alpha)$ almost surely), and
   \begin{equation}\label{eq:class-forward}
   \mathrm{d}\Phi_q=\bigl(C_q^2f_q(\Phi_q)+C_qZ_q\bigr)\mathrm{d}q+C_q\,\mathrm{d}B_q ;
   \end{equation}
@@ -2872,171 +2754,255 @@ class if:
 The record of $Z$ through its histories is that of the sine-Gordon account,
 Section~14: weak-$*$ limits in $(q,x)$ determine $Z$ only $\mathrm dq$-almost everywhere, and equality of
 the histories is equality modulo null sets. In \eqref{eq:selection} the propagator acts on the
-left, on fields, in supremum norm: by Lemma~\ref{lem:reference}(3), $\|\mathcal U_{q,t}\|_{\infty\to\infty}\leqslant ct/q$. This
+left, on fields, in supremum norm: by Lemma~\ref{lem:reference}(2), $\|\mathcal U_{q,t}\|_{\infty\to\infty}\leqslant ct/q$. This
 differs from the sine-Gordon account, where the transports act on tests, as adjoints.
 The propagator is well defined: $t\mapsto\mathsf A_t(\Phi_t)$ is continuous locally in rows and
 progressively measurable (Theorem~\ref{thm:Llim}(L5), Proposition~\ref{F:qcont}), and $\mathcal U_{q,t}$ is its Dyson
 series (Lemma~\ref{lem:propagator}); so $\Gamma_q$ is a measurable functional of $(\Phi_t)_{t\geqslant q}$, and
 $\Phi_\infty$, being a limit in probability, has a law determined by that of the record.
 
-By Lemma~\ref{lem:reference}(3)--(4), the selection identity implies the
+By Lemma~\ref{lem:reference}(2)--(3), the selection identity implies the
 deterministic bound, for almost every $q$,
 \begin{equation}\label{eq:Z-deterministic}
 \|Z_q\|_\infty\leqslant\|\Gamma_q\|_\infty\leqslant\frac{c}{q}\int_q^\infty r_t\varkappa_t\,\mathrm{d}t\leqslant c\,r_q\varkappa_q ,
 \end{equation}
-since $r_t\varkappa_t$ is integrable exactly because $\ell\epsilon>3/2$.
+since $r_t\varkappa_t$ is integrable exactly because $\ell\epsilon>3/2$. The bound on $\Gamma_q$ holds for every path, on tori as well as on $\mathbb R^3$.
 
-\paragraph{The backward equation}
-We take the version $Z_q:=\mathbb E[\Gamma_q\mid\mathcal F_q]$ for every $q$, which agrees with $Z$ almost everywhere.
-Put $\mathfrak s_t=C_t\mathcal Pf_t(\Phi_t)$. The evolution property $\mathcal U_{q,t}=\mathcal U_{q,p}\mathcal U_{p,t}$ ($q\leqslant p\leqslant t$) gives
-$\partial_q\mathcal U_{q,t}=-\mathsf A_q\mathcal U_{q,t}$, and therefore, pathwise,
-\[
-\Gamma_p=\Gamma_q+\int_p^q\bigl(\mathsf A_u\Gamma_u+\mathfrak s_u\bigr)\mathrm du\qquad(p\leqslant q),
-\]
-all terms being bounded by \eqref{eq:Z-deterministic} and $\|\mathsf A_u\|_{\infty\to\infty}\leqslant c/u$. Let
-\[
-\mathcal M_q:=Z_q-Z_{q_0}+\int_{q_0}^q\bigl(\mathsf A_uZ_u+\mathfrak s_u\bigr)\mathrm du .
-\]
-For $p\leqslant q$, conditioning on $\mathcal F_p$, using that $\mathsf A_u$ and $\mathfrak s_u$ are $\mathcal F_u$-measurable (progressive
-measurability), the tower property $\mathbb E[\mathsf A_uZ_u\mid\mathcal F_p]=\mathbb E[\mathsf A_u\Gamma_u\mid\mathcal F_p]$ for $u\geqslant p$, and Fubini
-for the bounded integrands,
-\[
-\mathbb E[\mathcal M_q-\mathcal M_p\mid\mathcal F_p]
-=\mathbb E\Bigl[\Gamma_q+\int_p^q(\mathsf A_u\Gamma_u+\mathfrak s_u)\,\mathrm du\Bigm|\mathcal F_p\Bigr]-Z_p
-=\mathbb E[\Gamma_p\mid\mathcal F_p]-Z_p=0 .
-\]
-So $\mathcal M$ is a bounded martingale on compact scale intervals (pointwise in $x$, and as a field
-tested against $L^1$ functions), and
-$\mathrm{d}Z_q=-(\mathsf{A}_qZ_q+C_q\mathcal{P}f_q)\mathrm{d}q+\mathrm{d}\mathcal{M}_q$. This uses only the evolution property and
-conditioning, not It\^o's formula. In product identities we use a c\`adl\`ag modification of
-$\mathcal M$ (tested against a countable family) and the corresponding version of $Z$, which
-agrees with $Z$ $\mathrm dq\,\mathrm d\mathbb P$-almost everywhere. With $R=K_qZ$ and \eqref{eq:CE},
-$\mathsf A_q=C_q-C_q\mathrm D^2U_qC_q$, so
-\begin{equation}\label{eq:class-backward}
-\mathrm{d}R_q=\bigl(-\mathcal{P}f_q(\Phi_q)+\mathrm{D}^2U_q(\Phi_q)C_q^2R_q\bigr)\mathrm{d}q+\mathrm{d}N_q ,
-\qquad N=\textstyle\int K\,\mathrm d\mathcal M .
-\end{equation}
-Here $\mathrm D^2U_qC_q^2R_q=(C_q\mathrm D^2U_q)^{\mathsf T}Z_q$ involves only the dressed Hessian.
+\paragraph{Translation covariance}
+For $a\in\mathbb R^3$ let $\tau_a$ be the shift $\tau_au(x)=u(x+a)$, acting on fields, on $Z$ and on $B$. If
+$(\Phi,Z,B)$ is in the class, so is $(\tau_a\Phi,\tau_aZ,\tau_aB)$, in the same filtration: $\tau_aB$ is a
+cylindrical Brownian motion with the same independence property, $C_q$ commutes with $\tau_a$,
+the reference objects are translation covariant (Theorem~\ref{thm:Llim}(L5)), so
+$\Gamma_q(\tau_a\Phi)=\tau_a\Gamma_q(\Phi)$ and \eqref{eq:class-forward}, \eqref{eq:selection} hold for the shifted record;
+$\|\tau_a\phi\|_\alpha\leqslant(1+|a|)^\alpha\|\phi\|_\alpha$; the tested histories of $\tau_aZ$ are measurable functions of those of
+$Z$, since $\mathcal C$ is dense in $L^1$; and $\tau_a\Phi_q\to\tau_a\Phi_\infty$ locally in $H^{-\rho}$.
 
 \section{Synchronous coupling}\label{sec:coupling}
 
-Let $(\Phi^i,Z^i)$, $i=1,2$, be two members of the class driven by the same
-noise $B$ in a common filtration; Section~\ref{sec:coupling-laws} shows how
-to produce them from two laws. Put $\delta\Phi=\Phi^1-\Phi^2$, $\delta R=R^1-R^2$,
-$\delta Z=C_q\delta R=Z^1-Z^2$ and $\Phi^\theta=\Phi^2+\theta \delta\Phi$, $R^\theta=R^2+\theta\delta R$. The fields $\Phi^\theta$ have
-the same growth and moments as $\Phi^1$, $\Phi^2$.
+In this section $\|\cdot\|$ is the essential supremum of fields on $\mathbb R^3$ or on a torus, and for
+operators $\|T\|=\|T\|_{\infty\to\infty}=\sup_x\int|T|(x,x')\,\mathrm dx'$ (sums with $h^3$ on lattices). We write
+$\eta(q)$ for the quantity $\eta$ of Lemma~\ref{L:eta} at scale $q$; so $\eta(q)\leqslant\frac18$ and $\eta(q)\leqslant cg_q\mathfrak l_q^D$
+(Lemma~\ref{lem:reference}(1)).
 
-\begin{lemma}[Difference system]\label{lem:difference}
-With $\mathcal{B}_q=\int_0^1\mathrm{D}^2U_q(\Phi^\theta_q)\,\mathrm{d}\theta$,
+\begin{theorem}[Synchronous uniqueness]\label{thm:sync}
+Assume $|r|\leqslant g_{q_0}q_0$. There are constants $c_3$ and $g_*\in(0,g_1]$, depending only on $\sigma$, $n$ and
+$\ell$, such that the following holds if $g_{q_0}<g_*$. Let $(\Phi^i,Z^i,B)$, $i=1,2$, be records on one filtered
+probability space $(\Omega,\mathcal F,(\mathcal F_q),\mathbb P)$, with the same cylindrical Brownian motion $B$, such that, for $i=1,2$:
+\begin{enumerate}
+\item $\Phi^i$ and the tested histories of $Z^i$ are adapted;
+\item almost surely $\Phi^i_{q_0}=0$, $(q,x)\mapsto\Phi^i_q(x)$ is continuous, and $\Phi^i\in C([q_0,Q];\mathsf Y_\alpha)$ for every $Q$, for
+  some $\alpha\leqslant\alpha_*$;
+\item \eqref{eq:class-forward} holds in integrated form with this $B$;
+\item $Z^i$ is bounded and measurable on $[q_0,Q]\times\mathbb R^3$ for every $Q$, and $Z^i_q=\mathbb E[\Gamma_q(\Phi^i)\mid\mathcal F_q]$ for
+  $\mathrm dq$-almost every $q$, with $\Gamma_q$ of \eqref{eq:selection}.
+\end{enumerate}
+Then, almost surely, $\Phi^1_q=\Phi^2_q$ for all $q\geqslant q_0$ and $Z^1=Z^2$ $\mathrm dq\,\mathrm dx$-almost everywhere, so the tested
+histories coincide; if both records satisfy Definition~\ref{def:class}(4), then $\Phi^1_\infty=\Phi^2_\infty$. The
+smallness used is $g_{q_0}<g_1$ and $c_3\varkappa_{q_0}=c_3g_{q_0}^\ell(\log3)^D<1$.
+\end{theorem}
+
+Moments, Brownian compatibility and Definition~\ref{def:class}(4) are not assumed. Two members of
+the selected class coupled as in Section~\ref{sec:coupling-laws} satisfy the hypotheses: the forward
+equations hold with the common $B$, and the selection identity in the common filtration is
+the property of the coupling of laws transcribed there from the sine-Gordon account. The
+proof is a contraction in supremum norm for the variable $K_q\delta\Phi_q$. The noise cancels in the
+difference (Lemma~\ref{lem:sync-diff}); the averaged inverse Hessian lets this variable grow at most
+linearly in the scale (Lemma~\ref{lem:sync-forward}); and the selected forecast $\Gamma$ is Lipschitz in the
+path, with a constant summable over scales (Proposition~\ref{prop:sync-lip}). The derivative in the
+path is taken only on tori (Lemma~\ref{lem:sync-path}), where it is finite-dimensional calculus;
+only the resulting inequality is passed to the continuum.
+
+\begin{lemma}[Scale integrals]\label{lem:sync-scale}
+Let $c_1=\int_1^\infty s^{-\ell\epsilon}(1+\frac{\log s}{\log2})^D\mathrm ds$ and $c_1'=\int_1^\infty s^{-\ell\epsilon-1}(1+\frac{\log s}{\log2})^D\mathrm ds$. For $v\geqslant q_0$:
+(a) $\int_v^\infty\varkappa_u\,\mathrm du\leqslant c_1v\varkappa_v$; (b) $\int_{q_0}^\infty\varkappa_u\,\mathrm du/u\leqslant c_1'\varkappa_{q_0}$;
+(c) $\int_v^\infty r_u\varkappa_u\,\mathrm du\leqslant c\,vr_v\varkappa_v$; (d) $\int_{q_0}^\infty\eta(u)\,\mathrm du/u\leqslant cg_{q_0}$.
+\end{lemma}
+
+\begin{proof}
+Put $u=vs$, $s\geqslant1$. Since $2+vs/q_0\leqslant s(2+v/q_0)$ and $\mathfrak l_v\geqslant\log3$, $\mathfrak l_{vs}\leqslant\mathfrak l_v(1+\log s/\log2)$; with
+$g_{vs}^\ell=s^{-\ell\epsilon}g_v^\ell$ and $r_{vs}=s^{1/2}r_v$ this gives (a)--(c). The integrals converge because $\ell\epsilon>3/2$
+by \eqref{eq:depth-u}; (a) and (b) need only $\ell\epsilon>1$. (d) follows from $\eta(u)\leqslant cg_u\mathfrak l_u^D$ and \eqref{eq:logint}.
+\end{proof}
+
+Fix two records as in Theorem~\ref{thm:sync}, and put $\delta\Phi=\Phi^1-\Phi^2$, $\delta Z=Z^1-Z^2$, $y^i_t=y_t(\Phi^i_t)$ and
+$\delta y=y^1-y^2$. By \eqref{eq:Z-deterministic}, $\|\delta Z_t\|\leqslant2cr_t\varkappa_t$ for almost every $t$.
+
+\begin{lemma}[Forward identity for the difference]\label{lem:sync-diff}
+Almost surely, the field $\delta\chi_q:=\int_{q_0}^q(\delta y_t+\delta Z_t)\,\mathrm dt$ satisfies $\delta\Phi_q=C_q\delta\chi_q$ for all $q\geqslant q_0$. In
+this sense $K_q\delta\Phi_q=\delta\chi_q$: the noise has cancelled.
+\end{lemma}
+
+\begin{proof}
+Since $C_t$ is deterministic, $X=\int C\,\mathrm dB$ is a Wiener integral, a measurable functional of $B$
+alone, so it is almost surely the same for both records. With $C_tf_t(\phi)=y_t(\phi)-\phi$ the
+integrated forward equations give $\delta\Phi_q=\int_{q_0}^qC_t(F_t-\delta\Phi_t)\,\mathrm dt$, $F=\delta y+\delta Z$. On $[q_0,Q]$, $F$ has
+growth $\alpha$ with a random constant, since $|y_t(\phi)|\leqslant c\|\phi\|_\alpha(1+|x|)^\alpha$ (Proposition~\ref{F:leg}). Put
+$u_q=C_q\delta\chi_q$. The resolvent identity $C_q-C_t=-\int_t^qC_s^2\,\mathrm ds$ and Fubini give
+$u_q=\int_{q_0}^qC_tF_t\,\mathrm dt-\int_{q_0}^qC_s^2\delta\chi_s\,\mathrm ds=\int_{q_0}^qC_t(F_t-u_t)\,\mathrm dt$. So $w=\delta\Phi-u$ solves
+$w_q=-\int_{q_0}^qC_tw_t\,\mathrm dt$, and $\|C_t\|_{\alpha\to\alpha}\leqslant c/t$ (Lemma~\ref{F:pruitt}(iii) and Proposition~\ref{F:free}(b) with Peetre's inequality; $c=c(q_0)$) with Gr\"onwall's inequality gives
+$w=0$.
+\end{proof}
+
+\begin{lemma}[Forward bound]\label{lem:sync-forward}
+Let $\bar{\mathsf A}_t$ be the averaged inverse of Proposition~\ref{L:Aq} between the backgrounds $y_0=y^2_t$ and
+$y_1=y^1_t$ (on $\mathbb R^3$, the limit of Proposition~\ref{F:L5coef}(2)). Then $\delta y_t=\bar{\mathsf A}_t\delta\chi_t$. Almost surely,
+$\sup_{q\leqslant Q}\|\delta\chi_q\|<\infty$ for every $Q$, $t\mapsto\delta\chi_t$ is locally Lipschitz into $L^\infty$, and
 \[
-\mathrm{d}\delta\Phi=C^2(-\mathcal{B}\delta\Phi+\delta R)\,\mathrm{d}q,\qquad
-\mathrm{d}\delta R=(\mathcal{B}C^2\delta R+\mathcal{K}\delta\Phi)\,\mathrm{d}q+\mathrm{d}N,
+\|\xi_t\|\leqslant c_F\int_{q_0}^t\|\delta Z_v\|\,\frac{\mathrm dv}v,\qquad \xi_t:=\frac{\delta\chi_t}t,\qquad
+c_F:=\exp\Bigl(24\int_{q_0}^\infty\eta(u)\,\frac{\mathrm du}u\Bigr)\leqslant e^{cg_{q_0}} .
 \]
+\end{lemma}
+
+\begin{proof}
+\emph{The identity.} By the continuum stability identity (Proposition~\ref{F:leg}),
+$\delta y_t=\mathfrak D[\Phi^1_t-\Phi^2_t]=\mathfrak D(C_t\delta\chi_t)$. On lattices $\mathfrak D^hC^h_t=\bar{\mathsf A}^hK^h_tC^h_t=\bar{\mathsf A}^h$ (Proposition~\ref{L:Aq}(3)); $\mathfrak D^h$
+and $C^h_t$ converge locally in rows and are tight (Proposition~\ref{F:L5coef}(2), Lemma~\ref{F:free}(b)), so
+Lemma~\ref{F:alg} gives $\mathfrak DC_t=\bar{\mathsf A}_t$, and $\mathfrak D(C_t\delta\chi_t)=(\mathfrak DC_t)\delta\chi_t$ by Fubini. Hence
+$\delta\chi_q=\int_{q_0}^q(\bar{\mathsf A}_t\delta\chi_t+\delta Z_t)\,\mathrm dt$.
+
+\emph{Boundedness.} For $x_0\in\mathbb R^3$ let $\|f\|_{x_0}=\mathrm{ess}\sup_x|f(x)|(1+|x-x_0|)^{-\alpha}$. By Peetre's inequality
+$\|Tf\|_{x_0}\leqslant m(T)\|f\|_{x_0}$ with $m(T)=\sup_x\int|T|(x,x')(1+|x-x'|)^\alpha\mathrm dx'$, and $(1+|x-x'|)^\alpha\leqslant c(q_0)\omega_x(x')$ (as $\alpha\leqslant\alpha_*<\zeta$) at scales
+$t\geqslant q_0$, so the moments of Propositions~\ref{L:Aq}(2) and~\ref{F:L5coef}(2) give $m(\bar{\mathsf A}_t)\leqslant c(q_0)/t$. By
+Lemma~\ref{lem:sync-diff} and the growth of $F$, $\|\delta\chi_q\|_{x_0}<\infty$, locally bounded in $q$, and Gr\"onwall's inequality
+gives $\|\delta\chi_q\|_{x_0}\leqslant(q/q_0)^{c(q_0)}\int_{q_0}^q\|\delta Z_t\|\,\mathrm dt$, independently of $x_0$. Since $\|f\|\leqslant2^\alpha\sup_{x_0}\|f\|_{x_0}$, $\delta\chi$
+is bounded on compact scale intervals, and it is locally Lipschitz into $L^\infty$ because its
+integrand is bounded there.
+
+\emph{The sharp bound.} $a(t)=\|\delta\chi_t\|$ and $b(t)=\|\delta Z_t\|$ are measurable (an essential supremum of a jointly
+measurable field is a supremum over a countable dense subset of the unit ball of $L^1$). By
+Propositions~\ref{L:Aq}(1) and~\ref{F:L5coef}(2), $\|\bar{\mathsf A}_t\|\leqslant(1+24\eta(t))/t$, so
+$a(q)\leqslant\int_{q_0}^q[(1+24\eta(t))a(t)/t+b(t)]\,\mathrm dt$, and Gr\"onwall's inequality gives
+$a(q)\leqslant\int_{q_0}^qb(t)\exp\bigl(\int_t^q(1+24\eta(u))\,\mathrm du/u\bigr)\mathrm dt\leqslant c_F\int_{q_0}^q(q/t)\,b(t)\,\mathrm dt$.
+\end{proof}
+
+The constant $1+24\eta$ matters: with $\|\bar{\mathsf A}_t\|\leqslant a/t$ the forward bound would carry $(t/v)^a$, and the
+closing step below would need $\ell\epsilon>a$. It is the integrability of $\eta(u)/u$ that keeps the exponent at $1$.
+
+\begin{lemma}[Supremum bounds on tori]\label{lem:sync-torus}
+On every torus satisfying \eqref{eq:volume}, at every background, for $g_{q_0}<g_1$: if $\|\tilde G_q|T|\|\leqslant b$,
+then $\|\mathsf A_qT\|\leqslant b/(1-\eta)\leqslant\frac87b$. Consequently, with $\mathsf T_z:=\mathrm D^3\mathcal A[\cdot,\cdot,z]$,
 \[
-\mathcal{K}\delta\Phi=\int_0^1\Bigl(-\mathrm{D}\mathcal{P}f(\Phi^\theta)[\delta\Phi]
-+\mathrm{D}^3U(\Phi^\theta)[\delta\Phi,\cdot,C^2R^\theta]\Bigr)\mathrm{d}\theta ,
+\|\mathsf A_q\mathrm D^2_y\mathcal D^{\mathcal A}\|\leqslant\tfrac87c_L\frac{\varkappa_q}q,\qquad
+\|\mathsf A_q\mathsf T_z\|\leqslant c_T\Bigl(\frac\lambda q\Bigr)^{1/2}\|z\| ,
 \]
-and, per unit volume,
-\begin{equation}\label{eq:energy-identity}
-\frac{\mathrm{d}}{\mathrm{d}q}\langle\!\langle \delta R_q,\delta\Phi_q\rangle\!\rangle=\langle\!\langle \delta Z_q,\delta Z_q\rangle\!\rangle+\mathfrak{c}(q),
-\qquad\mathfrak{c}(q)=\langle\!\langle\mathcal{K}\delta\Phi_q,\delta\Phi_q\rangle\!\rangle .
+with $c_T$ depending only on $\sigma$, $n$ and $\ell$.
+\end{lemma}
+
+\begin{proof}
+$\mathsf A_q=\sum_{n\geqslant0}(-GA_c)^nG$ in $\infty\to\infty$ norm and $|Gu|\leqslant\tilde G_q|u|$ (proof of Proposition~\ref{L:grad}), so
+$|\mathsf A_qTv|\leqslant\sum_n|GA_c|^n\tilde G_q|T||v|$, and $\|\mathsf A_qTv\|\leqslant\sum_n\eta^nb\|v\|$ by Lemma~\ref{L:eta}. The first consequence
+is (L3). For the second, the loop orders are (L2), summed by Lemma~\ref{L:eta}. The tree part of
+$\mathsf T_z$ is the multiplication by $\mathrm DH(y)[z]$, and $|\mathrm DH(y)[z]|\leqslant6\lambda|y|\|z\|\leqslant3(\lambda/q)^{1/2}(q+V)\|z\|$ with
+$\tilde G_q(q+V)1\leqslant\tilde G_q(K_q+V)1=1$.
+\end{proof}
+
+\begin{lemma}[Path derivative of the selected forecast on tori]\label{lem:sync-path}
+Fix a torus satisfying \eqref{eq:volume} and let $g_{q_0}<g_1$. Let $\phi^1,\phi^2$ be continuous paths
+$[q_0,\infty)\to(\mathbb R^n)^{\Lambda}$, $\delta\phi=\phi^1-\phi^2$, $\delta\chi_u=K_u\delta\phi_u$ with $\mathcal X_*:=\sup_u\|\delta\chi_u\|/u<\infty$, and
+$\phi^\theta=\phi^2+\theta\delta\phi$. Write $\mathfrak s_u=C_u\mathcal Pf_u$, and $\mathsf A_u$, $\mathcal U$, $\Gamma$ for the objects of \eqref{eq:selection},
+all along $\phi^\theta$. Then $\theta\mapsto\Gamma_v(\phi^\theta)$ is $C^1$ on $[0,1]$, with
+\[
+\partial_\theta\Gamma_v(\phi^\theta)=-\int_v^\infty\mathcal U_{v,u}\mathsf M_u\dot y_u\,\mathrm du,\qquad
+\mathsf M_u=\mathsf A_u\bigl(\mathrm D^2_y\mathcal D^{\mathcal A}+\mathsf T_{w_u}\bigr),\quad \dot y_u=\mathsf A_u\delta\chi_u,\quad w_u=\mathfrak s_u+\mathsf A_u\Gamma_u ,
+\]
+and, with $c_B$ independent of the mesh, the volume and the paths,
+\begin{equation}\label{eq:lip-torus}
+\|\Gamma_v(\phi^1)-\Gamma_v(\phi^2)\|\leqslant\frac{c_B}v\int_v^\infty\varkappa_u\frac{\|\delta\chi_u\|}u\,\mathrm du .
 \end{equation}
 \end{lemma}
 
 \begin{proof}
-Subtract \eqref{eq:class-forward} and \eqref{eq:class-backward} and
-differentiate along the straight interpolation in $(\Phi,R)$; the noise
-cancels in the forward difference, so $\delta\Phi$ has finite variation and the product
-rule has no quadratic covariation. Then
-$\mathrm{d}\langle\!\langle \delta R,\delta\Phi\rangle\!\rangle=\langle\!\langle\mathcal{B}C^2\delta R+\mathcal{K}\delta\Phi,\delta\Phi\rangle\!\rangle+\langle\!\langle \delta R,C^2(\delta R-\mathcal{B}\delta\Phi)\rangle\!\rangle$
-plus a martingale of mean zero. Since $\delta R=K_q\delta Z$ is a distribution, the pairings are
-read with the dressed kernel $C_q\mathcal B=\int_0^1\mathsf A_q(\Phi^\theta)A(\Phi^\theta)\,\mathrm d\theta$, whose rows have uniform
-$\zeta$-moments (Theorem~\ref{thm:Llim}(L5)): $\langle\!\langle\mathcal BC^2\delta R,\delta\Phi\rangle\!\rangle=\langle\!\langle(C\mathcal B)^{\mathsf T}\delta Z,\delta\Phi\rangle\!\rangle$ and
-$\langle\!\langle\delta R,C^2\mathcal B\delta\Phi\rangle\!\rangle=\langle\!\langle \delta Z,(C\mathcal B)\delta\Phi\rangle\!\rangle$, and these are equal by the mass-transport
-identity for the covariant kernel $C\mathcal B$; so the two terms with $\mathcal{B}$ cancel. The
-pairings are defined because $Z$ is bounded and $\delta\Phi$ has stationary moments, and the
-martingale has mean zero by the moment bounds. $\langle\!\langle\delta R,\delta\Phi\rangle\!\rangle$ means $\langle\!\langle \delta Z,K_q\delta\Phi\rangle\!\rangle$, which is
-finite: $K_q\,\mathrm{d}\delta\Phi=(\delta Z-C_q\mathcal{B}\delta\Phi)\,\mathrm{d}q$, so $K_q\delta\Phi_q$ has finite stationary second moments
-on compact scale intervals; this also justifies the differentiation of $e_q$ in
-Lemma~\ref{lem:forward}.
+\emph{Regularity.} At fixed mesh and volume the Legendre map and $\mathcal A^{\leqslant M}$ are smooth in the
+field, with derivatives bounded on bounded sets (Lemma~\ref{lem:reference}(1) and Section~\ref{sec:L3}); the
+defect series \eqref{L:D} converges geometrically (Lemma~\ref{L:words}); and the objects involved are
+Lipschitz in the scale, uniformly on bounded sets of fields (Proposition~\ref{F:qcont}). So $\mathsf A_u$, $\mathfrak s_u$
+and their $\theta$-derivatives are jointly continuous in $(u,\theta)$.
+
+\emph{One scale.} By \eqref{eq:legendre-identities}, $\partial_\theta y_u=\mathsf A_uK_u\delta\phi_u=\dot y_u$. Differentiating the inverse,
+$\partial_\theta\mathsf A_u=-\mathsf A_u\mathsf T_{\dot y_u}\mathsf A_u$; differentiating $\mathfrak s=-\mathsf A\,\mathrm D_y\mathcal D^{\mathcal A}$ \eqref{eq:CE} and using the symmetry of
+$\mathrm D^3\mathcal A$, $\partial_\theta\mathfrak s_u=-\mathsf A_u(\mathrm D^2_y\mathcal D^{\mathcal A}+\mathsf T_{\mathfrak s_u})\dot y_u$. By Lemma~\ref{lem:reference}(2)--(3), Lemma~\ref{lem:sync-torus} and
+$(\lambda/u)^{1/2}r_u=3^{-1/2}$,
+\[
+\|\dot y_u\|\leqslant c\,\mathcal X_*,\qquad \|\partial_\theta\mathsf A_u\|\leqslant c\,\lambda^{1/2}u^{-3/2}\mathcal X_*,\qquad \|\partial_\theta\mathfrak s_u\|\leqslant c\,\frac{\varkappa_u}u\,\mathcal X_* .
+\]
+\emph{Propagator.} $\partial_t\mathcal U_{v,t}=\mathcal U_{v,t}\mathsf A_t$ is a finite-dimensional linear equation with coefficients
+continuous in $(t,\theta)$ and $C^1$ in $\theta$, so $\partial_\theta\mathcal U_{v,t}=\int_v^t\mathcal U_{v,u}(\partial_\theta\mathsf A_u)\mathcal U_{u,t}\,\mathrm du$, and
+$\|\partial_\theta\mathcal U_{v,t}\|\leqslant c(t/v)\lambda^{1/2}v^{-1/2}\mathcal X_*$ by Lemma~\ref{lem:reference}(2).
+
+\emph{Derivative of $\Gamma$.} Hence $\|\partial_\theta(\mathcal U_{v,t}\mathfrak s_t)\|\leqslant c\mathcal X_*v^{-1}(\lambda^{1/2}v^{-1/2}r_t\varkappa_t+\varkappa_t)$ uniformly in $\theta$, which is
+integrable on $[v,\infty)$ by Lemma~\ref{lem:sync-scale}. By dominated convergence $\Gamma_v(\phi^\theta)$ is $C^1$ in $\theta$, with
+$\partial_\theta\Gamma_v=\int_v^\infty(\partial_\theta\mathcal U_{v,t}\mathfrak s_t+\mathcal U_{v,t}\partial_\theta\mathfrak s_t)\,\mathrm dt$. The same bounds make the double integral
+absolutely convergent, and Fubini turns its first part into $\int_v^\infty\mathcal U_{v,u}(\partial_\theta\mathsf A_u)\Gamma_u\,\mathrm du$; since
+$(\partial_\theta\mathsf A_u)\Gamma_u=-\mathsf A_u\mathsf T_{\mathsf A_u\Gamma_u}\dot y_u$, this is the formula.
+
+\emph{Bound.} By Lemma~\ref{lem:reference}(2)--(3) and the pathwise bound $\|\Gamma_u\|\leqslant cr_u\varkappa_u$ of
+\eqref{eq:Z-deterministic}, $\|w_u\|\leqslant cr_u\varkappa_u/u$, so Lemma~\ref{lem:sync-torus} gives $\|\mathsf M_u\|\leqslant c\varkappa_u/u$. With $\|\mathcal U_{v,u}\|\leqslant cu/v$ and
+$\|\dot y_u\|\leqslant c\|\delta\chi_u\|/u$, $\|\partial_\theta\Gamma_v(\phi^\theta)\|\leqslant(c_B/v)\int_v^\infty\varkappa_u\|\delta\chi_u\|\,\mathrm du/u$; integrate over $\theta\in[0,1]$.
 \end{proof}
 
-\begin{lemma}[Forward response]\label{lem:forward}
-Let $e_q=\langle\!\langle K_q\delta\Phi_q,K_q\delta\Phi_q\rangle\!\rangle/q^2$. Then, for
-$g_{q_0}<g_1$,
+\begin{proposition}[Lipschitz bound in the continuum]\label{prop:sync-lip}
+Let $\phi^1,\phi^2$ be paths on $[q_0,\infty)$ with $(q,x)\mapsto\phi^i_q(x)$ continuous and $\phi^i\in C([q_0,Q];\mathsf Y_\alpha)$ for
+every $Q$, $\alpha\leqslant\alpha_*$. Assume $\phi^1_u-\phi^2_u=C_u\delta\chi_u$, with $u\mapsto\delta\chi_u$ continuous into $L^\infty(\mathbb R^3)$ and
+$\sup_u\|\delta\chi_u\|/u<\infty$. Then, for every $v\geqslant q_0$, with $\Gamma$ of \eqref{eq:selection} on $\mathbb R^3$,
 \[
-\sqrt{e_q}\leqslant\exp\Bigl(c\int_{q_0}^\infty g_t\mathfrak l_t^D\frac{\mathrm{d}t}t\Bigr)\int_{q_0}^q
-\langle\!\langle \delta Z_t,\delta Z_t\rangle\!\rangle^{1/2}\frac{\mathrm{d}t}{t},
-\qquad\Longrightarrow\qquad e_q\leqslant c\,\mathcal{J}/q_0,
-\quad\mathcal{J}=\int_{q_0}^\infty\langle\!\langle \delta Z_t,\delta Z_t\rangle\!\rangle\,\mathrm{d}t .
-\]
-Moreover $\dot y^\theta=\mathrm{D}y(\Phi^\theta)[\delta\Phi]$ satisfies $\mathcal E(\dot y^\theta)\leqslant2\langle\!\langle\delta\Phi,K_q\delta\Phi\rangle\!\rangle\leqslant2q\,e_q$.
-\end{lemma}
-
-\begin{proof}
-Since $\partial_qK_q^2=2K_q$ and $K_qC_q^2K_q=I$,
-\[
-\frac{\mathrm{d}e}{\mathrm{d}q}=-\frac2{q^3}\langle\!\langle \delta\Phi,K(-\Delta)^\sigma \delta\Phi\rangle\!\rangle
--\frac2{q^2}\langle\!\langle \delta\Phi,\mathcal{B}\delta\Phi\rangle\!\rangle+\frac2{q^2}\langle\!\langle K\delta\Phi,\delta Z\rangle\!\rangle .
-\]
-The first term is nonpositive. By Lemma~\ref{lem:reference}(2) per unit volume, applied at
-each background $\Phi^\theta$ and integrated in $\theta$,
-$-\langle\!\langle \delta\Phi,\mathcal{B}\delta\Phi\rangle\!\rangle\leqslant cg_q\mathfrak l_q^D\langle\!\langle \delta\Phi,K\delta\Phi\rangle\!\rangle\leqslant cg_q\mathfrak l_q^Dqe_q$. Hence
-$\mathrm{d}\sqrt e/\mathrm{d}q\leqslant cg_q\mathfrak l_q^D\sqrt e/q+\langle\!\langle \delta Z,\delta Z\rangle\!\rangle^{1/2}/q$ and $e_{q_0}=0$. For
-$\dot y^\theta=\mathsf A_q(\Phi^\theta)K\delta\Phi$, Lemma~\ref{lem:reference}(2) gives $\mathcal E(\dot y^\theta)\leqslant2\langle\!\langle\delta\Phi,K\delta\Phi\rangle\!\rangle$, and
-$\langle\!\langle\delta\Phi,K\delta\Phi\rangle\!\rangle\leqslant\langle\!\langle K\delta\Phi,K\delta\Phi\rangle\!\rangle/q$.
-\end{proof}
-
-The convexity of the flowing cubic, $\mathrm{D}^2U^0=K-KGK\succeq0$, is what
-makes the normalized energy nonincreasing apart from the source: in the
-sine-Gordon account the reference Hessian is small instead.
-
-\begin{proposition}[Curvature]\label{prop:curvature}
-For $g_{q_0}<g_1$, $|\mathfrak{c}(q)|\leqslant c\,\varkappa_q\,e_q$ and
-\[
-\int_{q_0}^\infty|\mathfrak{c}(q)|\,\mathrm{d}q\leqslant\kappa_*\,\mathcal{J},\qquad
-\kappa_*=\frac{c}{q_0}\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q\leqslant c(\ell\epsilon,D)\,\varkappa_{q_0}.
+\|\Gamma_v(\phi^1)-\Gamma_v(\phi^2)\|\leqslant\frac{c_B}v\int_v^\infty\varkappa_u\frac{\|\delta\chi_u\|}u\,\mathrm du .
 \]
 \end{proposition}
 
 \begin{proof}
-By Lemma~\ref{lem:defect-identities}, with $\dot y^\theta=\mathrm{D}y(\Phi^\theta)[\delta\Phi]$,
-\[
-\langle\mathrm{D}\mathcal{P}f[\delta\Phi],\delta\Phi\rangle=-\mathrm{D}^2_y\mathcal{D}^{\mathcal{A}}[\dot y^\theta,\dot y^\theta]
--\mathrm{D}^3\mathcal{A}\bigl[\dot y^\theta,\dot y^\theta,C\mathcal{P}f\bigr],\qquad
-\mathrm{D}^3U[\delta\Phi,\delta\Phi,C^2R^\theta]=\mathrm{D}^3\mathcal{A}\bigl[\dot y^\theta,\dot y^\theta,\mathsf{A}Z^\theta\bigr].
-\]
-The third slots are jointly stationary and bounded in supremum norm by $cr_q\varkappa_q/q$, by
-Lemma~\ref{lem:reference}(3)--(4) and \eqref{eq:Z-deterministic}. Lemma~\ref{lem:reference}(5)
-per unit volume and Lemma~\ref{lem:forward} give
-\[
-|\mathfrak{c}(q)|\leqslant c\Bigl(\frac{\varkappa_q}q+\Bigl(\frac{\lambda}q\Bigr)^{1/2}\frac{r_q\varkappa_q}q\Bigr)\,q\,e_q\leqslant c\,\varkappa_qe_q ,
-\]
-because $(\lambda/q)^{1/2}r_q$ is a constant. Then
-$\int\varkappa_qe_q\,\mathrm{d}q\leqslant(c\mathcal{J}/q_0)\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q$
-and $\int_{q_0}^\infty\varkappa_q\,\mathrm{d}q\leqslant c(\ell\epsilon,D)\,q_0\varkappa_{q_0}$, with $c(\ell\epsilon,D)$ of order $(\ell\epsilon-1)^{-D-1}$ because of the logarithms.
+Let $(h_n,L_n)\to(0,\infty)$ with $h_n$ dividing $L_n$, $L_n/h_n$ odd and \eqref{eq:volume}. Let $C^{(n)}_t$ be the torus
+resolvent, and $P_nf$ the $L_n$-periodic extension of the averages of $f$ over the cells of $h_n\mathbb Z^3$ in
+the box $[-L_n/2,L_n/2)^3$; so $\|P_nf\|\leqslant\|f\|$. Let $\phi^{2,n}_t$ be the $L_n$-periodic extension of the samples of
+$\phi^2_t$ on $h_n\mathbb Z^3\cap[-L_n/2,L_n/2)^3$, and $\phi^{1,n}_t=\phi^{2,n}_t+C^{(n)}_tP_n\delta\chi_t$. Then $\phi^{2,n}\to\phi^2$ in $C([q_0,Q];\mathsf Y_\alpha)$ for every
+$Q$: the growth bound holds because the representative $\bar x$ of $x$ in the box has $|\bar x_i|\leqslant|x_i|$,
+and the convergence follows from uniform continuity on compacts.
+
+We claim that $C^{(n)}_tP_n\delta\chi_t\to C_t\delta\chi_t$ uniformly on compacts and in $t\in[q_0,Q]$; since
+$|C^{(n)}_tP_n\delta\chi_t|\leqslant\|\delta\chi_t\|/t$, this gives $\phi^{1,n}\to\phi^1$ in $C([q_0,Q];\mathsf Y_\alpha)$. By the method of images,
+$C^{(n)}_tP_nf(x)=\sum_{x'}h^3C^h_t(x,x')\tilde f(x')$, with $\tilde f$ the periodic extension of the cell averages in the box.
+Replacing $\tilde f$ by the cell averages $P^0f$ of $f$ on all of $h\mathbb Z^3$ changes this, for $|x|\leqslant R$, by at
+most $2\|f\|\tau_{C^h_t}(L_n/2-R;0)\to0$, uniformly in $h$ and $t\geqslant q_0$ (tightness in Lemma~\ref{F:free}(b), and $C_t$
+decreasing in $t$). Then $\sum_{x'}h^3C^h_t(x_h,x')P^0f(x')=\int E_hC^h_t(x,x')f(x')\,\mathrm dx'$ exactly, and this differs from $C_tf(x)$
+by at most $\|E_hC^h_t-C_t\|_{\mathfrak B}\|f\|\to0$ (Lemma~\ref{F:free}(b)), uniformly in $t\in[q_0,Q]$ because
+$\|C_t-C_{t'}\|_{\mathfrak B}\leqslant|t-t'|/(tt')$ on the lattice and in the continuum. With $\sup_{t\leqslant Q}\|\delta\chi_t\|<\infty$ this proves the
+claim.
+
+On the torus $K^{(n)}_t(\phi^{1,n}_t-\phi^{2,n}_t)=P_n\delta\chi_t$ and $\|P_n\delta\chi_t\|\leqslant\|\delta\chi_t\|$, so \eqref{eq:lip-torus} bounds
+$|\Gamma^n_v(\phi^{1,n})-\Gamma^n_v(\phi^{2,n})|$ by the right side, uniformly in $n$. By Lemma~\ref{lem:propagator}(2) (with
+Theorem~\ref{thm:joint}) the left side converges locally uniformly to $|\Gamma_v(\phi^1)-\Gamma_v(\phi^2)|$.
 \end{proof}
 
-\begin{theorem}[Synchronous uniqueness]\label{thm:sync}
-Assume $|r|\leqslant g_{q_0}q_0$. There is $g_*>0$ such that, for $g_{q_0}<g_*$, two members of the
-selected class driven by the same noise in a common filtration coincide.
-\end{theorem}
-
-\begin{proof}
-$\mathcal{J}<\infty$ by \eqref{eq:Z-deterministic}, since
-$\langle\!\langle \delta Z_q,\delta Z_q\rangle\!\rangle\leqslant4c^2r_q^2\varkappa_q^2$ is integrable ($\ell\epsilon>1$).
-The boundary term at $q_0$ vanishes because $\delta\Phi_{q_0}=0$. At large $q$,
+\begin{proof}[Proof of Theorem~\ref{thm:sync}]
+\emph{Backward bound.} By Lemmas~\ref{lem:sync-diff} and~\ref{lem:sync-forward}, for almost every $\omega$ the paths
+$\Phi^1(\omega)$, $\Phi^2(\omega)$ satisfy the hypotheses of Proposition~\ref{prop:sync-lip}, except possibly
+$\sup_u\|\delta\chi_u\|/u<\infty$, which is proved below. For $g\in\mathcal C$ the selection identities give, by conditional
+Fubini (the integrands are bounded by \eqref{eq:Z-deterministic}),
+$\langle Z^i_v,g\rangle=\mathbb E[\langle\Gamma_v(\Phi^i),g\rangle\mid\mathcal F_v]$ for almost every $v$, almost surely, in the common filtration. By
+Proposition~\ref{prop:sync-lip}, $|\langle\delta Z_v,g\rangle|\leqslant\mathbb E[D_v\mid\mathcal F_v]\,\|g\|_{L^1}$, with
+$D_v=\frac{c_B}v\int_v^\infty\varkappa_u\|\delta\chi_u\|\,\mathrm du/u$, measurable because $(u,\omega)\mapsto\|\delta\chi_u\|$ is. As $\mathcal C$ is dense in $L^1$, for almost every $v$, almost surely,
 \[
-|\langle\!\langle \delta R_q,\delta\Phi_q\rangle\!\rangle|=|\langle\!\langle \delta Z_q,K_q\delta\Phi_q\rangle\!\rangle|\leqslant2cr_q\varkappa_q\,q\,e_q^{1/2}
-\leqslant c\,q^{3/2-\ell\epsilon}\mathfrak{l}_q^D(\mathcal{J}/q_0)^{1/2}\longrightarrow0,
+\|\delta Z_v\|\leqslant\mathbb E[D_v\mid\mathcal F_v].
 \]
-by \eqref{eq:depth-u}. Integrating \eqref{eq:energy-identity} over
-$[q_0,\infty)$ gives $0=\mathcal{J}+\int\mathfrak{c}$, and
-Proposition~\ref{prop:curvature} gives $\mathcal{J}\leqslant\kappa_*\mathcal{J}$. Choose $g_*\leqslant g_1$
-so that $\kappa_*<1$; then $\mathcal{J}=0$, so $\delta Z=0$, hence $e\equiv0$ by
-Lemma~\ref{lem:forward} and $\delta\Phi=0$. Finally $C^2\delta R=\frac{\mathrm{d}\delta\Phi}{\mathrm{d}q}+C^2\mathcal{B}\delta\Phi=0$
-gives $\delta R=0$.
+
+\emph{Closing.} Let $\mathcal X=\mathrm{ess}\sup_\omega\sup_{t\geqslant q_0}\|\xi_t\|$, with $\xi_t=\delta\chi_t/t$; the supremum may be taken over
+rational $t$, by continuity. By Lemma~\ref{lem:sync-forward} and $\|\delta Z_v\|\leqslant2cr_v\varkappa_v$,
+$\|\xi_t\|\leqslant2cc_F\int_{q_0}^\infty r_v\varkappa_v\,\mathrm dv/v<\infty$ deterministically, so $\mathcal X<\infty$ and $\sup_u\|\delta\chi_u\|/u\leqslant\mathcal X$ almost
+surely. Then $D_v\leqslant\frac{c_B}v\mathcal X\int_v^\infty\varkappa_u\,\mathrm du\leqslant c_Bc_1\varkappa_v\mathcal X$ by Lemma~\ref{lem:sync-scale}(a), so $\|\delta Z_v\|\leqslant c_Bc_1\varkappa_v\mathcal X$
+for almost every $v$, and Lemma~\ref{lem:sync-forward} with Lemma~\ref{lem:sync-scale}(b) gives, almost surely and for all $t$,
+\[
+\|\xi_t\|\leqslant c_Fc_Bc_1\mathcal X\int_{q_0}^\infty\varkappa_v\,\frac{\mathrm dv}v\leqslant c_3\varkappa_{q_0}\mathcal X,\qquad c_3:=c_Fc_Bc_1c_1' .
+\]
+So $\mathcal X\leqslant c_3\varkappa_{q_0}\mathcal X$. The constants depend only on $\sigma$, $n$ and $\ell$ (Remark~\ref{rem:scaling}; $c_F\leqslant e^{cg_1}$);
+choose $g_*\leqslant g_1$ with $c_3g_*^\ell(\log3)^D<1$. Then $\mathcal X=0$, so $\delta\chi=0$ and $\delta\Phi=C\delta\chi=0$ at every scale
+(Lemma~\ref{lem:sync-diff}), almost surely, and the backward bound gives $\delta Z=0$ almost everywhere, so
+the tested histories coincide. Finally $\Phi^i_\infty$ is the limit in probability of $\Phi^i_q$, so $\Phi^1_\infty=\Phi^2_\infty$.
 \end{proof}
+
+Smallness enters twice, through $g_{q_0}<g_1$ (Theorem~\ref{thm:L}, Lemma~\ref{L:eta}, $6\eta\leqslant3/4$) and through
+$c_3\varkappa_{q_0}<1$; the depth enters through $\ell\epsilon>3/2$ in \eqref{eq:Z-deterministic} and in the bound on $w$, and
+through $\ell\epsilon>1$ in Lemma~\ref{lem:sync-scale}(a). Only $\infty\to\infty$ norms are used: no form bound, no
+pairing per unit volume, no stationarity, and no derivative of the reference in the
+continuum.
 
 \section{Coupling of laws and existence}\label{sec:coupling-laws}
 
@@ -3046,11 +3012,10 @@ whole Brownian path, $P_i(\mathrm{d}y,\mathrm{d}b)=\pi_i(b,\mathrm{d}y)\mathbb{W
 take $\pi_1(b,\mathrm{d}y_1)\pi_2(b,\mathrm{d}y_2)\mathbb{W}(\mathrm{d}b)$. Brownian
 compatibility says that the conditional law of an own-past variable given the
 whole Brownian path depends only on its past; testing with products of the
-two pasts preserves both forward equations, the backward martingales and
-the conditional expectations in \eqref{eq:selection} in the joint
-filtration. Spatial covariance of the disintegration gives joint
-stationarity. This is the argument of the sine-Gordon account, Section 19,
-without change. Theorem~\ref{thm:sync} then gives uniqueness in law.
+two pasts preserves both forward equations and the conditional expectations
+in \eqref{eq:selection} in the joint filtration. This is the argument of the
+sine-Gordon account, Section 19, without change. The two records then satisfy
+the hypotheses of Theorem~\ref{thm:sync}, which gives uniqueness in law.
 
 \paragraph{Existence}\label{sec:existence}
 At finite mesh $h$ and side $L$ let $\Phi$ be the exact Gibbs scale process of
@@ -3062,8 +3027,12 @@ by cells.
 \item The forward equation \eqref{eq:class-forward} holds with the original
   Brownian motion: it is [FQ, (5.1)] rewritten.
 \item Since $\mathcal{P}F=0$, It\^o's formula in finite dimension, for the smooth function
-  $C_q(F_q-f_q)$ of $\Phi_q$, gives \eqref{eq:class-backward},
-  hence $\mathrm{d}Z=-(\mathsf{A}Z+C\mathcal{P}f)\mathrm{d}q+\mathrm{d}\mathcal{M}$, and
+  $R_q=F_q-f_q$ of $\Phi_q$, gives the backward equation
+  \begin{equation}\label{eq:class-backward}
+  \mathrm{d}R_q=\bigl(-\mathcal{P}f_q(\Phi_q)+\mathrm{D}^2U_q(\Phi_q)C_q^2R_q\bigr)\mathrm{d}q+\mathrm{d}N_q
+  \end{equation}
+  with a martingale $N$. Since $\partial_qC_q=-C_q^2$ and $\mathsf A_q=C_q-C_q\mathrm D^2U_qC_q$, this gives
+  $\mathrm{d}Z=-(\mathsf{A}Z+C\mathcal{P}f)\mathrm{d}q+\mathrm{d}\mathcal{M}$, $\mathcal M=\int C\,\mathrm dN$, and
   $Z_q=\mathbb{E}[\mathcal{U}_{q,T}Z_T+\int_q^T\mathcal{U}_{q,t}C_t\mathcal{P}f_t\,\mathrm{d}t\mid\mathcal{F}_q]$.
 \item Terminal matching, at fixed mesh and volume, where all spaces are finite
   dimensional. By Proposition~\ref{prop:counterterms} the reference has the bare
@@ -3081,7 +3050,7 @@ by cells.
   second-order expansion in $\xi_T$ gives $F_T(\phi)=-\mathrm DV_{\infty,N}(\phi)+O(1/T)$,
   polynomially in $\phi$. The Gibbs moments of $\Phi_T$ are bounded uniformly in $T$ at fixed
   mesh and volume, so $\|F_T-f_T\|_{L^p}=O_{N,L}(T^{-1})$ for every $p$, and
-  $T\|Z_T\|_{L^p}\leqslant\|F_T-f_T\|_{L^p}\to0$. With Lemma~\ref{lem:reference}(3) the propagated
+  $T\|Z_T\|_{L^p}\leqslant\|F_T-f_T\|_{L^p}\to0$. With Lemma~\ref{lem:reference}(2) the propagated
   terminal term vanishes and \eqref{eq:selection} holds; then
   \eqref{eq:Z-deterministic} holds uniformly in mesh and volume. This
   replaces the coercivity and rare-noise arguments of [FQ, Section 7].
@@ -3102,12 +3071,6 @@ by cells.
   compatibility pass as in the sine-Gordon account, Section 20. The selection identity
   and the terminal identification pass by Lemmas~\ref{lem:selection-limit} and~\ref{lem:terminal-id}
   below.
-\item Stationarity. At level $n$ the record is jointly stationary under the translations
-  of $h_n\mathbb Z^3$: the laws $\nu_{N,L}$ and the noise are invariant, the reference is
-  covariant, and the cell embedding commutes with lattice translations. For
-  $a\in\mathbb R^3$ choose $a_n\in h_n\mathbb Z^3$ with $a_n\to a$; the limit record is continuous in
-  space (step~4), so its translate by $a$ is the limit of the translates by $a_n$, and
-  joint stationarity under all translations passes to the limit.
 \end{enumerate}
 Every limit of the lattice records therefore lies in the class.
 
@@ -3138,7 +3101,7 @@ The argument is direct and self-contained on the compact interval $[q_0,Q]$. By 
 torus (Proposition~\ref{L:Aq} holds there uniformly), with $y_0=0$ ($F(0)=0$),
 $|y_t|\leqslant|\mathfrak D_t||\Phi_t|$, and the rows of $\mathfrak D_t$ have $\omega$-moments at scale $t\geqslant q_0$; with Peetre's
 inequality $(1+|x'|)^\alpha\leqslant(1+|x|)^\alpha(1+|x-x'|)^\alpha$ and $(1+d)^\alpha\leqslant c_{q_0}\omega_x$, this gives
-$\|y_t\|_\alpha\leqslant c\|\Phi_t\|_\alpha$, and likewise $\|C_t\|_{\alpha\to\alpha}\leqslant c/t$ (Lemma~\ref{F:pruitt}(iii)). With
+$\|y_t\|_\alpha\leqslant c\|\Phi_t\|_\alpha$, and likewise $\|C_t\|_{\alpha\to\alpha}\leqslant c/t$ (Lemma~\ref{F:pruitt}(iii) and Proposition~\ref{F:free}(b) with Peetre's inequality; $c=c(q_0)$). With
 $\|C_tZ_t\|_\alpha\leqslant\|Z_t\|_\infty/t\leqslant cr_t\varkappa_t/t$ (step~3 and \eqref{eq:Z-deterministic}), $N_q=\sup_{t\leqslant q}\|\Phi_t\|_\alpha$
 satisfies $N_q\leqslant\sup_{t\leqslant Q}\|X_t\|_\alpha+c+\int_{q_0}^q(c/t)N_t\,\mathrm dt$, so by Gr\"onwall
 $N_Q\leqslant(\sup_{t\leqslant Q}\|X_t\|_\alpha+c)(Q/q_0)^c$.
@@ -3190,13 +3153,13 @@ Let $g_{q_0}<g_1$ and $\Phi^n\to\Phi$ in $C([q_0,Q];\mathsf Y_\alpha)$ for every
 (1) Since $\partial_t\mathcal U_{q,t}=\mathcal U_{q,t}\mathsf A_t$, the Dyson series
 $\mathcal U_{q,t}=\sum_{m\geqslant0}\int_{q\leqslant s_1\leqslant\cdots\leqslant s_m\leqslant t}\mathsf A_{s_1}\cdots\mathsf A_{s_m}\,\mathrm ds$ converges in $\mathfrak B$, the $m$-th term being
 bounded by $(\int_q^t\|\mathsf A_s\|_{\mathfrak B}\mathrm ds)^m/m!$ with $\|\mathsf A_s\|_{\mathfrak B}\leqslant(1+cg_s\mathfrak l_s^D)/s$, uniformly in $n$, so the sum is
-$\leqslant ct/q$ as in Lemma~\ref{lem:reference}(3). For each $s$, $\mathsf A^n_s=\mathsf A_s(\Phi^n_s)\to\mathsf A_s(\Phi_s)$ locally in rows
+$\leqslant ct/q$ as in Lemma~\ref{lem:reference}(2). For each $s$, $\mathsf A^n_s=\mathsf A_s(\Phi^n_s)\to\mathsf A_s(\Phi_s)$ locally in rows
 (Theorem~\ref{thm:joint}, Propositions~\ref{F:leg}, \ref{F:L5coef}(2)), with rows having $\omega$-moments
 $\leqslant c/s$ uniformly (Proposition~\ref{L:Aq}(2)). Each $m$-fold product converges locally in rows by
 Lemma~\ref{F:alg}, its rows have moments $\leqslant cm^{3/2}\prod_i(c/s_i)$ by Lemma~\ref{L:path}, and dominated
 convergence in $(s_1,\dots,s_m)$ and in $m$ concludes.
 (2) $C_t\mathcal Pf_t(\Phi^n_t)\to C_t\mathcal Pf_t(\Phi_t)$ locally uniformly for each $t$ (Proposition~\ref{F:L5coef}(3)
-with Theorem~\ref{thm:joint}), bounded by $cr_t\varkappa_t/t$ (Lemma~\ref{lem:reference}(4)); by (1) and
+with Theorem~\ref{thm:joint}), bounded by $cr_t\varkappa_t/t$ (Lemma~\ref{lem:reference}(3)); by (1) and
 Lemma~\ref{F:alg} the integrand converges locally uniformly for each $t$. On $[q,T]$ use
 dominated convergence; the tail is bounded by $\int_T^\infty(ct/q)(cr_t\varkappa_t/t)\mathrm dt=(c/q)\int_T^\infty r_t\varkappa_t\,\mathrm dt$,
 which tends to zero uniformly in $n$ because $\ell\epsilon>3/2$.
@@ -3355,12 +3318,13 @@ place where the status of the argument and its external inputs are listed.
 \paragraph{Proved here}
 The Legendre form of the flow (Section~\ref{sec:legendre}); the counterterm identities
 (Proposition~\ref{prop:counterterms}); the mass bounds from the anchors
-(Proposition~\ref{prop:masses}); the killed-resolvent calculus (Section~\ref{sec:calculus})
-and its continuum Schur lemma (Lemma~\ref{lem:schur-cont}); the lattice heat-kernel
+(Proposition~\ref{prop:masses}); the killed-resolvent calculus (Section~\ref{sec:calculus}); the lattice heat-kernel
 estimates (Section~\ref{sec:lattice}), except the classical tail cited below; the
 field-uniform Legendre bounds at every order and the limits of the reference
 (Theorems~\ref{thm:L} and~\ref{thm:Llim}); the properties of the reference
-(Lemma~\ref{lem:reference}); the coupling argument (Section~\ref{sec:coupling}); and, in the
+(Lemma~\ref{lem:reference}); the synchronous contraction in supremum norm, with the path
+derivative of the selected forecast on tori and its passage to the continuum
+(Section~\ref{sec:coupling}); and, in the
 existence part (Section~\ref{sec:coupling-laws}), the terminal matching, the tightness of the
 records, the passage of the selection identity and the terminal identification
 (Lemmas~\ref{lem:tight}, \ref{lem:propagator}, \ref{lem:selection-limit}
@@ -3384,8 +3348,9 @@ Appendix~\ref{app:low} are not used by the general argument.
   Propositions~\ref{prop:masses}, \ref{prop:zero} and Lemma~\ref{F:zero}.
 \item The classical tail of the one-sided stable density (Lemma~\ref{g1:lem:stable}(B1)).
 \item The steps of Section~\ref{sec:coupling-laws} that transcribe the sine-Gordon account,
-  Sections 19--20: the coupling of laws, and the passage of Brownian compatibility and of
-  $X=\int C\,\mathrm dB$. They are indicated as such where they are used.
+  Sections 19--20: the coupling of laws, which provides the selection identity in the
+  common filtration assumed in Theorem~\ref{thm:sync}, and the passage of Brownian
+  compatibility and of $X=\int C\,\mathrm dB$. They are indicated as such where they are used.
 \end{enumerate}
 
 \paragraph{Remarks}
@@ -3414,16 +3379,19 @@ with bounds uniform in the mesh and the volume, on every torus, on $h\mathbb Z^3
 $\mathbb R^3$ for fields of growth at most $\alpha_*$, and its objects are continuous in the
 field and in the scale and progressively measurable along adapted continuous paths
 (Proposition~\ref{F:qcont}). Lemma~\ref{lem:reference} collects the properties used below:
-coercivity of $K_q+A$, the lower bound on $\mathrm D^2U_q$, the bounds on $\mathsf A_q$ and on the
-propagator, the defect bound and the third-derivative bound. In particular the propagator
+coercivity of $K_q+A$ on tori and the Legendre bijection, the bounds on $\mathsf A_q$ and on the
+propagator, and the defect bound; Proposition~\ref{L:Aq} adds the bound on the averaged inverse,
+and Theorem~\ref{thm:L} the third-derivative and Hessian-defect bounds used in
+Lemma~\ref{lem:sync-torus}. In particular the propagator
 of \eqref{eq:selection} exists (Lemma~\ref{lem:propagator}), the selected class of
 Definition~\ref{def:class} is well defined, and every member satisfies the deterministic bound
-\eqref{eq:Z-deterministic} and the backward equation \eqref{eq:class-backward}.
+\eqref{eq:Z-deterministic}.
 
 \emph{Step 2: item (1).} Let $P_1$, $P_2$ be laws of records in the selected class. The coupling
 of laws of Section~\ref{sec:coupling-laws} produces, on one filtered probability space, two
-members $(\Phi^i,Z^i,B)$, $i=1,2$, of the class, jointly stationary and driven by the same
-Brownian motion in a common filtration, with laws $P_1$ and $P_2$. By Theorem~\ref{thm:sync},
+members $(\Phi^i,Z^i,B)$, $i=1,2$, of the class, driven by the same
+Brownian motion in a common filtration, with laws $P_1$ and $P_2$, and with the selection identity
+in that filtration; so they satisfy the hypotheses of Theorem~\ref{thm:sync}. By Theorem~\ref{thm:sync},
 $\Phi^1=\Phi^2$ and $Z^1=Z^2$, so $P_1=P_2$. The terminal field $\Phi_\infty$ is the limit in probability
 of $\Phi_q$ (Definition~\ref{def:class}(4)), so its law is determined by the law of the record.
 Hence the class contains at most one law.
@@ -3436,8 +3404,8 @@ Lemma~\ref{lem:tight} the records are tight; along a Skorokhod representation of
 convergent subsequence, step~5 passes the forward equation to the limit
 (Theorem~\ref{thm:joint}, Proposition~\ref{F:leg} and Lemma~\ref{lem:tight}(3)), together with Brownian
 compatibility and $X=\int C\,\mathrm dB$; Lemma~\ref{lem:selection-limit} gives the selection identity
-\eqref{eq:selection}; Lemma~\ref{lem:terminal-id}(2) gives the terminal identification; and step~6
-gives joint stationarity. So every limit record lies in the selected class.
+\eqref{eq:selection}; and Lemma~\ref{lem:terminal-id}(2) gives the terminal identification. So every
+limit record lies in the selected class.
 
 \emph{Step 4: item (3).} The laws $\nu_{N,L}$ are tight in $H^{-\rho}_{\rm loc}$ for $\rho>3/2$
 (\href{fractional-phi4-full-space.tm#thm:infinite-extension}{[FQ, Theorem 8.6]}). Let $(N_n,L_n)$
@@ -3446,8 +3414,10 @@ $L_n$, $L_n/h_n$ odd), and take a subsequence along which
 $\nu_{N_n,L_n}$ and the records converge. By Step~3 the limit record lies in the class, and
 by Lemma~\ref{lem:terminal-id}(2) the limit of $\nu_{N_n,L_n}$ is the law of its terminal field
 $\Phi_\infty$. By Step~2 this law is the same for all subsequences. Hence the whole family
-$\nu_{N,L}$ converges, without extracting subsequences, to a single law; it is
-translation invariant because the class is jointly stationary, and it is the full-space
+$\nu_{N,L}$ converges, without extracting subsequences, to a single law $\nu$, the law of $\Phi_\infty$
+for the unique law $P$ of the class. It is translation invariant: the class is translation
+covariant (Section~\ref{sec:class}), so the law of the shifted record lies in the class and equals
+$P$ by Step~2, and the shifted record has terminal field $\tau_a\Phi_\infty$. It is the full-space
 law of \href{fractional-phi4-full-space.tm#intro:main}{[FQ, Theorem 2.1]} and
 \href{fractional-phi4-full-space.tm#thm:infinite-extension}{[FQ, Theorem 8.6]}, which is a
 subsequential limit of the same family. The lattice convention is that of [FQ, Section 7.1],

@@ -178,3 +178,23 @@ theorems and the cited inputs) and Figure 8.1 (a loop term after
 telescoping: seam, root, differenced factor, near arc carrying the profile,
 absorption by the killed resolvent), with captions pointing to the
 corresponding lemmas. Sources in numerics/fractional-phi4-uniqueness/fig/.
+
+Section 16 replaced (10 November 2026). The energy-identity argument
+(difference system, forward response, curvature, kappa_* < 1) is replaced by a
+direct sup-norm contraction for the synchronous coupling: forward identity for
+K delta Phi through the averaged A-bar (sharpened bound
+||A-bar|| <= q^{-1}/(1-6 eta) in Prop. L:Aq(1), carried to the limit), path
+derivative of the forecast Gamma on tori, passage to R^3 by Lemma 17.2(2),
+closing X <= c_3 kappa_{q0} X. No continuum chain rule, no energy identity,
+no per-unit-volume forms. Removed as unused: Lemma 14.1(2),(5), the forms
+<<.,.>>, E, H, Lemma F:P, Props F:15, F:2, the continuum Schur lemma, the
+continuum backward equation (the finite-mesh one is kept for existence).
+Stationarity dropped from the selected class (larger class, stronger
+statement); translation invariance of the limit from covariance plus
+uniqueness. Provenance: drafts/linf-contraction.md (audited, with its own
+audit section); the entropy route (drafts/girsanov-*.md) was examined and does
+not replace Section 16. Independent audit of the revised paper: correct and
+complete; four minor fixes applied (resolvent-bound citation, log factor in the
+abstract, unstated alpha < zeta, display text); it also caught a failed
+conversion, after which the TeXmacs conversion strips the pdflatex-only
+\tmtikz definition before import. 57 pages.
