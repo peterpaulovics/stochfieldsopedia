@@ -74,6 +74,13 @@
     field-uniform Legendre bounds at every order by a marked-tower induction,
     lattice estimates, infinite volume and continuum limit, synchronous
     coupling>
+  </cell>>|<row|<cell|<hlink|Fractional quartic field: from the
+  Dyson\USchwinger equation|fractional-phi4-ds-uniqueness.tm>>|<cell|as
+  above, full space>|<\cell>
+    <with|par-mode|left|The scale filtering of a measure solves the forward
+    equation with a martingale force identified by its field equation; at
+    large mass, a quantitative Dyson\USchwinger equation renormalized by the
+    Legendre reference characterizes the full-space law>
   </cell>>|<row|<cell|<hlink|Massive sine-Gordon
   field|sine-gordon-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
@@ -127,6 +134,23 @@
   forward\Ubackward equation, this proves uniqueness of the full-space limit
   at large mass (<hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>),
   under the standing assumptions stated there.
+
+  <subsection*|The fractional quartic field from the Dyson\USchwinger
+  equation>
+
+  <hlink|The account|fractional-phi4-ds-uniqueness.tm> applies the strategy
+  of the sine-Gordon companion to the fractional quartic field in full space.
+  The Gaussian observation of a translation-invariant measure along the
+  total-mass scale solves the forward equation of the construction, its force
+  is a martingale, and the force at every scale is identified by the field
+  equation of the measure. At large mass, and assuming Itô's formula for the
+  reference force along the filtered process, the measure is the full-space
+  law of the uniqueness account if and only if its Dyson\USchwinger equation
+  at scale <math|T>, regularized by the Legendre reference force, holds up to
+  an error <math|o<around|(|1/T|)>> uniformly over tests of resolution
+  <math|T> (<hlink|Theorem<nbsp>1.1|fractional-phi4-ds-uniqueness.tm#fu:thm:main>).
+  Whether a mollified cubic suffices is reduced to a
+  regularization-independence statement.
 
   <subsection*|The massive sine-Gordon field in full space>
 
@@ -185,6 +209,18 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    fractional quartic field from the Dyson\USchwinger
+    equation|fractional-phi4-ds-uniqueness.tm>>
+
+    A companion to the fractional quartic accounts: scale filtering of a
+    measure, the field equation at every scale, and a characterization of the
+    full-space law at large mass by a quantitative Dyson\USchwinger equation
+    renormalized by the Legendre reference.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|10 November 2026> \<cdot\>
@@ -347,13 +383,13 @@
   <\collection>
     <associate|auto-1|<tuple|?|1>>
     <associate|auto-10|<tuple|?|3>>
-    <associate|auto-11|<tuple|?|5>>
-    <associate|auto-12|<tuple|?|4>>
+    <associate|auto-11|<tuple|?|3>>
+    <associate|auto-12|<tuple|?|5>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|2>>
     <associate|auto-5|<tuple|?|2>>
-    <associate|auto-6|<tuple|?|2>>
+    <associate|auto-6|<tuple|?|3>>
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|3>>
@@ -390,29 +426,33 @@
       at large mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
+      <with|par-left|<quote|1tab>|The fractional quartic field from the
+      Dyson\USchwinger equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-6>>
+
       <with|par-left|<quote|1tab>|The massive sine-Gordon field in full space
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6>>
+      <no-break><pageref|auto-7>>
 
       <with|par-left|<quote|1tab>|Sine-Gordon: from the Dyson\USchwinger
       equation to the FBSDE <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <no-break><pageref|auto-8>>
 
       <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
       epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8>>
+      <no-break><pageref|auto-9>>
 
       <with|par-left|<quote|1tab>|Long-range symplectic fermions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9>>
+      <no-break><pageref|auto-10>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.2fn>
+      <no-break><pageref|auto-11><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11><vspace|0.2fn>
+      <no-break><pageref|auto-12><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

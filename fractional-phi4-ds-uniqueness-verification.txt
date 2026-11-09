@@ -1,0 +1,31 @@
+Verification record: Uniqueness of the fractional quartic field from the
+Dyson-Schwinger equation (fractional-phi4-ds-uniqueness.tm)
+
+10 November 2026. First version.
+- Source: written natively in TeXmacs markup (generated from an ASCII source
+  with symbol shorthands, Latin-1/Cork output); style tuple, page settings,
+  hide-preamble hypotheses and key-result as the other accounts. Citations
+  to [FQ], [FQU], [DS] as hlinks to their labels (57 links), numbers checked
+  against the stored references after the [FQU] revision f0a576b.
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ?? or
+  [?]; 8 pages; rendered pages inspected.
+- HTML: 404 formulas render (mathjax-check, no errors); no dead internal or
+  cross-document links. index.tm row, entry and news item added; index
+  retypeset (3 passes, stable).
+
+SHA256:
+  fractional-phi4-ds-uniqueness.tm  30f20ee5bf5b3239855ed2374e58b028febd6efeb28c98938f99523026c3f95c
+  fractional-phi4-ds-uniqueness.pdf 9dd8d08b8c29c25ce93eeec9e3844801f95610db046112844d3925da74096b76
+
+Addendum (10 November 2026, after audit A2).
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ?? or
+  [?]; 8 pages; read back through the Markdown export. 60 links.
+- HTML: 433 formulas render (mathjax-check, no errors); no dead links.
+  index.tm entry and the sibling README row updated (Ito assumed); index
+  retypeset, 3 passes stable.
+
+SHA256:
+  fractional-phi4-ds-uniqueness.tm  600fb6abc67befeab5f6c651cf6e96a5543bf4344599d4260d085e2fe142a985
+  fractional-phi4-ds-uniqueness.pdf 63bea313ae10a8fbb1055f2e55594673ab0ef815d9d138ff6fdd02dc19b5ac85

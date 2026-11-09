@@ -1,0 +1,83 @@
+Audit record: Uniqueness of the fractional quartic field from the
+Dyson-Schwinger equation (fractional-phi4-ds-uniqueness.tm)
+
+10 November 2026. New companion account of fractional-phi4-full-space.tm
+[FQ] and fractional-phi4-uniqueness.tm [FQU], following the strategy of
+sine-gordon-ds-fbsde.tm [DS].
+
+Content. For a translation-invariant law nu on D'(R^3; R^n) with local
+C^{-a} moments of every order (a < 3/2): the scale filtering
+P_q = R_q phi + B_{R_q}, Phi_q = C_q P_q of [FQ, Section 5.1] solves the
+forward equation with its own innovation, the force F_q = K_q(psi_q - Phi_q)
+is a martingale, and the force at every scale is identified by the field
+equation of nu (Theorem 3.6). With the Legendre reference of [FQU], the
+forecast error Z = C_q(F - f) and the remainder Lambda reduce membership in
+the selected class [FQU, Definition 15.1] to Lambda = 0 (Proposition 4.2);
+weighted propagator bound ||U_{q,t}|| <= Ct/q (Lemma 4.1). Theorem 5.3: for
+g_{q0} < g_1, the quantitative renormalized equation (DS defect at scale T
+with the reference force, o(1/T) over weighted-L^1 tests at resolution T;
+equivalently E||Z_T||_{w^3} = o(1/T)) <=> rate C r_T kappa_T <=> selected
+class; for g_{q0} < g_* also <=> nu = nu_FQ. Remarks: cubic Wick power not a
+distribution for sigma <= 1; mollifier DS => QDS needs a quantitative DS and
+quantitative regularization independence; coupling identity and the mass
+counterterm.
+
+Audit A1: one independent referee (the user asked for one agent). No
+mathematical error in the new arguments. During the review [FQU] was revised
+(commit f0a576b) and renumbered; findings, all fixed:
+- A1 stale [FQU] numbers re-synced (Def 15.1, (15.1)-(15.4), Lemma 14.1,
+  Prop 13.5, Theorem 6.2 = thm:Llim, Sections 14, 16, 18.2, Lemma 17.4);
+  requirement 3 checked in the new histories / a.e.-q form;
+- A2 Z need not be a function under Hypothesis 2.1 alone: Proposition 4.2(2)
+  now assumes E||Z_T||_{w^3} < infinity for arbitrarily large T (true under
+  each of (a)-(d)) and shows Z_q is weighted-bounded for q <= T; the backward
+  equation is stated there; Ito's formula for the continuum reference listed
+  as imported (computed at finite mesh in [FQU]);
+- A3 Hypothesis 2.1 now requires a < 3/2, needed for the terminal
+  identification in H^{-rho}, rho > 3/2;
+- A4 Lemma 4.1 proof: free and killed resolvent bound from [FQ, Lemma 7.1]
+  (sharp ratio of weights, not Peetre's constant); eta <= c g l^{D_1};
+  continuous paths in Y_alpha;
+- A5 (c)=>(d) cites [FQU, Lemma 17.4(2)] and step 4 of [FQU, Section 18.2];
+- A6 g_* <= g_1 by decreasing g_*;
+- A7 natural filtration of Phi; projection for a.e. q;
+- A8 [DS, Section 12] for the open question;
+- A9 abstract: quantitative DS and regularization independence together;
+- A10 Hypothesis 2.2 used only for compact directions, extension stated;
+- A11 positive kernels only for C_q, Q_q, J_q, dQ_q;
+- A12 l_0 from [FQ]; error renamed delta(T); [FQ, Section 5.1] link; scope
+  mentions the lattice estimates behind [FQU, Prop 13.5].
+
+SHA256 (after A1):
+  fractional-phi4-ds-uniqueness.tm  30f20ee5bf5b3239855ed2374e58b028febd6efeb28c98938f99523026c3f95c
+  fractional-phi4-ds-uniqueness.pdf 9dd8d08b8c29c25ce93eeec9e3844801f95610db046112844d3925da74096b76
+
+Addendum A2 (10 November 2026): fresh review by one independent referee,
+reading Markdown exports of all three accounts (TeXmacs Upsilon Qt,
+headless) instead of PDF text. Main chain, faithfulness to [FQU] and all
+citations confirmed. Findings, all fixed:
+- gap: Ito's formula for the continuum reference f_q(Phi_q) along a
+  general filtered process is not available from [FQU] (which derives its
+  backward equation from the selection identity and uses Ito only at
+  finite mesh). It is now Hypothesis 4.2, assumed; used only for the
+  implication from the quantitative equation to the selected class;
+  Theorem 1.1, Theorem 5.3, Proposition 4.3 and the abstract say so;
+- gap: Proposition 4.3(2) proved only "if"; the converse (selection for
+  a.e. q => Lambda = 0, via (15.3) and the existence of the limit) added;
+- (d)=>(c): convergence of the lattice operators with the noise via the
+  bridge decomposition of [FQU, Lemma 17.4(1)]; the projection argument
+  rephrased through the law of Phi;
+- Lemma 4.1: mechanism of [FQ, Lemma 7.1] is a barrier (leading 1/t),
+  not a sharp weight ratio; transfer to R^3 by [FQU, Theorem 6.2] and Fatou;
+- y_q is the Legendre coordinate, bounded by [FQU, Proposition 13.6(2)];
+  the conditional Jensen step done test by test; the martingale part shown
+  to be of class (D);
+- g_* <= g_1 cited from [FQU, Section 18.2]; abstract: observation noise
+  variance (q-m^2)^{-1}, margin T^{3/2-l eps}; Section 6: "even though the
+  quartic part is monotone", the endpoint term "has the wrong sign and
+  diverges", finiteness of per-unit-volume moments assumed; [FQ, Section 5]
+  cited for the observation (5.1 has no label).
+
+SHA256 (after A2):
+  fractional-phi4-ds-uniqueness.tm  600fb6abc67befeab5f6c651cf6e96a5543bf4344599d4260d085e2fe142a985
+  fractional-phi4-ds-uniqueness.pdf 63bea313ae10a8fbb1055f2e55594673ab0ef815d9d138ff6fdd02dc19b5ac85
