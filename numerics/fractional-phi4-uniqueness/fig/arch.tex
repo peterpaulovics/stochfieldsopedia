@@ -1,0 +1,56 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\begin{document}
+\begin{tikzpicture}[
+  box/.style={draw=black!60,rounded corners=2pt,fill=white,align=center,font=\footnotesize,inner sep=3pt,text width=#1},
+  box/.default=3.3cm,
+  thm/.style={draw=red!50!black,very thick,rounded corners=2pt,fill=red!4,align=center,font=\footnotesize,inner sep=3pt,text width=#1},
+  thm/.default=3.3cm,
+  inp/.style={draw=black!40,dashed,rounded corners=2pt,align=center,font=\scriptsize,inner sep=2pt,text width=2.4cm,text=black!70},
+  ar/.style={-{Stealth[length=5pt]},black!70},
+  node distance=4mm and 6mm]
+% Part II, left column: algebra
+\node[box] (leg) {\textbf{Legendre coordinates}\\ \S3: Wetterich flow,\\ tree level $\tfrac\lambda4|y|^4$};
+\node[box,below=of leg] (hier) {\textbf{Loop hierarchy}\\ \S4: $\partial_q\mathcal A_j=S_j$, one-loop traces, counterterms};
+\node[box,below=of hier] (calc) {\textbf{Killed resolvents}\\ \S5: $|G_q(y)|\le\tilde G_q$,\\ $\tilde G_q=(K_q+\lambda|y|^2)^{-1}$};
+% Part II, middle column: analysis
+\node[box,right=of leg] (lat) {\textbf{Lattice estimates}\\ \S7: heat kernels, uniform in mesh and volume};
+\node[box,below=of lat] (prof) {\textbf{Profiles and transfer}\\ \S8: $\psi_t=\tilde G_tV1$, loop lemma, vertex table};
+\node[box,below=of prof] (zero) {\textbf{Zero background}\\ \S9: masses and $C_t\Theta_j$, second differences};
+\node[box,below=of zero] (tower) {\textbf{Marked tower}\\ \S10: induction over the loop order $j\le M$};
+% bounds
+\node[thm,below=8mm of tower] (L) {\textbf{Theorem 6.1}\\ field-uniform bounds (L1)--(L4)};
+\node[box,left=of L] (L3) {\textbf{Defect, moments}\\ \S11--12: (L3), (L4)};
+\node[thm,right=of L] (Llim) {\textbf{Theorem 6.2}\\ \S13: infinite volume, continuum (L5)};
+% Part III
+\node[box,below=8mm of L] (ref) {\textbf{Reference in field coordinates}\\ \S14: convex, small defect};
+\node[box,below=of ref] (class) {\textbf{Selected class}\\ \S15};
+\node[box,below=of class] (coup) {\textbf{Synchronous coupling}\\ \S16: energy identity, $\mathcal J\le\kappa_*\mathcal J$};
+\node[box,right=of class] (exist) {\textbf{Existence}\\ \S17: lattice limits lie in the class};
+\node[thm,below=8mm of coup,text width=4.2cm] (main) {\textbf{Theorem 1.1}\\ uniqueness at large mass (\S18)};
+% inputs
+\node[inp,left=of class] (fq) {[FQ] counterterms, bridge identity, tightness};
+\node[inp,right=of tower] (sg) {Appendix A: orders one and two by hand};
+% arrows
+\draw[ar] (leg)--(hier); \draw[ar] (hier)--(calc);
+\draw[ar] (calc.east)--(prof.west);
+\draw[ar] (lat)--(prof); \draw[ar] (prof)--(zero); \draw[ar] (zero)--(tower);
+\draw[ar] (calc) |- (tower.west);
+\draw[ar] (tower)--(L); \draw[ar] (tower.south west)--(L3.north east);
+\draw[ar] (tower.south east)--(Llim.north west);
+\draw[ar] (L3)--(L);
+\draw[ar] (L)--(ref); \draw[ar] (Llim) |- (ref.east);
+\draw[ar] (ref)--(class); \draw[ar] (class)--(coup);
+\draw[ar] (Llim.south) -- (exist.north);
+\draw[ar] (exist) |- (main.east);
+\draw[ar] (coup)--(main);
+\draw[ar,dashed,black!40] (fq)--(class); \draw[ar,dashed,black!40] (fq) |- (main.west);
+\draw[ar,dashed,black!40] (sg)--(tower);
+% part labels
+\begin{scope}[on background layer]
+\node[fill=black!4,rounded corners=4pt,fit=(leg)(lat)(tower)(L3)(Llim),inner sep=6pt,label={[font=\footnotesize\bfseries,text=black!60]above:Part II: the Legendre reference}] {};
+\node[fill=blue!3,rounded corners=4pt,fit=(ref)(class)(coup)(exist),inner sep=6pt,label={[font=\footnotesize\bfseries,text=black!60,anchor=south east]south east:Part III: uniqueness}] {};
+\end{scope}
+\end{tikzpicture}
+\end{document}

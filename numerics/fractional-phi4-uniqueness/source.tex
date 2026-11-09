@@ -1,5 +1,7 @@
 \documentclass{article}
 \usepackage{amsmath,amssymb,amsthm,hyperref}
+\usepackage{graphicx}
+\providecommand{\tmtikz}[1]{\includegraphics{fig/#1.pdf}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -204,6 +206,18 @@ right of a killed resolvent.
 Part~\ref{part:legendre} builds the reference (Sections~\ref{sec:legendre}--\ref{sec:L5});
 Part~\ref{part:uniqueness} runs the coupling argument and the existence of limits in the
 selected class, and Section~\ref{sec:scope} assembles the proof of Theorem~\ref{thm:main}.
+Figure~\ref{fig:arch} shows how the parts fit together.
+
+\begin{figure}[ht]
+\centering
+\tmtikz{arch}
+\caption{Structure of the proof. Part~II builds the Legendre reference and proves its
+field-uniform bounds by an induction over the loop order (the marked tower); Part~III
+uses them in the synchronous coupling and in the existence of limits in the selected
+class. Dashed boxes are inputs: results of [FQ], and the explicit low orders of
+Appendix~\ref{app:low}, which are worked examples and are not used by the general argument.}
+\label{fig:arch}
+\end{figure}
 
 \part{The Legendre reference}\label{part:legendre}
 
@@ -1203,6 +1217,18 @@ For a vertex whose bound holds for every root leg with all other legs summed (th
 vertices, by (E) and (Z) below, and the local vertices) the two sizes have the same
 value; they differ for odd vertices, whose external size carries the unpaired mark
 weight at the root (see the size lists below and in Section~\ref{sec:L3}).
+
+\begin{figure}[ht]
+\centering
+\tmtikz{loop}
+\caption{A loop term of $\mathrm D^dS_j(t,y)-\mathrm D^dS_j(t,0)$ after telescoping. The seam (two
+adjacent lines, bounded pointwise by $a_2(t)$) makes the rest of the loop a bounded function
+of the two loop legs of the root vertex $B_\star$ (Lemma~\ref{t3:loop}). The differenced factor
+produces a killing profile, which the near arc, made of killed lines at background $y$,
+carries to the root (Lemma~\ref{t3:arc}); the root leg is then absorbed by $\tilde G_q$ with no
+loss in the integral over scales (Corollary~\ref{cor:profile}, (P5)).}
+\label{fig:loop}
+\end{figure}
 
 \begin{lemma}[Loop lemma]\label{t3:loop}
 With the root on $B_\star$ and $R(a',a)$ the rest of the loop, from the loop leg $a'$ of $B_\star$

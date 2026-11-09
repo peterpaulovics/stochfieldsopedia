@@ -171,3 +171,10 @@ Section 1 now says the basic mechanism is first seen in the scale lemma and
 made general by profile integration. Independent diff check: no statement
 changed, every shortened proof covered by the cited result, no dangling
 reference. 57 pages (was 60).
+
+Figures (10 November 2026). Two TikZ figures added, no change to the text
+of any result: Figure 2.1 (structure of the proof: Parts II and III, the
+theorems and the cited inputs) and Figure 8.1 (a loop term after
+telescoping: seam, root, differenced factor, near arc carrying the profile,
+absorption by the killed resolvent), with captions pointing to the
+corresponding lemmas. Sources in numerics/fractional-phi4-uniqueness/fig/.

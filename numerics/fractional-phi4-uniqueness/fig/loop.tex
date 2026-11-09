@@ -1,0 +1,42 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,decorations.pathmorphing,calc}
+\begin{document}
+\begin{tikzpicture}[
+  vtx/.style={circle,fill=black,inner sep=1.6pt},
+  lab/.style={font=\footnotesize},
+  ar/.style={-{Stealth[length=5pt]}}]
+\def\R{2.2}
+% vertex angles (counterclockwise from the root at -90)
+\foreach \a/\n in {-90/root,-30/b1,30/b2,150/b4,-150/b5}{\coordinate (\n) at (\a:\R);}
+% far arc at y=0 (grey, dashed), from b1 counterclockwise through the seam to b4
+\draw[black!45,dashed,thick] (-30:\R) arc (-30:150:\R);
+% near arc at y (killed lines, blue), from the differenced factor to the root
+\draw[blue!70!black,very thick] (150:\R) arc (150:270:\R);
+\draw[black!45,dashed,thick] (-90:\R) arc (-90:-30:\R);
+% seam: two adjacent lines, no vertex between (around 90 degrees)
+\draw[black!45,thick] (70:\R+0.12)--(70:\R-0.12); \draw[black!45,thick] (110:\R+0.12)--(110:\R-0.12);
+\node[lab,text=black!60,align=center] at (90:\R+0.55) {seam: $G\,G$\\ $|GG|\le a_2(t)$};
+% vertices
+\node[vtx] at (root) {}; \node[vtx] at (b1) {}; \node[vtx] at (b2) {}; \node[vtx] at (b5) {};
+\node[circle,draw=red!70!black,fill=red!15,very thick,inner sep=2.6pt] at (b4) {};
+\node[lab,text=red!60!black,anchor=east,align=right] at ($(b4)+(-0.2,0.1)$) {differenced factor\\ $B(y)-B(0)$ or $G-C$};
+\node[lab,anchor=west] at ($(b1)+(0.15,-0.05)$) {$B_1$};
+\node[lab,anchor=west] at ($(b2)+(0.15,0)$) {$B_2$};
+\node[lab,anchor=west] at ($(b5)+(0.15,0)$) {$B_{v}$};
+\node[lab,anchor=north west] at ($(root)+(0.12,-0.02)$) {$B_\star$ (root)};
+% external leg and absorption
+\coordinate (b) at ($(root)+(0,-1.15)$);
+\draw[thick] (root)--(b); \node[vtx,fill=white,draw] at (b) {};
+\node[lab,anchor=west] at ($(b)+(0.12,0)$) {external leg $b$};
+\coordinate (z) at ($(b)+(0,-1.0)$);
+\draw[decorate,decoration={snake,amplitude=1.2pt,segment length=5pt},thick] (b)--(z);
+\node[lab,anchor=north] at (z) {$\sum_b\tilde G_q(z,b)\,(\cdot)$};
+% profile transport arrow along the near arc
+\draw[ar,red!60!black,thick] (162:\R+0.85) arc (162:258:\R+0.85);
+\node[lab,text=red!60!black,anchor=east,align=right] at (212:\R+0.95) {profile $\psi_t$\\ carried to the root};
+% labels of arcs
+\node[lab,text=blue!60!black,align=center] at (0,0) {near arc at $y$\\ (killed lines $\tilde G_t$)};
+\node[lab,text=black!55,align=left,anchor=west] at (-10:\R+0.35) {far side at $y=0$,\\ bounded through the seam};
+\end{tikzpicture}
+\end{document}

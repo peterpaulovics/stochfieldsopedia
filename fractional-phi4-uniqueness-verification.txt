@@ -90,3 +90,10 @@ Addendum (streamlining, 10 November 2026): 57 pages, stable, no unresolved
 references; HTML 4584 formulas, no MathJax errors, no dead links.
 012ce3cf29f0c3291e6408b8abb2923e95a14591540734bfe6ca24744168e5f2  fractional-phi4-uniqueness.tm
 b934b7e22f0cee7f5471925b99765fc39da556789a6eab4df2084f6cb331c61e  numerics/fractional-phi4-uniqueness/source.tex
+
+Addendum (figures, 10 November 2026): 59 pages, stable, no unresolved
+references; source.tex compiles with pdflatex (73 pages, with the figure PDFs
+built from fig/*.tex); HTML 4589 formulas, no MathJax errors, figures
+exported as PNG.
+b21730394e195395e01a283ae69e68a033966bd3d54713619ba561459c34f8c4  fractional-phi4-uniqueness.tm
+dc697f972af60cd9a763bcb31d45d50170cfac91cb1108a94ac3894daa2aeb93  numerics/fractional-phi4-uniqueness/source.tex
