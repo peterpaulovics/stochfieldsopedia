@@ -88,3 +88,26 @@ Addendum (9 November 2026, after audit A7): Subsection 11.2.
 SHA256:
   sine-gordon-ds-fbsde.tm  750abfaa75ef961f6588bc21610f1df1ff93106886c4de5e48979bf3e486e8d7
   sine-gordon-ds-fbsde.pdf 9b79bc962eb57c352cb8dcd5f7dc358f178821f21b53c10488a2bb334e35168d
+
+Addendum (9 November 2026, after audit A8): Section 12.
+- Edits applied with tmpatch.py (--check) and a Cork-encoded splice.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; nbsp.py: 0
+  missing; three typesetting passes, last two identical, no ?? or [?];
+  22 pages; references stored by a further two passes.
+- HTML: 1330 formulas render (mathjax-check, no errors); no dead links.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  dba172cddd9c46c6b0e1fd99642d5faaa0a7325f1c57836a9ba15febd25c2c93
+  sine-gordon-ds-fbsde.pdf c4e094fd340c93a0eb3bcd936f4ae6f3f4d9b2ab21121d6853c9062bc0c6a913
+
+Addendum (9 November 2026, after audit A9): plane rewrite.
+- Edits on a decoded UTF-8 copy (round trip exact), re-encoded to Cork;
+  per-paragraph bracket balance; tmpatch --check (TeXmacs re-import).
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; nbsp.py: 0
+  missing; three typesetting passes, last two identical, no ?? or [?];
+  23 pages; references stored.
+- HTML: 1458 formulas render (mathjax-check, no errors); no dead links.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  10ac3bca392441c50a9dcced762b353984a17f0410b8ab57a4973ee945d87108
+  sine-gordon-ds-fbsde.pdf 6539dbeff9ba7cc3f52fba6d3ed804502a248019694aba3d10db5ea1e7fca8d6

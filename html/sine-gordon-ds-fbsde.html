@@ -73,7 +73,7 @@
     <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
       <p>
         <font style="font-size: 84.1%">Let \(\nu\) be a translation-invariant measure on fields
-        on the torus that satisfies the Dyson&ndash;Schwinger equation of the
+        on the plane that satisfies the Dyson&ndash;Schwinger equation of the
         massive sine&ndash;Gordon model, with the interaction regularized
         inside the sine, Wick renormalized, and the limit taken after the
         average. We filter \(\nu\) along the heat scales of the companion <a
@@ -94,11 +94,13 @@
         coupling the tail characterizes it. Both results use the reference
         potential of the companion account at small rescaled coupling; the
         field-uniform bounds they need are derived here from the estimates
-        proved there. The results through the characterization hold on the
-        torus and on the plane; above \(4 \pi\) we characterize the
-        sine&ndash;Gordon measure on the torus by a renormalized form of the
-        equation, and reduce the question for the original form to a
-        regularization-independence statement.</font>
+        proved there. Above \(4 \pi\) we characterize the sine&ndash;Gordon
+        measure by a renormalized form of the equation, stated with local
+        scale-adapted norms, and reduce the question for the original form to
+        a regularization-independence statement. Everything is done directly
+        in infinite volume; the torus statements follow by repeating the plane
+        arguments with the periodized kernels, together with uniqueness for
+        the FBSDE on the torus.</font>
       </p>
     </div>
     <div class="max-toc">
@@ -110,8 +112,7 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-1">2</a>
       </p>
       <p>
-        The sine&ndash;Gordon measure on a fixed torus <span style="margin-left: 5mm"></span> <a
-        href="#auto-2">2</a>
+        The sine&ndash;Gordon measure <span style="margin-left: 5mm"></span> <a href="#auto-2">2</a>
       </p>
       <p>
         What is proved and what is imported <span style="margin-left: 5mm"></span> <a href="#auto-3">3</a>
@@ -126,7 +127,7 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Scale filtering of a
-        measure</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">4</a>
+        measure</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">5</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>The forward equation and the
@@ -135,7 +136,7 @@
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The Dyson&ndash;Schwinger
         equation as a terminal condition</font></b> <span style="margin-left: 5mm"></span> <a
-        href="#auto-8">6</a>
+        href="#auto-8">7</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Reduction to the selected
@@ -150,20 +151,19 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>Below \(4 \pi\): a regularity
-        property</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">10</a>
+        property</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">11</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">9<span style="margin-left: 1em"></span>The full subcritical range: a
-        Fisher-information tail</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-13">11</a>
+        Fisher-information tail</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-13">12</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">10<span style="margin-left: 1em"></span>The plane</font></b> <span
-        style="margin-left: 5mm"></span> <a href="#auto-14">13</a>
-      </p>
-      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>Above \(4 \pi\): the
+        <b><font color="#8c1c13">10<span style="margin-left: 1em"></span>Above \(4 \pi\): the
         renormalized Dyson&ndash;Schwinger equation</font></b> <span style="margin-left: 5mm"></span>
-        <a href="#auto-15">15</a>
+        <a href="#auto-14">14</a>
+      </p>
+      <p>
+        Local dual norms <span style="margin-left: 5mm"></span> <a href="#auto-15">14</a>
       </p>
       <p>
         The role of the bound <span style="margin-left: 5mm"></span> <a href="#auto-16">16</a>
@@ -173,7 +173,7 @@
         <a href="#auto-17">16</a>
       </p>
       <p>
-        11.1<span style="margin-left: 1em"></span>Synchronous coupling of two solutions <span
+        10.1<span style="margin-left: 1em"></span>Synchronous coupling of two solutions <span
         style="margin-left: 5mm"></span> <a href="#auto-18">17</a>
       </p>
       <p>
@@ -184,18 +184,43 @@
         href="#auto-20">18</a>
       </p>
       <p>
-        11.2<span style="margin-left: 1em"></span>A quantitative renormalized equation <span
+        10.2<span style="margin-left: 1em"></span>A quantitative renormalized equation <span
         style="margin-left: 5mm"></span> <a href="#auto-21">18</a>
       </p>
       <p>
         Why the regulator is the reference one <span style="margin-left: 5mm"></span> <a href="#auto-22">19</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">12<span style="margin-left: 1em"></span>What remains open</font></b>
-        <span style="margin-left: 5mm"></span> <a href="#auto-23">20</a>
+        <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>The torus</font></b> <span
+        style="margin-left: 5mm"></span> <a href="#auto-23">19</a>
+      </p>
+      <p>
+        Periodization <span style="margin-left: 5mm"></span> <a href="#auto-24">20</a>
+      </p>
+      <p>
+        The sine&ndash;Gordon measure on the torus <span style="margin-left: 5mm"></span> <a
+        href="#auto-25">20</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-24">20</a>
+        <b><font color="#8c1c13">12<span style="margin-left: 1em"></span>Observables and a scale of
+        regularity</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-26">21</a>
+      </p>
+      <p>
+        From the approximate equation to the exact one <span style="margin-left: 5mm"></span> <a
+        href="#auto-27">21</a>
+      </p>
+      <p>
+        Compatibility with the filtering <span style="margin-left: 5mm"></span> <a href="#auto-28">21</a>
+      </p>
+      <p>
+        A scale of regularity for measures <span style="margin-left: 5mm"></span> <a href="#auto-29">21</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">13<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-30">23</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-31">23</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="ds:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
@@ -241,42 +266,43 @@
       </li>
     </ol>
     <p>
-      We work on a torus \(\mathbb{T}^2_{\ell} = (\mathbb{R}/ \ell
-      \mathbb{Z})^2\), \(\ell \geqslant 16\), at fixed mass \(m > 0\); this is
-      one of the two settings of <a href="sine-gordon-full-space.html#part:uniqueness">[SG, Part V]</a>. The other one, the
-      plane \(\mathbb{R}^2\), is treated in Section <a href="#ds:sec:plane">10</a>, where all
-      results are extended. The interaction is \(- ga_T  \int \cos (\beta
-      \varphi)\), in the convention of <a href="sine-gordon-full-space.html#un:eq:order">[SG, Section 14]</a>, with \(0
-      < \beta^2 < 8 \pi\), \(\delta = 1 - \beta^2 / 8 \pi\), and the depth
-      \(N\) of the Legendre reference fixed by <a href="sine-gordon-full-space.html#un:eq:order">[SG, (14.1)]</a>. Part
-      V of <a href="sine-gordon-full-space.html">[SG]</a> is written at unit mass; from Section <a href="#ds:sec:reduction">6</a>
-      on we use its rescaling \(y = mx\), \(\tau = t / m^2\), so that \(m =
-      1\), \(g\) is the rescaled coupling and \(\ell \geqslant 16\) refers to
-      the rescaled side. In the mass-dependent Wick convention of <a href="sine-gordon-full-space.html#un:thm:main">[SG,
-      Theorem 14.1]</a> the coupling at mass \(m\) is \(m^2\) times the
-      rescaled one; all smallness conditions \(|g| < g_0, g_1, g_{\ast}\)
-      below refer to the rescaled coupling.
+      We work on the plane \(\mathbb{R}^2\), at fixed mass \(m > 0\), which is
+      the infinite-volume setting of <a href="sine-gordon-full-space.html#part:uniqueness">[SG, Part V]</a>. Measures are
+      translation invariant on \(\mathcal{S}' (\mathbb{R}^2)\) and are
+      controlled through stationary local moments; all energies and Fisher
+      informations are per unit volume. The other setting of <a href="sine-gordon-full-space.html">[SG]</a>,
+      a torus \(\mathbb{T}^2_{\ell} = (\mathbb{R}/ \ell \mathbb{Z})^2\) with
+      \(\ell \geqslant 16\), needs no separate treatment. Section <a href="#ds:sec:torus">11</a>
+      repeats the plane arguments with the periodized kernels, and the
+      identification uses uniqueness for the FBSDE on the torus, which follows
+      from the proof of <a href="sine-gordon-full-space.html">[SG]</a>. No result is transferred from the
+      plane to the torus or back: the plane filtering of the periodic lift of
+      a torus measure is not the lift of its torus filtering. The interaction
+      is \(- ga_T  \int \cos (\beta \varphi)\), in the convention of <a href="sine-gordon-full-space.html#un:eq:order">[SG,
+      Section 14]</a>, with \(0 < \beta^2 < 8 \pi\), \(\delta = 1 - \beta^2 /
+      8 \pi\), and the depth \(N\) of the Legendre reference fixed by <a href="sine-gordon-full-space.html#un:eq:order">[SG,
+      (14.1)]</a>. Part V of <a href="sine-gordon-full-space.html">[SG]</a> is written at unit mass; from
+      Section <a href="#ds:sec:reduction">6</a> on we use its rescaling \(y = mx\), \(\tau = t /
+      m^2\), so that \(m = 1\) and \(g\) is the rescaled coupling. In the
+      mass-dependent Wick convention of <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> the
+      coupling at mass \(m\) is \(m^2\) times the rescaled one; all smallness
+      conditions \(|g| < g_0, g_1, g_{\ast}\) below refer to the rescaled
+      coupling.
     </p>
     <p>
       <div style="display: inline">
         <a id="auto-2"></a>
       </div>
-      <h5>The sine&ndash;Gordon measure on a fixed torus.<span style="margin-left: 1em"></span></h5>
+      <h5>The sine&ndash;Gordon measure.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
-        <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> states uniqueness in the selected
-        class on a torus or on the plane, and accumulation of the periodic
-        finite-terminal Gibbs processes as \(\ell, T \to \infty\) jointly. At
-        fixed \(\ell\) we use the following consequence. The estimates of <a
-        href="sine-gordon-full-space.html#un:eq:terminal">[SG, Section 20]</a>, including <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, (20.1)]</a>, are
-        uniform in \(T\) and in the volume, and its identification argument
-        applies verbatim as \(T \to \infty\) at fixed \(\ell\), with no change
-        of volume. Hence the periodic Gibbs scale processes converge, as \(T
-        \to \infty\), to a law in the torus class, which has one law by <a
-        href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>. For \(|g| < g_{\ast} (\beta)\) we write
-        \(\nu_{\text{SG}}\) for its terminal law, the limit of the periodic
-        Gibbs measures at fixed \(\ell\); by <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, (20.1)]</a> its
-        terminal field is \(\mathcal{W}+ \Xi\) with \(\Xi\) in \(H^{\alpha}\)
-        for every \(\alpha < 2 \delta\).
+        For \(|g| < g_{\ast} (\beta)\), <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> states
+        that the selected class on the plane has at most one law, that the
+        periodic finite-terminal Gibbs scale processes accumulate in it as
+        \(\ell, T \to \infty\), and that their terminal Gibbs measures
+        converge. We write \(\nu_{\text{SG}}\) for the limit. Its terminal
+        field is \(\mathcal{W}+ \Xi\), with \(\mathcal{W}\) the massive free
+        field and \(\Xi\) having stationary local \(H^{\alpha}\) second
+        moments for every \(\alpha < 2 \delta\).
       </div>
     </p>
     <div class="key-result">
@@ -286,7 +312,7 @@
           style="font-style: normal"><strong>(From the Dyson&ndash;Schwinger equation to the
           selected class) </strong></class><a id="ds:thm:main"></a>Let \(\nu\) be a
           translation-invariant probability measure on \(\mathcal{S}'
-          (\mathbb{T}^2_{\ell})\) satisfying the moment Hypothesis <a href="#ds:hyp:M">2.1</a>,
+          (\mathbb{R}^2)\) satisfying the moment Hypothesis <a href="#ds:hyp:M">2.1</a>,
           and let \(\Phi\) be its scale filtering (Definition <a href="#ds:def:filtering">3.1</a>).</i>
         </p>
         <div style="margin-bottom: 1em">
@@ -330,27 +356,26 @@
             </li>
             <li>
               <p>
-                Items 1&ndash;4 hold on the plane \(\mathbb{R}^2\), for
-                translation-invariant measures with stationary local moments,
-                with \(\nu_{\text{SG}}\) the plane measure of <a href="sine-gordon-full-space.html#un:thm:main">[SG,
-                Theorem 14.1]</a> (Theorem <a href="#ds:thm:plane">10.1</a>).
+                For every \(0 < \beta^2 < 8 \pi\) and \(|g| < \min (g_1
+                (\beta), g_{\ast} (\beta))\), \(\nu = \nu_{\text{SG}}\) if and
+                only if \(\nu\) satisfies the Dyson&ndash;Schwinger equation
+                regularized by the reference potential and has a bounded
+                renormalized force (Corollary <a href="#ds:cor:renorm">10.5</a>). With an
+                error that tends to zero uniformly over random tests supported
+                in a fixed ball and bounded in the scale-\(T\) norm, the
+                equation at scale \(T\) regularized by the reference force is
+                equivalent to the Fisher tail for \(|g| < g_0\), and to \(\nu
+                = \nu_{\text{SG}}\) for \(|g| < g_{\ast}\) (Theorem <a href="#ds:thm:qds">10.8</a>).
+                What separates this from Hypothesis <a href="#ds:hyp:DS">2.2</a> above \(4
+                \pi\) is a regularization-independence statement (Section <a
+                href="#ds:sec:renorm">10</a>).
               </p>
             </li>
             <li>
               <p>
-                On the torus, for every \(0 < \beta^2 < 8 \pi\) and \(|g| <
-                \min (g_1 (\beta), g_{\ast} (\beta))\), \(\nu =
-                \nu_{\text{SG}}\) if and only if \(\nu\) satisfies the
-                Dyson&ndash;Schwinger equation regularized by the reference
-                potential and has a bounded renormalized force (Corollary <a
-                href="#ds:cor:renorm">11.5</a>). With an error that tends to zero uniformly
-                over random trigonometric tests bounded in the scale-\(T\)
-                norm \(\mathcal{A}_T\), the equation at scale \(T\)
-                regularized by the reference force is equivalent to the Fisher
-                tail for \(|g| < g_0\), and to \(\nu = \nu_{\text{SG}}\) for
-                \(|g| < g_{\ast}\) (Theorem <a href="#ds:thm:qds">11.8</a>). What separates
-                this from Hypothesis <a href="#ds:hyp:DS">2.2</a> above \(4 \pi\) is a
-                regularization-independence statement (Section <a href="#ds:sec:renorm">11</a>).
+                Items 1&ndash;5 hold on a torus \(\mathbb{T}^2_{\ell}\),
+                \(\ell \geqslant 16\), with \(\nu_{\text{SG}}\) replaced by
+                the torus sine&ndash;Gordon measure (Theorem <a href="#ds:thm:torus">11.1</a>).
               </p>
             </li>
           </ol></i>
@@ -394,13 +419,15 @@
         on the random, rough tests produced by the linearized flow. Below \(4
         \pi\) a regularity hypothesis supplies them; above, a quantitative
         hypothesis on the scale observations of \(\nu\) replaces the equation
-        altogether.
+        altogether. Section <a href="#ds:sec:observables">12</a> reads these conditions as
+        compatibility with the filtering and as a scale of regularity for
+        measures.
       </div>
     </p>
     <h2 id="auto-5"><a id="ds:sec:notation"></a>2<span style="margin-left: 1em"></span>Notation and hypotheses<span
     style="margin-left: 1em"></span></h2>
     <p>
-      We use the operators of <a href="sine-gordon-full-space.html#sec:dictionary">[SG, Section 2]</a> on the torus: \(K =
+      We use the operators of <a href="sine-gordon-full-space.html#sec:dictionary">[SG, Section 2]</a> on the plane: \(K =
       m^2 - \Delta\), \(C = K^{- 1}\) and
     </p>
     <center>
@@ -445,27 +472,36 @@ C_t^{- 1} =
     <p>
       for \(0 < s \leqslant t \leqslant T\). Cylindrical functions are smooth
       bounded functions, with bounded derivatives, of finitely many pairings
-      with trigonometric polynomials; \(\mathrm{D}_h\) is the derivative in
-      the direction \(h\).
+      with Schwartz functions; \(\mathrm{D}_h\) is the derivative in the
+      direction \(h\). Tests \(h\) are Schwartz functions unless stated
+      otherwise. Local moments are measured in the polynomially weighted
+      Sobolev norms \(\|f\|_{\mathcal{H}^s_q} = \| \langle x \rangle^{- q}
+      f\|_{H^s}\), \(q > 1\), of <a href="sine-gordon-full-space.html#ex:sec:full-space">[SG, Section 13]</a>; for a
+      stationary field a bound in such a norm is the same as a bound on local
+      second moments, uniform over translates. We fix a smooth partition of
+      unity \((\chi_x)_{x \in \mathbb{Z}^2}\), \(\chi_x = \chi_0 (\cdot -
+      x)\), with \(\chi_0\) supported in the ball \(B (0, 1)\), and smooth
+      \(\tilde{\chi}_x\) supported in \(B (x, 2)\) and equal to one on the
+      support of \(\chi_x\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
         <strong class="enunciation-name">Hypothesis <class style="font-style: normal">2.1</class>.
         </strong><i><class style="font-style: normal"><strong>(Moments) </strong></class><a id="ds:hyp:M"></a>For
-        some \(s_0 > 0\), \(\mathbb{E}_{\nu} \| \varphi \|_{H^{- s_0}}^2 <
-        \infty\).</i>
+        some \(s_0 > 0\) and \(q > 1\), \(\mathbb{E}_{\nu} \| \varphi
+        \|_{\mathcal{H}^{- s_0}_q}^2 < \infty\).</i>
       </p>
     </div>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Hypothesis <class style="font-style: normal">2.2</class>.
         </strong><i><class style="font-style: normal"><strong>(Dyson&ndash;Schwinger equation)
-        </strong></class><a id="ds:hyp:DS"></a>Let \(\rho_n\) be a smooth approximate
-        identity, \(c_n = (\rho_n C \rho_n) (0)\) and \(F_n (\varphi) = - g
-        \beta e^{\beta^2 c_n / 2} \sin (\beta \rho_n \varphi)\). For every
-        cylindrical \(G\) and trigonometric polynomial \(h\) the limit
-        \(\ell_h (G) = \lim_{n \to \infty} \mathbb{E}_{\nu} [G (\varphi)
-        \langle h, F_n
+        </strong></class><a id="ds:hyp:DS"></a>Let \(\rho_n\) be a smooth, compactly
+        supported approximate identity, \(c_n = (\rho_n C \rho_n) (0)\) and
+        \(F_n (\varphi) = - g \beta e^{\beta^2 c_n / 2} \sin (\beta \rho_n
+        \varphi)\). For every cylindrical \(G\) and Schwartz function \(h\)
+        the limit \(\ell_h (G) = \lim_{n \to \infty} \mathbb{E}_{\nu} [G
+        (\varphi) \langle h, F_n
 (\varphi) \rangle]\) exists and</i>
       </p>
       <div style="margin-bottom: 1em">
@@ -505,16 +541,17 @@ C_t^{- 1} =
         </strong></class><a id="ds:hyp:H"></a>There are \(\alpha\) with \(\beta^2 / 4
         \pi < \alpha < 1\) and a coupling \(\varphi =\mathcal{W}+ \Xi\), with
         \(\mathcal{W}\) distributed as \(\mu_C\) and \(\Xi\) arbitrarily
-        dependent on \(\mathcal{W}\), such that \(\mathbb{E} \| \Xi
-        \|_{H^{\alpha}}^2 < \infty\).</i>
+        dependent on \(\mathcal{W}\) and the pair jointly stationary, such
+        that \(\mathbb{E} \| \chi \Xi \|_{H^{\alpha}}^2 < \infty\) for every
+        smooth compactly supported \(\chi\).</i>
       </p>
     </div>
     <p>
       The window is nonempty exactly when \(\beta^2 < 4 \pi\). The
       sine&ndash;Gordon measure satisfies the hypothesis for every \(\alpha <
-      1\): by <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, (20.1)]</a> and the paragraph on the fixed torus
-      in Section <a href="#ds:sec:results">1</a>, its terminal field is \(\mathcal{W}+ \Xi\)
-      with \(\Xi\) having \(H^{\alpha}\) second moments for every \(\alpha < 2
+      1\): by <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> and <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, (20.1)]</a>,
+      its terminal field is \(\mathcal{W}+ \Xi\) with \(\Xi\) having
+      stationary local \(H^{\alpha}\) second moments for every \(\alpha < 2
       \delta\), and \(2 \delta > 1\) below \(4 \pi\).
     </p>
     <div class="theorem">
@@ -536,24 +573,28 @@ C_t^{- 1} =
       </div>
     </div>
     <p>
-      This is a property of \(\nu\) alone. By Lemma <a href="#ds:lem:tweedie">9.1</a>, \(F_u\)
+      This is a property of \(\nu\) alone; by stationarity, \(\mathbb{E} |v_u
+      (x) |^2\) does not depend on \(x\). By Lemma <a href="#ds:lem:tweedie">9.1</a>, \(F_u\)
       is the score of the law \(\nu_u\) of the Gaussian observation \(J_u
       \varphi + \zeta_u\), \(\zeta_u \sim N (0, \mathfrak{C}_u)\), relative to
-      \(\mu_{Q_u}\). Thus \(\ell^2 \mathbb{E} |v_u (0) |^2\) is the Fisher
-      information of \(\nu_u\) relative to \(e^{- U_u} \mu_{Q_u}\) in the
-      metric \(\Gamma_u\), and <class style="font-style: normal">(<a href="#ds:eq:fisher-tail">2.4</a>)</class> asks
-      that \(\nu\) look, at every fine resolution, like the effective
+      \(\mu_{Q_u}\), in the sense of integration by parts against local
+      cylindrical tests. Thus \(\mathbb{E} |v_u (0) |^2\) is the specific (per
+      unit volume) Fisher information of \(\nu_u\) relative to the reference,
+      in the metric \(\Gamma_u\), defined through the local score identity of
+      Lemma <a href="#ds:lem:tweedie">9.1</a>; on a torus it is \(\ell^{- 2}\) times the Fisher
+      information of \(\nu_u\) relative to \(e^{- U_u} \mu_{Q_u}\) (Theorem <a
+      href="#ds:thm:torus">11.1</a>). Thus <class style="font-style: normal">(<a href="#ds:eq:fisher-tail">2.4</a>)</class> asks that
+      \(\nu\) look, at every fine resolution, like the effective
       sine&ndash;Gordon state of <a href="sine-gordon-full-space.html">[SG]</a> up to a vanishing Fisher
       information.
     </p>
     <h2 id="auto-6"><a id="ds:sec:filtering"></a>3<span style="margin-left: 1em"></span>Scale filtering of a measure<span
     style="margin-left: 1em"></span></h2>
     <p>
-      Let \(B^0\) be a cylindrical Brownian motion on \(L^2
-      (\mathbb{T}^2_{\ell})\), \(\mathcal{W}^0_t = \int_0^t \Sigma_r
-      \mathrm{d} B^0_r\) the Gaussian scale process of <a href="sine-gordon-full-space.html">[SG]</a>, with
-      covariance \(Q_{s \wedge t}\), and \(\mathcal{W}^0_{\infty}\) its limit,
-      of law \(\mu_C\).
+      Let \(B^0\) be a cylindrical Brownian motion on \(L^2 (\mathbb{R}^2)\),
+      \(\mathcal{W}^0_t = \int_0^t \Sigma_r \mathrm{d} B^0_r\) the Gaussian
+      scale process of <a href="sine-gordon-full-space.html">[SG]</a>, with covariance \(Q_{s \wedge t}\),
+      and \(\mathcal{W}^0_{\infty}\) its limit, of law \(\mu_C\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -633,8 +674,7 @@ Q_s  (1 - J_t), \qquad s \leqslant t.\)
       covariance of the past, the conditional independence of the past from
       \(\varphi\) and the future given \(\Phi_t\), the Markov property, and
       \(\mathbb{E} [\varphi \mid \mathcal{F}_t] =\mathbb{E} [\varphi \mid
-      \Phi_t]\). Only covariances of Fourier multipliers enter, so the
-      argument is the same on the torus and on the plane.<span style="margin-left: 1em"></span>\(\Box\)
+      \Phi_t]\). Only covariances of Fourier multipliers enter.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <h2 id="auto-7"><a id="ds:sec:forward"></a>4<span style="margin-left: 1em"></span>The forward equation and the force
     martingale<span style="margin-left: 1em"></span></h2>
@@ -659,10 +699,12 @@ Q_s  (1 - J_t), \qquad s \leqslant t.\)
     <p>
       This is the convention \(\psi_t = \Phi_t + C_t F_t\) of <a href="sine-gordon-full-space.html#sec:dictionary">[SG,
       Section 2]</a>. The force is a random distribution, tested against
-      trigonometric polynomials through \(\langle h, F_t \rangle = \langle
-      C_t^{- 1} h, \psi_t - \Phi_t \rangle\); the control \(u_t\) is smooth,
-      since \(\Sigma_t C_t^{- 1} = t^{- 1} Ke^{- K / (2 t)}  (1 - e^{- K /
-      t})^{- 1}\) is smoothing.
+      Schwartz functions through \(\langle h, F_t \rangle = \langle C_t^{- 1}
+      h, \psi_t - \Phi_t \rangle\); the control \(u_t\) is smooth, since
+      \(\Sigma_t C_t^{- 1} = t^{- 1} Ke^{- K / (2 t)}  (1 - e^{- K / t})^{-
+      1}\) is smoothing; the multiplier \(C_t^{- 1} = K (1 - e^{- K / t})^{-
+      1}\) maps Schwartz functions to Schwartz functions, since \(K \geqslant
+      m^2 > 0\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -682,8 +724,8 @@ Q_s  (1 - J_t), \qquad s \leqslant t.\)
         </tr>
       </table></i>
       <p style="margin-bottom: 1em">
-        <i>and \(\mathbb{E} \int_0^T \|u_t \|_{L^2}^2 \mathrm{d} t < \infty\)
-        for every \(T < \infty\).</i>
+        <i>and, per unit volume, \(\mathbb{E} \int_0^T |u_t (0) |^2 \mathrm{d}
+        t < \infty\) for every \(T < \infty\).</i>
       </p>
     </div>
     <p style="margin-top: 1em">
@@ -719,45 +761,62 @@ Q_s  (1 - J_t), \qquad s \leqslant t.\)
       <em>Innovations.</em> Put \(B_t = B^{\varphi}_t + \int_0^t \Sigma_r
       C_r^{- 1}  (\varphi - \psi_r)
 \mathrm{d} r\), so that <class style="font-style: normal">(<a
-      href="#ds:eq:forward">4.2</a>)</class> holds. In each Fourier mode \(\Sigma_t\) is a
-      positive scalar, so \(B_t - B_{\varepsilon}\) is a functional of
-      \((\Phi_r)_{\varepsilon \leqslant r \leqslant t}\); letting
-      \(\varepsilon \downarrow 0\) shows that \(B\) is adapted to
-      \((\mathcal{F}_t)\). For bounded \(\mathcal{F}_s\)-measurable \(\xi\),
-      \(\mathbb{E} [\xi (B^{\varphi}_t - B^{\varphi}_s)] = 0\) since
-      \(\mathcal{F}_s \subset \mathcal{G}_s\), and \(\mathbb{E} [\xi \Sigma_r
-      C_r^{- 1} (\varphi - \psi_r)] = 0\) for \(r \geqslant s\) by the
-      definition of \(\psi_r\). Thus \(B\) is a continuous
-      \((\mathcal{F}_t)\)-martingale with the same quadratic variation as
-      \(B^{\varphi}\), hence a Brownian motion in that filtration.
+      href="#ds:eq:forward">4.2</a>)</class> holds. Adaptedness is checked on tests \(h\) with
+      compactly supported Fourier transform, which are dense in \(L^2\): then
+      \(\Sigma_r^{- 1} h = re^{K / 2 r} h\) is Schwartz, and
+    </p>
+    <center>
+      \(\displaystyle \langle B_t - B_{\varepsilon}, h \rangle =
+      \int_{\varepsilon}^t \langle
+\mathrm{d} \Phi_r - \Gamma_r F_r \mathrm{d}
+      r, \Sigma_r^{- 1} h \rangle\)
+    </center>
+    <p>
+      is a functional of \((\Phi_r)_{\varepsilon \leqslant r \leqslant t}\);
+      letting \(\varepsilon \downarrow 0\) shows that \(\langle B_t, h
+      \rangle\) is \(\mathcal{F}_t\)-measurable. The innovation is defined by
+      this formula on such \(h\) and extended to \(L^2\) by isometry, since
+      \(\mathbb{E} \langle B_t, h \rangle^2 = t \|h\|_{L^2}^2\); the drift
+      need not be defined for every \(h \in L^2\). For bounded
+      \(\mathcal{F}_s\)-measurable \(\xi\), \(\mathbb{E} [\xi (B^{\varphi}_t -
+      B^{\varphi}_s)] = 0\) since \(\mathcal{F}_s \subset \mathcal{G}_s\), and
+      \(\mathbb{E} [\xi \Sigma_r C_r^{- 1} (\varphi - \psi_r)] = 0\) for \(r
+      \geqslant s\) by the definition of \(\psi_r\). Thus \(B\) is a
+      continuous \((\mathcal{F}_t)\)-martingale with the same quadratic
+      variation as \(B^{\varphi}\), hence a Brownian motion in that
+      filtration.
     </p>
     <p>
       <em>Energy.</em> By conditional Jensen and \(C_t^{- 1}  (\varphi -
       \Phi_t) = K \varphi - C_t^{- 1} Z_t\),
     </p>
     <center>
-      \(\displaystyle \mathbb{E} \|u_t \|^2 \leqslant \mathbb{E} \| \Sigma_t
-      C_t^{- 1} (\varphi -
-\Phi_t)\|^2 \leqslant 2 \| \Sigma_t K\|_{H^{- s_0}
-      \to L^2}^2 \mathbb{E} \|
-\varphi \|_{H^{- s_0}}^2 + 2 \text{Tr} 
-      (\Gamma_t C_t^{- 2} \mathfrak{C}_t) .\)
+      \(\displaystyle \mathbb{E} |u_t (0) |^2 \leqslant 2\mathbb{E} | \langle
+      \varphi, \kappa_t
+\rangle |^2 + 2 (\Gamma_t C_t^{- 2} \mathfrak{C}_t)
+      (0, 0),\)
     </center>
     <p style="margin-bottom: 1em">
-      The last trace is \(\text{Tr}  (t^{- 2} Ke^{- 2 K / t} (1 - e^{- K /
-      t})^{- 1})\). Both terms are bounded on \((0, T]\); as \(t \to 0\) they
-      vanish like \(e^{- cm^2 / t}\).<span style="margin-left: 1em"></span>\(\Box\)
+      where \(\kappa_t = \Sigma_t K \delta_0\) is a Schwartz function with
+      Gaussian Fourier decay, so the first term is bounded by the weighted
+      moment of Hypothesis <a href="#ds:hyp:M">2.1</a>, and the kernel diagonal equals
+      \(\int t^{- 2}  (m^2 + |k|^2) e^{- 2 (m^2 + |k|^2) / t}  (1 - e^{- (m^2
+      + |k|^2)
+/ t})^{- 1} \mathrm{d} k / (2 \pi)^2\). Both terms are bounded
+      on \((0, T]\); as \(t \to 0\) they vanish like \(e^{- cm^2 / t}\). By
+      stationarity \(\mathbb{E} |u_t (x) |^2\) does not depend on \(x\).<span
+      style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Proposition <class style="font-style: normal">4.3</class>.
         </strong><i><class style="font-style: normal"><strong>(The force is a martingale)
         </strong></class><a id="ds:prop:martingale"></a>Assume Hypothesis <a href="#ds:hyp:M">2.1</a>. For
-        \(0 < t < T\) and every trigonometric polynomial \(h\), \(\mathbb{E}
-        [\langle h, F_T \rangle \mid \mathcal{F}_t] = \langle h,
-        F_t
-\rangle\). Consequently \(u_t\) solves the backward equation <a
-        href="sine-gordon-full-space.html#ex:eq:plane-backward">[SG, (13.8)]</a>,</i>
+        \(0 < t < T\) and every Schwartz function \(h\), \(\mathbb{E} [\langle
+        h, F_T \rangle \mid \mathcal{F}_t] = \langle h, F_t
+\rangle\).
+        Consequently \(u_t\) solves the backward equation <a href="sine-gordon-full-space.html#ex:eq:plane-backward">[SG,
+        (13.8)]</a>,</i>
       </p>
       <i><table width="100%">
         <tr>
@@ -808,8 +867,7 @@ Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1}
         Hypothesis <a href="#ds:hyp:M">2.1</a>. Let \(0 < s_1 < \cdots < s_n = t\), let
         \(g = g (\Phi_{s_1}, \ldots, \Phi_{s_n})\) be cylindrical in each
         argument, and put \(G (\varphi) =\mathbb{E} [g \mid \varphi]\). Then
-        \(G\) is cylindrical and, for every trigonometric polynomial
-        \(h\),</i>
+        \(G\) is cylindrical and, for every Schwartz function \(h\),</i>
       </p>
       <i><table width="100%">
         <tr>
@@ -840,7 +898,7 @@ Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1}
       <strong class="enunciation-name">Proof. </strong>By Lemma <a href="#ds:lem:conditional">3.2</a>, \(G (\varphi)
       =\mathbb{E}_Z g (J_{s_1} \varphi + Z_{s_1}, \ldots)\) depends on
       \(\varphi\) through the pairings \(\langle \varphi, J_{s_i} e \rangle\)
-      with the trigonometric polynomials \(e\) of \(g\), and \(\mathrm{D}_h G
+      with the Schwartz functions \(e\) of \(g\), and \(\mathrm{D}_h G
       =\mathbb{E} [\sum_i \mathrm{D}_{J_{s_i} h}^{(i)} g \mid
 \varphi]\),
       where \(\mathrm{D}^{(i)}\) differentiates the \(i\)-th argument. Since
@@ -916,8 +974,12 @@ Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1}
           </li>
           <li>
             <p>
-              For \(t > 0\) and every test \(h\) of <a href="sine-gordon-full-space.html#un:eq:order">[SG, Section
-              14]</a> the limit \(\Lambda_t (h) = \lim_{T \to \infty}
+              For \(t > 0\) and every smooth \(h\) with \(\| \varpi^{- 1}
+              \nabla^j h\|_{\infty} < \infty\) for all \(j\) and some weight
+              \(\varpi\) of rate \(c > 0\) as in Section <a href="#ds:sec:reference">7</a> (in
+              particular the compactly supported tests of <a href="sine-gordon-full-space.html#un:eq:order">[SG,
+              Section 14]</a>, and \(e^{- K / \tau} h'\) with \(h'\) compactly
+              supported), the limit \(\Lambda_t (h) = \lim_{T \to \infty}
               \mathbb{E} [\langle R_T, P_{T, t} h
 \rangle \mid
               \mathcal{F}_t]\) exists in \(L^1\), and
@@ -959,12 +1021,14 @@ Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1}
       that of \(\nu\) and of the Gaussian construction <class style="font-style: normal">(<a href="#ds:eq:filtering">3.1</a>)</class>.
       The Brownian compatibility is Proposition <a href="#ds:prop:forward">4.2</a>. For \(t \in
       [t_1, t_2] \subset (0, \infty)\), \(\Phi_t = J_t \varphi + Z_t\) has
-      bounded second moments in every \(H^k\), since \(J_t\) maps \(H^{-
-      s_0}\) to \(H^k\) boundedly and \(\text{Tr}  (K^k \mathfrak{C}_t) <
-      \infty\). The initial trace \(\mathbb{E} \| \Phi_t \|_{H^1}^2 \to 0\) as
-      \(t \downarrow 0\) holds because both bounds vanish like \(e^{- cm^2 /
-      t}\). The remainder \(R\) is recorded through its predictable weak time
-      record as in <a href="sine-gordon-full-space.html#un:eq:order">[SG, Section 14]</a>.
+      bounded stationary local second moments in every \(H^k\), since the
+      kernel of \(J_t\) has Gaussian decay, so that \(J_t\) maps
+      \(\mathcal{H}^{- s_0}_q\) to \(\mathcal{H}^k_q\) boundedly, and the
+      covariance \(K^k \mathfrak{C}_t\) has a bounded continuous diagonal. The
+      initial trace in the weighted energy \(H^1 (w)\) of <a href="sine-gordon-full-space.html#un:eq:order">[SG,
+      Section 14]</a> vanishes as \(t \downarrow 0\) because both bounds
+      vanish like \(e^{- cm^2 / t}\). The remainder \(R\) is recorded through
+      its predictable weak time record as in <a href="sine-gordon-full-space.html#un:eq:order">[SG, Section 14]</a>.
     </p>
     <p>
       <em>Variation of constants.</em> Since \(\partial_u P_{u, t} = -
@@ -978,12 +1042,27 @@ Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1}
       M_u, P_{u, t} h \rangle .\)
     </center>
     <p>
-      On \([t, T]\) the force has finite second moments in \(H^{- 2 - s_0 -
-      \varepsilon}\) (Definition <a href="#ds:def:force">4.1</a> and Hypothesis <a href="#ds:hyp:M">2.1</a>),
-      while \(P_{u, t} h = h - \int_t^u \Gamma_r \mathrm{D}^2 U_r P_{r, t} h
-      \mathrm{d} r\) is adapted and bounded in \(H^{2 + s_0 + \varepsilon}\)
-      uniformly in the field, by Corollary <a href="#ds:cor:propagator">7.3</a>. The martingale
-      term is therefore a true martingale, and for every \(T > t\)
+      On \([t, T]\) the force has finite second moments in \(\mathcal{H}^{- 2
+      - s_0 - \varepsilon}_q\) (Definition <a href="#ds:def:force">4.1</a> and Hypothesis <a
+      href="#ds:hyp:M">2.1</a>), while \(P_{u, t} h = h - \int_t^u \Gamma_r \mathrm{D}^2
+      U_r P_{r, t} h \mathrm{d} r\) is adapted, smooth, and decays
+      exponentially with all its derivatives, uniformly in the field, by
+      Corollary <a href="#ds:cor:propagator">7.3</a>; so it is bounded in the dual weighted space
+      \(\mathcal{H}^{2 + s_0 + \varepsilon}_{- q}\). The Brownian part \(\int
+      \langle \mathrm{D}^2 U \Sigma \mathrm{d} B, P_{u, t} h \rangle\) needs
+      \(\Sigma_u \mathrm{D}^2 U_u P_{u, t} h \in L^2 (\mathbb{R}^2)\)
+      uniformly, which follows by summing Lemma <a href="#ds:lem:inverse">7.1</a> with \(b =
+      1\) over a lattice of centers, using the exponential decay of \(P_{u, t}
+      h\). For the part \(\int \langle \mathrm{d} F_u, P_{u, t} h \rangle\),
+      the Riemann sums \(\sum_i \langle F_{u_{i + 1}} - F_{u_i}, P_{u_i, t} h
+      \rangle\) have zero conditional expectation by Proposition <a href="#ds:prop:martingale">4.3</a>,
+      after approximating each \(P_{u_i, t} h\) by finite sums of
+      \(\mathcal{F}_{u_i}\)-measurable variables times Schwartz functions, and
+      they converge in \(L^1\) because \(F\) has second moments in
+      \(\mathcal{H}^{- 2 - s_0 - \varepsilon}_q\) on \([t, T]\) and \(u
+      \mapsto P_{u, t} h\) is continuous in \(\mathcal{H}^a_{- q}\) by
+      Corollary <a href="#ds:cor:propagator">7.3</a>, item 3. The martingale term is therefore a
+      true martingale, and for every \(T > t\)
     </p>
     <center>
       \(\displaystyle \langle R_t, h \rangle =\mathbb{E} [\langle R_T, P_{T,
@@ -1025,13 +1104,12 @@ t} h] \mathrm{d} u \mid \mathcal{F}_t] .\)
     <p>
       We work at unit mass, after the rescaling of Section <a href="#ds:sec:results">1</a>,
       with the infinite-horizon reference \(U_u = U_u^{N, \infty}\) of <a
-      href="sine-gordon-full-space.html#un:eq:order">[SG, Sections 14 and 17]</a>, built with the periodic covariance
-      on the torus and with the plane one on \(\mathbb{R}^2\). Thus
-      \(\mathcal{A}= \sum_{1 \leqslant j \leqslant N} \mathcal{A}_j\) are the
-      Legendre coefficients <a href="sine-gordon-full-space.html#un:eq:coeff">[SG, (15.2)]</a> built with \(C_u\), the
-      field \(\varphi\) and the Legendre coordinate \(y = \chi (\varphi)\) are
-      related by \(\varphi = y + C_u \mathrm{D} \mathcal{A} (y)\), and with
-      \(H = \mathrm{D}^2 \mathcal{A} (y)\), \(J = I + C_u H\),
+      href="sine-gordon-full-space.html#un:eq:order">[SG, Sections 14 and 17]</a>, built with the plane covariance.
+      Thus \(\mathcal{A}= \sum_{1 \leqslant j \leqslant N} \mathcal{A}_j\) are
+      the Legendre coefficients <a href="sine-gordon-full-space.html#un:eq:coeff">[SG, (15.2)]</a> built with \(C_u\),
+      the field \(\varphi\) and the Legendre coordinate \(y = \chi (\varphi)\)
+      are related by \(\varphi = y + C_u \mathrm{D} \mathcal{A} (y)\), and
+      with \(H = \mathrm{D}^2 \mathcal{A} (y)\), \(J = I + C_u H\),
     </p>
     <table width="100%">
       <tr>
@@ -1056,23 +1134,35 @@ t} h] \mathrm{d} u \mid \mathcal{F}_t] .\)
 k\|_{\infty},\)
     </center>
     <p>
-      so that \(\mathcal{C}^2_u\) is the norm of <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a>.
-      These norms decrease in \(u\). Since \(e_N (u) \leqslant 2 |g|\) for \(u
-      \geqslant 1\) and \(|g| \leqslant 1 / 2\), we fix \(g_0 (\beta) > 0\)
-      such that for \(|g| < g_0\) the reconstruction of <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section
-      17]</a> and the defect and propagator bounds of <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section
-      18]</a> hold, and the constant \(C_0\) of Lemma <a href="#ds:lem:inverse">7.1</a>
-      satisfies \(C_0 e_N (u) \leqslant 1 / 2\), also at low scales with
-      \(e_N\) replaced by \(|g|\). Decreasing \(g_{\ast}\) if necessary,
-      \(g_{\ast} \leqslant g_0\).
+      so that \(\mathcal{C}^2_u\) is the norm of <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a>. On
+      the plane we also need their exponentially weighted versions. Fix a rate
+      \(0 \leqslant c < a\), a center \(x_0\), the weight \(\varpi (x) = e^{-
+      c \langle x - x_0 \rangle}\), and
+    </p>
+    <center>
+      \(\displaystyle \|k\|_{\mathcal{C}^j_{u, \varpi}} = \sum_{i \leqslant j}
+      \tau^{- i / 2}  \|
+\varpi^{- 1} \nabla^i k\|_{\infty} ;\)
+    </center>
+    <p>
+      \(c = 0\) gives the unweighted norms, and a smooth compactly supported
+      \(k\) has finite weighted norms for every \(c\). All constants below are
+      uniform in \(x_0\). These norms decrease in \(u\). Since \(e_N (u)
+      \leqslant 2 |g|\) for \(u \geqslant 1\) and \(|g| \leqslant 1 / 2\), we
+      fix \(g_0 (\beta) > 0\) such that for \(|g| < g_0\) the reconstruction
+      of <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section 17]</a> and the defect and propagator bounds of
+      <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a> hold, and the constant \(C_0\) of Lemma <a
+      href="#ds:lem:inverse">7.1</a> satisfies \(C_0 e_N (u) \leqslant 1 / 2\), also at low
+      scales with \(e_N\) replaced by \(|g|\). Decreasing \(g_{\ast}\) if
+      necessary, \(g_{\ast} \leqslant g_0\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Lemma <class style="font-style: normal">7.1</class>. </strong><i><class
         style="font-style: normal"><strong>(Weighted curvature) </strong></class><a id="ds:lem:inverse"></a>Let
-        \(|g| < g_0\), \(u \geqslant 1\), and fix a weight power \(b\).
-        Uniformly in the field (in the domain of the reconstruction), the
-        center \(x\) and the volume, with \(w = w_{u, x}\),</i>
+        \(|g| < g_0\), \(u \geqslant 1\), and fix a weight power \(b \geqslant
+        0\). Uniformly in the field (in the domain of the reconstruction) and
+        the center \(x\), with \(w = w_{u, x}\),</i>
       </p>
       <p>
         <i><center>
@@ -1098,13 +1188,19 @@ k\|_{\infty},\)
       \(H^{2 - \upsilon}_u \subset H^{\upsilon}_u\) with norm one since
       \(\upsilon < 1\). Hence \(\|w^b C_u Hw^{- b} \|_{H^{\upsilon}_u \to
       H^{\upsilon}_u} \leqslant C_0 e_N
-(u) \leqslant 1 / 2\). On the torus
-      \(w^{\pm b}\) are smooth, bounded and bounded below, so \(w^b J^{- 1}
-      w^{- b} = (I + (w^b C_u w^{- b}) (w^b Hw^{- b}))^{- 1}\), and the
-      Neumann series gives \(\|w^b J^{- 1} w^{- b} \|_{H^{\upsilon}_u \to
-      H^{\upsilon}_u} \leqslant 2\), and <class style="font-style: normal">(<a href="#ds:eq:reconstruction">7.1</a>)</class>
-      factors \(w^b \mathrm{D}^2 Uw^{- b}\) as \((w^b Hw^{- b})  (w^b J^{- 1}
-      w^{- b})\). The low-scale versions of the two lemmas give the last
+(u) \leqslant 1 / 2\). The case \(b =
+      0\) shows that \(J\) is invertible on unweighted \(H^{\upsilon}_u\),
+      with inverse of norm at most \(2\). For \(b > 0\) and compactly
+      supported \(k\), with \(x = J^{- 1} k\), multiplying \(x + C_u Hx = k\)
+      by the bounded weight \(w^b\) gives \(M (w^b x) = w^b k\) with \(M = I +
+      (w^b C_u w^{- b})  (w^b Hw^{- b})\), invertible on \(H^{\upsilon}_u\) by
+      the Neumann series with \(\|M^{- 1} \| \leqslant 2\). Hence, by <class
+      style="font-style: normal">(<a href="#ds:eq:reconstruction">7.1</a>)</class>, \(w^b \mathrm{D}^2 U_u k = (w^b Hw^{-
+      b}) M^{- 1}  (w^b k)\), which is the claim on a dense set. We define
+      \(\mathrm{D}^2 U_u\) on \(w^{- b} H^{\upsilon}_u\) by this continuous
+      extension; two centers give the same extension, since compactly
+      supported inputs are dense in both weighted spaces and the extensions
+      agree there. The low-scale versions of the two lemmas give the last
       statement.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
@@ -1113,18 +1209,19 @@ k\|_{\infty},\)
         style="font-style: normal"><strong>(Curvature in sup norms) </strong></class><a id="ds:lem:curvature"></a>Let
         \(|g| < g_0\), \(u \geqslant 1\) and \(u' \in [u / 2, 2 u]\). For
         every field \(\varphi\) in the domain of the reconstruction, every
-        smooth \(k\) and every \(i \geqslant 0\),</i>
+        weight \(\varpi\) as above, every smooth \(k\) and every \(i \geqslant
+        0\),</i>
       </p>
       <p>
         <i><center>
-          \(\displaystyle \| \nabla^i \Gamma_{u'} \mathrm{D}^2 U_u (\varphi)
-          k\|_{\infty} \leqslant C_i
-u^{i / 2}  \frac{e_N (u)}{u} 
-          \|k\|_{\mathcal{C}^1_u}, \qquad \| \Gamma_{u'}
-\mathrm{D}^2 U_u
-          (\varphi) k\|_{\mathcal{C}^2_u} \leqslant C \frac{e_N
-          (u)}{u}
-\|k\|_{\mathcal{C}^1_u} .\)
+          \(\displaystyle \| \varpi^{- 1} \nabla^i \Gamma_{u'} \mathrm{D}^2
+          U_u (\varphi) k\|_{\infty}
+\leqslant C_i u^{i / 2}  \frac{e_N
+          (u)}{u}  \|k\|_{\mathcal{C}^1_{u, \varpi}},
+\qquad \| \Gamma_{u'}
+          \mathrm{D}^2 U_u (\varphi) k\|_{\mathcal{C}^2_{u,
+\varpi}} \leqslant
+          C \frac{e_N (u)}{u}  \|k\|_{\mathcal{C}^1_{u, \varpi}} .\)
         </center></i>
       </p>
       <p style="margin-bottom: 1em">
@@ -1135,9 +1232,9 @@ u^{i / 2}  \frac{e_N (u)}{u}
     <p style="margin-top: 1em">
       <strong class="enunciation-name">Proof. </strong>Fix \(z\) and let \(\gamma_z =
       \Gamma_{u'} \delta_z\), the column \({u'}^{- 2} e^{- 1 / u'}\) times the
-      periodized heat kernel at time \(1 / u'\) centered at \(z\). Its height
-      is of order \(u^{- 1}\) and its width of order \(u^{- 1 / 2}\). With \(w
-      = w_{u, z}\) and the symmetry of \(\Gamma\),
+      heat kernel at time \(1 / u'\) centered at \(z\). Its height is of order
+      \(u^{- 1}\) and its width of order \(u^{- 1 / 2}\). With \(w = w_{u,
+      z}\) and the symmetry of \(\Gamma\),
     </p>
     <center>
       \(\displaystyle \nabla^i  (\Gamma_{u'} \mathrm{D}^2 U_u k) (z) = \langle
@@ -1151,75 +1248,94 @@ u^{i / 2}  \frac{e_N (u)}{u}
 \gamma_z \|_{H^1_u}
       \leqslant C_i u^{i / 2} u^{- 3 / 2}\): the \(L^2\) norm of the column is
       of order \(u^{- 1} u^{- 1 / 2}\), each spatial derivative costs \(u^{1 /
-      2}\), and scaled derivatives cost nothing. On the other side \(\int w^2
-      \leqslant Cu^{- 1}\) and \(| \nabla w| \leqslant Cau^{1 / 2} w\), so
+      2}\), and scaled derivatives cost nothing. On the other side \(\varpi
+      (x) \leqslant \varpi (z) e^{c |x - z|}\), \(| \nabla w| \leqslant Cau^{1
+      / 2} w\), and, since \(c < a\), \(\int w^2 e^{2 c |x - z|} \mathrm{d} x
+      \leqslant \int e^{- 2 (a - c)  \sqrt{1 +
+u |x - z|^2}} \mathrm{d} x
+      \leqslant Cu^{- 1}\), so
     </p>
     <center>
       \(\displaystyle \|wk\|_{H^{\upsilon}_u}^2 \leqslant \|wk\|^2_{L^2} +
       u^{- 1}  \| \nabla
-(wk)\|^2_{L^2} \leqslant Cu^{- 1} 
-      \|k\|^2_{\mathcal{C}^1_u} .\)
+(wk)\|^2_{L^2} \leqslant Cu^{- 1} \varpi (z)^2 
+      \|k\|^2_{\mathcal{C}^1_{u,
+\varpi}} .\)
     </center>
     <p style="margin-bottom: 1em">
       Lemma <a href="#ds:lem:inverse">7.1</a> with \(b = 1\) bounds the middle operator by
       \(Cue_N (u)\). The product is \(C_i u^{i / 2} u^{- 3 / 2} ue_N (u) u^{-
-      1 / 2}\), which is the first bound; multiplying by \(u^{- i / 2}\) and
-      summing over \(i \leqslant 2\) gives the second. At low scales all
-      powers of \(u\) are replaced by constants, the mass making the columns
-      integrable.<span style="margin-left: 1em"></span>\(\Box\)
+      1 / 2}\), times \(\varpi (z)\), which is the first bound; multiplying by
+      \(u^{- i / 2}\) and summing over \(i \leqslant 2\) gives the second. At
+      low scales all powers of \(u\) are replaced by constants, the mass
+      making the columns integrable, and \(\int w^2 e^{2 c |x - z|} \leqslant
+      C\) since \(c < a\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Corollary <class style="font-style: normal">7.3</class>. </strong><i><class
         style="font-style: normal"><strong>(The propagator) </strong></class><a id="ds:cor:propagator"></a>Let \(|g|
-        < g_0\) and \(0 < t \leqslant u \leqslant T\). Uniformly in the field
-        path:</i>
+        < g_0\) and \(0 < t \leqslant u \leqslant T\), and let \(\varpi\) be a
+        weight as above. Uniformly in the field path and in the center of
+        \(\varpi\):</i>
       </p>
-      <div style="margin-bottom: 1em">
-        <i><ol>
-          <li>
-            <p>
-              \(\|P_{u, t} h\|_{\mathcal{C}^2_u} \leqslant
-              \mathfrak{G}
-\|h\|_{\mathcal{C}^2_t}\), with \(\mathfrak{G}=
-              \exp (C + C \sum_{j \leqslant N} |g|^j / (j \delta))\);
-            </p>
-          </li>
-          <li>
-            <p>
-              for \(0 < s < \min (1, 2 \delta)\), the H&ouml;lder norm
-              satisfies \(\|P_{T, t} h\|_{C^s} \leqslant C_s  \|h\|_{C^2}\),
-              uniformly in \(T\);
-            </p>
-          </li>
-          <li>
-            <p>
-              for \(T < \infty\) fixed and every \(i\), \(\sup_{t \leqslant u
-              \leqslant T} \| \nabla^i P_{u, t} h\|_{\infty} \leqslant
-C_{i,
-              t, T}  \|h\|_{C^{\max (i, 2)}}\).
-            </p>
-          </li>
-        </ol></i>
-      </div>
+      <i><ol>
+        <li>
+          <p>
+            \(\|P_{u, t} h\|_{\mathcal{C}^2_{u, \varpi}} \leqslant
+            \mathfrak{G}
+\|h\|_{\mathcal{C}^2_{t, \varpi}}\), with
+            \(\mathfrak{G}= \exp (C + C \sum_{j \leqslant N} |g|^j / (j
+            \delta))\);
+          </p>
+        </li>
+        <li>
+          <p>
+            for \(0 < s < \min (1, 2 \delta)\), \(P_{T, t} h\) is locally
+            \(C^s\) with weight \(\varpi\), uniformly in \(T\): \(|P_{T, t} h
+            (x) | + |P_{T, t} h (x) - P_{T, t} h (x') |  |x - x' |^{-
+            s}
+\leqslant C_s \varpi (x)  \|h\|_{\mathcal{C}^2_{0, \varpi}}\)
+            for \(0 < |x - x' | \leqslant 1\);
+          </p>
+        </li>
+        <li>
+          <p>
+            for \(T < \infty\) fixed and every \(i\), \(\sup_{t \leqslant u
+            \leqslant T} \| \varpi^{- 1} \nabla^i P_{u, t}
+h\|_{\infty}
+            \leqslant C_{i, t, T}  \sum_{j \leqslant \max (i, 2)} \|
+\varpi^{-
+            1} \nabla^j h\|_{\infty}\).
+          </p>
+        </li>
+      </ol></i>
+      <p style="margin-bottom: 1em">
+        <i>In particular, for \(h\) smooth and compactly supported, \(P_{u, t}
+        h\) is smooth and decays exponentially with all its derivatives,
+        uniformly in the field path.</i>
+      </p>
     </div>
     <p style="margin-top: 1em; margin-bottom: 1em">
       <strong class="enunciation-name">Proof. </strong>Write \(P_{u, t} h = h - \int_t^u f_r
       \mathrm{d} r\) with \(f_r = \Gamma_r \mathrm{D}^2 U_r P_{r, t} h\), and
       let \(c (r) = Ce_N (r) / r\) for \(r \geqslant 1\), \(c (r) = C\) for
       \(r < 1\). By Lemma <a href="#ds:lem:curvature">7.2</a> with \(u' = u\) and the
-      monotonicity of the norms, \(a (u) = \|P_{u, t} h\|_{\mathcal{C}^2_u}\)
-      satisfies \(a (u) \leqslant \|h\|_{\mathcal{C}^2_t} + \int_t^u c (r) a
-      (r) \mathrm{d} r\), and Gronwall gives item 1, since \(\int_1^{\infty}
-      e_N (r) r^{- 1} \mathrm{d} r = \sum_j |g|^j / (j \delta)\). For item 2,
-      Lemma <a href="#ds:lem:curvature">7.2</a> and item 1 give \(\|f_r \|_{\infty} \leqslant
-      A_r\) and \(\| \nabla f_r \|_{\infty} \leqslant r^{1 / 2} A_r\) with
-      \(A_r = c (r) \mathfrak{G} \|h\|_{\mathcal{C}^2_t}\), so the H&ouml;lder
-      seminorm of \(f_r\) is at most \(2 r^{s / 2} A_r\). Since \(e_N (r)
-      \leqslant Cr^{- \delta}\), \(\int_1^{\infty} r^{s / 2 - 1} e_N (r)
-      \mathrm{d} r < \infty\) for \(s < 2 \delta\), and the low scales
-      contribute a constant; also \(\|h\|_{\mathcal{C}^2_t} \leqslant
-      \|h\|_{C^2}\). Item 3 follows from the first bound of Lemma <a href="#ds:lem:curvature">7.2</a>
+      monotonicity of the norms, \(a (u) = \|P_{u, t} h\|_{\mathcal{C}^2_{u,
+      \varpi}}\) satisfies \(a (u) \leqslant \|h\|_{\mathcal{C}^2_{t, \varpi}}
+      + \int_t^u c (r) a (r)
+\mathrm{d} r\), and Gronwall gives item 1, since
+      \(\int_1^{\infty} e_N (r) r^{- 1} \mathrm{d} r = \sum_j |g|^j / (j
+      \delta)\). For item 2, Lemma <a href="#ds:lem:curvature">7.2</a> and item 1 give \(\|f_r
+      \|_{\infty} \leqslant A_r\) and \(\| \nabla f_r \|_{\infty} \leqslant
+      r^{1 / 2} A_r\) with \(A_r = c (r) \mathfrak{G}
+      \|h\|_{\mathcal{C}^2_t}\), with the weighted sup norms, so the local
+      H&ouml;lder seminorm of \(f_r\) near \(x\) is at most \(2 e^c \varpi (x)
+      r^{s / 2} A_r\). Since \(e_N (r) \leqslant Cr^{- \delta}\),
+      \(\int_1^{\infty} r^{s / 2 - 1} e_N (r) \mathrm{d} r < \infty\) for \(s
+      < 2 \delta\), and the low scales contribute a constant; also
+      \(\|h\|_{\mathcal{C}^2_{t, \varpi}} \leqslant \|h\|_{\mathcal{C}^2_{0,
+      \varpi}}\). Item 3 follows from the first bound of Lemma <a href="#ds:lem:curvature">7.2</a>
       for \(i \geqslant 1\), integrated over the compact interval \([t,
       T]\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
@@ -1233,8 +1349,8 @@ C_{i,
         <strong class="enunciation-name">Lemma <class style="font-style: normal">7.4</class>. </strong><i><class
         style="font-style: normal"><strong>(Coefficient moments below \(4 \pi\))
         </strong></class><a id="ds:lem:moment"></a>Let \(\beta^2 < 4 \pi\). For every \(n
-        \geqslant 2\), uniformly in \(u \geqslant 1\), every charge vector and
-        the periodic volume,</i>
+        \geqslant 2\), uniformly in \(u \geqslant 1\) and every charge
+        vector,</i>
       </p>
       <p>
         <i><center>
@@ -1253,10 +1369,10 @@ C_{i,
       \(b = 0\) and the factor \(\nu_{\mathfrak{q}}\) removed. In the proof of
       <a href="sine-gordon-full-space.html#un:lem:moments">[SG, Lemma 16.2]</a> that factor enters only at a neutral root,
       where it supplies the margin \(2 n \delta - 2 + 2 \upsilon\); every
-      other entry of the margin table, the long-cut argument and the
-      periodization are unchanged. Without the factor the root margin is \(2 n
-      \delta - 2\), which is positive for \(n \geqslant 2\) because \(\delta >
-      1 / 2\) when \(\beta^2 < 4 \pi\).<span style="margin-left: 1em"></span>\(\Box\)
+      other entry of the margin table and the long-cut argument are unchanged.
+      Without the factor the root margin is \(2 n \delta - 2\), which is
+      positive for \(n \geqslant 2\) because \(\delta > 1 / 2\) when \(\beta^2
+      < 4 \pi\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -1318,21 +1434,23 @@ C_{i,
         style="font-style: normal"><strong>(Vertex operators) </strong></class><a id="ds:lem:vertex"></a>Let
         \(\beta^2 < 4 \pi\) and assume Hypothesis <a href="#ds:hyp:H">2.3</a>. Fix
         \(\beta^2 / 4 \pi < s < \alpha\). Then there are \(r > 1\) and a
-        random distribution</i>
+        stationary random distribution</i>
       </p>
       <p>
         <i><center>
           \(\displaystyle F (\varphi) = - g \beta \text{Im} 
           (\mathcal{M}_{\beta} (\mathcal{W})
-e^{\text{i} \beta \Xi}) \in L^r 
-          (H^{- s})\)
+e^{\text{i} \beta \Xi})\)
         </center></i>
       </p>
       <p style="margin-bottom: 1em">
-        <i>such that \(F_n (\varphi) \to F (\varphi)\) and \(F^{\text{bare}}_T
-        (\Phi_T) \to F (\varphi)\) in \(L^r  (H^{- s})\), as \(n, T \to
-        \infty\). In particular Hypothesis <a href="#ds:hyp:DS">2.2</a> reads \(\ell_h (G)
-        =\mathbb{E} [G \langle h, F (\varphi) \rangle]\), for every
+        <i>with \(\tilde{\chi}_0 F (\varphi) \in L^r  (H^{- s})\), such that
+        \(\tilde{\chi}_0 F_n (\varphi) \to \tilde{\chi}_0 F (\varphi)\) and
+        \(\tilde{\chi}_0 F^{\text{bare}}_T (\Phi_T) \to \tilde{\chi}_0 F
+        (\varphi)\) in \(L^r  (H^{- s})\), as \(n, T \to \infty\); by
+        stationarity the same holds for every \(\tilde{\chi}_x\), with the
+        same bounds. In particular Hypothesis <a href="#ds:hyp:DS">2.2</a> reads \(\ell_h
+        (G) =\mathbb{E} [G \langle h, F (\varphi) \rangle]\), for every
         approximate identity \(\rho_n\).</i>
       </p>
     </div>
@@ -1343,13 +1461,21 @@ e^{\text{i} \beta \Xi}) \in L^r
 \beta \rho_n \mathcal{W}}\) exists, with
       moments of all orders in \(B^{- s_1}_{p, p}\) for \(\beta^2 / 4 \pi <
       s_1\) and every \(p < \infty\), and its mollified approximations
-      converge in these spaces [<a href="#bib-JSW">JSW</a>]. Choose \(s_1 < \alpha' <
-      \alpha\) with \(s_1 < s\). For \(0 < \alpha < 1\), \(\|e^{\text{i} \beta
-      \Xi} \|_{H^{\alpha}} \leqslant C (1 +\| \Xi
-\|_{H^{\alpha}})\), and the
-      product \(B^{- s_1}_{p, p} \times H^{\alpha'} \to B^{- s_1}_{r, r}\),
-      \(1 / r = 1 / p + 1 / 2\), is continuous because \(\alpha' > s_1\). For
-      \(p\) large, \(B^{- s_1}_{r, r} \subset H^{- s}\) on the torus.
+      converge in these spaces [<a href="#bib-JSW">JSW</a>]; these statements are local,
+      and by stationarity \(\tilde{\chi}_x \mathcal{M}_{\beta} (\mathcal{W})\)
+      has such moments uniformly in \(x\). Choose \(s_1 < \alpha' < \alpha\)
+      with \(s_1 < s\). For \(0 < \alpha < 1\), \(\| \chi e^{\text{i} \beta
+      \Xi} \|_{H^{\alpha}} \leqslant C (1 +\| \chi' \Xi
+\|_{H^{\alpha}})\) for
+      smooth compactly supported \(\chi\) and \(\chi'\) equal to one on its
+      support, and the product \(B^{- s_1}_{p, p} \times H^{\alpha'} \to B^{-
+      s_1}_{r, r}\), \(1 / r = 1 / p + 1 / 2\), is continuous because
+      \(\alpha' > s_1\). For \(p\) large, \(B^{- s_1}_{r, r} \subset H^{- s}\)
+      for distributions supported in a fixed ball. We write \(\tilde{\chi}_0
+      \mathcal{M}e^{\text{i} \beta \Xi} = (\chi'' \mathcal{M})
+      
+(\tilde{\chi}_0 e^{\text{i} \beta \Xi})\) with \(\chi''\) equal to one
+      on \(B (0, 2)\), and treat the two factors separately.
     </p>
     <p>
       With \(c_n\) the variance of \(\rho_n \mathcal{W} (0)\), \(e^{\beta^2
@@ -1357,9 +1483,9 @@ e^{\text{i} \beta \Xi}) \in L^r
       2}
 e^{\text{i} \beta \rho_n \mathcal{W}} e^{\text{i} \beta \rho_n
       \Xi}\). The first factor converges in \(L^p  (B^{- s_1}_{p, p})\). The
-      second is bounded in \(L^2  (H^{\alpha})\), and converges in \(L^2\) to
-      \(e^{\text{i} \beta \Xi}\), hence in \(L^2  (H^{\alpha'})\) by
-      interpolation and dominated convergence.
+      second is bounded in \(L^2  (H^{\alpha})\), locally, and converges in
+      \(L^2_{\text{loc}}\) to \(e^{\text{i} \beta \Xi}\), hence in \(L^2 
+      (H^{\alpha'})\) by interpolation and dominated convergence.
     </p>
     <p style="margin-bottom: 1em">
       For the heat regularization write, by <class style="font-style: normal">(<a href="#ds:eq:filtering">3.1</a>)</class>,
@@ -1375,10 +1501,13 @@ e^{\text{i} \beta \rho_n \mathcal{W}} e^{\text{i} \beta \rho_n
 (\mathcal{W}) \mid \mathcal{W}^{\sharp}_r, r
       \leqslant T]\) is a martingale converging in \(L^2  (H^{- s_1})\), and
       in \(L^p  (B^{- s_1}_{p, p})\) by the uniform moment bounds. The factor
-      \(e^{\text{i} \beta J_T \Xi}\) is handled as before, since \(J_T\) is a
-      contraction on \(H^{\alpha}\). Taking imaginary parts proves both
-      convergences; the last statement follows since \(G\) is bounded.<span
-      style="margin-left: 1em"></span>\(\Box\)
+      \(e^{\text{i} \beta J_T \Xi}\) is handled as before, since the kernel of
+      \(J_T\) is positive with Gaussian decay and total mass at most one, so
+      the local \(H^{\alpha}\) moments of \(J_T \Xi\) are bounded by those of
+      \(\Xi\), uniformly in \(T\). Taking imaginary parts proves both
+      convergences. The last statement follows by writing a Schwartz \(h\) as
+      \(\sum_x \chi_x h\), whose local norms decay rapidly in \(x\), since
+      \(G\) is bounded.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
@@ -1391,8 +1520,9 @@ e^{\text{i} \beta \rho_n \mathcal{W}} e^{\text{i} \beta \rho_n
         14.1]</a>. Moreover the force approaches the heat-regularized bare
         force against adapted tests: \(\mathbb{E} | \langle F_T -
         F^{\text{bare}}_T (\Phi_T), k_T \rangle | \to 0\) for every family of
-        \(\mathcal{F}_T\)-measurable tests \(k_T\) bounded in \(H^{s'}\),
-        where \(\beta^2 / 4 \pi < s' < \min (\alpha, 2 \delta)\).</i>
+        \(\mathcal{F}_T\)-measurable tests \(k_T\) with \(\sum_{x \in
+        \mathbb{Z}^2} \sup_{\omega} \| \chi_x k_T \|_{H^{s'}}\) bounded, where
+        \(\beta^2 / 4 \pi < s' < \min (\alpha, 2 \delta)\).</i>
       </p>
     </div>
     <p style="margin-top: 1em">
@@ -1401,17 +1531,18 @@ e^{\text{i} \beta \rho_n \mathcal{W}} e^{\text{i} \beta \rho_n
     </p>
     <p>
       <em>Conditional expectation against random tests.</em> Let \(k\) be
-      \(\mathcal{F}_T\)-measurable with \(\|k\|_{H^{s'}} \leqslant 1\). By
-      Theorem <a href="#ds:thm:terminal">5.1</a> and Lemma <a href="#ds:lem:vertex">8.1</a>, \(\mathbb{E} [\xi
-      \langle F_T, e \rangle] =\mathbb{E} [\xi \langle F (\varphi),
-e
-      \rangle]\) for cylindrical \(\mathcal{F}_T\)-measurable \(\xi\) and
-      trigonometric polynomials \(e\). Hence \(\langle F_T, e \rangle =
-      \langle \mathbb{E}[F (\varphi) \mid \mathcal{F}_T], e
-\rangle\) almost
-      surely for each \(e\) of a countable family, so \(F_T =\mathbb{E} [F
-      (\varphi) \mid \mathcal{F}_T]\) as distributions, and \(F_T \in L^r 
-      (H^{- s})\) because Bochner conditional expectation is a contraction.
+      \(\mathcal{F}_T\)-measurable with \(\sum_x \sup_{\omega} \| \chi_x
+      k\|_{H^{s'}} \leqslant 1\). By Theorem <a href="#ds:thm:terminal">5.1</a> and Lemma <a
+      href="#ds:lem:vertex">8.1</a>, \(\mathbb{E} [\xi \langle F_T, e \rangle] =\mathbb{E}
+      [\xi \langle F (\varphi),
+e \rangle]\) for cylindrical
+      \(\mathcal{F}_T\)-measurable \(\xi\) and Schwartz functions \(e\). Hence
+      \(\langle F_T, e \rangle = \langle \mathbb{E}[F (\varphi) \mid
+      \mathcal{F}_T], e
+\rangle\) almost surely for each \(e\) of a countable
+      family, so \(F_T =\mathbb{E} [F (\varphi) \mid \mathcal{F}_T]\) as
+      distributions, and \(\tilde{\chi}_x F_T \in L^r  (H^{- s})\) uniformly
+      in \(x\), because Bochner conditional expectation is a contraction.
       Pulling out the \(\mathcal{F}_T\)-measurable \(k\),
     </p>
     <center>
@@ -1423,31 +1554,38 @@ e
       <em>The pairing tends to zero.</em> Since \(F^{\text{bare}}_T = -
       \mathrm{D} V_T\),
     </p>
+    <p>
+      writing \(k = \sum_x \chi_x k\) and using stationarity,
+    </p>
     <center>
       \(\displaystyle \mathbb{E} | \langle R_T, k \rangle | \leqslant
-      \mathbb{E} \|F (\varphi) -
-F^{\text{bare}}_T (\Phi_T)\|_{H^{- s'}} +
-      \ell \sup_{\varphi} \| \mathrm{D}
-U_T (\varphi) - \mathrm{D} V_T
-      (\varphi)\|_{\infty} .\)
+      \mathbb{E} \| \tilde{\chi}_0
+(F (\varphi) - F^{\text{bare}}_T
+      (\Phi_T))\|_{H^{- s'}} + C \sup_{\varphi} \|
+\mathrm{D} U_T (\varphi) -
+      \mathrm{D} V_T (\varphi)\|_{\infty},\)
     </center>
     <p>
-      The first term tends to zero by Lemma <a href="#ds:lem:vertex">8.1</a>, the second by
-      Lemma <a href="#ds:lem:bare">7.5</a>, since \(\|k\|_{L^1} \leqslant \ell
-      \|k\|_{L^2}\).
+      since \(\| \chi_x k\|_{L^1} \leqslant C \| \chi_x k\|_{H^{s'}}\). The
+      first term tends to zero by Lemma <a href="#ds:lem:vertex">8.1</a>, the second by Lemma
+      <a href="#ds:lem:bare">7.5</a>.
     </p>
     <p style="margin-bottom: 1em">
       <em>The propagator.</em> Choose \(s'' \in (s', \min (1, 2 \delta))\). By
-      Corollary <a href="#ds:cor:propagator">7.3</a>, item 2, \(P_{T, t} h\) is bounded in
-      \(C^{s''}\) uniformly in \(T\) and in the field, and \(C^{s''} \subset
-      H^{s'}\) on the torus. Applying the previous step to \(k = P_{T, t} h /
-      C\) gives \(\Lambda_t (h) = 0\), and Proposition <a href="#ds:prop:reduction">6.1</a>
-      concludes. For the last statement, \(F^{\text{bare}}_T (\Phi_T)\) is
+      Corollary <a href="#ds:cor:propagator">7.3</a>, item 2, with a weight \(\varpi\) of rate \(c
+      > 0\) centered at the support of the compactly supported \(h\), \(P_{T,
+      t} h\) is locally \(C^{s''}\) with weight \(\varpi\), uniformly in \(T\)
+      and in the field. Since \(C^{s''} \subset H^{s'}\) on a ball, \(\|
+      \chi_x P_{T, t} h\|_{H^{s'}} \leqslant C \varpi (x)\), which is summable
+      over \(x\). Applying the previous step to \(k = P_{T, t} h / C\) gives
+      \(\Lambda_t (h) = 0\), and Proposition <a href="#ds:prop:reduction">6.1</a> concludes. For
+      the last statement, \(F^{\text{bare}}_T (\Phi_T)\) is
       \(\mathcal{F}_T\)-measurable, so the first step gives \(\mathbb{E} |
       \langle F_T - F^{\text{bare}}_T (\Phi_T), k_T \rangle |
       \leqslant
-\mathbb{E} \|F (\varphi) - F^{\text{bare}}_T (\Phi_T)\|_{H^{-
-      s'}}\).<span style="margin-left: 1em"></span>\(\Box\)
+C\mathbb{E} \| \tilde{\chi}_0 (F (\varphi) -
+      F^{\text{bare}}_T
+(\Phi_T))\|_{H^{- s'}}\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
       The window \(\beta^2 / 4 \pi < \alpha\) cannot be lowered within this
@@ -1462,100 +1600,96 @@ U_T (\varphi) - \mathrm{D} V_T
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Lemma <class style="font-style: normal">9.1</class>. </strong><i><class
         style="font-style: normal"><strong>(Tweedie's formula) </strong></class><a id="ds:lem:tweedie"></a>Assume
-        Hypothesis <a href="#ds:hyp:M">2.1</a>. For \(u > 0\) the law \(\nu_u\) of
-        \(\Phi_u\) is absolutely continuous with respect to \(\mu_{Q_u}\), and
-        its density \(\rho_u\) satisfies</i>
+        Hypothesis <a href="#ds:hyp:M">2.1</a>. For \(u > 0\), every cylindrical function
+        \(g\) of \(\Phi_u\) and every Schwartz function \(h\) with compactly
+        supported Fourier transform,</i>
       </p>
       <p>
         <i><center>
-          \(\displaystyle F_u = \mathrm{D} \log \rho_u (\Phi_u),\)
+          \(\displaystyle \mathbb{E} [g \langle h, F_u \rangle] =\mathbb{E} [g
+          \langle Q_u^{- 1} h,
+\Phi_u \rangle] -\mathbb{E} [\mathrm{D}_h g]
+          .\)
         </center></i>
       </p>
       <p style="margin-bottom: 1em">
-        <i>tested against trigonometric polynomials.</i>
+        <i>This is the integration by parts of the law \(\nu_u\) of \(\Phi_u\)
+        relative to \(\mu_{Q_u}\) with score \(F_u\): whenever \(\nu_u\) has a
+        density \(\rho_u\) with respect to \(\mu_{Q_u}\), as on a torus
+        (Section <a href="#ds:sec:torus">11</a>), \(F_u = \mathrm{D} \log \rho_u
+        (\Phi_u)\).</i>
       </p>
     </div>
     <p style="margin-top: 1em">
       <strong class="enunciation-name">Proof. </strong>Conditionally on \(\varphi\), \(\Phi_u\)
-      is \(N (J_u \varphi, \mathfrak{C}_u)\). By the second identity of <class
-      style="font-style: normal">(<a href="#ds:eq:identities">2.1</a>)</class>,
-    </p>
-    <center>
-      \(\displaystyle Q_u^{- 1 / 2} \mathfrak{C}_u Q_u^{- 1 / 2} - 1 = - J_u\)
-    </center>
-    <p>
-      is trace class, and \(\|Q_u^{- 1 / 2} J_u \varphi \|^2 = \langle
-      \varphi, Ke^{- K / u} \varphi
-\rangle < \infty\), so each conditional
-      law is equivalent to \(\mu_{Q_u}\) by the Feldman&ndash;H&aacute;jek
-      theorem, and so is the mixture. For cylindrical \(g\), Gaussian
-      integration by parts under \(\mu_{Q_u}\) gives
-    </p>
-    <center>
-      \(\displaystyle \mathbb{E} [g \langle h, \mathrm{D} \log \rho_u \rangle]
-      =\mathbb{E} [g
-\langle Q_u^{- 1} h, \Phi_u \rangle] -\mathbb{E}
-      [\mathrm{D}_h g],\)
-    </center>
-    <p>
-      and conditionally on \(\varphi\), integration by parts in \(\zeta_u =
-      \Phi_u - J_u \varphi\) gives
+      is \(N (J_u \varphi, \mathfrak{C}_u)\), and integration by parts in
+      \(\zeta_u = \Phi_u - J_u \varphi\) gives
     </p>
     <center>
       \(\displaystyle \mathbb{E} [\mathrm{D}_h g] =\mathbb{E} [g \langle
       \mathfrak{C}_u^{- 1} h,
-\Phi_u - J_u \varphi \rangle] .\)
+\Phi_u - J_u \varphi \rangle] ;\)
     </center>
     <p>
+      the multipliers \(Q_u^{- 1}\) and \(\mathfrak{C}_u^{- 1}\) map \(h\) to
+      a Schwartz function because its Fourier transform has compact support.
       Since \(Q_u^{- 1} -\mathfrak{C}_u^{- 1} = - C_u^{- 1}\) and
-      \(\mathfrak{C}_u^{- 1} J_u = C_u^{- 1}\), the result is
+      \(\mathfrak{C}_u^{- 1} J_u = C_u^{- 1}\), by the second identity of
+      <class style="font-style: normal">(<a href="#ds:eq:identities">2.1</a>)</class>, the right side of the claim
+      equals
     </p>
-    <p style="margin-bottom: 1em">
-      <center>
-        \(\displaystyle \mathbb{E} [g \langle C_u^{- 1} h, \varphi - \Phi_u
-        \rangle] =\mathbb{E} [g
+    <center>
+      \(\displaystyle \mathbb{E} [g \langle C_u^{- 1} h, \varphi - \Phi_u
+      \rangle] =\mathbb{E} [g
 \langle h, F_u \rangle] .\)
-      </center>
-      <span style="margin-left: 1em"></span>
-      \(\Box\)
+    </center>
+    <p style="margin-bottom: 1em">
+      When \(\nu_u\) has a density, Gaussian integration by parts under
+      \(\mu_{Q_u}\) identifies the right side with \(\mathbb{E} [g \langle h,
+      \mathrm{D} \log \rho_u \rangle]\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Lemma <class style="font-style: normal">9.2</class>. </strong><i><class
         style="font-style: normal"><strong>(A test of size \(T\)) </strong></class><a id="ds:lem:size"></a>Let
-        \(|g| < g_0 (\beta)\). Let \(h = e^{- K / \tau} h'\) with a
-        trigonometric polynomial \(h'\) and \(\tau > 0\). For \(T \geqslant
-        \max (t, \tau, 1)\), every field path, and a constant depending on
-        \(t\), \(\tau\) and \(h'\),</i>
+        \(|g| < g_0 (\beta)\). Let \(h = e^{- K / \tau} h'\) with \(h'\)
+        smooth and compactly supported, \(\tau > 0\), and let \(\varpi\) be a
+        weight of rate \(c > 0\) centered at the support of \(h'\). For \(T
+        \geqslant \max (t, \tau, 1)\), every field path, and a constant
+        depending on \(t\), \(\tau\) and \(h'\),</i>
       </p>
       <p style="margin-bottom: 1em">
         <i><center>
-          \(\displaystyle \| \Sigma_T^{- 1} P_{T, t} h\|_{\infty} \leqslant
-          CT.\)
+          \(\displaystyle \| \varpi^{- 1} \Sigma_T^{- 1} P_{T, t} h\|_{\infty}
+          \leqslant CT.\)
         </center></i>
       </p>
     </div>
     <p style="margin-top: 1em">
       <strong class="enunciation-name">Proof. </strong>Since \(\Sigma_T^{- 1} = Te^{K / 2 T}\),
-      \(\| \Sigma_T^{- 1} h\|_{\infty} = T \|e^{- K (1 / \tau - 1 / 2 T)}
-      h'
-\|_{\infty} \leqslant T \|h' \|_{\infty}\) for \(T \geqslant \tau\),
-      the massive heat semigroup being a contraction on \(L^{\infty}\). For
-      \(u \leqslant T\) define \(u' \in [u, 2 u]\) by \(1 / u' = 1 / u - 1 / 2
+      \(\| \varpi^{- 1} \Sigma_T^{- 1} h\|_{\infty} = T \| \varpi^{- 1} e^{- K
+      (1 /
+\tau - 1 / 2 T)} h' \|_{\infty} \leqslant CT \| \varpi^{- 1} h'
+      \|_{\infty}\) for \(T \geqslant \tau\), since the massive heat semigroup
+      at times at most \(1 / \tau\) has a positive kernel with Gaussian decay
+      and so preserves \(\varpi\)-weighted sup norms up to a constant. For \(u
+      \leqslant T\) define \(u' \in [u, 2 u]\) by \(1 / u' = 1 / u - 1 / 2
       T\); then \(\Sigma_T^{- 1} \Gamma_u = T (u' / u)^2 \Gamma_{u'}\) and
       \((u' / u)^2 \leqslant 4\). Writing \(P_{T, t} h = h - \int_t^T \Gamma_u
       \mathrm{D}^2 U_u P_{u, t} h \mathrm{d} u\), Lemma <a href="#ds:lem:curvature">7.2</a> and
       Corollary <a href="#ds:cor:propagator">7.3</a>, item 1, give for \(u \geqslant 1\) \(\|
-      \Sigma_T^{- 1} \Gamma_u \mathrm{D}^2 U_u P_{u, t} h\|_{\infty} \leqslant
-      4
-TCe_N (u) u^{- 1} \mathfrak{G} \|h\|_{\mathcal{C}^2_t}\), hence
+      \varpi^{- 1} \Sigma_T^{- 1} \Gamma_u \mathrm{D}^2 U_u P_{u, t}
+      h\|_{\infty}
+\leqslant 4 TCe_N (u) u^{- 1} \mathfrak{G}
+      \|h\|_{\mathcal{C}^2_{t, \varpi}}\), hence
     </p>
     <center>
-      \(\displaystyle \| \Sigma_T^{- 1} P_{T, t} h\|_{\infty} \leqslant T \|h'
-      \|_{\infty} + 4
-CT\mathfrak{G} \|h\|_{\mathcal{C}^2_t}  \int_t^T e_N (u)
-      u^{- 1} \mathrm{d} u
-\leqslant CT,\)
+      \(\displaystyle \| \varpi^{- 1} \Sigma_T^{- 1} P_{T, t} h\|_{\infty}
+      \leqslant CT \| \varpi^{-
+1} h' \|_{\infty} + 4 CT\mathfrak{G}
+      \|h\|_{\mathcal{C}^2_{t, \varpi}} 
+\int_t^T e_N (u) u^{- 1} \mathrm{d} u
+      \leqslant CT,\)
     </center>
     <p style="margin-bottom: 1em">
       because \(\int_1^{\infty} e_N (u) u^{- 1} \mathrm{d} u < \infty\). If
@@ -1575,36 +1709,48 @@ CT\mathfrak{G} \|h\|_{\mathcal{C}^2_t}  \int_t^T e_N (u)
     </div>
     <p style="margin-top: 1em">
       <strong class="enunciation-name">Proof. </strong>By Proposition <a href="#ds:prop:reduction">6.1</a> it
-      suffices to show \(\Lambda_t (h) = 0\) for trigonometric polynomials
-      \(h\): each is of the form of Lemma <a href="#ds:lem:size">9.2</a>, \(h = e^{- K /
-      \tau} h'\) with the trigonometric polynomial \(h' = e^{K / \tau} h\).
-      Smooth periodic tests follow by \(C^{\infty}\) approximation, since
-      \(R_t\) is a distribution and the defect term is continuous in the
-      \(\mathcal{A}_t\) norm. Put \(X_T =\mathbb{E} [\langle R_T, P_{T, t} h
-      \rangle \mid \mathcal{F}_t]\). Since \(X_T \to \Lambda_t (h)\) in
-      \(L^1\), also \(T^{- 1}  \int_T^{2 T} X_u \mathrm{d} u \to \Lambda_t
-      (h)\). By \(\langle R_u, k \rangle = \langle v_u, \Sigma_u^{- 1} k
-      \rangle\), Lemma <a href="#ds:lem:size">9.2</a> and stationarity,
+      suffices to show \(\Lambda_t (h) = 0\) for smooth compactly supported
+      \(h\). First let \(h = e^{- K / \tau} h'\) be as in Lemma <a href="#ds:lem:size">9.2</a>,
+      and put \(X_T =\mathbb{E} [\langle R_T, P_{T, t} h \rangle \mid
+      \mathcal{F}_t]\). Since \(X_T \to \Lambda_t (h)\) in \(L^1\), also
+      \(T^{- 1}  \int_T^{2 T} X_u \mathrm{d} u \to \Lambda_t (h)\). By
+      \(\langle R_u, k \rangle = \langle v_u, \Sigma_u^{- 1} k \rangle\),
+      Lemma <a href="#ds:lem:size">9.2</a> and stationarity,
     </p>
     <center>
-      \(\displaystyle \mathbb{E} |X_u | \leqslant Cu\mathbb{E} \|v_u \|_{L^1}
-      \leqslant C \ell^2 u
-(\mathbb{E}|v_u (0) |^2)^{1 / 2} .\)
+      \(\displaystyle \mathbb{E} |X_u | \leqslant Cu\mathbb{E} \int |v_u (x) |
+      \varpi (x) \mathrm{d}
+x \leqslant C (\int \varpi) u (\mathbb{E}|v_u (0)
+      |^2)^{1 / 2} .\)
     </center>
     <p>
       By Cauchy&ndash;Schwarz,
     </p>
     <center>
       \(\displaystyle \frac{1}{T}  \int_T^{2 T} \mathbb{E} |X_u | \mathrm{d} u
-      \leqslant 2 C \ell^2 
-\int_T^{2 T} (\mathbb{E}|v_u (0) |^2)^{1 / 2}
-      \mathrm{d} u \leqslant 2 C
-\ell^2  (T \int_T^{2 T} \mathbb{E}|v_u (0)
-      |^2 \mathrm{d} u)^{1 / 2},\)
+      \leqslant 2 C
+\int_T^{2 T} (\mathbb{E}|v_u (0) |^2)^{1 / 2} \mathrm{d} u
+      \leqslant 2 C (T
+\int_T^{2 T} \mathbb{E}|v_u (0) |^2 \mathrm{d} u)^{1 /
+      2},\)
     </center>
+    <p>
+      with \(C\) now including \(\int \varpi\), which tends to zero by <class
+      style="font-style: normal">(<a href="#ds:eq:fisher-tail">2.4</a>)</class>. Hence \(\Lambda_t (h) = 0\).
+    </p>
     <p style="margin-bottom: 1em">
-      which tends to zero by <class style="font-style: normal">(<a href="#ds:eq:fisher-tail">2.4</a>)</class>. Hence
-      \(\Lambda_t (h) = 0\).<span style="margin-left: 1em"></span>\(\Box\)
+      A smooth compactly supported \(h\) is the limit of \(h_{\tau} = e^{- K /
+      \tau} h\) as \(\tau \to \infty\), with \(C_t^{- 1}  (h_{\tau} - h) \to
+      0\) in the dual weighted space \(\mathcal{H}^{s_0 + \varepsilon}_{- q}\)
+      and \(h_{\tau} \to h\) in \(\mathcal{C}^2_{t, \varpi}\). Since \(\langle
+      F_t, h \rangle = \langle \psi_t - \Phi_t, C_t^{- 1} h \rangle\), the
+      force pairings converge in \(L^1\); moreover \(| \langle \mathrm{D} U_t
+      (\Phi_t), h_{\tau} - h \rangle | \leqslant \|
+\mathrm{D} U_t \|_{\infty}
+      \|h_{\tau} - h\|_{L^1} \to 0\), and the defect term of <class style="font-style: normal">(<a
+      href="#ds:eq:selection-defect">6.2</a>)</class> is continuous in \(\mathcal{C}^2_{t, \varpi}\) by
+      Corollary <a href="#ds:cor:propagator">7.3</a>. Hence the identity \(\Lambda_t (h) = 0\)
+      passes to the limit in \(L^1\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
@@ -1618,26 +1764,26 @@ CT\mathfrak{G} \|h\|_{\mathcal{C}^2_t}  \int_t^T e_N (u)
       </p>
     </div>
     <p style="margin-top: 1em">
-      <strong class="enunciation-name">Proof. </strong>The selected law is the limit of the
-      finite-terminal Gibbs scale processes (the paragraph on the fixed torus
-      in Section <a href="#ds:sec:results">1</a> and <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>). At
-      terminal time \(T\) such a process is the mixture of Gaussian bridges on
-      \([0, T]\), with covariance \(Q\), over its terminal law. Gaussian
-      bridges depend continuously on their endpoint and terminal time, and the
-      terminal laws converge to \(\nu_{\text{SG}}\); hence the limit is the
-      mixture <class style="font-style: normal">(<a href="#ds:eq:filtering">3.1</a>)</class> over
-      \(\nu_{\text{SG}}\). The selected record \((\Phi, R^{\text{sel}},
-      B^{\text{sel}})\) may be adapted to a filtration larger than
-      \((\mathcal{F}_t)\), and <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a> gives
-      \(\|R^{\text{sel}}_t \|_{\mathcal{A}_t^{\ast}} \leqslant Ct^{1 - L
-      \delta}\) pathwise. Uniqueness of the semimartingale decomposition of
-      \(\Phi\) in its own filtration, compared with <class style="font-style: normal">(<a href="#ds:eq:forward">4.2</a>)</class>
-      and the injectivity of \(\Gamma_t\), gives
+      <strong class="enunciation-name">Proof. </strong>By <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> the
+      periodic finite-terminal Gibbs scale processes converge, as \(\ell, T
+      \to \infty\), to the unique law of the plane class, and their terminal
+      laws to \(\nu_{\text{SG}}\). At terminal time \(T\) and side \(\ell\)
+      such a process is the mixture of periodic Gaussian bridges on \([0, T]\)
+      over its terminal law. The periodic bridges converge to the plane
+      bridges locally uniformly, and depend continuously on their endpoint and
+      terminal time; hence the limit is the mixture <class style="font-style: normal">(<a href="#ds:eq:filtering">3.1</a>)</class>
+      over \(\nu_{\text{SG}}\). The selected record \((\Phi, \hat{R},
+      \hat{B})\) may be adapted to a filtration larger than
+      \((\mathcal{F}_t)\), and <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a> gives \(\| \hat{R}_t
+      \|_{\mathcal{A}_t^{\ast}} \leqslant Ct^{1 - L \delta}\) pathwise, the
+      bound being local and deterministic. Uniqueness of the semimartingale
+      decomposition of \(\Phi\) in its own filtration, compared with <class
+      style="font-style: normal">(<a href="#ds:eq:forward">4.2</a>)</class> and the injectivity of \(\Gamma_t\),
+      gives
     </p>
     <center>
-      \(\displaystyle F_t + \mathrm{D} U_t (\Phi_t) =\mathbb{E}
-      [R^{\text{sel}}_t \mid
-\mathcal{F}_t],\)
+      \(\displaystyle F_t + \mathrm{D} U_t (\Phi_t) =\mathbb{E} [\hat{R}_t
+      \mid \mathcal{F}_t],\)
     </center>
     <p style="margin-bottom: 1em">
       so the \(R\) of <class style="font-style: normal">(<a href="#ds:eq:R">6.1</a>)</class> obeys the same
@@ -1675,241 +1821,18 @@ CT\mathfrak{G} \|h\|_{\mathcal{C}^2_t}  \int_t^T e_N (u)
     </p>
     <p>
       Once \(\nu = \nu_{\text{SG}}\), Proposition <a href="#ds:prop:SG-tail">9.4</a> gives the
-      energy tail \(\mathbb{E} \int_S^{\infty} \|v_t \|_{L^2}^2 \mathrm{d} t
-      \leqslant CS^{1 - 2 L
-\delta}\) for the filtered process (per unit
-      volume on the plane, Section <a href="#ds:sec:plane">10</a>).
+      energy tail per unit volume \(\mathbb{E} \int_S^{\infty} |v_t (0) |^2
+      \mathrm{d} t \leqslant CS^{1 - 2 L
+\delta}\) for the filtered process.
     </p>
-    <h2 id="auto-14"><a id="ds:sec:plane"></a>10<span style="margin-left: 1em"></span>The plane<span style="margin-left: 1em"></span></h2>
-    <p>
-      We now replace the torus by \(\mathbb{R}^2\), at unit mass after the
-      rescaling of Section <a href="#ds:sec:results">1</a>. The operators are the Fourier
-      multipliers of Section <a href="#ds:sec:notation">2</a> on the plane, and
-      \(\mathcal{W}^0\) is the massive Gaussian scale process of <a href="sine-gordon-full-space.html">[SG]</a>.
-      Fix a decay rate \(0 < c < a\), with \(a\) the weight rate of <a href="sine-gordon-full-space.html#un:lem:moments">[SG,
-      Section 16]</a>, and put \(\varpi (x) = e^{- c \langle x \rangle}\). The
-      hypotheses become:
-    </p>
-    <ol>
-      <li>
-        <p>
-          Hypothesis <a href="#ds:hyp:M">2.1</a>: \(\nu\) is a translation-invariant law
-          on \(\mathcal{S}' (\mathbb{R}^2)\) with \(\mathbb{E} \| \varphi
-          \|_{\mathcal{H}^{- s_0}_q}^2 < \infty\) for some \(s_0 > 0\), \(q >
-          1\), in the weighted local norm of <a href="sine-gordon-full-space.html#ex:sec:full-space">[SG, Section 13]</a>; by
-          stationarity this is a bound on local second moments.
-        </p>
-      </li>
-      <li>
-        <p>
-          Hypothesis <a href="#ds:hyp:DS">2.2</a>: trigonometric polynomials are replaced
-          by Schwartz functions, both for \(h\) and for the pairings of the
-          cylindrical tests.
-        </p>
-      </li>
-      <li>
-        <p>
-          Hypothesis <a href="#ds:hyp:H">2.3</a>: \(\Xi\) has stationary local
-          \(H^{\alpha}\) second moments.
-        </p>
-      </li>
-      <li>
-        <p>
-          Hypothesis <a href="#ds:hyp:F">2.4</a> is unchanged; by stationarity
-          \(\mathbb{E} |v_u (0) |^2\) is an energy per unit volume.
-        </p>
-      </li>
-    </ol>
-    <p>
-      For \(|g| < g_{\ast} (\beta)\) let \(\nu_{\text{SG}}\) be the plane
-      measure of <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>, the common limit of the
-      periodic Gibbs measures as \(\ell, T \to \infty\). The constants of <a
-      href="sine-gordon-full-space.html#un:lem:moments">[SG, Sections 16&ndash;18]</a> are uniform in the volume and hold
-      on the plane, so \(g_0\) of Section <a href="#ds:sec:reference">7</a> may be taken the same
-      for the torus and the plane.
-    </p>
-    <div class="theorem">
-      <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Theorem <class style="font-style: normal">10.1</class>. </strong><i><class
-        style="font-style: normal"><strong>(The plane) </strong></class><a id="ds:thm:plane"></a>With these
-        hypotheses, Propositions <a href="#ds:prop:forward">4.2</a>, <a href="#ds:prop:martingale">4.3</a> and
-        Theorem <a href="#ds:thm:terminal">5.1</a> hold on \(\mathbb{R}^2\) with Schwartz tests,
-        the energy bound of Proposition <a href="#ds:prop:forward">4.2</a> read per unit volume,
-        \(\mathbb{E} \int_0^T |u_t (0) |^2 \mathrm{d} t < \infty\). For \(|g|
-        < g_0 (\beta)\), Proposition <a href="#ds:prop:reduction">6.1</a> and Theorems <a href="#ds:thm:below">8.2</a>
-        and <a href="#ds:thm:fisher">9.3</a> hold on \(\mathbb{R}^2\), with the selected class
-        of <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> on the plane and compactly
-        supported smooth tests. For \(|g| < g_{\ast} (\beta)\), Proposition <a
-        href="#ds:prop:SG-tail">9.4</a> and Corollary <a href="#ds:cor:characterization">9.5</a> hold with the plane
-        measure \(\nu_{\text{SG}}\).</i>
-      </p>
-    </div>
-    <p style="margin-top: 1em">
-      <strong class="enunciation-name">Proof. </strong>We go through the sections and record the
-      changes; everything not mentioned is unchanged.
-    </p>
-    <p>
-      <em>Sections <a href="#ds:sec:filtering">3</a>&ndash;<a href="#ds:sec:terminal">5</a>.</em> The proof of
-      Lemma <a href="#ds:lem:conditional">3.2</a> uses only covariances and holds as written. In
-      Proposition <a href="#ds:prop:forward">4.2</a>, the bridge Brownian motion \(B^{\varphi}\)
-      and the innovation \(B\) are defined by the same formulas, tested
-      against Schwartz functions. Adaptedness is checked on tests \(h\) with
-      compactly supported Fourier transform, which are dense in \(L^2\): then
-      \(\Sigma_r^{- 1} h = re^{K / 2 r} h\) is Schwartz, and
-    </p>
-    <center>
-      \(\displaystyle \langle B_t - B_{\varepsilon}, h \rangle =
-      \int_{\varepsilon}^t \langle
-\mathrm{d} \Phi_r - \Gamma_r F_r \mathrm{d}
-      r, \Sigma_r^{- 1} h \rangle\)
-    </center>
-    <p>
-      is a functional of \((\Phi_r)_{\varepsilon \leqslant r \leqslant t}\).
-      The innovation is defined by this formula on such \(h\) and extended to
-      \(L^2\) by isometry, since \(\mathbb{E} \langle B_t, h \rangle^2 = t
-      \|h\|_{L^2}^2\); the drift need not be defined for every \(h \in L^2\).
-      The energy is per unit volume: by Jensen, as before, \(\mathbb{E} |u_t
-      (0) |^2 \leqslant 2\mathbb{E} | \langle \varphi, \kappa_t
-\rangle |^2 +
-      2 (\Gamma_t C_t^{- 2} \mathfrak{C}_t) (0, 0)\), where \(\kappa_t =
-      \Sigma_t K \delta_0\) is a Schwartz function with Gaussian Fourier
-      decay, so the first term is bounded by the weighted moment, and the
-      kernel diagonal equals \(\int t^{- 2}  (1 + |k|^2) e^{- 2 (1 + |k|^2) /
-      t}  (1 - e^{- (1 + |k|^2) /
-t})^{- 1} \mathrm{d} k / (2 \pi)^2\); both
-      are bounded on \((0, T]\). Proposition <a href="#ds:prop:martingale">4.3</a> and Theorem <a
-      href="#ds:thm:terminal">5.1</a> are identities for Schwartz tests: the cylindrical
-      function \(G\) depends on \(\varphi\) through the Schwartz functions
-      \(J_{s_i} e\), and Gaussian integration by parts for \(Z\) is unchanged.
-    </p>
-    <p>
-      <em>Section <a href="#ds:sec:reference">7</a>.</em> Write \(\|k\|_{\mathcal{C}^j_{u,
-      \varpi}} = \sum_{i \leqslant j} \tau^{- i / 2}  \|
-\varpi^{- 1} \nabla^i
-      k\|_{\infty}\). In Lemma <a href="#ds:lem:inverse">7.1</a> take a positive weight power
-      \(b\) and inputs \(k \in H^{\upsilon}_u\). The operator \(J\) is
-      invertible on unweighted \(H^{\upsilon}_u\) by the case \(b = 0\). If
-      \(x = J^{- 1} k\), multiplying \(x + C_u Hx = k\) by the bounded weight
-      \(w^b\) gives \(M (w^b x) = w^b k\) with \(M = I + (w^b C_u w^{- b}) 
-      (w^b Hw^{- b})\), invertible on \(H^{\upsilon}_u\) by the Neumann
-      series. Hence \(w^b \mathrm{D}^2 U_u k = (w^b Hw^{- b}) M^{- 1}  (w^b
-      k)\) and \(\|w^b \mathrm{D}^2 U_u k\|_{H^{- \upsilon}_u} \leqslant Cue_N
-      (u)  \|w^b
-k\|_{H^{\upsilon}_u}\). Lemma <a href="#ds:lem:curvature">7.2</a> uses only \(b
-      = 1\) and holds in the weighted form
-    </p>
-    <center>
-      \(\displaystyle \| \varpi^{- 1} \nabla^i \Gamma_{u'} \mathrm{D}^2 U_u
-      k\|_{\infty} \leqslant
-C_i u^{i / 2}  \frac{e_N (u)}{u} 
-      \|k\|_{\mathcal{C}^1_{u, \varpi}} .\)
-    </center>
-    <p>
-      Indeed \(\varpi (x) \leqslant \varpi (z) e^{c |x - z|}\) and \(| \nabla
-      \varpi | \leqslant c \varpi\), so in the estimate of \(\|w_{u, z}
-      k\|_{H^1_u}\) the factor \(e^{2 c |x - z|}\) is absorbed: \(\int w_{u,
-      z}^2 e^{2 c |x - z|} \mathrm{d} x \leqslant \int e^{- 2 (a - c) 
-\sqrt{1
-      + u |x - z|^2}} \mathrm{d} x \leqslant Cu^{- 1}\) for \(u \geqslant 1\),
-      which gives \(\|w_{u, z} k\|_{H^1_u} \leqslant Cu^{- 1 / 2} \varpi (z)
-      
-\|k\|_{\mathcal{C}^1_{u, \varpi}}\). At low scales the columns are
-      controlled as on the torus, the weight rate \(a\) being small, and
-      \(\int w_{u, z}^2 e^{2 c |x - z|} \mathrm{d} x \leqslant C\) since \(c <
-      a\). Corollary <a href="#ds:cor:propagator">7.3</a> then holds with the norms
-      \(\mathcal{C}^j_{u, \varpi}\); in item 2 the H&ouml;lder bound is local,
-      \(|f (x) - f (x') | \leqslant C \varpi (x)  |x - x' |^s\) for \(|x - x'
-      | \leqslant 1\). A compactly supported smooth \(h\) has finite
-      \(\mathcal{C}^2_{t, \varpi}\) norm, so \(P_{u, t} h\) is smooth with
-      exponential decay. Lemmas <a href="#ds:lem:moment">7.4</a> and <a href="#ds:lem:bare">7.5</a> are
-      pointwise and hold on the plane, <a href="sine-gordon-full-space.html#un:lem:moments">[SG, Lemma 16.2]</a> being a
-      plane statement.
-    </p>
-    <p>
-      <em>Section <a href="#ds:sec:reduction">6</a>.</em> The requirements of the plane class are
-      verified as before, per unit volume: stationarity, local \(H^4\) moments
-      of \(\Phi_t = J_t \varphi + Z_t\), and the initial trace in \(H^1 (w)\),
-      which vanishes like \(e^{- c' / t}\). The defect and propagator bounds
-      of <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a> are plane statements. In the martingale
-      term, \(P_{u, t} h\) decays exponentially with all derivatives,
-      uniformly in the field, and \(F_u\) has weighted moments in \(H^{- 2 -
-      s_0 - \varepsilon}\). The Brownian part \(\int \langle \mathrm{D}^2 U
-      \Sigma \mathrm{d} B, P_{u, t} h \rangle\) needs \(\Sigma_u \mathrm{D}^2
-      U_u P_{u, t} h \in L^2 (\mathbb{R}^2)\), which follows by summing the
-      weighted Lemma <a href="#ds:lem:inverse">7.1</a> with \(b = 1\) over a lattice of
-      centers, using the exponential decay of \(P_{u, t} h\).
-    </p>
-    <p>
-      <em>Section <a href="#ds:sec:below">8</a>.</em> The statements of [<a href="#bib-JSW">JSW</a>]
-      are local; by stationarity \(\chi_0 \mathcal{M}_{\beta} (\mathcal{W})\)
-      has moments in \(B^{- s_1}_{p, p}\) uniformly over translates of a fixed
-      cut-off \(\chi_0\), so Lemma <a href="#ds:lem:vertex">8.1</a> holds in polynomially
-      weighted spaces \(\mathcal{H}^{- s}_q\), taking \(p\) large depending on
-      \(q\) when the local \(L^r\) bounds are summed. In Theorem <a href="#ds:thm:below">8.2</a>
-      the test \(k = P_{T, t} h\) is bounded in the dual weighted space, by
-      the local H&ouml;lder bound and its exponential decay, and \(| \langle
-      \mathrm{D} U_T - \mathrm{D} V_T, k \rangle | \leqslant \| \mathrm{D}
-U_T
-      - \mathrm{D} V_T \|_{\infty}  \|k\|_{L^1}\) with \(\|k\|_{L^1} \leqslant
-      C \int \varpi\). In the last statement of Theorem <a href="#ds:thm:below">8.2</a> the
-      tests \(k_T\) are taken bounded in the dual weighted space
-      \(\mathcal{H}^{s'}_{- q}\), for instance uniformly \(\varpi\)-decaying
-      in local \(H^{s'}\).
-    </p>
-    <p>
-      <em>Section <a href="#ds:sec:fisher">9</a>.</em> On the plane \(\nu_u\) is in general
-      not absolutely continuous with respect to \(\mu_{Q_u}\); the second half
-      of the proof of Lemma <a href="#ds:lem:tweedie">9.1</a> still gives the local score
-      identity \(\mathbb{E} [g \langle h, F_u \rangle] =\mathbb{E} [g \langle
-      Q_u^{- 1} h,
-\Phi_u \rangle] -\mathbb{E} [\mathrm{D}_h g]\) for \(h\)
-      with compactly supported Fourier transform, which is the meaning of the
-      Fisher information per unit volume in Hypothesis <a href="#ds:hyp:F">2.4</a>. In
-      Lemma <a href="#ds:lem:size">9.2</a> take \(h = e^{- K / \tau} h'\) with \(h'\)
-      compactly supported and smooth; the massive heat semigroup preserves
-      \(\varpi\)-weighted sup norms up to a constant, and the weighted Lemma
-      <a href="#ds:lem:curvature">7.2</a> gives \(\| \varpi^{- 1} \Sigma_T^{- 1} P_{T, t}
-      h\|_{\infty} \leqslant CT\). In Theorem <a href="#ds:thm:fisher">9.3</a>,
-    </p>
-    <center>
-      \(\displaystyle \mathbb{E} |X_u | \leqslant Cu\mathbb{E} \int |v_u (x) |
-      \varpi (x) \mathrm{d}
-x = Cu (\int \varpi) \mathbb{E} |v_u (0) |\)
-    </center>
-    <p>
-      by stationarity, and the averaging argument is unchanged. A compactly
-      supported smooth test \(h\) is the limit of \(h_{\tau} = e^{- K / \tau}
-      h\) as \(\tau \to \infty\), with \(C_t^{- 1}  (h_{\tau} - h) \to 0\) in
-      weighted \(H^{s_0 + \varepsilon}\) and \(h_{\tau} \to h\) in
-      \(\mathcal{A}_t\). Since \(\langle F_t, h \rangle = \langle \psi_t -
-      \Phi_t, C_t^{- 1} h \rangle\), the force pairings converge in \(L^1\);
-      moreover \(| \langle \mathrm{D} U_t (\Phi_t), h_{\tau} - h \rangle |
-      \leqslant \|
-\mathrm{D} U_t \|_{\infty}  \|h_{\tau} - h\|_{L^1} \to 0\),
-      and the defect term is continuous in \(\mathcal{A}_t\), the selection
-      identity passes to the limit in \(L^1\).
-    </p>
-    <p style="margin-bottom: 1em">
-      <em>Proposition <a href="#ds:prop:SG-tail">9.4</a> and Corollary <a href="#ds:cor:characterization">9.5</a>.</em> By
-      <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> the periodic finite-terminal Gibbs scale
-      processes converge, as \(\ell, T \to \infty\), to the unique law of the
-      plane class, and their terminal laws to \(\nu_{\text{SG}}\). Each is a
-      mixture of Gaussian bridges, and the periodic bridges converge to the
-      plane bridges locally uniformly, so the limit is the scale filtering of
-      \(\nu_{\text{SG}}\). The bound <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a> holds for plane
-      records, and the projection argument and the estimate of \(\Sigma_t
-      \delta_x\) are local, so \(\sup_x |v_t (x) | \leqslant Ct^{- L
-      \delta}\). The corollary follows from plane uniqueness as before.<span
-      style="margin-left: 1em"></span>\(\Box\)
-    </p>
-    <h2 id="auto-15"><a id="ds:sec:renorm"></a>11<span style="margin-left: 1em"></span>Above \(4 \pi\): the renormalized
+    <h2 id="auto-14"><a id="ds:sec:renorm"></a>10<span style="margin-left: 1em"></span>Above \(4 \pi\): the renormalized
     Dyson&ndash;Schwinger equation<span style="margin-left: 1em"></span></h2>
     <p>
       This section asks whether the Dyson&ndash;Schwinger equation alone gives
-      the Fisher tail when \(4 \pi \leqslant \beta^2 < 8 \pi\). We work on the
-      torus, with \(|g| < g_0 (\beta)\) and the notation of Sections <a href="#ds:sec:reduction">6</a>
-      and <a href="#ds:sec:reference">7</a>. Recall from Proposition <a href="#ds:prop:reduction">6.1</a> that \(R_t
-      = \Lambda_t + R^{\text{sel}}_t\), where
+      the Fisher tail when \(4 \pi \leqslant \beta^2 < 8 \pi\). We work with
+      \(|g| < g_0 (\beta)\) and the notation of Sections <a href="#ds:sec:reduction">6</a> and <a
+      href="#ds:sec:reference">7</a>. Recall from Proposition <a href="#ds:prop:reduction">6.1</a> that \(R_t =
+      \Lambda_t + R^{\text{sel}}_t\), where
     </p>
     <center>
       \(\displaystyle R^{\text{sel}}_t (k) = -\mathbb{E} [\int_t^{\infty}
@@ -1927,51 +1850,112 @@ x = Cu (\int \varpi) \mathbb{E} |v_u (0) |\)
         \|_{\mathcal{A}_t^{\ast}} \leqslant C\mathfrak{G}_N  |g|^L
 t^{1 - L
         \delta} / (L \delta - 1), \qquad t \geqslant 1, \)</td>
-        <td align="right">(11.1)</td>
+        <td align="right">(10.1)</td>
       </tr>
     </table>
     <p>
-      and \(R^{\text{sel}}\) is bounded uniformly in \(t \in (0, 1]\). Since
-      this bound is deterministic, \(R^{\text{sel}}_t\) has a version that is
-      pathwise a bounded functional on \(\mathcal{A}_t\), defined on a
-      countable dense family and extended by continuity, and
-      \(R^{\text{sel}}_t (k)\) is its evaluation at \(k (\omega)\); likewise
-      \(\Lambda_t = R_t - R^{\text{sel}}_t\). Moreover \(\Lambda\) solves the
-      homogeneous linear backward equation: for \(s \leqslant t\) and every
-      bounded smooth \(\mathcal{F}_s\)-measurable test \(k\), in particular
-      every \(k = \sum_i 1_{A_i} h_i\) with \(A_i \in \mathcal{F}_s\) and
-      trigonometric polynomials \(h_i\),
+      and \(R^{\text{sel}}\) is bounded uniformly in \(t \in (0, 1]\); here
+      the norm \(\mathcal{A}_t\) of <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a> is an
+      integral over the plane of local scaled sup norms, finite for
+      exponentially decaying smooth tests. Since this bound is deterministic,
+      \(R^{\text{sel}}_t\) has a version that is pathwise a bounded functional
+      on \(\mathcal{A}_t\), defined on a countable family of smooth compactly
+      supported tests and extended by continuity, and \(R^{\text{sel}}_t (k)\)
+      is its evaluation at \(k (\omega)\); likewise \(\Lambda_t = R_t -
+      R^{\text{sel}}_t\). Moreover \(\Lambda\) solves the homogeneous linear
+      backward equation: for \(s \leqslant t\) and every \(k = \sum_i 1_{A_i}
+      h_i\) with \(A_i \in \mathcal{F}_s\) and smooth \(h_i\) with weighted
+      bounds as in Proposition <a href="#ds:prop:reduction">6.1</a>, the only tests used below,
     </p>
     <table width="100%">
       <tr>
         <td width="100%" align="center"><a id="ds:eq:homogeneous"></a>\(\displaystyle \Lambda_s (k) =\mathbb{E}
         [\Lambda_t (P_{t, s} k) \mid \mathcal{F}_s] . \)</td>
-        <td align="right">(11.2)</td>
+        <td align="right">(10.2)</td>
       </tr>
     </table>
     <p>
       Indeed \(R\) satisfies the variation-of-constants identity of
-      Proposition <a href="#ds:prop:reduction">6.1</a> between \(s\) and \(t\), and so does
-      \(R^{\text{sel}}\), since \(P_{u, t} P_{t, s} = P_{u, s}\); their defect
-      integrals over \([s, t]\) coincide and cancel.
+      Proposition <a href="#ds:prop:reduction">6.1</a> between \(s\) and \(t\), by linearity after
+      pulling out the indicators \(1_{A_i}\), and so does \(R^{\text{sel}}\),
+      since \(P_{u, t} P_{t, s} = P_{u, s}\); their defect integrals over
+      \([s, t]\) coincide and cancel.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-15"></a>
+      </div>
+      <h5>Local dual norms.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The dual norm of \(\mathcal{A}_t\) is a supremum over the plane of
+        local norms. It is finite under a deterministic bound such as <class
+        style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>, but for a stationary random field
+        whose local norms are not almost surely bounded it is almost surely
+        infinite. Moments of the force error are therefore measured locally.
+        For \(t \geqslant 1\), \(x \in \mathbb{R}^2\) and a distribution \(R\)
+        put
+      </div>
+    </p>
+    <center>
+      \(\displaystyle \|R\|^{\ast}_{t, x} = \sup \{| \langle R, k \rangle | :
+      k \in C^{\infty}_c (B
+(x, 2)), \|k\|_{\mathcal{C}^2_t} \leqslant 1\} .\)
+    </center>
+    <p>
+      For \(R\) in a weighted negative Sobolev space, the pairing is
+      continuous on these tests in the \(H^a\) topology for \(a\) large, and
+      the set of tests is separable in that topology, so the supremum may be
+      taken over a countable family \(D^{(t)}_x = D^{(t)}_0 + x\) and
+      \(\|R\|^{\ast}_{t, x}\) is measurable; for a stationary field its law
+      does not depend on \(x\). The same holds for \(R^{\text{sel}}_t\), which
+      is continuous in \(H^a\) for \(a > 3\) since \(\|k\|_{\mathcal{A}_t}
+      \leqslant C \|k\|_{\mathcal{C}^2_t} \leqslant C
+\|k\|_{H^a}\) on these
+      tests, and hence for \(\Lambda_t\). For \(k \in C_c^{\infty} (B (x,
+      2))\) the integral defining \(\|k\|_{\mathcal{A}_t}\) is at most \(C
+      \|k\|_{\mathcal{C}^2_t}\), so <class style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>
+      gives \(\|R^{\text{sel}}_t \|^{\ast}_{t, x} \leqslant C\mathfrak{G}_N 
+      |g|^L t^{1 - L
+\delta} / (L \delta - 1)\). Conversely, the partition of
+      unity \((\chi_y)\) of Section <a href="#ds:sec:notation">2</a> splits any smooth test with
+      exponential decay, and multiplication by \(\chi_y\) costs a constant in
+      \(\mathcal{C}^2_t\) for \(t \geqslant 1\). Hence, for a weight
+      \(\varpi\) of rate \(c > 0\) as in Section <a href="#ds:sec:reference">7</a>,
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ds:eq:localize"></a>\(\displaystyle | \langle R, k \rangle |
+        \leqslant C \|k\|_{\mathcal{C}^2_{t, \varpi}} 
+\sum_{y \in
+        \mathbb{Z}^2} \varpi (y)  \|R\|^{\ast}_{t, y}, \)</td>
+        <td align="right">(10.3)</td>
+      </tr>
+    </table>
+    <p>
+      and if \(k\) is random with \(\|k\|_{\mathcal{C}^2_{t, \varpi}}
+      \leqslant K\) almost surely and \(R\) is stationary, then \(\mathbb{E} |
+      \langle R, k \rangle | \leqslant C_{\varpi} K\mathbb{E}
+\|R\|^{\ast}_{t,
+      0}\), with \(C_{\varpi} = C \sum_y \varpi (y)\). The same holds for
+      \(\Lambda_t\) and \(R^{\text{sel}}_t\), which are linear in the test.
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Proposition <class style="font-style: normal">11.1</class>.
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">10.1</class>.
         </strong><i><class style="font-style: normal"><strong>(Tail and selection)
         </strong></class><a id="ds:prop:tail-selection"></a>Let \(\nu\) be translation invariant with
-        Hypothesis <a href="#ds:hyp:M">2.1</a>, on the torus, and \(|g| < g_0 (\beta)\).
-        Then \(\nu\) satisfies Hypothesis <a href="#ds:hyp:F">2.4</a> if and only if the
-        record of its scale filtering lies in the selected class, that is
-        \(\Lambda \equiv 0\). In that case \(\sup_x |v_t (x) | \leqslant Ct^{-
-        L \delta}\) for \(t \geqslant 1\).</i>
+        Hypothesis <a href="#ds:hyp:M">2.1</a>, and \(|g| < g_0 (\beta)\). Then \(\nu\)
+        satisfies Hypothesis <a href="#ds:hyp:F">2.4</a> if and only if the record of its
+        scale filtering lies in the selected class, that is \(\Lambda \equiv
+        0\). In that case \(\sup_x |v_t (x) | \leqslant Ct^{- L \delta}\) for
+        \(t \geqslant 1\).</i>
       </p>
     </div>
     <p style="margin-top: 1em; margin-bottom: 1em">
       <strong class="enunciation-name">Proof. </strong>One direction is Theorem <a href="#ds:thm:fisher">9.3</a>.
       Conversely, if \(\Lambda \equiv 0\) then \(R = R^{\text{sel}}\), and the
       argument of Proposition <a href="#ds:prop:SG-tail">9.4</a> applied to <class style="font-style: normal">(<a
-      href="#ds:eq:Rsel">11.1</a>)</class> gives the pointwise bound, hence Hypothesis <a
+      href="#ds:eq:Rsel">10.1</a>)</class> gives the pointwise bound, hence Hypothesis <a
       href="#ds:hyp:F">2.4</a>. No uniqueness is used.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
@@ -1984,11 +1968,11 @@ t^{1 - L
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
-        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">11.2</class>.
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">10.2</class>.
         </strong><i><class style="font-style: normal"><strong>(Renormalized Dyson&ndash;Schwinger
         equation) </strong></class><a id="ds:hyp:DSU"></a>For every \(s > 0\), every \(\xi
         = g (\Phi_{s_1}, \ldots, \Phi_{s_n})\) with \(s_n \leqslant s\) and
-        \(g\) cylindrical, and every trigonometric polynomial \(h\), with
+        \(g\) cylindrical, and every smooth compactly supported \(h\), with
         \(G_{\xi} =\mathbb{E} [\xi \mid \varphi]\),</i>
       </p>
       <div style="margin-bottom: 1em">
@@ -2001,7 +1985,7 @@ t^{1 - L
             \infty} \mathbb{E} [\xi
 \langle h, \mathrm{D} U_t (\Phi_t)
             \rangle] . \)</td>
-            <td align="right">(11.3)</td>
+            <td align="right">(10.4)</td>
           </tr>
         </table></i>
       </div>
@@ -2011,130 +1995,140 @@ t^{1 - L
       evaluated on the Gaussian observation of \(\varphi\) at scale \(t\),
       instead of by a mollifier inside the sine. By Theorem <a href="#ds:thm:terminal">5.1</a>,
       \(\mathbb{E} [\xi \langle h, F_t \rangle] = \ell^{\nu}_h (G_{\xi})\) for
-      every \(t \geqslant s\), so <class style="font-style: normal">(<a href="#ds:eq:DSU">11.3</a>)</class>
+      every \(t \geqslant s\), so <class style="font-style: normal">(<a href="#ds:eq:DSU">10.4</a>)</class>
       says exactly \(\lim_{t \to \infty} \mathbb{E} [\xi \langle h, R_t
       \rangle] = 0\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">11.3</class>.
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">10.3</class>.
         </strong><i><class style="font-style: normal"><strong>(Bounded renormalized force)
-        </strong></class><a id="ds:hyp:B"></a>\(\sup_{t \geqslant 1} \mathbb{E} \|R_t
-        \|^2_{\mathcal{A}_t^{\ast}} < \infty\).</i>
+        </strong></class><a id="ds:hyp:B"></a>\(\sup_{t \geqslant 1} \mathbb{E} (\|R_t
+        \|^{\ast}_{t, 0})^2 < \infty\).</i>
       </p>
     </div>
     <p>
       The force \(F_t\) and the reference force \(\mathrm{D} U_t (\Phi_t)\)
       each have size of order \(t^{1 - \delta}\) at scale \(t\); the
-      hypothesis asks that their difference stay bounded in the scale-adapted
-      dual norm, with no rate.
+      hypothesis asks that their difference stay bounded in the local
+      scale-adapted dual norm, with no rate.
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Theorem <class style="font-style: normal">11.4</class>. </strong><i><class
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">10.4</class>. </strong><i><class
         style="font-style: normal"><strong>(Selection from the renormalized equation)
         </strong></class><a id="ds:thm:renorm"></a>Let \(0 < \beta^2 < 8 \pi\). There is
         \(g_1 (\beta) \in (0, g_0]\) such that for \(|g| < g_1\) and every
-        translation-invariant \(\nu\) on the torus with Hypothesis <a href="#ds:hyp:M">2.1</a>,
-        the following are equivalent: \(\nu\) satisfies Hypotheses <a href="#ds:hyp:DSU">11.2</a>
-        and <a href="#ds:hyp:B">11.3</a>; \(\Lambda \equiv 0\), that is the record of its
+        translation-invariant \(\nu\) with Hypothesis <a href="#ds:hyp:M">2.1</a>, the
+        following are equivalent: \(\nu\) satisfies Hypotheses <a href="#ds:hyp:DSU">10.2</a>
+        and <a href="#ds:hyp:B">10.3</a>; \(\Lambda \equiv 0\), that is the record of its
         scale filtering lies in the selected class; \(\nu\) satisfies
         Hypothesis <a href="#ds:hyp:F">2.4</a>.</i>
       </p>
     </div>
     <p style="margin-top: 1em">
       <strong class="enunciation-name">Proof. </strong><em>Necessity.</em> If \(\Lambda \equiv
-      0\), then \(R = R^{\text{sel}}\), and <class style="font-style: normal">(<a href="#ds:eq:Rsel">11.1</a>)</class>
-      gives Hypothesis <a href="#ds:hyp:B">11.3</a> and \(\mathbb{E} [\xi \langle h, R_t
-      \rangle] \to 0\), which is <class style="font-style: normal">(<a href="#ds:eq:DSU">11.3</a>)</class>;
-      the equivalence with Hypothesis <a href="#ds:hyp:F">2.4</a> is Proposition <a href="#ds:prop:tail-selection">11.1</a>.
-      It remains to show that Hypotheses <a href="#ds:hyp:DSU">11.2</a> and <a href="#ds:hyp:B">11.3</a>
+      0\), then \(R = R^{\text{sel}}\), and <class style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>
+      gives Hypothesis <a href="#ds:hyp:B">10.3</a> and \(\mathbb{E} [\xi \langle h, R_t
+      \rangle] \to 0\), which is <class style="font-style: normal">(<a href="#ds:eq:DSU">10.4</a>)</class>;
+      the equivalence with Hypothesis <a href="#ds:hyp:F">2.4</a> is Proposition <a href="#ds:prop:tail-selection">10.1</a>.
+      It remains to show that Hypotheses <a href="#ds:hyp:DSU">10.2</a> and <a href="#ds:hyp:B">10.3</a>
       give \(\Lambda \equiv 0\).
     </p>
     <p>
-      <em>Size of the propagator correction.</em> By <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section
-      18]</a>, \(\| \Gamma_r \mathrm{D}^2 U_r \|_{\mathcal{A}_r \to
-      \mathcal{A}_r} \leqslant
-Ce_N (r) / r\) and \(\|P_{r, s}
-      k\|_{\mathcal{A}_r} \leqslant \mathfrak{G}_N  \|k\|_{\mathcal{A}_s}\)
-      for \(r \geqslant s \geqslant 1\). With the monotonicity of the norms,
-      for \(t \geqslant s \geqslant 1\),
+      <em>Size of the propagator correction.</em> Fix the rate \(c = a / 2\)
+      (the constant \(C_{\varpi}\) and the constant of Lemma <a href="#ds:lem:curvature">7.2</a>
+      depend on it, and so does \(g_1\)) and a weight \(\varpi\) of rate \(c >
+      0\) centered at \(0\). By Lemma <a href="#ds:lem:curvature">7.2</a> and the Gronwall
+      argument of Corollary <a href="#ds:cor:propagator">7.3</a>, restricted to scales \(r
+      \geqslant 1\), \(\|P_{r, s} k\|_{\mathcal{C}^2_{r, \varpi}} \leqslant
+      \mathfrak{G}_1 
+\|k\|_{\mathcal{C}^2_{s, \varpi}}\) for \(r \geqslant s
+      \geqslant 1\), with \(\mathfrak{G}_1 = \exp (C \sum_{j \leqslant N}
+      |g|^j / (j \delta))\). With the monotonicity of the norms, for \(t
+      \geqslant s \geqslant 1\),
     </p>
     <center>
-      \(\displaystyle \|(P_{t, s} - I) k\|_{\mathcal{A}_t} \leqslant \int_s^t
-      \| \Gamma_r
-\mathrm{D}^2 U_r P_{r, s} k\|_{\mathcal{A}_r} \mathrm{d} r
-      \leqslant
-\varepsilon_0  \|k\|_{\mathcal{A}_s}, \qquad \varepsilon_0 =
-      C\mathfrak{G}_N 
-\sum_{j \leqslant N} |g|^j / (j \delta),\)
+      \(\displaystyle \|(P_{t, s} - I) k\|_{\mathcal{C}^2_{t, \varpi}}
+      \leqslant \int_s^t \|
+\Gamma_r \mathrm{D}^2 U_r P_{r, s}
+      k\|_{\mathcal{C}^2_{r, \varpi}} \mathrm{d}
+r \leqslant \varepsilon_0 
+      \|k\|_{\mathcal{C}^2_{s, \varpi}}, \qquad
+\varepsilon_0 =
+      C\mathfrak{G}_1  \sum_{j \leqslant N} |g|^j / (j \delta),\)
     </center>
     <p>
       pathwise, for every \(\mathcal{F}_s\)-measurable \(k\); here
-      \(\mathfrak{G}_N \to 1\) and \(\varepsilon_0 \to 0\) as \(g \to 0\), by
-      the bound on \(\mathfrak{G}_N\) in <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a>.
+      \(\varepsilon_0 \to 0\) as \(g \to 0\). For \(k\) supported in \(B (0,
+      2)\), \(\|k\|_{\mathcal{C}^2_{s, \varpi}} \leqslant e^{3 c} 
+      \|k\|_{\mathcal{C}^2_s}\).
     </p>
     <p>
-      <em>A priori bound.</em> By Hypothesis <a href="#ds:hyp:B">11.3</a> and <class
-      style="font-style: normal">(<a href="#ds:eq:Rsel">11.1</a>)</class>, \(M_1 = \sup_{t \geqslant 1}
-      \mathbb{E} \| \Lambda_t \|_{\mathcal{A}_t^{\ast}}\) and \(M_2 = \sup_{t
-      \geqslant 1} (\mathbb{E}\| \Lambda_t
-\|^2_{\mathcal{A}_t^{\ast}})^{1 /
-      2}\) are finite.
+      <em>A priori bound.</em> By Hypothesis <a href="#ds:hyp:B">10.3</a> and <class
+      style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>, \(M_1 = \sup_{t \geqslant 1}
+      \mathbb{E} \| \Lambda_t \|^{\ast}_{t, 0}\) and \(M_2 = \sup_{t \geqslant
+      1} (\mathbb{E}(\| \Lambda_t \|^{\ast}_{t, 0})^2)^{1 /
+2}\) are finite.
     </p>
     <p>
       <em>Weak terminal vanishing.</em> Let \(k = \sum_{i \leqslant n} 1_{A_i}
-      h_i\) with \(A_i \in \mathcal{F}_s\) and trigonometric polynomials
-      \(h_i\). Then \(\mathbb{E} \Lambda_t (k) \to 0\) as \(t \to \infty\).
+      h_i\) with \(A_i \in \mathcal{F}_s\) and smooth \(h_i\) supported in \(B
+      (0, 2)\). Then \(\mathbb{E} \Lambda_t (k) \to 0\) as \(t \to \infty\).
       Indeed, for cylindrical \(\xi\), \(\mathbb{E} [\xi \Lambda_t (h)]
       =\mathbb{E} [\xi \langle R_t, h \rangle]
 -\mathbb{E} [\xi
-      R^{\text{sel}}_t (h)]\) tends to zero by Hypothesis <a href="#ds:hyp:DSU">11.2</a>
-      and <class style="font-style: normal">(<a href="#ds:eq:Rsel">11.1</a>)</class>; cylindrical functions are
+      R^{\text{sel}}_t (h)]\) tends to zero by Hypothesis <a href="#ds:hyp:DSU">10.2</a>
+      and <class style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>; cylindrical functions are
       dense in \(L^2 (\mathcal{F}_s)\), and \(|\mathbb{E}[(1_A - \xi)
       \Lambda_t (h)] | \leqslant \|1_A - \xi \|_{L^2} M_2
       
-\|h\|_{\mathcal{A}_s}\) uniformly in \(t\).
+\|h\|_{\mathcal{C}^2_s}\) uniformly in \(t\).
     </p>
     <p>
-      <em>Contraction.</em> For such \(k\) with \(\|k\|_{\mathcal{A}_s}
-      \leqslant 1\) and \(t > s \geqslant 1\), by <class style="font-style: normal">(<a href="#ds:eq:homogeneous">11.2</a>)</class>,
+      <em>Contraction.</em> For such \(k\) with \(\|k\|_{\mathcal{C}^2_s}
+      \leqslant 1\) and \(t > s \geqslant 1\), by <class style="font-style: normal">(<a href="#ds:eq:homogeneous">10.2</a>)</class>,
+      by <class style="font-style: normal">(<a href="#ds:eq:localize">10.3</a>)</class> and by stationarity,
     </p>
     <center>
       \(\displaystyle \mathbb{E} \Lambda_s (k) =\mathbb{E} \Lambda_t (k)
       +\mathbb{E} \Lambda_t
 ((P_{t, s} - I) k), \qquad |\mathbb{E} \Lambda_t
       ((P_{t, s} - I) k) |
-\leqslant \varepsilon_0 M_1 .\)
+\leqslant C_{\varpi} e^{3 c} \varepsilon_0 M_1 .\)
     </center>
     <p style="margin-bottom: 1em">
       Letting \(t \to \infty\) gives \(|\mathbb{E} \Lambda_s (k) | \leqslant
-      \varepsilon_0 M_1\). Let \(D\) be a countable family of trigonometric
-      polynomials, dense in the unit ball of \(\mathcal{A}_s\), and \(D_n
-      \uparrow D\) finite. Choosing \(k_n (\omega) = \pm h\) with \(h \in
-      D_n\) maximizing \(| \Lambda_s (h) |\), a measurable choice of the above
-      form, monotone convergence gives \(\mathbb{E} \| \Lambda_s
-      \|_{\mathcal{A}_s^{\ast}} = \lim_n \mathbb{E}
-\Lambda_s (k_n) \leqslant
-      \varepsilon_0 M_1\). Taking the supremum over \(s \geqslant 1\), \(M_1
-      \leqslant \varepsilon_0 M_1\), so \(M_1 = 0\) once \(\varepsilon_0 <
-      1\), which defines \(g_1\). Thus \(\Lambda_t = 0\) for \(t \geqslant
-      1\), and for \(s < 1\) identity <class style="font-style: normal">(<a href="#ds:eq:homogeneous">11.2</a>)</class>
-      with \(t = 1\) gives \(\Lambda_s = 0\).<span style="margin-left: 1em"></span>\(\Box\)
+      C_{\varpi} e^{3 c} \varepsilon_0 M_1\). Let \(D_0\) be the countable
+      family defining \(\| \cdot \|^{\ast}_{s, 0}\) and \(D_n \uparrow D_0\)
+      finite. Choosing \(k_n (\omega) = \pm h\) with \(h \in D_n\) maximizing
+      \(| \Lambda_s (h) |\), a measurable choice of the above form, monotone
+      convergence gives \(\mathbb{E} \| \Lambda_s \|^{\ast}_{s, 0} = \lim_n
+      \mathbb{E} \Lambda_s (k_n)
+\leqslant C_{\varpi} e^{3 c} \varepsilon_0
+      M_1\). Taking the supremum over \(s \geqslant 1\), \(M_1 \leqslant
+      C_{\varpi} e^{3 c} \varepsilon_0 M_1\), so \(M_1 = 0\) once \(C_{\varpi}
+      e^{3 c} \varepsilon_0 < 1\), which defines \(g_1\). By stationarity \(\|
+      \Lambda_t \|^{\ast}_{t, x} = 0\) almost surely for every rational \(x\),
+      and a smooth compactly supported test is a finite sum of tests supported
+      in such balls; thus \(\Lambda_t = 0\) for \(t \geqslant 1\), and for \(s
+      < 1\) identity <class style="font-style: normal">(<a href="#ds:eq:homogeneous">10.2</a>)</class> with \(t = 1\)
+      gives \(\Lambda_s = 0\), since \(\Lambda_1\) vanishes on compactly
+      supported tests and therefore, by <class style="font-style: normal">(<a href="#ds:eq:localize">10.3</a>)</class>,
+      on the \(\varpi\)-decaying tests \(P_{1, s} k\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Corollary <class style="font-style: normal">11.5</class>.
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">10.5</class>.
         </strong><i><class style="font-style: normal"><strong>(Characterization by the
         renormalized equation) </strong></class><a id="ds:cor:renorm"></a>Let \(0 < \beta^2 <
         8 \pi\) and \(|g| < \min (g_1, g_{\ast})\). A translation-invariant
-        \(\nu\) on the torus with Hypothesis <a href="#ds:hyp:M">2.1</a> equals
-        \(\nu_{\text{SG}}\) if and only if it satisfies Hypotheses <a href="#ds:hyp:DSU">11.2</a>
-        and <a href="#ds:hyp:B">11.3</a>.</i>
+        \(\nu\) with Hypothesis <a href="#ds:hyp:M">2.1</a> equals \(\nu_{\text{SG}}\) if
+        and only if it satisfies Hypotheses <a href="#ds:hyp:DSU">10.2</a> and <a href="#ds:hyp:B">10.3</a>.</i>
       </p>
     </div>
     <p style="margin-top: 1em; margin-bottom: 1em">
-      <strong class="enunciation-name">Proof. </strong>By Theorem <a href="#ds:thm:renorm">11.4</a>, the two
+      <strong class="enunciation-name">Proof. </strong>By Theorem <a href="#ds:thm:renorm">10.4</a>, the two
       hypotheses are equivalent to Hypothesis <a href="#ds:hyp:F">2.4</a>, and by
       Corollary <a href="#ds:cor:characterization">9.5</a> this is equivalent to \(\nu =
       \nu_{\text{SG}}\).<span style="margin-left: 1em"></span>\(\Box\)
@@ -2145,8 +2139,8 @@ Ce_N (r) / r\) and \(\|P_{r, s}
       </div>
       <h5>The role of the bound.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
-        Hypothesis <a href="#ds:hyp:B">11.3</a> only controls the curvature correction
-        \((P_{t, s} - I) k\). Without curvature, <class style="font-style: normal">(<a href="#ds:eq:homogeneous">11.2</a>)</class>
+        Hypothesis <a href="#ds:hyp:B">10.3</a> only controls the curvature correction
+        \((P_{t, s} - I) k\). Without curvature, <class style="font-style: normal">(<a href="#ds:eq:homogeneous">10.2</a>)</class>
         would say that \(\Lambda\) is a martingale, and the weak terminal
         vanishing alone would give \(\mathbb{E} [\xi \Lambda_s (h)] = \lim_t
         \mathbb{E} [\xi \Lambda_t (h)] = 0\) with no bound at all. With
@@ -2161,7 +2155,7 @@ Ce_N (r) / r\) and \(\|P_{r, s}
       <h5>From the mollifier to the reference regularization.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
         By Theorem <a href="#ds:thm:terminal">5.1</a>, a measure satisfying Hypothesis <a href="#ds:hyp:DS">2.2</a>
-        satisfies Hypothesis <a href="#ds:hyp:DSU">11.2</a> if and only if the two
+        satisfies Hypothesis <a href="#ds:hyp:DSU">10.2</a> if and only if the two
         regularizations have the same averaged limit:
       </div>
     </p>
@@ -2173,11 +2167,11 @@ Ce_N (r) / r\) and \(\|P_{r, s}
         \lim_{n \to \infty} \mathbb{E} [\xi \langle h, F_n (\varphi)
 \rangle]
         \)</td>
-        <td align="right">(11.4)</td>
+        <td align="right">(10.5)</td>
       </tr>
     </table>
     <p>
-      for cylindrical \(\xi\) and trigonometric polynomials \(h\). This is a
+      for cylindrical \(\xi\) and smooth compactly supported \(h\). This is a
       statement about the fine scales of \(\nu\). Below \(4 \pi\) it follows
       from Hypothesis <a href="#ds:hyp:H">2.3</a>, by Lemmas <a href="#ds:lem:bare">7.5</a> and <a
       href="#ds:lem:vertex">8.1</a>: both sides equal \(-\mathbb{E} [\xi \langle h, F
@@ -2195,18 +2189,18 @@ Ce_N (r) / r\) and \(\|P_{r, s}
       sine&ndash;Gordon measure, but this is not verified here, and for a
       general \(\nu\) the equation tested on cylindrical functions gives no
       control of them. For a measure satisfying Hypothesis <a href="#ds:hyp:DS">2.2</a>
-      and Hypothesis <a href="#ds:hyp:B">11.3</a>, with \(|g| < g_1\), the Fisher tail is
+      and Hypothesis <a href="#ds:hyp:B">10.3</a>, with \(|g| < g_1\), the Fisher tail is
       therefore equivalent to the regularization independence <class style="font-style: normal">(<a
-      href="#ds:eq:RI">11.4</a>)</class> by Theorem <a href="#ds:thm:renorm">11.4</a>; we do not know
+      href="#ds:eq:RI">10.5</a>)</class> by Theorem <a href="#ds:thm:renorm">10.4</a>; we do not know
       whether Hypothesis <a href="#ds:hyp:DS">2.2</a> implies it above \(4 \pi\). Whether
       \(\nu_{\text{SG}}\) itself satisfies Hypothesis <a href="#ds:hyp:DS">2.2</a> above
-      \(4 \pi\) is closely related: it implies <class style="font-style: normal">(<a href="#ds:eq:RI">11.4</a>)</class>
+      \(4 \pi\) is closely related: it implies <class style="font-style: normal">(<a href="#ds:eq:RI">10.5</a>)</class>
       for \(\nu_{\text{SG}}\), while the converse needs the exchange of limits
       discussed after Theorem <a href="#ds:thm:terminal">5.1</a>. It is not proved in <a href="sine-gordon-full-space.html">[SG]</a>,
       whose field equation is the heat-regularized one of <a href="sine-gordon-full-space.html#ex:eq:plane-field-equation">[SG,
       (13.10)&ndash;(13.11)]</a>.
     </p>
-    <h3 id="auto-18"><a id="ds:sec:coupling"></a>11.1<span style="margin-left: 1em"></span>Synchronous coupling of two
+    <h3 id="auto-18"><a id="ds:sec:coupling"></a>10.1<span style="margin-left: 1em"></span>Synchronous coupling of two
     solutions<span style="margin-left: 1em"></span></h3>
     <p>
       A second route to uniqueness compares two solutions directly, as in the
@@ -2221,25 +2215,25 @@ Ce_N (r) / r\) and \(\|P_{r, s}
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
-        <strong class="enunciation-name">Proposition <class style="font-style: normal">11.6</class>.
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">10.6</class>.
         </strong><i><class style="font-style: normal"><strong>(Coupling identity)
         </strong></class><a id="ds:prop:coupling"></a>Let \(\nu^1, \nu^2\) satisfy Hypothesis <a
-        href="#ds:hyp:M">2.1</a> on the torus, with scale filterings \(\Phi^i\),
-        innovations \(B^i\) and forces \(F^i\). There is a joint construction
-        in which \(B^1 = B^2 = B\), \(B\) is a cylindrical Brownian motion in
-        the joint filtration \(\mathcal{H}_t =\mathcal{F}^1_t \vee
-        \mathcal{F}^2_t\), and each \(F^i\) is a \(\mathcal{H}\)-martingale.
-        With \(h = \Phi^1 - \Phi^2\) and \(f = F^1 - F^2\), for every \(T <
-        \infty\),</i>
+        href="#ds:hyp:M">2.1</a>, with scale filterings \(\Phi^i\), innovations \(B^i\)
+        and forces \(F^i\). There is a joint construction in which \(B^1 = B^2
+        = B\), \(B\) is a cylindrical Brownian motion in the joint filtration
+        \(\mathcal{H}_t =\mathcal{F}^1_t \vee \mathcal{F}^2_t\), each \(F^i\)
+        is a \(\mathcal{H}\)-martingale, and the construction is jointly
+        stationary. With \(h = \Phi^1 - \Phi^2\) and \(f = F^1 - F^2\), for
+        every \(T < \infty\) there is \(e_T\) with \(\mathbb{E} \langle \chi
+        h_T, f_T \rangle = e_T  \int \chi\) for every smooth compactly
+        supported \(\chi\), and, per unit volume,</i>
       </p>
       <div style="margin-bottom: 1em">
         <i><table width="100%">
           <tr>
-            <td width="100%" align="center"><a id="ds:eq:coupling"></a>\(\displaystyle \mathbb{E} \int_0^T
-            \| \Sigma_t f_t \|_{L^2}^2 \mathrm{d} t =\mathbb{E}
-\langle h_T,
-            f_T \rangle . \)</td>
-            <td align="right">(11.5)</td>
+            <td width="100%" align="center"><a id="ds:eq:coupling"></a>\(\displaystyle \mathbb{E} \int_0^T |
+            \Sigma_t f_t (0) |^2 \mathrm{d} t = e_T . \)</td>
+            <td align="right">(10.6)</td>
           </tr>
         </table></i>
       </div>
@@ -2268,38 +2262,49 @@ Ce_N (r) / r\) and \(\|P_{r, s}
       \(\mathcal{F}^1_t\) and \(\mathbb{E} [X \mid \mathcal{H}_t] =\mathbb{E}
       [X \mid \mathcal{F}^1_t]\) for \(\mathcal{F}^1_{\infty}\)-measurable
       \(X\), and Proposition <a href="#ds:prop:martingale">4.3</a> makes \(F^1\) a
-      \(\mathcal{H}\)-martingale; likewise \(F^2\).
+      \(\mathcal{H}\)-martingale; likewise \(F^2\). The conditional laws given
+      \(B\) commute with translations, which act on the cylindrical Brownian
+      motion \(B\) on \(L^2 (\mathbb{R}^2)\) preserving its law, so the
+      construction is jointly stationary.
     </p>
     <p>
       <em>Identity.</em> By <class style="font-style: normal">(<a href="#ds:eq:forward">4.2</a>)</class> with the
       common noise, \(\mathrm{d} h_t = \Gamma_t f_t \mathrm{d} t\) and \(h_0 =
-      0\). The field \(\Gamma_s f_s\) is smooth and
-      \(\mathcal{H}_s\)-measurable, so by Fubini and the martingale property,
-      applied in each Fourier mode with \(\mathcal{H}_s\)-measurable
-      coefficients (the series converges in \(L^1\), since \(F^i_T \in L^2 
-      (H^{- 2 - s_0 - \varepsilon})\) and \(\Gamma_s f_s\) has moments in
-      every \(H^a\)),
+      0\). By joint stationarity the functional \(\chi \mapsto \mathbb{E}
+      \langle \chi h_T, f_T \rangle\) is translation invariant and continuous,
+      hence a multiple \(e_T\) of the Lebesgue integral. The field \(\chi
+      \Gamma_s f_s\) is smooth, compactly supported and
+      \(\mathcal{H}_s\)-measurable, and it is the limit in \(L^2\) of finite
+      sums \(\sum_i \xi_i e_i\) with \(\mathcal{H}_s\)-measurable \(\xi_i\)
+      and Schwartz \(e_i\), in the norm of \(\mathcal{H}^a_{- q}\) for \(a\)
+      large. Since \(F^i_T\) has second moments in \(\mathcal{H}^{- 2 - s_0 -
+      \varepsilon}_q\), Fubini and the martingale property give
     </p>
     <center>
-      \(\displaystyle \mathbb{E} \langle h_T, f_T \rangle = \int_0^T
-      \mathbb{E} \langle \Gamma_s
-f_s, \mathbb{E}[f_T \mid \mathcal{H}_s]
-      \rangle \mathrm{d} s = \int_0^T
-\mathbb{E} \langle \Gamma_s f_s, f_s
-      \rangle \mathrm{d} s =\mathbb{E} \int_0^T
-\| \Sigma_s f_s \|^2_{L^2}
-      \mathrm{d} s.\)
+      \(\displaystyle \mathbb{E} \langle \chi h_T, f_T \rangle = \int_0^T
+      \mathbb{E} \langle \chi
+\Gamma_s f_s, \mathbb{E}[f_T \mid \mathcal{H}_s]
+      \rangle \mathrm{d} s =
+\int_0^T \mathbb{E} \langle \chi \Gamma_s f_s,
+      f_s \rangle \mathrm{d} s.\)
     </center>
     <p style="margin-bottom: 1em">
-      The moments needed for Fubini follow from Proposition <a href="#ds:prop:forward">4.2</a>
-      and Hypothesis <a href="#ds:hyp:M">2.1</a> on the finite interval \([0, T]\).<span
-      style="margin-left: 1em"></span>\(\Box\)
+      The second-moment distribution \(\mathbb{E} [f_s (x) f_s (y)]\) depends
+      on \(x - y\) and is positive definite, with a spectral measure \(\mu_s\)
+      by Bochner's theorem. Since \(\Gamma_s\) has the multiplier \(s^{- 2}
+      e^{- (m^2 + |k|^2) / s}\), both \(\mathbb{E} \langle \chi \Gamma_s f_s,
+      f_s \rangle\) and \((\int \chi) \mathbb{E} | \Sigma_s f_s (0) |^2\)
+      equal \((\int \chi)  \int s^{- 2} e^{- (m^2 + |k|^2) / s} \mathrm{d}
+      \mu_s (k)\). The moments needed for Fubini follow from Proposition <a
+      href="#ds:prop:forward">4.2</a> and Hypothesis <a href="#ds:hyp:M">2.1</a> on the finite interval
+      \([0, T]\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
-      The left side of <class style="font-style: normal">(<a href="#ds:eq:coupling">11.5</a>)</class> is
+      The left side of <class style="font-style: normal">(<a href="#ds:eq:coupling">10.6</a>)</class> is
       nondecreasing in \(T\). Hence \(\nu^1 = \nu^2\) as soon as \(\lim
-      \inf_{T \to \infty} \mathbb{E} \langle h_T, f_T \rangle \leqslant 0\):
-      then \(f = 0\), so \(h = 0\) and \(\varphi^1 = \Phi^1_{\infty} =
+      \inf_{T \to \infty} e_T \leqslant 0\): then \(\Sigma_t f_t (0) = 0\) for
+      almost every \(t\), hence by stationarity and injectivity of
+      \(\Sigma_t\) \(f = 0\), so \(h = 0\) and \(\varphi^1 = \Phi^1_{\infty} =
       \Phi^2_{\infty} = \varphi^2\). The regulator enters only through this
       endpoint term.
     </p>
@@ -2309,12 +2314,12 @@ f_s, \mathbb{E}[f_T \mid \mathcal{H}_s]
       </div>
       <h5>Monotone interactions.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
-        Formally the terminal identification gives \(\lim_T \mathbb{E} \langle
-        h_T, f_T \rangle =\mathbb{E} \langle \varphi^1 -
-\varphi^2, F
-        (\varphi^1) - F (\varphi^2) \rangle\) with \(F = - \mathrm{D} V\). For
-        a convex interaction \(V\) this is at most zero, and <class style="font-style: normal">(<a
-        href="#ds:eq:coupling">11.5</a>)</class> gives uniqueness of solutions of the
+        Formally the terminal identification gives for \(\lim_T e_T\) the
+        density per unit volume of \(\mathbb{E} \langle \varphi^1 - \varphi^2,
+        F (\varphi^1) - F (\varphi^2)
+\rangle\), with \(F = - \mathrm{D} V\).
+        For a convex interaction \(V\) this is at most zero, and <class style="font-style: normal">(<a
+        href="#ds:eq:coupling">10.6</a>)</class> gives uniqueness of solutions of the
         Dyson&ndash;Schwinger equation without any reference potential,
         provided the identification can be applied to the coupled differences.
         This is the classical monotonicity argument in scale form.
@@ -2332,7 +2337,7 @@ f_s, \mathbb{E}[f_T \mid \mathcal{H}_s]
         -\mathcal{B}h\), with \(r = R^1 - R^2\) and \(\mathcal{B}= \int_0^1
         \mathrm{D}^2 U (\Phi^{\theta}) \mathrm{d} \theta\) as in <a href="sine-gordon-full-space.html#un:eq:R">[SG,
         Section 18]</a>, the part \(\Sigma_t \mathcal{B}_t h_t\) of the left
-        side of <class style="font-style: normal">(<a href="#ds:eq:coupling">11.5</a>)</class> has size \(|g| t^{-
+        side of <class style="font-style: normal">(<a href="#ds:eq:coupling">10.6</a>)</class> has size \(|g| t^{-
         \delta}  \|h_t \|\), whose square is integrable at large \(t\) only if
         \(\delta > 1 / 2\), that is \(\beta^2 < 4 \pi\); and the endpoint term
         contains \(\langle h_T, \mathcal{B}_T h_T \rangle\), without sign and
@@ -2344,16 +2349,16 @@ f_s, \mathbb{E}[f_T \mid \mathcal{H}_s]
         \mathcal{K}h \rangle\) of <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a>, quadratic in
         \(h\), whose integral is bounded by <a href="sine-gordon-full-space.html#un:eq:absorb">[SG, (18.2)]</a> when
         both records satisfy the bounds <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a>. The
-        endpoint term becomes \(\mathbb{E} \langle h_T, R^1_T - R^2_T
-        \rangle\): the renormalized force at scale \(T\) tested against the
-        coupled difference. Below \(4 \pi\), under Hypotheses <a href="#ds:hyp:DS">2.2</a>
-        and <a href="#ds:hyp:H">2.3</a>, both records lie in the selected class (Theorem
-        <a href="#ds:thm:below">8.2</a>), so <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a> holds for both and the
-        endpoint term tends to zero as in <a href="sine-gordon-full-space.html#un:sec:coupling">[SG, Section 19]</a>. Above
-        \(4 \pi\) it is a terminal condition of the same nature as the
-        hypotheses of Theorem <a href="#ds:thm:renorm">11.4</a>, and one cannot replace it by
-        the mollifier at a comparable cutoff \(n \approx T\): for every test
-        \(k\),
+        endpoint term becomes, per unit volume, \(\mathbb{E} \langle h_T,
+        R^1_T - R^2_T \rangle\): the renormalized force at scale \(T\) tested
+        against the coupled difference. Below \(4 \pi\), under Hypotheses <a
+        href="#ds:hyp:DS">2.2</a> and <a href="#ds:hyp:H">2.3</a>, both records lie in the selected
+        class (Theorem <a href="#ds:thm:below">8.2</a>), so <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a> holds
+        for both and the endpoint term tends to zero as in <a href="sine-gordon-full-space.html#un:sec:coupling">[SG,
+        Section 19]</a>. Above \(4 \pi\) it is a terminal condition of the
+        same nature as the hypotheses of Theorem <a href="#ds:thm:renorm">10.4</a>, and one
+        cannot replace it by the mollifier at a comparable cutoff \(n \approx
+        T\): for every test \(k\),
       </div>
     </p>
     <center>
@@ -2374,7 +2379,7 @@ y)} \mathrm{d} x \mathrm{d} y,\)
       order \(|g| T^{(1 - 2 \delta) / 2}\), which such a replacement would
       have to absorb.
     </p>
-    <h3 id="auto-21"><a id="ds:sec:qds"></a>11.2<span style="margin-left: 1em"></span>A quantitative renormalized
+    <h3 id="auto-21"><a id="ds:sec:qds"></a>10.2<span style="margin-left: 1em"></span>A quantitative renormalized
     equation<span style="margin-left: 1em"></span></h3>
     <p>
       The selection identity needs the terminal identification against the
@@ -2383,9 +2388,10 @@ y)} \mathrm{d} x \mathrm{d} y,\)
       scale \(T\) with an error that is uniform over such tests. For \(T
       \geqslant 1\) let \(\mathcal{K}_T\) be the set of random tests \(k =
       \sum_{i \leqslant n} \xi_i h_i\), with \(\xi_i\) cylindrical functions
-      of \((\Phi_r)_{r \leqslant T}\) as in Hypothesis <a href="#ds:hyp:DSU">11.2</a>,
-      trigonometric polynomials \(h_i\), and \(\|k\|_{\mathcal{A}_T} \leqslant
-      1\) almost surely. For such \(k\) put
+      of \((\Phi_r)_{r \leqslant T}\) as in Hypothesis <a href="#ds:hyp:DSU">10.2</a>,
+      smooth \(h_i\) supported in the ball \(B (0, 2)\), and
+      \(\|k\|_{\mathcal{C}^2_T} \leqslant 1\) almost surely. For such \(k\)
+      put
     </p>
     <table width="100%">
       <tr>
@@ -2396,7 +2402,7 @@ G_{\xi_i} (\varphi)]
 \rangle]
         -\mathbb{E}[\xi_i \langle h_i, \mathrm{D} U_T (\Phi_T) \rangle]),
         \)</td>
-        <td align="right">(11.6)</td>
+        <td align="right">(10.7)</td>
       </tr>
     </table>
     <p>
@@ -2406,33 +2412,35 @@ G_{\xi_i} (\varphi)]
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">11.7</class>.
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">10.7</class>.
         </strong><i><class style="font-style: normal"><strong>(Quantitative renormalized equation)
         </strong></class><a id="ds:hyp:QDS"></a>\(\varepsilon (T) = \sup_{k \in
         \mathcal{K}_T} |\mathfrak{d}_T (k) | \to 0\) as \(T \to \infty\).</i>
       </p>
     </div>
     <p>
-      No rate is required. The norm \(\mathcal{A}_T\) allows oscillation at
+      No rate is required. The norm \(\mathcal{C}^2_T\) allows oscillation at
       scale \(T^{- 1 / 2}\) with scaled derivatives, so the tests are not
-      uniformly bounded in any norm finer than \(\mathcal{A}_T\); by the proof
-      of Theorem <a href="#ds:thm:qds">11.8</a>, the supremum over \(\mathcal{K}_T\)
-      controls the pairing of \(R_T\) with every \(\mathcal{F}_T\)-measurable
-      test in the unit ball of \(\mathcal{A}_T\), in particular with \(P_{T,
-      t} h / (\mathfrak{G}_N \|h\|_{\mathcal{A}_t})\).
+      uniformly bounded in any norm finer than \(\mathcal{C}^2_T\). By
+      stationarity the defect is the same for tests localized near any other
+      point, and by the proof of Theorem <a href="#ds:thm:qds">10.8</a> and <class style="font-style: normal">(<a
+      href="#ds:eq:localize">10.3</a>)</class> the supremum over \(\mathcal{K}_T\) controls the
+      pairing of \(R_T\) with every \(\mathcal{F}_T\)-measurable test bounded
+      in a weighted norm \(\mathcal{C}^2_{T, \varpi}\), in particular with the
+      transported tests \(P_{T, t} h\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
-        <strong class="enunciation-name">Theorem <class style="font-style: normal">11.8</class>. </strong><i><class
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">10.8</class>. </strong><i><class
         style="font-style: normal"><strong>(Selection from the quantitative equation)
         </strong></class><a id="ds:thm:qds"></a>Let \(0 < \beta^2 < 8 \pi\), \(|g| < g_0
-        (\beta)\), and let \(\nu\) be translation invariant on the torus with
-        Hypothesis <a href="#ds:hyp:M">2.1</a>. The following are equivalent: Hypothesis
-        <a href="#ds:hyp:QDS">11.7</a>; Hypothesis <a href="#ds:hyp:QDS">11.7</a> with \(\varepsilon (T)
-        \leqslant CT^{1 - L \delta}\); \(\Lambda \equiv 0\), that is the
-        record of the scale filtering lies in the selected class; Hypothesis
-        <a href="#ds:hyp:F">2.4</a>. If \(|g| < g_{\ast} (\beta)\), they are also
-        equivalent to \(\nu = \nu_{\text{SG}}\).</i>
+        (\beta)\), and let \(\nu\) be translation invariant with Hypothesis <a
+        href="#ds:hyp:M">2.1</a>. The following are equivalent: Hypothesis <a href="#ds:hyp:QDS">10.7</a>;
+        Hypothesis <a href="#ds:hyp:QDS">10.7</a> with \(\varepsilon (T) \leqslant CT^{1 -
+        L \delta}\); \(\Lambda \equiv 0\), that is the record of the scale
+        filtering lies in the selected class; Hypothesis <a href="#ds:hyp:F">2.4</a>. If
+        \(|g| < g_{\ast} (\beta)\), they are also equivalent to \(\nu =
+        \nu_{\text{SG}}\).</i>
       </p>
     </div>
     <p style="margin-top: 1em">
@@ -2442,19 +2450,13 @@ G_{\xi_i} (\varphi)]
       [\mathrm{D}_h
 G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
       \(\mathfrak{d}_T (k) = -\mathbb{E} \langle k, R_T \rangle\) with \(R_T =
-      F_T + \mathrm{D} U_T (\Phi_T)\). Here \(\|R\|_{\mathcal{A}_T^{\ast}}\)
-      is the supremum of \(| \langle h, R \rangle |\) over trigonometric
-      polynomials with \(\|h\|_{\mathcal{A}_T} \leqslant 1\), as before <class
-      style="font-style: normal">(<a href="#ds:eq:Rsel">11.1</a>)</class>. We claim \(\varepsilon (T)
-      =\mathbb{E} \|R_T \|_{\mathcal{A}_T^{\ast}} \in [0, \infty]\). One
-      inequality is immediate, pathwise. For the other, let \(D\) be the
-      countable family of trigonometric polynomials with rational coefficients
-      and \(\mathcal{A}_T\) norm at most one, so that \(\sup_{h \in D} |
-      \langle h, R \rangle | = \|R\|_{\mathcal{A}_T^{\ast}}\) (polynomials of
-      bounded degree form finite-dimensional spaces), and \(D_n \uparrow D\)
-      finite; a measurable choice \(k = \pm h\), \(h \in D_n\), maximizing \(|
-      \langle h, R_T \rangle |\) is of the form \(\sum_i 1_{A_i} h_i\) with a
-      partition \(A_i \in \mathcal{F}_T\) and \(\|h_i \|_{\mathcal{A}_T}
+      F_T + \mathrm{D} U_T (\Phi_T)\). We claim \(\varepsilon (T) =\mathbb{E}
+      \|R_T \|^{\ast}_{T, 0} \in [0, \infty]\). One inequality is immediate,
+      pathwise. For the other, let \(D_0\) be the countable family defining
+      \(\| \cdot \|^{\ast}_{T, 0}\) and \(D_n \uparrow D_0\) finite; a
+      measurable choice \(k = \pm h\), \(h \in D_n\), maximizing \(| \langle
+      h, R_T \rangle |\) is of the form \(\sum_i 1_{A_i} h_i\) with a
+      partition \(A_i \in \mathcal{F}_T\) and \(\|h_i \|_{\mathcal{C}^2_T}
       \leqslant 1\). Approximate the indicators in \(L^2\) by smooth
       cylindrical \(\xi_i \geqslant 0\) with \(\sum_i \xi_i \leqslant 1\)
       (standard: approximate the partition by sets generated by finitely many
@@ -2466,51 +2468,49 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
       claim.
     </p>
     <p>
-      <em>Selection.</em> For \(t \geqslant 1\) and every test \(h\) of <a
-      href="sine-gordon-full-space.html#un:eq:order">[SG, Section 14]</a>, Proposition <a href="#ds:prop:reduction">6.1</a> gives
-      \(\Lambda_t (h) = \lim_T \mathbb{E} [\langle R_T, P_{T, t} h \rangle
-      \mid
-\mathcal{F}_t]\) in \(L^1\), and by <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a>
-      \(\|P_{T, t} h\|_{\mathcal{A}_T} \leqslant \mathfrak{G}_N 
-      \|h\|_{\mathcal{A}_t}\) pathwise. The bound \(| \langle R_T, k \rangle |
-      \leqslant \|R_T \|_{\mathcal{A}_T^{\ast}} 
-\|k\|_{\mathcal{A}_T}\)
-      extends from trigonometric polynomials to \(k = P_{T, t} h\), which lies
-      in \(H^{2 + s_0 + \varepsilon}\) by Corollary <a href="#ds:cor:propagator">7.3</a>:
-      Fej&eacute;r means do not increase the translation-invariant convex norm
-      \(\mathcal{A}_T\) and converge in \(H^{2 + s_0 + \varepsilon}\), while
-      \(R_T \in H^{- 2 - s_0 - \varepsilon}\). Hence
+      <em>Selection.</em> For \(t \geqslant 1\) and every smooth compactly
+      supported \(h\), Proposition <a href="#ds:prop:reduction">6.1</a> gives \(\Lambda_t (h) =
+      \lim_T \mathbb{E} [\langle R_T, P_{T, t} h \rangle \mid
+\mathcal{F}_t]\)
+      in \(L^1\). With a weight \(\varpi\) of rate \(c > 0\) centered at the
+      support of \(h\), Corollary <a href="#ds:cor:propagator">7.3</a> gives \(\|P_{T, t}
+      h\|_{\mathcal{C}^2_{T, \varpi}} \leqslant
+      \mathfrak{G}
+\|h\|_{\mathcal{C}^2_{t, \varpi}}\) pathwise, and <class
+      style="font-style: normal">(<a href="#ds:eq:localize">10.3</a>)</class> with stationarity gives
     </p>
     <center>
       \(\displaystyle \mathbb{E} | \Lambda_t (h) | \leqslant \lim \inf_{T \to
-      \infty} \mathbb{E}
-[\|R_T \|_{\mathcal{A}_T^{\ast}} \|P_{T, t}
-      h\|_{\mathcal{A}_T}] \leqslant
-\mathfrak{G}_N  \|h\|_{\mathcal{A}_t}
-      \lim \inf_{T \to \infty} \varepsilon (T)
-= 0,\)
+      \infty} \mathbb{E} |
+\langle R_T, P_{T, t} h \rangle | \leqslant
+      C_{\varpi} \mathfrak{G}
+\|h\|_{\mathcal{C}^2_{t, \varpi}} \lim \inf_{T
+      \to \infty} \varepsilon (T) =
+0,\)
     </center>
     <p>
-      and for \(t < 1\) identity <class style="font-style: normal">(<a href="#ds:eq:homogeneous">11.2</a>)</class>
+      and for \(t < 1\) identity <class style="font-style: normal">(<a href="#ds:eq:homogeneous">10.2</a>)</class>
       with \(t = 1\) gives \(\Lambda_t = 0\). No contraction is used.
     </p>
     <p style="margin-bottom: 1em">
       <em>The equivalences.</em> If \(\Lambda \equiv 0\) then \(R =
-      R^{\text{sel}}\), and <class style="font-style: normal">(<a href="#ds:eq:Rsel">11.1</a>)</class> gives
-      \(\|R_T \|_{\mathcal{A}_T^{\ast}} \leqslant CT^{1 - L \delta}\) almost
-      surely, hence the rate. The equivalence with Hypothesis <a href="#ds:hyp:F">2.4</a>
-      is Proposition <a href="#ds:prop:tail-selection">11.1</a>, and the last statement is Corollary <a
+      R^{\text{sel}}\), and <class style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class> gives
+      \(\|R_T \|^{\ast}_{T, 0} \leqslant CT^{1 - L \delta}\) almost surely,
+      hence the rate. The equivalence with Hypothesis <a href="#ds:hyp:F">2.4</a> is
+      Proposition <a href="#ds:prop:tail-selection">10.1</a>, and the last statement is Corollary <a
       href="#ds:cor:characterization">9.5</a>.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
       In particular, convergence \(\varepsilon (T) \to 0\) at any speed
       improves automatically to the rate \(T^{1 - L \delta}\). Only \(\lim
-      \inf_T \varepsilon (T) = 0\) is used. Hypothesis <a href="#ds:hyp:QDS">11.7</a>
-      implies Hypothesis <a href="#ds:hyp:DSU">11.2</a> directly, since \(\xi h / (\| \xi
-      \|_{\infty} \|h\|_{\mathcal{A}_1}) \in \mathcal{K}_t\) for \(t \geqslant
-      s \geqslant 1\), and Hypothesis <a href="#ds:hyp:B">11.3</a> through Theorem <a
-      href="#ds:thm:qds">11.8</a> and <class style="font-style: normal">(<a href="#ds:eq:Rsel">11.1</a>)</class>; compared
-      with Theorem <a href="#ds:thm:renorm">11.4</a>, it asks for decay instead of
+      \inf_T \varepsilon (T) = 0\) is used. Hypothesis <a href="#ds:hyp:QDS">10.7</a>
+      implies Hypothesis <a href="#ds:hyp:DSU">10.2</a> directly, since \(\xi h / (\| \xi
+      \|_{\infty} \|h\|_{\mathcal{C}^2_1}) \in \mathcal{K}_t\) for \(t
+      \geqslant s \geqslant 1\) and \(h\) supported in \(B (0, 2)\), the
+      general compactly supported \(h\) following by stationarity and a
+      partition of unity, and Hypothesis <a href="#ds:hyp:B">10.3</a> through Theorem <a
+      href="#ds:thm:qds">10.8</a> and <class style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>; compared
+      with Theorem <a href="#ds:thm:renorm">10.4</a>, it asks for decay instead of
       boundedness, and in exchange needs neither the contraction nor the
       constant \(g_1\).
     </p>
@@ -2528,7 +2528,7 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
         averages approach the limit. Selection needs the distance between
         \(F_T\) and \(- \mathrm{D} U_T (\Phi_T)\). The two are bridged by a
         quantitative form of the regularization independence <class style="font-style: normal">(<a
-        href="#ds:eq:RI">11.4</a>)</class>,
+        href="#ds:eq:RI">10.5</a>)</class>,
       </div>
     </p>
     <center>
@@ -2541,28 +2541,382 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
     <p>
       which above \(4 \pi\) requires the mollified sine and the degree-two
       Legendre terms to cancel the neutral-pair self-energy of Section <a
-      href="#ds:sec:coupling">11.1</a>, a property of the fine scales of \(\nu\). Hypothesis <a
-      href="#ds:hyp:QDS">11.7</a> follows from the two together, by the triangle
+      href="#ds:sec:coupling">10.1</a>, a property of the fine scales of \(\nu\). Hypothesis <a
+      href="#ds:hyp:QDS">10.7</a> follows from the two together, by the triangle
       inequality; it is the single statement that selection needs.
     </p>
-    <h2 id="auto-23"><a id="ds:sec:open"></a>12<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-23"><a id="ds:sec:torus"></a>11<span style="margin-left: 1em"></span>The torus<span style="margin-left: 1em"></span></h2>
+    <p>
+      Fix a torus \(\mathbb{T}^2_{\ell} = (\mathbb{R}/ \ell \mathbb{Z})^2\),
+      \(\ell \geqslant 16\) in rescaled units. The torus case needs no new
+      argument: the plane arguments are repeated with the periodized objects,
+      and the identification uses uniqueness for the FBSDE on the torus.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-24"></a>
+      </div>
+      <h5>Periodization.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The operators \(K, C, Q_t, \Sigma_t, \Gamma_t, J_t\) on
+        \(\mathbb{T}^2_{\ell}\) are the plane Fourier multipliers acting on
+        \(\ell\)-periodic functions; their kernels are the periodizations
+        \(\sum_{n \in \mathbb{Z}^2} k (x + \ell n)\) of the plane kernels, the
+        sums converging because of the Gaussian decay and the mass, and the
+        constant mode has eigenvalue \(m^2\). The Gaussian scale process, its
+        bridge and the scale filtering <class style="font-style: normal">(<a href="#ds:eq:filtering">3.1</a>)</class>
+        are defined by the same formulas with a cylindrical Brownian motion on
+        \(L^2 (\mathbb{T}^2_{\ell})\), and the reference potential \(U^{N,
+        \infty}\) with the periodic covariance, as in <a href="sine-gordon-full-space.html#un:eq:order">[SG, Section
+        14]</a>. The hypotheses are read on \(\mathbb{T}^2_{\ell}\): the
+        moments of Hypothesis <a href="#ds:hyp:M">2.1</a> and the coupling of Hypothesis
+        <a href="#ds:hyp:H">2.3</a> in unweighted Sobolev norms, and the tests are
+        trigonometric polynomials. The weights \(w\) of Section <a href="#ds:sec:reference">7</a>
+        are the periodic weights of <a href="sine-gordon-full-space.html#un:lem:moments">[SG, Section 16]</a>, the square
+        roots of the periodizations of \(w^2\), and \(\varpi (x) = e^{- c
+        \langle d (x, x_0) \rangle}\) with the torus distance \(d\); the
+        weight absorption in Lemma <a href="#ds:lem:curvature">7.2</a> holds because \(d (x, z)
+        \leqslant |x - z + \ell n|\) for every image. The partition of unity
+        is indexed by the lattice \((\ell / n) \mathbb{Z}^2\), \(n = \lceil
+        \ell \rceil\), with pieces supported in balls of radius one, so the
+        sums over centers in Sections <a href="#ds:sec:reference">7</a>&ndash;<a href="#ds:sec:renorm">10</a>
+        become finite sums bounded uniformly in \(\ell\).
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-25"></a>
+      </div>
+      <h5>The sine&ndash;Gordon measure on the torus.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The torus case of <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> is not stated there;
+        we derive it from its proof. On \(\mathbb{T}^2_{\ell}\) define the
+        selected class as in <a href="sine-gordon-full-space.html#un:eq:order">[SG, Section 14]</a>, with the periodic
+        covariance and the periodic infinite-horizon reference \(U^{N,
+        \infty}\), whose coefficients exist by the periodic version of <a
+        href="sine-gordon-full-space.html#un:eq:moment">[SG, (16.1)]</a> and <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG, Lemma 16.3]</a>, uniformly in
+        \(\ell \geqslant 16\). The uniqueness proof of <a href="sine-gordon-full-space.html#un:sec:coupling">[SG, Sections
+        18&ndash;19]</a> applies verbatim, and is simpler: no spatial cutoff
+        is needed, and the endpoint pairing is a pairing over the torus. Every
+        constant entering the absorption condition <a href="sine-gordon-full-space.html#un:eq:absorb">[SG, (18.2)]</a>
+        is uniform in the periodic volume, so uniqueness holds for \(|g| <
+        g_{\ast} (\beta)\) with the plane threshold. At fixed \(\ell\) the
+        estimates of <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, Section 20]</a>, including <a href="sine-gordon-full-space.html#un:eq:terminal">[SG,
+        (20.1)]</a>, are uniform in \(T\) and in the volume, and its
+        identification argument applies verbatim as \(T \to \infty\) with no
+        change of volume. Hence the periodic Gibbs scale processes converge,
+        as \(T \to \infty\), to a law in the torus class, which has one law.
+        For \(|g| < g_{\ast} (\beta)\) we write \(\nu^{\ell}_{\text{SG}}\) for
+        its terminal law, the limit of the periodic Gibbs measures at fixed
+        \(\ell\); its terminal field is \(\mathcal{W}+ \Xi\) with \(\Xi\) in
+        \(H^{\alpha}\) for every \(\alpha < 2 \delta\).
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">11.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(The torus) </strong></class><a id="ds:thm:torus"></a>The statements
+        of Sections <a href="#ds:sec:filtering">3</a>&ndash;<a href="#ds:sec:renorm">10</a> hold on
+        \(\mathbb{T}^2_{\ell}\), with the same constants \(g_0, g_1,
+        g_{\ast}\), for translation-invariant measures on \(\mathcal{S}'
+        (\mathbb{T}^2_{\ell})\), with the selected class of <a href="sine-gordon-full-space.html#un:thm:main">[SG,
+        Theorem 14.1]</a> on the torus and with \(\nu_{\text{SG}}\) replaced
+        by \(\nu^{\ell}_{\text{SG}}\). In addition, the law \(\nu_u\) of
+        \(\Phi_u\) is absolutely continuous with respect to \(\mu_{Q_u}\) for
+        every \(u > 0\), with density \(\rho_u\) and \(F_u = \mathrm{D} \log
+        \rho_u (\Phi_u)\); thus \(\ell^2 \mathbb{E} |v_u (0) |^2\) is the
+        Fisher information of \(\nu_u\) relative to \(e^{- U_u} \mu_{Q_u}\) in
+        the metric \(\Gamma_u\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>The arguments above use the plane through
+      three facts only: the operators are Fourier multipliers whose kernels
+      have Gaussian decay; the estimates of <a href="sine-gordon-full-space.html#un:eq:R">[SG, Sections
+      15&ndash;18]</a> on the reference potential, which are proved there
+      uniformly in the volume, periodic volumes included; and stationarity,
+      which turns local bounds into bounds per unit volume. All three hold on
+      the torus for the periodized objects, with the torus translations. The
+      identification steps use uniqueness in the selected class: on the torus
+      it is the uniqueness of the FBSDE on \(\mathbb{T}^2_{\ell}\) derived
+      above from the proof of <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>, whose unique
+      law has terminal law \(\nu^{\ell}_{\text{SG}}\). It replaces plane
+      uniqueness in Corollaries <a href="#ds:cor:characterization">9.5</a> and <a href="#ds:cor:renorm">10.5</a> and in
+      Theorem <a href="#ds:thm:qds">10.8</a>, and in Proposition <a href="#ds:prop:SG-tail">9.4</a> the
+      convergence at fixed \(\ell\) replaces the joint limit.
+    </p>
+    <p style="margin-bottom: 1em">
+      For the absolute continuity, conditionally on \(\varphi\), \(\Phi_u\) is
+      \(N (J_u \varphi, \mathfrak{C}_u)\). By the second identity of <class
+      style="font-style: normal">(<a href="#ds:eq:identities">2.1</a>)</class>, \(Q_u^{- 1 / 2} \mathfrak{C}_u Q_u^{-
+      1 / 2} - 1 = - J_u\) is trace class on the torus, and \(\|Q_u^{- 1 / 2}
+      J_u \varphi \|^2 = \langle \varphi, Ke^{- K / u} \varphi
+\rangle <
+      \infty\), so each conditional law is equivalent to \(\mu_{Q_u}\) by the
+      Feldman&ndash;H&aacute;jek theorem, and so is the mixture. Gaussian
+      integration by parts under \(\mu_{Q_u}\) and Lemma <a href="#ds:lem:tweedie">9.1</a>
+      identify the score.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The torus statements are not used on the plane. The converse direction,
+      from the torus to the plane, would need the limit \(\ell \to \infty\) of
+      the torus characterizations, which the direct plane arguments avoid.
+    </p>
+    <h2 id="auto-26"><a id="ds:sec:observables"></a>12<span style="margin-left: 1em"></span>Observables and a scale of
+    regularity<span style="margin-left: 1em"></span></h2>
+    <p>
+      Following the point of view of stochastic observables [<a href="#bib-BCG26">BCG26</a>],
+      we study \(\nu\) through the random fields it induces at each resolution
+      \(t\) (the observation \(\Phi_t\), the forecast \(\psi_t\), the force
+      \(F_t\)), together with the filtration \((\mathcal{F}_t)\) of the
+      observer. This section reinterprets the previous results in that
+      language. Apart from the classical entropy identity <class style="font-style: normal">(<a
+      href="#ds:eq:follmer">12.1</a>)</class>, whose proof is sketched, and an explicitly
+      heuristic remark, every statement below is proved in Sections <a href="#ds:sec:forward">4</a>&ndash;<a
+      href="#ds:sec:renorm">10</a>; the analogies are interpretations, not theorems. The
+      entropy identity <class style="font-style: normal">(<a href="#ds:eq:follmer">12.1</a>)</class> is a
+      statement on a torus.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-27"></a>
+      </div>
+      <h5>From the approximate equation to the exact one.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Hypothesis <a href="#ds:hyp:DS">2.2</a> is an approximate equation: the
+        interaction is a regularized sine, and the identity holds only in the
+        limit taken after the average. Theorem <a href="#ds:thm:terminal">5.1</a> transports its
+        left side exactly: for every \(\nu\) with Hypothesis <a href="#ds:hyp:M">2.1</a>,
+        every cylindrical observable \(g\) of \((\Phi_{s_1}, \ldots,
+        \Phi_{s_n})\) with \(s_n = t\), and every Schwartz function \(h\),
+        \(\mathbb{E} [g \langle h, F_t \rangle] = \ell^{\nu}_h (G_g)\). The
+        force \(F_t\) is a random distribution and no regulator appears; at a
+        single scale this is the scale field equation of <a href="sine-gordon-full-space.html#ex:eq:plane-field-equation">[SG,
+        (13.10)&ndash;(13.11)]</a>. With the forward equation and the
+        martingale property of the force (Propositions <a href="#ds:prop:forward">4.2</a> and <a
+        href="#ds:prop:martingale">4.3</a>) these exact equations in the observables are the weak
+        FBSDE without its terminal condition. The Dyson&ndash;Schwinger
+        equation then states only <class style="font-style: normal">(<a href="#ds:eq:terminal-DS">5.2</a>)</class>:
+        this exact scale quantity equals the regularized limit. The regulator
+        survives in that one place, the averaged terminal value of the
+        martingale \(F\). The selection condition <a href="sine-gordon-full-space.html#un:eq:selected">[SG, (14.3)]</a>,
+        equivalently \(\Lambda \equiv 0\) (Proposition <a href="#ds:prop:reduction">6.1</a>), is
+        the terminal identification against the random transported tests
+        \(P_{T, t} h\), with the regularization of the reference. Section <a
+        href="#ds:sec:below">8</a> derives it from Hypotheses <a href="#ds:hyp:DS">2.2</a> and <a href="#ds:hyp:H">2.3</a>
+        below \(4 \pi\); Sections <a href="#ds:sec:fisher">9</a> and <a href="#ds:sec:renorm">10</a> replace
+        the Dyson&ndash;Schwinger equation by conditions on the scale
+        observations that are equivalent to it.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-28"></a>
+      </div>
+      <h5>Compatibility with the filtering.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The conditions imposed on \(\nu\) can be read as compatibility of the
+        measure with the filtering: a statement made at the terminal scale is
+        compatible if it propagates to every finite scale of the filtered
+        process with controlled errors. Hypothesis <a href="#ds:hyp:M">2.1</a> makes the
+        observables defined at every scale. Hypothesis <a href="#ds:hyp:DS">2.2</a>
+        propagates exactly, but only against observables of fixed finite
+        scales and deterministic tests \(h\) (Theorem <a href="#ds:thm:terminal">5.1</a>).
+        Against the random transported tests \(P_{T, t} h\), which live at the
+        scale \(T\) of the terminal limit, it is known to propagate only under
+        the regularization independence <class style="font-style: normal">(<a href="#ds:eq:RI">10.5</a>)</class>,
+        which is necessary, together with the bound of Hypothesis <a href="#ds:hyp:B">10.3</a>
+        and \(|g| < g_1\) (Theorem <a href="#ds:thm:renorm">10.4</a>). The identity <class
+        style="font-style: normal">(<a href="#ds:eq:RI">10.5</a>)</class> states that the regularization
+        chosen for \(\nu\) and the regularization produced by the filtering
+        itself, the reference force on the observation \(\Phi_T\), have the
+        same averaged limit: it is the compatibility of the equation of
+        \(\nu\) with the filtering. Hypotheses <a href="#ds:hyp:DSU">10.2</a> and <a href="#ds:hyp:QDS">10.7</a>
+        are the Dyson&ndash;Schwinger equation written directly in the
+        regularization of the filtering. Hypothesis <a href="#ds:hyp:QDS">10.7</a>, uniform
+        over tests of resolution \(T\), closes the argument alone for \(|g| <
+        g_0\) (Theorem <a href="#ds:thm:qds">10.8</a>); Hypothesis <a href="#ds:hyp:DSU">10.2</a> closes
+        it together with the bound of Hypothesis <a href="#ds:hyp:B">10.3</a> for \(|g| <
+        g_1\) (Theorem <a href="#ds:thm:renorm">10.4</a>). Below \(4 \pi\), the coupling of
+        Hypothesis <a href="#ds:hyp:H">2.3</a> gives the strongest form. The bare force
+        on the scale-\(T\) observation converges, as \(T \to \infty\), to a
+        pathwise force \(F (\varphi)\) in \(L^r  (H^{- s})\) (Lemma <a href="#ds:lem:vertex">8.1</a>);
+        under Hypothesis <a href="#ds:hyp:DS">2.2</a>, \(F_T =\mathbb{E} [F (\varphi) \mid
+        \mathcal{F}_T]\), so the equation propagates against all
+        \(\mathcal{F}_T\)-measurable tests of positive regularity (Theorem <a
+        href="#ds:thm:below">8.2</a>).
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-29"></a>
+      </div>
+      <h5>A scale of regularity for measures.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The filtering also defines a scale of regularity for measures, as the
+        heat semigroup does for functions. For \(s < 2\) and a function \(f\)
+        on \(\mathbb{R}^d\) or on the torus, \(f \in B^s_{p, r}\) if and only
+        if \(\|e^{\Delta} f\|_{L^p}\) is finite and \(\tau^{1 - s / 2}  \|
+        \partial_{\tau} e^{\tau \Delta} f\|_{L^p}\) lies in \(L^r ((0, 1),
+        \mathrm{d} \tau / \tau)\); over \(\tau \in (0, \infty)\) the same
+        condition characterizes the homogeneous space. In the filtering, \(J_t
+        = e^{- K / t}\) is the massive caloric extension at heat time \(\tau =
+        1 / t\), so fine scales correspond to \(t \to \infty\). For a measure,
+        the scale \(t \mapsto \Phi_t\) plays the role of the caloric
+        extension, and the force, through the control \(u_t = \Sigma_t F_t\),
+        the drift of \(\Phi\) in its own filtration (Proposition <a href="#ds:prop:forward">4.2</a>),
+        the role of the scale derivative. Its energy is the relative entropy:
+        on a torus \(\mathbb{T}^2_{\ell}\) (Section <a href="#ds:sec:torus">11</a>), for
+        \(\nu\) with Hypothesis <a href="#ds:hyp:M">2.1</a>,
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ds:eq:follmer"></a>\(\displaystyle \frac{1}{2} \mathbb{E}
+        \int_0^{\infty} \|u_t \|^2_{L^2} \mathrm{d} t
+=\mathbb{H} (\nu \mid
+        \mu_C) \in [0, \infty] . \)</td>
+        <td align="right">(12.1)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed, on \(\mathcal{F}_T\) the path law of \(\Phi\) has density
+      \(\rho_T (\Phi_T)\) with respect to the Gaussian scale process (Lemma <a
+      href="#ds:lem:conditional">3.2</a> and Theorem <a href="#ds:thm:torus">11.1</a>), and \(u\) is the drift of
+      \(\Phi\) in its own filtration; F&ouml;llmer's entropy&ndash;energy
+      identity [<a href="#bib-Fol85">Fol85</a>] gives \(\mathbb{H} (\nu_T \mid \mu_{Q_T})
+      = \frac{1}{2} \mathbb{E} \int_0^T \|u_t
+\|^2_{L^2} \mathrm{d} t\), where
+      \(\nu_T\) is the law of \(\Phi_T\). As \(T \to \infty\) the left side
+      increases to \(\mathbb{H} (\nu \mid \mu_C)\), because \(\Phi_{\infty} =
+      \varphi\). On the plane the relative entropy of a stationary measure
+      other than \(\mu_C\) is infinite; the natural analogue is the specific
+      relative entropy, per unit volume, for which one expects the same
+      identity with \(\mathbb{E} |u_t (0) |^2\) in place of \(\mathbb{E} \|u_t
+      \|^2_{L^2}\). We do not use it.
+    </p>
+    <p>
+      For the sine&ndash;Gordon field the degree-one term of the force at
+      scale \(t\) has size \(|g| t^{1 - \delta}\), and \(\| \Sigma_t \|
+      \leqslant t^{- 1}\), so heuristically \(\mathbb{E} |u_t (0) |^2\) is of
+      order \(g^2 t^{- 2 \delta}\), integrable at large \(t\) exactly when
+      \(\delta > 1 / 2\), that is \(\beta^2 < 4 \pi\). Below \(4 \pi\) the
+      finiteness of \(\mathbb{H} (\nu^{\ell}_{\text{SG}} \mid \mu_C)\) on the
+      torus is classical, since \(\nu^{\ell}_{\text{SG}}\) has a density
+      proportional to \(\exp (g \int : \cos \beta \varphi :)\) with respect to
+      \(\mu_C\). Above \(4 \pi\) one expects \(\mathbb{H}
+      (\nu^{\ell}_{\text{SG}} \mid \mu_C) = \infty\); we do not prove this.
+      Regularity must then be measured relative to the reference, through the
+      renormalized force \(R_t = F_t + \mathrm{D} U_t (\Phi_t)\) and its
+      control \(v_t = \Sigma_t R_t\). This is the analogue of measuring the
+      regularity of a function after subtracting an explicit approximation of
+      its singular part. The norms \(\mathcal{C}^2_t\) of Section <a href="#ds:sec:reference">7</a>,
+      and the local dual norms \(\| \cdot \|^{\ast}_{t, x}\) of Section <a
+      href="#ds:sec:renorm">10</a>, are scale-adapted, like the caloric norms: they allow
+      oscillation at the scale \(t^{- 1 / 2}\) with scaled derivatives.
+    </p>
+    <p>
+      In this scale the conditions of the previous sections read as follows.
+      For \(|g| < g_0\), the last three rows are equivalent (Theorem <a href="#ds:thm:qds">10.8</a>),
+      and the row for finite entropy is measured relative to the free field,
+      not to the reference.
+    </p>
+    <p>
+      <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
+        <tbody><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-top: 1px solid; border-bottom: 1px solid">Condition</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; border-top: 1px solid; border-bottom: 1px solid">Reading in the scale of the filtering</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">Hypothesis <a href="#ds:hyp:M">2.1</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the observations have moments at every scale: a negative Sobolev
+            regularity of the field
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">finite entropy, <class style="font-style: normal">(<a href="#ds:eq:follmer">12.1</a>)</class></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the control \(u_t = \Sigma_t F_t\) lies in \(L^2 (\mathrm{d} t
+            \times \mathrm{d} \mathbb{P})\): an energy condition relative to
+            the free field; for sine&ndash;Gordon, classical below \(4 \pi\),
+            expected to fail above
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">Hypothesis <a href="#ds:hyp:B">10.3</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            \(\sup_{t \geqslant 1} \mathbb{E} (\|R_t \|^{\ast}_{t, 0})^2 <
+            \infty\): an \(L^{\infty}\) condition in the scale, without rate
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">Hypothesis <a href="#ds:hyp:F">2.4</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            \(\int_T^{2 T} \mathbb{E} |v_u (0) |^2 \mathrm{d} u = o (T^{-
+            1})\): a Fisher-information tail relative to the reference
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">Hypothesis <a href="#ds:hyp:QDS">10.7</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            \(\mathbb{E} \|R_T \|^{\ast}_{T, 0} \to 0\), at no prescribed rate
+            (only the lower limit is used)
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-bottom: 1px solid; vertical-align: top">selection <a href="sine-gordon-full-space.html#un:eq:selected">[SG, (14.3)]</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+            \(\Lambda \equiv 0\); then \(\|R_t \|^{\ast}_{t, x} \leqslant
+            Ct^{1 - L \delta}\) almost surely for \(t \geqslant 1\), by <class
+            style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>
+          </div></td>
+        </tr></tbody>
+      </table></font>
+    </p>
+    <p>
+      The exponent \(L \delta - 1\) of the last row is a positive index
+      relative to the reference of depth \(N = L - 1\). It grows with the
+      depth, so it measures the accuracy of \(U^{N, \infty}\) rather than an
+      intrinsic regularity of \(\nu\).
+    </p>
+    <p>
+      The equivalence of the last three rows is a self-improvement of
+      Liouville type. By Theorem <a href="#ds:thm:qds">10.8</a>, if \(\lim \inf_T
+      \mathbb{E} \|R_T \|^{\ast}_{T, 0} = 0\), at any speed, then \(\|R_t
+      \|^{\ast}_{t, x} \leqslant Ct^{1 - L \delta}\) almost surely.
+      Proposition <a href="#ds:prop:reduction">6.1</a> splits \(R = R^{\text{sel}} + \Lambda\),
+      where the particular solution \(R^{\text{sel}}\), driven by the defect
+      of the reference, obeys <class style="font-style: normal">(<a href="#ds:eq:Rsel">10.1</a>)</class>. The
+      homogeneous part \(\Lambda\) solves <class style="font-style: normal">(<a href="#ds:eq:homogeneous">10.2</a>)</class>,
+      and since the transport \(P_{T, t}\) is bounded in the weighted
+      scale-adapted norms, inequality <class style="font-style: normal">(<a href="#ds:eq:localize">10.3</a>)</class>
+      gives \(\mathbb{E} | \Lambda_t (h) | \leqslant C_{\varpi}
+      \mathfrak{G}
+\|h\|_{\mathcal{C}^2_{t, \varpi}} \lim \inf_T \mathbb{E} \|
+      \Lambda_T
+\|^{\ast}_{T, 0}\). A nonzero homogeneous solution therefore
+      cannot decay, and any decay of \(R\) in mean, hence of \(\Lambda\),
+      forces \(\Lambda \equiv 0\). In this language the question left open
+      above \(4 \pi\) (Section <a href="#ds:sec:open">13</a>) is whether Hypothesis <a href="#ds:hyp:DS">2.2</a>
+      implies the decay of Hypothesis <a href="#ds:hyp:QDS">10.7</a>, or the bound of
+      Hypothesis <a href="#ds:hyp:B">10.3</a> together with <class style="font-style: normal">(<a href="#ds:eq:RI">10.5</a>)</class>.
+      Once either holds, Theorems <a href="#ds:thm:renorm">10.4</a> and <a href="#ds:thm:qds">10.8</a>
+      place \(\nu\) in the selected class, and for \(|g| < g_{\ast}\) identify
+      it as \(\nu_{\text{SG}}\).
+    </p>
+    <h2 id="auto-30"><a id="ds:sec:open"></a>13<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
     <ol>
       <li>
         <p>
           <strong>The Dyson&ndash;Schwinger equation above \(4 \pi\).</strong>
           For \(4 \pi \leqslant \beta^2 < 8 \pi\) the imaginary chaos of the
           free field does not exist, so the argument of Theorem <a href="#ds:thm:below">8.2</a>
-          has no analogue. Section <a href="#ds:sec:renorm">11</a> reduces the question
+          has no analogue. Section <a href="#ds:sec:renorm">10</a> reduces the question
           whether Hypothesis <a href="#ds:hyp:DS">2.2</a> implies Hypothesis <a href="#ds:hyp:F">2.4</a>
-          to the regularization independence <class style="font-style: normal">(<a href="#ds:eq:RI">11.4</a>)</class>
-          and the a priori bound of Hypothesis <a href="#ds:hyp:B">11.3</a>; both are
-          open. In quantitative form the question closes: Theorem <a href="#ds:thm:qds">11.8</a>
+          to the regularization independence <class style="font-style: normal">(<a href="#ds:eq:RI">10.5</a>)</class>
+          and the a priori bound of Hypothesis <a href="#ds:hyp:B">10.3</a>; both are
+          open. In quantitative form the question closes: Theorem <a href="#ds:thm:qds">10.8</a>
           shows that the Dyson&ndash;Schwinger equation at scale \(T\),
           regularized by the reference force and with an error tending to zero
           uniformly over tests of resolution \(T\), is equivalent to the
           Fisher tail. What remains open is whether the mollifier form <class
           style="font-style: normal">(<a href="#ds:eq:DS">2.2</a>)</class> implies it; by the last paragraph
-          of Section <a href="#ds:sec:qds">11.2</a> this would follow from a quantitative
+          of Section <a href="#ds:sec:qds">10.2</a> this would follow from a quantitative
           form of <class style="font-style: normal">(<a href="#ds:eq:DS">2.2</a>)</class> together with the
           quantitative regularization independence.
         </p>
@@ -2572,7 +2926,7 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
           <strong>Small coupling.</strong> The characterization uses
           uniqueness in the selected class, available only for \(|g| <
           g_{\ast} (\beta)\). Theorems <a href="#ds:thm:below">8.2</a> and <a href="#ds:thm:fisher">9.3</a>
-          themselves need only \(|g| < g_0\), and Theorem <a href="#ds:thm:renorm">11.4</a>
+          themselves need only \(|g| < g_0\), and Theorem <a href="#ds:thm:renorm">10.4</a>
           needs \(|g| < g_1\); \(g_0\) is the smallness that defines the
           reference \(U = U^{N, \infty}\) (its change of coordinates is a
           contraction for small \(g\), <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section 17]</a>) and
@@ -2580,8 +2934,33 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
         </p>
       </li>
     </ol>
-    <h2 id="auto-24">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-31">References<span style="margin-left: 1em"></span></h2>
     <dl>
+      <p>
+        <dt>
+          <strong>[BCG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG26"></a> I. Bailleul, I. Chevyrev and M. Gubinelli,
+            <em>Stochastic observables and Wilson&ndash;It&ocirc;
+            diffusions</em>, in preparation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Fol85]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Fol85"></a> H. F&ouml;llmer, <em>An entropy approach to the time
+            reversal of diffusion processes</em>, in Stochastic differential
+            systems (Marseille-Luminy, 1984), Lecture Notes in Control and
+            Inform. Sci. 69, Springer, 1985, 156&ndash;163.
+          </p>
+        </dd>
+      </p>
       <p>
         <dt>
           <strong>[GM]  </strong>

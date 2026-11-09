@@ -245,3 +245,53 @@ equation.
 SHA256 (after A7):
   sine-gordon-ds-fbsde.tm  750abfaa75ef961f6588bc21610f1df1ff93106886c4de5e48979bf3e486e8d7
   sine-gordon-ds-fbsde.pdf 9b79bc962eb57c352cb8dcd5f7dc358f178821f21b53c10488a2bb334e35168d
+
+- Audit A8 (9 November 2026): new Section 12, "Observables and a scale of
+  regularity" (stochastic observables of the filtered process; the
+  filtering as a caloric scale of regularity for measures), one
+  independent referee. No mathematical errors in the proved statements it
+  quotes; overclaims and presentation fixed: Theorem 5.1 transports the
+  left side of (2.2) for every nu (cylindrical g, deterministic h), the
+  DS equation enters only through (5.2); "weak FBSDE without its terminal
+  condition"; selection = Lambda = 0 against random transported tests;
+  propagation to P_{T,t}h needs (11.4) together with Hyp 11.3 and
+  |g| < g_1; Hyp 11.7 closes alone for |g| < g_0, Hyp 11.2 with 11.3;
+  Lemma 8.1 convergence as T -> infinity, F_T = E[F(phi)|F_T] needs
+  Hyp 2.2; Foellmer identity (12.1) stated in [0, inf] with the observer's
+  drift and the limit T -> infinity; Besov statement corrected
+  (inhomogeneous, tau in (0,1), "if and only if"; heat time tau = 1/t);
+  entropy heuristic restricted to the degree-one term, finiteness below
+  4 pi called classical, infinite entropy above 4 pi only expected; table
+  no longer called a ladder (rows 2.4, 11.7, selection equivalent for
+  |g| < g_0); index L delta - 1 depends on the depth of the reference;
+  self-improvement described as Liouville type with the explicit estimate;
+  torus restriction stated. BCG26 kept as in index.tm (in preparation).
+
+SHA256 (after A8):
+  sine-gordon-ds-fbsde.tm  dba172cddd9c46c6b0e1fd99642d5faaa0a7325f1c57836a9ba15febd25c2c93
+  sine-gordon-ds-fbsde.pdf c4e094fd340c93a0eb3bcd936f4ae6f3f4d9b2ab21121d6853c9062bc0c6a913
+
+- Rewrite (9 November 2026): the account now works on the plane
+  throughout (weighted local moments, Schwartz tests, per-unit-volume
+  energies, exponentially weighted propagator bounds, local dual norms
+  ||.||*_{t,x} for Section 10, per-unit-volume coupling identity via
+  Bochner). The old Section "The plane" is absorbed; a new Section 11
+  "The torus" repeats the arguments with periodized kernels.
+- Audit A9 (one independent referee) on the rewrite. Fixed: torus
+  uniqueness now derived from the proof of [SG] (not quoted: [SG] states
+  Theorem 14.1 on the plane); false claim that stationary fields have
+  infinite global dual norm replaced (finite under deterministic bounds,
+  a.s. infinite for unbounded local norms); stray l^2 factors in Theorem
+  9.3; test class of Proposition 6.1 and (10.2) extended to weighted
+  smooth tests (needed for e^{-K/tau}h'); domain of the weighted J^{-1} in
+  Lemma 7.1 (continuous extension); weighted Gronwall in Corollary 7.3;
+  the F-part of the martingale term in Proposition 6.1; countable families
+  D_0^{(t)} translated, continuity of R^sel; s < 1 step via localization;
+  rate c = a/2 fixed in Theorem 10.4; specific Fisher information wording;
+  torus partition of unity and periodic weights; "periodization" reworded
+  as repeating the arguments (no transfer of results); R-hat in
+  Proposition 9.4.
+
+SHA256 (after A9):
+  sine-gordon-ds-fbsde.tm  10ac3bca392441c50a9dcced762b353984a17f0410b8ab57a4973ee945d87108
+  sine-gordon-ds-fbsde.pdf 6539dbeff9ba7cc3f52fba6d3ed804502a248019694aba3d10db5ea1e7fca8d6
