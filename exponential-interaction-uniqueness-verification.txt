@@ -1,0 +1,40 @@
+Verification record: Uniqueness for the exponential interaction in the
+plane (exponential-interaction-uniqueness.tm)
+
+9 November 2026. First version (after audit A1).
+- Source: new paragraphs written in TeXmacs markup (UTF-8, re-encoded to
+  Cork) and the model-independent paragraphs of sine-gordon-ds-fbsde.tm
+  (filtering, forward equation, martingale, terminal identification,
+  coupling identity), adapted and relabelled xp:; per-paragraph bracket
+  balance and block nesting checked (tmpatch). All references resolve.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters in maths; nbsp.py: 0
+  missing; three typesetting passes in separate processes, last two texts
+  identical, no ?? or [?]; 15 pages; rendered pages inspected.
+- HTML (build-html.sh): 807 formulas in this page and index.html render
+  (mathjax-check, no errors), no empty formulas, no dead links.
+- References checked: Albeverio-Hoegh-Krohn (J. Funct. Anal. 16 (1974)
+  39-82), Berestycki (ECP 22 (2017), arXiv:1506.09113), Rhodes-Vargas
+  (Probab. Surv. 11 (2014) 315-392), Hoshino-Kawabi-Kusuoka (J. Evol.
+  Equ. 21 (2021) 339-375), Hu-Peng (PTRF 103 (1995) 273-283), Peng-Wu
+  (SICON 37 (1999) 825-843), Da Prato-Debussche (Ann. Probab. 31 (2003)).
+- index.tm: recap row, entry and news item added; retypeset (3 passes, no
+  unresolved references).
+
+SHA256:
+  exponential-interaction-uniqueness.tm  d3176fb33c6f5f42a494ff2b921e06b169ba41200b46e7be8bfff2dba7ad7640
+  exponential-interaction-uniqueness.pdf 193388b0fb7769eb736d8d7b7255a2888c7e998271ca52631d4716a44a33da19
+
+Addendum (9 November 2026, after audit A2): Sections 8-9.
+- New paragraphs written in TeXmacs markup (UTF-8, re-encoded to Cork),
+  per-paragraph bracket balance checked; references resolve.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; nbsp.py: 0
+  missing; three typesetting passes, last two identical, no ?? or [?];
+  20 pages; new pages rendered and inspected.
+- HTML: 1036 formulas render (mathjax-check, no errors); no empty
+  formulas; no dead links.
+- References added: Brascamp-Lieb (J. Funct. Anal. 22 (1976) 366-389),
+  Prekopa (Acta Sci. Math. (Szeged) 34 (1973) 335-343).
+
+SHA256:
+  exponential-interaction-uniqueness.tm  a7668d5814fd11fba61be69eed63b1e4024c6881a5d77f3c417c460c5eec4edf
+  exponential-interaction-uniqueness.pdf d7f9a256c58c62f879ca0e7451f13bf0d25086f83f566c1f552f9029f73bb4ff

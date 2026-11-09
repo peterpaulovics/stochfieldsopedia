@@ -1,0 +1,117 @@
+Audit record: A regularity theory for Euclidean fields
+(sine-gordon-regularity.tm)
+
+9 November 2026. New account. At the user's request, the material of
+sine-gordon-ds-fbsde.tm is reorganized, self-contained, in the logical
+progression of a regularity theory: filtering of a measure satisfying the
+regularized Dyson-Schwinger equation (as a caloric extension) -> stochastic
+observables and the intrinsic, implicit force -> the equation exact in the
+observables -> germs of the force (observables of the regularized force,
+bare germ, coherent germ -DU) -> matching of the regularized force with the
+coherent germ -> observable Dyson-Schwinger equation -> identification of
+the force with the coherent germ -> the field as terminal value of the
+FBSDE of [SG] -> uniqueness. Analogies kept: caloric (Besov) spaces,
+nonlinear PDE (weak/strong solutions, monotonicity, perturbation), Da
+Prato-Debussche, coherent germs and reconstruction (Hairer,
+Caravenna-Zambotti).
+
+New material (not in sine-gordon-ds-fbsde.tm):
+- Section 6: germs of the force (Definition 6.1), the observables of the
+  regularized force, coherence of the reference germ (order
+  gamma = L delta - 1), defect of the bare potential and the 4 pi threshold.
+- Lemma 6.7 (fixed-scale bound sup ||DU_T||_inf < infty).
+- Section 8.2: matching defect (Definition 8.3) and Theorem 8.4: for a
+  solution of the Dyson-Schwinger equation, m(T) = eps(T), so matching at
+  any rate along a sequence of scales is equivalent to the observable
+  equation, to the rate T^{1-L delta}, to the identification of the force
+  with the coherent germ, to selection, and to the Fisher tail.
+- Corollary 9.4 (matching below 4 pi with the bare germ), Corollary 11.3
+  (characterization by matching), Proposition 11.4 (nu_SG satisfies the
+  Dyson-Schwinger equation below 4 pi; hence nu = nu_SG iff Hypotheses 5.1
+  and 9.1 hold).
+The proofs copied from sine-gordon-ds-fbsde.tm are unchanged apart from
+renumbering and the edits listed below.
+
+Audit A1 (one independent referee agent, on the Markdown export). Verdict:
+the identity m(T) = eps(T) is correctly derived (the limit in n exists test
+by test, so the supremum after it is harmless); every equivalence claimed
+in Theorem 1.1 is proved in the body. Findings, all applied:
+- Section 13 "Compatibility": stale claim that propagation to the
+  transported tests is known only under regularization independence and
+  the bound; now: exactly under matching (Theorem 8.4), the other route
+  weaker.
+- Missed result: below 4 pi the document already implies that nu_SG
+  satisfies Hypothesis 5.1 (Lambda = 0, Lemmas 6.6 and 9.2, approximation
+  of cylindrical G by G_{xi_s}). Added as Proposition 11.4 with proof;
+  Theorem 1.1 item 5, the paragraph after Corollary 11.3 and Section 14
+  item 2 (now restricted to beta^2 >= 4 pi) updated.
+- Overclaims softened: the bare germ above 4 pi (only suggested by the
+  neutral-pair self-energy); the cancellation in Section 14 item 1
+  (heuristic); "bare germ stops being coherent" -> its defect bound stops
+  being integrable.
+- Fixed-scale bound on DU_T, used in Definition 8.3 and Theorems 8.2 and
+  10.3, previously only asserted: now Lemma 6.7, proved from the
+  boundedness and integrability of C_T and a spanning-tree bound on the
+  kernels [SG, (15.1)]; the Section 8.3 remark on the neutral sup norms
+  reworded (no bound decaying in t).
+- Theorem 1.1: item 4 states 0 < beta^2 < 8 pi and |g| < g_0; item 5
+  separates the characterization among solutions of Hypothesis 5.1; item 1
+  "weak limit" -> limit in average against cylindrical observables (also
+  (6.1)).
+- Theorem 8.2 lists lim inf eps = 0 among its equivalent conditions.
+- Remark after Definition 8.3: no uniformity in n is required (order of
+  limit and supremum explained).
+- Coherence wording (up to the linear transport by the curvature);
+  admissibility stated as the condition L delta > 1 of [SG, (14.1)]; order
+  of coherence in length units (2 gamma) and the difference with the
+  reconstruction-theorem seminorms noted.
+- "Reconstruction": a nonzero homogeneous solution cannot decay in mean
+  along a sequence of scales (Theorem 8.2), instead of "do not decay".
+- K_T: 0 < s_1 < ... < s_m <= T; dummy argument for Theorem 5.2 noted.
+- Section 11 introduction: g_* enters only there; Sections 6-10 need g_0.
+- tau renamed: t' = t/m^2 for the rescaling (Section 1), theta for the
+  parameter of Lemma 10.2 and Theorem 10.3.
+- Besov characterization: homogeneous space modulo polynomials, with a
+  reference [BCD11].
+- Section 1: "or from the literature as cited"; dictionary row cites
+  Sections 4 and 10; g_* <= g_0 stated where g_* is introduced.
+- Remark on Hypotheses 8.1/8.5/8.6 moved after Theorem 8.7 (forward
+  references), with t >= max(s, 1).
+- Section 13: Proposition 10.4 cited for the Fisher row.
+
+Addendum A2 (9 November 2026): the reference force above 4 pi.
+An independent review of the regularity account found that its Lemma 6.7
+(a fixed-scale bound sup_phi ||DU_T(phi)||_inf < infty, uniform in the
+field) is false for beta^2 >= 4 pi: the fine-scale covariance C_T is
+logarithmic at the origin, and the neutral-pair coefficient is unbounded on
+smooth bounded fields. The same field-uniform bound was used without proof
+in sine-gordon-ds-fbsde.tm (Theorems 9.3 and 10.8, Proposition 6.1). At the
+user's request a subagent proved a replacement, and it was integrated in
+both accounts (Lemmas 6.7-6.8): pairing sigma with -sigma in the Legendre
+coefficients and |sin s| <= |s| put the field in the second test slot, so
+that DA_j(y)[k] = int_0^1 D^2A_j(theta y)[k,y] dtheta and [SG, (16.3)] with
+weight power b=1 gives a bound linear in a weighted H^upsilon norm of the
+field, for all 0 < beta^2 < 8 pi; the reconstruction extends to that
+space with the same contraction constant (no smaller coupling); along the
+filtering Hypothesis 2.1 alone gives square-integrable control. All uses
+were rewired (domain of the reconstruction, local dual norms, Ito and
+variation-of-constants steps, the L^2 step of the quantitative theorem,
+the definition of the matching defect in the regularity account, v_u in the
+Fisher hypothesis, the Fisher-tail theorem). Statements are unchanged.
+Audit by one independent referee agent: the argument is correct in
+substance; findings applied: the low-scale case (rate of the exponential
+weight) is handled by deriving the bound from [SG, (16.3)] directly;
+statements imported from [SG, Sections 17-18] restricted to its weighted
+H^1 domain, which contains every Phi_u, and chi shown C^1 on X_u; the
+constant renamed (frak k_u), offsets and lattice indices renamed; the
+clause lowering g_0 removed; the size of F_t and DU_t marked heuristic;
+the citation of [SG, Lemma 16.4] for DA_j replaced; the counterexample
+made one-signed and restricted to the coefficient DA_2; Lemma on moments
+stated for translation-invariant measures, simultaneously in u; continuity
+of Sigma_u DU_u; DS abstract. In the regularity account the minor findings
+of the earlier review were also applied (case t < 1 in Theorem 8.2,
+interpolation in Lemma 9.2, reconstruction analogy, duplicated sentence,
+garbled sentences, torus tests, imported torus uniqueness declared, fixed
+mollifier). The detailed write-up of the proof is kept in the session
+scratchpad (sg-gradient-bound.md); not re-verified: the multi-cluster proof
+of [SG, (16.1)] itself, used as a black box.

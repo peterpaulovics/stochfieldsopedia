@@ -111,3 +111,17 @@ Addendum (9 November 2026, after audit A9): plane rewrite.
 SHA256:
   sine-gordon-ds-fbsde.tm  10ac3bca392441c50a9dcced762b353984a17f0410b8ab57a4973ee945d87108
   sine-gordon-ds-fbsde.pdf 6539dbeff9ba7cc3f52fba6d3ed804502a248019694aba3d10db5ea1e7fca8d6
+
+Addendum (9 November 2026, after audit A10): bound on the reference force.
+- Edits on a decoded UTF-8 copy (round trip exact), re-encoded to Cork;
+  references resolve, no duplicate labels.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; nbsp.py: 0
+  missing; three typesetting passes, last two identical, no ?? or [?];
+  26 pages; the new pages rendered and inspected.
+- HTML: this page, the other sine-Gordon DS account and index.html, 3525
+  formulas, render (mathjax-check, no errors); no dead links.
+- index.tm: news item (correction) added; retypeset.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  9f56eeebf548d9664bfdd0c7e6d1845dadae271a18c75f67a254aa7fe3d1d200
+  sine-gordon-ds-fbsde.pdf ea68519937314689ed2f9df6f659ab10c65060464f16d657666bf9a8669203e9

@@ -32,8 +32,9 @@
     <math|\<nu\>>, without the Dyson\USchwinger equation; the sine\UGordon
     measure has this tail, and at small rescaled coupling the tail
     characterizes it. Both results use the reference potential of the
-    companion account at small rescaled coupling; the field-uniform bounds
-    they need are derived here from the estimates proved there. Above
+    companion account at small rescaled coupling; the bounds they need,
+    uniform in the field for the curvature and linear in the field for the
+    force, are derived here from the estimates proved there. Above
     <math|4*\<pi\>> we characterize the sine\UGordon measure by a
     renormalized form of the equation, stated with local scale-adapted norms,
     and reduce the question for the original form to a
@@ -90,86 +91,90 @@
     on the reference potential> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-11><vspace|0.2fn>
 
+    <with|par-left|2tab|No bound uniform in the field above
+    <with|mode|math|4*\<pi\>> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-12>>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Below
     <with|mode|math|4*\<pi\>>: a regularity property>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-12><vspace|0.2fn>
+    <no-break><pageref|auto-13><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>The
     full subcritical range: a Fisher-information tail>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-13><vspace|0.2fn>
+    <no-break><pageref|auto-14><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Above
     <with|mode|math|4*\<pi\>>: the renormalized Dyson\USchwinger equation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-14><vspace|0.2fn>
+    <no-break><pageref|auto-15><vspace|0.2fn>
 
     <with|par-left|2tab|Local dual norms <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15>>
+    <no-break><pageref|auto-16>>
 
     <with|par-left|2tab|The role of the bound
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16>>
+    <no-break><pageref|auto-17>>
 
     <with|par-left|2tab|From the mollifier to the reference regularization
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17>>
+    <no-break><pageref|auto-18>>
 
     <with|par-left|1tab|10.1<space|2spc>Synchronous coupling of two solutions
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18>>
+    <no-break><pageref|auto-19>>
 
     <with|par-left|2tab|Monotone interactions
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19>>
+    <no-break><pageref|auto-20>>
 
     <with|par-left|2tab|Why sine\UGordon needs the reference
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-20>>
+    <no-break><pageref|auto-21>>
 
     <with|par-left|1tab|10.2<space|2spc>A quantitative renormalized equation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21>>
+    <no-break><pageref|auto-22>>
 
     <with|par-left|2tab|Why the regulator is the reference one
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-22>>
+    <no-break><pageref|auto-23>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>The
     torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23><vspace|0.2fn>
+    <no-break><pageref|auto-24><vspace|0.2fn>
 
     <with|par-left|2tab|Periodization <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24>>
+    <no-break><pageref|auto-25>>
 
     <with|par-left|2tab|The sine\UGordon measure on the torus
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25>>
+    <no-break><pageref|auto-26>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Observables
     and a scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-27><vspace|0.2fn>
 
     <with|par-left|2tab|From the approximate equation to the exact one
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-27>>
+    <no-break><pageref|auto-28>>
 
     <with|par-left|2tab|Compatibility with the filtering
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-28>>
+    <no-break><pageref|auto-29>>
 
     <with|par-left|2tab|A scale of regularity for measures
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29>>
+    <no-break><pageref|auto-30>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>What
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-30><vspace|0.2fn>
+    <no-break><pageref|auto-31><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-31><vspace|0.2fn>
+    <no-break><pageref|auto-32><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|ds:sec:results>
@@ -332,12 +337,18 @@
   Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R>, and the uniqueness
   theorem <hlink|[SG, Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main>.
   From them Section<nbsp><reference|ds:sec:reference> derives the
-  field-uniform bounds on the curvature of <math|U> and on its distance to
-  the bare force that the selection arguments need. One of these uses the
-  coefficient moment <hlink|[SG, (16.1)]|sine-gordon-full-space.tm#un:eq:moment>
-  without its root factor, which holds below <math|4*\<pi\>> by the proof
-  given there (Lemma<nbsp><reference|ds:lem:moment>). Everything imported
-  from <hlink|[SG]|sine-gordon-full-space.tm> is quoted with its number.
+  field-uniform bounds on the curvature of <math|U>, the bound on its
+  distance to the bare force below <math|4*\<pi\>>, and a bound on the
+  reference force itself, linear in a local norm of the field
+  (Lemma<nbsp><reference|ds:lem:fixed>): above <math|4*\<pi\>> the reference
+  force is not bounded uniformly in the field, and at a neutral cluster the
+  second increment needed by<nbsp><hlink|[SG,
+  (16.1)]|sine-gordon-full-space.tm#un:eq:moment> is supplied by the field.
+  One of these uses the coefficient moment <hlink|[SG,
+  (16.1)]|sine-gordon-full-space.tm#un:eq:moment> without its root factor,
+  which holds below <math|4*\<pi\>> by the proof given there
+  (Lemma<nbsp><reference|ds:lem:moment>). Everything imported from
+  <hlink|[SG]|sine-gordon-full-space.tm> is quoted with its number.
 
   <paragraph|Why the Dyson\USchwinger equation is not enough>For
   <math|\<beta\><rsup|2>\<geqslant\>4*\<pi\>> the imaginary multiplicative
@@ -471,7 +482,9 @@
     </equation>
   </hypothesis>
 
-  This is a property of <math|\<nu\>> alone; by stationarity,
+  By Lemma<nbsp><reference|ds:lem:filt-moments>, item 3,
+  <math|v<rsub|u><around|(|x|)>> is defined at every point and square
+  integrable. This is a property of <math|\<nu\>> alone; by stationarity,
   <math|\<bbb-E\>*<around|\||v<rsub|u><around|(|x|)>|\|><rsup|2>> does not
   depend on <math|x>. By Lemma<nbsp><reference|ds:lem:tweedie>,
   <math|F<rsub|u>> is the score of the law <math|\<nu\><rsub|u>> of the
@@ -838,11 +851,19 @@
     <math|\<mathD\> U<rsub|t><around|(|\<Phi\><rsub|t>|)>> along this drift,
     with <math|\<mathD\>\<cal-D\>=\<partial\><rsub|t>\<mathD\>
     U+<frac|1|2>\<mathD\><math-up|Tr>*<around|(|\<Gamma\>*\<mathD\><rsup|2>U|)>-\<mathD\><rsup|2>U*\<Gamma\>*\<mathD\>
-    U>, gives the drift <math|\<mathD\>\<cal-D\>+\<mathD\><rsup|2>U*\<Gamma\>*R>;
-    since <math|F> is a martingale (Proposition<nbsp><reference|ds:prop:martingale>),
-    <math|R> solves the second equation of <hlink|[SG,
-    (14.2)]|sine-gordon-full-space.tm#un:eq:fbsde> with martingale
-    <math|M=F+<big|int>\<mathD\><rsup|2>U*\<Sigma\>*\<mathd\> B>.
+    U>, gives the drift <math|\<mathD\>\<cal-D\>+\<mathD\><rsup|2>U*\<Gamma\>*R>,
+    tested against smooth compactly supported <math|k>; the terms with
+    <math|\<mathD\><rsup|2>U> and <math|\<mathD\><rsup|3>U> are bounded
+    uniformly in the field (Lemma<nbsp><reference|ds:lem:inverse>,
+    <hlink|[SG, (16.3)]|sine-gordon-full-space.tm#un:eq:weightedH>), and the
+    term <math|<around|\<langle\>|\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>,\<Gamma\><rsub|t>*\<mathD\><rsup|2>U<rsub|t>*k|\<rangle\>>>
+    is square integrable on compact scale intervals by
+    Lemmas<nbsp><reference|ds:lem:curvature>,<nbsp><reference|ds:lem:fixed>
+    and<nbsp><reference|ds:lem:filt-moments>; since <math|F> is a martingale
+    (Proposition<nbsp><reference|ds:prop:martingale>), <math|R> solves the
+    second equation of <hlink|[SG, (14.2)]|sine-gordon-full-space.tm#un:eq:fbsde>
+    with martingale <math|M=F+<big|int>\<mathD\><rsup|2>U*\<Sigma\>*\<mathd\>
+    B>.
 
     <em|The class.> Joint stationarity of <math|<around|(|\<Phi\>,R,B|)>>
     follows from that of <math|\<nu\>> and of the Gaussian
@@ -874,7 +895,11 @@
     On <math|<around|[|t,T|]>> the force has finite second moments in
     <math|\<cal-H\><rsup|-2-s<rsub|0>-\<varepsilon\>><rsub|q>>
     (Definition<nbsp><reference|ds:def:force> and
-    Hypothesis<nbsp><reference|ds:hyp:M>), while
+    Hypothesis<nbsp><reference|ds:hyp:M>), and
+    <math|sup<rsub|u\<in\><around|[|t,T|]>>\<bbb-E\><around|\||<around|\<langle\>|\<mathD\>U<rsub|u><around|(|\<Phi\><rsub|u>|)>,P<rsub|u,t>*h|\<rangle\>>|\|><rsup|2>\<less\>\<infty\>>
+    by Lemma<nbsp><reference|ds:lem:filt-moments>, item 2, and
+    Corollary<nbsp><reference|ds:cor:propagator>, item 3, so that the
+    conditional expectations below are defined, while
     <math|P<rsub|u,t>*h=h-<big|int><rsub|t><rsup|u>\<Gamma\><rsub|r>*\<mathD\><rsup|2>U<rsub|r>*P<rsub|r,t>*h*\<mathd\>
     r> is adapted, smooth, and decays exponentially with all its derivatives,
     uniformly in the field, by Corollary<nbsp><reference|ds:cor:propagator>;
@@ -938,7 +963,17 @@
   <hlink|[SG, (15.2)]|sine-gordon-full-space.tm#un:eq:coeff> built with
   <math|C<rsub|u>>, the field <math|\<varphi\>> and the Legendre coordinate
   <math|y=\<chi\><around|(|\<varphi\>|)>> are related by
-  <math|\<varphi\>=y+C<rsub|u>*\<mathD\>\<cal-A\><around|(|y|)>>, and with
+  <math|\<varphi\>=y+C<rsub|u>*\<mathD\>\<cal-A\><around|(|y|)>>; the domain
+  of the reconstruction is the space <math|X<rsub|u>> of
+  Lemma<nbsp><reference|ds:lem:fixed>, which contains the weighted
+  <math|H<rsup|1>> space of <hlink|[SG, Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>
+  and every <math|\<Phi\><rsub|u>>, <math|u\<less\>\<infty\>>
+  (Lemma<nbsp><reference|ds:lem:filt-moments>). The bounds quoted from
+  <hlink|[SG, Sections<nbsp>17\U18]|sine-gordon-full-space.tm#un:eq:R> are
+  used only at fields of that weighted <math|H<rsup|1>> domain, which
+  suffices for the filtered process, and item 2 of
+  Lemma<nbsp><reference|ds:lem:fixed> uses only the estimate in the proof of
+  Lemma<nbsp><reference|ds:lem:inverse> below, not its statement. With
   <math|H=\<mathD\><rsup|2>\<cal-A\><around|(|y|)>>, <math|J=I+C<rsub|u>*H>,
 
   <\equation>
@@ -981,7 +1016,8 @@
   Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail> and the defect and
   propagator bounds of <hlink|[SG, Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R>
   hold, and the constant <math|C<rsub|0>> of
-  Lemma<nbsp><reference|ds:lem:inverse> satisfies
+  Lemma<nbsp><reference|ds:lem:inverse>, for the weight powers
+  <math|b\<in\><around|{|0,1|}>> used below, satisfies
   <math|C<rsub|0>*e<rsub|N><around|(|u|)>\<leqslant\>1/2>, also at low scales
   with <math|e<rsub|N>> replaced by <math|<around|\||g|\|>>. Decreasing
   <math|g<rsub|\<ast\>>> if necessary, <math|g<rsub|\<ast\>>\<leqslant\>
@@ -1232,6 +1268,205 @@
     <math|j*\<delta\>\<gtr\>1> for <math|j\<geqslant\>2>.
   </proof>
 
+  <\lemma>
+    <dueto|Fixed-scale bound, linear in the field><label|ds:lem:fixed>Let
+    <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>,
+    <math|<around|\||g|\|>\<less\> g<rsub|0>> and <math|u\<gtr\>0>, and let
+    <math|X<rsub|u>> be the space of fields <math|\<varphi\>> with
+    <math|w<rsub|u,0>*\<varphi\>\<in\>H<rsup|\<upsilon\>><rsub|u>>. For
+    <math|u\<geqslant\>1>, every center <math|x>, and every <math|k> with
+    <math|w<rsub|u,x><rsup|-1>*k\<in\>H<rsup|\<upsilon\>><rsub|u>>:
+
+    <\enumerate>
+      <item>for <math|y\<in\>X<rsub|u>> and <math|j\<leqslant\>N>, with
+      <math|S<rsub|f><around|(|z,\<sigma\>|)>=<big|sum><rsub|i>\<sigma\><rsub|i>*f<around|(|z<rsub|i>|)>>,
+      the integral
+
+      <\equation>
+        \<mathD\>\<cal-A\><rsub|j><around|(|y|)><around|[|k|]>=<frac|g<rsup|j>*a<rsub|u><rsup|j>*\<beta\>|2<rsup|j>*j!>*<big|sum><rsub|\<sigma\>><big|int>S<rsub|k><around|(|z,\<sigma\>|)>*sin
+        <around|(|\<beta\>*S<rsub|y><around|(|z,\<sigma\>|)>|)>*K<rsub|j><around|(|z,\<sigma\>|)>*\<mathd\>z<label|ds:eq:DA>
+      </equation>
+
+      converges absolutely, <math|<around|\||\<mathD\>\<cal-A\><rsub|j><around|(|y|)><around|[|k|]>|\|>\<leqslant\>C*<around|\||g|\|><rsup|j>*u<rsup|1-j*\<delta\>>*<around|\<\|\|\>|w<rsub|u,x><rsup|-1>*k|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>*<around|\<\|\|\>|w<rsub|u,x>*y|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>,
+      and <math|\<mathD\>\<cal-A\><rsub|j><around|(|y<rsub|1>|)>-\<mathD\>\<cal-A\><rsub|j><around|(|y<rsub|2>|)>=<big|int><rsub|0><rsup|1>\<mathD\><rsup|2>\<cal-A\><rsub|j><around|(|y<rsub|2>+s*<around|(|y<rsub|1>-y<rsub|2>|)>|)><around|[|\<cdot\>,y<rsub|1>-y<rsub|2>|]>*\<mathd\>s>;
+
+      <item>for <math|\<varphi\>\<in\>X<rsub|u>> the equation
+      <math|\<varphi\>=y+C<rsub|u>*\<mathD\>\<cal-A\><around|(|y|)>> has a
+      unique solution <math|y=\<chi\><around|(|\<varphi\>|)>\<in\>X<rsub|u>>,
+      which extends the reconstruction of <hlink|[SG,
+      Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>, and
+      <math|<around|\<\|\|\>|w<rsub|u,x>*y|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>\<leqslant\>2*<around|\<\|\|\>|w<rsub|u,x>*\<varphi\>|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>
+      for every <math|x>;
+
+      <item>for <math|\<varphi\>\<in\>X<rsub|u>>,
+      <math|<around|\||<around|\<langle\>|\<mathD\>U<rsub|u><around|(|\<varphi\>|)>,k|\<rangle\>>|\|>\<leqslant\>C*u*e<rsub|N><around|(|u|)>*<around|\<\|\|\>|w<rsub|u,x><rsup|-1>*k|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>*<around|\<\|\|\>|w<rsub|u,x>*\<varphi\>|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>,
+      and, with the partition of unity of
+      Section<nbsp><reference|ds:sec:notation>,
+
+      <\equation>
+        <around|\||<around|\<langle\>|\<mathD\>U<rsub|u><around|(|\<varphi\>|)>,k|\<rangle\>>|\|>\<leqslant\>\<frak-k\><rsub|u>*<big|sum><rsub|x\<in\>\<bbb-Z\><rsup|2>><around|\<\|\|\>|\<chi\><rsub|x>*k|\<\|\|\>><rsub|\<cal-C\><rsup|1><rsub|u>>*<around|\<\|\|\>|w<rsub|u,x>*\<varphi\>|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>,<space|2em>\<frak-k\><rsub|u>=C*u*e<rsub|N><around|(|u|)>*e<rsup|a*<sqrt|1+\<tau\>>>.<label|ds:eq:DU-local>
+      </equation>
+
+      Moreover <math|\<Sigma\><rsub|u>*\<mathD\>U<rsub|u><around|(|\<varphi\>|)>>
+      is a continuous function, with <math|<around|\||\<Sigma\><rsub|u>*\<mathD\>U<rsub|u><around|(|\<varphi\>|)><around|(|x|)>|\|>\<leqslant\>\<frak-k\><rprime|'><rsub|u>*<around|\<\|\|\>|w<rsub|u,x>*\<varphi\>|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>.
+    </enumerate>
+
+    For <math|0\<less\>u\<less\>1> the same holds with the powers of <math|u>
+    replaced by constants.
+  </lemma>
+
+  <\proof>
+    <em|Item 1.> The kernel <math|K<rsub|j><around|(|z,\<sigma\>|)>> of
+    <hlink|[SG, (15.1)]|sine-gordon-full-space.tm#un:eq:kernel> depends on
+    <math|\<sigma\>> only through the products
+    <math|\<sigma\><rsub|i>*\<sigma\><rsub|l>>, so it is invariant under
+    <math|\<sigma\>\<mapsto\>-\<sigma\>>, while <math|S<rsub|k>> changes
+    sign. Differentiating <hlink|[SG, (15.2)]|sine-gordon-full-space.tm#un:eq:coeff>
+    in the direction <math|k> and pairing <math|\<sigma\>> with
+    <math|-\<sigma\>> removes the cosine part of the phase and
+    gives<nbsp><eqref|ds:eq:DA>, which we take as the definition of
+    <math|\<mathD\>\<cal-A\><rsub|j><around|(|y|)>>; differentiating once
+    more gives <math|\<mathD\><rsup|2>\<cal-A\><rsub|j><around|(|y|)><around|[|v<rsub|1>,v<rsub|2>|]>=<frac|g<rsup|j>*a<rsub|u><rsup|j>*\<beta\><rsup|2>|2<rsup|j>*j!>*<big|sum><rsub|\<sigma\>><big|int>S<rsub|v<rsub|1>>*S<rsub|v<rsub|2>>*cos
+    <around|(|\<beta\>*S<rsub|y>|)>*K<rsub|j>*\<mathd\>z>. Since <math|sin
+    <around|(|\<beta\>*S<rsub|y>|)>=\<beta\>*S<rsub|y>*<big|int><rsub|0><rsup|1>cos
+    <around|(|\<theta\>*\<beta\>*S<rsub|y>|)>*\<mathd\>\<theta\>>,
+
+    <\equation*>
+      \<mathD\>\<cal-A\><rsub|j><around|(|y|)><around|[|k|]>=<big|int><rsub|0><rsup|1>\<mathD\><rsup|2>\<cal-A\><rsub|j><around|(|\<theta\>*y|)><around|[|k,y|]>*\<mathd\>\<theta\>:
+    </equation*>
+
+    the field occupies the second test slot of the second derivative. By
+    <hlink|[SG, (16.3)]|sine-gordon-full-space.tm#un:eq:weightedH> with no
+    extra directions and weight power <math|b=1>, the background
+    <math|\<theta\>*y> being unrestricted there,
+    <math|<around|\||\<mathD\><rsup|2>\<cal-A\><rsub|j><around|(|\<theta\>*y|)><around|[|k,y|]>|\|>\<leqslant\>C*<around|\||g|\|><rsup|j>*u<rsup|1-j*\<delta\>>*<around|\<\|\|\>|w<rsup|-1>*k|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>*<around|\<\|\|\>|w*y|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>,
+    <math|w=w<rsub|u,x>>, as in the proof of
+    Lemma<nbsp><reference|ds:lem:inverse>, with constants at low scales. The
+    proof of <hlink|[SG, Lemma<nbsp>16.4]|sine-gordon-full-space.tm#un:lem:weights>
+    bounds the absolute value of the integrand, by Cauchy\USchwarz in the
+    root coordinate, the increment estimates of the two slots, and
+    <hlink|[SG, (16.1)]|sine-gordon-full-space.tm#un:eq:moment>, so the
+    integral in<nbsp><eqref|ds:eq:DA> converges absolutely. The tests enter
+    only through the root factor <math|\<nu\><rsub|\<frak-q\>>> of
+    <hlink|[SG, (16.1)]|sine-gordon-full-space.tm#un:eq:moment>: at a neutral
+    root the test supplies one increment and the field the other. The
+    difference formula follows in the same way from <math|sin
+    <around|(|\<beta\>*S<rsub|y<rsub|1>>|)>-sin
+    <around|(|\<beta\>*S<rsub|y<rsub|2>>|)>=\<beta\>*S<rsub|y<rsub|1>-y<rsub|2>>*<big|int><rsub|0><rsup|1>cos
+    <around|(|\<beta\>*S<rsub|y<rsub|2>+s*<around|(|y<rsub|1>-y<rsub|2>|)>>|)>*\<mathd\>s>
+    and Fubini.
+
+    <em|Item 2.> By item 1 summed over <math|j>,
+    <math|w*\<mathD\>\<cal-A\><around|(|y|)>\<in\>H<rsup|-\<upsilon\>><rsub|u>>
+    with norm at most <math|C*u*e<rsub|N><around|(|u|)>*<around|\<\|\|\>|w*y|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>,
+    and likewise for differences. As in the proof of
+    Lemma<nbsp><reference|ds:lem:inverse> with <math|b=1>,
+    <math|<around|\<\|\|\>|w*C<rsub|u>*w<rsup|-1>|\<\|\|\>><rsub|H<rsup|-\<upsilon\>><rsub|u>\<to\>H<rsup|\<upsilon\>><rsub|u>>\<leqslant\>C*u<rsup|-1>>,
+    so <math|y\<mapsto\>\<varphi\>-C<rsub|u>*\<mathD\>\<cal-A\><around|(|y|)>>
+    maps <math|X<rsub|u>> into itself, since
+    <math|\<mathD\>\<cal-A\><around|(|0|)>=0>, and, by the difference
+    formula, its Lipschitz constant is the product bounded in the proof of
+    Lemma<nbsp><reference|ds:lem:inverse> with <math|b=1>, at most
+    <math|C<rsub|0>*e<rsub|N><around|(|u|)>\<leqslant\>1/2>; no smaller
+    coupling is needed. The fixed point does not depend on the center,
+    satisfies <math|<around|\<\|\|\>|w*y|\<\|\|\>>\<leqslant\><around|\<\|\|\>|w*\<varphi\>|\<\|\|\>>+<frac|1|2><around|\<\|\|\>|w*y|\<\|\|\>>>,
+    and coincides with the inverse of <hlink|[SG,
+    Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail> on its weighted
+    <math|H<rsup|1>> domain, which is contained in <math|X<rsub|u>>. By the
+    implicit function theorem and the difference formula, <math|\<chi\>> is
+    continuously differentiable on <math|X<rsub|u>>, with derivative
+    <math|J<rsup|-1>> as in<nbsp><eqref|ds:eq:reconstruction>.
+
+    <em|Item 3.> By<nbsp><eqref|ds:eq:reconstruction>,
+    <math|\<mathD\>U<rsub|u><around|(|\<varphi\>|)>=\<mathD\>\<cal-A\><around|(|\<chi\><around|(|\<varphi\>|)>|)>>,
+    and the first bound is items 1 and 2. For<nbsp><eqref|ds:eq:DU-local>,
+    apply it to <math|\<chi\><rsub|x>*k> with center <math|x>: on
+    <math|B<around|(|x,1|)>>, <math|w<rsub|u,x><rsup|-1>\<leqslant\>e<rsup|a*<sqrt|1+\<tau\>>>>
+    and <math|<around|\||\<nabla\>*w<rsup|-1>|\|>\<leqslant\>a*<sqrt|\<tau\>>*w<rsup|-1>>,
+    so <math|<around|\<\|\|\>|w<rsub|u,x><rsup|-1>*\<chi\><rsub|x>*k|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>\<leqslant\>C*e<rsup|a*<sqrt|1+\<tau\>>>*<around|\<\|\|\>|\<chi\><rsub|x>*k|\<\|\|\>><rsub|\<cal-C\><rsup|1><rsub|u>>>.
+    For the last statement take <math|k=\<Sigma\><rsub|u>*\<delta\><rsub|x>>,
+    a Gaussian column: for a fixed center <math|x<rsub|0>>,
+    <math|x\<mapsto\>w<rsub|u,x<rsub|0>><rsup|-1>*\<Sigma\><rsub|u>*\<delta\><rsub|x>>
+    is continuous in <math|H<rsup|1>>, which gives continuity, and the bound
+    follows with center <math|x>. At low scales the mass-scale versions of
+    <hlink|[SG, (16.1)]|sine-gordon-full-space.tm#un:eq:moment> and of the
+    weights are used.
+  </proof>
+
+  <paragraph|No bound uniform in the field above <math|4*\<pi\>>>The bound is
+  linear in the field, and for the coefficients it cannot be made uniform.
+  For the neutral pair, take <math|0\<less\>\<beta\>*c\<less\>\<pi\>> and a
+  smooth <math|y> with <math|0\<leqslant\>y\<leqslant\>c>, vanishing near
+  <math|x>, equal to <math|c> outside <math|B<around|(|x,\<varepsilon\>|)>>
+  and radially nondecreasing. Then<nbsp><eqref|ds:eq:DA>, paired with an
+  approximate identity at <math|x>, tends to a multiple of <math|<big|int>sin
+  <around|(|\<beta\>*y<around|(|z|)>|)>*m<around|(|\<beta\><rsup|2>*C<rsub|u><around|(|x-z|)>|)>*\<mathd\>z>,
+  an integral of one sign, of order at least
+  <math|\<varepsilon\><rsup|2-\<beta\><rsup|2>/2*\<pi\>>> when
+  <math|\<beta\><rsup|2>\<gtr\>4*\<pi\>> and <math|log
+  <around|(|1/\<varepsilon\>|)>> at <math|4*\<pi\>>. This concerns the
+  coefficient <math|\<mathD\>\<cal-A\><rsub|2>>; we do not use the
+  corresponding statement for <math|\<mathD\>U>. With only the increment of
+  the test, the neutral-pair integral converges only for
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>: the second increment is supplied
+  by the field. Below <math|4*\<pi\>> the sup-norm bound holds, by
+  Lemmas<nbsp><reference|ds:lem:moment> and<nbsp><reference|ds:lem:bare>.
+
+  <\lemma>
+    <dueto|Moments along the filtering><label|ds:lem:filt-moments>Let
+    <math|\<nu\>> be translation invariant with
+    Hypothesis<nbsp><reference|ds:hyp:M>, and <math|<around|\||g|\|>\<less\>
+    g<rsub|0>>. Almost surely <math|\<Phi\><rsub|u>\<in\>X<rsub|u>> for all
+    <math|0\<less\>u\<less\>\<infty\>> simultaneously, and
+    <math|M<rsub|u><rsup|2>=\<bbb-E\><around|\<\|\|\>|w<rsub|u,x>*\<Phi\><rsub|u>|\<\|\|\>><rsup|2><rsub|H<rsup|\<upsilon\>><rsub|u>>>
+    is finite, independent of <math|x>, and bounded for <math|u> in compact
+    subsets of <math|<around|(|0,\<infty\>|)>>. Consequently:
+
+    <\enumerate>
+      <item>for <math|u\<geqslant\>1>, the local dual norm of
+      Section<nbsp><reference|ds:sec:renorm> satisfies
+      <math|<around|\<\|\|\>|\<mathD\>U<rsub|u><around|(|\<Phi\><rsub|u>|)>|\<\|\|\>><rsup|\<ast\>><rsub|u,x>\<leqslant\>Y<rsub|u,x>=\<frak-k\><rsub|u>*<big|sum><rsub|<around|\||x<rprime|'>-x|\|>\<leqslant\>3>
+      <around|\<\|\|\>|w<rsub|u,x<rprime|'>>*\<Phi\><rsub|u>|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|u>>>,
+      with <math|\<bbb-E\>*Y<rsub|u,x><rsup|2>\<leqslant\>C*\<frak-k\><rsub|u><rsup|2>*M<rsub|u><rsup|2>>;
+      in particular <math|<around|\||<around|\<langle\>|k,\<mathD\>U<rsub|u><around|(|\<Phi\><rsub|u>|)>|\<rangle\>>|\|>\<leqslant\>Y<rsub|u,0>>
+      pathwise for every random test supported in <math|B<around|(|0,2|)>>
+      with <math|<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-C\><rsup|2><rsub|u>>\<leqslant\>1>;
+
+      <item>for random <math|k> with <math|<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-C\><rsup|1><rsub|u,\<varpi\>>>\<leqslant\>\<kappa\>>
+      almost surely, <math|\<varpi\>> a weight of rate <math|c\<gtr\>0>,
+      <math|<around|(|\<bbb-E\><around|\||<around|\<langle\>|\<mathD\>U<rsub|u><around|(|\<Phi\><rsub|u>|)>,k|\<rangle\>>|\|><rsup|2>|)><rsup|1/2>\<leqslant\>C*\<frak-k\><rsub|u>*e<rsup|c>*<around|(|<big|sum><rsub|x>\<varpi\><around|(|x|)>|)>*\<kappa\>*M<rsub|u>>;
+
+      <item><math|v<rsub|u><around|(|x|)>=\<Sigma\><rsub|u>*<around|(|F<rsub|u>+\<mathD\>U<rsub|u><around|(|\<Phi\><rsub|u>|)>|)><around|(|x|)>>
+      is defined at every point, continuous in <math|x>, and
+      <math|\<bbb-E\>*<around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>\<less\>\<infty\>>.
+    </enumerate>
+  </lemma>
+
+  <\proof>
+    <math|\<Phi\><rsub|u>=J<rsub|u>*\<varphi\>+Z<rsub|u>>. The exponential
+    weight dominates the polynomial one, <math|w<rsub|u,0>*<around|\<langle\>|\<cdot\>|\<rangle\>><rsup|q>\<leqslant\>C>,
+    with the same for derivatives, so <math|<around|\<\|\|\>|w<rsub|u,0>*f|\<\|\|\>><rsub|H<rsup|1>>\<leqslant\>C*<around|\<\|\|\>|f|\<\|\|\>><rsub|\<cal-H\><rsup|1><rsub|q>>>;
+    <math|J<rsub|u>> maps <math|\<cal-H\><rsup|-s<rsub|0>><rsub|q>> boundedly
+    into <math|\<cal-H\><rsup|1><rsub|q>>, and <math|Z<rsub|u>> is Gaussian
+    with a smoothing covariance, so <math|M<rsub|u>\<less\>\<infty\>>, using
+    <math|H<rsup|1><rsub|u>\<subset\>H<rsup|\<upsilon\>><rsub|u>>; by
+    stationarity it does not depend on <math|x>, and the constants are
+    continuous in <math|u>. Since <math|u\<mapsto\>w<rsub|u,0>*\<Phi\><rsub|u>>
+    is continuous in <math|H<rsup|1>>, the membership holds for all <math|u>
+    at once; in particular every <math|\<Phi\><rsub|u>> lies in the weighted
+    <math|H<rsup|1>> domain of <hlink|[SG,
+    Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>. Item 1
+    is<nbsp><eqref|ds:eq:DU-local>: a test supported in
+    <math|B<around|(|x,2|)>> meets only the <math|\<chi\><rsub|x<rprime|'>>>
+    with <math|<around|\||x<rprime|'>-x|\|>\<leqslant\>3>, and
+    <math|<around|\<\|\|\>|\<chi\><rsub|x<rprime|'>>*k|\<\|\|\>><rsub|\<cal-C\><rsup|1><rsub|u>>\<leqslant\>C*<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-C\><rsup|2><rsub|u>>>.
+    Item 2 follows from<nbsp><eqref|ds:eq:DU-local>, the bound
+    <math|<around|\<\|\|\>|\<chi\><rsub|x>*k|\<\|\|\>><rsub|\<cal-C\><rsup|1><rsub|u>>\<leqslant\>C*e<rsup|c>*\<varpi\><around|(|x|)>*\<kappa\>>
+    and Minkowski's inequality, and item 3 from the last statement of
+    Lemma<nbsp><reference|ds:lem:fixed> and the smoothness of
+    <math|\<Sigma\><rsub|u>*F<rsub|u>>.
+  </proof>
+
   <section|Below <math|4*\<pi\>>: a regularity property><label|ds:sec:below>
 
   <\lemma>
@@ -1300,10 +1535,13 @@
     distributed as the Gaussian scale process together with its terminal
     value. Hence <math|a<rsub|T>*e<rsup|<math-up|i>*\<beta\>*\<cal-W\><rsup|\<sharp\>><rsub|T>>=\<bbb-E\><around|[|\<cal-M\><rsub|\<beta\>><around|(|\<cal-W\>|)>\<mid\>\<cal-W\><rsup|\<sharp\>><rsub|r>,r\<leqslant\>
     T|]>> is a martingale converging in <math|L<rsup|2>*<around|(|H<rsup|-s<rsub|1>>|)>>,
-    and in <math|L<rsup|p>*<around|(|B<rsup|-s<rsub|1>><rsub|p,p>|)>> by the
-    uniform moment bounds. The factor <math|e<rsup|<math-up|i>*\<beta\>*J<rsub|T>*\<Xi\>>>
-    is handled as before, since the kernel of <math|J<rsub|T>> is positive
-    with Gaussian decay and total mass at most one, so the local
+    and in <math|L<rsup|p>*<around|(|B<rsup|-s<rsub|1>><rsub|p,p>|)>> by
+    interpolation with the uniform bounds in
+    <math|L<rsup|p<rprime|'>>*<around|(|B<rsup|-s<rsub|1><rprime|'>><rsub|p<rprime|'>,p<rprime|'>>|)>>,
+    <math|p<rprime|'>\<gtr\>p>, <math|s<rsub|1><rprime|'>\<less\>s<rsub|1>>.
+    The factor <math|e<rsup|<math-up|i>*\<beta\>*J<rsub|T>*\<Xi\>>> is
+    handled as before, since the kernel of <math|J<rsub|T>> is positive with
+    Gaussian decay and total mass at most one, so the local
     <math|H<rsup|\<alpha\>>> moments of <math|J<rsub|T>*\<Xi\>> are bounded
     by those of <math|\<Xi\>>, uniformly in <math|T>. Taking imaginary parts
     proves both convergences. The last statement follows by writing a
@@ -1353,10 +1591,8 @@
     </equation*>
 
     <em|The pairing tends to zero.> Since
-    <math|F<rsup|<math-up|bare>><rsub|T>=-\<mathD\> V<rsub|T>>,
-
-    writing <math|k=<big|sum><rsub|x>\<chi\><rsub|x>*k> and using
-    stationarity,
+    <math|F<rsup|<math-up|bare>><rsub|T>=-\<mathD\> V<rsub|T>>, writing
+    <math|k=<big|sum><rsub|x>\<chi\><rsub|x>*k> and using stationarity,
 
     <\equation*>
       \<bbb-E\><around|\||<around|\<langle\>|R<rsub|T>,k|\<rangle\>>|\|>\<leqslant\>\<bbb-E\><around|\<\|\|\>|<wide|\<chi\>|~><rsub|0>*<around|(|F<around|(|\<varphi\>|)>-F<rsup|<math-up|bare>><rsub|T><around|(|\<Phi\><rsub|T>|)>|)>|\<\|\|\>><rsub|H<rsup|-s<rprime|'>>>+C*sup<rsub|\<varphi\>><around|\<\|\|\>|\<mathD\>
@@ -1510,7 +1746,11 @@
     <math|L<rsup|1>>, also <math|T<rsup|-1>*<big|int><rsub|T><rsup|2*T>X<rsub|u>*\<mathd\>
     u\<to\>\<Lambda\><rsub|t><around|(|h|)>>. By
     <math|<around|\<langle\>|R<rsub|u>,k|\<rangle\>>=<around|\<langle\>|v<rsub|u>,\<Sigma\><rsub|u><rsup|-1>*k|\<rangle\>>>,
-    Lemma<nbsp><reference|ds:lem:size> and stationarity,
+    valid for <math|k=P<rsub|u,t>*h> because <math|v<rsub|u>> is continuous
+    with <math|<around|\||v<rsub|u><around|(|x|)>|\|>> square integrable
+    uniformly in <math|x> (Lemma<nbsp><reference|ds:lem:filt-moments>) and
+    <math|\<varpi\><rsup|-1>*\<Sigma\><rsub|u><rsup|-1>*P<rsub|u,t>*h> is
+    bounded, by Lemma<nbsp><reference|ds:lem:size> and stationarity,
 
     <\equation*>
       \<bbb-E\><around|\||X<rsub|u>|\|>\<leqslant\>
@@ -1537,10 +1777,10 @@
     in the dual weighted space <math|\<cal-H\><rsup|s<rsub|0>+\<varepsilon\>><rsub|-q>>
     and <math|h<rsub|\<tau\>>\<to\>h> in <math|\<cal-C\><rsup|2><rsub|t,\<varpi\>>>.
     Since <math|<around|\<langle\>|F<rsub|t>,h|\<rangle\>>=<around|\<langle\>|\<psi\><rsub|t>-\<Phi\><rsub|t>,C<rsub|t><rsup|-1>*h|\<rangle\>>>,
-    the force pairings converge in <math|L<rsup|1>>; moreover
-    <math|<around|\||<around|\<langle\>|\<mathD\>
-    U<rsub|t><around|(|\<Phi\><rsub|t>|)>,h<rsub|\<tau\>>-h|\<rangle\>>|\|>\<leqslant\><around|\<\|\|\>|\<mathD\>
-    U<rsub|t>|\<\|\|\>><rsub|\<infty\>>*<around|\<\|\|\>|h<rsub|\<tau\>>-h|\<\|\|\>><rsub|L<rsup|1>>\<to\>0>,
+    the force pairings converge in <math|L<rsup|1>>; moreover, by
+    Lemma<nbsp><reference|ds:lem:filt-moments>, item 2,
+    <math|\<bbb-E\><around|\||<around|\<langle\>|\<mathD\>
+    U<rsub|t><around|(|\<Phi\><rsub|t>|)>,h<rsub|\<tau\>>-h|\<rangle\>>|\|>\<leqslant\>C*\<frak-k\><rsub|t>*M<rsub|t>*e<rsup|c>*<around|(|<big|sum><rsub|x>\<varpi\><around|(|x|)>|)>*<around|\<\|\|\>|h<rsub|\<tau\>>-h|\<\|\|\>><rsub|\<cal-C\><rsup|1><rsub|t,\<varpi\>>>\<to\>0>,
     and the defect term of<nbsp><eqref|ds:eq:selection-defect> is continuous
     in <math|\<cal-C\><rsup|2><rsub|t,\<varpi\>>> by
     Corollary<nbsp><reference|ds:cor:propagator>. Hence the identity
@@ -1696,10 +1936,17 @@
     <around|{|<around|\||<around|\<langle\>|R,k|\<rangle\>>|\|>:k\<in\>C<rsup|\<infty\>><rsub|c><around|(|B<around|(|x,2|)>|)>,<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-C\><rsup|2><rsub|t>>\<leqslant\>1|}>.
   </equation*>
 
-  For <math|R> in a weighted negative Sobolev space, the pairing is
-  continuous on these tests in the <math|H<rsup|a>> topology for <math|a>
-  large, and the set of tests is separable in that topology, so the supremum
-  may be taken over a countable family <math|D<rsup|<around|(|t|)>><rsub|x>=D<rsup|<around|(|t|)>><rsub|0>+x>
+  This applies to <math|R<rsub|t>=F<rsub|t>+\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>>:
+  <math|F<rsub|t>> lies in <math|\<cal-H\><rsup|-2-s<rsub|0>-\<varepsilon\>><rsub|q>>
+  by Hypothesis<nbsp><reference|ds:hyp:M>, and
+  <math|\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>> lies locally in
+  <math|H<rsup|-\<upsilon\>>>, with <math|<around|\<\|\|\>|\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsup|\<ast\>><rsub|t,x>>
+  square integrable (Lemmas<nbsp><reference|ds:lem:fixed>
+  and<nbsp><reference|ds:lem:filt-moments>). For <math|R> in a weighted
+  negative Sobolev space, the pairing is continuous on these tests in the
+  <math|H<rsup|a>> topology for <math|a> large, and the set of tests is
+  separable in that topology, so the supremum may be taken over a countable
+  family <math|D<rsup|<around|(|t|)>><rsub|x>=D<rsup|<around|(|t|)>><rsub|0>+x>
   and <math|<around|\<\|\|\>|R|\<\|\|\>><rsup|\<ast\>><rsub|t,x>> is
   measurable; for a stationary field its law does not depend on <math|x>. The
   same holds for <math|R<rsup|<math-up|sel>><rsub|t>>, which is continuous in
@@ -1781,11 +2028,11 @@
     <dueto|Bounded renormalized force><label|ds:hyp:B><math|sup<rsub|t\<geqslant\>1>\<bbb-E\>*<around|(|<around|\<\|\|\>|R<rsub|t>|\<\|\|\>><rsup|\<ast\>><rsub|t,0>|)><rsup|2>\<less\>\<infty\>>.
   </hypothesis>
 
-  The force <math|F<rsub|t>> and the reference force <math|\<mathD\>
-  U<rsub|t><around|(|\<Phi\><rsub|t>|)>> each have size of order
-  <math|t<rsup|1-\<delta\>>> at scale <math|t>; the hypothesis asks that
-  their difference stay bounded in the local scale-adapted dual norm, with no
-  rate.
+  Heuristically, the force <math|F<rsub|t>> and the reference force
+  <math|\<mathD\> U<rsub|t><around|(|\<Phi\><rsub|t>|)>> each have size of
+  order <math|t<rsup|1-\<delta\>>> at scale <math|t>; the hypothesis asks
+  that their difference stay bounded in the local scale-adapted dual norm,
+  with no rate.
 
   <\theorem>
     <dueto|Selection from the renormalized equation><label|ds:thm:renorm>Let
@@ -1936,16 +2183,17 @@
   limit. And the reference force differs from the bare heat-regularized force
   by the coordinate shift in the degree-one term and by the Legendre terms of
   degree <math|j\<geqslant\>2>, of order <math|<around|\||g|\|><rsup|j>*t<rsup|1-j*\<delta\>>>
-  in the weighted dual norms of <hlink|[SG,
-  Lemma<nbsp>16.4]|sine-gordon-full-space.tm#un:lem:weights>, which do not
-  vanish when <math|j*\<delta\>\<leqslant\>1>; at second order these are the
-  neutral and charge-two pair corrections. The sup norm of the neutral ones
-  is not even controlled, the root moment of <hlink|[SG,
-  (16.1)]|sine-gordon-full-space.tm#un:eq:moment> being needed above
-  <math|4*\<pi\>>. One expects the averages of these corrections to vanish
-  for the sine\UGordon measure, but this is not verified here, and for a
-  general <math|\<nu\>> the equation tested on cylindrical functions gives no
-  control of them. For a measure satisfying
+  times <math|<around|\<\|\|\>|w*y|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|t>>>
+  (Lemma<nbsp><reference|ds:lem:fixed>, item 1), which do not vanish when
+  <math|j*\<delta\>\<leqslant\>1>; at second order these are the neutral and
+  charge-two pair corrections. The neutral ones are not bounded in sup norm
+  (Lemma<nbsp><reference|ds:lem:fixed> and the remark after it), only
+  linearly in the field, and not with a bound decaying in <math|t>, the root
+  moment of <hlink|[SG, (16.1)]|sine-gordon-full-space.tm#un:eq:moment> being
+  needed above <math|4*\<pi\>>. One expects the averages of these corrections
+  to vanish for the sine\UGordon measure, but this is not verified here, and
+  for a general <math|\<nu\>> the equation tested on cylindrical functions
+  gives no control of them. For a measure satisfying
   Hypothesis<nbsp><reference|ds:hyp:DS> and
   Hypothesis<nbsp><reference|ds:hyp:B>, with <math|<around|\||g|\|>\<less\>
   g<rsub|1>>, the Fisher tail is therefore equivalent to the regularization
@@ -2132,11 +2380,11 @@
   kernel is positive and its integral near the diagonal grows like
   <math|n<rsup|\<beta\><rsup|2>/4*\<pi\>-1>> when
   <math|\<beta\><rsup|2>\<gtr\>4*\<pi\>>, however smooth <math|k> is. This
-  neutral-pair self-energy, which the degree-two Legendre terms of the
-  reference cancel for the sine\UGordon measure, gives the mollified force,
-  tested against a fixed <math|k>, an <math|L<rsup|2>> size of order
-  <math|<around|\||g|\|>*T<rsup|<around|(|1-2*\<delta\>|)>/2>>, which such a
-  replacement would have to absorb.
+  neutral-pair self-energy, which heuristically the degree-two Legendre terms
+  of the reference are designed to compensate (no cancellation is proved
+  here), gives the mollified force, tested against a fixed <math|k>, an
+  <math|L<rsup|2>> size of order <math|<around|\||g|\|>*T<rsup|<around|(|1-2*\<delta\>|)>/2>>,
+  which such a replacement would have to absorb.
 
   <subsection|A quantitative renormalized equation><label|ds:sec:qds>
 
@@ -2220,10 +2468,13 @@
     <math|<big|sum><rsub|i>\<xi\><rsub|i>*h<rsub|i>\<in\>\<cal-K\><rsub|T>>
     by convexity of the norm, and its pairing with <math|R<rsub|T>>
     converges, since <math|<around|\<langle\>|h<rsub|i>,R<rsub|T>|\<rangle\>>\<in\>
-    L<rsup|2>> at the fixed scale <math|T>, by
-    Hypothesis<nbsp><reference|ds:hyp:M> and the field-uniform bound on
-    <math|\<mathD\> U<rsub|T>>. Monotone convergence in <math|n> gives the
-    claim.
+    L<rsup|2>> at the fixed scale <math|T>, since
+    <math|<around|\<langle\>|h<rsub|i>,F<rsub|T>|\<rangle\>>\<in\>L<rsup|2>>
+    by Hypothesis<nbsp><reference|ds:hyp:M> and
+    <math|<around|\||<around|\<langle\>|h<rsub|i>,\<mathD\>
+    U<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>|\|>\<leqslant\>Y<rsub|T,0>\<in\>L<rsup|2>>
+    by Lemma<nbsp><reference|ds:lem:filt-moments>. Monotone convergence in
+    <math|n> gives the claim.
 
     <em|Selection.> For <math|t\<geqslant\>1> and every smooth compactly
     supported <math|h>, Proposition<nbsp><reference|ds:prop:reduction> gives
@@ -2697,112 +2948,115 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|2>>
-    <associate|auto-10|<tuple|4|8>>
-    <associate|auto-11|<tuple|7|8>>
-    <associate|auto-12|<tuple|8|11>>
-    <associate|auto-13|<tuple|9|12>>
-    <associate|auto-14|<tuple|10|14>>
-    <associate|auto-15|<tuple|5|14>>
-    <associate|auto-16|<tuple|6|16>>
-    <associate|auto-17|<tuple|7|16>>
-    <associate|auto-18|<tuple|10.1|17>>
-    <associate|auto-19|<tuple|1|18>>
+    <associate|auto-10|<tuple|4|9>>
+    <associate|auto-11|<tuple|7|9>>
+    <associate|auto-12|<tuple|5|13>>
+    <associate|auto-13|<tuple|8|13>>
+    <associate|auto-14|<tuple|9|14>>
+    <associate|auto-15|<tuple|10|16>>
+    <associate|auto-16|<tuple|6|17>>
+    <associate|auto-17|<tuple|7|19>>
+    <associate|auto-18|<tuple|8|19>>
+    <associate|auto-19|<tuple|10.1|19>>
     <associate|auto-2|<tuple|1|2>>
-    <associate|auto-20|<tuple|2|18>>
-    <associate|auto-21|<tuple|10.2|18>>
-    <associate|auto-22|<tuple|1|19>>
-    <associate|auto-23|<tuple|11|19>>
-    <associate|auto-24|<tuple|2|20>>
-    <associate|auto-25|<tuple|3|20>>
-    <associate|auto-26|<tuple|12|21>>
-    <associate|auto-27|<tuple|4|21>>
-    <associate|auto-28|<tuple|5|21>>
-    <associate|auto-29|<tuple|6|21>>
+    <associate|auto-20|<tuple|1|20>>
+    <associate|auto-21|<tuple|2|20>>
+    <associate|auto-22|<tuple|10.2|21>>
+    <associate|auto-23|<tuple|1|22>>
+    <associate|auto-24|<tuple|11|22>>
+    <associate|auto-25|<tuple|2|22>>
+    <associate|auto-26|<tuple|3|22>>
+    <associate|auto-27|<tuple|12|23>>
+    <associate|auto-28|<tuple|4|23>>
+    <associate|auto-29|<tuple|5|24>>
     <associate|auto-3|<tuple|2|3>>
-    <associate|auto-30|<tuple|13|23>>
-    <associate|auto-31|<tuple|2|23>>
+    <associate|auto-30|<tuple|6|24>>
+    <associate|auto-31|<tuple|13|25>>
+    <associate|auto-32|<tuple|2|25>>
     <associate|auto-4|<tuple|3|3>>
-    <associate|auto-5|<tuple|2|3>>
+    <associate|auto-5|<tuple|2|4>>
     <associate|auto-6|<tuple|3|5>>
-    <associate|auto-7|<tuple|4|5>>
+    <associate|auto-7|<tuple|4|6>>
     <associate|auto-8|<tuple|5|7>>
-    <associate|auto-9|<tuple|6|7>>
-    <associate|bib-BCG26|<tuple|BCG26|23>>
-    <associate|bib-Fol85|<tuple|Fol85|23>>
-    <associate|bib-GM|<tuple|GM|23>>
-    <associate|bib-JSW|<tuple|JSW|23>>
-    <associate|bib-SG|<tuple|SG|23>>
-    <associate|ds:cor:characterization|<tuple|9.5|13>>
+    <associate|auto-9|<tuple|6|8>>
+    <associate|bib-BCG26|<tuple|BCG26|25>>
+    <associate|bib-Fol85|<tuple|Fol85|26>>
+    <associate|bib-GM|<tuple|GM|26>>
+    <associate|bib-JSW|<tuple|JSW|26>>
+    <associate|bib-SG|<tuple|SG|26>>
+    <associate|ds:cor:characterization|<tuple|9.5|16>>
     <associate|ds:cor:propagator|<tuple|7.3|10>>
-    <associate|ds:cor:renorm|<tuple|10.5|16>>
+    <associate|ds:cor:renorm|<tuple|10.5|18>>
     <associate|ds:def:filtering|<tuple|3.1|5>>
-    <associate|ds:def:force|<tuple|4.1|5>>
+    <associate|ds:def:force|<tuple|4.1|6>>
+    <associate|ds:eq:DA|<tuple|7.2|11>>
     <associate|ds:eq:DS|<tuple|2.2|4>>
-    <associate|ds:eq:DSU|<tuple|10.4|15>>
-    <associate|ds:eq:R|<tuple|6.1|7>>
-    <associate|ds:eq:RI|<tuple|10.5|16>>
-    <associate|ds:eq:Rsel|<tuple|10.1|14>>
-    <associate|ds:eq:backward|<tuple|4.3|6>>
-    <associate|ds:eq:coupling|<tuple|10.6|17>>
-    <associate|ds:eq:defect-T|<tuple|10.7|18>>
+    <associate|ds:eq:DSU|<tuple|10.4|17>>
+    <associate|ds:eq:DU-local|<tuple|7.3|12>>
+    <associate|ds:eq:R|<tuple|6.1|8>>
+    <associate|ds:eq:RI|<tuple|10.5|19>>
+    <associate|ds:eq:Rsel|<tuple|10.1|16>>
+    <associate|ds:eq:backward|<tuple|4.3|7>>
+    <associate|ds:eq:coupling|<tuple|10.6|19>>
+    <associate|ds:eq:defect-T|<tuple|10.7|21>>
     <associate|ds:eq:ell-nu|<tuple|2.3|4>>
     <associate|ds:eq:filtering|<tuple|3.1|5>>
-    <associate|ds:eq:fisher-tail|<tuple|2.4|4>>
-    <associate|ds:eq:follmer|<tuple|12.1|21>>
-    <associate|ds:eq:force|<tuple|4.1|5>>
-    <associate|ds:eq:forward|<tuple|4.2|5>>
-    <associate|ds:eq:homogeneous|<tuple|10.2|14>>
+    <associate|ds:eq:fisher-tail|<tuple|2.4|5>>
+    <associate|ds:eq:follmer|<tuple|12.1|24>>
+    <associate|ds:eq:force|<tuple|4.1|6>>
+    <associate|ds:eq:forward|<tuple|4.2|6>>
+    <associate|ds:eq:homogeneous|<tuple|10.2|17>>
     <associate|ds:eq:identities|<tuple|2.1|4>>
-    <associate|ds:eq:localize|<tuple|10.3|14>>
-    <associate|ds:eq:reconstruction|<tuple|7.1|8>>
-    <associate|ds:eq:selection-defect|<tuple|6.2|7>>
+    <associate|ds:eq:localize|<tuple|10.3|17>>
+    <associate|ds:eq:reconstruction|<tuple|7.1|9>>
+    <associate|ds:eq:selection-defect|<tuple|6.2|8>>
     <associate|ds:eq:terminal-DS|<tuple|5.2|7>>
     <associate|ds:eq:terminal-any|<tuple|5.1|7>>
-    <associate|ds:hyp:B|<tuple|10.3|15>>
+    <associate|ds:hyp:B|<tuple|10.3|18>>
     <associate|ds:hyp:DS|<tuple|2.2|4>>
-    <associate|ds:hyp:DSU|<tuple|10.2|15>>
-    <associate|ds:hyp:F|<tuple|2.4|4>>
+    <associate|ds:hyp:DSU|<tuple|10.2|17>>
+    <associate|ds:hyp:F|<tuple|2.4|5>>
     <associate|ds:hyp:H|<tuple|2.3|4>>
     <associate|ds:hyp:M|<tuple|2.1|4>>
-    <associate|ds:hyp:QDS|<tuple|10.7|18>>
-    <associate|ds:lem:bare|<tuple|7.5|10>>
+    <associate|ds:hyp:QDS|<tuple|10.7|21>>
+    <associate|ds:lem:bare|<tuple|7.5|11>>
     <associate|ds:lem:conditional|<tuple|3.2|5>>
-    <associate|ds:lem:curvature|<tuple|7.2|9>>
+    <associate|ds:lem:curvature|<tuple|7.2|10>>
+    <associate|ds:lem:filt-moments|<tuple|7.7|13>>
+    <associate|ds:lem:fixed|<tuple|7.6|11>>
     <associate|ds:lem:inverse|<tuple|7.1|9>>
-    <associate|ds:lem:moment|<tuple|7.4|10>>
-    <associate|ds:lem:size|<tuple|9.2|12>>
-    <associate|ds:lem:tweedie|<tuple|9.1|12>>
-    <associate|ds:lem:vertex|<tuple|8.1|11>>
-    <associate|ds:prop:SG-tail|<tuple|9.4|13>>
-    <associate|ds:prop:coupling|<tuple|10.6|17>>
-    <associate|ds:prop:forward|<tuple|4.2|5>>
-    <associate|ds:prop:martingale|<tuple|4.3|6>>
-    <associate|ds:prop:reduction|<tuple|6.1|7>>
-    <associate|ds:prop:tail-selection|<tuple|10.1|15>>
-    <associate|ds:sec:below|<tuple|8|11>>
-    <associate|ds:sec:coupling|<tuple|10.1|17>>
+    <associate|ds:lem:moment|<tuple|7.4|11>>
+    <associate|ds:lem:size|<tuple|9.2|15>>
+    <associate|ds:lem:tweedie|<tuple|9.1|14>>
+    <associate|ds:lem:vertex|<tuple|8.1|13>>
+    <associate|ds:prop:SG-tail|<tuple|9.4|16>>
+    <associate|ds:prop:coupling|<tuple|10.6|19>>
+    <associate|ds:prop:forward|<tuple|4.2|6>>
+    <associate|ds:prop:martingale|<tuple|4.3|7>>
+    <associate|ds:prop:reduction|<tuple|6.1|8>>
+    <associate|ds:prop:tail-selection|<tuple|10.1|17>>
+    <associate|ds:sec:below|<tuple|8|13>>
+    <associate|ds:sec:coupling|<tuple|10.1|19>>
     <associate|ds:sec:filtering|<tuple|3|5>>
-    <associate|ds:sec:fisher|<tuple|9|12>>
-    <associate|ds:sec:forward|<tuple|4|5>>
-    <associate|ds:sec:notation|<tuple|2|3>>
-    <associate|ds:sec:observables|<tuple|12|21>>
-    <associate|ds:sec:open|<tuple|13|23>>
-    <associate|ds:sec:plane|<tuple|10|13>>
-    <associate|ds:sec:qds|<tuple|10.2|18>>
-    <associate|ds:sec:reduction|<tuple|6|7>>
-    <associate|ds:sec:reference|<tuple|7|8>>
-    <associate|ds:sec:renorm|<tuple|10|14>>
+    <associate|ds:sec:fisher|<tuple|9|14>>
+    <associate|ds:sec:forward|<tuple|4|6>>
+    <associate|ds:sec:notation|<tuple|2|4>>
+    <associate|ds:sec:observables|<tuple|12|23>>
+    <associate|ds:sec:open|<tuple|13|25>>
+    <associate|ds:sec:qds|<tuple|10.2|21>>
+    <associate|ds:sec:reduction|<tuple|6|8>>
+    <associate|ds:sec:reference|<tuple|7|9>>
+    <associate|ds:sec:renorm|<tuple|10|16>>
     <associate|ds:sec:results|<tuple|1|2>>
     <associate|ds:sec:terminal|<tuple|5|7>>
-    <associate|ds:sec:torus|<tuple|11|19>>
-    <associate|ds:thm:below|<tuple|8.2|11>>
-    <associate|ds:thm:fisher|<tuple|9.3|13>>
+    <associate|ds:sec:torus|<tuple|11|22>>
+    <associate|ds:thm:below|<tuple|8.2|14>>
+    <associate|ds:thm:fisher|<tuple|9.3|15>>
     <associate|ds:thm:main|<tuple|1.1|3>>
-    <associate|ds:thm:plane|<tuple|10.1|13>>
-    <associate|ds:thm:qds|<tuple|10.8|19>>
-    <associate|ds:thm:renorm|<tuple|10.4|15>>
+    <associate|ds:thm:qds|<tuple|10.8|21>>
+    <associate|ds:thm:renorm|<tuple|10.4|18>>
     <associate|ds:thm:terminal|<tuple|5.1|7>>
-    <associate|ds:thm:torus|<tuple|11.1|20>>
+    <associate|ds:thm:torus|<tuple|11.1|23>>
   </collection>
 </references>
 
@@ -2866,88 +3120,92 @@
       on the reference potential> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11><vspace|0.2fn>
 
+      <with|par-left|<quote|2tab>|No bound uniform in the field above
+      <with|mode|<quote|math>|4*\<pi\>> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-12>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Below
       <with|mode|<quote|math>|4*\<pi\>>: a regularity property>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12><vspace|0.2fn>
+      <no-break><pageref|auto-13><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>The
       full subcritical range: a Fisher-information tail>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.2fn>
+      <no-break><pageref|auto-14><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Above
       <with|mode|<quote|math>|4*\<pi\>>: the renormalized Dyson\USchwinger
       equation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14><vspace|0.2fn>
+      <no-break><pageref|auto-15><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Local dual norms
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15>>
+      <no-break><pageref|auto-16>>
 
       <with|par-left|<quote|2tab>|The role of the bound
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16>>
+      <no-break><pageref|auto-17>>
 
       <with|par-left|<quote|2tab>|From the mollifier to the reference
       regularization <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17>>
+      <no-break><pageref|auto-18>>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>Synchronous coupling of two
       solutions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18>>
+      <no-break><pageref|auto-19>>
 
       <with|par-left|<quote|2tab>|Monotone interactions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19>>
+      <no-break><pageref|auto-20>>
 
       <with|par-left|<quote|2tab>|Why sine\UGordon needs the reference
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20>>
+      <no-break><pageref|auto-21>>
 
       <with|par-left|<quote|1tab>|10.2<space|2spc>A quantitative renormalized
       equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21>>
+      <no-break><pageref|auto-22>>
 
       <with|par-left|<quote|2tab>|Why the regulator is the reference one
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22>>
+      <no-break><pageref|auto-23>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>The
       torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|0.2fn>
+      <no-break><pageref|auto-24><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Periodization
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24>>
+      <no-break><pageref|auto-25>>
 
       <with|par-left|<quote|2tab>|The sine\UGordon measure on the torus
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25>>
+      <no-break><pageref|auto-26>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Observables
       and a scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|From the approximate equation to the exact
       one <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27>>
+      <no-break><pageref|auto-28>>
 
       <with|par-left|<quote|2tab>|Compatibility with the filtering
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-28>>
+      <no-break><pageref|auto-29>>
 
       <with|par-left|<quote|2tab>|A scale of regularity for measures
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29>>
+      <no-break><pageref|auto-30>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>What
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30><vspace|0.2fn>
+      <no-break><pageref|auto-31><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31><vspace|0.2fn>
+      <no-break><pageref|auto-32><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

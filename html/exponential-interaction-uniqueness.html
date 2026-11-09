@@ -1,0 +1,2624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>Uniqueness for the exponential interaction in the plane</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-back">
+      <a href="index.html">Stochfieldsopedia</a>
+    </div>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+    </div>
+    <table class="title-block" style="margin-bottom: 2em">
+      <tr>
+        <td><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 168.2%"><strong>Uniqueness for the exponential
+            interaction in the plane</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 129.7%"><strong>Stochastic observables, a comparison
+            principle and a monotone FBSDE</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><i>9 November 2026</i></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+    <div style="margin-top: 2em; margin-bottom: 0.5em; margin-left: 60px; margin-right: 60px">
+      <p style="margin-bottom: 0.5em">
+        <font style="font-size: 84.1%"><strong>Abstract</strong></font>
+      </p>
+    </div>
+    <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
+      <p>
+        <font style="font-size: 84.1%">We develop a uniqueness theory for the massive
+        exponential (H&oslash;egh-Krohn) interaction \(\lambda \int :
+        e^{\alpha \varphi} : \mathrm{d} x\) on the whole plane, for every mass
+        \(m > 0\), every coupling \(\lambda > 0\) and \(0 < \alpha^2 < 8
+        \pi\), with no smallness condition and no construction taken as given.
+        A translation-invariant measure \(\nu\) is studied through the
+        stochastic observables of its filtering along the heat scales. For
+        every \(\nu\) with second moments the filtered process solves a
+        forward equation driven by its innovation, its force is a martingale,
+        and the field splits intrinsically as \(\varphi =\mathcal{W}+ \Xi\),
+        the innovation free field plus the scale potential of the force. If
+        \(\nu\) satisfies the Dyson&ndash;Schwinger equation with a mollified
+        Wick exponential, the force is a nonpositive measure at every scale,
+        so \(\Xi \leqslant 0\): a comparison principle. The observable form of
+        the equation identifies the terminal value of the force with the Wick
+        exponential of the field relative to its innovation, so the field is
+        the terminal value of a forward&ndash;backward system; it is
+        equivalent to the matching of the regularized force with the bare germ
+        of the force, and it follows from the Dyson&ndash;Schwinger equation
+        when the scale potential is continuous, which plays the role of the
+        regularity of the remainder in the Da Prato&ndash;Debussche argument.
+        Convexity of the interaction then gives uniqueness by a monotone
+        coupling of two solutions driven by the same innovation, the scale
+        form of the monotonicity argument for monotone forward&ndash;backward
+        systems: there is at most one translation-invariant solution of the
+        Dyson&ndash;Schwinger equation that satisfies the observable equation
+        (for instance, whose scale potential is continuous) and whose scale
+        potential is integrable against the chaos of the innovation, and the
+        integrability is automatic when \(\alpha^2 < 4 \pi\). We do not show
+        that this class is nonempty. Finally, on a torus the force of the
+        Gibbs measure is exactly minus the gradient of the effective potential
+        of the observation and of the effective action of the forecast; the
+        forecast is the Legendre transformed field, the effective potential is
+        convex, and for the regularized interaction the two functionals solve
+        the Polchinski and the Wetterich equations. Two measures whose forces
+        are a common effective force, monotone in mean, coincide, by the same
+        coupling at finite scales and without any integrability; on the plane
+        such an effective force is not constructed here.</font>
+      </p>
+    </div>
+    <div class="max-toc">
+      <div class="max-toc-title">
+        Contents
+      </div>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">1<span style="margin-left: 1em"></span>Question and results</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-1">2</a>
+      </p>
+      <p>
+        What is proved and what is imported <span style="margin-left: 5mm"></span> <a href="#auto-2">3</a>
+      </p>
+      <p>
+        Comparison with sine&ndash;Gordon <span style="margin-left: 5mm"></span> <a href="#auto-3">3</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Setting and notation</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-4">3</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>The filtering</font></b> <span
+        style="margin-left: 5mm"></span> <a href="#auto-5">4</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>Stochastic observables</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-6">5</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The Dyson&ndash;Schwinger
+        equation and the comparison principle</font></b> <span style="margin-left: 5mm"></span>
+        <a href="#auto-7">7</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Germs, matching and the
+        observable equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">9</a>
+      </p>
+      <p>
+        6.1<span style="margin-left: 1em"></span>The Da Prato&ndash;Debussche regime <span
+        style="margin-left: 5mm"></span> <a href="#auto-9">10</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">7<span style="margin-left: 1em"></span>The monotone FBSDE and
+        uniqueness</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-10">11</a>
+      </p>
+      <p>
+        The monotonicity argument in scale form <span style="margin-left: 5mm"></span> <a href="#auto-11">14</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>The Legendre transformed field
+        and the Wetterich equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">14</a>
+      </p>
+      <p>
+        The torus <span style="margin-left: 5mm"></span> <a href="#auto-13">14</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">9<span style="margin-left: 1em"></span>Monotone uniqueness at finite
+        scales</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-14">17</a>
+      </p>
+      <p>
+        The Legendre form <span style="margin-left: 5mm"></span> <a href="#auto-15">18</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">10<span style="margin-left: 1em"></span>A scale of regularity</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-16">18</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-17">19</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-18">19</a>
+      </p>
+    </div>
+    <h2 id="auto-1"><a id="xp:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
+    <p>
+      The exponential interaction of H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>]
+      is the Euclidean field on the plane formally given by
+    </p>
+    <center>
+      \(\displaystyle \nu (\mathrm{d} \varphi) \propto \exp (- \lambda \int :
+      e^{\alpha \varphi (x)}
+: \mathrm{d} x) \mu_C (\mathrm{d} \varphi),
+      \qquad \lambda > 0, \quad 0 <
+\alpha^2 < 8 \pi,\)
+    </center>
+    <p>
+      with \(\mu_C\) the massive free field of mass \(m > 0\) and the Wick
+      exponential renormalized with respect to it. Its Dyson&ndash;Schwinger
+      equation is the weak form of the elliptic equation
+    </p>
+    <center>
+      \(\displaystyle K \varphi + \lambda \alpha : e^{\alpha \varphi} : =
+      \eta, \qquad K = m^2 -
+\Delta,\)
+    </center>
+    <p>
+      with \(\eta\) a white noise, integrated by parts against the field: a
+      monotone nonlinear equation, since the interaction is convex. This
+      account develops a uniqueness theory for the model on the whole plane,
+      at every \(\lambda > 0\) and \(m > 0\), in the language of stochastic
+      observables [<a href="#bib-BCG26">BCG26</a>]. No construction of the measure, no
+      reference potential and no estimate from another account are used: the
+      only external input is the theory of Gaussian multiplicative chaos,
+      quoted in Fact <a href="#xp:fact:gmc">2.1</a>. By the symmetry \(\varphi \mapsto -
+      \varphi\) we take \(\alpha > 0\).
+    </p>
+    <p>
+      The progression is that of the <a href="sine-gordon-regularity.html">regularity theory for the
+      sine&ndash;Gordon field</a> of this collection, with convexity in place
+      of the reference potential.
+    </p>
+    <ol>
+      <li>
+        <p>
+          <strong>Filtering and observables.</strong> The measure is filtered
+          along the heat scales (Section <a href="#xp:sec:filtering">3</a>). For every \(\nu\)
+          with second moments the filtered process solves a forward equation
+          driven by its innovation, its force is a martingale, and the field
+          splits as \(\varphi =\mathcal{W}+ \Xi\), the innovation free field
+          plus the scale potential of the force (Section <a href="#xp:sec:forward">4</a>).
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Comparison principle.</strong> The Dyson&ndash;Schwinger
+          equation holds exactly in the observables at every scale. Since the
+          regularized force is negative, the force of \(\nu\) is a nonpositive
+          measure at every scale, and \(\Xi \leqslant 0\): the field lies
+          below its own innovation free field (Section <a href="#xp:sec:terminal">5</a>).
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Germs and matching.</strong> The bare germ of the force, the
+          Wick exponential of the observation, is monotone, and its forecasts
+          converge monotonically. The observable form of the
+          Dyson&ndash;Schwinger equation, which identifies the terminal value
+          of the force with the Wick exponential of the field relative to its
+          innovation, is equivalent to the matching of the regularized force
+          with the bare germ (Section <a href="#xp:sec:matching">6</a>). It follows from the
+          Dyson&ndash;Schwinger equation when the scale potential \(\Xi\) is
+          continuous, an assumption that plays the role of the regularity of
+          the remainder in the Da Prato&ndash;Debussche argument [<a href="#bib-DPD03">DPD03</a>].
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>FBSDE and uniqueness.</strong> The field is then the
+          terminal value of a forward&ndash;backward system, and two solutions
+          driven by the same innovation are compared by a monotone coupling,
+          the scale form of the monotonicity argument for monotone equations
+          and monotone FBSDEs [<a href="#bib-HP95">HP95</a>, <a href="#bib-PW99">PW99</a>] (Section
+          <a href="#xp:sec:uniqueness">7</a>).
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Legendre transformed field.</strong> On a torus the force is
+          exactly minus the gradient of the effective potential of the
+          observation and of the effective action of the forecast; the
+          forecast is the Legendre transformed field, and for the regularized
+          interaction the two functionals solve the Polchinski and the
+          Wetterich equations (Section <a href="#xp:sec:legendre">8</a>). If two measures have a
+          common effective force, monotone in mean, the coupling closes at
+          finite scales (Section <a href="#xp:sec:finite">9</a>).
+        </p>
+      </li>
+    </ol>
+    <div class="key-result">
+      <div class="theorem">
+        <p style="margin-top: 1em">
+          <strong class="enunciation-name">Theorem <class style="font-style: normal">1.1</class>. </strong><i><class
+          style="font-style: normal"><strong>(Uniqueness for the exponential interaction)
+          </strong></class><a id="xp:thm:main"></a>Let \(m > 0\), \(\lambda > 0\) and \(0 <
+          \alpha^2 < 8 \pi\), \(\alpha > 0\). Let \(\nu\) be a
+          translation-invariant probability measure on \(\mathcal{S}'
+          (\mathbb{R}^2)\) satisfying the moment Hypothesis <a href="#xp:hyp:M">2.2</a>,
+          let \(\Phi\) be its scale filtering, \(\mathcal{W}\) its innovation
+          free field and \(\Xi = \varphi -\mathcal{W}\) (Proposition <a href="#xp:prop:innovation">4.4</a>).</i>
+        </p>
+        <div style="margin-bottom: 1em">
+          <i><ol>
+            <li>
+              <p>
+                <strong>Observables.</strong> \(\Phi\) solves the forward
+                equation with a cylindrical Brownian motion of its own
+                filtration, its force \(F_t\) is a martingale, and
+                \(\mathcal{W}\) has law \(\mu_C\) (Propositions <a href="#xp:prop:forward">4.2</a>,
+                <a href="#xp:prop:martingale">4.3</a> and <a href="#xp:prop:innovation">4.4</a>).
+              </p>
+            </li>
+            <li>
+              <p>
+                <strong>Comparison principle.</strong> If \(\nu\) satisfies
+                the Dyson&ndash;Schwinger Hypothesis <a href="#xp:hyp:DS">5.1</a>, then
+                \(- F_t\) is a nonnegative measure for every \(t\), \(\Xi\)
+                has an upper semicontinuous version with values in \([-
+                \infty, 0]\), and \(\varphi \leqslant \mathcal{W}\) (Theorem
+                <a href="#xp:thm:comparison">5.3</a>).
+              </p>
+            </li>
+            <li>
+              <p>
+                <strong>Matching.</strong> Under Hypothesis <a href="#xp:hyp:DS">5.1</a>,
+                the observable equation of Definition <a href="#xp:def:obs">6.2</a> holds
+                if and only if the regularized force matches the bare germ
+                against observables of fixed scales (Theorem <a href="#xp:thm:matching">6.3</a>).
+                It holds if \(\Xi\) is continuous (Hypothesis <a href="#xp:hyp:R">6.4</a>),
+                and then the Dyson&ndash;Schwinger equation holds for every
+                mollifier (Theorem <a href="#xp:thm:dpd">6.5</a>).
+              </p>
+            </li>
+            <li>
+              <p>
+                <strong>Uniqueness.</strong> There is at most one such \(\nu\)
+                that satisfies Hypothesis <a href="#xp:hyp:DS">5.1</a> (with any
+                mollifier), the observable equation and the integrability
+                Hypothesis <a href="#xp:hyp:I">7.2</a>; in particular at most one that
+                satisfies Hypotheses <a href="#xp:hyp:DS">5.1</a>, <a href="#xp:hyp:R">6.4</a> and <a
+                href="#xp:hyp:I">7.2</a>. If \(\alpha^2 < 4 \pi\), Hypothesis <a href="#xp:hyp:I">7.2</a>
+                follows from the observable equation and may be dropped
+                (Theorem <a href="#xp:thm:unique">7.5</a>, Lemma <a href="#xp:lem:L2">7.3</a>, Corollary
+                <a href="#xp:cor:unique">7.6</a>).
+              </p>
+            </li>
+            <li>
+              <p>
+                <strong>Finite scales.</strong> On a torus, for \(0 < \alpha^2
+                < 8 \pi\), the force of the Gibbs measure is \(- \mathrm{D}
+                \mathcal{V}_t (\Phi_t)\), with \(\mathcal{V}_t\) convex and
+                the Moreau envelope of the effective action of the forecast;
+                for the regularized interaction \(- \mathrm{D} \mathcal{V}_t
+                (\Phi_t) = - \mathrm{D} \mathcal{A}_t (\psi_t)\), and the two
+                functionals solve the Polchinski and the Wetterich equations
+                (Proposition <a href="#xp:prop:effective">8.1</a>, Theorem <a href="#xp:thm:legendre">8.2</a>).
+                Independently of the model, two measures whose forces are, at
+                a sequence of scales, a common effective force monotone in
+                mean coincide (Theorem <a href="#xp:thm:finite">9.3</a>); on the plane such an
+                effective force for the exponential interaction is not
+                constructed here.
+              </p>
+            </li>
+          </ol></i>
+        </div>
+      </div>
+    </div>
+    <p>
+      <div style="display: inline">
+        <a id="auto-2"></a>
+      </div>
+      <h5>What is proved and what is imported.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Everything is proved here except the existence, universality and
+        moments of Gaussian multiplicative chaos, quoted in Fact <a href="#xp:fact:gmc">2.1</a>
+        from [<a href="#bib-Ber17">Ber17</a>, <a href="#bib-RV14">RV14</a>]. The theorem is a
+        uniqueness statement: we do not prove that its class is nonempty. The
+        infinite-volume measure of the model was constructed by Albeverio and
+        H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>], and its stochastic
+        quantization on the torus has been studied in [<a href="#bib-HKK21">HKK21</a>];
+        whether that measure satisfies the hypotheses of Theorem <a href="#xp:thm:main">1.1</a>
+        is discussed in Section <a href="#xp:sec:open">11</a>.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-3"></a>
+      </div>
+      <h5>Comparison with sine&ndash;Gordon.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        For the sine&ndash;Gordon field the identification of the force needs
+        a reference potential, which solves the scale equation up to a defect
+        of positive order, and uniqueness needs a small coupling, through the
+        absorption of the curvature of that potential (<a href="sine-gordon-full-space.html">[SG]</a>, <a
+        href="sine-gordon-regularity.html">[REG]</a>). Here the force \(- \lambda \alpha e^{\alpha
+        \varphi}\) has a sign and the interaction is convex, and three
+        consequences replace both. From the sign of the force: the force of
+        the measure is a nonpositive measure (a maximum principle), and the
+        forecasts of the bare germ converge monotonically, so no coherent germ
+        beyond the bare one is needed. From convexity: the terminal pairing of
+        two coupled solutions has a sign (a monotone operator). The coupling
+        and the mass are arbitrary. The price is the integrability Hypothesis
+        <a href="#xp:hyp:I">7.2</a> of the scale potential against the chaos, which is
+        automatic when \(\alpha^2 < 4 \pi\).
+      </div>
+    </p>
+    <h2 id="auto-4"><a id="xp:sec:notation"></a>2<span style="margin-left: 1em"></span>Setting and notation<span style="margin-left: 1em"></span></h2>
+    <p>
+      We work on the plane, at fixed mass \(m > 0\), with \(K = m^2 -
+      \Delta\), \(C = K^{- 1}\) and
+    </p>
+    <center>
+      \(\displaystyle Q_t = K^{- 1} e^{- K / t}, \quad C_t = C - Q_t, \quad
+      \Sigma_t = t^{- 1} e^{-
+K / (2 t)}, \quad \Gamma_t = \Sigma_t^2 =
+      \partial_t Q_t, \quad J_t = Q_t K =
+e^{- K / t},\)
+    </center>
+    <p>
+      together with the bridge covariance \(\mathfrak{C}_t = Q_t - Q_t KQ_t\).
+      All are Fourier multipliers and commute; the kernels of \(\Gamma_t\) and
+      \(J_t\) are positive, smooth and of Gaussian decay, and that of \(Q_t\)
+      is positive, smooth and of exponential decay. The Gaussian free field
+      \(\mu_C\) has covariance \(C\), and
+    </p>
+    <center>
+      \(\displaystyle a_t = e^{- \alpha^2 Q_t (0) / 2}, \qquad V_t (\varphi) =
+      \lambda a_t  \int
+e^{\alpha \varphi (x)} \mathrm{d} x, \qquad \Pi_t
+      (\varphi) = - \mathrm{D} V_t
+(\varphi) = - \lambda \alpha a_t e^{\alpha
+      \varphi}\)
+    </center>
+    <p>
+      are the Wick factor, the Wick-ordered potential and the bare force at
+      the heat scale \(t\), for smooth \(\varphi\).
+    </p>
+    <p>
+      The four identities below are used repeatedly. Each follows by
+      multiplying scalar functions of an eigenvalue of \(K\):
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="xp:eq:identities"></a>\(\displaystyle KC_t = 1 - J_t, \quad
+        \mathfrak{C}_t = Q_t  (1 - J_t), \quad (Q_s - Q_s KQ_t)
+C_t^{- 1} =
+        J_s, \quad C_t - (Q_T - Q_t) = C_T, \)</td>
+        <td align="right">(2.1)</td>
+      </tr>
+    </table>
+    <p>
+      for \(0 < s \leqslant t \leqslant T\). Cylindrical functions are smooth
+      bounded functions, with bounded derivatives, of finitely many pairings
+      with Schwartz functions; \(\mathrm{D}_h\) is the derivative in the
+      direction \(h\). Local moments are measured in the polynomially weighted
+      Sobolev norms \(\|f\|_{\mathcal{H}^s_q} = \| \langle x \rangle^{- q}
+      f\|_{H^s}\), \(q > 1\); for a stationary field a bound in such a norm is
+      the same as a bound on local second moments, uniform over translates. A
+      distribution \(\mu\) is nonpositive, \(\mu \leqslant 0\), if \(\langle
+      h, \mu \rangle \leqslant 0\) for every nonnegative test \(h\); it is
+      then a nonpositive Radon measure.
+    </p>
+    <p>
+      The only external input is the theory of Gaussian multiplicative chaos.
+      For a field \(\mathcal{W}\) of law \(\mu_C\) its covariance is \((2
+      \pi)^{- 1} \log (1 / |x - y|)\) plus a continuous function near the
+      diagonal, so \(\alpha \mathcal{W}\) is a log-correlated field with
+      parameter \(\gamma = \alpha / \sqrt{2 \pi}\), subcritical exactly when
+      \(\gamma^2 < 4\), that is \(\alpha^2 < 8 \pi\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Fact <class style="font-style: normal">2.1</class>. </strong><i><a id="xp:fact:gmc"></a>Let
+        \(0 < \alpha^2 < 8 \pi\) and \(\mathcal{W} \sim \mu_C\). Let \(\rho\)
+        be smooth, even, nonnegative and compactly supported with \(\int \rho
+        = 1\), \(\rho_n = n^2 \rho (n \cdot)\) and \(c_n = (\rho_n C \rho_n)
+        (0)\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              The measures \(\mathcal{M}_n (\mathrm{d} x) = e^{\alpha \rho_n
+              \mathcal{W} (x) - \alpha^2 c_n
+/ 2} \mathrm{d} x\) converge to a
+              random Radon measure \(\mathcal{M}=\mathcal{M} (\mathcal{W})\),
+              a measurable function of \(\mathcal{W}\) that does not depend on
+              \(\rho\): \(\langle f, \mathcal{M}_n \rangle \to \langle f,
+              \mathcal{M} \rangle\) in probability for every continuous
+              compactly supported \(f\) [<a href="#bib-Ber17">Ber17</a>], and in \(L^1\)
+              by item 2. In particular \(\mathbb{E}\mathcal{M} (A) = |A|\).
+            </p>
+          </li>
+          <li>
+            <p>
+              For every bounded Borel set \(A\) and \(1 \leqslant p < 8 \pi /
+              \alpha^2\), \(\mathbb{E}\mathcal{M} (A)^p < \infty\), and
+              \(\mathbb{E}\mathcal{M}_n (A)^p\) is bounded uniformly in \(n\)
+              [<a href="#bib-RV14">RV14</a>], by Kahane's convexity inequality.
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p>
+      The statements are local: they are applied on bounded domains, on which
+      the covariance is a logarithm plus a continuous function, and the limits
+      on nested domains are consistent; by stationarity of \(\mu_C\) they hold
+      uniformly over translates of \(A\). In the notation of the chaos
+      literature \(\mathcal{M}\) is the subcritical chaos \(: e^{\alpha
+      \mathcal{W}} :\); nothing beyond these two facts is used.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">2.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Moments) </strong></class><a id="xp:hyp:M"></a>For
+        some \(s_0 > 0\) and \(q > 1\), \(\mathbb{E}_{\nu} \| \varphi
+        \|_{\mathcal{H}^{- s_0}_q}^2 < \infty\).</i>
+      </p>
+    </div>
+    <p>
+      All measures below are translation invariant on \(\mathcal{S}'
+      (\mathbb{R}^2)\) and satisfy Hypothesis <a href="#xp:hyp:M">2.2</a>.
+    </p>
+    <h2 id="auto-5"><a id="xp:sec:filtering"></a>3<span style="margin-left: 1em"></span>The filtering<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let \(B^0\) be a cylindrical Brownian motion on \(L^2 (\mathbb{R}^2)\),
+      \(\mathcal{W}^0_t = \int_0^t \Sigma_r \mathrm{d} B^0_r\) the Gaussian
+      scale process, with covariance \(Q_{s \wedge t}\), and
+      \(\mathcal{W}^0_{\infty}\) its limit, of law \(\mu_C\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">3.1</class>. </strong><i><a
+        id="xp:def:filtering"></a>Let \(\varphi \sim \nu\) be independent of \(B^0\). The
+        <em>scale filtering</em> of \(\nu\) is</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:filtering"></a>\(\displaystyle \Phi_t = J_t \varphi
+          +\mathcal{W}^0_t - J_t \mathcal{W}^0_{\infty}, \qquad 0
+\leqslant t
+          \leqslant \infty, \)</td>
+          <td align="right">(3.1)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>with its filtration \(\mathcal{F}_t = \sigma (\Phi_r : r \leqslant
+        t)\).</i>
+      </p>
+    </div>
+    <p>
+      Since \(J_0 = 0\) and \(J_{\infty} = 1\), \(\Phi_0 = 0\) and
+      \(\Phi_{\infty} = \varphi\). The process \(Z_t =\mathcal{W}^0_t - J_t
+      \mathcal{W}^0_{\infty}\) is the Gaussian bridge of the scale process
+      from \(0\) to \(0\), so \(\Phi\) is the mixture over \(\nu\) of the
+      bridges ending at \(\varphi\). For \(\nu = \mu_C\) it is the Gaussian
+      scale process itself. Since \(J_t = e^{- K / t}\) is the massive heat
+      semigroup at time \(1 / t\), the observation \(\Phi_t\) is the caloric
+      extension of the field plus the bridge noise; fine scales correspond to
+      \(t \to \infty\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">3.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Conditional structure) </strong></class><a id="xp:lem:conditional"></a>Conditionally
+        on \(\varphi\), the process \(\Phi\) is Gaussian with mean \(J_t
+        \varphi\) and covariance \(Q_s - Q_s KQ_t\) for \(s \leqslant t\). For
+        \(0 < s_1 < \cdots < s_n \leqslant t\), conditionally on \((\Phi_t,
+        \varphi)\) the vector \((\Phi_{s_1}, \ldots, \Phi_{s_n})\) is Gaussian
+        with mean \((Q_{s_i} Q_t^{- 1} \Phi_t)_i\) and a covariance that does
+        not depend on \(\varphi\). Consequently the past \(\mathcal{F}_t\) and
+        \(\varphi\) are conditionally independent given \(\Phi_t\), \(\Phi\)
+        is a Markov process, and \(\mathbb{E} [\varphi \mid \mathcal{F}_t]
+        =\mathbb{E} [\varphi \mid \Phi_t]\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Since \(J_s Q_t = Q_s KQ_t = J_s CJ_t\),
+    </p>
+    <center>
+      \(\displaystyle \text{Cov} (Z_s, Z_t) = Q_s - J_s Q_t - Q_s J_t + J_s
+      CJ_t = Q_s - Q_s KQ_t =
+Q_s  (1 - J_t), \qquad s \leqslant t.\)
+    </center>
+    <p>
+      For \(s \leqslant t\) put \(Y_s = Z_s - Q_s Q_t^{- 1} Z_t\), where \(Q_s
+      Q_t^{- 1} = e^{- K (1 / s - 1 / t)}\) is a bounded operator. For every
+      \(r \geqslant t\),
+    </p>
+    <center>
+      \(\displaystyle \text{Cov} (Y_s, Z_r) = Q_s  (1 - J_r) - Q_s Q_t^{- 1}
+      Q_t  (1 - J_r) = 0,\)
+    </center>
+    <p>
+      so the Gaussian process \((Y_s)_{s \leqslant t}\) is independent of
+      \((Z_r)_{r \geqslant t}\) and of \(\varphi\). Since \(Q_s Q_t^{- 1} J_t
+      = Q_s K = J_s\),
+    </p>
+    <center>
+      \(\displaystyle \Phi_s = Q_s Q_t^{- 1} \Phi_t + Y_s, \qquad s \leqslant
+      t.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      The past is therefore a function of \(\Phi_t\) and of \(Y\), which is
+      independent of \(\varphi\) and of the future \((\Phi_r)_{r \geqslant
+      t}\). This gives the conditional mean and the deterministic conditional
+      covariance of the past, the conditional independence of the past from
+      \(\varphi\) and the future given \(\Phi_t\), the Markov property, and
+      \(\mathbb{E} [\varphi \mid \mathcal{F}_t] =\mathbb{E} [\varphi \mid
+      \Phi_t]\). Only covariances of Fourier multipliers enter.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-6"><a id="xp:sec:forward"></a>4<span style="margin-left: 1em"></span>Stochastic observables<span style="margin-left: 1em"></span></h2>
+    <p>
+      Following the point of view of stochastic observables [<a href="#bib-BCG26">BCG26</a>],
+      \(\nu\) is studied through the random fields it induces at each
+      resolution \(t\), the observation \(\Phi_t\), the forecast \(\psi_t\)
+      and the force \(F_t\), together with the filtration \((\mathcal{F}_t)\)
+      of the observer. Nothing in this section uses the interaction.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">4.1</class>. </strong><i><a
+        id="xp:def:force"></a>The <em>forecast</em> and the <em>force</em> of the filtered
+        process are</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="xp:eq:force"></a>\(\displaystyle \psi_t =\mathbb{E}
+            [\varphi \mid \mathcal{F}_t], \qquad F_t = C_t^{- 1} 
+(\psi_t -
+            \Phi_t), \qquad u_t = \Sigma_t F_t, \qquad t > 0. \)</td>
+            <td align="right">(4.1)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p>
+      Equivalently \(\psi_t = \Phi_t + C_t F_t\). The force is a random
+      distribution, tested against Schwartz functions through \(\langle h, F_t
+      \rangle = \langle C_t^{- 1} h, \psi_t - \Phi_t \rangle\); the control
+      \(u_t\) is smooth, since \(\Sigma_t C_t^{- 1} = t^{- 1} Ke^{- K / (2 t)}
+      (1 - e^{- K / t})^{- 1}\) is smoothing; the multiplier \(C_t^{- 1} = K
+      (1 - e^{- K / t})^{- 1}\) maps Schwartz functions to Schwartz functions,
+      since \(K \geqslant m^2 > 0\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">4.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Forward equation)
+        </strong></class><a id="xp:prop:forward"></a>Assume Hypothesis <a href="#xp:hyp:M">2.2</a>. There
+        is a cylindrical Brownian motion \(B\), adapted to \((\mathcal{F}_t)\)
+        and with increments independent of the past, such that</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:forward"></a>\(\displaystyle \mathrm{d} \Phi_t =
+          \Gamma_t F_t \mathrm{d} t + \Sigma_t \mathrm{d} B_t =
+\Sigma_t u_t
+          \mathrm{d} t + \Sigma_t \mathrm{d} B_t, \qquad \Phi_0 = 0, \)</td>
+          <td align="right">(4.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>and, per unit volume, \(\mathbb{E} \int_0^T |u_t (0) |^2 \mathrm{d}
+        t < \infty\) for every \(T < \infty\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>The bridge equation.</em> Let
+      \(\mathcal{G}_t\) be generated by \(\varphi\),
+      \(\mathcal{W}^0_{\infty}\) and \((B^0_r)_{r \leqslant t}\), and set
+    </p>
+    <center>
+      \(\displaystyle B^{\varphi}_t = B^0_t - \int_0^t \Sigma_r C_r^{- 1} 
+      (\mathcal{W}^0_{\infty}
+-\mathcal{W}^0_r) \mathrm{d} r.\)
+    </center>
+    <p>
+      For \(r \geqslant s\), \(\mathcal{W}^0_{\infty} -\mathcal{W}^0_r\) has
+      conditional mean \(C_r C_s^{- 1}  (\mathcal{W}^0_{\infty}
+      -\mathcal{W}^0_s)\) given \(\mathcal{G}_s\), and \(B^0_t - B^0_s\) has
+      conditional mean \((\int_s^t \Sigma_r \mathrm{d} r) C_s^{- 1} 
+      (\mathcal{W}^0_{\infty}
+-\mathcal{W}^0_s)\). The two cancel, so
+      \(B^{\varphi}\) is a continuous \(\mathcal{G}\)-martingale with the
+      quadratic variation of a cylindrical Brownian motion: by L&eacute;vy's
+      theorem it is a \(\mathcal{G}\)-Brownian motion, independent of
+      \(\mathcal{G}_0 \ni \varphi\). Differentiating <class style="font-style: normal">(<a href="#xp:eq:filtering">3.1</a>)</class>
+      with \(\partial_t J_t = \Gamma_t K\) and using \(C_t^{- 1}  (1 - J_t) =
+      K\),
+    </p>
+    <center>
+      \(\displaystyle \mathrm{d} \Phi_t = \Gamma_t C_t^{- 1}  (\varphi -
+      \Phi_t) \mathrm{d} t +
+\Sigma_t \mathrm{d} B^{\varphi}_t .\)
+    </center>
+    <p>
+      <em>Innovations.</em> Put \(B_t = B^{\varphi}_t + \int_0^t \Sigma_r
+      C_r^{- 1}  (\varphi - \psi_r)
+\mathrm{d} r\), so that <class style="font-style: normal">(<a
+      href="#xp:eq:forward">4.2</a>)</class> holds. Adaptedness is checked on tests \(h\) with
+      compactly supported Fourier transform, which are dense in \(L^2\): then
+      \(\Sigma_r^{- 1} h = re^{K / 2 r} h\) is Schwartz, and
+    </p>
+    <center>
+      \(\displaystyle \langle B_t - B_{\varepsilon}, h \rangle =
+      \int_{\varepsilon}^t \langle
+\mathrm{d} \Phi_r - \Gamma_r F_r \mathrm{d}
+      r, \Sigma_r^{- 1} h \rangle\)
+    </center>
+    <p>
+      is a functional of \((\Phi_r)_{\varepsilon \leqslant r \leqslant t}\);
+      letting \(\varepsilon \downarrow 0\) shows that \(\langle B_t, h
+      \rangle\) is \(\mathcal{F}_t\)-measurable. The innovation is defined by
+      this formula on such \(h\) and extended to \(L^2\) by isometry, since
+      \(\mathbb{E} \langle B_t, h \rangle^2 = t \|h\|_{L^2}^2\); the drift
+      need not be defined for every \(h \in L^2\). For bounded
+      \(\mathcal{F}_s\)-measurable \(\xi\), \(\mathbb{E} [\xi (B^{\varphi}_t -
+      B^{\varphi}_s)] = 0\) since \(\mathcal{F}_s \subset \mathcal{G}_s\), and
+      \(\mathbb{E} [\xi \Sigma_r C_r^{- 1} (\varphi - \psi_r)] = 0\) for \(r
+      \geqslant s\) by the definition of \(\psi_r\). Thus \(B\) is a
+      continuous \((\mathcal{F}_t)\)-martingale with the same quadratic
+      variation as \(B^{\varphi}\), hence a Brownian motion in that
+      filtration.
+    </p>
+    <p>
+      <em>Energy.</em> By conditional Jensen and \(C_t^{- 1}  (\varphi -
+      \Phi_t) = K \varphi - C_t^{- 1} Z_t\),
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} |u_t (0) |^2 \leqslant 2\mathbb{E} | \langle
+      \varphi, \kappa_t
+\rangle |^2 + 2 (\Gamma_t C_t^{- 2} \mathfrak{C}_t)
+      (0, 0),\)
+    </center>
+    <p style="margin-bottom: 1em">
+      where \(\kappa_t = \Sigma_t K \delta_0\) is a Schwartz function with
+      Gaussian Fourier decay, so the first term is bounded by the weighted
+      moment of Hypothesis <a href="#xp:hyp:M">2.2</a>, and the kernel diagonal equals
+      \(\int t^{- 2}  (m^2 + |k|^2) e^{- 2 (m^2 + |k|^2) / t}  (1 - e^{- (m^2
+      + |k|^2)
+/ t})^{- 1} \mathrm{d} k / (2 \pi)^2\). Both terms are bounded
+      on \((0, T]\); as \(t \to 0\) they vanish faster than any power of
+      \(t\). By stationarity \(\mathbb{E} |u_t (x) |^2\) does not depend on
+      \(x\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">4.3</class>.
+        </strong><i><class style="font-style: normal"><strong>(The force is a martingale)
+        </strong></class><a id="xp:prop:martingale"></a>Assume Hypothesis <a href="#xp:hyp:M">2.2</a>. For
+        \(0 < t < T\) and every Schwartz function \(h\), \(\mathbb{E} [\langle
+        h, F_T \rangle \mid \mathcal{F}_t] = \langle h, F_t
+\rangle\).
+        Consequently \(u_t\) solves the backward equation</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:backward"></a>\(\displaystyle \mathrm{d} u_t = (-
+          t^{- 1} + \frac{K}{2 t^2}) u_t \mathrm{d} t + \Sigma_t
+\mathrm{d}
+          F_t, \)</td>
+          <td align="right">(4.3)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>with the martingale \(F\) not assumed to be a stochastic integral
+        against \(B\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Conditionally on \((\mathcal{F}_t,
+      \varphi)\), the future is the Gaussian bridge from \(\Phi_t\) to
+      \(\varphi\), so \(\mathbb{E} [\Phi_T \mid \mathcal{F}_t, \varphi] =
+      \Phi_t + (Q_T - Q_t) C_t^{-
+1}  (\varphi - \Phi_t)\). Averaging over
+      \(\varphi\) given \(\mathcal{F}_t\) and using the last identity of
+      <class style="font-style: normal">(<a href="#xp:eq:identities">2.1</a>)</class>,
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [\psi_T - \Phi_T \mid \mathcal{F}_t] = \psi_t
+      - \Phi_t - (Q_T -
+Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1} 
+      (\psi_t - \Phi_t) .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Applying \(C_T^{- 1}\) gives the martingale property. The equation for
+      \(u = \Sigma F\) follows from \(\partial_t \Sigma_t \Sigma_t^{- 1} = -
+      t^{- 1} + K / 2 t^2\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">4.4</class>.
+        </strong><i><class style="font-style: normal"><strong>(The innovation free field)
+        </strong></class><a id="xp:prop:innovation"></a>Assume Hypothesis <a href="#xp:hyp:M">2.2</a>, and
+        put \(\mathcal{W}_t = \int_0^t \Sigma_r \mathrm{d} B_r\) with the
+        innovation \(B\) of Proposition <a href="#xp:prop:forward">4.2</a>. Then
+        \((\mathcal{W}_t)\) is a Gaussian scale process adapted to
+        \((\mathcal{F}_t)\), with covariance \(Q_{s \wedge t}\), and
+        \(\mathcal{W}_T -\mathcal{W}_t\) is independent of \(\mathcal{F}_t\)
+        for \(T > t\). As \(t \to \infty\), \(\mathcal{W}_t\) converges almost
+        surely in \(\mathcal{S}'\) to \(\mathcal{W}\), of law \(\mu_C\), and
+        \(\mathcal{W}-\mathcal{W}_t\) is independent of \(\mathcal{F}_t\). The
+        fields</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:Xi"></a>\(\displaystyle \Xi_t = \Phi_t
+          -\mathcal{W}_t = \int_0^t \Gamma_r F_r \mathrm{d} r \)</td>
+          <td align="right">(4.4)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>are smooth, and \(\Xi_t \to \Xi = \varphi -\mathcal{W}\) in
+        \(\mathcal{S}'\) almost surely. Thus</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:split"></a>\(\displaystyle \varphi =\mathcal{W}+
+          \Xi, \)</td>
+          <td align="right">(4.5)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>the innovation free field plus the scale potential of the
+        force.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(B\) is a cylindrical Brownian motion in
+      \((\mathcal{F}_t)\) with increments independent of the past (Proposition
+      <a href="#xp:prop:forward">4.2</a>), so \(\mathcal{W}_t\) is a centred Gaussian process
+      with covariance \(\int_0^{s \wedge t} \Gamma_r \mathrm{d} r = Q_{s
+      \wedge t}\), adapted, with increments independent of the past. It is a
+      martingale bounded in \(L^2\) with values in \(\mathcal{H}^{-
+      \varepsilon}_q\) for every \(\varepsilon > 0\), since \(C\) has a
+      locally integrable kernel; it converges almost surely, and the limit is
+      Gaussian with covariance \(C\). Integrating <class style="font-style: normal">(<a href="#xp:eq:forward">4.2</a>)</class>
+      from \(0\) gives <class style="font-style: normal">(<a href="#xp:eq:Xi">4.4</a>)</class> tested against
+      Schwartz functions; \(\Phi_t = J_t \varphi + Z_t\) and \(\mathcal{W}_t\)
+      are smooth, and so is the integrand \(\Gamma_r F_r = \Sigma_r u_r\).
+      Finally \(\Phi_t \to \varphi\) because \(J_t \varphi \to \varphi\) and
+      \(Z_t \to 0\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The decomposition <class style="font-style: normal">(<a href="#xp:eq:split">4.5</a>)</class> is intrinsic:
+      it is defined by \(\nu\) and the filtering alone, its Gaussian part is a
+      free field whose fine scales are independent of the past, and its
+      remainder is adapted at every scale. It is the analogue, in the
+      observables, of the Da Prato&ndash;Debussche decomposition of a solution
+      into the solution of the linear equation and a remainder [<a href="#bib-DPD03">DPD03</a>].
+      The force itself is intrinsic but implicit: it is defined through the
+      conditional expectation <class style="font-style: normal">(<a href="#xp:eq:force">4.1</a>)</class>, and
+      the equation satisfied by \(\nu\) must make it explicit.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">4.5</class>. </strong><i><class
+        style="font-style: normal"><strong>(Chaos of the innovation) </strong></class><a id="xp:lem:chaos"></a>Let
+        \(0 < \alpha^2 < 8 \pi\) and \(\mathcal{M}=\mathcal{M} (\mathcal{W})\)
+        the chaos of the innovation free field (Fact <a href="#xp:fact:gmc">2.1</a>). Then
+        \(\mathcal{M}\) is \(\mathcal{F}_{\infty}\)-measurable, the triple
+        \((\Phi, B, \mathcal{M})\) is jointly stationary, and for every \(t >
+        0\) and continuous compactly supported \(f\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:chaos-forecast"></a>\(\displaystyle \mathbb{E} [\langle f,
+          \mathcal{M} \rangle \mid \mathcal{F}_t] = \int f (x)
+a_t e^{\alpha
+          \mathcal{W}_t (x)} \mathrm{d} x. \)</td>
+          <td align="right">(4.6)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>In particular \(a_t e^{\alpha \mathcal{W}_t} \mathrm{d} x \to
+        \mathcal{M}\) in \(L^1\) against every such \(f\), as \(t \to
+        \infty\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(\mathcal{W}\) is
+      \(\mathcal{F}_{\infty}\)-measurable as the limit of adapted fields,
+      hence so is \(\mathcal{M}\), and joint stationarity follows from that of
+      \((\Phi, B)\), the innovation being a functional of \(\Phi\) that
+      commutes with translations. Write \(\mathcal{W}=\mathcal{W}_t
+      +\mathcal{W}_t^{>}\) with \(\mathcal{W}_t^{>}\) independent of
+      \(\mathcal{F}_t\) and of covariance \(C - Q_t\). Then
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [e^{\alpha \rho_n \mathcal{W}(x) - \alpha^2
+      c_n / 2} \mid
+\mathcal{F}_t] = e^{\alpha \rho_n \mathcal{W}_t (x) -
+      \alpha^2  (\rho_n Q_t
+\rho_n) (0) / 2},\)
+    </center>
+    <p style="margin-bottom: 1em">
+      which converges to \(a_t e^{\alpha \mathcal{W}_t (x)}\) locally
+      uniformly as \(n \to \infty\), since \(\mathcal{W}_t\) is smooth.
+      Conditional expectation is continuous in \(L^1\), so Fact <a href="#xp:fact:gmc">2.1</a>
+      gives <class style="font-style: normal">(<a href="#xp:eq:chaos-forecast">4.6</a>)</class>. The last statement is
+      the martingale convergence theorem, since \(\langle f, \mathcal{M}
+      \rangle\) is \(\mathcal{F}_{\infty}\)-measurable and integrable.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-7"><a id="xp:sec:terminal"></a>5<span style="margin-left: 1em"></span>The Dyson&ndash;Schwinger equation
+    and the comparison principle<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">5.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(Dyson&ndash;Schwinger equation)
+        </strong></class><a id="xp:hyp:DS"></a>Let \(\rho\), \(\rho_n\) and \(c_n\) be as
+        in Fact <a href="#xp:fact:gmc">2.1</a>, for a fixed \(\rho\), and</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle F_n (\varphi) = - \lambda \alpha e^{- \alpha^2 c_n /
+          2} \rho_n \ast e^{\alpha
+\rho_n \ast \varphi},\)
+        </center></i>
+      </p>
+      <p>
+        <i>the force of the mollified potential \(\lambda e^{- \alpha^2 c_n /
+        2}  \int e^{\alpha \rho_n \ast \varphi} \mathrm{d}
+x\). Assume
+        \(\mathbb{E}_{\nu} e^{\alpha \rho_n \ast \varphi (0)} < \infty\) for
+        every \(n\). For every cylindrical \(G\) and every smooth compactly
+        supported \(h\) the limit \(\ell_h (G) = \lim_{n \to \infty}
+        \mathbb{E}_{\nu} [G (\varphi) \langle h, F_n
+(\varphi) \rangle]\)
+        exists and</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="xp:eq:DS"></a>\(\displaystyle \mathbb{E}_{\nu}
+            [\mathrm{D}_h G (\varphi)] =\mathbb{E}_{\nu} [G (\varphi)
+\langle
+            h, K \varphi \rangle] - \ell_h (G) . \)</td>
+            <td align="right">(5.1)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p>
+      The limit is taken after the average, and no random measure \(:
+      e^{\alpha \varphi} :\) is assumed. For every \(\nu\) with Hypothesis <a
+      href="#xp:hyp:M">2.2</a> write
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="xp:eq:ell-nu"></a>\(\displaystyle \ell^{\nu}_h (G)
+        =\mathbb{E}_{\nu} [G (\varphi) \langle h, K \varphi \rangle
+        -
+\mathrm{D}_h G (\varphi)], \)</td>
+        <td align="right">(5.2)</td>
+      </tr>
+    </table>
+    <p>
+      so that <class style="font-style: normal">(<a href="#xp:eq:DS">5.1</a>)</class> reads \(\ell^{\nu} =
+      \ell\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">5.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Terminal identification) </strong></class><a id="xp:thm:terminal"></a>Assume
+        Hypothesis <a href="#xp:hyp:M">2.2</a>. Let \(0 < s_1 < \cdots < s_n = t\), let
+        \(g = g (\Phi_{s_1}, \ldots, \Phi_{s_n})\) be cylindrical in each
+        argument, and put \(G (\varphi) =\mathbb{E} [g \mid \varphi]\). Then
+        \(G\) is cylindrical and, for every Schwartz function \(h\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:terminal-any"></a>\(\displaystyle \mathbb{E} [g \langle
+          h, F_t \rangle] = \ell^{\nu}_h (G) . \)</td>
+          <td align="right">(5.3)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>If \(\nu\) satisfies Hypothesis <a href="#xp:hyp:DS">5.1</a> and \(h\) is
+        smooth and compactly supported, then</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:terminal-DS"></a>\(\displaystyle \mathbb{E} [g \langle
+          h, F_t \rangle] = \lim_{n \to \infty} \mathbb{E} [g
+\langle h, F_n
+          (\varphi) \rangle], \)</td>
+          <td align="right">(5.4)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>that is, at every scale the force martingale has, against the past,
+        the averages of the regularized exponential with the limit taken after
+        the average.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Lemma <a href="#xp:lem:conditional">3.2</a>, \(G (\varphi)
+      =\mathbb{E}_Z g (J_{s_1} \varphi + Z_{s_1}, \ldots)\) depends on
+      \(\varphi\) through the pairings \(\langle \varphi, J_{s_i} e \rangle\)
+      with the Schwartz functions \(e\) of \(g\), and \(\mathrm{D}_h G
+      =\mathbb{E} [\sum_i \mathrm{D}_{J_{s_i} h}^{(i)} g \mid
+\varphi]\),
+      where \(\mathrm{D}^{(i)}\) differentiates the \(i\)-th argument. Since
+      \(g\) is \(\mathcal{F}_t\)-measurable and \(\psi_t =\mathbb{E} [\varphi
+      \mid \mathcal{F}_t]\), the first identity of <class style="font-style: normal">(<a href="#xp:eq:identities">2.1</a>)</class>
+      gives
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [g \langle h, F_t \rangle] =\mathbb{E} [g
+      \langle C_t^{- 1} h,
+\varphi - \Phi_t \rangle] =\mathbb{E} [g \langle h,
+      K \varphi \rangle]
+-\mathbb{E} [g \langle C_t^{- 1} h, Z_t \rangle] .\)
+    </center>
+    <p>
+      Conditionally on \(\varphi\), Gaussian integration by parts in \(Z\) and
+      the third identity of <class style="font-style: normal">(<a href="#xp:eq:identities">2.1</a>)</class> give
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [g \langle C_t^{- 1} h, Z_t \rangle \mid
+      \varphi] = \sum_i
+\mathbb{E} [\mathrm{D}^{(i)}_{(Q_{s_i} - Q_{s_i} KQ_t)
+      C_t^{- 1} h} g \mid
+\varphi] = \mathrm{D}_h G (\varphi) .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      This proves <class style="font-style: normal">(<a href="#xp:eq:terminal-any">5.3</a>)</class>; <class style="font-style: normal">(<a
+      href="#xp:eq:terminal-DS">5.4</a>)</class> is <class style="font-style: normal">(<a href="#xp:eq:DS">5.1</a>)</class>
+      applied to \(G\), since \(\mathbb{E} [G \langle h, F_n (\varphi)
+      \rangle] =\mathbb{E} [g \langle h, F_n
+(\varphi) \rangle]\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      At every finite scale the equation is exact in the observables: the
+      intrinsic force \(F_t\) is a random distribution and no regulator
+      appears in <class style="font-style: normal">(<a href="#xp:eq:terminal-any">5.3</a>)</class>. The regulator
+      survives only in <class style="font-style: normal">(<a href="#xp:eq:terminal-DS">5.4</a>)</class>, the averaged
+      terminal value of the martingale \(F\), and only against observables of
+      a fixed scale.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">5.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Comparison principle) </strong></class><a id="xp:thm:comparison"></a>Assume
+        Hypotheses <a href="#xp:hyp:M">2.2</a> and <a href="#xp:hyp:DS">5.1</a>. Then:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              for every \(t > 0\), almost surely, \(F_t \leqslant 0\) is a
+              nonpositive Radon measure, with \(\mathbb{E} \langle h, F_t
+              \rangle = m^2  \bar{\varphi}  \int h\), where \(\bar{\varphi}
+              \leqslant 0\) is the mean of the field, \(\mathbb{E} \langle h,
+              \varphi \rangle = \bar{\varphi}  \int h\);
+            </p>
+          </li>
+          <li>
+            <p>
+              the smooth fields \(\Xi_t\) are nonpositive and nonincreasing in
+              \(t\), and their pointwise limit, which we denote again by
+              \(\Xi\), is an upper semicontinuous function with values in \([-
+              \infty, 0]\), locally integrable, and equal to \(\varphi
+              -\mathcal{W}\) as a distribution;
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\varphi \leqslant \mathcal{W}\), and \(e^{\alpha \Phi_t}
+              \leqslant e^{\alpha \mathcal{W}_t}\) pointwise for every \(t\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Sign.</em> Let \(\xi \geqslant 0\) be
+      a cylindrical observable of \((\Phi_r)_{r \leqslant t}\) and \(h
+      \geqslant 0\) smooth and compactly supported. Then \(G_{\xi} =\mathbb{E}
+      [\xi \mid \varphi] \geqslant 0\), and \(F_n \leqslant 0\), so \(\ell_h
+      (G_{\xi}) \leqslant 0\). By Theorem <a href="#xp:thm:terminal">5.2</a> (adding \(\Phi_t\)
+      as a dummy argument) and <class style="font-style: normal">(<a href="#xp:eq:DS">5.1</a>)</class>,
+      \(\mathbb{E} [\xi \langle h, F_t \rangle] = \ell_h (G_{\xi}) \leqslant
+      0\). The variable \(X = \langle h, F_t \rangle\) is integrable and
+      \(\mathcal{F}_t\)-measurable. For \(A \in \mathcal{F}_t\) there are
+      cylindrical observables \(0 \leqslant \xi_k \leqslant 1\) converging to
+      \(1_A\) in probability, so by dominated convergence along a subsequence
+      \(\mathbb{E} [1_A X] \leqslant 0\); hence \(X \leqslant 0\) almost
+      surely. Taking a countable family of nonnegative \(h\), dense among
+      nonnegative tests in the \(H^a\) topology in which \(F_t\) is
+      continuous, gives \(F_t \leqslant 0\). For the mean, Theorem <a href="#xp:thm:terminal">5.2</a>
+      with \(g = 1\) gives \(\mathbb{E} \langle h, F_t \rangle = \ell^{\nu}_h
+      (1) =\mathbb{E} \langle Kh,
+\varphi \rangle = m^2  \bar{\varphi}  \int
+      h\), which is \(\leqslant 0\) for \(h \geqslant 0\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>The scale potential.</em> The filtration is countably generated,
+      \(\mathcal{F}_t = \sigma (\langle \Phi_r, e_j \rangle : r \in \mathbb{Q}
+      \cap
+[0, t], j \in \mathbb{N})\) for a countable dense family \((e_j)\),
+      since \(t \mapsto \Phi_t\) is continuous; this was used in the
+      approximation of \(1_A\). Taking a jointly measurable version of \((r,
+      \omega) \mapsto F_r\), Fubini gives, almost surely, \(F_r \leqslant 0\)
+      for almost every \(r\), which is what enters <class style="font-style: normal">(<a href="#xp:eq:Xi">4.4</a>)</class>.
+      The kernel of \(\Gamma_r\) is positive, so \(\Gamma_r F_r (x) = \langle
+      \Gamma_r (x - \cdot), F_r \rangle \leqslant 0\), for almost every \(r\),
+      and by <class style="font-style: normal">(<a href="#xp:eq:Xi">4.4</a>)</class> \(\Xi_t\) is nonpositive
+      and nonincreasing in \(t\), for all \(t\) simultaneously. Its pointwise
+      limit is an infimum of continuous functions, hence upper semicontinuous.
+      For \(\chi \geqslant 0\), monotone convergence gives \(\langle \chi,
+      \Xi_t \rangle \to \int \chi \Xi\), while \(\langle \chi, \Xi_t \rangle
+      \to \langle \chi, \varphi -\mathcal{W} \rangle\) by Proposition <a href="#xp:prop:innovation">4.4</a>;
+      the limit is finite, so \(\Xi\) is locally integrable and equals
+      \(\varphi -\mathcal{W}\). The last item follows from \(\Phi_t
+      =\mathcal{W}_t + \Xi_t\) and \(\Xi_t \leqslant 0\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      This is the maximum principle of the equation \(K \varphi + \lambda
+      \alpha : e^{\alpha \varphi} : = \xi\): the solution lies below the
+      solution \(C \xi\) of the linear equation. Here it is stated for the
+      measure, with the innovation free field in place of \(C \xi\), and it
+      holds without any regularity of \(\nu\). The function \(- \Xi\) is the
+      increasing limit of the continuous functions \(- \Xi_t = \int_0^t
+      \Gamma_r  (- F_r) \mathrm{d} r\), superpositions of potentials of the
+      nonnegative measures \(- F_r\); it is lower semicontinuous, like the
+      potential of a positive measure in classical potential theory. This
+      heat-scale version of \(\Xi\) is defined at every point, and from now on
+      \(\Xi\) denotes it. The choice matters: the chaos below is singular with
+      respect to Lebesgue measure, so its products with functions of \(\Xi\)
+      depend on the version.
+    </p>
+    <h2 id="auto-8"><a id="xp:sec:matching"></a>6<span style="margin-left: 1em"></span>Germs, matching and the observable
+    equation<span style="margin-left: 1em"></span></h2>
+    <p>
+      The force is implicit. A function of the observation at scale \(t\) is a
+      candidate for it; the simplest is the <em>bare germ</em> \(\Pi_t
+      (\Phi_t) = - \lambda \alpha a_t e^{\alpha \Phi_t}\), the Wick
+      exponential of the observation. It has two properties that the
+      sine&ndash;Gordon germ lacks. It is monotone:
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="xp:eq:monotone"></a>\(\displaystyle (\varphi_1 - \varphi_2) 
+        (\Pi_t (\varphi_1) - \Pi_t (\varphi_2)) = - \lambda
+a_t \alpha
+        (\varphi_1 - \varphi_2)  (e^{\alpha \varphi_1} - e^{\alpha
+\varphi_2})
+        \leqslant 0 \)</td>
+        <td align="right">(6.1)</td>
+      </tr>
+    </table>
+    <p>
+      pointwise, for smooth \(\varphi_1, \varphi_2\). And it is exactly
+      coherent along the free field: \(V_t\) solves \(\partial_t V_t +
+      \tfrac{1}{2} \text{Tr} (\Gamma_t \mathrm{D}^2 V_t) = 0\), so \(\Pi_t
+      (\mathcal{W}_t)\) is a martingale, and along \(\nu\) its forecasts
+      converge monotonically, as the next lemma shows.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">6.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(The bare germ) </strong></class><a id="xp:lem:germ"></a>Assume
+        Hypotheses <a href="#xp:hyp:M">2.2</a> and <a href="#xp:hyp:DS">5.1</a>. For every \(T > 0\),
+        as random measures,</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:germ"></a>\(\displaystyle \Pi_T (\Phi_T) = -
+          \lambda \alpha \mathbb{E} [e^{\alpha \Xi_T} \mathcal{M}
+\mid
+          \mathcal{F}_T] . \)</td>
+          <td align="right">(6.2)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>Consequently, for \(t \leqslant T\), bounded
+        \(\mathcal{F}_t\)-measurable \(\xi\) and continuous compactly
+        supported \(h\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:germ-limit"></a>\(\displaystyle \lim_{T \to \infty}
+          \mathbb{E} [\xi \langle h, \Pi_T (\Phi_T) \rangle]
+=\mathbb{E} [\xi
+          \langle h, \mathfrak{F} \rangle], \qquad \mathfrak{F}= -
+\lambda
+          \alpha e^{\alpha \Xi} \mathcal{M}, \)</td>
+          <td align="right">(6.3)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>and for \(\xi, h \geqslant 0\) the convergence is monotone.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Theorem <a href="#xp:thm:comparison">5.3</a>, \(\Phi_T
+      =\mathcal{W}_T + \Xi_T\) with \(\Xi_T\) continuous,
+      \(\mathcal{F}_T\)-measurable and nonpositive, so \(e^{\alpha \Xi_T} h\)
+      is a bounded continuous compactly supported \(\mathcal{F}_T\)-measurable
+      test, and <class style="font-style: normal">(<a href="#xp:eq:germ">6.2</a>)</class> follows from Lemma <a
+      href="#xp:lem:chaos">4.5</a>: on a compact set \(A\) containing the support of \(h\),
+      approximate \(k = he^{\alpha \Xi_T}\) uniformly by \(k_N = \sum_j k
+      (x_j) \theta_j\) with a partition of unity \((\theta_j)\) of mesh \(1 /
+      N\), whose coefficients are bounded and \(\mathcal{F}_T\)-measurable;
+      the identity holds for \(k_N\) by <class style="font-style: normal">(<a href="#xp:eq:chaos-forecast">4.6</a>)</class>,
+      and the errors are bounded by \(\|k - k_N \|_{\infty}\) times
+      \(\mathcal{M} (A)\) and times \(\int_A a_T e^{\alpha \mathcal{W}_T}
+      \mathrm{d} x\), both integrable. Hence \(\mathbb{E} [\xi \langle h,
+      \Pi_T (\Phi_T) \rangle] = - \lambda \alpha
+\mathbb{E} [\xi \langle
+      he^{\alpha \Xi_T}, \mathcal{M} \rangle]\). As \(T \to \infty\),
+      \(e^{\alpha \Xi_T}\) decreases to \(e^{\alpha \Xi}\) at every point,
+      with \(e^{- \infty} = 0\), and is bounded by one; since \(\mathbb{E}
+      \langle |h|, \mathcal{M} \rangle < \infty\), dominated convergence gives
+      <class style="font-style: normal">(<a href="#xp:eq:germ-limit">6.3</a>)</class>, monotonically when \(\xi, h
+      \geqslant 0\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">6.2</class>. </strong><i><a
+        id="xp:def:obs"></a>A measure \(\nu\) with Hypotheses <a href="#xp:hyp:M">2.2</a> and <a
+        href="#xp:hyp:DS">5.1</a> satisfies the <em>observable Dyson&ndash;Schwinger
+        equation</em> if</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:obs"></a>\(\displaystyle F_t =\mathbb{E}
+          [\mathfrak{F} \mid \mathcal{F}_t], \qquad \mathfrak{F}= -
+\lambda
+          \alpha e^{\alpha \Xi} \mathcal{M} (\mathcal{W}), \)</td>
+          <td align="right">(6.4)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>for every \(t > 0\), that is \(\mathbb{E} [\xi \langle h, F_t
+        \rangle] =\mathbb{E} [\xi \langle h,
+\mathfrak{F} \rangle]\) for
+        bounded \(\mathcal{F}_t\)-measurable \(\xi\) and smooth compactly
+        supported \(h\).</i>
+      </p>
+    </div>
+    <p>
+      The random measure \(\mathfrak{F}\) is the force of the Wick exponential
+      of the field, Wick ordered relative to its innovation free field:
+      \(e^{\alpha \Xi} \mathcal{M} (\mathcal{W})\) is what we define as \(:
+      e^{\alpha \varphi} :\) for \(\varphi =\mathcal{W}+ \Xi\), with the
+      heat-scale version of \(\Xi\); under Hypothesis <a href="#xp:hyp:R">6.4</a> below
+      it coincides with the limit of the mollified Wick exponentials, for
+      every mollifier (Theorem <a href="#xp:thm:dpd">6.5</a>), and without it this is a
+      choice (Section <a href="#xp:sec:open">11</a>, item 2). In all cases \(|\mathfrak{F}|
+      \leqslant \lambda \alpha \mathcal{M}\). The definition is not circular:
+      \(\Xi\) is defined from the force by <class style="font-style: normal">(<a href="#xp:eq:Xi">4.4</a>)</class>,
+      and <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class> is a self-consistency
+      condition on the force. Hypothesis <a href="#xp:hyp:DS">5.1</a> enters only through
+      Theorem <a href="#xp:thm:comparison">5.3</a>, the sign and the version of \(\Xi\), and its
+      mollifier plays no role afterwards. With Propositions <a href="#xp:prop:forward">4.2</a>
+      and <a href="#xp:prop:martingale">4.3</a>, the observable equation says that the record
+      \((\Phi, F, B)\) solves the forward&ndash;backward system
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="xp:eq:fbsde"></a>\(\displaystyle \mathrm{d} \Phi_t =
+        \Gamma_t F_t \mathrm{d} t + \Sigma_t \mathrm{d} B_t, \quad
+\Phi_0 = 0,
+        \qquad F_t =\mathbb{E} [- \lambda \alpha : e^{\alpha
+\Phi_{\infty}} :
+        \mid \mathcal{F}_t], \)</td>
+        <td align="right">(6.5)</td>
+      </tr>
+    </table>
+    <p>
+      whose terminal condition is the Wick exponential of the terminal value
+      \(\Phi_{\infty} = \varphi\). The Euclidean field is the terminal value
+      of a solution of this system.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">6.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Matching and the observable equation)
+        </strong></class><a id="xp:thm:matching"></a>Assume Hypotheses <a href="#xp:hyp:M">2.2</a> and <a
+        href="#xp:hyp:DS">5.1</a>. The following are equivalent:</i>
+      </p>
+      <i><ol>
+        <li>
+          <p>
+            \(\nu\) satisfies the observable Dyson&ndash;Schwinger equation
+            <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>;
+          </p>
+        </li>
+        <li>
+          <p>
+            the intrinsic force matches the bare germ against observables of
+            fixed scales: \(\lim_{T \to \infty} \mathbb{E} [\xi \langle h, F_T
+            - \Pi_T (\Phi_T) \rangle] =
+0\) for every \(t\), bounded
+            \(\mathcal{F}_t\)-measurable \(\xi\) and smooth compactly
+            supported \(h\);
+          </p>
+        </li>
+        <li>
+          <p>
+            the regularized force matches the bare germ: \(\lim_{T \to \infty}
+            \lim_{n \to \infty} \mathbb{E} [\xi \langle h, F_n
+(\varphi) -
+            \Pi_T (\Phi_T) \rangle] = 0\) for every \(t\), every cylindrical
+            observable \(\xi\) of \((\Phi_r)_{r \leqslant t}\) and smooth
+            compactly supported \(h\).
+          </p>
+        </li>
+      </ol></i>
+      <p style="margin-bottom: 1em">
+        <i>In that case the error of the bare germ \(R_T = F_T - \Pi_T
+        (\Phi_T)\) is a nonnegative measure, and \(\mathbb{E} \langle h, R_T
+        \rangle \to 0\) for every nonnegative continuous compactly supported
+        \(h\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>For \(\xi\) bounded and
+      \(\mathcal{F}_t\)-measurable and \(T \geqslant t\), the martingale
+      property gives \(\mathbb{E} [\xi \langle h, F_T \rangle] =\mathbb{E}
+      [\xi \langle h, F_t
+\rangle]\), and Lemma <a href="#xp:lem:germ">6.1</a> gives
+    </p>
+    <center>
+      \(\displaystyle \lim_{T \to \infty} \mathbb{E} [\xi \langle h, F_T -
+      \Pi_T (\Phi_T) \rangle]
+=\mathbb{E} [\xi \langle h, F_t \rangle]
+      -\mathbb{E} [\xi \langle h,
+\mathfrak{F} \rangle] .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      So item 2 is item 1. For a cylindrical observable \(\xi\) of the past at
+      scale \(t \leqslant T\), Theorem <a href="#xp:thm:terminal">5.2</a> at scale \(T\) and
+      <class style="font-style: normal">(<a href="#xp:eq:DS">5.1</a>)</class> give \(\mathbb{E} [\xi \langle
+      h, F_T \rangle] = \lim_n \mathbb{E} [\xi \langle h,
+F_n (\varphi)
+      \rangle]\), so item 3 is item 2 restricted to cylindrical observables.
+      The restriction is harmless: both \(\langle h, F_t \rangle\) and
+      \(\langle h, \mathfrak{F} \rangle\) are integrable, and a bounded
+      \(\mathcal{F}_t\)-measurable \(\xi\) is the limit in probability of
+      uniformly bounded cylindrical observables, so the identity \(\mathbb{E}
+      [\xi \langle h, F_t \rangle] =\mathbb{E} [\xi \langle h,
+\mathfrak{F}
+      \rangle]\) extends by dominated convergence. Finally, under <class
+      style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class> and by <class style="font-style: normal">(<a href="#xp:eq:germ">6.2</a>)</class>,
+      \(R_T = \lambda \alpha \mathbb{E} [(e^{\alpha \Xi_T} -
+      e^{\alpha
+\Xi})\mathcal{M} \mid \mathcal{F}_T]\), and \(e^{\alpha \Xi_T}
+      \geqslant e^{\alpha \Xi}\); the last statement is dominated convergence
+      as in Lemma <a href="#xp:lem:germ">6.1</a>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      Unlike sine&ndash;Gordon, no coherent germ beyond the bare one is
+      needed, and no uniformity over tests of the resolution of the scale: the
+      forecasts of the bare germ converge monotonically by themselves (Lemma
+      <a href="#xp:lem:germ">6.1</a>), and matching against observables of fixed scales
+      suffices. The error of the bare germ has a sign; it is driven by the
+      fine-scale part \(\Xi - \Xi_T \leqslant 0\) of the scale potential,
+      which the observation at scale \(T\) has not yet seen.
+    </p>
+    <h3 id="auto-9"><a id="xp:sec:dpd"></a>6.1<span style="margin-left: 1em"></span>The Da Prato&ndash;Debussche
+    regime<span style="margin-left: 1em"></span></h3>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">6.4</class>.
+        </strong><i><class style="font-style: normal"><strong>(Continuous scale potential)
+        </strong></class><a id="xp:hyp:R"></a>Under Hypotheses <a href="#xp:hyp:M">2.2</a> and <a
+        href="#xp:hyp:DS">5.1</a>, the scale potential \(\Xi\) of Theorem <a href="#xp:thm:comparison">5.3</a>
+        is finite and continuous, almost surely; equivalently, by Dini's
+        theorem, \(\Xi_t\) converges to a finite limit locally uniformly.</i>
+      </p>
+    </div>
+    <p>
+      This is a regularity property of the remainder of the decomposition
+      <class style="font-style: normal">(<a href="#xp:eq:split">4.5</a>)</class>, and it plays the role of the
+      regularity of the remainder in the Da Prato&ndash;Debussche argument [<a
+      href="#bib-DPD03">DPD03</a>]: the nonlinearity of the Gaussian part is defined
+      probabilistically, as the chaos \(\mathcal{M}\), and its product with
+      the function \(e^{\alpha \Xi}\) of the remainder is a product of a
+      measure with a continuous function. Here only continuity is needed,
+      because the chaos is a positive measure. Unlike in the Da
+      Prato&ndash;Debussche argument, where the regularity of the remainder is
+      proved from the equation by a fixed point, here it is assumed.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">6.5</class>. </strong><i><class
+        style="font-style: normal"><strong>(From the Dyson&ndash;Schwinger equation to the FBSDE)
+        </strong></class><a id="xp:thm:dpd"></a>Let \(0 < \alpha^2 < 8 \pi\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              If \(\nu\) satisfies Hypotheses <a href="#xp:hyp:M">2.2</a>, <a href="#xp:hyp:DS">5.1</a>
+              and <a href="#xp:hyp:R">6.4</a>, then it satisfies the observable equation
+              <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>, and \(\ell_h (G)
+              =\mathbb{E} [G (\varphi) \langle h, \mathfrak{F} \rangle]\).
+            </p>
+          </li>
+          <li>
+            <p>
+              <em>Independence of the mollifier.</em> If \(\nu\) satisfies
+              Hypotheses <a href="#xp:hyp:M">2.2</a>, <a href="#xp:hyp:DS">5.1</a> and <a href="#xp:hyp:R">6.4</a>,
+              then it satisfies Hypothesis <a href="#xp:hyp:DS">5.1</a> for every
+              mollifier \(\rho'\) as in Fact <a href="#xp:fact:gmc">2.1</a>, with the same
+              limit \(\ell\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Convergence of the regularized
+      force.</em> Let \(h\) be smooth and compactly supported. By <class
+      style="font-style: normal">(<a href="#xp:eq:split">4.5</a>)</class>, \(\rho_n \ast \varphi = \rho_n \ast
+      \mathcal{W}+ \rho_n \ast \Xi\), so
+    </p>
+    <center>
+      \(\displaystyle \langle h, F_n (\varphi) \rangle = - \lambda \alpha
+      \langle g_n, \mathcal{M}_n
+\rangle, \qquad g_n = (\rho_n \ast h)
+      e^{\alpha \rho_n \ast \Xi},\)
+    </center>
+    <p>
+      with \(\mathcal{M}_n\) the mollified chaos of \(\mathcal{W}\) of Fact <a
+      href="#xp:fact:gmc">2.1</a>. By Hypothesis <a href="#xp:hyp:R">6.4</a>, \(g_n \to g = he^{\alpha
+      \Xi}\) uniformly, with supports in a fixed compact set \(A\), and \(|g_n
+      | \leqslant \|h\|_{\infty} 1_A\) since \(\Xi \leqslant 0\). Along a
+      subsequence, \(\langle f, \mathcal{M}_n \rangle \to \langle f,
+      \mathcal{M} \rangle\) almost surely for every \(f\) in a countable dense
+      subset of the continuous functions on a neighbourhood of \(A\), and
+      hence for every continuous \(f\) there; with \(| \langle g_n - g,
+      \mathcal{M}_n \rangle | \leqslant \|g_n - g\|_{\infty}
+\mathcal{M}_n
+      (A)\) this gives \(\langle g_n, \mathcal{M}_n \rangle \to \langle g,
+      \mathcal{M} \rangle\) almost surely along a further subsequence of every
+      subsequence, hence in probability. The bound \(| \langle g_n,
+      \mathcal{M}_n \rangle | \leqslant \|h\|_{\infty}  \langle
+      \psi,
+\mathcal{M}_n \rangle\), with a continuous \(\psi \geqslant 1_A\),
+      and the \(L^1\) convergence of \(\langle \psi, \mathcal{M}_n \rangle\)
+      give uniform integrability. Hence \(\langle h, F_n (\varphi) \rangle \to
+      \langle h, \mathfrak{F} \rangle\) in \(L^1\), for every mollifier.
+    </p>
+    <p>
+      <em>Item 1.</em> For a bounded random variable \(Y\), \(\mathbb{E} [Y
+      \langle h, F_n (\varphi) \rangle] \to \mathbb{E} [Y \langle
+      h,
+\mathfrak{F} \rangle]\). With \(Y = G (\varphi)\) this identifies
+      \(\ell_h (G)\). For a cylindrical observable \(g\) of the past at scale
+      \(t\), since \(F_n (\varphi)\) is a function of \(\varphi\),
+      \(\mathbb{E} [G_g \langle h, F_n (\varphi) \rangle] =\mathbb{E} [g
+      \langle h,
+F_n (\varphi) \rangle]\), and Theorem <a href="#xp:thm:terminal">5.2</a> gives
+      \(\mathbb{E} [g \langle h, F_t \rangle] =\mathbb{E} [g \langle h,
+      \mathfrak{F}
+\rangle]\). By the density argument in the proof of Theorem
+      <a href="#xp:thm:matching">6.3</a> this is <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 2.</em> For a mollifier \(\rho'\), with forces \(F'_n\), the
+      first step gives \(\mathbb{E} [G (\varphi) \langle h, F'_n (\varphi)
+      \rangle] \to \mathbb{E} [G
+(\varphi) \langle h, \mathfrak{F} \rangle] =
+      \ell_h (G) = \ell^{\nu}_h (G)\), by item 1 and <class style="font-style: normal">(<a href="#xp:eq:DS">5.1</a>)</class>.
+      The exponential moments hold since \(e^{\alpha \rho'_n \ast \varphi}
+      \leqslant e^{\alpha \rho'_n \ast \mathcal{W}}\), because \(\Xi \leqslant
+      0\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-10"><a id="xp:sec:uniqueness"></a>7<span style="margin-left: 1em"></span>The monotone FBSDE and
+    uniqueness<span style="margin-left: 1em"></span></h2>
+    <p>
+      Two solutions are compared by driving them with the same innovation, as
+      in the coupling of the sine&ndash;Gordon account, but the curvature term
+      that required a reference potential and a small coupling there is
+      replaced by the monotonicity <class style="font-style: normal">(<a href="#xp:eq:monotone">6.1</a>)</class> of
+      the interaction. The following identity holds for every pair of measures
+      with second moments.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">7.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(Coupling identity)
+        </strong></class><a id="xp:prop:coupling"></a>Let \(\nu^1, \nu^2\) satisfy Hypothesis <a
+        href="#xp:hyp:M">2.2</a>, with scale filterings \(\Phi^i\), innovations \(B^i\)
+        and forces \(F^i\). There is a joint construction in which \(B^1 = B^2
+        = B\), \(B\) is a cylindrical Brownian motion in the joint filtration
+        \(\mathcal{H}_t =\mathcal{F}^1_t \vee \mathcal{F}^2_t\), each \(F^i\)
+        is a \(\mathcal{H}\)-martingale, and the construction is jointly
+        stationary. With \(d = \Phi^1 - \Phi^2\) and \(f = F^1 - F^2\), for
+        every \(T < \infty\) there is \(e_T\) with \(\mathbb{E} \langle \chi
+        d_T, f_T \rangle = e_T  \int \chi\) for every smooth compactly
+        supported \(\chi\), and, per unit volume,</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="xp:eq:coupling"></a>\(\displaystyle \mathbb{E} \int_0^T |
+            \Sigma_t f_t (0) |^2 \mathrm{d} t = e_T . \)</td>
+            <td align="right">(7.1)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Gluing.</em> Each \(B^i\) is adapted
+      to \((\mathcal{F}^i_t)\) and is Brownian there (Proposition <a href="#xp:prop:forward">4.2</a>);
+      hence the filtration of \(B^i\) is immersed in \((\mathcal{F}^i_t)\),
+      and the conditional law of \((\Phi^i_r)_{r \leqslant t}\) given the
+      whole path \(B^i\) depends only on \((B^i_r)_{r \leqslant t}\). Take a
+      Brownian motion \(B\) and, conditionally on \(B\), independent copies of
+      \(\Phi^1\) and \(\Phi^2\) with these conditional laws. Each pair
+      \((\Phi^i, B)\) has its original law; in particular \(B\) is again the
+      innovation of \(\Phi^i\) and \(F^i\) is the same functional of
+      \(\Phi^i\), so the forward equation <class style="font-style: normal">(<a href="#xp:eq:forward">4.2</a>)</class>
+      and Proposition <a href="#xp:prop:martingale">4.3</a> hold on the joint space. The future
+      increments of \(B\) are independent of \(\mathcal{H}_t\), because both
+      conditional laws of the pasts depend on \((B_r)_{r \leqslant t}\) only;
+      so \(B\) is Brownian in \((\mathcal{H}_t)\). Since \((B_r)_{r \leqslant
+      t}\) is \(\mathcal{F}^1_t\)-measurable and \(\Phi^1\), \(\Phi^2\) are
+      conditionally independent given \(B\), \(\mathbb{E} [X^2 \mid
+      \mathcal{F}^1_{\infty}] =\mathbb{E} [X^2 \mid (B_r)_{r
+\leqslant t}]\)
+      for \(\mathcal{F}^2_t\)-measurable \(X^2\), so \(\mathcal{F}^2_t\) is
+      conditionally independent of \(\mathcal{F}^1_{\infty}\) given
+      \(\mathcal{F}^1_t\) and \(\mathbb{E} [X \mid \mathcal{H}_t] =\mathbb{E}
+      [X \mid \mathcal{F}^1_t]\) for \(\mathcal{F}^1_{\infty}\)-measurable
+      \(X\), and Proposition <a href="#xp:prop:martingale">4.3</a> makes \(F^1\) a
+      \(\mathcal{H}\)-martingale; likewise \(F^2\). The conditional laws given
+      \(B\) commute with translations, which act on the cylindrical Brownian
+      motion \(B\) on \(L^2 (\mathbb{R}^2)\) preserving its law, so the
+      construction is jointly stationary.
+    </p>
+    <p>
+      <em>Identity.</em> By <class style="font-style: normal">(<a href="#xp:eq:forward">4.2</a>)</class> with the
+      common noise, \(\mathrm{d} d_t = \Gamma_t f_t \mathrm{d} t\) and \(d_0 =
+      0\). By joint stationarity the functional \(\chi \mapsto \mathbb{E}
+      \langle \chi d_T, f_T \rangle\) is translation invariant and continuous,
+      hence a multiple \(e_T\) of the Lebesgue integral. The field \(\chi
+      \Gamma_s f_s\) is smooth, compactly supported and
+      \(\mathcal{H}_s\)-measurable, and it is the limit in \(L^2\) of finite
+      sums \(\sum_i \xi_i e_i\) with \(\mathcal{H}_s\)-measurable \(\xi_i\)
+      and Schwartz \(e_i\), in the norm of \(\mathcal{H}^a_{- q}\) for \(a\)
+      large. Since \(F^i_T\) has second moments in \(\mathcal{H}^{- 2 - s_0 -
+      \varepsilon}_q\), Fubini and the martingale property give
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \langle \chi d_T, f_T \rangle = \int_0^T
+      \mathbb{E} \langle \chi
+\Gamma_s f_s, \mathbb{E}[f_T \mid \mathcal{H}_s]
+      \rangle \mathrm{d} s =
+\int_0^T \mathbb{E} \langle \chi \Gamma_s f_s,
+      f_s \rangle \mathrm{d} s.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      The second-moment distribution \(\mathbb{E} [f_s (x) f_s (y)]\) depends
+      on \(x - y\) and is positive definite, with a spectral measure \(\mu_s\)
+      by Bochner's theorem. Since \(\Gamma_s\) has the multiplier \(s^{- 2}
+      e^{- (m^2 + |k|^2) / s}\), both \(\mathbb{E} \langle \chi \Gamma_s f_s,
+      f_s \rangle\) and \((\int \chi) \mathbb{E} | \Sigma_s f_s (0) |^2\)
+      equal \((\int \chi)  \int s^{- 2} e^{- (m^2 + |k|^2) / s} \mathrm{d}
+      \mu_s (k)\). The moments needed for Fubini follow from Proposition <a
+      href="#xp:prop:forward">4.2</a> and Hypothesis <a href="#xp:hyp:M">2.2</a> on the finite interval
+      \([0, T]\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The left side of <class style="font-style: normal">(<a href="#xp:eq:coupling">7.1</a>)</class> is
+      nondecreasing in \(T\). Hence \(\nu^1 = \nu^2\) as soon as \(\lim
+      \inf_{T \to \infty} e_T \leqslant 0\): then \(\Sigma_t f_t (0) = 0\) for
+      almost every \(t\), hence by stationarity and injectivity of
+      \(\Sigma_t\) \(f = 0\), so \(d = 0\) and \(\varphi^1 = \Phi^1_{\infty} =
+      \Phi^2_{\infty} = \varphi^2\). In the coupling both innovations are the
+      same Brownian motion, so both measures have the same innovation free
+      field \(\mathcal{W}\) and the same chaos \(\mathcal{M}\), and \(d_T =
+      \Xi^1_T - \Xi^2_T\) is the difference of the scale potentials.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">7.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Integrability against the chaos)
+        </strong></class><a id="xp:hyp:I"></a>Under Hypotheses <a href="#xp:hyp:M">2.2</a> and <a
+        href="#xp:hyp:DS">5.1</a>, \(\mathbb{E} \int_{B (0, 1)} | \Xi (x) | \mathcal{M}
+        (\mathrm{d} x) < \infty\), with \(\mathcal{M}=\mathcal{M}
+        (\mathcal{W})\) the chaos of the innovation free field and \(\Xi\) the
+        heat-scale version of the scale potential.</i>
+      </p>
+    </div>
+    <p>
+      By joint stationarity the same holds for every bounded set, and \(\Xi\)
+      is finite \(\mathcal{M}\)-almost everywhere. Below \(4 \pi\) the
+      hypothesis is a consequence of the observable equation.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">7.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(The \(L^2\) regime) </strong></class><a id="xp:lem:L2"></a>Let
+        \(0 < \alpha^2 < 4 \pi\) and let \(\nu\) satisfy Hypotheses <a href="#xp:hyp:M">2.2</a>
+        and <a href="#xp:hyp:DS">5.1</a> and the observable equation <class style="font-style: normal">(<a
+        href="#xp:eq:obs">6.4</a>)</class>. Then, for every bounded Borel set \(A\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \mathbb{E} \int_A | \Xi | \mathrm{d} \mathcal{M}
+          \leqslant \lambda \alpha |A| 
+\int_0^{\infty} r^{- 2} e^{- m^2 / r}
+          e^{\alpha^2 Q_r (0)} \mathrm{d} r <
+\infty,\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>so Hypothesis <a href="#xp:hyp:I">7.2</a> holds.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>By <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>,
+      \(\mathfrak{F} \geqslant - \lambda \alpha \mathcal{M}\), and by <class
+      style="font-style: normal">(<a href="#xp:eq:chaos-forecast">4.6</a>)</class>, \(F_r \geqslant - \lambda \alpha a_r
+      e^{\alpha \mathcal{W}_r} \mathrm{d} x\) as measures, almost surely, for
+      almost every \(r\): the inequality between the conditional expectations
+      of the nonnegative random measures \(\lambda \alpha
+      \mathcal{M}+\mathfrak{F}\) and \(0\) holds on continuous compactly
+      supported tests, hence, by monotone classes, against every nonnegative
+      Borel function. Testing it against the positive kernel \(\Gamma_r (x -
+      \cdot)\) and integrating <class style="font-style: normal">(<a href="#xp:eq:Xi">4.4</a>)</class> gives,
+      at every point,
+    </p>
+    <center>
+      \(\displaystyle 0 \leqslant - \Xi (x) \leqslant \lambda \alpha P (x),
+      \qquad P (x) =
+\int_0^{\infty} \int \Gamma_r (x - y) a_r e^{\alpha
+      \mathcal{W}_r (y)}
+\mathrm{d} y \mathrm{d} r,\)
+    </center>
+    <p style="margin-bottom: 1em">
+      a functional of the free field alone. For \(s \geqslant r\),
+      \(\mathbb{E}a_r e^{\alpha \mathcal{W}_r (y)} a_s e^{\alpha \mathcal{W}_s
+      (x)} =
+e^{\alpha^2 Q_r (x - y)} \leqslant e^{\alpha^2 Q_r (0)}\), since
+      \(\mathcal{W}_r\) and \(\mathcal{W}_s\) have covariance \(Q_r\). By
+      Lemma <a href="#xp:lem:chaos">4.5</a> and Fatou's lemma along an almost surely
+      convergent subsequence in \(s\), \(\mathbb{E} [a_r e^{\alpha
+      \mathcal{W}_r (y)} \mathcal{M}(\mathrm{d} x)]
+\leqslant e^{\alpha^2 Q_r
+      (0)} \mathrm{d} x\). By Tonelli and \(\int \Gamma_r = r^{- 2} e^{- m^2 /
+      r}\), \(\mathbb{E} \int_A P \mathrm{d} \mathcal{M}\) is bounded by the
+      displayed integral. Finally \(\Gamma_s (0) = e^{- m^2 / s} / (4 \pi
+      s)\), so \(Q_r (0) = (4 \pi)^{- 1}  \int_0^r e^{- m^2 / s} s^{- 1}
+      \mathrm{d} s = (4
+\pi)^{- 1} \log (r / m^2) + O (1)\) as \(r \to
+      \infty\), and the integrand is \(O (r^{\alpha^2 / 4 \pi - 2})\),
+      integrable exactly when \(\alpha^2 < 4 \pi\); near \(r = 0\) the factor
+      \(e^{- m^2 / r}\) makes it integrable.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The bound diverges for \(\alpha^2 \geqslant 4 \pi\): it is then the
+      expected Coulomb energy of the chaos, which is infinite. This is the
+      role of the \(L^2\) threshold here.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">7.4</class>. </strong><i><class
+        style="font-style: normal"><strong>(A sufficient condition) </strong></class><a id="xp:lem:I"></a>Under
+        Hypotheses <a href="#xp:hyp:M">2.2</a> and <a href="#xp:hyp:DS">5.1</a>, if \(\mathbb{E}
+        \sup_{B (0, 1)} | \Xi |^r < \infty\) for some \(r > 8 \pi / (8 \pi -
+        \alpha^2)\), then Hypothesis <a href="#xp:hyp:I">7.2</a> holds.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>With \(p = r / (r - 1) < 8 \pi /
+      \alpha^2\), H&ouml;lder's inequality gives \(\mathbb{E} \int_{B (0, 1)}
+      | \Xi | \mathrm{d} \mathcal{M} \leqslant
+(\mathbb{E} \sup_{B (0, 1)} |
+      \Xi |^r)^{1 / r}  (\mathbb{E}\mathcal{M}(B (0,
+1))^p)^{1 / p}\), finite
+      by Fact <a href="#xp:fact:gmc">2.1</a>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">7.5</class>. </strong><i><class
+        style="font-style: normal"><strong>(Monotone uniqueness) </strong></class><a id="xp:thm:unique"></a>Let
+        \(m > 0\), \(\lambda > 0\) and \(0 < \alpha^2 < 8 \pi\). Let \(\nu^1,
+        \nu^2\) be translation invariant and satisfy Hypotheses <a href="#xp:hyp:M">2.2</a>,
+        <a href="#xp:hyp:DS">5.1</a> and <a href="#xp:hyp:I">7.2</a> and the observable equation
+        <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>, possibly with different
+        mollifiers. Then \(\nu^1 = \nu^2\). If \(\alpha^2 < 4 \pi\),
+        Hypothesis <a href="#xp:hyp:I">7.2</a> may be omitted (Lemma <a href="#xp:lem:L2">7.3</a>).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Take the joint construction of
+      Proposition <a href="#xp:prop:coupling">7.1</a>. Each pair \((\Phi^i, B)\) has its original
+      law, so Theorem <a href="#xp:thm:comparison">5.3</a>, Lemma <a href="#xp:lem:chaos">4.5</a> and <class
+      style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class> hold for each \(i\) with the same
+      \(\mathcal{W}\) and \(\mathcal{M}\); write \(\mathfrak{F}^i = - \lambda
+      \alpha e^{\alpha \Xi^i} \mathcal{M}\). Since \(\mathfrak{F}^i\) is
+      \(\mathcal{F}^i_{\infty}\)-measurable, the proof of Proposition <a href="#xp:prop:coupling">7.1</a>
+      gives \(\mathbb{E} [\mathfrak{F}^i \mid \mathcal{H}_T] =\mathbb{E}
+      [\mathfrak{F}^i
+\mid \mathcal{F}^i_T] = F^i_T\).
+    </p>
+    <p>
+      <em>The endpoint pairing.</em> Let \(\chi \geqslant 0\) be smooth and
+      compactly supported. For \(i, j \in \{1, 2\}\) the field \(k = - \chi
+      \Xi^i_T\) is nonnegative, continuous, compactly supported and
+      \(\mathcal{H}_T\)-measurable, and \(-\mathfrak{F}^j\) is a nonnegative
+      random measure. Hence
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \langle k, - F^j_T \rangle =\mathbb{E}
+      \langle k, -\mathfrak{F}^j
+\rangle \leqslant \lambda \alpha \mathbb{E}
+      \int \chi | \Xi^i | \mathrm{d}
+\mathcal{M}< \infty,\)
+    </center>
+    <p>
+      where the equality holds in \([0, \infty]\) as follows. The nonnegative
+      random measures \(- F^j_T\) and \(\mathbb{E} [-\mathfrak{F}^j \mid
+      \mathcal{H}_T]\) have locally finite intensity and agree on smooth
+      compactly supported tests, hence, by monotone classes, \(\mathbb{E}
+      [\zeta F^j_T (Q)] =\mathbb{E} [\zeta \mathfrak{F}^j (Q)]\) for bounded
+      Borel \(Q\) and bounded \(\mathcal{H}_T\)-measurable \(\zeta \geqslant
+      0\). Approximate \(k\) from below by the increasing sequence \(k_N =
+      \sum_Q (N \wedge \min_{\bar{Q}} k) 1_Q\) over half-open dyadic squares
+      of side \(2^{- N}\), which converges to \(k\) at every point by
+      continuity, and use monotone convergence on both sides; the bound uses
+      \(| \Xi^i_T | \leqslant | \Xi^i |\) and Hypothesis <a href="#xp:hyp:I">7.2</a>.
+      Summing the four terms,
+    </p>
+    <center>
+      \(\displaystyle e_T  \int \chi =\mathbb{E} \langle \chi d_T, f_T \rangle
+      =\mathbb{E} \langle
+\chi (\Xi^1_T - \Xi^2_T), \mathfrak{F}^1
+      -\mathfrak{F}^2 \rangle .\)
+    </center>
+    <p>
+      <em>The limit.</em> As \(T \to \infty\), \(- \chi \Xi^i_T\) increases to
+      \(- \chi \Xi^i\), so by monotone convergence each of the four terms
+      converges to the corresponding term with \(\Xi^i\), which is finite by
+      Hypothesis <a href="#xp:hyp:I">7.2</a>. Hence
+    </p>
+    <center>
+      \(\displaystyle \lim_{T \to \infty} e_T  \int \chi = - \lambda \alpha
+      \mathbb{E} \int \chi
+(\Xi^1 - \Xi^2)  (e^{\alpha \Xi^1} - e^{\alpha
+      \Xi^2}) \mathrm{d} \mathcal{M}
+\leqslant 0,\)
+    </center>
+    <p style="margin-bottom: 1em">
+      the integrand being nonnegative at every point where both \(\Xi^i\) are
+      finite, which is \(\mathcal{M}\)-almost every point. By the remark after
+      Proposition <a href="#xp:prop:coupling">7.1</a>, \(\nu^1 = \nu^2\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">7.6</class>. </strong><i><class
+        style="font-style: normal"><strong>(Uniqueness from the Dyson&ndash;Schwinger equation)
+        </strong></class><a id="xp:cor:unique"></a>Let \(m > 0\), \(\lambda > 0\) and \(0 <
+        \alpha^2 < 8 \pi\). There is at most one translation-invariant
+        probability measure on \(\mathcal{S}' (\mathbb{R}^2)\) satisfying
+        Hypotheses <a href="#xp:hyp:M">2.2</a>, <a href="#xp:hyp:DS">5.1</a>, <a href="#xp:hyp:R">6.4</a> and <a
+        href="#xp:hyp:I">7.2</a>. By Lemma <a href="#xp:lem:I">7.4</a>, Hypothesis <a href="#xp:hyp:I">7.2</a>
+        may be replaced by the moment bound \(\mathbb{E} \sup_{B (0, 1)} | \Xi
+        |^r < \infty\) for some \(r > 8 \pi / (8 \pi - \alpha^2)\), and if
+        \(\alpha^2 < 4 \pi\) it may be omitted: there is at most one
+        translation-invariant measure satisfying Hypotheses <a href="#xp:hyp:M">2.2</a>,
+        <a href="#xp:hyp:DS">5.1</a> and <a href="#xp:hyp:R">6.4</a>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Theorem <a href="#xp:thm:dpd">6.5</a> such a
+      measure satisfies the observable equation, and Theorem <a href="#xp:thm:unique">7.5</a>
+      applies, with Lemma <a href="#xp:lem:L2">7.3</a> below \(4 \pi\). The mollifier of
+      Hypothesis <a href="#xp:hyp:DS">5.1</a> may differ between the two measures.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-11"></a>
+      </div>
+      <h5>The monotonicity argument in scale form.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        For the elliptic equation \(K \varphi + \lambda \alpha e^{\alpha
+        \varphi} = \eta\) with a regular source, two solutions satisfy
+        \(\langle \varphi_1 - \varphi_2, K (\varphi_1 - \varphi_2) \rangle = -
+        \lambda
+\alpha \langle \varphi_1 - \varphi_2, e^{\alpha \varphi_1} -
+        e^{\alpha
+\varphi_2} \rangle \leqslant 0\), so they coincide; this is
+        the uniqueness part of the theory of monotone operators, and the same
+        monotonicity condition gives uniqueness for coupled
+        forward&ndash;backward stochastic differential equations [<a href="#bib-HP95">HP95</a>,
+        <a href="#bib-PW99">PW99</a>]. In the proof above the energy \(e_T\) of the
+        coupled difference of the controls plays the role of the left side,
+        and the terminal pairing that of the right side; the common innovation
+        plays the role of the common source. The chaos makes the right side
+        meaningful, because the difference of the two fields is the difference
+        of their scale potentials, a function, and the chaos is a positive
+        measure. Two points distinguish the scale form: the energy is
+        nondecreasing in the scale, so it suffices to control the terminal
+        pairing, and the identification of the force with the Wick exponential
+        is needed only in the observable, averaged form <class style="font-style: normal">(<a
+        href="#xp:eq:obs">6.4</a>)</class>.
+      </div>
+    </p>
+    <h2 id="auto-12"><a id="xp:sec:legendre"></a>8<span style="margin-left: 1em"></span>The Legendre transformed field and
+    the Wetterich equation<span style="margin-left: 1em"></span></h2>
+    <p>
+      In Section <a href="#xp:sec:uniqueness">7</a> the force is compared with the Wick
+      exponential of the terminal field, and the comparison costs the
+      integrability of the scale potential against the chaos, automatic only
+      below \(4 \pi\). In finite volume the force can be written exactly at
+      every scale, as a function of the observation and as a function of the
+      forecast. The two descriptions are dual under a Legendre transformation:
+      the forecast is the Legendre transformed field, the effective potential
+      of the observation solves the Polchinski equation and the effective
+      action of the forecast solves the Wetterich equation, and for the
+      exponential interaction both are convex. We derive them on a torus,
+      where the measure is a Gibbs measure, and use them in Section <a href="#xp:sec:finite">9</a>
+      for a uniqueness argument at finite scales that does not see the \(4
+      \pi\) threshold.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-13"></a>
+      </div>
+      <h5>The torus.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Fix \(\mathbb{T}^2_{\ell} = (\mathbb{R}/ \ell \mathbb{Z})^2\). The
+        operators of Section <a href="#xp:sec:notation">2</a> are the same Fourier multipliers
+        acting on periodic functions, the filtering is defined by <class
+        style="font-style: normal">(<a href="#xp:eq:filtering">3.1</a>)</class> with a cylindrical Brownian motion
+        on \(L^2 (\mathbb{T}^2_{\ell})\), and Lemma <a href="#xp:lem:conditional">3.2</a> and
+        Propositions <a href="#xp:prop:forward">4.2</a> and <a href="#xp:prop:martingale">4.3</a> hold with the same
+        proofs, which use only Fourier multipliers. Since \(C_t^{- 1} = K (1 -
+        e^{- K / t})^{- 1}\) is comparable to \(K\) at high frequency and
+        bounded below, the Cameron&ndash;Martin space of \(C_t\) is \(H^1
+        (\mathbb{T}^2_{\ell})\), with the quadratic form \(\mathfrak{q}_t (x)
+        = \frac{1}{2} \langle x, C_t^{- 1} x \rangle\). Let \(V\) be a
+        measurable function on \(\mathcal{S}' (\mathbb{T}^2_{\ell})\) with
+        values in \([0, \infty]\) and \(\int e^{- V} \mathrm{d} \mu_C > 0\),
+        and \(\nu = Z^{- 1} e^{- V} \mu_C\). The two examples are the
+        regularized interaction \(V_n (\varphi) = \lambda e^{- \alpha^2 c_n /
+        2}  \int e^{\alpha \rho_n \ast
+\varphi} \mathrm{d} x\), smooth and
+        convex, and the renormalized interaction \(V = \lambda \mathcal{M}
+        (\mathbb{T}^2_{\ell})\), the total mass of the chaos of \(\varphi\)
+        under \(\mu_C\), for \(0 < \alpha^2 < 8 \pi\). By Fact <a href="#xp:fact:gmc">2.1</a>
+        on the torus, \(V_n \to V\) in \(L^1 (\mu_C)\), hence \(e^{- V_n} \to
+        e^{- V}\) in \(L^1 (\mu_C)\), and the Gibbs measure \(\nu_{\ell} =
+        Z^{- 1} e^{- \lambda \mathcal{M} (\mathbb{T}^2_{\ell})} \mu_C\) of the
+        exponential interaction on the torus is defined in the whole
+        subcritical range. For smooth \(\Phi\) the measures \(N (\Phi, C_t)\)
+        and \(\mu_C\) are equivalent by the Feldman&ndash;H&aacute;jek
+        theorem, since \(C^{- 1 / 2} C_t C^{- 1 / 2} = 1 - J_t\) with \(J_t\)
+        trace class on the torus and \(\Phi\) in the Cameron&ndash;Martin
+        space; so the integrals against \(N (\Phi, C_t)\) below do not depend
+        on the version of \(V\), and \(\int e^{- V} \mathrm{d} N (\Phi, C_t) >
+        0\).
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">8.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(The effective potential of the
+        observation) </strong></class><a id="xp:prop:effective"></a>On \(\mathbb{T}^2_{\ell}\),
+        let \(\nu = Z^{- 1} e^{- V} \mu_C\) as above and \(t > 0\). Put</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:effective"></a>\(\displaystyle \mathcal{V}_t (\Phi) =
+          - \log \int e^{- V (\Phi + \zeta)} \mu_{C_t}
+(\mathrm{d} \zeta) .
+          \)</td>
+          <td align="right">(8.1)</td>
+        </tr>
+      </table></i>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              The law of \(\Phi_t\) is \(Z^{- 1} e^{-\mathcal{V}_t}
+              \mu_{Q_t}\), and conditionally on \(\mathcal{F}_t\) the field
+              has law \(\kappa_{t, \Phi_t}\), where \(\kappa_{t, \Phi}
+              (\mathrm{d} x) = e^{\mathcal{V}_t (\Phi) - V (x)} N (\Phi,
+C_t)
+              (\mathrm{d} x)\).
+            </p>
+          </li>
+          <li>
+            <p>
+              The force is the gradient of the effective potential: for every
+              smooth \(h\), \(\langle h, F_t \rangle = - \mathrm{D}_h
+              \mathcal{V}_t (\Phi_t)\) almost surely.
+            </p>
+          </li>
+          <li>
+            <p>
+              For \(V = V_n\), \(\mathcal{V}_t\) is smooth and solves the
+              Polchinski equation
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="xp:eq:polchinski"></a>\(\displaystyle \partial_t
+                \mathcal{V}_t + \tfrac{1}{2} \text{Tr} (\Gamma_t
+                \mathrm{D}^2
+\mathcal{V}_t) - \tfrac{1}{2} \langle \mathrm{D}
+                \mathcal{V}_t, \Gamma_t
+\mathrm{D} \mathcal{V}_t \rangle = 0.
+                \)</td>
+                <td align="right">(8.2)</td>
+              </tr>
+            </table>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Under \(\mu_C\) the filtering is the
+      Gaussian scale process, so \(\Phi_t\) and \(\varphi - \Phi_t\) are
+      independent with laws \(\mu_{Q_t}\) and \(\mu_{C_t}\). The filtering of
+      \(\nu\) is the mixture over \(\nu\) of the bridges ending at
+      \(\varphi\), and that of \(\mu_C\) is the mixture over \(\mu_C\); hence
+      the law of \((\Phi, \varphi)\) under \(\nu\) is the law under \(\mu_C\)
+      reweighted by \(Z^{- 1} e^{- V (\varphi)}\). The joint law of \((\Phi_t,
+      \varphi - \Phi_t)\) is therefore \(Z^{- 1} e^{- V (\Phi_t + \zeta)}
+      \mu_{Q_t} (\mathrm{d} \Phi_t) \mu_{C_t}
+(\mathrm{d} \zeta)\), which
+      gives the law of \(\Phi_t\) and, by Bayes' formula, the conditional law
+      of \(\varphi\) given \(\Phi_t\); by Lemma <a href="#xp:lem:conditional">3.2</a>, conditioning
+      on \(\mathcal{F}_t\) is the same as conditioning on \(\Phi_t\). For item
+      2, the observation is smooth, so it lies in the Cameron&ndash;Martin
+      space of \(C_t\), and for smooth \(h\) the measure \(N (\Phi +
+      \varepsilon h, C_t)\) has density \(\exp (\varepsilon \langle C_t^{- 1}
+      h, x - \Phi \rangle - \varepsilon^2
+\mathfrak{q}_t (h))\) relative to
+      \(N (\Phi, C_t)\). Since \(V \geqslant 0\), differentiation under the
+      integral is justified by the Gaussian moments, and
+    </p>
+    <center>
+      \(\displaystyle - \mathrm{D}_h \mathcal{V}_t (\Phi) = \int \langle
+      C_t^{- 1} h, x - \Phi
+\rangle \kappa_{t, \Phi} (\mathrm{d} x) .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      At \(\Phi = \Phi_t\) the right side is \(\langle h, C_t^{- 1} (\psi_t -
+      \Phi_t) \rangle = \langle h, F_t \rangle\). For item 3,
+      \(e^{-\mathcal{V}_t}\) is the Gaussian convolution of \(e^{- V_n}\) with
+      covariance \(C_t\), and \(\partial_t C_t = - \Gamma_t\) with
+      \(\Gamma_t\) trace class on the torus, so \(\partial_t
+      e^{-\mathcal{V}_t} = - \tfrac{1}{2} \text{Tr} (\Gamma_t
+\mathrm{D}^2
+      e^{-\mathcal{V}_t})\), which is <class style="font-style: normal">(<a href="#xp:eq:polchinski">8.2</a>)</class>.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      On the torus the Dyson&ndash;Schwinger equation is thus solved at every
+      finite scale by an explicit function of the observation: the force is
+      \(- \mathrm{D} \mathcal{V}_t (\Phi_t)\), the effective potential of the
+      fine scales. The bare germ \(\Pi_t\) of Section <a href="#xp:sec:matching">6</a> is its
+      first-order approximation: by Jensen's inequality \(\mathcal{V}_t (\Phi)
+      \leqslant \int V (\Phi + \zeta) \mu_{C_t} (\mathrm{d}
+\zeta)\), which
+      for the exponential interaction is \(\lambda a_t  \int e^{\alpha
+      \Phi}\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">8.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(The Legendre transformed field and the Wetterich
+        equation) </strong></class><a id="xp:thm:legendre"></a>In the setting of Proposition <a
+        href="#xp:prop:effective">8.1</a>, put \(\mathfrak{L}_t =\mathfrak{q}_t -\mathcal{V}_t\)
+        on smooth fields and, for \(\psi \in H^1\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="xp:eq:action"></a>\(\displaystyle \mathcal{A}_t (\psi) =
+          \sup_{\Phi} (\langle C_t^{- 1} \Phi, \psi \rangle
+-\mathfrak{L}_t
+          (\Phi)) -\mathfrak{q}_t (\psi), \)</td>
+          <td align="right">(8.3)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>the supremum over smooth \(\Phi\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\mathfrak{L}_t (\Phi) = \log \int e^{\langle C_t^{- 1} \Phi, x
+              \rangle - V
+(x)} \mu_{C_t} (\mathrm{d} x)\) is convex, and the
+              effective potential is the Moreau envelope of the effective
+              action:
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="xp:eq:moreau"></a>\(\displaystyle \mathcal{V}_t
+                (\Phi) = \inf_{\psi \in H^1} (\mathcal{A}_t
+                (\psi)
++\mathfrak{q}_t (\Phi - \psi)) . \)</td>
+                <td align="right">(8.4)</td>
+              </tr>
+            </table>
+          </li>
+          <li>
+            <p>
+              The infimum at \(\Phi = \Phi_t\) is attained, uniquely, at the
+              forecast \(\psi_t =\mathbb{E} [\varphi \mid \mathcal{F}_t] \in
+              H^1\), and \(C_t^{- 1} \Phi_t\) is a subgradient of
+              \(\mathcal{A}_t +\mathfrak{q}_t\) at \(\psi_t\); if
+              \(\mathcal{A}_t\) is convex, \(- F_t\) is a subgradient of
+              \(\mathcal{A}_t\). The forecast is the Legendre transformed
+              field, and
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="xp:eq:legendre"></a>\(\displaystyle \Phi_t = \psi_t +
+                C_t \mathrm{D} \mathcal{A}_t (\psi_t), \qquad F_t =
+                -
+\mathrm{D} \mathcal{A}_t (\psi_t), \)</td>
+                <td align="right">(8.5)</td>
+              </tr>
+            </table>
+            <p>
+              whenever \(\mathcal{A}_t\) is differentiable at \(\psi_t\).
+            </p>
+          </li>
+          <li>
+            <p>
+              For \(V = V_n\), if \((t, \psi) \mapsto \mathcal{A}_t (\psi)\)
+              is differentiable in \(t\) and twice differentiable in \(\psi\)
+              near \((t, \psi_t)\), then, with \(H = \mathrm{D}^2
+              \mathcal{A}_t\), it solves the Wetterich equation
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="xp:eq:wetterich"></a>\(\displaystyle \partial_t
+                \mathcal{A}_t + \tfrac{1}{2} \text{Tr} (\Gamma_t H (I + C_t
+                H)^{-
+1}) = 0, \)</td>
+                <td align="right">(8.6)</td>
+              </tr>
+            </table>
+            <p>
+              the derivative in \(t\) taken at fixed \(\psi\).
+            </p>
+          </li>
+          <li>
+            <p>
+              If \(V\) is convex, \(\mathcal{V}_t\) is convex; this holds for
+              the regularized and for the renormalized exponential
+              interaction, and then the force is a monotone function of the
+              observation. For \(V = V_n\), \(\mathcal{A}_t\) is convex as
+              well, and the force is a monotone function of the forecast.
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> For smooth \(\Phi\), \(N
+      (\Phi, C_t)\) has density \(e^{\langle C_t^{- 1} \Phi, x \rangle
+      -\mathfrak{q}_t (\Phi)}\) relative to \(\mu_{C_t}\), which gives the
+      formula for \(\mathfrak{L}_t\), a logarithmic Laplace transform in the
+      variable \(C_t^{- 1} \Phi\), hence convex by H&ouml;lder's inequality.
+      Since \(V \geqslant 0\), \(\mathfrak{L}_t \leqslant \mathfrak{q}_t\), so
+      \(\mathfrak{L}_t\) extends to a finite convex function on the Hilbert
+      space \(H^1\) with the inner product \(\langle C_t^{- 1} \cdot, \cdot
+      \rangle\), hence continuous there, and the supremum in <class style="font-style: normal">(<a
+      href="#xp:eq:action">8.3</a>)</class> over smooth \(\Phi\) equals the supremum over
+      \(H^1\). In particular \(\mathcal{A}_t \geqslant 0\). By definition
+      \(\mathcal{A}_t +\mathfrak{q}_t\) is its convex conjugate for the
+      pairing \((\Phi, \psi) \mapsto \langle C_t^{- 1} \Phi, \psi \rangle\),
+      and the Fenchel&ndash;Moreau theorem in that Hilbert space gives
+      \(\mathfrak{L}_t (\Phi) = \sup_{\psi} (\langle C_t^{- 1} \Phi, \psi
+      \rangle
+-\mathcal{A}_t (\psi) -\mathfrak{q}_t (\psi))\). Since
+      \(\mathfrak{q}_t (\Phi) - \langle C_t^{- 1} \Phi, \psi \rangle
+      +\mathfrak{q}_t
+(\psi) =\mathfrak{q}_t (\Phi - \psi)\), this is <class
+      style="font-style: normal">(<a href="#xp:eq:moreau">8.4</a>)</class>.
+    </p>
+    <p>
+      <em>Item 2.</em> The derivative of \(\mathfrak{L}_t\) in a smooth
+      direction \(h\) is \(\langle C_t^{- 1} h, m_t (\Phi) \rangle\), with
+      \(m_t (\Phi)\) the mean of \(\kappa_{t, \Phi}\), the forecast at \(\Phi
+      = \Phi_t\) by Proposition <a href="#xp:prop:effective">8.1</a>. It lies in \(H^1\): by
+      Cauchy&ndash;Schwarz and \(e^{- 2 V} \leqslant e^{- V}\), \(| \langle
+      C_t^{- 1} h, m_t (\Phi) - \Phi \rangle | \leqslant
+      e^{\mathcal{V}_t
+(\Phi) / 2}  \langle h, C_t^{- 1} h \rangle^{1 / 2}\).
+      So \(m_t (\Phi)\) is the gradient of \(\mathfrak{L}_t\) for that inner
+      product, the subdifferential of \(\mathfrak{L}_t\) at \(\Phi\) is
+      \(\{m_t (\Phi)\}\), and by the equality case of the Fenchel&ndash;Young
+      inequality the maximizers in the Fenchel&ndash;Moreau formula, which are
+      the minimizers in <class style="font-style: normal">(<a href="#xp:eq:moreau">8.4</a>)</class>, are exactly
+      this point. The same equality says \(C_t^{- 1} \Phi_t \in \partial
+      (\mathcal{A}_t +\mathfrak{q}_t) (\psi_t)\); when \(\mathcal{A}_t\) is
+      convex the sum rule gives \(C_t^{- 1}  (\Phi_t - \psi_t) = - F_t \in
+      \partial \mathcal{A}_t (\psi_t)\).
+    </p>
+    <p>
+      <em>Item 3.</em> Write \(\psi = \psi (\Phi)\) for the minimizer in
+      <class style="font-style: normal">(<a href="#xp:eq:moreau">8.4</a>)</class>, so that \(\Phi = \psi + C_t
+      \mathrm{D} \mathcal{A}_t (\psi)\). By the envelope theorem, at fixed
+      \(\Phi\),
+    </p>
+    <center>
+      \(\displaystyle \partial_t \mathcal{V}_t = \partial_t \mathcal{A}_t
+      (\psi) + \tfrac{1}{2}
+\langle \Phi - \psi, \partial_t (C_t^{- 1}) (\Phi
+      - \psi) \rangle = \partial_t
+\mathcal{A}_t (\psi) + \tfrac{1}{2} \langle
+      \mathrm{D} \mathcal{A}_t, \Gamma_t
+\mathrm{D} \mathcal{A}_t \rangle,\)
+    </center>
+    <p>
+      since \(\partial_t  (C_t^{- 1}) = C_t^{- 1} \Gamma_t C_t^{- 1}\).
+      Moreover \(\mathrm{D} \mathcal{V}_t (\Phi) = C_t^{- 1}  (\Phi - \psi) =
+      \mathrm{D}
+\mathcal{A}_t (\psi)\), and differentiating \(\Phi = \psi +
+      C_t \mathrm{D} \mathcal{A}_t (\psi)\) gives \(\mathrm{D}_{\Phi} \psi =
+      (I + C_t H)^{- 1}\), hence \(\mathrm{D}^2 \mathcal{V}_t = C_t^{- 1}  (I
+      - (I + C_t H)^{- 1}) = H (I + C_t
+H)^{- 1}\). Substituting into <class
+      style="font-style: normal">(<a href="#xp:eq:polchinski">8.2</a>)</class>, the quadratic terms cancel and <class
+      style="font-style: normal">(<a href="#xp:eq:wetterich">8.6</a>)</class> remains. The trace is finite: for
+      convex \(\mathcal{A}_t\) (item 4), \(0 \leqslant H (I + C_t H)^{- 1}
+      \leqslant C_t^{- 1}\) as forms, and \(\Gamma_t C_t^{- 1}\) is trace
+      class on the torus. Since \(H (I + C_t H)^{- 1} = C_t^{- 1} - C_t^{- 1} 
+      (I + C_t H)^{- 1}\), equation <class style="font-style: normal">(<a href="#xp:eq:wetterich">8.6</a>)</class>
+      is \(\partial_t \mathcal{A}_t = \tfrac{1}{2} \text{Tr} ((H + C_t^{-
+      1})^{- 1}
+\partial_t C_t^{- 1}) - \tfrac{1}{2} \text{Tr} (\Gamma_t
+      C_t^{- 1})\), the Wetterich equation with regulator \(C_t^{- 1} - K\) up
+      to a field-independent constant.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 4.</em> For convex \(V\), \(\mathcal{V}_t\) is convex by
+      Pr&eacute;kopa's theorem [<a href="#bib-Pre73">Pre73</a>], since
+      \(e^{-\mathcal{V}_t}\) is the marginal of the log-concave function
+      \(e^{- V (\Phi + \zeta)}\) against a Gaussian, applied to
+      finite-dimensional approximations; for the renormalized interaction,
+      \(\mathcal{V}^n_t \to \mathcal{V}_t\) pointwise by bounded convergence
+      and the equivalence of \(N (\Phi, C_t)\) and \(\mu_C\), and convexity
+      passes to pointwise limits. For \(\mathcal{A}_t\), by item 1
+      \(\mathcal{A}_t +\mathfrak{q}_t\) is the convex conjugate of the
+      logarithmic Laplace transform of \(e^{- V} \mu_{C_t}\), whose Hessian is
+      the covariance of \(\kappa_{t, \Phi}\); so \(\mathcal{A}_t\) is convex
+      as soon as that covariance is at most \(C_t\). For convex \(V\) this is
+      the Brascamp&ndash;Lieb inequality [<a href="#bib-BL76">BL76</a>] for the measure
+      \(\kappa_{t, \Phi} \propto e^{- V} N (\Phi, C_t)\), applied to
+      finite-dimensional approximations, which gives the claim for \(V =
+      V_n\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The Legendre coordinate of the reference potential of the
+      sine&ndash;Gordon account, \(\varphi = y + C_t \mathrm{D} \mathcal{A}
+      (y)\) in <a href="sine-gordon-full-space.html#un:eq:legendre-flow">[SG, Section 15]</a>, is this relation <class style="font-style: normal">(<a
+      href="#xp:eq:legendre">8.5</a>)</class>: the Legendre transformed field is the forecast,
+      and the flow <a href="sine-gordon-full-space.html#un:eq:legendre-flow">[SG, (15.3)]</a> of the Legendre coefficients is
+      the Wetterich equation <class style="font-style: normal">(<a href="#xp:eq:wetterich">8.6</a>)</class>. The two
+      descriptions of the force are exact at every scale: in the observation
+      through the effective potential, which solves the Polchinski equation,
+      and in the forecast through the effective action, which solves the
+      Wetterich equation; the forecast is the proximal point of the
+      observation for the effective action. As \(t \to \infty\), \(C_t \to 0\)
+      and the forecast tends to the field; heuristically \(\mathcal{A}_t \to
+      V\), so the Dyson&ndash;Schwinger equation is the terminal condition of
+      the Wetterich flow and the observable equation <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>
+      its integrated form along the filtering; we do not prove this. Convexity
+      is what the exponential interaction adds: by item 4 the description in
+      the observation is monotone, and for the regularized interaction so is
+      the one in the forecast.
+    </p>
+    <h2 id="auto-14"><a id="xp:sec:finite"></a>9<span style="margin-left: 1em"></span>Monotone uniqueness at finite
+    scales<span style="margin-left: 1em"></span></h2>
+    <p>
+      If the force is a common monotone function of the observation, the
+      coupling of Proposition <a href="#xp:prop:coupling">7.1</a> closes at a single finite
+      scale, with no terminal limit and no integrability against the chaos. On
+      the plane the effective potential is not a function, so the monotonicity
+      is required per unit volume.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">9.1</class>. </strong><i><a
+        id="xp:def:monotone"></a>An <em>effective force</em> is a family \(\mathfrak{P}=
+        (\mathfrak{P}_t)_{t > 0}\) of measurable maps from smooth fields on
+        the plane to distributions, which commute with translations. It is
+        <em>monotone in mean</em> if, for every \(t\) and every jointly
+        stationary pair \((\Phi^1, \Phi^2)\) of random smooth fields with
+        local second moments of all derivatives such that the pairings below
+        are integrable,</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \mathbb{E} \langle \chi (\Phi^1 - \Phi^2),
+          \mathfrak{P}_t (\Phi^1)
+-\mathfrak{P}_t (\Phi^2) \rangle \leqslant
+          0\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>for every nonnegative smooth compactly supported \(\chi\).</i>
+      </p>
+    </div>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">9.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Polchinski form of the equation)
+        </strong></class><a id="xp:hyp:P"></a>There are an effective force
+        \(\mathfrak{P}\) and an unbounded set \(\mathcal{T} \subset (0,
+        \infty)\) such that \(F_t =\mathfrak{P}_t (\Phi_t)\) almost surely for
+        every \(t \in \mathcal{T}\).</i>
+      </p>
+    </div>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">9.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Monotone uniqueness at finite scales)
+        </strong></class><a id="xp:thm:finite"></a>Let \(\nu^1, \nu^2\) be translation
+        invariant and satisfy Hypothesis <a href="#xp:hyp:M">2.2</a>, and Hypothesis <a
+        href="#xp:hyp:P">9.2</a> with the same effective force \(\mathfrak{P}\), monotone
+        in mean, and the same set \(\mathcal{T}\). Then \(\nu^1 = \nu^2\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Take the joint construction of
+      Proposition <a href="#xp:prop:coupling">7.1</a>. Each pair \((\Phi^i, B)\) has its original
+      law, so \(F^i_t =\mathfrak{P}_t (\Phi^i_t)\) for \(t \in \mathcal{T}\),
+      and the observations \(\Phi^1_t, \Phi^2_t\) are jointly stationary
+      smooth fields with local second moments of all derivatives. The pairing
+      \(\langle \chi d_t, f_t \rangle\) is integrable, since \(\chi d_t\) has
+      second moments in every \(H^k\) and \(F^i_t\) has second moments in
+      \(\mathcal{H}^{- 2 - s_0 - \varepsilon}_q\). For \(\chi \geqslant 0\)
+      and \(t \in \mathcal{T}\), Proposition <a href="#xp:prop:coupling">7.1</a> and the
+      monotonicity give
+    </p>
+    <center>
+      \(\displaystyle e_t  \int \chi =\mathbb{E} \langle \chi (\Phi^1_t -
+      \Phi^2_t), \mathfrak{P}_t
+(\Phi^1_t) -\mathfrak{P}_t (\Phi^2_t) \rangle
+      \leqslant 0.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Hence \(e_t = 0\) for \(t \in \mathcal{T}\), and since \(e_t\) is
+      nondecreasing and \(\mathcal{T}\) is unbounded, \(e \equiv 0\); the
+      remark after Proposition <a href="#xp:prop:coupling">7.1</a> concludes.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      No restriction on \(\alpha\) enters, and neither the
+      Dyson&ndash;Schwinger equation nor the chaos is used: the theorem is a
+      statement about the structure of the force at finite scales, and its
+      content is entirely in the requirement that the two measures share an
+      effective force that is monotone in mean. Every measure satisfies \(F_t
+      =\mathfrak{P}^{\nu}_t (\Phi_t)\) with its own map \(\mathfrak{P}^{\nu}_t
+      (\Phi) = C_t^{- 1}  (\mathbb{E}[\varphi \mid \Phi_t =
+\Phi] - \Phi)\)
+      (Lemma <a href="#xp:lem:conditional">3.2</a>), defined only almost everywhere for the law of
+      \(\Phi_t\); the point is to produce a canonical map, defined for every
+      smooth field and depending on the model only, and to prove that it is
+      monotone in mean.
+    </p>
+    <p>
+      On a torus this is done by Proposition <a href="#xp:prop:effective">8.1</a> and Theorem <a
+      href="#xp:thm:legendre">8.2</a>: the exponential Gibbs measure has the force \(-
+      \mathrm{D} \mathcal{V}_t (\Phi_t)\) at every scale, in the whole
+      subcritical range, with \(\mathcal{V}_t\) given by <class style="font-style: normal">(<a
+      href="#xp:eq:effective">8.1</a>)</class> for every smooth field and convex. In the torus
+      version of Definition <a href="#xp:def:monotone">9.1</a>, where \(\chi \equiv 1\) is
+      admissible, this force is monotone in mean: by stationarity the pairing
+      with \(\chi\) is \(\ell^{- 2}  \int \chi\) times the global pairing,
+      which is nonnegative by convexity, the difference of two observations
+      being smooth. On the plane one expects the canonical effective force to
+      be a limit, as \(\ell \to \infty\), of the torus forces, the force of
+      the fine scales of the model, and expects monotonicity in mean to
+      survive the limit; we do not construct it. Its construction, and the
+      proof that a solution of the Dyson&ndash;Schwinger equation on the plane
+      has this force at a sequence of scales, would amount to a Gibbs property
+      at the scale \(t\): the conditional law of the field given its
+      observation would be the fine-scale Gibbs measure, which on the plane is
+      itself still to be defined (Section <a href="#xp:sec:open">11</a>).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-15"></a>
+      </div>
+      <h5>The Legendre form.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The same argument in the Legendre transformed field compares the
+        forecasts \(\psi^i_t = \Phi^i_t + C_t F^i_t\). Since \(\psi^1_t -
+        \psi^2_t = d_t + C_t f_t\), Proposition <a href="#xp:prop:coupling">7.1</a> and Bochner's
+        theorem give, per unit volume,
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="xp:eq:legendre-coupling"></a>\(\displaystyle \mathbb{E} \langle \chi
+        (\psi^1_t - \psi^2_t), f_t \rangle = (e_t + c_t)  \int
+\chi, \qquad
+        c_t = \int \frac{1 - e^{- (m^2 + |k|^2) / t}}{m^2 + |k|^2}
+\mathrm{d}
+        \mu_t (k), \)</td>
+        <td align="right">(9.1)</td>
+      </tr>
+    </table>
+    <p>
+      with \(\mu_t\) the spectral measure of \(f_t\), whenever \(c_t <
+      \infty\). The term \(c_t \geqslant 0\) has the favourable sign: if both
+      forces are minus the gradient of a common effective action of the
+      forecast, monotone in mean in the sense of Definition <a href="#xp:def:monotone">9.1</a>
+      extended to random distributions with this integrability, then \(e_t +
+      c_t \leqslant 0\), so \(e_t = c_t = 0\) and again \(\nu^1 = \nu^2\). At
+      finite scales \(c_t\) is finite in the cases of interest: under the
+      observable equation <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>, in the
+      coupling both forces lie between \(- \lambda \alpha a_t e^{\alpha
+      \mathcal{W}_t}\) and \(0\) (proof of Lemma <a href="#xp:lem:L2">7.3</a>), with the
+      same \(\mathcal{W}\), and the kernel of \(C_t\) is positive with total
+      mass at most \(t^{- 1}\), so \(c_t \leqslant \lambda^2 \alpha^2
+      e^{\alpha^2 Q_t (0)} / t\) for every \(\alpha^2 < 8 \pi\). The \(4 \pi\)
+      threshold of Lemma <a href="#xp:lem:L2">7.3</a> belongs to the terminal argument of
+      Section <a href="#xp:sec:uniqueness">7</a>, where the force is bounded through its terminal
+      value and the corresponding energy is the Coulomb energy of the chaos;
+      it does not appear at finite scales.
+    </p>
+    <h2 id="auto-16"><a id="xp:sec:scale"></a>10<span style="margin-left: 1em"></span>A scale of regularity<span style="margin-left: 1em"></span></h2>
+    <p>
+      The hypotheses of the theory can be read as positions in the scale of
+      regularity defined by the filtering, as the heat semigroup defines the
+      Besov scale for functions. The analogies are interpretations; the
+      statements in the right column are proved above.
+    </p>
+    <p>
+      <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
+        <tbody><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; border-top: 1px solid; border-bottom: 1px solid">Condition</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; border-top: 1px solid; border-bottom: 1px solid">Reading in the scale of the filtering</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
+            Hypothesis <a href="#xp:hyp:M">2.2</a>
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the observations have moments at every scale: a negative Sobolev
+            regularity of the field
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
+            Hypothesis <a href="#xp:hyp:DS">5.1</a>
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the force has the averages of the regularized Wick exponential at
+            every scale; consequence: it is a nonpositive measure and the
+            field lies below its innovation free field (Theorem <a href="#xp:thm:comparison">5.3</a>)
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
+            observable equation <class style="font-style: normal">(<a href="#xp:eq:obs">6.4</a>)</class>
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the intrinsic force matches the bare germ against observables of
+            fixed scales; the field is the terminal value of the FBSDE <class
+            style="font-style: normal">(<a href="#xp:eq:fbsde">6.5</a>)</class> (Theorem <a href="#xp:thm:matching">6.3</a>)
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
+            Hypothesis <a href="#xp:hyp:I">7.2</a>
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the scale potential is integrable against the chaos of the
+            innovation: an energy condition, which makes the terminal pairing
+            of two solutions finite; automatic below \(4 \pi\) (Lemma <a href="#xp:lem:L2">7.3</a>)
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
+            Hypothesis <a href="#xp:hyp:R">6.4</a>
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
+            the scale potential is continuous: the Da Prato&ndash;Debussche
+            regularity, under which the averaged equation becomes the
+            observable one (Theorem <a href="#xp:thm:dpd">6.5</a>)
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+            Hypothesis <a href="#xp:hyp:P">9.2</a>
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+            the force is a given effective force of the observation at a
+            sequence of scales; if that force is common to two measures and
+            monotone in mean, they coincide, without integrability and for
+            every \(\alpha\) (Theorem <a href="#xp:thm:finite">9.3</a>); for the exponential
+            interaction such a force is constructed on the torus only
+          </div></td>
+        </tr></tbody>
+      </table></font>
+    </p>
+    <p>
+      Relative to the sine&ndash;Gordon theory the scale is shorter. There the
+      force had to be compared with a coherent germ of positive order, and the
+      comparison improved itself through a Liouville property of the
+      homogeneous solutions of the linearized backward equation. Here the bare
+      germ suffices, because its forecasts converge monotonically, and the
+      sign of the force, not its convexity, replaces the a priori bounds: the
+      comparison principle gives \(\Xi \leqslant 0\) and hence the domination
+      \(|\mathfrak{F}| \leqslant \lambda \alpha \mathcal{M}\) of the terminal
+      force by the chaos of a free field, at every coupling.
+    </p>
+    <h2 id="auto-17"><a id="xp:sec:open"></a>11<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <ol>
+      <li>
+        <p>
+          <strong>Existence in the class.</strong> We do not show that the
+          class of Corollary <a href="#xp:cor:unique">7.6</a> is nonempty. The natural
+          candidate is the infinite-volume measure of Albeverio and
+          H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>]. Heuristically its scale
+          potential is a superposition of logarithmic potentials of measures
+          dominated by the forecasts of the chaos, and the logarithmic
+          potential of the chaos is continuous in the whole subcritical range,
+          since the chaos gives mass at most \(Cr^{\theta}\), \(\theta > 0\),
+          to every ball of radius \(r\); this suggests Hypothesis <a href="#xp:hyp:R">6.4</a>
+          for \(\alpha^2 < 8 \pi\), but it is not proved here. Below \(4
+          \pi\), Hypothesis <a href="#xp:hyp:I">7.2</a> is then automatic (Lemma <a href="#xp:lem:L2">7.3</a>).
+          A construction in the language of this account would solve the FBSDE
+          <class style="font-style: normal">(<a href="#xp:eq:fbsde">6.5</a>)</class> directly.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Removing the regularity hypothesis.</strong> By Theorem <a
+          href="#xp:thm:matching">6.3</a>, the Dyson&ndash;Schwinger equation gives the
+          observable equation as soon as the regularized force matches the
+          bare germ against observables of fixed scales. Continuity of \(\Xi\)
+          is a sufficient condition. Without it, the identification of
+          \(e^{\alpha \Xi} \mathcal{M}\) with the limit of the mollified Wick
+          exponentials is a question about the product of the chaos with a
+          semicontinuous function, and about the convergence of the mollified
+          potentials \(\rho_n \ast \Xi\) on the support of the chaos, a
+          Lebesgue-null set.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>The range \(4 \pi \leqslant \alpha^2 < 8 \pi\).</strong> The
+          comparison principle, the matching theorem and the monotone
+          uniqueness hold in the whole subcritical range of the chaos. The
+          integrability Hypothesis <a href="#xp:hyp:I">7.2</a> is proved below \(4 \pi\)
+          from the observable equation; above, the bound of Lemma <a href="#xp:lem:L2">7.3</a>
+          diverges. The finite-scale argument of Theorem <a href="#xp:thm:finite">9.3</a>, in
+          the observation or in the forecast, has no threshold, but it needs a
+          common effective force monotone in mean. What is needed on the plane
+          is the effective force of the fine scales, the local limit of the
+          convex torus potentials \(\mathcal{V}^{\ell}_t\), and the proof that
+          a solution of the Dyson&ndash;Schwinger equation has the Polchinski
+          form at a sequence of scales, that is, that its conditional law
+          given the observation at scale \(t\) is the fine-scale Gibbs
+          measure. At large \(t\) the fine-scale theory has covariance
+          \(C_t\), of range \(t^{- 1 / 2}\), so this is a question about a
+          strongly massive model.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Beyond translation invariance.</strong> The coupling uses
+          joint stationarity to reduce the terminal pairing to a density per
+          unit volume. A version for measures that are not translation
+          invariant, in the spirit of the Dobrushin&ndash;Lanford&ndash;Ruelle
+          uniqueness question, would need a localized form of the energy
+          identity.
+        </p>
+      </li>
+    </ol>
+    <h2 id="auto-18">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[AHK74]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-AHK74"></a> S. Albeverio and R. H&oslash;egh-Krohn, <em>The
+            Wightman axioms and the mass gap for strong interactions of
+            exponential type in two-dimensional space-time</em>, J. Funct.
+            Anal. 16 (1974), 39&ndash;82.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BCG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG26"></a> I. Bailleul, I. Chevyrev and M. Gubinelli,
+            <em>Stochastic observables and Wilson&ndash;It&ocirc;
+            diffusions</em>, in preparation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BL76]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BL76"></a> H. J. Brascamp and E. H. Lieb, <em>On extensions of
+            the Brunn&ndash;Minkowski and Pr&eacute;kopa&ndash;Leindler
+            theorems, including inequalities for log concave functions, and
+            with an application to the diffusion equation</em>, J. Funct.
+            Anal. 22 (1976), 366&ndash;389.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Ber17]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Ber17"></a> N. Berestycki, <em>An elementary approach to Gaussian
+            multiplicative chaos</em>, Electron. Commun. Probab. 22 (2017),
+            paper no. 27. <a href="https://arxiv.org/abs/1506.09113"><tt>https://arxiv.org/abs/1506.09113</tt></a>
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DPD03]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DPD03"></a> G. Da Prato and A. Debussche, <em>Strong solutions to
+            the stochastic quantization equations</em>, Ann. Probab. 31
+            (2003), 1900&ndash;1916.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[HKK21]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-HKK21"></a> M. Hoshino, H. Kawabi and S. Kusuoka, <em>Stochastic
+            quantization associated with the \(\exp (\Phi)_2\)-quantum field
+            model driven by space-time white noise on the torus</em>, J. Evol.
+            Equ. 21 (2021), 339&ndash;375. <a href="https://arxiv.org/abs/1907.07921"><tt>https://arxiv.org/abs/1907.07921</tt></a>
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[HP95]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-HP95"></a> Y. Hu and S. Peng, <em>Solution of forward-backward
+            stochastic differential equations</em>, Probab. Theory Related
+            Fields 103 (1995), 273&ndash;283.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[PW99]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-PW99"></a> S. Peng and Z. Wu, <em>Fully coupled forward-backward
+            stochastic differential equations and applications to optimal
+            control</em>, SIAM J. Control Optim. 37 (1999), 825&ndash;843.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Pre73]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Pre73"></a> A. Pr&eacute;kopa, <em>On logarithmic concave measures
+            and functions</em>, Acta Sci. Math. (Szeged) 34 (1973),
+            335&ndash;343.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[REG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-REG"></a> <a href="sine-gordon-regularity.html"><em>A regularity theory for Euclidean
+            fields</em></a>, an account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[RV14]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-RV14"></a> R. Rhodes and V. Vargas, <em>Gaussian multiplicative
+            chaos and applications: a review</em>, Probab. Surv. 11 (2014),
+            315&ndash;392. <a href="https://arxiv.org/abs/1305.6221"><tt>https://arxiv.org/abs/1305.6221</tt></a>
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[SG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-SG"></a> <a href="sine-gordon-full-space.html"><em>The massive sine&ndash;Gordon field in
+            full space</em></a>, an account of this collection.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>

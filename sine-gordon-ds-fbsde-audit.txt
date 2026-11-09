@@ -295,3 +295,40 @@ SHA256 (after A8):
 SHA256 (after A9):
   sine-gordon-ds-fbsde.tm  10ac3bca392441c50a9dcced762b353984a17f0410b8ab57a4973ee945d87108
   sine-gordon-ds-fbsde.pdf 6539dbeff9ba7cc3f52fba6d3ed804502a248019694aba3d10db5ea1e7fca8d6
+
+Addendum A10 (9 November 2026): the reference force above 4 pi.
+An independent review of the regularity account found that its Lemma 6.7
+(a fixed-scale bound sup_phi ||DU_T(phi)||_inf < infty, uniform in the
+field) is false for beta^2 >= 4 pi: the fine-scale covariance C_T is
+logarithmic at the origin, and the neutral-pair coefficient is unbounded on
+smooth bounded fields. The same field-uniform bound was used without proof
+in sine-gordon-ds-fbsde.tm (Theorems 9.3 and 10.8, Proposition 6.1). At the
+user's request a subagent proved a replacement, and it was integrated in
+both accounts (Lemmas 7.6-7.7 (new)): pairing sigma with -sigma in the Legendre
+coefficients and |sin s| <= |s| put the field in the second test slot, so
+that DA_j(y)[k] = int_0^1 D^2A_j(theta y)[k,y] dtheta and [SG, (16.3)] with
+weight power b=1 gives a bound linear in a weighted H^upsilon norm of the
+field, for all 0 < beta^2 < 8 pi; the reconstruction extends to that
+space with the same contraction constant (no smaller coupling); along the
+filtering Hypothesis 2.1 alone gives square-integrable control. All uses
+were rewired (domain of the reconstruction, local dual norms, Ito and
+variation-of-constants steps, the L^2 step of the quantitative theorem,
+the definition of the matching defect in the regularity account, v_u in the
+Fisher hypothesis, the Fisher-tail theorem). Statements are unchanged.
+Audit by one independent referee agent: the argument is correct in
+substance; findings applied: the low-scale case (rate of the exponential
+weight) is handled by deriving the bound from [SG, (16.3)] directly;
+statements imported from [SG, Sections 17-18] restricted to its weighted
+H^1 domain, which contains every Phi_u, and chi shown C^1 on X_u; the
+constant renamed (frak k_u), offsets and lattice indices renamed; the
+clause lowering g_0 removed; the size of F_t and DU_t marked heuristic;
+the citation of [SG, Lemma 16.4] for DA_j replaced; the counterexample
+made one-signed and restricted to the coefficient DA_2; Lemma on moments
+stated for translation-invariant measures, simultaneously in u; continuity
+of Sigma_u DU_u; DS abstract. In the regularity account the minor findings
+of the earlier review were also applied (case t < 1 in Theorem 8.2,
+interpolation in Lemma 9.2, reconstruction analogy, duplicated sentence,
+garbled sentences, torus tests, imported torus uniqueness declared, fixed
+mollifier). The detailed write-up of the proof is kept in the session
+scratchpad (sg-gradient-bound.md); not re-verified: the multi-cluster proof
+of [SG, (16.1)] itself, used as a black box.

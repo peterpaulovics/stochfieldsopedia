@@ -1,0 +1,41 @@
+Verification record: A regularity theory for Euclidean fields
+(sine-gordon-regularity.tm)
+
+9 November 2026. First version (after audit A1).
+- Source: assembled from the top-level paragraphs of
+  sine-gordon-ds-fbsde.tm (decoded to UTF-8, round trip exact) and new
+  paragraphs written in TeXmacs markup, labels renamed ds: -> rg:,
+  re-encoded to Cork; per-paragraph bracket balance and block nesting
+  checked (tmpatch). All references resolve to labels of the document; 105
+  links to [SG].
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters in maths; nbsp.py: 0
+  missing; three typesetting passes in separate processes, last two texts
+  identical, no ?? or [?]; 30 pages; new pages rendered and inspected.
+- HTML (build-html.sh): 1736 formulas in this page and index.html render
+  (mathjax-check, no errors), no empty formulas, no dead internal or
+  cross-document links.
+- References added: Bahouri-Chemin-Danchin (Grundlehren 343, 2011),
+  Caravenna-Zambotti (EMS Surv. Math. Sci. 7 (2020) 207-251,
+  arXiv:2005.09287, checked), Da Prato-Debussche (Ann. Probab. 31 (2003)
+  1900-1916, checked), Hairer (Invent. Math. 198 (2014) 269-504,
+  arXiv:1303.5113).
+- index.tm: recap row, entry and news item added; retypeset (3 passes, no
+  unresolved references).
+
+SHA256:
+  sine-gordon-regularity.tm  e65654b5b4fbfd27f1f4efd32b65efad4f4a922259066ab8091e02e0741cdbe6
+  sine-gordon-regularity.pdf c92e75d9cb403fe556764df978a87fc8568bd51f6efa04186bd5e7b14744a507
+
+Addendum (9 November 2026, after audit A2): bound on the reference force.
+- Edits on a decoded UTF-8 copy (round trip exact), re-encoded to Cork;
+  references resolve, no duplicate labels.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; nbsp.py: 0
+  missing; three typesetting passes, last two identical, no ?? or [?];
+  31 pages; the new pages rendered and inspected.
+- HTML: this page, the other sine-Gordon DS account and index.html, 3525
+  formulas, render (mathjax-check, no errors); no dead links.
+- index.tm: news item (correction) added; retypeset.
+
+SHA256:
+  sine-gordon-regularity.tm  a8e66643736c087fd01fcd255b4cc4a2c909b564bddb386163007d17acfac372
+  sine-gordon-regularity.pdf 324e9d7352c0d8bd61066633912aa3489d506fd9af9719f0e357aefa6ecac568

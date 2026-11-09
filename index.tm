@@ -94,6 +94,21 @@
     value; selected class below <math|4*\<pi\>> from a free-field coupling,
     and in the whole range from a Fisher-information tail, which
     characterizes the sine-Gordon measure at small coupling>
+  </cell>>|<row|<cell|<hlink|A regularity theory for Euclidean
+  fields|sine-gordon-regularity.tm>>|<cell|plane and torus,
+  <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>>|<\cell>
+    <with|par-mode|left|The sine-Gordon results from the Dyson\USchwinger
+    equation as a regularity theory: filtering as a caloric extension, germs
+    of the force, matching with the coherent germ, identification of the
+    force, the field as terminal value of the FBSDE>
+  </cell>>|<row|<cell|<hlink|Exponential interaction:
+  uniqueness|exponential-interaction-uniqueness.tm>>|<cell|<math|d=2>,
+  <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, any
+  <math|\<lambda\>\<gtr\>0>, <math|m\<gtr\>0>>|<\cell>
+    <with|par-mode|left|Uniqueness theory in the language of stochastic
+    observables: comparison principle, matching with the bare germ, the field
+    as terminal value of a monotone FBSDE, and uniqueness by a monotone
+    coupling, without smallness>
   </cell>>|<row|<cell|<hlink|Scalar Wilson\UFisher
   field|scalar-wilson-fisher.tm>>|<cell|<math|d=3>,
   <math|\<beta\>=<around|(|3+\<varepsilon\>|)>/2>, small
@@ -182,6 +197,36 @@
   sine-Gordon measure in the whole subcritical range
   (<hlink|Theorem<nbsp>1.1|sine-gordon-ds-fbsde.tm#ds:thm:main>).
 
+  <subsection*|A regularity theory for Euclidean fields>
+
+  <hlink|The account|sine-gordon-regularity.tm> reorganizes the sine-Gordon
+  results from the Dyson\USchwinger equation as a regularity theory, modelled
+  on that of nonlinear partial differential equations. Filtering a measure
+  along the heat scales, as the caloric extension does for a function, puts
+  it in the setting of stochastic observables, where the Dyson\USchwinger
+  equation becomes exact at every finite scale and the regularized force
+  defines a family of observables with local germs. If they match the
+  coherent germ, the force of the reference potential, in the ultraviolet,
+  the intrinsic force of the measure is identified with the coherent germ up
+  to a remainder of positive order, and the Euclidean field is the terminal
+  value of the FBSDE of the sine-Gordon account, whose uniqueness theorem
+  identifies the measure (<hlink|Theorem<nbsp>1.1|sine-gordon-regularity.tm#rg:thm:main>).
+
+  <subsection*|Uniqueness for the exponential interaction>
+
+  <hlink|The account|exponential-interaction-uniqueness.tm> develops, from
+  scratch, a uniqueness theory for the massive exponential (Høegh-Krohn)
+  interaction on the plane, at every coupling and mass, in the language of
+  stochastic observables. The force of a solution of the Dyson\USchwinger
+  equation is a nonpositive measure at every scale, so the field lies below
+  its innovation free field; the observable form of the equation, which makes
+  the field the terminal value of a forward\Ubackward system, is equivalent
+  to the matching of the regularized force with the bare germ and follows
+  from the continuity of the scale potential; convexity then gives uniqueness
+  by a monotone coupling of two solutions driven by the same innovation,
+  under an integrability condition of the scale potential against the chaos
+  (<hlink|Theorem<nbsp>1.1|exponential-interaction-uniqueness.tm#xp:thm:main>).
+
   <subsection*|The scalar Wilson\UFisher field at small epsilon>
 
   <hlink|The account|scalar-wilson-fisher.tm> constructs the entire
@@ -250,6 +295,42 @@
     profiles and marked majorants, together with lattice estimates and the
     infinite-volume and continuum limits. The uniqueness of the full-space
     limit at large mass no longer depends on an unproved hypothesis.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|9 November 2026> \<cdot\>
+    <with|font-shape|italic|correction><next-line><with|font-series|bold|<hlink|A
+    regularity theory for Euclidean fields|sine-gordon-regularity.tm> and
+    <hlink|Sine-Gordon: from the Dyson\USchwinger equation to the
+    FBSDE|sine-gordon-ds-fbsde.tm>>
+
+    The reference force is not bounded uniformly in the field above
+    <math|4*\<pi\>>, as both accounts had assumed. It is replaced by a bound
+    linear in a local norm of the field, valid in the whole subcritical
+    range, in which the field supplies the second increment at neutral
+    clusters; the statements are unchanged.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|9 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|Uniqueness
+    for the exponential interaction in the
+    plane|exponential-interaction-uniqueness.tm>>
+
+    A uniqueness theory for the massive Høegh-Krohn model at every coupling,
+    from scratch: comparison principle, observable Dyson\USchwinger equation
+    and a monotone FBSDE, uniqueness by a monotone coupling.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|9 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|A
+    regularity theory for Euclidean fields|sine-gordon-regularity.tm>>
+
+    The sine-Gordon results from the Dyson\USchwinger equation, rearranged as
+    a regularity theory: filtering, stochastic observables, germs of the
+    force and their matching with the coherent germ, identification of the
+    force, and uniqueness for the FBSDE.
   </news-item>
 
   <\news-item>
@@ -382,19 +463,21 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|?|1>>
-    <associate|auto-10|<tuple|?|3>>
-    <associate|auto-11|<tuple|?|3>>
-    <associate|auto-12|<tuple|?|5>>
+    <associate|auto-10|<tuple|?|4>>
+    <associate|auto-11|<tuple|?|4>>
+    <associate|auto-12|<tuple|?|4>>
+    <associate|auto-13|<tuple|?|4>>
+    <associate|auto-14|<tuple|?|6>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|2>>
-    <associate|auto-5|<tuple|?|2>>
+    <associate|auto-5|<tuple|?|3>>
     <associate|auto-6|<tuple|?|3>>
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|3>>
-    <associate|bib-BCG26|<tuple|BCG26|5>>
-    <associate|bib-Gub26|<tuple|Gub26|5>>
+    <associate|bib-BCG26|<tuple|BCG26|6>>
+    <associate|bib-Gub26|<tuple|Gub26|6>>
   </collection>
 </references>
 
@@ -438,21 +521,29 @@
       equation to the FBSDE <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8>>
 
-      <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
-      epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|A regularity theory for Euclidean fields
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <with|par-left|<quote|1tab>|Long-range symplectic fermions
+      <with|par-left|<quote|1tab>|Uniqueness for the exponential interaction
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
+      <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
+      epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-11>>
+
+      <with|par-left|<quote|1tab>|Long-range symplectic fermions
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-12>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11><vspace|0.2fn>
+      <no-break><pageref|auto-13><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12><vspace|0.2fn>
+      <no-break><pageref|auto-14><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

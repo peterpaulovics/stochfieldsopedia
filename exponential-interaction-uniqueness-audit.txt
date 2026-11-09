@@ -1,0 +1,114 @@
+Audit record: Uniqueness for the exponential interaction in the plane
+(exponential-interaction-uniqueness.tm)
+
+9 November 2026. New account, written from scratch at the user's request:
+a uniqueness theory for the massive exponential (Hoegh-Krohn) interaction
+lambda int :e^{alpha phi}: on R^2, lambda > 0, 0 < alpha^2 < 8 pi, any
+mass, in the language of stochastic observables, with no preliminary
+result. Only Gaussian multiplicative chaos is imported (Fact 2.1:
+Berestycki 2017 for convergence and mollifier independence, Rhodes-Vargas
+2014 for moments). The general structure (filtering, forward equation,
+martingale force, terminal identification, coupling identity) is the one
+of the sine-Gordon accounts, reproved here without reference to them.
+
+Results:
+- Prop 4.4: intrinsic split phi = W + Xi (innovation free field plus
+  scale potential of the force); Lemma 4.5: forecast of the chaos of the
+  innovation, E[M | F_t] = a_t e^{alpha W_t} dx.
+- Thm 5.3 (comparison principle): under the mollified Dyson-Schwinger
+  equation the force is a nonpositive measure at every scale, Xi_t
+  decreases to an usc Xi <= 0, phi <= W.
+- Lemma 6.1, Thm 6.3: bare germ; observable equation F_t = E[F | F_t],
+  F = -lambda alpha e^{alpha Xi} M(W), equivalent to matching of the
+  regularized force with the bare germ against observables of fixed
+  scales; the field is the terminal value of an FBSDE.
+- Thm 6.5: continuity of Xi gives the observable equation and
+  independence of the mollifier.
+- Thm 7.5: monotone uniqueness via synchronous coupling (common innovation,
+  common chaos) and convexity, under Hyp 7.2 (integrability of |Xi|
+  against the chaos); Lemma 7.3 (L^2 regime): Hyp 7.2 follows from the
+  observable equation when alpha^2 < 4 pi; Cor 7.6.
+
+Audit A1 (one independent referee agent, on the Markdown export; resumed
+once after a network error). Verdict: no error breaking the main line;
+Prop 4.4, Lemma 4.5, Thm 5.3, Lemma 6.1, Thm 6.3, Thm 6.5(1), Prop 7.1,
+Thm 7.4 correct up to minor gaps. Findings, all applied (numbers as in the
+audited version; after the edits the new Lemma 7.3 shifts Lemma 7.3 ->
+7.4, Thm 7.4 -> 7.5, Cor 7.5 -> 7.6):
+- Missed result: Hyp 7.2 holds below 4 pi, from F >= -lambda alpha M,
+  -Xi <= lambda alpha int Gamma_r * (a_r e^{alpha W_r}) dr and
+  E int P dM <= |A| int r^{-2} e^{-m^2/r} e^{alpha^2 Q_r(0)} dr, finite
+  iff alpha^2 < 4 pi (checked by hand). Added as Lemma 7.3; Thm 7.4,
+  Cor 7.5, Thm 1.1, abstract, table and Section 9 updated; the formal
+  "Xi ~ -lambda alpha C(...)" heuristic removed.
+- The version of Xi matters on the support of the chaos: "canonical"
+  renamed "heat-scale", :e^{alpha phi}: defined with it, identified with
+  the mollified limit under Hyp 6.4 only.
+- Abstract and Thm 1.1 item 4: hypotheses stated in full (Hyp 5.1 with
+  any mollifier, observable equation); non-emptiness not shown, said in
+  the abstract.
+- Thm 6.5 item 2 recast as independence of the mollifier, with a short
+  proof.
+- Sign error in the potential-theory remark (-Xi increases, lsc).
+- Sign of the force vs convexity separated in the comparison with
+  sine-Gordon and in Section 8.
+- "Minty" replaced by the monotonicity argument for monotone operators and
+  monotone FBSDEs, with Hu-Peng 1995 and Peng-Wu 1999 (checked).
+- Da Prato-Debussche analogy: the regularity of the remainder is assumed
+  here, not proved.
+- Fact 2.1: convergence in probability [Ber17], L^1 from uniform L^p
+  bounds [RV14, Kahane convexity], restriction to bounded domains.
+- Q_t has exponential, not Gaussian, decay.
+- Thm 5.3: countable generation of the filtration and a jointly
+  measurable version of F_r (a.e. r simultaneously).
+- Lemma 6.1: approximation of the random test by a partition of unity.
+- Thm 7.4: equality of conditional expectations on Borel sets by monotone
+  classes; truncated, half-open dyadic approximation.
+- Lemma 7.4 (sufficient condition): Hyp 6.4 dropped; exponent renamed r.
+- Notation: white noise eta; display of Thm 7.4 corrected; energy rate in
+  Prop 4.2 "faster than any power"; table row labelled as consequence;
+  Section 9 item 1 split (continuity expected in the whole range,
+  integrability the 4 pi threshold).
+
+Addendum A2 (9 November 2026): Sections 8-9, the Legendre transformed field
+and the Wetterich equation, at the user's request ("full subcritical
+regime; find the Legendre transformed field and the Wetterich equation").
+New: Prop 8.1 (torus: conditional law of the field given F_t is the
+fine-scale Gibbs measure e^{-V} N(Phi_t, C_t); force = -D V_t(Phi_t) with
+the effective potential V_t; Polchinski equation for V_n); Thm 8.2 (Moreau
+duality V_t = inf_psi [A_t(psi) + q_t(Phi - psi)]; the minimizer is the
+forecast, which is the Legendre transformed field; Wetterich equation
+d_t A + 1/2 Tr[Gamma H (I + C H)^{-1}] = 0 for V_n, the Legendre flow
+[SG, (15.3)]; convexity of V_t by Prekopa, of A_t by Brascamp-Lieb for
+V_n); Def 9.1, Hyp 9.2, Thm 9.3 (model-independent: two measures whose
+forces are a common effective force monotone in mean coincide, by the
+coupling at finite scales, no integrability, no alpha restriction); the
+Legendre form (9.1).
+Audit by one independent referee agent. Core calculations confirmed
+(Prop 8.1, (8.4), the derivation of (8.6), Thm 9.3, (9.1)). Findings, all
+applied:
+- ERROR: the claim that the Legendre form meets the 4 pi threshold was
+  false at finite scales: in the coupling both forces lie between
+  -lambda alpha a_t e^{alpha W_t} and 0 with the same W, so
+  c_t <= lambda^2 alpha^2 e^{alpha^2 Q_t(0)}/t for every alpha. Removed from
+  the abstract, Section 9 and Section 11; the threshold is attributed to
+  the terminal argument only.
+- Overclaims: Thm 9.3 has no model content and no alpha dependence; on the
+  plane no effective force is constructed. Abstract, Section 1 item 5,
+  Thm 1.1 item 5 and the Section 10 row reworded; Polchinski, Wetterich
+  and F = -D A_t(psi_t) claimed for V_n only; for the renormalized
+  interaction: F = -D V_t(Phi_t), (8.4), attainment, convexity of V_t.
+- Hyp 9.2 is nearly vacuous on its own (every measure has its own
+  conditional-mean force): stated explicitly; the content is a canonical,
+  everywhere-defined effective force, monotone in mean.
+- Wetterich derivation now under explicit differentiability assumptions;
+  standard regulator form (R_t = C_t^{-1} - K) noted.
+- Fenchel-Moreau in the Hilbert space (H^1, <C_t^{-1}.,.>) using
+  L_t <= q_t; A_t >= 0.
+- Attainment and H^1 regularity of the forecast for every V >= 0 (Cauchy-
+  Schwarz bound); subgradient statement for A_t + q_t, and for A_t under
+  convexity; uniqueness of the minimizer.
+- Feldman-Hajek equivalence of N(Phi, C_t) and mu_C on the torus; Z_t = Z.
+- Convexity of V_t via Prekopa (added [Pre73]); A_t convexity for V_n only.
+- Plane limit of torus forces and the terminal Wetterich condition marked
+  heuristic; torus version of Def 9.1 (chi = 1 admissible).
