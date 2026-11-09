@@ -1,0 +1,123 @@
+% Draft: the marked tower and the general induction (9 November 2026).
+% Notation of fractional-phi4-uniqueness.tex. Real backgrounds only.
+\section{The general induction (draft)}
+
+Fix a real background $y$, $V=\lambda|y|^2$, $w=\lambda|y|$, $\tilde G_t=(K_t+V)^{-1}$,
+$\psi_t=\tilde G_tV1=1-t\tilde G_t1\in[0,1]$, and the killing profiles
+$\psi_{t,k}:=\psi_{2^{-k}t}$ ($\psi_t$ decreases in $t$, so $\psi_{t,k}\le\psi_{t,k+1}$).
+For a kernel $F(x_1,\dots,x_d)$ symmetric in its legs let
+$\hat F(x_1)=\sum_{x_2,\dots,x_d}|F|(x_1,\dots,x_d)$ (row function).
+
+\paragraph{Profile calculus} For $u\ge t\ge q_0/4$, pointwise:
+\begin{itemize}
+\item[(P1)] $\tilde G_t\psi_u=(\psi_t-\psi_u)/(u-t)$ for $u>t$;
+\item[(P2)] $t\tilde G_t\psi_t\le\frac2e\psi_{t/2}$ (from $\tau e^{-t\tau}\le\frac2{e t}e^{-t\tau/2}$);
+\item[(P3)] for every $v>0$: $vC_v\psi_u\le\psi_v+3\psi_{\min(u,v)/2}$
+  (from $C_v=\tilde G_v+\tilde G_vVC_v$, (P1), (P2));
+\item[(P4)] $\tilde G_tw\le(\lambda/t)^{1/2}\psi_t^{1/2}$ and $\tilde G_t(w\varphi)\le(\lambda/t)^{1/2}\psi_{t/2}$ if $\varphi\le\psi_u$;
+\item[(P5)] $\tilde G_q\psi_{t,k}\le 2^{k+1}\psi_{q,k+1}\min(1/q,1/(t-q))$ for $t\ge q$;
+\item[(P6)] $\psi_t=C_tV(t\tilde G_t1)$ (from $\tilde G=C-CV\tilde G$).
+\end{itemize}
+Consequence (no loss): if $\tilde G_t\hat F\le b\,\psi_{t,k}$ then
+$\|\tilde G_q\hat F\|_\infty\le\|\tilde G_t\hat F\|+(t-q)\|\tilde G_q\tilde G_t\hat F\|\le(1+2^{k+1})b$
+for all $q\le t$, and $\tilde G_q\hat F\le 2^{k+2}b\,\psi_{q,k+1}$ (by
+$\tilde G_q=\tilde G_t+(t-q)\tilde G_q\tilde G_t$ and (P5)).
+
+\paragraph{Transfer property} A positive kernel $T(x\leftarrow x')$ (all other legs summed)
+has the transfer property (TP) at scale $t$ with constant $b$ and index $k$ if
+for every potential $V'\ge0$ (with its own $\psi'$) and every $u$:
+$T\psi'_u\le b\,\psi'_{\min(u,t),k}$. TP is stable under sums, under
+composition (constants multiply, indices add), under superposition
+$\int_t^\infty m(v)T_v\,dv$ with $\int m<\infty$, and holds for: local bounded
+multiplications; $vC_v$ (by (P3), index 1); $t\tilde G_t$ for $V'=V$ (by (P1),(P2)).
+
+\paragraph{The marked tower $\mathcal T_i$} Let $d_i=2(M-i)+5$. For $i\ge1$, all
+$t\ge q_0$, all real $y$:
+\begin{itemize}
+\item[(E)] (even, field-dependent) for even $2\le d\le d_i$, the difference
+  $E^d_i=D^dW_i(t,y)-D^dW_i(t,0)$ satisfies
+  $\tilde G_t\hat E^d_i\le c_i\,g_t^i r_t^{2-d}\psi_{t,k_i}$;
+\item[(Z)] (even, zero background) for even $4\le d\le d_i$, $Z^d_i=D^dW_i(t,0)$
+  (translation invariant), viewed between any two legs with the others
+  summed, has TP at scale $t$ with constant $c_i g_t^i r_t^{2-d}t$ and index $k_i$;
+  $|\mu_i(t)|\le c_ig_t^it$; $|C_t\Theta_i(t)|$ has $\ell^1$ norm $\le c_ig_t^i$ and TP
+  with constant $c_ig_t^i$;
+\item[(O)] (odd, marked) for odd $3\le d\le d_i$:
+  $|D^dW_i(t,y)(x_1..x_d)|\le\sum_xw(x)\bar O^d_i(x;x_1..x_d)$ with $\bar O\ge0$,
+  $\tilde G_t\widehat{(V\bar O)}\le c_ig_t^ir_t^{3-d}\psi_{t,k_i}$ and
+  $\|\tilde G_t\widehat{(t\bar O)}\|_\infty\le c_ig_t^ir_t^{3-d}$, where
+  $\widehat{(\phi\bar O)}(x_1)=\sum_{x,x_2..x_d}\phi(x)\bar O(x;x_1..x_d)$; the same with
+  the root at any leg.
+\end{itemize}
+Order $0$ (tree): $D^3\mathcal A^{(0)}$ is marked ($\bar O=6\,\delta\delta\delta$ at the
+vertex: both norms $\le6$), $D^4\mathcal A^{(0)}=\lambda$ (local, TP with constant $\lambda$),
+no higher derivatives. Then $\mathcal T_i$ for $i\le j-1$ implies $\mathcal T_j$
+(Proposition below), and $\mathcal T_j$ contains (L1) ($d=2$ with $\mu_j,\Theta_j$ from
+Proposition~4.1) and (L2) (the $d=3$ bound gives
+$\|\tilde G_q|D^3W_j[\cdot,\cdot,z]|\|\le\|z\|_\infty(\lambda/q)^{1/2}(N_VN_1)^{1/2}$ by
+Cauchy--Schwarz in the mark, then Lemma~5.2).
+
+\paragraph{Loop lemma} Every term of $D^dS_j(t,y)$ is a loop
+$\mathrm{Tr}[GB_1G\cdots B_vG]$ with $v$ vertices
+$B_k=D^{2+m_k}\mathcal A_{i_k}$ ($\sum m_k=d$, $\sum i_k=j-1$), $v+1$ lines $G=G_t(y)$,
+and a seam (two adjacent lines). With the root at leg $1$ on $B_r$ and
+$R$ the rest from the right to the left leg of $B_r$,
+$|R(a',a)|\le a_2(t)\prod_{k\ne r}\|\tilde G_t\bar B_k\|_{\infty\to\infty}$
+($\bar B$ = externals summed; $\Theta$ vertices through
+$|G\Theta|\le(\delta+3\tilde G_tV)|C_t\Theta|$, using the line on the side away from the
+seam). Proved.
+
+\paragraph{Pairing lemma} In a loop term with odd vertices $O_1,\dots,O_{2p+\epsilon}$
+($\epsilon\in\{0,1\}$), bound each by its marked majorant and pair the marks
+$w(x)w(x')\le\frac\lambda2(V(x)+V(x'))$ in $p$ pairs. Each resulting term has
+$p$ vertices with $V$ at the mark, $p$ with weight $\lambda$ at the mark, and (if
+$\epsilon=1$) one vertex with its mark kept. Sizes: $\lambda\cdot(V\text{-norm})\cdot(1\text{-norm})/t$
+equals the product of the two unmarked sizes ($\lambda r_t^2=t/3$).
+
+\paragraph{Telescoping lemma} For a loop term $T$ with all vertices even,
+$T(y)-T(0)$ is a sum of terms obtained by differencing one factor, in the order:
+seam pair, then each arc from the seam towards the root, then the root vertex;
+factors already passed are at $0$, the others at $y$. In each term: the near
+side (from the differenced factor to the root) is at $y$, the seam is at $0$ or
+differenced. The differenced factor gives a profile at its near end:
+\begin{itemize}
+\item seam pair: $|G^2-C^2|(c,c')\le3a_2(t)[\psi_t(c)+\psi_t(c')]$;
+\item line: $|G-C|\le3\tilde G_tVC_t$, so $|G-C|\varphi\le3\|C_t\varphi\|_\infty\psi_t$;
+\item vertex: $\tilde G_t\hat E\le c\,\psi$ by (E), through the adjacent near line.
+\end{itemize}
+The profile is transported along the near arc by TP of its factors (lines:
+(P1)--(P2); $\mu$, $\lambda$: local; $\Theta$: (Z) and $\tilde G_tV1=\psi_t$;
+even vertices at $y$: (Z) for the zero-background part, (E) for the
+difference; odd vertices do not occur) and then through the root vertex
+to the root leg (same properties).
+
+\paragraph{Proposition (closure)} $\mathcal T_i$ ($i<j$) implies $\mathcal T_j$.
+
+\emph{Proof sketch.} (a) $d=2$, $D^2W_j(q,y)=-\int_q^\infty[D^2S_j(t,y)-D^2S_j(t,0)]dt$.
+Terms with only even vertices: telescoping lemma, profile $c\,g_t^j\psi_{t,k}/t$ at the
+root after $\tilde G_t$ (sizes from the loop lemma: $a_2(t)\prod$ sizes
+$=c\,g_t^j/t$). Terms with odd vertices: they vanish at $y=0$; pairing lemma;
+every term then has at least one $V$ at a mark, absorbed by the killed line at
+the mark ((O): $\tilde G_t\widehat{(V\bar O)}\le\dots\psi$), i.e. a profile, transported
+to the root. Integration with no loss (consequence above) gives (E) for $d=2$
+with $k_j=\max k_i+O(1)$.
+(b) even $d\ge4$: the same for the differences; (Z) for $Z^d_j(t)=-\int_t^\infty D^dS_j(u,0)du$:
+loops at $y=0$ (lines $C_u$, vertices $\lambda,\mu,\Theta,Z$; odd vanish) have TP between
+any two legs (TP along one arc, the seam arc bounded), and
+$\int_t^\infty g_u^jr_u^{2-d}u\,\frac{du}{u}$ converges for $d\ge4$.
+(c) odd $d$: one odd vertex left after pairing; its mark is the mark of the
+result; the $V$-norm is profiled (the $V$ at the mark), the $1$-norm converges
+crudely: $\int_q^\infty(t/q)g_t^jr_t^{3-d}\frac{dt}{t^2}\cdot t$ finite.
+$\square$
+
+\paragraph{Open points in this draft}
+(i) TP of $|C_t\Theta_i|$: needs the heat-kernel gradient bound
+$|T_aC_t-C_t|\le\int e^{-t\tau}\min(1,|a|\tau^{-1/s})(p_{c\tau}+T_ap_{c\tau})d\tau$ and the decay of the
+seam arc of the $y=0$ loop kernels (smallness $(t/u)^{\min(1,\zeta)/s}$).
+(ii) The marked majorant must have a killed line at the mark in every
+term (true for tree vertices and inherited through the loop, where the mark
+is a vertex of a killed loop line), and the $V$ at the mark must be absorbed
+in the right order (``right absorption'').
+(iii) Profile indices and constants grow with $j$; finite since $j\le M+1$.
+(iv) (L3) is the same estimate at order $M+1$ with the full resolvent;
+(L4) adds $\zeta$-weights; (L5) local limits.

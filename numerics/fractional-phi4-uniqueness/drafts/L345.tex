@@ -1,0 +1,665 @@
+% (L3) complete, (L4) and (L5) from the marked tower (9 November 2026).
+% Companion of tower3.tex; notation of tower3.tex and of
+% fractional-phi4-uniqueness.tex (cited as [U]); [FQ] = the construction paper.
+% Real backgrounds only. Every gap is marked \GAPs{severity}.
+\providecommand{\GAP}{\textbf{[GAP]}\ }
+\providecommand{\GAPs}[1]{\textbf{[GAP, #1]}\ }
+\section{(L3), (L4), (L5) from the marked tower}
+
+\paragraph{Standing assumptions} The tower $\mathcal T_i$, $1\le i\le M$, of tower3.tex
+holds (proved there modulo G1); $|r|\le g_{q_0}q_0$; volumes with
+$L^3q_0^{2-\epsilon}\ge1$ (or the infinite lattice $h\mathbb Z^3$, Section~\ref{L5});
+$\zeta\in(\max(1,3-s),s)$ is fixed. Recall $\lambda r_t^2=t/3$, $a_2(t)\le c_2t^{-\epsilon}=c_2g_tr_t^2/t$,
+$\gamma_i(t)=c_ig_t^i\mathfrak l_t^{D_i}$, and the elementary integral
+\begin{equation}\label{L:logint}
+\int_q^\infty\gamma_i(t)\,t^{-b}\,\frac{dt}t\le c\,\gamma_i(q)\,q^{-b}\qquad(i\epsilon+b>0),
+\end{equation}
+with $c$ depending on $i\epsilon+b$ and $D_i$. The one inequality on $\zeta$ that is used
+below, besides $\zeta<s$, is
+\begin{equation}\label{L:zeta}
+\epsilon+\zeta/s>1 \iff \zeta>s(1-\epsilon)=3-s ,
+\end{equation}
+so $j\epsilon+\zeta/s-1>0$ for every $j\ge1$. (The other condition $\zeta>1$ is used only
+in [U], Lemma~11.3.)
+
+% ===========================================================================
+\subsection{Moment tools}
+
+\paragraph{Killed rooted moments} For a kernel $F(x_1,\dots,x_d)$ at background $y$, a
+root $r$ and a scale $t$, put
+\[
+\hat F_r(x_r)=\sum_{x_i,\,i\ne r}|F|,\qquad
+\check F^{t}_r(x_r)=\sum_{x_i,\,i\ne r}|F|\,\sum_{i\ne r}\bigl(t^{1/s}d(x_i,x_r)\bigr)^\zeta ,
+\]
+($d$ = torus distance), and
+$\|F\|^{\mathrm k}_{t,\zeta}:=\max_r\|\tilde G_t(\hat F_r+\check F^t_r)\|_\infty$ (``k'' for killed).
+For a marked majorant $\bar O(x;x_1..x_d)$ the same with the mark $x$ summed
+against a weight $\phi(x)\in\{1,\lambda,V(x)\}$; the mark is not a leg and carries no
+distance weight. At $y=0$ and for a translation-invariant $F$,
+$\|F\|^{\mathrm k}_{t,\zeta}\le t^{-1}|F|_t$ with $|\cdot|_t$ the rooted norm of [FQ, Section~6.2],
+because $\tilde G_t1\le1/t$. \textbf{This is the form in which (L4) is stated and proved
+below}; it is the form used in [U], Lemma~11.3 (``$\|\tilde G_q|B|\|\le b$ and rooted
+$\zeta$-moments'').
+Note the two rescaling rules, for $q\le t$ and $f\ge0$:
+\begin{equation}\label{L:conv}
+\check F^q_r=(q/t)^{\zeta/s}\,\check F^t_r,\qquad
+\|\tilde G_qf\|_\infty\le\tfrac tq\,\|\tilde G_tf\|_\infty ,
+\end{equation}
+the second from $\tilde G_q=\tilde G_t+(t-q)\tilde G_q\tilde G_t$ and $\|\tilde G_q\|_{\infty\to\infty}\le1/q$.
+
+\begin{lemma}[Path splitting]\label{L:path}
+For points $z_0,\dots,z_m$, $d(z_0,z_m)^\zeta\le m^{(\zeta-1)_+}\sum_{k=1}^md(z_{k-1},z_k)^\zeta$.
+Hence, if a kernel is a sum over intermediate points of a product of factors
+along a path $z_0\to z_m$ (other factors arbitrary), its weighted version is
+bounded by $m^{(\zeta-1)_+}$ times the sum of the $m$ kernels in which exactly one
+factor of the path carries the weight $(t^{1/s}d(z_{k-1},z_k))^\zeta$.
+\end{lemma}
+\begin{proof}
+Triangle inequality and convexity (or subadditivity if $\zeta\le1$) of $u\mapsto u^\zeta$.
+\end{proof}
+
+\begin{lemma}[Exit and moment bounds]\label{L:exit}
+Let $X$ be the lattice process with generator $-(-\Delta_h)^\sigma$ (on the torus or
+on $h\mathbb Z^3$), $T_R$ its exit time from $\{x:d(x,X_0)<R\}$, $\tau_t$ an independent
+exponential time of rate $t$. Uniformly in $h$, $L$:
+(i) $\mathbb P(T_R<\tau_t)=\mathbb E\,e^{-tT_R}\le c_X\,(t^{1/s}R)^{-s}$;
+(ii) $\sum_xp_\tau(x)|x|^\zeta\le c_\zeta\tau^{\zeta/s}$ for $0\le\zeta<s$.
+\end{lemma}
+\begin{proof}
+$X$ is a symmetric compound-Poisson L\'evy process on $h\mathbb Z^3\subset\mathbb R^3$ with
+L\'evy measure $J(x)h^3$, and the torus process is its projection, which can only
+decrease distances. Pruitt's maximal inequality (W.~E.~Pruitt, Ann.\ Probab.\ 9
+(1981) 948--956) gives $\mathbb P(\sup_{u\le T}|X_u-X_0|\ge R)\le c\,T\,\mathfrak h(R)$ with
+$\mathfrak h(R)=\nu(|x|>R)+R^{-2}\int_{|x|\le R}|x|^2\nu(dx)$ (no drift term, by symmetry). The
+jump kernel satisfies $J(x)\le c|x|^{-3-s}$ for all $x\ne0$, uniformly in $h$ ([FQ,
+Section~7.1]; it is $h^{-3-s}J_1(x/h)$ by scaling), so $\mathfrak h(R)\le cR^{-s}$ for $s<2$; for
+$\sigma=1$ the walk is nearest neighbour and $\mathfrak h(R)\le cR^{-2}$. Then (i):
+$\mathbb E\min(1,c\tau_tR^{-s})\le cR^{-s}/t$. (ii):
+$\mathbb E|X_\tau|^\zeta\le\tau^{\zeta/s}+\int_{\tau^{1/s}}^\infty\zeta r^{\zeta-1}c\tau r^{-s}dr=c_\zeta\tau^{\zeta/s}$.
+\end{proof}
+\GAPs{minor, citation} Pruitt's inequality and the uniform pointwise bound
+$J(x)\le c|x|^{-3-s}$ down to $|x|=h$ (stated in [FQ, 7.1] as ``tails at most $C|z|^{-3-s}$'';
+the near-diagonal part follows from the scaling $J_h(x)=h^{-3-s}J_1(x/h)$ and
+$J_1(n)\le c|n|^{-3-s}$, $n\ne0$, a standard lattice estimate). Nothing else from
+heat-kernel theory is used in this subsection; in particular no two-sided bound (G1).
+
+\begin{lemma}[Killed moment lemma]\label{L:KM}
+Let $V\ge0$, $\tilde G_t=(K_t+V)^{-1}$, $\varphi\ge0$ and $b=\|\tilde G_t\varphi\|_\infty$. For
+$0\le\zeta<s$, uniformly in $h$, $L$, $V$:
+\[
+\sup_z\sum_x\tilde G_t(z,x)\,\bigl(t^{1/s}d(z,x)\bigr)^\zeta\,\varphi(x)\le c_\zeta\,b,
+\qquad c_\zeta=c_X2^{\zeta+s}/(1-2^{\zeta-s}).
+\]
+The same holds for the matrix resolvent $G_t(y)$ with $|G_t|$ (Kato).
+\end{lemma}
+\begin{proof}
+Feynman--Kac: $\tilde G_t\varphi(z)=\mathbb E_z\int_0^\infty e^{-tu-\int_0^uV(X)}\varphi(X_u)du$. Let
+$\ell_t=t^{-1/s}$, $T_k$ the exit time of the ball of radius $2^k\ell_t$ about $z$, $T_{-1}=0$.
+On $[T_{k-1},T_k)$ the weight is $\le2^{k\zeta}$. By the strong Markov property at $T_{k-1}$,
+\[
+\mathbb E_z\!\int_{T_{k-1}}^{T_k}\!e^{-tu-\int_0^uV}\varphi(X_u)du
+\le\mathbb E_z\bigl[e^{-tT_{k-1}-\int_0^{T_{k-1}}V}\,(\tilde G_t\varphi)(X_{T_{k-1}})\bigr]
+\le b\,\mathbb E_ze^{-tT_{k-1}}\le b\min(1,c_X2^{-(k-1)s}) .
+\]
+Sum over $k\ge0$. On the torus the radii stop at $L/2$, where the weight is
+bounded. For $G_t(y)$ use $|G_tu|\le\tilde G_t|u|$.
+\end{proof}
+The point of Lemma~\ref{L:KM}: the weight on a killed line costs only a constant,
+\emph{provided the function downstream is killed-bounded}; no pointwise bound
+on $\varphi$ and no profile is needed, and the profile is lost.
+
+\begin{lemma}[Moments at zero background]\label{L:Fmom}
+For $v\ge t2^{-k}$ and $\beta\in[\beta_0,1]$: $\sum_x\mathcal F_{v,\beta}(x)(t^{1/s}|x|)^\zeta\le c\,2^{k\zeta/s}$.
+Hence every $k\in\mathcal S_k(m,t)$ has $\sum_xk(x)(1+(t^{1/s}|x|)^\zeta)\le c2^{k\zeta/s}m$, and a tree
+majorant of prefactor $P$ with $n$ edges has rooted $\zeta$-moments at scale $t$ (any
+root, any other leg) $\le c\,n^{1+(\zeta-1)_+}2^{k\zeta/s}2^{n}P$. In particular, with
+$K_u=\mathrm D^2S_j(u,0)$, $|K_u|_u\le c\gamma_j(u)$ (rooted $\zeta$-norm at scale $u$), and the
+zero-background objects of $\mathcal T_i$ ((Z), (M)) have rooted moments at scale $t$ of
+the same size as their $\ell^1$ norms.
+\end{lemma}
+\begin{proof}
+$\mathcal F_{v,\beta}=\frac{v^\beta}{\Gamma(\beta)}\int_0^\infty\tau^{\beta-1}e^{-v\tau/2}p_\tau d\tau$ and
+Lemma~\ref{L:exit}(ii) give $c\,t^{\zeta/s}v^{-\zeta/s}2^{\beta+\zeta/s}\Gamma(\beta+\zeta/s)/\Gamma(\beta)$. Superpose, then
+Lemma~\ref{L:path} along the tree path (side branches in $\ell^1$, $\le2$ each).
+\end{proof}
+
+\begin{remark}[Why the weights stay out of the transfer arguments]\label{L:noTP}
+A weighted zero-background kernel $|x|^\zeta k(x)$ has tail $|x|^{\zeta-3-s}$, heavier than
+the tail $|x|^{-3-s}$ of $C_u$; by the spike test (INDUCTION.md, \S11) it has no
+transfer property. Profiles must therefore be carried by unweighted kernels
+only. We split every weight as $1+(t^{1/s}d)^\zeta$: the part $1$ is the unweighted
+tower (with profiles and TP); the pure moment part $\check F$ is estimated only in
+sup-type killed norms, by Lemmas~\ref{L:path} and~\ref{L:KM}, and integrated
+over scales \emph{crudely}. Crude integration is affordable because the moment
+weight measured at the evaluation scale $q$ gains $(q/t)^{\zeta/s}$ by \eqref{L:conv},
+which beats the crude loss $t/q$ exactly when \eqref{L:zeta} holds. This is the
+mechanism of the whole of Section~\ref{L4}.
+\end{remark}
+
+% ===========================================================================
+\subsection{(L3) in full}\label{L3}
+
+Let $\mathcal A=\mathcal A^{\le M}$, $A_c=\sum_{i\le M}A_i$, $A_i=\mathrm D^2\mathcal A_i(q,y)=\mu^{\mathcal A}_i+\Theta^{\mathcal A}_i+\Psi_i$,
+$G=G_q(y)$, $\mathsf G=(K_q+H+A_c)^{-1}$. Every object below is at the single scale $q$.
+
+\paragraph{Correction} By \eqref{eq:hierarchy} and \eqref{eq:truncation-defect} of [U],
+$\sum_{j\le M}S_j$ contains exactly the words $(i_1,\dots,i_n)$, $i_k\in\{1..M\}$, of weight
+$|w|:=\sum i_k\le M-1$ (loop order $1+|w|\le M$), so
+\begin{equation}\label{L:D}
+\mathcal D^{\le M}=-\tfrac12\sum_{n\ge1}(-1)^n\sum_{|w|\ge M}\mathrm{Tr}[GA_{i_1}G\cdots A_{i_n}G].
+\end{equation}
+Draft 3 wrote $|w|\ge M+1$; the correct condition is $|w|\ge M$ (order $\ge M+1$).
+This changes nothing in the conclusions, since $a_2g_q^{M}\le c\,g_q^{M+1}r_q^2/q$.
+
+\paragraph{Vertex sizes at scale $q$} Write $s(B)$ for the bound on
+$\|\tilde G_q\bar B\|_{\infty\to\infty}$ (root-side line, other legs summed; tower3, ``Sizes''). From
+$\mathcal T_i$ and Proposition~4.1 of [U]:
+\begin{itemize}
+\item $s(A_i)\le\sigma_i:=c\,\gamma_i(q)$: $\mu$ by $|\mu^{\mathcal A}_i|/q\le c\gamma_i$ (for $i=1$,
+  $|r|/q\le g_{q_0}q_0/q\le g_q$); $\Theta$ dressed, $|G\Theta|\le(\delta+3\tilde GV)|C_q\Theta|$, size
+  $4\|C_q\Theta\|_1$; $\Psi_i$ by (E) at $d=2$, $\tilde G_q\hat\Psi_i\le\gamma_i\psi_{q,k_i}\le\gamma_i$.
+\item $\mathrm D^4\mathcal A_i$: $|\mathrm D^4W_i|\le|E^4_i|+|Z^4_i|$, $\tilde G_q\hat E^4_i\le\gamma_ir_q^{-2}$ by (E), and
+  $\tilde G_q\hat Z^4_i\le q^{-1}\cdot c\gamma_ir_q^{-2}q$ by (Z) ($\ell^1$ norm of a tree majorant
+  $\le2^{n}\times$prefactor). So $s(\mathrm D^4\mathcal A_i)\le c\gamma_ir_q^{-2}$.
+\item $\mathrm D^3\mathcal A_i$, marked majorant $\bar O^{(\ell)}$: weight $V$ at the mark:
+  $\gamma_i$ (O2); weight $\lambda$: $\lambda\gamma_i/q=\gamma_ir_q^{-2}/3$ (O0); weight $w$ at the root (unpaired):
+  $\tilde G_q\widehat{(w\bar O)}\le\lambda^{1/2}(\tilde G_q\widehat{V\bar O})^{1/2}(\tilde G_q\widehat{\bar O})^{1/2}\le\gamma_i(\lambda/q)^{1/2}$
+  (pointwise Cauchy--Schwarz in the summed variables with $w=(\lambda V)^{1/2}$, then for
+  the positive kernel $\tilde G_q$).
+\item Tree: $\mathsf V=\mathrm DH$, $|\mathsf V|\le6w\,\delta^{\otimes3}$: weight $V$: $6$; weight $\lambda$: $6\lambda/q=2r_q^{-2}$;
+  unpaired at the root: $\tilde G_q(6w)\le3(\lambda/q)^{1/2}$ ([U], Lemma~5.1(3)).
+  $\mathrm D^2H$ local, $|\mathrm D^2H|\le6\lambda$: size $2r_q^{-2}$.
+\end{itemize}
+
+\begin{lemma}[Smallness and log absorption]\label{L:eta}
+$g_q^i\mathfrak l_q^{D}\le c_{D,\epsilon}\,g_{q_0}$ for $i\ge1$, $q\ge q_0$. Hence there is $g_1$ such that for
+$g_{q_0}<g_1$: $\eta:=\sum_{i\le M}\sigma_i\le1/8$, and
+$\|GA_c\|_{\infty\to\infty}\le\||GA_c|\|_{\infty\to\infty}\le\eta$.
+\end{lemma}
+\begin{proof}
+$g_q\mathfrak l_q^D=g_{q_0}x^{-\epsilon}\log(2+x)^D$, $x=q/q_0\ge1$, and $\sup_{x\ge1}x^{-\epsilon}\log(2+x)^D<\infty$;
+$g_q\le g_{q_0}$. The operator bound is Kato and the list above.
+\end{proof}
+
+\begin{lemma}[Word sums]\label{L:words}
+Let $P$ be a polynomial. There are $c$ and $D_*=M\max_{i\le M}D_i$ such that
+\[
+\sum_{n\ge1}P(n)\sum_{w\in\{1..M\}^n,\ |w|\ge M}\ \prod_{k\in F(w)}\gamma_{i_k}(q)\prod_{k\notin F(w)}\sigma_{i_k}
+\le c\,g_q^M\mathfrak l_q^{D_*}
+\]
+for any choice of subsets $F(w)$ of at most two positions (the differentiated vertices).
+\end{lemma}
+\begin{proof}
+For $w$ with $|w|\ge M$ let $p$ be the least index with $i_1+\dots+i_p\ge M$; then $p\le M$
+and $M\le i_1+\dots+i_p\le2M-1$. Bound the head by
+$\prod_{k\le p}c\gamma_{i_k}\le c\,g_q^{M}\mathfrak l_q^{D_*}$ (using $g_q\le g_{q_0}\le1$), and sum the tail
+freely: $\sum_{i_{p+1},\dots,i_n}\prod_{k>p}\max(\sigma_{i_k},c\gamma_{i_k})\le(c\eta)^{n-p}$, with the at most two
+differentiated factors in the tail costing a constant $c\gamma_{i}/\sigma_{i}$. There are at most
+$M^M$ heads. Then $\sum_{n\ge p}P(n)(c\eta)^{n-p}<\infty$ for $c\eta<1$.
+\end{proof}
+
+\paragraph{Convergence and termwise differentiation} At fixed mesh and volume all
+spaces are finite-dimensional. By the Schur lemma ([U], Lemma~5.2) and Lemma~\ref{L:eta},
+$|\langle u,A_cu\rangle|\le\eta\langle u,(K+H)u\rangle$, so $\|G^{1/2}A_cG^{1/2}\|_{2\to2}\le\eta$ and
+$\mathsf G=G^{1/2}(I+G^{1/2}A_cG^{1/2})^{-1}G^{1/2}$ is a norm-convergent Neumann series, real-analytic
+in $y$ in a complex neighbourhood of the real fields. Hence \eqref{L:D} converges and
+may be differentiated termwise; the bounds below show that the differentiated
+series converge absolutely in the killed norms, uniformly in mesh and volume.
+
+\paragraph{Structure of the differentiated terms} $\mathrm D_y$ acts on a line
+($\mathrm DG=-G\mathsf V G$, a tree vertex $\mathsf V$ on that line) or on a vertex
+($A_i\to\mathrm D^3\mathcal A_i$). $\mathrm D^2_y$ produces: (a) $\mathrm D^4\mathcal A_i$ carrying both legs; (b)
+$\mathrm D^2H$ on a line, carrying both legs (local); (c) two odd vertices
+($\mathsf V$ or $\mathrm D^3\mathcal A_i$), one carrying $\ell$, one carrying $\ell'$. A word with $n$ vertices
+and $n+1$ lines gives at most $(2n+1)^2$ terms. Every term is a loop with the
+seam at the trace closure, and Lemma~\ref{t3:loop} (loop lemma) applies:
+$|R(a',a)|\le a_2(q)\prod_{k\ne r}s(B_k)$ for the rest $R$ of the loop seen from the root vertex
+$B_r$. The vertices $\mathrm D^{2+m}\mathcal A_i$, $m\le2$, $i\le M$, are available since $d_M=5$.
+
+\begin{proposition}[(L3), Hessian]\label{L:hess}
+$\|\tilde G_q|\mathrm D^2_y\mathcal D^{\le M}|\|_{\infty\to\infty}\le c\,\varkappa_q/q$ with $\varkappa_q=g_q^{M+1}\mathfrak l_q^{D_*}$.
+\end{proposition}
+\begin{proof}
+Root at $\ell$; $\ell'$ is summed. Class (a): $\tilde G_q\widehat{(\mathrm D^4\mathcal A_i[\ell,\ell',\cdot,\cdot]R)}\le\|R\|_\infty\,s(\mathrm D^4\mathcal A_i)
+\le a_2\prod_{k\ne r}\sigma_{i_k}\cdot c\gamma_{i_r}r_q^{-2}$. Class (b): $\tilde G_q(6\lambda|R(\ell,\ell)|)\le2r_q^{-2}\|R\|_\infty$.
+Class (c): bound both odd vertices by their marked majorants ($\bar O^{(\ell)}$ for the
+root vertex, $\bar O^{(\ell_2)}$ with $\ell_2$ the root-side loop leg for the other; for $\mathsf V$ the
+majorant is $6\delta^{\otimes3}$ with mark at the vertex), and pair
+$w(x)w(x')\le\frac\lambda2(V(x)+V(x'))$. In each of the two resulting terms one vertex has
+weight $V$ and the other weight $\lambda$; by the size list the pair costs
+$\le c\gamma_{i}\gamma_{i'}r_q^{-2}$ (with $\gamma_0:=1$ for $\mathsf V$), whether the $V$ sits at the root
+(then (O2) at the root, or $\tilde G_q(6V)\le6$) or on the other vertex (loop lemma with
+its size). All other vertices are undifferentiated $A_{i_k}$ with sizes $\sigma_{i_k}$. So every
+term is $\le c\,a_2(q)r_q^{-2}\prod_{k\in F}\gamma_{i_k}\prod_{k\notin F}\sigma_{i_k}$, and by Lemma~\ref{L:words} with
+$P(n)=(2n+1)^2$ and $a_2\le c_2g_qr_q^2/q$, the sum is $\le c\,g_q^{M+1}\mathfrak l_q^{D_*}/q$.
+\end{proof}
+
+\begin{proposition}[(L3), gradient]\label{L:grad}
+$\|\tilde G_q|\mathrm D_y\mathcal D^{\le M}|\|_\infty\le c\,r_q\varkappa_q/q$, and
+$\|(K_q+A)^{-1}\mathrm D_y\mathcal D^{\le M}\|_\infty\le\frac{c}{1-\eta}\,r_q\varkappa_q/q$.
+\end{proposition}
+\begin{proof}
+Exactly one vertex is odd and it carries $\ell$; all others are undifferentiated. If it
+is $\mathsf V$: $|{\rm term}|(\ell)\le6w(\ell)|R(\ell,\ell)|$ and $\tilde G_q(6w)\le3(\lambda/q)^{1/2}$. If it is $\mathrm D^3\mathcal A_i$:
+$|{\rm term}|(\ell)\le\|R\|_\infty\sum_x w(x)\widehat{\bar O^{(\ell)}}(x;\ell)$ and the unpaired-root size
+$\gamma_i(\lambda/q)^{1/2}$. No pairing is needed. Since $(\lambda/q)^{1/2}r_q=3^{-1/2}$, every term is
+$\le c\,a_2r_q^{-1}\prod\cdots$, and Lemma~\ref{L:words} gives $c\,g_q^{M+1}\mathfrak l_q^{D_*}r_q/q$.
+For the second bound, $(K+A)^{-1}=\mathsf G=\sum_{n\ge0}(-GA_c)^nG$ converges in
+$\infty\to\infty$ norm by Lemma~\ref{L:eta}, and $|Gu|\le\tilde G_q|u|$; so
+$\|\mathsf Gu\|_\infty\le(1-\eta)^{-1}\|\tilde G_q|u|\|_\infty$.
+\end{proof}
+Both bounds of (L3) are proved, with $D=D_*$, given $\mathcal T_i$ ($i\le M$, $d\le4$) and
+$g_{q_0}<g_1$ (G3 of draft 3; this is the same smallness as in [U], Lemma~9.1). The
+strip form is not used.
+
+% ===========================================================================
+\subsection{(L4): moments}\label{L4}
+
+\paragraph{The moment tower} Add to $\mathcal T_i$ the item
+\begin{itemize}
+\item[(W)] for all $t\ge q_0$, real $y$ and every root $r$:
+  (even $2\le d\le d_i$) $\|\tilde G_t\check{(\mathrm D^dW_i(t,y))}{}^t_r\|_\infty\le\gamma_i(t)r_t^{2-d}$;
+  (odd $3\le d\le d_i$) for the majorants $\bar O^{(\ell)}$ of (O), rooted at $\ell$:
+  $\|\tilde G_t\check{\bar O}{}^t\|_\infty\le\gamma_i(t)r_t^{3-d}/t$ and $\|\tilde G_t\check{(V\bar O)}{}^t\|_\infty\le\gamma_i(t)r_t^{3-d}$.
+\end{itemize}
+The unweighted sup-type bounds are already in $\mathcal T_i$: (O0), (O2) for odd $d$, and for
+even $d$, $\|\tilde G_t\widehat{\mathrm D^dW_i}\|\le c\gamma_ir_t^{2-d}$ from $|\mathrm D^dW_i|\le|E^d_i|+|Z^d_i|$ as in the size
+list. The zero-background vertices have moments by Lemma~\ref{L:Fmom} and, for
+$\Theta^{\mathcal A}_i$, by Proposition~4.1 of [U] ($\|C_t\Theta^{\mathcal A}_i\|_{1,t,\zeta}\le c\gamma_i(t)$). At order $0$ all
+vertices are local and (W) is trivial.
+
+\begin{lemma}[Moment loop lemma]\label{L:mloop}
+Let $T$ be a loop term at scale $u$ (or a loop majorant, as in (C) of tower3), with $v$
+vertices, root leg $r$ on $B_r$, all lines bounded by $\tilde G_u$, odd vertices
+paired (weights $V$, $\lambda$) except possibly one unpaired vertex with weight $1$, and
+suppose every vertex satisfies the moment bound with the same weight at its mark,
+$\|\tilde G_u\check{\bar B}{}^u\|\le c\,s(B)$, rooted at each of its legs. Then
+\[
+\|\tilde G_u\check T^u_r\|_\infty\le c\,(d-1)(2v+1)^{1+(\zeta-1)_+}\,a_2(u)\prod_ks(B_k),
+\]
+i.e.\ the pure moment part has the same size as the unweighted bound.
+\end{lemma}
+\begin{proof}
+Cut the loop at the seam: it becomes a chain line$_0B_1$line$_1\cdots B_v$line$_v$. Any two
+vertices are joined by the sub-chain between them, which \emph{does not contain the
+seam}. For a leg $x_i$ on $B_k$, the path from $x_r$ to $x_i$ is: $B_r$ (from $x_r$ to its loop
+leg), the lines and vertices between, $B_k$ (from its root-side loop leg to $x_i$); at
+most $2v+1$ steps. By Lemma~\ref{L:path} the weight goes on one step. Run the proof of
+the loop lemma: $|R(a',a)|\le a_2(u)\varphi(a')\chi(a)$, where $\varphi=|L_0|1$ is evaluated from the
+seam inward, factor by factor, $(\tilde G_u\bar B_k)$ mapping bounded functions to bounded
+functions with constant $s(B_k)$. The weighted step lies on one arc. (i) A weighted
+vertex $B_k$ (root-side leg to far leg or to an external leg): $(\tilde G_u\check{\bar B_k})\le c\,s(B_k)$
+times the sup of the downstream function, by (W) or Lemma~\ref{L:Fmom}. (ii) A
+weighted line from $b$ to $c$ with downstream $\phi(c)=(\bar B_k\cdot\text{rest})(c)$: by
+construction $\tilde G_u\phi\le s(B_k)\prod_{\rm further}s$, and Lemma~\ref{L:KM} gives
+$\sum_c\tilde G_u(b,c)(u^{1/s}d(b,c))^\zeta\phi(c)\le c_\zeta s(B_k)\prod_{\rm further}s$. (iii) A dressed $\Theta$ with its
+root-side line: $|G\Theta|\le(\delta+3\tilde G_uV)|C_u\Theta|$; split the step through the
+intermediate point; the $\tilde G_uV$ part by Lemma~\ref{L:KM} with $\varphi=V\cdot$bounded
+($\tilde G_uV1\le1$), the $|C_u\Theta|$ part by its $\|\cdot\|_{1,u,\zeta}$ norm. (iv) The weighted root vertex:
+$\tilde G_u$ applied to $\check{(\bar B_r)}$ contracted with $R$, $\le\|R\|_\infty\,c\,s(B_r)$. Local vertices
+($\lambda$, $\mu$, $\mathsf V$, $\mathrm D^2H$) carry no displacement. The seam is never weighted.
+\end{proof}
+
+\begin{proposition}[Closure of (W)]\label{L:Wclose}
+$\mathcal T_i$ and (W) for $i<j$ imply (W) at order $j$.
+\end{proposition}
+\begin{proof}
+\emph{Fixed scale.} The terms of $\mathrm D^dS_j(u,y)$, after the pairing per root of tower3,
+and the majorants $\bar O_S(u)$ of (C) satisfy Lemma~\ref{L:mloop}; the sizes are those of
+tower3: $a_2\prod s\le c\gamma_j(u)r_u^{2-d}/u$ for even $d$ (all paired), $\le c\gamma_j(u)r_u^{3-d}/u^2$ for
+$\bar O_S$ with weight $1$ at the mark, $\le c\gamma_j(u)r_u^{3-d}/u$ with weight $V$. For
+$K_u=\mathrm D^2S_j(u,0)$, Lemma~\ref{L:Fmom}: $\|\tilde G_u\check K_u^u\|\le u^{-1}|K_u|_u\le c\gamma_j(u)/u$.
+
+\emph{Integration.} No profile is used. For $t\le u$, by \eqref{L:conv}, a pure-moment
+bound $m_u$ at scale $u$ becomes $(u/t)(t/u)^{\zeta/s}m_u$ at scale $t$. Even $d\ge4$:
+$\mathrm D^dW_j(t)=-\int_t^\infty\mathrm D^dS_j(u)du$ (the terminal value is quadratic), so
+\[
+\|\tilde G_t\check{(\mathrm D^dW_j)}{}^t\|\le c\int_t^\infty\Bigl(\frac ut\Bigr)^{1-\zeta/s}\gamma_j(u)r_u^{2-d}\frac{du}u
+\le c\,\gamma_j(t)r_t^{2-d}
+\]
+by \eqref{L:logint} with $b=(d-2)/2+\zeta/s-1>0$. $d=2$: $\Psi_j(t)=-\int_t^\infty[\mathrm D^2S_j(u,y)-K_u]du$; bound
+the two terms \emph{separately} (no difference is needed for moments), each by the
+same integral with $b=j\epsilon+\zeta/s-1$, positive by \eqref{L:zeta}. Odd $d$:
+$\bar O_j=\int_t^\infty\bar O_S(u)du$, with integrals $\int(u/t)^{1-\zeta/s}\gamma_jr_u^{3-d}u^{-1}du/u\le c\gamma_jr_t^{3-d}/t$ and
+$\int(u/t)^{1-\zeta/s}\gamma_jr_u^{3-d}du/u\le c\gamma_jr_t^{3-d}$, both convergent for $d\ge3$ by \eqref{L:zeta}.
+Enlarge $c_j$.
+\end{proof}
+
+\begin{theorem}[(L4), bounds]\label{L:L4}
+For $j\le M$, $q\ge q_0$, uniformly in mesh, volume and real $y$, with the killed
+rooted norms of this section:
+\begin{enumerate}
+\item $\|\Psi_j\|^{\mathrm k}_{q,\zeta}\le c\gamma_j(q)$; with Proposition~4.1 of [U], the full $A_j$ satisfies
+  $\|A_j\|^{\mathrm k}_{q,\zeta}\le c\gamma_j(q)$ ($\mu$ local, $\Theta$ by $\|C_q\Theta\|_{1,q,\zeta}$ and the dressing);
+\item for bounded $z$, $B_z=\mathrm D^3\mathcal A_j[\cdot,\cdot,z]$: $\|B_z\|^{\mathrm k}_{q,\zeta}\le c\gamma_j(q)(\lambda/q)^{1/2}\|z\|_\infty$;
+\item $\|\mathrm D^2_y\mathcal D^{\le M}\|^{\mathrm k}_{q,\zeta}\le c\varkappa_q/q$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) is (W) at $d=2$, $t=q$, plus the unweighted (E). (2) $|B_z|\le\|z\|_\infty\sum_xw\bar O^{(1)}$; the
+Cauchy--Schwarz step of the size list holds with the weight $1+(q^{1/s}d(x_1,x_2))^\zeta$
+inside the summed measure; use (O0), (O2) and (W). (3) Repeat Proposition~\ref{L:hess}
+with Lemma~\ref{L:mloop} at $u=q$; the factor $(2n+3)^{1+(\zeta-1)_+}$ is a polynomial in $n$ and
+is absorbed by Lemma~\ref{L:words}. The gradient $\mathrm D_y\mathcal D$ is a function and has no
+moment to bound.
+\end{proof}
+The volume enters only through $a_2$ (volume condition) and through
+Proposition~4.1 of [U], which are uniform; the distance on the torus is $d_L$,
+and Lemmas~\ref{L:exit}, \ref{L:KM} hold with it.
+
+\paragraph{Consequence for [U], Lemma~11.3} If $\|B\|^{\mathrm k}_{q,\zeta}\le b$ with $\zeta\ge1$ then, since
+$|\chi_R(x)-\chi_R(x')|\le c\min(1,d(x,x')/R)\le c(q^{1/s}R)^{-1}(1+(q^{1/s}d)^\zeta)$, the Schur lemma
+applied to the symmetric kernel $|B|(1+(q^{1/s}d)^\zeta)$ bounds the commutator form
+$\langle\chi_Rf,B\chi_Rf\rangle-\langle\chi_R^2f,Bf\rangle$ by $c\,b\,(q^{1/s}R)^{-1}$ times a $(K+H)$-form. This is
+the use of (L4) there; $\zeta>1$ is needed here only.
+
+\subsubsection*{Mesh convergence}
+
+Embed lattice kernels by cell interpolation. Say $F^h\to F$ \emph{locally} if
+$\langle\phi_1\otimes\cdots\otimes\phi_d,F^h\rangle\to\langle\phi_1\otimes\cdots\otimes\phi_d,F\rangle$ for $\phi_i\in C_c(\mathbb R^3)$ (and for
+$\mathrm D^3\mathcal A[\cdot,\cdot,z]$ with $z^h\to z$ locally uniformly and boundedly).
+
+\begin{lemma}[Test-function bound]\label{L:test}
+If $\|\tilde G_t(\hat F_r+\check F^t_r)\|_\infty\le b$, $0\le\varphi\in C^2_c$ and $|\phi_1|\le\varphi$, then
+$\sum_{x}|\phi_1(x)|\hat F_1(x)\le b\,\|(K_t+V)\varphi\|_1$, and $\|(K_t+V)\varphi\|_1\le c_\varphi(t+\sup_{\rm supp\,\varphi}V)$
+uniformly in $h$. The contribution of legs at distance $\ge R$ from ${\rm supp}\,\phi_1$ is
+$\le b\,c_\varphi(t+\sup V)(t^{1/s}R)^{-\zeta}$.
+\end{lemma}
+\begin{proof}
+$\sum\varphi\hat F=\langle(K_t+V)\varphi,\tilde G_t\hat F\rangle$ (symmetry of $\tilde G_t$), and
+$|(-\Delta_h)^\sigma\varphi(x)|\le c_\varphi(1+|x|)^{-3-s}$ uniformly in $h$. The tail by $\check F$.
+\end{proof}
+
+\begin{proposition}[(L4), mesh convergence, conditional on (C0)]\label{L:mesh}
+Assume
+\begin{itemize}
+\item[(C0)] for each fixed $t\ge q_0$ and backgrounds $y^h\to y$ locally uniformly with
+  $|y^h(x)|\le Y(1+|x|)^\alpha$: $G^h_t(y^h)\to G_t(y)$ locally (as kernels), the seam kernels
+  $(G^h_t)^2(c,c')\to G_t^2(c,c')$ locally uniformly, and $\mu^{\mathcal A,h}_i(t)\to\mu^{\mathcal A}_i(t)$,
+  $C_t\Theta^{\mathcal A,h}_i(t)\to C_t\Theta^{\mathcal A}_i(t)$ locally, for $i\le M$.
+\end{itemize}
+Then $\Psi_j(q,y^h)$, $\mathrm D^3\mathcal A_j(q,y^h)[\cdot,\cdot,z^h]$ and $\mathrm D^2_y\mathcal D^{\le M}(q,y^h)$ converge locally,
+for every $q\ge q_0$, and the limits satisfy Theorem~\ref{L:L4}.
+\end{proposition}
+\begin{proof}
+\emph{Fixed scale, induction on $j$.} Every term of $\mathrm D^dS_j(t,y)$ is a finite
+composition of lines, lower vertices and one seam evaluation. A composition
+$A^hB^h$ converges locally if $A^h$, $B^h$ do and the rooted moments of $A^h$ are uniform
+(Lemma~\ref{L:test}: tails of the intermediate sum are uniformly small; on compacts,
+local convergence of each factor and uniform killed bounds give convergence of
+the pairing). The seam is a pointwise evaluation of $G^2$, covered by (C0). The
+number of terms is finite at fixed $j$.
+
+\emph{Scale integrals.} For $\Psi_j(q)=-\int_q^\infty F_t\,dt$ ($F_t$ the $y$-difference): on $[q,T]$
+dominated convergence in $t$ by Lemma~\ref{L:test} and the uniform bounds; the
+tail is uniformly small, because profile integration (tower3) gives
+$\tilde G_q\widehat{\int_T^\infty F_t}\le2^{k+2}\bigl(\int_T^\infty c\gamma_j(t)dt/t\bigr)\psi_{q,k+1}$, which tends to $0$ uniformly in $h$
+as $T\to\infty$, and Lemma~\ref{L:test} converts it to test-function pairings. For $d\ge3$
+and for the moment parts, the crude integrals of Proposition~\ref{L:Wclose} have
+uniformly small tails. For $\mathrm D^2_y\mathcal D$ there is no scale integral, and the series in
+$n$ has uniformly summable tails (Lemma~\ref{L:words}).
+
+\emph{Moments of the limit.} Lower semicontinuity of the killed norms under local
+convergence (Fatou, with $\tilde G^h_q\to\tilde G_q$ from (C0)).
+\end{proof}
+\GAPs{moderate, technical} (C0) is not proved here. Its parts: (a) convergence of the
+lattice process with generator $-(-\Delta_h)^\sigma$ to the isotropic $s$-stable process
+(Brownian motion for $\sigma=1$), e.g.\ by convergence of generators on $C^2_c$ and
+Trotter--Kurtz; (b) continuity of the matrix Feynman--Kac functional in the path
+for continuous $H(y)$; (c) local uniform convergence of $G_t^2$ near the diagonal,
+which needs equicontinuity of $C^{h,2}_t$ (true since $\vartheta<2$, by Fourier); (d) the
+zero-background part, which should follow from the mesh convergence in [FQ]
+(Section~8) and Proposition~4.1 of [U]. None of this involves the background
+uniformity, which is entirely in the uniform bounds already proved.
+
+% ===========================================================================
+\subsection{(L5): infinite volume and locality}\label{L5}
+
+Throughout this subsection the mesh $h$ is fixed; all \emph{quantitative} constants are
+uniform in $h$, but qualitative limits may use $h$-dependent dominations.
+Backgrounds and fields have polynomial growth: $|y(x)|\le Y(1+|x|)^\alpha$ with
+$0\le\alpha\le\alpha_*:=\zeta/8$ (the fields of [FQ, 7.1] have $3\alpha$ small, so this is no restriction).
+Write $\omega_x(x')=(1+(q^{1/s}d(x,x'))^\zeta)$.
+
+\subsubsection*{Step 1: coefficients on $h\mathbb Z^3$}
+
+\paragraph{Definition} On $h\mathbb Z^3$, $G_t(y)$ is the inverse of $K_t+H(y)$ on bounded
+fields (unique bounded solutions, [FQ, 7.1], by Kato), with $|G_t|\le\tilde G_t\le C_t$. For $d\ge2$
+define $\mathrm D^d\mathcal A_j(t,y)$ on $h\mathbb Z^3$ by the same loop formulas and scale integrals as on
+the torus (the loop kernels at fixed legs are absolutely convergent sums), and
+$\mathrm D\mathcal A_j(t,y)=\mathcal M_j(t)y+\int_0^1\Psi_j(t,\theta y)[y]\,d\theta$, the torus identity ($\mathrm DW_j(0)=0$ by
+evenness). The zero-background $\mu^{\mathcal A}_j$, $\Theta^{\mathcal A}_j$ are those of the full lattice ([FQ, 7.1]:
+the finite recursion holds on $h\mathbb Z^3$ with the same constants). $\mathcal A_j$ itself is not
+defined (it is extensive); only its derivatives are.
+
+\begin{lemma}[Fixed-mesh domination]\label{L:dom}
+If $f\ge0$ and $\|\tilde G_tf\|_\infty\le b$ then $f(x)\le(t+c\,h^{-s}+V(x))\,b$. Consequently every
+kernel controlled in $\|\cdot\|^{\mathrm k}_{t,\zeta}$ has rows with
+$\sum_{x'}|F|(x,x')\omega_x(x')\le c_h(1+|x|)^{2\alpha}b$ for backgrounds of growth $\alpha$.
+\end{lemma}
+\begin{proof}
+For a positive definite matrix, $(M^{-1})_{xx}\ge1/M_{xx}$; the diagonal of $K_t+V$ in the
+counting normalization is $t+V(x)+c_\sigma h^{-s}$. So $(\tilde G_tf)(x)\ge f(x)/(t+V(x)+ch^{-s})$.
+\end{proof}
+
+\begin{lemma}[Large scales at fixed mesh]\label{L:larget}
+At fixed $h$, for $t\ge h^{-s}$, rows of $\mathrm D^dS_j(t,y)$ are $\le c_h(1+|x|)^{c\alpha}t^{-2}$, and
+rows of $\mathrm D^{d}\mathcal A_j(t,y)$ are bounded uniformly in $t\ge q_0$ (by $c_h(1+|x|)^{c\alpha}$).
+\end{lemma}
+\begin{proof}
+Induction on $j$. Rows of $G_t$ are $\le1/t$; the seam is $\le a_2(t)\le C_t(0)^2\le(h^{-3}/t)^2h^3$
+(lattice $p_\tau(0)\le h^{-3}$); a loop with bounded vertex rows is $O_h(t^{-2})$. Then
+$\mathrm D^d\mathcal A_j(t)=\mathrm D^d\mathcal A_j(\infty)-\int_t^\infty\mathrm D^dS_j$ with a quadratic terminal value.
+\end{proof}
+
+\begin{proposition}[Periodic approximation of the coefficients]\label{L:per}
+Let $y_n\to y$ pointwise on $h\mathbb Z^3$ with uniform growth bound $Y(1+|x|)^\alpha$, where each
+$y_n$ is either a field on $h\mathbb Z^3$ or $L_n$-periodic with $L_n\to\infty$ (torus objects read
+as periodic objects, rows taken on the fundamental domain centred at the root).
+Then for each $x$, $j\le M$, $d\le d_j$, $t\ge q_0$, the rows $\mathrm D^d\mathcal A_j(t,y_n)(x,\cdot)$ converge
+to $\mathrm D^d\mathcal A_j(t,y)(x,\cdot)$ in $\ell^1(\omega_x^{1/2})$, and $\mathrm D\mathcal A_j(t,y_n)(x)\to\mathrm D\mathcal A_j(t,y)(x)$. The
+limits satisfy $\mathcal T_j$, (W), (L1) (real form), (L2)--(L4) on $h\mathbb Z^3$ with the same
+constants, and (L3) for $\mathcal D^{\le M}$ (whose derivatives are defined by \eqref{L:D}).
+\end{proposition}
+\begin{proof}
+(i) Lines: $G^{(L)}(a,b)=\sum_{m\in\mathbb Z^3}G^\infty_t(y_n)(a,b+mL)$ for periodic $y_n$ ([FQ, 7.1]); the
+terms $m\ne0$ are $\le\sum_{m\ne0}C_t(a,b+mL)\to0$ with tails summable by
+Lemma~\ref{L:exit}(ii). For $m=0$, $G_t(y_n)-G_t(y)=G_t(y_n)(H(y)-H(y_n))G_t(y)$; its row at $a$ is
+dominated by $\sum_cC_t(a,c)\,c(1+|c|)^{2\alpha}C_t(c,\cdot)$, summable with weight $\omega_a^{1/2}$ since
+$2\alpha+\zeta/2<s$, and tends to $0$ by dominated convergence.
+(ii) Compositions: if rows of $A_n$, $B_n$ converge in $\ell^1(\omega^{1/2})$ with bounds
+$c_h(1+|x|)^{c\alpha}$ (Lemma~\ref{L:dom}), and rows of $A$ have moments of order $\zeta$
+(Lemma~\ref{L:dom} applied to (W)), then rows of $A_nB_n$ converge: write
+$A_nB_n-AB=(A_n-A)B_n+A(B_n-B)$; the first by Peetre and the uniform bounds, the
+second by dominated convergence in the intermediate point, using
+$(1+|c|)^{c\alpha}\le(1+|x|)^{c\alpha}\omega_x(c)^{1/2}$, valid since $c\alpha\le\zeta/2$ for $\alpha\le\alpha_*$ and $c\le4$.
+Closures (kernel values, the seam) converge pointwise. Winding of internal loops
+around a torus is covered by (i) applied to each line.
+(iii) Scale integrals: dominated convergence in $t$ by Lemma~\ref{L:larget} on $[h^{-s},\infty)$
+and by Lemma~\ref{L:dom} with the tower bounds on $[q_0,h^{-s}]$.
+(iv) Gradient: $\Psi_j(t,\theta y_n)[y_n]\to\Psi_j(t,\theta y)[y]$ by (ii) uniformly in $\theta$.
+(v) Bounds: every inequality of $\mathcal T_j$, (W), (L1)--(L4) is of the form
+$\tilde G\,(\text{nonnegative combination of }|F|)\le b\,(\text{profile or const})$; it passes to the
+limit by Fatou along a periodic approximating sequence (rows converge, $\tilde G_t(y_n)\to\tilde G_t(y)$
+pointwise by (i)), with the same constants. The limit does not depend on the
+sequence, since two sequences can be interlaced.
+\end{proof}
+\GAPs{minor, bookkeeping} The induction in (ii)--(iii) is described, not written
+term by term; it uses nothing beyond Lemmas~\ref{L:exit}, \ref{L:dom}, \ref{L:larget} and the
+tower bounds. Constants in (i)--(iv) depend on $h$; this is harmless because the
+quantitative bounds come only from (v).
+
+\subsubsection*{Step 2: the resolvent $\mathsf A_q$ and averaged Hessians}
+
+\begin{lemma}[Averaged killing]\label{L:avg}
+(i) For $a,b\in\mathbb R^n$, $\int_0^1|a+\theta b|^2d\theta\ge\frac16\max_{\theta\in[0,1]}|a+\theta b|^2$.
+(ii) If $V'\ge cV\ge0$, $0<c\le1$, $f\ge0$ and $\|\tilde G^V_tf\|_\infty\le b$, then
+$\|\tilde G^{V'}_tf\|_\infty\le b/c$. (Applied to $f=\hat B$ or $f=\check B$.)
+\end{lemma}
+\begin{proof}
+(i) With $u=a$, $v=a+b$: $\int_0^1|a+\theta b|^2=\frac13(|u|^2+u\cdot v+|v|^2)\ge\frac16(|u|^2+|v|^2)$, and the
+maximum of the convex function is $\max(|u|^2,|v|^2)$. (ii) $\tilde G^{V'}\le\tilde G^{cV}$ kernelwise, and
+$\tilde G^{cV}=\tilde G^V+(1-c)\tilde G^{cV}V\tilde G^V$ gives $\tilde G^{cV}f\le b+(1-c)b\,\tilde G^{cV}V1\le b/c$.
+\end{proof}
+
+For two backgrounds $y_0,y_1$ let $y_\theta=y_0+\theta(y_1-y_0)$, $\bar H=\int_0^1H(y_\theta)d\theta$,
+$\bar V=\lambda\int_0^1|y_\theta|^2d\theta$, $\bar A=\int_0^1A(y_\theta)d\theta=\bar H+\bar A_c$, $\bar G=(K_q+\bar H)^{-1}$. Then
+$\bar V\preceq\bar H\preceq3\bar V$, $|\bar G|\le\tilde G^{\bar V}_q$ (Kato), $\|\bar G\bar H\|_{\infty\to\infty}\le3$, and by
+Lemma~\ref{L:avg} with $c=1/6$ ($\bar V\ge V_\theta/6$ for every $\theta$):
+\begin{equation}\label{L:avgbound}
+\|\,|\bar G\bar A_c|\,\|_{\infty\to\infty}\le6\eta\le3/4 .
+\end{equation}
+(The $\mu$, $\Theta$ parts do not depend on $y$; the $\Theta$ part is dressed with $\bar G\bar H$.)
+The case $y_0=y_1=y$ is $\bar A=A(y)$; for it one has $\eta$ in place of $6\eta$.
+
+\begin{proposition}[$\mathsf A_q$ and $\mathrm D^2U_q$]\label{L:Aq}
+On $h\mathbb Z^3$ (and on every torus, uniformly), with $g_{q_0}<g_1$:
+\begin{enumerate}
+\item $\bar{\mathsf A}:=(K_q+\bar A)^{-1}=\sum_{n\ge0}(-\bar G\bar A_c)^n\bar G$ converges in $\infty\to\infty$ norm and on
+  the weighted spaces $\ell^\infty_{w^b}$ of [FQ, 7.1] ($\alpha b\le\zeta$, $\ell_0$ large); $\|\bar{\mathsf A}\|_{\infty\to\infty}\le4/q$, and $\le(1+cg_q)/q$ if $y_0=y_1$;
+  it is the unique inverse of $K_q+\bar A$ on fields of growth $\le\zeta$.
+\item $\sup_x\sum_{x'}|\bar{\mathsf A}|(x,x')\omega_x(x')\le c/q$; $\bar{\mathsf A}$ is symmetric.
+\item $\mathfrak D:=\bar{\mathsf A}K_q=I-\bar{\mathsf A}\bar A$, and $\sup_x\sum_{x'}|\bar{\mathsf A}\bar A|(x,x')\omega_x(x')\le c$.
+\item For $y_0=y_1=y$: $\mathsf A_q=(K_q+A)^{-1}$; $C_q\mathrm D^2U_q=\mathsf A_qA$ has rows with $\omega$-moments
+  $\le c$; $\mathrm D^2U_q=A-A\mathsf A_qA$ satisfies $\|\mathrm D^2U_q\|^{\mathrm k}_{q,\zeta}\le c$ (killed by $\tilde G_q$).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Neumann series by \eqref{L:avgbound} and $\|\bar G\|_{\infty\to\infty}\le1/q$. On $\ell^\infty_{w^b}$, Peetre gives
+$w(x)^b/w(x')^b\le c(1+d(x,x')/\ell_0)^{\alpha b}\le c\,\omega_x(x')$ for $\ell_0\ge q_0^{-1/s}$, and the moment bound
+(2) applied to each factor gives the same convergence. Uniqueness: if $(K+\bar A)u=0$
+with $u$ of growth $<\zeta$, then $u=-\bar G\bar A_cu$ (unique solutions of $(K+\bar H)u=f$ in that
+class, by Kato and [FQ, Lemma~7.1]), so $\|u\|_{w^b}\le\frac34\|u\|_{w^b}$.
+(2) The $n$-th term is a chain of $2n+1$ factors ($n$ vertices $|\bar A_c|$, with $\Theta$
+dressed, and $n+1$ lines). Root at the output; by Lemma~\ref{L:path} the weight goes on
+one factor, at cost $(2n+1)^{1+(\zeta-1)_+}$. A weighted line: Lemma~\ref{L:KM} with the
+downstream $\varphi=|\bar A_c|(\bar G|\bar A_c|)^{m}\bar G1$, for which $\tilde G^{\bar V}\varphi\le(6\eta)^{m+1}/q$. A weighted
+vertex: Theorem~\ref{L:L4}(1) at each $y_\theta$, transferred from the killing $V_\theta$ to $\bar V\ge V_\theta/6$
+by Lemma~\ref{L:avg}(ii) applied to the $\check{}$-rows (cost $6$). Sum:
+$\sum_n(2n+1)^{2}(6\eta)^n\,c/q$.
+(3) $\bar{\mathsf A}(K+\bar A)=I$. For $\bar{\mathsf A}\bar A$, the chain ends with $\bar G\bar A$, and
+$\tilde G^{\bar V}(|\bar H|+|\bar A_c|)\le3+6\eta$; the moments of the last factor $\bar G\bar H$ by Lemma~\ref{L:KM}
+with $\varphi=\bar V$.
+(4) $\mathsf A(K+A)=I$ gives $C\,\mathrm D^2U=C(K-K\mathsf AK)=I-\mathsf AK=\mathsf AA$. For $\mathrm D^2U=A-A\mathsf AA$:
+$\tilde G_q|A|\le3+\eta$ and $|\mathsf A||A|$ is bounded with moments by (3); the moments of the
+product by Lemma~\ref{L:path}.
+\end{proof}
+
+\subsubsection*{Step 3: the Legendre map and the reference}
+
+Let $F(y)=y+C_q\mathrm D\mathcal A(y)$ on $h\mathbb Z^3$ (Step 1), $\mathcal A=\mathcal A^{\le M}$.
+
+\begin{proposition}[Legendre map in infinite volume]\label{L:leg}
+For $g_{q_0}<g_1$:
+\begin{enumerate}
+\item (stability) for backgrounds $y_0,y_1$ of growth $\alpha$,
+  $y_1-y_0=\mathfrak D\,[F(y_1)-F(y_0)]$ with $\mathfrak D=(K_q+\bar A)^{-1}K_q$ of Proposition~\ref{L:Aq}(3);
+  hence $|y_1-y_0|(x)\le\sum_{x'}|\mathfrak D|(x,x')|F(y_1)-F(y_0)|(x')$, with $\|\mathfrak D\|_{\infty\to\infty}\le c$ and $\omega$-moments;
+\item (bijectivity) for every $\phi$ of growth $\alpha$ there is a unique $y=y_q(\phi)$ of growth $\alpha$
+  with $F(y)=\phi$; $|y(x)|\le\sum|\mathfrak D|(x,x')|\phi(x')|$; $y_q$ is differentiable along directions of
+  growth $\alpha$ with $\mathrm Dy=\mathsf A_qK_q$, and it
+  is the local limit of the torus maps applied to periodizations $\phi^{(L)}$ of $\phi|_{\Lambda_L}$;
+\item (locality) if $\phi_0=\phi_1$ on the ball $B(x,R)$, then
+  $|y_q(\phi_1)-y_q(\phi_0)|(x)\le c_q\,(q^{1/s}R)^{-\zeta/2}(1+|x|)^\alpha(\|\phi_0\|_{w}+\|\phi_1\|_{w})$, where
+  $\|\phi\|_w=\sup|\phi(x)|(1+|x|)^{-\alpha}$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) $F(y_1)-F(y_0)=\int_0^1\mathrm DF(y_\theta)d\theta\,[y_1-y_0]=C_q(K_q+\bar A)[y_1-y_0]$, with
+$\mathrm D^2\mathcal A(y_\theta)=A(y_\theta)$ on $h\mathbb Z^3$ (Proposition~\ref{L:per}: the torus identity passes to
+the limit). Apply $K_q$ and invert by Proposition~\ref{L:Aq}(1).
+(2) Uniqueness from (1). Existence: let $y^L$ be the torus solution for $\phi^{(L)}$ ([U],
+Lemma~9.1(1)), read periodically. By (1) on the torus ($F^{(L)}(0)=0$),
+$|y^L(x)|\le\sum|\mathfrak D^{(L)}||\phi^{(L)}|\le c\|\phi\|_w(1+|x|)^\alpha$ uniformly in $L$. On $h\mathbb Z^3$,
+$F(y^L)=\phi^{(L)}+\varepsilon_L$ with $\varepsilon_L=C_q(\mathrm D\mathcal A-\mathrm D\mathcal A^{(L)})(y^L)$, the winding correction; by
+Proposition~\ref{L:per}(i)--(ii) $\varepsilon_L\to0$ locally, with growth $\le c(1+|x|)^{c\alpha}$. Then by (1),
+$|y^L-y^{L'}|(x)\le\sum_{x'}|\mathfrak D|(x,x')(|\phi^{(L)}-\phi^{(L')}|+|\varepsilon_L|+|\varepsilon_{L'}|)(x')$; the first term lives
+outside $\Lambda_{\min(L,L')}$ and is killed by the $\omega$-moments of $\mathfrak D$, the others by
+dominated convergence. So $y^L$ is locally Cauchy; its limit $y$ has growth $\alpha$ and
+satisfies $F(y)=\phi$ by Proposition~\ref{L:per}. Derivative: by (1),
+$y_q(\phi+\varepsilon\delta)-y_q(\phi)=\varepsilon\,\mathfrak D_\varepsilon[\delta]$ with $\mathfrak D_\varepsilon$ built on the segment between the two
+backgrounds; as $\varepsilon\to0$ the rows of $\mathfrak D_\varepsilon$ converge to those of $\mathsf A_qK_q$ (continuity of
+$A$ in $y$, Proposition~\ref{L:per}, and the uniformly convergent Neumann series), with
+uniform moments. (A Banach-space inverse function theorem is not used: $F$ does
+not map a weighted $\ell^\infty$ space into itself, because of the cubic term.)
+(3) (1) with the moments: the difference of the data is supported outside $B(x,R)$
+and grows at most like $(1+|x'|)^\alpha$; use $(1+|x'|)^\alpha\le(1+|x|)^\alpha(1+d(x,x'))^\alpha$,
+$(1+d)^\alpha\le c_q\,\omega_x^{1/4}$ (as $\alpha\le\zeta/8$), and $1\le(q^{1/s}R)^{-\zeta/2}\omega_x^{1/2}$ for $d(x,x')\ge R$; then the
+$\omega$-moment of $\mathfrak D$.
+\end{proof}
+
+\paragraph{The reference objects} With $y=y_q(\phi)$:
+$f_q(\phi)=-\mathrm D\mathcal A(y)$, and $C_qf_q(\phi)=y-\phi$ (the Legendre identity), so $C_qf_q$ has the
+growth of $\phi$ and the forward drift $C_q^2f_q=C_q(y-\phi)$ is well defined;
+$\mathrm D^2U_q=K_q-K_q\mathsf A_qK_q$ (kernel as in Proposition~\ref{L:Aq}(4)); $\mathrm D^3U_q$ by
+\eqref{eq:second-variations} of [U]; $C_q\mathcal Pf_q=-\mathsf A_q\mathrm D_y\mathcal D^{\le M}(y)$ by \eqref{eq:CE} of [U]
+(the identities are algebraic consequences on each torus and pass to the limit by
+Proposition~\ref{L:per} and Proposition~\ref{L:leg}(2)). $U_q$ itself is extensive; its
+increments $U_q(\phi+\delta)-U_q(\phi)=-\int_0^1\langle f_q(\phi+\theta\delta),\delta\rangle d\theta$ are defined for compactly
+supported $\delta$, which is all that is used.
+
+\paragraph{Stationary fields} All maps are covariant under lattice translations and
+continuous for local convergence with uniform growth bounds (Propositions~\ref{L:per},
+\ref{L:leg}); applied to a stationary field $\Phi$ with polynomially weighted supremum
+moments they give jointly stationary fields with the same kind of moments
+($|y|\le|\mathfrak D||\phi|$, $|C_qf_q|\le|y|+|\phi|$).
+
+\begin{theorem}[(L5), conditional on (C0) for the continuum]\label{L:L5}
+At fixed mesh, on $h\mathbb Z^3$, the Legendre map, $f_q$, $\mathsf A_q$, $\mathrm D^2U_q$ (and the increments of
+$U_q$) are local limits of their periodic versions, define stationary fields as
+above, the kernels of $\mathsf A_q$ and $\mathrm D^2U_q$ have the rooted moments of
+Proposition~\ref{L:Aq}, and the bounds of [U], Lemma~9.1 hold:
+(3) $\|\mathsf A_q\|_{\infty\to\infty}\le(1+cg_q)/q$ and $\|\mathcal U_{q,t}\|_{\infty\to\infty}\le ct/q$ (Proposition~\ref{L:Aq}(1),
+then [FQ, (7.12)]); (4) $\|C_q\mathcal Pf_q\|_\infty\le cr_q\varkappa_q/q$ (Proposition~\ref{L:grad} on $h\mathbb Z^3$);
+(1), (2), (5) as forms on finitely supported fields (Schur lemma on $h\mathbb Z^3$) and, per
+unit volume, for jointly stationary fields (by [U], Lemma~11.3, whose moment
+hypothesis is Theorem~\ref{L:L4} and Proposition~\ref{L:Aq}).
+\end{theorem}
+\begin{proof}
+Collect Propositions~\ref{L:per}, \ref{L:Aq}, \ref{L:leg} and the paragraphs above. For (1),
+$|\langle u,A_cu\rangle|\le\eta\langle u,(K+H)u\rangle$ on finitely supported $u$ by the Schur lemma
+(its proof is local and holds on $h\mathbb Z^3$); (2) follows from (1) as in [U]; (5) from
+(L2), (L3) and the tree bound, as in [U].
+\end{proof}
+\GAPs{minor} The passage of the operator inequalities (1), (2) from finitely
+supported test fields to per-unit-volume forms of stationary fields is done
+in [U] only for kernels bounded through $\tilde G|B|$ (Lemma~11.3). For (2),
+$\mathrm D^2U\succeq-cg K$ is an inequality between \emph{inverses}; per unit volume it
+should be derived from $\langle\!\langle u,\mathrm D^2U u\rangle\!\rangle=\langle\!\langle Ku,(C-\mathsf A)Ku\rangle\!\rangle$ and the localization of
+$\mathsf A$ (Proposition~\ref{L:Aq}(2)) by the commutator argument of Lemma~11.3; not
+written.
+
+\GAPs{moderate, depends on (C0)} The continuum versions (on $\mathbb R^3$, used in [U],
+Section~10) follow by combining Proposition~\ref{L:mesh} with the $h$-uniform bounds of
+Propositions~\ref{L:Aq} and~\ref{L:leg}: the stability estimate of Proposition~\ref{L:leg}(1) is
+uniform in $h$, so local convergence of the coefficients gives local convergence of
+$y_q$, $f_q$, $\mathsf A_q$ and $\mathrm D^2U_q$. This is a routine but unwritten argument once (C0)
+is available. Alternatively, [U] can be run on $h\mathbb Z^3$ at fixed mesh and the mesh
+limit taken at the end (Section~13, step 5), which needs the same input.
+
+% ===========================================================================
+\subsection{Summary}
+
+\begin{itemize}
+\item[Proved] (L3) completely, given $\mathcal T_i$ and $g_{q_0}<g_1$
+  (Propositions~\ref{L:hess}, \ref{L:grad}); correction: the remainder words have
+  weight $|w|\ge M$, not $M+1$. (L4) bounds for $\Psi_j$, $\mathrm D^3\mathcal A_j[\cdot,\cdot,z]$, $\mathrm D^2_y\mathcal D$ in killed rooted
+  norms, uniformly in mesh and volume (Theorem~\ref{L:L4}), via the moment tower (W)
+  (Proposition~\ref{L:Wclose}). (L5) at fixed mesh: infinite-lattice coefficients as
+  local limits of periodic ones (Proposition~\ref{L:per}), $\mathsf A_q$, $\mathfrak D$, $\mathrm D^2U_q$ with
+  moments (Proposition~\ref{L:Aq}), the Legendre map, its bijectivity, stability and
+  locality (Proposition~\ref{L:leg}), and the bounds (3), (4) of Lemma~9.1.
+\item[New tools] the killed moment lemma (Lemma~\ref{L:KM}, Feynman--Kac plus exit
+  times; no profile), path splitting with the seam avoided, scale gain
+  $(q/t)^{\zeta/s}$ against crude loss $t/q$ (works exactly because $\zeta>3-s$), averaged
+  killing (Lemma~\ref{L:avg}).
+\item[Gaps] G1 (inherited from tower3; technical). Pruitt/jump-kernel citation
+  (minor). (C0) fixed-scale lattice-to-continuum convergence (moderate, technical);
+  it controls the mesh convergence in (L4) and the continuum form of (L5).
+  Bookkeeping of the fixed-mesh convergence induction (minor). Per-unit-volume
+  forms for Lemma~9.1(1),(2),(5) (minor). Smallness $g_{q_0}<g_1$ (G3, as in [U]).
+\item[Hypothesis 8.1] (L4) should be stated with the killed rooted norm
+  $\|\cdot\|^{\mathrm k}_{q,\zeta}$ (field-dependent kernels have no unkilled uniform moments); the
+  growth exponent of backgrounds in (L5) should be restricted to $\alpha\le\zeta/8$ (any
+  fixed fraction of $\zeta$ works); the strip form in (L1) can be deleted (draft 3).
+\end{itemize}

@@ -69,3 +69,8 @@ times, stable, 19 pages, no unresolved references. Numerics:
 numerics/fractional-phi4-uniqueness/strip.py, strip-run.txt.
 10801bc92ecc9f8be980caf6d163b7b8db03cbba1d6f564cc49a87efbc2691ee  fractional-phi4-uniqueness.tm
 59edb1eafb5906b4824d48e48fafb69be59e658a7b08e927dddc7f7954b49198  numerics/fractional-phi4-uniqueness/source.tex
+
+Addendum (audit A6, 10 November 2026): general induction integrated; typeset
+three times, stable, 46 pages, no unresolved references.
+8bcbe506cf37e399ecf1145996e55af94d9730932585846a19cf07c17b2c1951  fractional-phi4-uniqueness.tm
+ba566541f3d442ffc43638767ddc72f3524a4b244483e3d79665e4155bf5f3cf  numerics/fractional-phi4-uniqueness/source.tex

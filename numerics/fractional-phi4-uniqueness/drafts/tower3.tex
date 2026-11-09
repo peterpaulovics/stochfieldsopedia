@@ -1,0 +1,402 @@
+% Draft 3 of the general induction (9 November 2026): review of draft 2 and the
+% closure proof T_{i<j} => T_j. Notation of fractional-phi4-uniqueness.tex and
+% tower.tex. Real backgrounds only. Gaps are marked \GAP.
+\newcommand{\GAP}{\textbf{[GAP]}\ }
+\section{The general induction (draft 3)}
+
+Throughout: $y$ real, $V=\lambda|y|^2$, $w=\lambda|y|$, $\tilde G_t=(K_t+V)^{-1}$,
+$\psi_u=\tilde G_uV1$, $\psi_{t,k}=\psi_{2^{-k}t}$, $B_0=(-\Delta_h)^\sigma$.
+For a kernel $F$ with a distinguished (root) leg, $\hat F$ is the row function
+(all other legs summed, absolute values). We write
+\[
+\gamma_i(t)=c_i\,g_t^i\,\mathfrak l_t^{D_i},\qquad
+\int_q^\infty\gamma_i(t)\,r_t^{-p}\,t^{-a}\,\frac{dt}{t}\le c\,\gamma_i(q)\,r_q^{-p}q^{-a}
+\quad(i\epsilon+p/2+a>0),
+\]
+the last being the elementary log-integral used for every $t$-integral below
+(with $r_t^{-p}\propto t^{-p/2}$). Recall $a_2(t)\le c_2t^{-\epsilon}=c\,g_tr_t^2/t$.
+
+% ---------------------------------------------------------------------------
+\subsection{Tools (draft 2, corrected)}
+
+\begin{lemma}[Supersolution]\label{t3:super}
+Let $V^\sharp\ge0$, $B=B_0+V^\sharp$, $\psi^\sharp_u=(u+B)^{-1}V^\sharp1\in[0,1]$. Then
+$B\psi^\sharp_u\ge-u\psi^\sharp_u$ and $B_0\psi^\sharp_u\ge-u\psi^\sharp_u$. Consequently, for
+$f(b)=\int_0^\infty m(\tau)e^{-\tau b}d\tau$, $m\ge0$, and $L\in\{B,B_0\}$,
+$f(L)\psi^\sharp_u\le\bigl(\int m(\tau)e^{u\tau}d\tau\bigr)\psi^\sharp_u$ pointwise.
+\end{lemma}
+\begin{proof}
+$(u+B)\psi^\sharp_u=V^\sharp$ gives $B\psi^\sharp_u=V^\sharp-u\psi^\sharp_u$ and
+$B_0\psi^\sharp_u=V^\sharp(1-\psi^\sharp_u)-u\psi^\sharp_u$, both $\ge-u\psi^\sharp_u$ since
+$0\le\psi^\sharp_u\le1$. On the lattice $L$ is bounded, $e^{-\tau L}$ has a positive
+kernel, and $\partial_\tau e^{-\tau L}\psi^\sharp_u=e^{-\tau L}(-L\psi^\sharp_u)\le
+u\,e^{-\tau L}\psi^\sharp_u$; Gr\"onwall gives $e^{-\tau L}\psi^\sharp_u\le e^{u\tau}\psi^\sharp_u$.
+Integrate against $m$.
+\end{proof}
+This is correct as in draft 2, for $V'$ arbitrary (only $V'\ge0$, hence
+$\psi'\le1$, is used).
+
+\paragraph{Transfer property with indices}
+A positive kernel $T$ has $\mathrm{TP}_k(b,t)$ if $T\psi_u\le b\,\psi_{2^{-k}\min(u,t)}$ for all
+$u>0$ and all admissible potentials (every $V'\ge0$ for zero-background kernels;
+$V$ for kernels at background $y$). Then:
+$\mathrm{TP}_k(b_1,t_1)\circ\mathrm{TP}_l(b_2,t_2)\subset\mathrm{TP}_{k+l}(b_1b_2,\min(t_1,t_2))$;
+sums add constants (max index); $\int_t^\infty T_v\,m(v)dv$ with $T_v\in\mathrm{TP}_k(b_v,v)$ is in
+$\mathrm{TP}_k(\int mb_v,t)$; monotone ($0\le T'\le T$). For zero-background kernels,
+$V'\equiv\Lambda\to\infty$ gives $\psi'\to1$, hence $\|T\|_{\infty\to\infty}\le b$.
+(Draft 2's single-halving definition is not closed under composition: the
+input scale is halved too. Use indices.)
+
+By Lemma~\ref{t3:super} with $u'=2^{-1}\min(u,t)$:
+$C_t,\ \tilde G_t\in\mathrm{TP}_1(2/t,t)$ (for $\tilde G_t$ only $V'=V$), and
+$\mathcal F_{a,\beta}:=a^\beta(a/2+B_0)^{-\beta}\in\mathrm{TP}_2(4^\beta,a)$
+(take $u'=\min(u,a)/4$; with a single halving the bound has a pole at $u'=a/2$).
+Also $C_t=(2t)^{-1}\mathcal F_{2t,1}$ exactly, and $\mathcal F_{a,\beta}1=2^\beta$.
+
+\paragraph{Profile integration} (tower.tex, (P5).) If $\tilde G_t\hat F_t\le b(t)\psi_{t,k}$ for
+$t\ge q$, then $\tilde G_q\widehat{\int_q^\infty F_tdt}\le2^{k+2}\bigl(\int_q^\infty b\bigr)\psi_{q,k+1}$.
+If only $\|\tilde G_t\hat F_t\|_\infty\le b(t)$, then
+$\|\tilde G_q\widehat{\int F_t}\|_\infty\le\int_q^\infty(t/q)b(t)dt$.
+
+\paragraph{Zero-background fractional class}
+Let $\mathcal S_k(m,t)$ be the set of translation-invariant kernels
+$k\le\int\mathcal F_{v,\beta}\,\nu(dv,d\beta)$ with $\nu\ge0$ supported in
+$[2^{-k}t,\infty)\times[\beta_0,1]$, $\nu$ of mass $\le m$ ($\beta_0>0$ fixed, depending
+only on $\sigma,M$). A \emph{tree majorant} of prefactor $P$ is a superposition (in
+auxiliary scale variables) of products $P\prod_e k_e(x_{e^+}-x_{e^-})$ over the edges of
+a tree whose leaves and some internal points are the legs, internal points
+summed, each $k_e\in\mathcal S_k(1,t)$ or $\delta$. Facts (lattice, uniform in $h$, $L$):
+\begin{itemize}
+\item[(S1)] $\mathcal S_k(m,t)\subset\mathrm{TP}_{k+2}(4m,t)$ for all $V'$; and
+  $\|k\|_{\ell^1}\le2m$.
+\item[(S2)] (replaces draft 2's (F1)) $\mathcal F_{a,\beta}*\mathcal F_{a,\gamma}=\mathcal F_{a,\beta+\gamma}$ exactly;
+  for $M\ge m$, $\mathcal F_{M,\beta}*\mathcal F_{m,\gamma}\le c_{\beta,\gamma}\mathcal F_{m/2,\gamma}$
+  (compare Laplace weights: the convolution of
+  $M^\beta\sigma^{\beta-1}e^{-M\sigma/2}$ and $m^\gamma\tau^{\gamma-1}e^{-m\tau/2}$ is
+  $\le c\,m^\gamma\tau^{\gamma-1}e^{-m\tau/4}$, splitting $\sigma\lessgtr\tau/2$). Also
+  $\mathcal F_{a,\beta}\le c\mathcal F_{a/2,\beta'}$ for $\beta\ge\beta'$. Hence
+  $\mathcal S_k(m,t)*\mathcal S_l(m',t)\subset\mathcal S_{\max(k,l)+1}(cmm',t)$.
+  Draft 2's (F1) with a uniform $c$ is false for $a\ne a'$ (the constant is
+  $(a/a')^{\beta}$), and draft 2's ``$\mathcal F_{u,\beta}\le c\mathcal F_{t,\beta}$ for $u\ge t$''
+  in step (2) is false (factor $(u/t)^\beta$ at $|x|\lesssim u^{-1/s}$); with the
+  superposition class neither is needed.
+\item[(S3)] Tree majorants have TP between any two legs: the kernel
+  $\ell\leftarrow\ell'$ (other legs summed) is $P$ times the chain along the tree path
+  times the $\ell^1$ norms of the side branches; by (S1) and composition it is
+  $\mathrm{TP}_{2n+k}(P\,4^n2^{n'},t)$ ($n$ path edges, $n'$ branch edges), for all $V'$.
+  So the answer to the question in the brief is yes.
+\item[(S4)] (second difference; draft 2's (F3), with the minimum) for
+  $0\le\zeta<s$ and $\delta^2_af=f(\cdot+a)+f(\cdot-a)-2f$:
+  $|\delta^2_aC_t(x)|\le c\,\min(1,(|a|t^{1/s})^\zeta)\,t^{-1}\sum_{\pm,0}\mathcal F_{t,1-\zeta/s}(x\pm a)$.
+\item[(S5)] (weighted lemma; replaces draft 2's (F2)) for $v\ge t$ and
+  $0<\zeta<s$: $\min(1,(|a|t^{1/s})^\zeta)\,\mathcal F_{v,\beta}(a)\in\mathcal S_1(c(t/v)^{\zeta/s},t)$.
+  Proof: for $|a|\le v^{-1/s}$, $(|a|t^{1/s})^\zeta\mathcal F_{v,\beta}\le c(t/v)^{\zeta/s}\mathcal F_{v/2,\min(1,\beta+\zeta/s)}$;
+  for $v^{-1/s}\le|a|\le t^{-1/s}$ the kernel is $\asymp t^{\zeta/s}v^{-1}|a|^{\zeta-3-s}$,
+  dominated by $\int_t^v\nu(v')\mathcal F_{v',\beta_0}dv'$ with
+  $\nu(v')=c\,t^{\zeta/s}v^{-1}v'^{-\zeta/s}$, of mass $c(t/v)^{\zeta/s}$; for $|a|\ge t^{-1/s}$
+  it is $\le c\,v^{-1}|a|^{-3-s}\le c(t/v)\mathcal F_{t,\beta_0}(a)$. On the lattice
+  $|a|\ge h$ and $m(0)=0$, so the core region is void when $v>h^{-s}$.
+  Draft 2's global (F2), $|x|^\zeta\mathcal F_{a,\beta}\le ca^{-\zeta/s}\mathcal F_{a,\beta+\zeta/s}$, is
+  false for $\sigma<1$: the left tail is $|x|^{\zeta-3-s}$, the right one $|x|^{-3-s}$.
+\end{itemize}
+\GAP (G1, technical; citation or proof needed) (S4), (S5) and the region
+estimates use two-sided bounds, uniform in $h$ and $L$,
+$\mathcal F_{v,\beta}(x)\asymp v^\beta|x|^{\beta s-3}$ for $h\le|x|\le v^{-1/s}$ (and $\beta s<3$),
+$\asymp v^{-1}|x|^{-3-s}$ for $v^{-1/s}\le|x|\le L/2$, and the second-difference bound
+$|\delta^2_ap_\tau(x)|\le c(|a|\tau^{-1/s})^2\sum_{\pm,0}p_{c\tau}(x\pm a)$ for $|a|\le\tau^{1/s}$.
+All follow by Bochner subordination from the nearest-neighbour heat kernel
+(Gaussian two-sided and difference estimates: local CLT with difference
+bounds, e.g.\ Lawler--Limic, \emph{Random walk: a modern introduction},
+Thms.~2.3.5--2.3.6, uniform after rescaling) plus periodization under
+$L^3q_0^{2-\epsilon}\ge1$; Lemma~5.4(1) gives only the on-diagonal bound. (S1)--(S3)
+need no citation: they are functional calculus and Lemma~\ref{t3:super}.
+
+% ---------------------------------------------------------------------------
+\subsection{The tower $\mathcal T_i$}
+
+Fix $M$, $d_i=2(M-i)+5$. $\mathcal T_i$ ($i\ge1$) asserts, for all $t\ge q_0$ and real $y$,
+with constants $c_i,D_i,k_i$ depending only on $i,M,n,\sigma,c_2,c_p$:
+\begin{itemize}
+\item[(M)] $|\mu_i(t)|\le\gamma_i(t)t$; $|C_t\Theta_i(t)|\in\mathcal S_{k_i}(\gamma_i(t),t)$ (so
+  $\|C_t\Theta_i\|_{\ell^1}\le2\gamma_i$ and $|C_t\Theta_i|\in\mathrm{TP}_{k_i+2}(4\gamma_i,t)$, all $V'$).
+\item[(Z)] for even $4\le d\le d_i$: $|Z^d_i(t)|=|D^dW_i(t,0)|$ is dominated by tree
+  majorants of total prefactor $\gamma_i(t)r_t^{2-d}t$ with scales $\ge2^{-k_i}t$; in
+  particular (S3) between any two legs, $\mathrm{TP}_{k_i}(\gamma_ir_t^{2-d}t,t)$ for all $V'$.
+\item[(E)] for even $2\le d\le d_i$, rooted at any leg:
+  $\tilde G_t\hat E^d_i\le\gamma_i(t)r_t^{2-d}\psi_{t,k_i}$, $E^d_i=D^dW_i(t,y)-D^dW_i(t,0)$.
+\item[(O)] for odd $3\le d\le d_i$ and each leg $\ell$ a majorant
+  $|D^dW_i(t,y)(x_1..x_d)|\le\sum_xw(x)\bar O^{(\ell)}(x;x_1..x_d)$, $\bar O^{(\ell)}\ge0$, with,
+  for every other leg $\ell'$ (remaining legs summed):
+  \begin{itemize}
+  \item[(O0)] $\tilde G_t\widehat{\bar O^{(\ell)}}\le\gamma_ir_t^{3-d}/t$ (mark weight $1$, rooted at $\ell$);
+  \item[(O1)] $\tilde G_t\circ\bar O^{(\ell)}_{\ell\leftarrow\ell'}\in\mathrm{TP}_{k_i}(\gamma_ir_t^{3-d}/t,t)$, $V'=V$;
+  \item[(O2)] $\tilde G_t\widehat{(V\bar O^{(\ell)})}\le\gamma_ir_t^{3-d}\psi_{t,k_i}$.
+  \end{itemize}
+\end{itemize}
+\emph{Normalization of (O1).} Draft 2 wrote ``$t\bar O$ has $\mathrm{TP}(c g^ir^{3-d},t)$''.
+This is off by a factor $t$: for the tree vertex $\bar O=6\delta^{\otimes3}$, $t\bar O$ has TP
+constant $6t$. Moreover (O1) must contain the killed line $\tilde G_t$ on the output
+leg. The reason: when the root vertex of $\bar O$'s loop is an $E$-vertex, it
+regenerates only through a killed line, and $E$ has no TP of its own. Inside a
+loop the line is always there, because each vertex is followed by its root-side
+line.
+
+\emph{Order $0$.} $\mathsf V=\mathrm D^3\mathcal A^{(0)}$: $|\mathsf V|\le6w$, $\bar O=6\delta^{\otimes3}$:
+(O0) $6/t$, (O1) $\mathrm{TP}_1(12/t,t)$, (O2) $6\psi_t$ (all with $\gamma_0r^0$). $\mathrm D^4\mathcal A^{(0)}$
+is local with norm $\le6\lambda=2r_t^{-2}t$. $\mathcal T_1$ is proved by the
+argument below with only tree vertices, $\mu_1$ from (4.3) and $\Theta_1=0$.
+
+% ---------------------------------------------------------------------------
+\subsection{Loop terms, sizes and the two transfer lemmas}
+
+Every term of $\mathrm D^dS_j(t,y)$ is $\pm c\,\mathrm{Tr}[GB_1G\cdots B_vG]$, $G=G_t(y)$,
+$B_k=\mathrm D^{2+m_k}\mathcal A_{i_k}(t,y)$, $\sum m_k=d$, $\sum i_k=j-1$, $i_k=0$ only for $m_k\in\{1,2\}$;
+$v\le j-1+d$, so finitely many terms. Vertices are \emph{odd} ($m_k$ odd) or
+\emph{even}; the number of odd vertices is $\equiv d\pmod2$. The seam is the pair of
+adjacent lines. The root is a leg $\ell$ on vertex $B_r$; going from $B_r$ to the seam
+along the two arcs, each non-root vertex has a \emph{root-side line}.
+
+\paragraph{Sizes} $s(B)$ is the bound for $\|\tilde G_t\bar B\|_{\infty\to\infty}$ (root-side line;
+externals summed). With the weights after pairing:
+\begin{center}
+\begin{tabular}{ll}
+$\mu_i$: $\gamma_i$ & $\Theta_i$ (dressed): $4\cdot2\gamma_i$\\
+even $\mathrm D^{2+m}\mathcal A_i(y)=Z+E$: $c\gamma_ir^{-m}$ & $\mathrm D^4\mathcal A^{(0)}$: $2r^{-2}$\\
+odd, mark weight $V$: $\gamma_ir^{1-m}$ (O2) & odd, mark weight $\lambda$: $\lambda\gamma_ir^{1-m}/t=\gamma_ir^{-1-m}/3$ (O0)\\
+odd, mark weight $1$ (unpaired): $\gamma_ir^{1-m}/t$ & tree $\mathsf V$: $6$ ($V$), $2r^{-2}$ ($\lambda$)
+\end{tabular}
+\end{center}
+A pair (weights $V$, $\lambda$) has size $\gamma\gamma'r^{-m-m'}/3$, the product of the
+unmarked sizes $\gamma r^{-m}\gamma'r^{-m'}$ ($\lambda r_t^2=t/3$). An unpaired weight-1 vertex
+carries an extra $r/t$ relative to its unmarked size.
+
+\begin{lemma}[Loop lemma, tower.tex]\label{t3:loop}
+With the root on $B_r$ and $R$ the rest of the loop,
+$|R(a',a)|\le a_2(t)\,\varphi(a')\chi(a)$ with $\|\varphi\|_\infty,\|\chi\|_\infty\le\prod_{k\ne r}s(B_k)$.
+Hence $\|\tilde G_t\hat T\|\le a_2\prod_ks(B_k)$. The bound remains valid when lines
+in the part away from the root are replaced by $C_t$ and vertices by their
+$y=0$ values (row sums of $C_tZ$, $C_t\Theta$ from (Z), (M)).
+\end{lemma}
+With all weights in place: $a_2\prod s\le c\,\gamma_j(t)r_t^{2-d}/t$ for terms without an
+unpaired vertex, and $c\,\gamma_j(t)r_t^{3-d}/t^2$ for terms with one unpaired weight-1
+vertex. This uses $a_2\le c g_tr_t^2/t$, $\prod\gamma_{i_k}\le c\gamma_{j-1}$ and
+$D_j\ge\sum D_{i_k}$.
+
+\begin{lemma}[Arc transfer]\label{t3:arc}
+Consider a factor $\tilde G_t\circ B$ (vertex $B$ followed by its root-side line,
+input at the leg of $B$ away from the root, output at the far end of the line,
+other legs of $B$ summed against bounded functions).
+\begin{itemize}
+\item[(T)] It is $\mathrm{TP}_\kappa(b,t)$ with $b=2s(B)$ when $B$ is: $\lambda$, $\mu_i$, local tree
+  factors with weight $\lambda$; $Z$ (by (Z) and $\tilde G_t\in\mathrm{TP}_1$); an odd vertex with
+  mark weight $1$ or $\lambda$ (by (O1)); a dressed $\Theta$, where
+  $|G\Theta|\psi\le(\delta+3\tilde G_tV)|C_t\Theta|\psi\le4\cdot4\gamma_i\psi_{2^{-k_i-2}\min(u,t)}$, using
+  $\tilde G_tV\psi'\le\psi_t\le\psi'$ for $\psi'$ at a scale $\le t$.
+  Here $\kappa\le k_{\max}+3$ with $k_{\max}=\max_{i<j}k_i$.
+\item[(R)] It \emph{regenerates}, $\tilde G_t\widehat{(\cdot)}\le s(B)\,\|\text{input}\|_\infty\,\psi_{t,\kappa}$, when $B$
+  is: an $E$-vertex (by (E)); an odd vertex with mark weight $V$ (by (O2)); a
+  line difference $|G-C|\le3\tilde G_tVC_t$ (then $3\tilde G_tVC_t\varphi\le3t^{-1}\|\varphi\|\psi_t$);
+  the seam difference $|G^2-C^2|(c,c')\le3a_2(\psi_t(c)+\psi_t(c'))$.
+\end{itemize}
+If a path from a regenerator (or from an input profile $\psi_u$) to the output
+consists of factors of types (T) and (R), and the complementary part of the loop
+contains the seam, then the output is $\le a_2\prod s\,\psi_{t,\kappa'}$ with $\kappa'\le
+(\#\text{factors})(k_{\max}+3)$.
+\end{lemma}
+\begin{proof}
+From the source towards the output, compose the (T) factors (indices add). An (R)
+factor restarts the profile. The complementary part is bounded pointwise by
+Lemma~\ref{t3:loop}. The direction is forced: the path must be the arc that does
+\emph{not} contain the seam, so the root-side lines are exactly the lines of
+the path.
+\end{proof}
+
+% ---------------------------------------------------------------------------
+\subsection{Closure: $\mathcal T_i$ $(i<j)$ $\Rightarrow$ $\mathcal T_j$}
+
+\paragraph{Pairing per root} Fix the root leg $\ell$ on $B_r$. List the odd vertices in
+the cyclic order starting at $B_r$. If their number is even, pair them
+consecutively. If it is odd, leave unpaired the first one, $O_u$ (this is $B_r$ if
+$B_r$ is odd), and pair the rest consecutively. For each pair use
+$w(x)w(x')\le\frac\lambda2(V(x)+V(x'))$. Every resulting term has, in each pair, one vertex
+with weight $V$ (a regenerator) and one with weight $\lambda$. With (O1) available, the
+argument below does not use the specific choice. The choice only makes the
+majorants $\bar O^{(\ell)}$ of the new odd objects well defined, root by root.
+
+\paragraph{(A) Even $d$, $\mathrm D^dS_j(t,y)-\mathrm D^dS_j(t,0)$, terms with even vertices only}
+Telescope in the order: seam pair; arc 1 from the seam to $B_r$; arc 2 likewise;
+$B_r$. Passed factors are at $0$, the others at $y$. Let $X$ be the differenced factor.
+\begin{itemize}
+\item $X$ = seam pair: (R) with $3a_2$; the profile sits at one end, then goes along
+  that arc to $B_r$. The other arc is at $y$ and is bounded by row sums (no seam
+  is needed; its endpoint is summed against the root vertex).
+\item $X$ = line, $X$ = non-root vertex: (R). The far side (passed part, seam,
+  other arc) contains the seam and is bounded by Lemma~\ref{t3:loop}, at $0$
+  or mixed. If a far-side $\Theta$ uses $X$ as its root-side line:
+  $(G-C)\Theta=-GHC\Theta$, $|\cdot|\le3\tilde G_tV|C_t\Theta|$, a regenerator.
+\item Transport along the near arc: every factor is at $y$ and even, so of type
+  (T) (λ, μ, Z, dressed Θ) or (R) (E, Ψ). Lemma~\ref{t3:arc}.
+\item Root vertex at $y$ ($X\ne B_r$): even, with $m_r\ge2$. Its $Z$ part transfers from
+  the loop leg to $\ell$ ((Z), any two legs) and the external $\tilde G_t$ is in $\mathrm{TP}_1$;
+  its $E$ part regenerates with the external $\tilde G_t$; $\mathrm D^4\mathcal A^{(0)}$ is local.
+  $X=B_r$: (E) at the root, with $R(0)$ bounded.
+\end{itemize}
+Result: $\tilde G_t\hat T_A\le c\,\gamma_j(t)r_t^{2-d}t^{-1}\psi_{t,\kappa_A}$.
+
+\paragraph{(B) Even $d$, terms with $2p\ge2$ odd vertices} They vanish at $y=0$: the odd
+derivatives of the even functionals $\mathcal A_i$ vanish at $0$, and $\mathsf V\propto y$. So
+no subtraction is needed. After pairing, take as source the regenerator $O_s$
+of the pair containing the first odd vertex met on the seam-free arc from
+$B_r$. The path from $O_s$ to $B_r$ contains even vertices (T/R), odd vertices of
+weight $\lambda$ (T by (O1)) or $V$ (R), lines (T) and dressed Θ (T).
+\begin{itemize}
+\item $B_r$ odd with weight $V$: (O2) at the root directly (no transport).
+\item $B_r$ odd with weight $\lambda$: transport to its loop leg, then (O1) from the
+  loop leg to $\ell$ with the external $\tilde G_t$. This is the class that failed in
+  draft 1. Its lowest instance is $\mathrm{Tr}[G\,\mathrm D^3\mathcal A_1G\mathsf VG]$ at $j=2$
+  (Theorem~7.2, $M_{c2}^{\mathsf T}$ with $V(a)$). The first new instances are the two
+  $j=3$ classes of draft 2; I checked them and they are correct, with size
+  $c\gamma_3/t$.
+\item $B_r$ even: as in (A).
+\end{itemize}
+Result: same bound as (A).
+
+\paragraph{(E) at order $j$} Sum (A) and (B) and integrate by profile integration:
+$\tilde G_q\hat E^d_j(q)\le2^{\kappa+2}\int_q^\infty c\gamma_j(t)r_t^{2-d}\frac{dt}t\,\psi_{q,\kappa+1}\le
+\gamma_j(q)r_q^{2-d}\psi_{q,k_j}$. Here $j\epsilon+(d-2)/2>0$ always holds; take
+$k_j\ge\kappa+1$. For $d=2$, $E^2_j=\Psi_j$, because $W_j$ vanishes to fourth order
+and $\Psi_j=-\int_q^\infty[\mathrm D^2S_j(t,y)-\mathrm D^2S_j(t,0)]dt$, consistent with
+Proposition~4.1 (both define $\mathcal M_j=\mathrm D^2\mathcal A_j(\cdot,0)$).
+
+\paragraph{(C) Odd $d$: construction of $\bar O^{(\ell)}_j$} Every term has an odd number of
+odd vertices. After pairing (per root $\ell$), $O_u$ keeps $w(x)$ at its mark $x$. Define
+$\bar O^{(\ell)}_{S}(t)(x;\cdot)$ as the sum of the loop majorants in which $O_u$ is replaced
+by $\bar O^{(\ell_u)}_{i_u}(x;\cdot)$, where $\ell_u$ is the root-side loop leg of $O_u$, or $\ell$ if
+$O_u=B_r$. Paired vertices carry their weights $V$, $\lambda$; all lines are bounded by
+$\tilde G_t$. Then $\bar O^{(\ell)}_j(q)=\int_q^\infty\bar O^{(\ell)}_S(t)dt$, and
+$|\mathrm D^dW_j(q)|\le\sum_xw\bar O^{(\ell)}_j$ (no terminal term for $d\ge3$).
+\begin{itemize}
+\item (O0): Lemma~\ref{t3:loop}, size $c\gamma_jr_t^{3-d}t^{-2}$. Crude integration gives
+  $\int_q^\infty(t/q)\gamma_jr_t^{3-d}t^{-2}dt\le c\gamma_j(q)r_q^{3-d}/q$, convergent since
+  $j\epsilon+(d-3)/2>0$.
+\item (O2): $V$ at $O_u$'s mark makes $O_u$ a regenerator. Its profile is transported to
+  $\ell$ as in (B). Integrating the profile gives $\gamma_j(q)r_q^{3-d}\psi_{q,k_j}$.
+\item (O1): input $\psi_u$ at $\ell'$ on vertex $B'$. If $B'=B_r$: (Z)/(O1)/(E-regeneration) of
+  $B_r$ between two external legs, with $R$ bounded. Otherwise, $\tilde G_t\circ B'$ from
+  $\ell'$ to its root-side leg ((Z), (O1) any two legs; $E$ and $V$-odd
+  regenerate), then the seam-free arc to $B_r$ (Lemma~\ref{t3:arc}), then $B_r$ from
+  its loop leg to $\ell$ with the external $\tilde G_t$. This gives
+  $\tilde G_t\circ\bar O_S(t)_{\ell\leftarrow\ell'}\in\mathrm{TP}_\kappa(c\gamma_j(t)r_t^{3-d}t^{-2},t)$.
+  To change the external line from scale $t$ to scale $q\le t$, use
+  $\tilde G_q=\tilde G_t+(t-q)\tilde G_q\tilde G_t$ and $\tilde G_q\in\mathrm{TP}_1(2/q,q)$:
+  $\tilde G_q\circ T\in\mathrm{TP}_{\kappa+1}(2(t/q)b,q)$ whenever $\tilde G_t\circ T\in\mathrm{TP}_\kappa(b,t)$.
+  This crude loss is affordable here:
+  $\int_q^\infty(t/q)\,c\gamma_jr_t^{3-d}t^{-2}dt\le c\gamma_j(q)r_q^{3-d}/q$ for $d\ge3$, and
+  superposition preserves TP. Hence (O1) at order $j$, index $k_j\ge\kappa+1$. The
+  same change of external scale handles an $E$-vertex at the root of $\bar O_S(t)$, so
+  no TP of $E$ itself is ever needed.
+\end{itemize}
+The odd terms of the even-$d$ differences in (B) are treated with the same
+majorants; no difference is needed there.
+
+\paragraph{(Z) at order $j$} For even $4\le d\le d_j$ and $u\ge t$: $\mathrm D^dS_j(u,0)$ is a
+sum of loops with lines $C_u=(2u)^{-1}\mathcal F_{2u,1}$ and vertices $\lambda$, $\mu_i$, dressed
+$C_u\Theta_i\in\mathcal S$, and $Z_i$ (tree majorants); odd vertices vanish. Bound the
+seam composite by $a_2(u)$. The two arcs from the seam then hang from their
+endpoints, and the loop becomes a tree majorant with prefactor
+$c\gamma_j(u)r_u^{2-d}$ and scales $\ge2^{-\kappa}u$. Then
+$Z^d_j(t)=-\int_t^\infty\mathrm D^dS_j(u,0)du$ (the terminal value is quadratic) is a
+superposition of tree majorants of total prefactor
+$\int_t^\infty c\gamma_j(u)r_u^{2-d}du\le c\gamma_j(t)r_t^{2-d}t$, since $j\epsilon+(d-2)/2>1$ for
+$d\ge4$. (S3) gives TP between any two legs, for all $V'$.
+
+\paragraph{(M) at order $j$} $|\mu_j|$: Proposition~4.1 (the terminal masses are needed;
+the tower does not give $\mu_j$). Θ: $K_u:=\mathrm D^2S_j(u,0)$ is even and dominated as
+in (Z) by a two-point tree majorant. Its legs are joined by a path, the side
+branches are summed, and (S2) gives
+$|K_u|\in\mathcal S_\kappa(c\gamma_j(u),u)$. Note $\|K_u\|_1\asymp g_u^j$, not $g_u^ju$, since
+$K_u=\partial_u\mathrm D^2\mathcal A_j$; $\mu_i$, $\Theta_i$ inside $K_u$ enter with sizes $\gamma_i$ and
+do not change this. Since $\mathcal M_j(t)=\mu_j(\infty)-\int_t^\infty K_udu$ and the
+terminal value is a pure mass,
+\[
+C_t\Theta_j(t)=-\tfrac12\int_t^\infty\sum_aK_u(a)\,\delta^2_aC_t\,du .
+\]
+By (S4), evenness of $K_u$ (so $\sum_ak(a)\mathcal F(x\pm a)=(k*\mathcal F)(x)$), (S5) applied
+to each $\mathcal F_{v,\beta}$ in $K_u$ ($v\ge2^{-\kappa}u$) and (S2):
+$|\sum_aK_u(a)\delta^2_aC_t|\in\mathcal S_{\kappa+2}\bigl(c\gamma_j(u)(t/u)^{\zeta/s}t^{-1},t\bigr)$ for
+$u\ge2^\kappa t$, and $\mathcal S_{\kappa+2}(c\gamma_j(u)t^{-1},t)$ for $t\le u\le2^\kappa t$. Hence
+\[
+|C_t\Theta_j|\in\mathcal S\Bigl(c\,t^{-1}\!\int_t^\infty\gamma_j(u)(t/u)^{\zeta/s}du,\;t\Bigr)
+\subset\mathcal S(c\gamma_j(t),t)\quad\text{iff}\quad j\epsilon+\zeta/s>1 .
+\]
+Choose $\zeta\in(s(1-j\epsilon)_+,s)$ (non-empty). The measure is $du/t$, not draft 2's
+$du/u$: with $du/u$ the integral would converge for every $\zeta$, and the
+convergence condition stated in draft 2 shows that $du/t$ was meant. The
+exponent ``$i\epsilon$'' of draft 2 (pointwise $g^i\mathcal F_{t,i\epsilon}$) is correct for the
+leading scaling: sunset $|x|^{4s-9}=|x|^{2\epsilon s-3}$. It is \emph{not needed}: TP and
+$\ell^1$ only use the class $\mathcal S$. It is also not exact on the lattice, nor with
+$\mu_i\sim g^iu$ insertions; the bound $i\epsilon<\vartheta$ fails at $\sigma=1$, where
+$M\epsilon=3/2=\vartheta$. (Draft 2's ``$M\epsilon\le3/2+\epsilon$'' should read $M\epsilon\le3/2$.)
+
+\paragraph{Indices and constants} Each step adds at most
+$(2(j+d_j)+2)(k_{\max}+3)+1$ to the index. All constants depend on $j$, $M$ and
+the model constants only. This is finite for $j\le M+1$.
+$\square$ (modulo G1)
+
+% ---------------------------------------------------------------------------
+\subsection{Consequences: (L1), (L2), (L3)}
+
+\paragraph{(L1)} $\|\tilde G_q|\Psi_j|\|_{\infty\to\infty}=\sup\tilde G_q\hat E^2_j\le\gamma_j(q)$ by (E). $\mu_j$ and
+$\|C_q\Theta_j\|_{1,q,\zeta}$ come from Proposition~4.1. The tower is real: it does
+\emph{not} give the strip form of (L1). The strip form is used only to derive
+(L2) (doc, Corollary~7.6 and Section~11). Amend Hypothesis~8.1 by deleting it.
+
+\paragraph{(L2)} Let $B_z(x_1,x_2)=\sum_{x_3}\mathrm D^3W_j(x_1,x_2,x_3)z(x_3)$; then
+$|B_z|\le\|z\|_\infty\sum_xw\bar O^{(1)}$. By Cauchy--Schwarz in the mark and the
+summed legs, with $w=\lambda^{1/2}V^{1/2}$, and then for the positive kernel $\tilde G_q$:
+\[
+\tilde G_q\widehat{(w\bar O)}\le\lambda^{1/2}\bigl(\tilde G_q\widehat{V\bar O}\bigr)^{1/2}\bigl(\tilde G_q\widehat{\bar O}\bigr)^{1/2}
+\le\lambda^{1/2}(\gamma_j\cdot\gamma_j/q)^{1/2}=\gamma_j(q)(\lambda/q)^{1/2}.
+\]
+Lemma~5.2 (Schur) gives $|\mathrm D^3\mathcal A_j[u,u,z]|\le\gamma_j(\lambda/q)^{1/2}\|z\|_\infty\langle u,(K_q+H)u\rangle$.
+
+\paragraph{(L3)} Let $\mathsf G=(K_q+H+A_c)^{-1}$. Assume $g_{q_0}<g_1$, as in Lemma~11.1. Then
+$\|\,|GA_c|\,\|_{\infty\to\infty}\le\sum_{i\le M}(\gamma_i+|\mu_i|/q+8\gamma_i)\le\eta<\frac12$: use Kato,
+(E) at $d=2$, (M), $|G\Theta|\le(\delta+3\tilde GV)|C\Theta|$, and absorb
+$g_q\mathfrak l_q^{D}\le c_Dg_{q_0}$. Expand
+$\mathcal D^{\le M}=-\frac12\sum_{n\ge1}(-1)^n\sum_{(i_1..i_n),\,\sum i_k\ge M+1}\mathrm{Tr}[G A_{i_1}G\cdots A_{i_n}G]$
+(absolutely convergent by the estimates below). Each trace has a seam.
+$\mathrm D_y$ and $\mathrm D^2_y$ act as in $\mathrm D^dS$ with $d=1,2$. The vertices are
+$\mathrm D^{2+m}\mathcal A_i$ with $m\le2$, $i\le M$ (available, since $d_M=5$), or tree vertices.
+No $t$-integral occurs, so no profile is needed: Lemma~\ref{t3:loop} with the
+pairing suffices. A term of order $J=\sum i_k$ with $n$ insertions has size
+$\le(c\eta)^{n-\#}\,a_2\,\gamma_J$-type products. Summing over $n$ and $(i_k)$, by geometric
+series in $\eta$:
+\begin{itemize}
+\item $d=2$ (even, all paired): $\|\tilde G_q|\mathrm D^2_y\mathcal D^{\le M}|\|_{\infty\to\infty}\le c\,g_q^{M+1}\mathfrak l_q^D/q=c\varkappa_q/q$.
+\item $d=1$: exactly one vertex has $m=1$, and it carries $\ell$. Its weight $w$ at
+  the mark is bounded as in (L2):
+  $\tilde G_q\widehat{(w\bar O)}\le\lambda^{1/2}(\tilde G_q\widehat{V\bar O})^{1/2}(\tilde G_q\widehat{\bar O})^{1/2}$, and
+  $\tilde G_q(6w)\le3(\lambda/q)^{1/2}$ for the tree vertex. With $\|R\|_\infty\le a_2\prod s$:
+  $\|\tilde G_q|\mathrm D_y\mathcal D^{\le M}|\|_\infty\le c\,g_q^{M+1}\mathfrak l^D_q\,r_q/q$. Finally
+  $\mathsf G\mathrm D_y\mathcal D=\sum_n(-GA_c)^nG\,\mathrm D_y\mathcal D$, so
+  $\|\mathsf G\mathrm D_y\mathcal D\|_\infty\le(1-\eta)^{-1}\|\tilde G_q|\mathrm D_y\mathcal D|\|_\infty\le c\,r_q\varkappa_q/q$.
+\end{itemize}
+Here $\varkappa_q=g_q^\ell\mathfrak l_q^D$ with $\ell=M+1$, as required.
+
+\paragraph{Not addressed} (L4): ζ-moments. The zero-background tree majorants
+have moments of order $<s$, but the field-dependent kernels need moment bounds
+for killed lines. (L5): local limits.
+
+\paragraph{Remaining gaps}
+\begin{itemize}
+\item[G1] Lattice two-sided heat-kernel and second-difference bounds,
+  uniform in $h$, $L$ (for (S4), (S5)). Technical: needs a citation or a short
+  subordination proof.
+\item[G2] (resolved in (C)) The change of external scale in (O1) costs $t/q$.
+  This is integrable because (O1) is a 1-norm-type quantity. No TP for $E$ is
+  needed.
+\item[G3] Smallness $g_{q_0}<g_1$ for the Neumann series in (L3). This is
+  consistent with Lemma~11.1, which already assumes it.
+\item[G4] (L4), (L5) and the strip form (to be removed from Hypothesis 8.1).
+\end{itemize}

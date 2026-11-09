@@ -1,0 +1,2 @@
+# theta=1.6 q=4.0  ratios: Psi3 / g^3, Psi2 / g^2
+# theta   g     N  background   sup3      form3      sup2      form2   sec

@@ -1,0 +1,493 @@
+% G1: lattice heat-kernel bounds for the general induction (tower3.tex).
+% LaTeX fragment (9 November 2026). Notation of fractional-phi4-uniqueness.tex
+% and tower3.tex; environments lemma/proposition/theorem/corollary/remark of
+% the host document. Labels are prefixed g1:. Cited-only statements are marked
+% [CITED]; statements that are not proved are marked \GAP.
+\providecommand{\GAP}{\textbf{[GAP]}\ }
+\section{Lattice heat-kernel bounds (item G1)}\label{g1:sec}
+
+This section proves the lattice inputs of tower3.tex, items (S4), (S5) and
+the region estimates of the remark G1 there, uniformly in the mesh $h$ and
+the side $L$. The proofs of (S4) and (S5) given here use only one-sided
+dominations by heat kernels, not the two-sided region estimates; the region
+estimates are proved separately (Corollary~\ref{g1:cor:region}).
+
+\paragraph{Conventions}
+$\Lambda_h=h\mathbb Z^3$; $\mathbb T=\Lambda_h/L\mathbb Z^3$ with $L\in h\mathbb N$.
+Kernels are densities for the physical measure: $(Tf)(x)=\sum_yh^3\,T(x,y)f(y)$,
+and $T(x,y)=T(x-y)$ for translation-invariant $T$.
+$\Delta_hf(x)=h^{-2}\sum_{i=1}^3\bigl(f(x+he_i)+f(x-he_i)-2f(x)\bigr)$,
+$B_0=(-\Delta_h)^\sigma$, $3/4<\sigma\le1$, $s=2\sigma$, $\vartheta=3/s$.
+$P^h_r$ is the kernel of $e^{r\Delta_h}$ (continuous-time simple random walk) and
+$p_\tau$ that of $e^{-\tau B_0}$ (for $\sigma=1$, $p_\tau=P^h_\tau$); on $\mathbb T$ we write
+$P^{h,L}_r$, $p^L_\tau$. With $w_{v,\beta}(\tau)=\frac{v^\beta}{\Gamma(\beta)}\tau^{\beta-1}e^{-v\tau/2}$,
+\begin{equation}\label{g1:eq:laplace}
+C_t=(t+B_0)^{-1}=\int_0^\infty e^{-t\tau}p_\tau\,d\tau,\qquad
+\mathcal F_{v,\beta}=v^\beta(v/2+B_0)^{-\beta}=\int_0^\infty w_{v,\beta}(\tau)\,p_\tau\,d\tau .
+\end{equation}
+$\delta^2_af=f(\cdot+a)+f(\cdot-a)-2f$, and $\sum_e$ always means the sum over
+$e\in\{0,a,-a\}$. The two-sided profile for $\sigma<1$ is
+\[
+\bar p_\tau(x)=\min\bigl(h^{-3},\ \tau^{-\vartheta},\ \tau|x|^{-3-s}\bigr)\qquad(|0|^{-3-s}:=+\infty).
+\]
+For $x\ne0$ the cap $h^{-3}$ is never active ($|x|\ge h$: if $\tau|x|^{-3-s}>h^{-3}$ then
+$\tau>h^s$ and $\tau^{-\vartheta}<h^{-3}$), so $\bar p_\tau(x)=\min(\tau^{-\vartheta},\tau|x|^{-3-s})$.
+$\phi_r(z)=\min(z^2/r,z)$ for $z\ge0$, $r>0$; it is nondecreasing in $z$.
+Constants $c,C$ depend only on $\sigma$ and on the parameters named
+($\zeta,\beta_0,\ldots$); they never depend on $h,L,\tau,t,v,x,a$. They are not uniform
+as $\sigma\uparrow1$ inside the range $\sigma<1$ (factors $(1-\sigma)^{-1}$ and the constants
+of Lemma~\ref{g1:lem:stable}); the case $\sigma=1$ is treated separately.
+
+\paragraph{Dilation constant}
+$\mathfrak d:=1$ if $\sigma<1$, and $\mathfrak d:=\mathfrak d_0$ if $\sigma=1$, where $\mathfrak d_0\ge2$ is the absolute
+constant of Lemma~\ref{g1:lem:dilation}; $k_*:=\lceil\log_2\mathfrak d\rceil$ ($=0$ for $\sigma<1$).
+
+\begin{theorem}[G1]\label{g1:thm}
+Let $3/4<\sigma\le1$, $0<\zeta<s$, $0<\beta_0\le1$. There is $C=C(\sigma,\zeta,\beta_0)$
+such that, uniformly in $h$ and $L$, on $\Lambda_h$ and on $\mathbb T$:
+\begin{enumerate}
+\item[(a)] ($\sigma<1$) $C^{-1}\bar p_\tau(x)\le p_\tau(x)\le C\bar p_\tau(x)$ on $\Lambda_h$ for all $\tau>0$; on $\mathbb T$, for
+  the representative with $|x|_\infty\le L/2$,
+  $C^{-1}\bar p_\tau(x)\le p^L_\tau(x)\le C\bigl(\bar p_\tau(x)+L^{-3}\mathbb 1_{\tau>L^s}\bigr)$.
+  ($\sigma=1$) the Gaussian-type bounds of Corollary~\ref{g1:cor:gauss}, and the dilation
+  domination $p_\tau\le Cp_{\mathfrak d\tau}$, $|a|^\zeta p_\tau(a)\le C\tau^{\zeta/2}p_{\mathfrak d\tau}(a)$ for $\tau\ge h^2/2$.
+\item[(b)] $|\delta^2_ap_\tau(x)|\le C\min\bigl(1,|a|^2\tau^{-2/s}\bigr)\sum_ep_{\mathfrak d\tau}(x+e)$ for all $\tau>0$, $a$, $x$.
+\item[(c)] (S4): for $t>0$, $|\delta^2_aC_t(x)|\le C\min\bigl(1,(|a|t^{1/s})^\zeta\bigr)\,t^{-1}\sum_e\mathcal F_{t/\mathfrak d,\,1-\zeta/s}(x+e)$.
+\item[(d)] (S5): for $v\ge t>0$ and $\beta\in[\beta_0,1]$ there is a measure $\nu\ge0$ on
+  $[t/(2\mathfrak d),\infty)\times[\beta,1]$ of mass $\le C(t/v)^{\zeta/s}$ with
+  $\min\bigl(1,(|a|t^{1/s})^\zeta\bigr)\mathcal F_{v,\beta}(a)\le\int\mathcal F_{v',\beta'}(a)\,\nu(dv',d\beta')$ for all $a$.
+  In the notation of tower3.tex: $\in\mathcal S_{1+k_*}(C(t/v)^{\zeta/s},t)$; for $\sigma<1$ this is $\mathcal S_1$.
+\item[(e)] ($\sigma<1$, region estimates) for $x\ne0$ and $\beta\le\beta_1<\vartheta$:
+  $\mathcal F_{v,\beta}(x)\asymp v^\beta|x|^{\beta s-3}$ if $|x|\le v^{-1/s}$ and $\asymp v^{-1}|x|^{-3-s}$ if $|x|\ge v^{-1/s}$,
+  on $\Lambda_h$; on $\mathbb T$ the same for $|x|_\infty\le L/2$ provided $vL^s\ge\kappa_0$, with constants
+  depending also on $\kappa_0,\beta_1$.
+\end{enumerate}
+On $\mathbb T$, $|a|$ in (c), (d) is the torus norm $\min_m|a+Lm|$; (b), (c), (d) need no
+condition on $L$.
+\end{theorem}
+
+The volume condition of Lemma~5.4, $L^3q_0^{2-\epsilon}\ge1$, is $L^sq_0\ge1$ (since
+$2-\epsilon=\vartheta=3/s$). For $v\ge2^{-k}q_0$ it gives $vL^s\ge2^{-k}$, which is the
+hypothesis of (e) with $\kappa_0=2^{-k}$. Only (a) and (e) see the zero mode.
+
+% ---------------------------------------------------------------------------
+\subsection{Reductions: scaling, subordination, periodization}
+
+\begin{lemma}\label{g1:lem:reduce}
+\begin{enumerate}
+\item (Scaling) $P^h_r(x)=h^{-3}P^1_{r/h^2}(x/h)$ and $p^{(h)}_\tau(x)=h^{-3}p^{(1)}_{\tau h^{-s}}(x/h)$.
+\item (Subordination, $\sigma<1$) Let $\eta$ be the density of Lemma~\ref{g1:lem:stable} and
+  $\eta_\tau(r)=\tau^{-1/\sigma}\eta(r\tau^{-1/\sigma})$. Then $p_\tau(x)=\int_0^\infty\eta_\tau(r)P^h_r(x)\,dr$.
+\item (Periodization) $P^{h,L}_r(x)=\sum_{m\in\mathbb Z^3}P^h_r(x+Lm)$ and
+  $p^L_\tau(x)=\sum_mp_\tau(x+Lm)$; the same holds for $C_t$, $\mathcal F_{v,\beta}$ and for every
+  positive superposition of $p_\tau$'s.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) In the coordinates $x=hy$, $\Delta_h=h^{-2}\Delta_1$; the factor $h^{-3}$ is the density
+normalization. The second identity follows from the first and (2) (for $\sigma=1$ it is the first),
+using $h^2\eta_\tau(h^2r)=\eta_{\tau h^{-2\sigma}}(r)$.
+(2) $-\Delta_h$ is bounded, self-adjoint and $\ge0$; by the spectral theorem and
+$e^{-\tau\lambda^\sigma}=\int_0^\infty e^{-r\lambda}\eta_\tau(r)\,dr$ ($\lambda\ge0$),
+$e^{-\tau B_0}=\int_0^\infty\eta_\tau(r)e^{r\Delta_h}dr$ in norm.
+(3) For $f$ on $\mathbb T$ with periodic lift $\tilde f$, $\Delta_h\tilde f=\widetilde{\Delta^L_hf}$; hence
+$e^{r\Delta_h}\tilde f=\widetilde{e^{r\Delta_h^L}f}$ (power series; $\Delta_h$ is bounded on $\ell^\infty$), which is
+the first identity. The others follow by (2), \eqref{g1:eq:laplace} and Tonelli.
+\end{proof}
+
+By (1), every statement below that is invariant under $(x,a,\tau,t,v)\mapsto(x/h,a/h,\tau h^{-s},th^s,vh^s)$,
+with kernels multiplied by $h^3$, may be proved at $h=1$ (``lattice units''). All
+statements of Theorem~\ref{g1:thm} are of this form.
+
+By (3), an inequality on $\Lambda_h$ of the form
+$|X(x)|\le\sum_e\int p_u(x+e)\,\mu(du)$ ($\mu\ge0$, $x$ arbitrary) implies the same on $\mathbb T$:
+sum over the images, $|X^L(x)|\le\sum_m|X(x+Lm)|$. For (d) on $\mathbb T$ note in addition that
+$|a|_{\mathbb T}\le|a+Lm|$, so $\min(1,(|a|_{\mathbb T}t^{1/s})^\zeta)\le\min(1,(|a+Lm|t^{1/s})^\zeta)$ for every image.
+Hence (b), (c), (d) on $\mathbb T$ follow from their $\Lambda_h$ versions, with no volume
+condition, and from now on we work on $\Lambda_h$ except in (a), (e).
+
+% ---------------------------------------------------------------------------
+\subsection{The one-dimensional walk}
+
+Let $h=1$, $Q_r(n):=P^1_r(n)$ on $\mathbb Z$ (generator $f(n+1)+f(n-1)-2f(n)$), and
+$\nabla f(n)=f(n+1)-f(n)$. Then
+\begin{equation}\label{g1:eq:1d}
+Q_r(n)=\frac1{2\pi}\int_{-\pi}^{\pi}e^{in\theta}e^{-2r(1-\cos\theta)}d\theta
+=e^{-2r}\sum_{l\ge0}\frac{r^{2l+|n|}}{l!\,(l+|n|)!},
+\end{equation}
+the second form from $e^{2r\cos\theta}=\sum_nI_n(2r)e^{in\theta}$; so $Q_r(n)=Q_r(-n)>0$ and $\sum_nQ_r(n)=1$.
+In $d=3$, $\Delta_1$ is the sum of three commuting one-dimensional generators, so
+$P^1_r(x)=\prod_{i=1}^3Q_r(x_i)$.
+
+\begin{lemma}\label{g1:lem:1d}
+For $r>0$ and $n\in\mathbb Z$:
+\begin{enumerate}
+\item (recurrence) $Q_r(n-1)-Q_r(n+1)=\frac nr\,Q_r(n)$;
+\item (monotonicity) $Q_r(n+1)\le Q_r(n)$ for $n\ge0$;
+\item (ratio) $Q_r(n+1)\ge\frac{r}{n+1+r}Q_r(n)$ for $n\ge0$; hence
+  $Q_r(n)\ge Q_r(0)\,e^{-|n|(|n|+1)/(2r)}$ and $Q_r(0)\ge c_*\min(1,r^{-1/2})$, $c_*=1/(\pi e)$;
+\item (upper bounds) for $j\in\{0,1,2\}$:
+  $|\nabla^jQ_r(n)|\le C\min(1,r^{-1/2})\min(1,r^{-j/2})\,e^{-\phi_r(|n|)/12}$;
+\item (short times) for $0<r\le r'\le1$: $Q_r(n)\le e^{2}(r/r')^{|n|}Q_{r'}(n)$; and for $K\ge1$, $r>0$:
+  $Q_r(n)\le e^{2(K-1)r}K^{-|n|}Q_{Kr}(n)$;
+\item (dilation of the logarithm) for $n\ge0$ and $K\ge1$:
+  $\log\dfrac{Q_{Kr}(n)}{Q_r(n)}\ge n\log K-2(n+1)\log\dfrac{n+1+Kr}{n+1+r}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) With $E(\theta)=e^{-2r(1-\cos\theta)}$, $E'=-2r\sin\theta\,E$:
+$Q_r(n-1)-Q_r(n+1)=\frac1{2\pi}\int e^{in\theta}(-2i\sin\theta)E\,d\theta=\frac i{r}\frac1{2\pi}\int e^{in\theta}E'\,d\theta=\frac nrQ_r(n)$,
+integrating by parts (periodic boundary terms cancel).
+
+(2) Let $u_m=Q_r(m)-Q_r(m+1)$, $m\ge0$. From $\partial_rQ_r=\Delta_1Q_r$ and evenness:
+$\dot u_0=-3u_0+u_1$, $\dot u_m=u_{m-1}-2u_m+u_{m+1}$ ($m\ge1$), $u(0)=(1,0,0,\dots)$. The matrix $A$ of this
+system is bounded on $\ell^1(\mathbb N)$ with nonnegative off-diagonal entries, so
+$e^{rA}=e^{-3r}e^{r(A+3)}$ has nonnegative entries, and $u(r)=e^{rA}u(0)\ge0$
+(the solution in $\ell^1$ is unique, and $u(r)\in\ell^1$).
+
+(3) By (1) at $n+1$ and (2): $Q_r(n)=\frac{n+1}rQ_r(n+1)+Q_r(n+2)\le(\frac{n+1}r+1)Q_r(n+1)$.
+Iterating and $\frac{r}{l+1+r}\ge e^{-(l+1)/r}$ gives the Gaussian lower bound. Finally
+$Q_r(0)\ge\frac1{2\pi}\int_{|\theta|\le\min(\pi,r^{-1/2})}e^{-r\theta^2}d\theta\ge\frac1{\pi e}\min(\pi,r^{-1/2})$, using $1-\cos\theta\le\theta^2/2$.
+
+(4) The integrand $F(z)=e^{inz}(e^{iz}-1)^je^{-2r(1-\cos z)}$ is entire and $2\pi$-periodic, so
+$\nabla^jQ_r(n)=\frac1{2\pi}\int_{-\pi}^{\pi}F(\theta+i\eta)\,d\theta$ for every real $\eta$. For $|\eta|\le1$:
+$|e^{in(\theta+i\eta)}|=e^{-n\eta}$, $|e^{i(\theta+i\eta)}-1|\le e(|\theta|+|\eta|)$,
+$\mathrm{Re}(1-\cos(\theta+i\eta))=(1-\cos\theta)\cosh\eta-(\cosh\eta-1)$, $\cosh\eta-1\le0.55\,\eta^2$,
+and $1-\cos\theta\ge2\theta^2/\pi^2$. Hence
+\[
+|\nabla^jQ_r(n)|\le C\,e^{-n\eta+1.1r\eta^2}\Bigl[\min(1,r^{-(1+j)/2})+|\eta|^j\min(1,r^{-1/2})\Bigr].
+\]
+Let $n\ge0$ (the case $n<0$ is symmetric, $\eta\mapsto-\eta$). If $n\le4r$ take $\eta=n/(4r)$: the exponent is
+$\le-0.18\,n^2/r\le-\phi_r(n)/6$; if $r\ge1$, $|\eta|^j=r^{-j/2}(n/4\sqrt r)^j$ and
+$(n/\sqrt r)^je^{-n^2/(12r)}\le C$; if $r<1$ the bracket is $\le2$. If $n>4r$ take $\eta=1$: the
+exponent is $\le-n+1.1r\le-0.72\,n\le-0.72\,\phi_r(n)$, and for $r\ge1$, $e^{-0.36n}\le e^{-1.44r}\le Cr^{-j/2}$.
+
+(5) Termwise in \eqref{g1:eq:1d}: $r^{2l+|n|}\le(r/r')^{|n|}r'^{2l+|n|}$ and $e^{-2r}\le1\le e^{2}e^{-2r'}$;
+and $(Kr)^{2l+|n|}\ge K^{|n|}r^{2l+|n|}$.
+
+(6) $\partial_rQ_r(n)=Q_r(n+1)+Q_r(n-1)-2Q_r(n)=2Q_r(n+1)+(\frac nr-2)Q_r(n)$ by (1). With (3),
+$\partial_u\log Q_u(n)\ge\frac nu-\frac{2(n+1)}{n+1+u}$; integrate over $u\in[r,Kr]$.
+\end{proof}
+
+\begin{lemma}[Dilation domination, $d=1$]\label{g1:lem:dilation}
+For every $A\ge1$ there are $\mathfrak d_0(A)<\infty$ and, for $K\in[\mathfrak d_0,2\mathfrak d_0]$, a constant $C=C(A)$ such that
+for $r\ge1/2$, $j\in\{0,1,2\}$ and $m,n\in\mathbb Z$ with $|m-n|\le A\sqrt r$:
+\[
+|\nabla^jQ_r(m)|\,\bigl(1+|n|/\sqrt r\bigr)^2\le C\,r^{-j/2}\,Q_{Kr}(n).
+\]
+Moreover $Q_r(n)\le e^{4\mathfrak d_0}Q_{Kr}(n)$ for $0<r\le1$. We fix $A=8$ and write $\mathfrak d_0=\mathfrak d_0(8)$.
+\end{lemma}
+\begin{proof}
+The last claim is Lemma~\ref{g1:lem:1d}(5). Take $\mathfrak d_0\ge96$. By evenness of $Q_r$,
+$|\nabla Q_r(m)|=|\nabla Q_r(-m-1)|$ and $\nabla^2Q_r(m)=\nabla^2Q_r(-m-2)$, so (replacing $A$ by $A+4$,
+since $\sqrt r\ge1/\sqrt2$) we may assume $n\ge0$.
+
+\emph{Case $n\le Kr/96$.} By Lemma~\ref{g1:lem:1d}(4) and $\phi_r(|m|)\ge\frac14\phi_r(n)-4A^2$ (if $n\le2A\sqrt r$ the
+right side is negative; otherwise $|m|\ge n/2$ and $\phi_r(n/2)\ge\phi_r(n)/4$):
+$|\nabla^jQ_r(m)|\le Cr^{-(1+j)/2}e^{-\phi_r(n)/48}$. Next $(1+n/\sqrt r)^2e^{-\phi_r(n)/96}\le C$ (if $n\le r$,
+$\phi_r(n)=n^2/r$; if $n>r$, $\phi_r(n)=n$ and $n/\sqrt r\le\sqrt2n$). Finally
+$\phi_r(n)/96\ge n^2/(Kr)$: for $n\le r$ because $K\ge96$, for $r<n\le Kr/96$ because then
+$n/96\ge n^2/(Kr)$. By Lemma~\ref{g1:lem:1d}(3), $Q_{Kr}(n)\ge c_*(Kr)^{-1/2}e^{-n^2/(Kr)}$ (note $n(n+1)\le2n^2$).
+
+\emph{Case $n>Kr/96$.} Then $n\ge r$ and $n\ge1$. Since $\sqrt r\le\sqrt2r$ and $2\le4r$, every
+$m'\in\{m,m+1,m+2\}$ has $|m'-n|\le(\sqrt2A+4)r\le n/2$ if $\mathfrak d_0\ge192(\sqrt2A+4)$; so
+$m'\ge n/2>Kr/192$. In Lemma~\ref{g1:lem:1d}(6) at $m'$, $\frac{m'+1+Kr}{m'+1+r}\le1+Kr/m'\le193$ and $m'+1\le2m'$,
+so $Q_r(m')\le e^{-m'(\log K-4\log193)}Q_{Kr}(m')\le e^{-n/2}Q_{Kr}(m')$ if $\log\mathfrak d_0\ge1+4\log193$.
+If $m'\ge n$, $Q_{Kr}(m')\le Q_{Kr}(n)$ by monotonicity. If $m'<n$, by Lemma~\ref{g1:lem:1d}(3)
+$Q_{Kr}(m')\le Q_{Kr}(n)\prod_{l=m'}^{n-1}\frac{l+1+Kr}{Kr}\le(1+n)^{A\sqrt n+2}Q_{Kr}(n)$, since $n/(Kr)\le n$
+and $n-m'\le A\sqrt r+2\le A\sqrt n+2$. Therefore
+$|\nabla^jQ_r(m)|\le4\max_{m'}Q_r(m')\le C_Ae^{-n/4}Q_{Kr}(n)$, and
+$(1+n/\sqrt r)^2r^{j/2}e^{-n/4}\le(1+\sqrt2n)^2n\,e^{-n/4}\le C$.
+\end{proof}
+
+% ---------------------------------------------------------------------------
+\subsection{The three-dimensional walk}
+
+Let $h=1$, $P_r=P^1_r$, and for $c_0>0$ the envelope
+\[
+\mathcal E^{c_0}_r(x)=\min(1,r^{-3/2})\,\min(1,r)^{\mathbb 1_{x\ne0}}\,e^{-c_0\phi_r(|x|)}.
+\]
+
+\begin{lemma}\label{g1:lem:3d}
+\begin{enumerate}
+\item $P_r(x)\le C\,\mathcal E^{1/36}_r(x)$ for all $r>0$, $x\in\mathbb Z^3$.
+\item $P_r(x)\ge c\,r^{-3/2}$ for $r\ge1$ and $|x|_\infty\le\sqrt r$; more generally
+  $P_r(x)\ge c_*^3\min(1,r^{-3/2})e^{-(|x|^2+|x|_1)/(2r)}$ for all $r,x$.
+\item For $a\in\mathbb Z^3$ and $r>0$: $|\delta^2_aP_r(x)|\le C\min(1,|a|^2/r)\sum_e\mathcal E^{1/144}_r(x+e)$.
+\item ($\sigma=1$ tools) With $\mathfrak d_0$ from Lemma~\ref{g1:lem:dilation} and $K\in[\mathfrak d_0,2\mathfrak d_0]$:
+  $P_r\le CP_{Kr}$ for all $r>0$; $(1+|x|/\sqrt r)^2P_r(x)\le CP_{Kr}(x)$ for $r\ge1/2$;
+  $|\delta^2_aP_r(x)|\le C\min(1,|a|^2/r)\sum_eP_{Kr}(x+e)$ for all $r>0$; and
+  $P_r(x)\le e^6(r/r')P_{r'}(x)$ for $x\ne0$ and $0<r\le r'\le1$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Product of Lemma~\ref{g1:lem:1d}(4) ($j=0$) over the coordinates. If $x\ne0$ and $r<1$, a coordinate
+with $x_i\ne0$ gives by Lemma~\ref{g1:lem:1d}(5) (with $r'=1$) and Stirling
+$Q_r(x_i)\le e^2r^{|x_i|}Q_1(x_i)\le Cr\,e^{-|x_i|}$, and $\phi_r(|x_i|)=|x_i|$ there. Finally
+$\sum_i\phi_r(|x_i|)\ge\phi_r(|x|_\infty)\ge\phi_r(|x|/\sqrt3)\ge\phi_r(|x|)/3$.
+
+(2) Product of Lemma~\ref{g1:lem:1d}(3); for $|x_i|\le\sqrt r$, $r\ge1$, the exponent is $\le1$ per coordinate.
+
+(3) If $r\le|a|^2$ (in particular if $r<1$, since $a\ne0$ means $|a|\ge1$), use
+$|\delta^2_aP_r(x)|\le\sum_e2P_r(x+e)$ and (1). Let $r\ge|a|^2$. Write $a$ as a nearest-neighbour path of
+$|a|_1$ unit steps and telescope twice:
+$\delta^2_af(x)$ is a signed sum of $|a|_1^2$ mixed differences $\nabla_i\nabla_jf(y)$ (forward differences
+in coordinate directions) at points $|y-x|_1\le3|a|_1$. Hence
+$|\delta^2_aP_r(x)|\le3|a|^2\max\{|\nabla_i\nabla_jP_r(y)|:|y-x|\le3\sqrt3|a|\}$. Each $\nabla_i\nabla_jP_r$ is a
+product of one-dimensional factors $\nabla^{j_k}Q_r$ with $\sum j_k=2$, so by
+Lemma~\ref{g1:lem:1d}(4) it is $\le Cr^{-1}r^{-3/2}e^{-\phi_r(|y|)/36}$. Since $|y-x|\le3\sqrt3\sqrt r$,
+$\phi_r(|y|)\ge\frac14\phi_r(|x|)-108$ (as in the proof of Lemma~\ref{g1:lem:dilation}).
+
+(4) Products of Lemma~\ref{g1:lem:dilation} over the coordinates, using $(1+|x|/\sqrt r)^2\le3\sum_i(1+|x_i|/\sqrt r)^2$.
+For $r\le1$ use the last claim of Lemma~\ref{g1:lem:dilation}. For the second differences with
+$r\ge|a|^2$, apply Lemma~\ref{g1:lem:dilation} with $A=8\ge3\sqrt3$ and $n=x_i$ to each factor of
+$\nabla_i\nabla_jP_r(y)$: $|\nabla_i\nabla_jP_r(y)|\le Cr^{-1}P_{Kr}(x)$; for $r<|a|^2$ use the trivial bound and $P_r\le CP_{Kr}$.
+The last claim is Lemma~\ref{g1:lem:1d}(5) coordinatewise, with $(r/r')^{|x|_1}\le r/r'$.
+\end{proof}
+
+\begin{corollary}[$\sigma=1$: Gaussian-type bounds]\label{g1:cor:gauss}
+On $\Lambda_h$, for $\tau>0$:
+$P^h_\tau(x)\le C\min(h^{-3},\tau^{-3/2})\min(1,\tau/h^2)^{\mathbb 1_{x\ne0}}\exp\bigl(-\tfrac1{36}\min(|x|^2/\tau,|x|/h)\bigr)$,
+and $P^h_\tau(x)\ge c\,\tau^{-3/2}e^{-C|x|^2/\tau}$ for $\tau\ge h^2$. The upper bound is Gaussian for
+$|x|\le\tau/h$ and exponential beyond. It cannot be Gaussian there: the $l=0$ term of \eqref{g1:eq:1d}
+gives $Q_r(n)\ge e^{-2r}r^{|n|}/|n|!$. No lower bound of the form $\tau|x|^{-5}$ holds either.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{g1:lem:3d}(1), (2) and scaling; for $|x|\ge h$, $|x|_1h\le\sqrt3|x|^2$.
+\end{proof}
+
+% ---------------------------------------------------------------------------
+\subsection{The stable subordinator}
+
+\begin{lemma}\label{g1:lem:stable}
+Let $0<\sigma<1$. There is a probability density $\eta$ on $(0,\infty)$ with
+$\int_0^\infty e^{-\lambda u}\eta(u)\,du=e^{-\lambda^\sigma}$ for $\lambda\ge0$, and:
+\begin{enumerate}
+\item[(B1)] [CITED] $\eta$ is continuous and bounded, and
+  $\eta(u)=\frac{\sigma}{\Gamma(1-\sigma)}u^{-1-\sigma}\bigl(1+O(u^{-\sigma})\bigr)$ as $u\to\infty$.
+  Consequently $\eta(u)\le C_\eta\min(1,u^{-1-\sigma})$, and $\eta(u)\ge c_\eta u^{-1-\sigma}$ for $u\ge u_0$, for some $u_0\ge1$.
+\item[(B2)] $\int_0^\infty u^{-m}\eta(u)\,du=\Gamma(1+m/\sigma)/\Gamma(1+m)<\infty$ for every $m>0$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Existence: $\lambda\mapsto\lambda^\sigma$ is a Bernstein function, so $e^{-\lambda^\sigma}$ is completely monotone
+and the Laplace transform of a probability measure (Feller, \emph{An Introduction to Probability
+Theory and Its Applications}, Vol.~II, 2nd ed., 1971, \S XIII.4 and \S XIII.6). Its characteristic function
+$\exp(-(-i\xi)^\sigma)$ has modulus $\exp(-|\xi|^\sigma\cos(\pi\sigma/2))$, which is integrable, so the measure has a
+bounded continuous density. (B1): the convergent series
+$\eta(u)=\frac1\pi\sum_{k\ge1}\frac{(-1)^{k+1}}{k!}\Gamma(k\sigma+1)\sin(k\pi\sigma)\,u^{-k\sigma-1}$
+(H.~Pollard, Bull.\ Amer.\ Math.\ Soc.\ 52 (1946) 908--910; Feller, Vol.~II, \S XVII.6) and
+$\Gamma(1+\sigma)\sin(\pi\sigma)/\pi=\sigma/\Gamma(1-\sigma)$. (B2): $u^{-m}=\Gamma(m)^{-1}\int_0^\infty\lambda^{m-1}e^{-\lambda u}d\lambda$ and Tonelli give
+$\Gamma(m)^{-1}\int_0^\infty\lambda^{m-1}e^{-\lambda^\sigma}d\lambda=\Gamma(m/\sigma)/(\sigma\Gamma(m))$.
+\end{proof}
+
+% ---------------------------------------------------------------------------
+\subsection{Two-sided bounds for $\sigma<1$}
+
+In lattice units put $T=\tau^{1/\sigma}=\tau^{2/s}$; then $\tau^{-\vartheta}=T^{-3/2}$ and $\tau|x|^{-3-s}=T^\sigma|x|^{-3-2\sigma}$.
+
+\begin{lemma}[Subordinated envelope]\label{g1:lem:env}
+Let $0<\sigma<1$, $c_0>0$, $h=1$, and let $\rho\ge0$ satisfy $\rho(u)\le Au^{-1-\sigma}$ for $u\ge1$ and
+$\int_0^\infty(1+u^{-8})\rho(u)\,du\le A$. Then for all $\tau>0$, $x\in\mathbb Z^3$:
+\[
+\int_0^\infty T^{-1}\rho(r/T)\,\mathcal E^{c_0}_r(x)\,dr\le C(\sigma,c_0)\,A\,\bar p_\tau(x).
+\]
+\end{lemma}
+\begin{proof}
+For $x=0$: $\mathcal E_r(0)=\min(1,r^{-3/2})$ and the integral is $\le\min(\int\rho,T^{-3/2}\int u^{-3/2}\rho)\le A\min(1,T^{-3/2})$.
+Let $x\ne0$, so $|x|\ge1$. Since $e^{-c_0z^2/r}\le C(r/z^2)^3$, and $e^{-c_0z}\le Cz^{-6}$:
+$\mathcal E_r(x)\le Cr^{-3/2}\min(1,(r/|x|^2)^3)$ for $r\ge1$, and $\mathcal E_r(x)\le Cr|x|^{-6}$ for $r<1$
+(there $\phi_r(|x|)=|x|$). Split the integral.
+
+\emph{$r<1$:} the contribution is $\le C|x|^{-6}T\int_0^{1/T}u\rho(u)du$. If $T\le1$, it is
+$\le C|x|^{-6}T\bigl(A+A\int_1^{1/T}u^{-\sigma}du\bigr)\le\frac{CA}{1-\sigma}T^\sigma|x|^{-6}$. If $T>1$, $u\le(Tu)^{-8}u$ on $[0,1/T]$
+gives $\le CA|x|^{-6}T^{-7}$ (as $u^{-7}\le1+u^{-8}$).
+
+\emph{$r\ge1$, case $T\ge|x|^2$} (target $\bar p_\tau=T^{-3/2}$): $\le CT^{-3/2}\int u^{-3/2}\rho\le CAT^{-3/2}$; the part $r<1$
+is $\le CAT^{-7}$.
+
+\emph{$r\ge1$, case $T<|x|^2$} (target $\bar p_\tau=T^\sigma|x|^{-3-2\sigma}$): on $r\ge|x|^2$ (so $r/T\ge1$),
+$\le A\int_{|x|^2}^\infty T^\sigma r^{-1-\sigma}r^{-3/2}dr\le CAT^\sigma|x|^{-3-2\sigma}$; on $\max(1,T)\le r\le|x|^2$,
+$\le A|x|^{-6}T^\sigma\int_0^{|x|^2}r^{1/2-\sigma}dr\le CAT^\sigma|x|^{-3-2\sigma}$; on $1\le r\le\min(T,|x|^2)$,
+$\le C|x|^{-6}T^{3/2}\int_0^1u^{3/2}\rho\le CA\,(T/|x|^2)^{3/2-\sigma}T^\sigma|x|^{-3-2\sigma}$. The part $r<1$ is
+$\le CA\,T^\sigma|x|^{-6}$ (if $T\le1$) or $\le CAT^{-7}|x|^{-6}$ (if $T>1$), both $\le CAT^\sigma|x|^{-3-2\sigma}$.
+In all cases the bound is also $\le CA$, and $\bar p_\tau(x)=\min(1,T^{-3/2},T^\sigma|x|^{-3-2\sigma})$ equals the
+stated target in each case.
+\end{proof}
+
+\begin{proposition}[Theorem~\ref{g1:thm}(a), (b) for $\sigma<1$]\label{g1:prop:twosided}
+Let $3/4<\sigma<1$. On $\Lambda_h$, for all $\tau>0$, $x$, $a$:
+\begin{enumerate}
+\item $C^{-1}\bar p_\tau(x)\le p_\tau(x)\le C\bar p_\tau(x)$;
+\item $|\delta^2_ap_\tau(x)|\le C\min(1,|a|^2\tau^{-2/s})\sum_e\bar p_\tau(x+e)\le C'\min(1,|a|^2\tau^{-2/s})\sum_ep_\tau(x+e)$;
+\item on $\mathbb T$, for $|x|_\infty\le L/2$: $C^{-1}\bar p_\tau(x)\le p^L_\tau(x)\le C\bigl(\bar p_\tau(x)+L^{-3}\mathbb 1_{\tau>L^s}\bigr)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Work at $h=1$. (1) Upper: Lemma~\ref{g1:lem:reduce}(2), Lemma~\ref{g1:lem:3d}(1), and Lemma~\ref{g1:lem:env} with
+$\rho=\eta$ (admissible by (B1), (B2)). Lower, with $u_0,c_\eta$ from (B1) and Lemma~\ref{g1:lem:3d}(2):
+if $\tau\le1$ and $x=0$, $p_\tau(0)=(2\pi)^{-3}\int e^{-\tau\omega_1(k)^\sigma}dk\ge e^{-12}$ ($\omega_1\le12$);
+if $T\ge\max(1,|x|^2)$, restrict to $r\in[u_0T,2u_0T]$, where $\eta_\tau(r)\ge cT^{-1}$ and $P_r(x)\ge cT^{-3/2}$
+(since $|x|_\infty\le\sqrt T\le\sqrt r$), giving $p_\tau(x)\ge cT^{-3/2}$; if $x\ne0$ and $T<|x|^2$, restrict to
+$r\in[u_0|x|^2,2u_0|x|^2]$, where $\eta_\tau(r)\ge c_\eta T^\sigma r^{-1-\sigma}$ and $P_r(x)\ge cr^{-3/2}$, giving
+$p_\tau(x)\ge cT^\sigma|x|^{-3-2\sigma}$. These cases exhaust $\tau>0$, $x$, and match $\bar p_\tau(x)$.
+
+(2) By Lemma~\ref{g1:lem:3d}(3) and $\min(1,|a|^2/r)\le|a|^2/r$:
+$|\delta^2_ap_\tau(x)|\le C|a|^2T^{-1}\sum_e\int T^{-1}\tilde\eta(r/T)\mathcal E^{1/144}_r(x+e)\,dr$ with $\tilde\eta(u)=\eta(u)/u$,
+which is admissible in Lemma~\ref{g1:lem:env}. This gives $C|a|^2T^{-1}\sum_e\bar p_\tau(x+e)$. The trivial bound
+$|\delta_a^2p_\tau(x)|\le2\sum_ep_\tau(x+e)$ and (1) give the minimum. Note $|a|^2T^{-1}=|a|^2\tau^{-2/s}$.
+
+(3) Lower: $p^L_\tau\ge p_\tau$ by Lemma~\ref{g1:lem:reduce}(3). Upper: for $m\ne0$, $|x+Lm|\ge L|m|_\infty/2$, and
+$\#\{m:|m|_\infty=j\}\le26j^2$. With $\mathsf A=\tau^{-\vartheta}$, $\mathsf B=\tau(L/2)^{-3-s}$,
+$\sum_{m\ne0}\bar p_\tau(x+Lm)\le\sum_{j\ge1}26j^2\min(\mathsf A,\mathsf Bj^{-3-s})$. If $\tau\le L^s$ this is $\le C\tau L^{-3-s}\le C\bar p_\tau(x)$
+(using $|x|\le\sqrt3L/2$, $\tau L^{-3-s}\le\tau^{-\vartheta}$ iff $\tau\le L^s$, and $\tau L^{-3-s}\le L^{-3}\le h^{-3}$). If $\tau>L^s$,
+split at $M=2\tau^{1/s}/L\ge2$: $\le C(\mathsf AM^3+\mathsf BM^{-s})=CL^{-3}$.
+\end{proof}
+
+% ---------------------------------------------------------------------------
+\subsection{The weighted transfer inequality}
+
+The heavy tail is the reason why (S5) needs a superposition: for $\sigma<1$,
+$|a|^\zeta p_\tau(a)\asymp\tau|a|^{\zeta-3-s}$ for $|a|\ge\tau^{1/s}$, which is not dominated by any single $p_u$.
+The following inequality replaces the pointwise region estimates in the proof of (S5).
+
+\begin{lemma}\label{g1:lem:star}
+Let $3/4<\sigma\le1$, $0<\zeta<s$. There is $C$ such that for $t>0$, $0<\tau\le1/t$, $a\in\Lambda_h\setminus\{0\}$:
+\begin{equation}\label{g1:eq:star}
+\min\bigl(1,(|a|t^{1/s})^\zeta\bigr)p_\tau(a)\le C\Bigl[(t\tau)^{\zeta/s}p_{\mathfrak d\tau}(a)
++t^{\zeta/s}\,\tau\int_\tau^{2/t}u^{\zeta/s-2}\,p_{\mathfrak du}(a)\,du\Bigr],
+\end{equation}
+and $p_\tau\le Cp_{\mathfrak d\tau}$ for all $\tau>0$.
+\end{lemma}
+\begin{proof}
+\emph{$\sigma<1$} ($\mathfrak d=1$). By Proposition~\ref{g1:prop:twosided}(1) it suffices to prove \eqref{g1:eq:star} with
+$\bar p$ in place of $p$ on both sides; for $a\ne0$, $\bar p_u(a)=\min(u^{-\vartheta},u|a|^{-3-s})$. Put $\rho=|a|^s$.
+If $t\tau>1/2$, the first term alone suffices. Let $\tau\le1/(2t)$.
+If $\rho\le\tau$: $\min(1,(|a|t^{1/s})^\zeta)\le(t\rho)^{\zeta/s}\le(t\tau)^{\zeta/s}$.
+If $\rho\ge1/t$: the left side is $\bar p_\tau(a)=\tau|a|^{-3-s}$; with $M=\min(\rho,2/t)\ge1/t\ge2\tau$ and
+$\bar p_u(a)=u|a|^{-3-s}$ for $u\le M$, the second term is $\ge t^{\zeta/s}\tau|a|^{-3-s}\int_{M/2}^Mu^{\zeta/s-1}du\ge c\,\tau|a|^{-3-s}$.
+If $\tau<\rho<1/t$: the left side is $(t\rho)^{\zeta/s}\tau|a|^{-3-s}$; if $\rho\ge2\tau$ the second term is
+$\ge t^{\zeta/s}\tau|a|^{-3-s}\int_{\rho/2}^\rho u^{\zeta/s-1}du\ge c(t\rho)^{\zeta/s}\tau|a|^{-3-s}$; if $\rho<2\tau$ use the first term.
+
+\emph{$\sigma=1$} ($p=P^h$, $\mathfrak d=K:=\mathfrak d_0$; lattice units $h=1$, Lemma~\ref{g1:lem:3d}(4)). $P_\tau\le CP_{K\tau}$ holds for all $\tau$.
+(i) $\tau\ge1/2$: $\min(\cdot)\le t^{\zeta/2}|a|^\zeta$ and $|a|^\zeta P_\tau(a)\le C\tau^{\zeta/2}P_{K\tau}(a)$.
+(ii) $\tau<1/2$, $t\le1$: for $u\in[1/2,1]\subset[\tau,1/t]$, $P_\tau(a)\le e^6(\tau/u)P_u(a)$ and, by (i) at time $u$,
+$\min(\cdot)P_u(a)\le C(tu)^{\zeta/2}P_{Ku}(a)$; average over $u\in[1/2,1]$ to get the second term.
+(iii) $\tau<1/2$, $t>1$, $\tau\le1/(2t)$: for $u\in[1/(2t),1/t]\subset[\tau,1]$, $P_\tau(a)\le e^6(\tau/u)P_u(a)\le C(\tau/u)P_{Ku}(a)$;
+average over $u$ and use $t\le2(tu)^{\zeta/2}u^{-1}$ there.
+(iv) $1/(2t)<\tau\le1/t$: $(t\tau)^{\zeta/2}\ge1/2$ and $\min(\cdot)P_\tau\le P_\tau\le CP_{K\tau}$.
+\end{proof}
+
+\begin{lemma}[Laplace weights]\label{g1:lem:weights}
+Let $0<\zeta<s$, $0<\beta_0\le\beta\le1$, $v\ge t>0$, $\gamma=\min(1,\beta+\zeta/s)$, and
+\[
+m(u)=\min\bigl(1,(tu)^{\zeta/s}\bigr)w_{v,\beta}(u)+t^{\zeta/s}u^{\zeta/s-2}\mathbb 1_{u\le2/t}\int_0^{\min(u,1/t)}\tau\,w_{v,\beta}(\tau)\,d\tau .
+\]
+Then $m(u)\le\int w_{v',\beta'}(u)\,\nu_0(dv',d\beta')$ for all $u>0$, with
+$\nu_0=C(t/v)^{\zeta/s}\delta_{(v/2,\gamma)}+C\,t^{\zeta/s}v^{-1}v'^{-\zeta/s}\mathbb 1_{[t/2,v]}(v')\,dv'\otimes\delta_\beta$, a measure on
+$[t/2,\infty)\times[\beta,1]$ of mass $\le C(t/v)^{\zeta/s}$, $C=C(\sigma,\zeta,\beta_0)$.
+\end{lemma}
+\begin{proof}
+First term: for $u\le1/t$ it equals $(t/v)^{\zeta/s}(vu)^{\zeta/s}w_{v,\beta}(u)$, and for $u>1/t$ it is
+$\le(t/v)^{\zeta/s}(vu)^{\zeta/s}w_{v,\beta}(u)$. Moreover
+$(vu)^{\zeta/s}w_{v,\beta}(u)/w_{v/2,\gamma}(u)=\frac{2^\gamma\Gamma(\gamma)}{\Gamma(\beta)}(vu)^{\beta+\zeta/s-\gamma}e^{-vu/4}\le C$.
+Second term, $u\le1/v$: $\int_0^u\tau w_{v,\beta}\le\frac{v^\beta u^{\beta+1}}{\Gamma(\beta)}$, so it is
+$\le Ct^{\zeta/s}v^\beta u^{\beta+\zeta/s-1}\le C(t/v)^{\zeta/s}w_{v/2,\gamma}(u)$ (ratio $\propto(vu)^{\beta+\zeta/s-\gamma}\le1$).
+Second term, $1/v\le u\le2/t$: $\int_0^\infty\tau w_{v,\beta}=2^{\beta+1}\beta/v$, so it is $\le4t^{\zeta/s}v^{-1}u^{\zeta/s-2}$. For
+$v'u\in[1/2,2]$, $w_{v',\beta}(u)\ge\frac{\beta}{2e}u^{-1}$ (as $\Gamma(\beta)\le1/\beta$). If $u\le1/t$, the $v'$ in
+$[1/(2u),1/u]\subset[t/2,v]$ contribute $\ge c\,t^{\zeta/s}v^{-1}u^{\zeta/s}\cdot\frac1{2u}\cdot u^{-1}$; if $1/t<u\le2/t$, the $v'\in[t/2,t]$
+contribute $\ge c\,v^{-1}t\,u^{-1}\ge c\,t^{\zeta/s}v^{-1}u^{\zeta/s-2}$ since $(tu)^{1-\zeta/s}\ge1$. The mass is
+$C(t/v)^{\zeta/s}+Ct^{\zeta/s}v^{-1}\int_0^vv'^{-\zeta/s}dv'\le C(t/v)^{\zeta/s}$.
+\end{proof}
+
+% ---------------------------------------------------------------------------
+\subsection{Consequences: (S4), (S5), region estimates}
+
+\begin{proposition}[(S4)]\label{g1:prop:S4}
+For $0\le\zeta<s$, $t>0$, $a,x$:
+$|\delta^2_aC_t(x)|\le C\min(1,(|a|t^{1/s})^\zeta)\,t^{-1}\sum_e\mathcal F_{t/\mathfrak d,1-\zeta/s}(x+e)$, $C=C(\sigma,\zeta)$.
+\end{proposition}
+\begin{proof}
+By Theorem~\ref{g1:thm}(b) (Proposition~\ref{g1:prop:twosided}(2) for $\sigma<1$, Lemma~\ref{g1:lem:3d}(4) for $\sigma=1$)
+and $\min(1,|a|^2\tau^{-2/s})\le\min(1,(|a|\tau^{-1/s})^\zeta)$ ($\zeta<s\le2$):
+$|\delta^2_aC_t(x)|\le C\sum_e\int_0^\infty e^{-t\tau}\min(1,(|a|\tau^{-1/s})^\zeta)p_{\mathfrak d\tau}(x+e)\,d\tau$.
+If $|a|t^{1/s}\le1$, bound the minimum by $|a|^\zeta\tau^{-\zeta/s}$; substituting $u=\mathfrak d\tau$ and using \eqref{g1:eq:laplace},
+$\int e^{-t\tau}\tau^{-\zeta/s}p_{\mathfrak d\tau}d\tau=\Gamma(1-\zeta/s)\,2^{\zeta/s-1}t^{\zeta/s-1}\mathcal F_{2t/\mathfrak d,1-\zeta/s}$.
+If $|a|t^{1/s}>1$, bound it by $1$: $\int e^{-t\tau}p_{\mathfrak d\tau}d\tau=(2t)^{-1}\mathcal F_{2t/\mathfrak d,1}$.
+Finally $\mathcal F_{2v,\beta'}\le2\mathcal F_{v,\beta'}$ and $\mathcal F_{2v,1}\le C_{\beta'}\mathcal F_{v,\beta'}$ for $\beta'\le1$ (compare the weights
+$w$: ratios $2^{\beta'}e^{-v\tau/2}$ and $2\Gamma(\beta')(v\tau)^{1-\beta'}e^{-v\tau/2}$).
+\end{proof}
+For $\sigma<1$ this is (S4) of tower3.tex verbatim. For $\sigma=1$ the scale $t$ is replaced by
+$t/\mathfrak d_0$. The use of (S4) in tower3.tex requires $1-\zeta/s\ge\beta_0$ for the chosen $\zeta$; this
+fixes $\beta_0$ in terms of $\zeta$.
+
+\begin{proposition}[(S5)]\label{g1:prop:S5}
+Theorem~\ref{g1:thm}(d) holds: for $v\ge t>0$, $\beta\in[\beta_0,1]$, $0<\zeta<s$,
+$\min(1,(|a|t^{1/s})^\zeta)\mathcal F_{v,\beta}(a)\le\int\mathcal F_{v'/\mathfrak d,\beta'}(a)\,\nu_0(dv',d\beta')$ with $\nu_0$ of
+Lemma~\ref{g1:lem:weights} (multiplied by $C$).
+\end{proposition}
+\begin{proof}
+At $a=0$ the left side vanishes. For $a\ne0$, write $\mathcal F_{v,\beta}(a)=\int w_{v,\beta}(\tau)p_\tau(a)d\tau$, use
+Lemma~\ref{g1:lem:star} for $\tau\le1/t$ and $\min(\cdot)p_\tau\le Cp_{\mathfrak d\tau}$ for $\tau>1/t$, and exchange the
+integrals (Tonelli):
+$\min(\cdot)\mathcal F_{v,\beta}(a)\le C\int_0^\infty m(u)\,p_{\mathfrak du}(a)\,du$ with $m$ as in Lemma~\ref{g1:lem:weights}. By that lemma and
+$\int w_{v',\beta'}(u)p_{\mathfrak du}\,du=\int w_{v'/\mathfrak d,\beta'}(u)p_u\,du=\mathcal F_{v'/\mathfrak d,\beta'}$ (the identity
+$\mathfrak d^{-1}w_{v',\beta'}(u/\mathfrak d)=w_{v'/\mathfrak d,\beta'}(u)$), the claim follows. The support is
+$v'/\mathfrak d\ge t/(2\mathfrak d)\ge2^{-1-k_*}t$.
+\end{proof}
+
+\begin{corollary}[Region estimates, $\sigma<1$]\label{g1:cor:region}
+Let $3/4<\sigma<1$, $0<\beta\le\beta_1<\vartheta$, $x\ne0$. On $\Lambda_h$:
+$\mathcal F_{v,\beta}(x)\asymp v^\beta|x|^{\beta s-3}$ for $|x|\le v^{-1/s}$ and $\mathcal F_{v,\beta}(x)\asymp v^{-1}|x|^{-3-s}$ for
+$|x|\ge v^{-1/s}$, with constants depending on $\sigma,\beta,\beta_1$. On $\mathbb T$ the same holds for $|x|_\infty\le L/2$
+if $vL^s\ge\kappa_0$, with constants depending also on $\kappa_0$. At $x=0$: $\mathcal F_{v,\beta}(0)\asymp v^\beta h^{\beta s-3}$ if $vh^s\le1$
+and $\asymp h^{-3}$ if $vh^s\ge1$.
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{g1:prop:twosided}(1), $\mathcal F_{v,\beta}(x)\asymp\int w_{v,\beta}(\tau)\bar p_\tau(x)d\tau$, and for $x\ne0$, with $\rho=|x|^s$,
+this is $\frac{v^\beta}{\Gamma(\beta)}\bigl[|x|^{-3-s}\int_0^\rho\tau^\beta e^{-v\tau/2}d\tau+\int_\rho^\infty\tau^{\beta-1-\vartheta}e^{-v\tau/2}d\tau\bigr]$.
+If $v\rho\le1$ both terms are $\asymp\rho^{\beta+1}|x|^{-3-s}=\rho^{\beta-\vartheta}=|x|^{\beta s-3}$ (the second uses $\beta<\vartheta$;
+the part $\tau>1/v$ is $\le Cv^{\vartheta-\beta}\le C\rho^{\beta-\vartheta}$). If $v\rho\ge1$ the first is $\asymp|x|^{-3-s}v^{-\beta-1}$ and the
+second is $\le\rho^{-\vartheta}\int_\rho^\infty\tau^{\beta-1}e^{-v\tau/2}\le C|x|^{-3}v^{-\beta}e^{-v\rho/4}\le C|x|^{-3-s}v^{-\beta-1}$.
+The case $x=0$ is the same computation with $\bar p_\tau(0)=\min(h^{-3},\tau^{-\vartheta})$.
+On $\mathbb T$ the lower bound follows from $p^L\ge p$. By Proposition~\ref{g1:prop:twosided}(3) the upper bound
+acquires $E=\frac{v^\beta}{\Gamma(\beta)}L^{-3}\int_{L^s}^\infty\tau^{\beta-1}e^{-v\tau/2}d\tau$. With $y=vL^s\ge\kappa_0$,
+$E\le C_{\kappa_0}L^{-3}\min(1,y^{-1})$, while for $|x|\le\sqrt3L/2$ the bulk bound is
+$\ge cL^{-3}\min(y^\beta,y^{-1})\ge c_{\kappa_0}L^{-3}\min(1,y^{-1})$.
+\end{proof}
+
+\begin{remark}[$\sigma=1$ and the statement of G1 in tower3.tex]\label{g1:rem:sigma1}
+At $\sigma=1$ the far-region lower bound $\mathcal F_{v,\beta}(x)\gtrsim v^{-1}|x|^{-5}$ of tower3.tex is false:
+by Corollary~\ref{g1:cor:gauss}, $\mathcal F_{v,\beta}(x)$ decays exponentially in $|x|\min(v^{1/2},h^{-1})$ (insert the upper bound into \eqref{g1:eq:laplace}). The
+near-region bound $\mathcal F_{v,\beta}(x)\asymp v^\beta|x|^{2\beta-3}$ ($h\le|x|\le v^{-1/2}$) is expected from
+Corollary~\ref{g1:cor:gauss} by the computation of Corollary~\ref{g1:cor:region}. It is not needed and not proved here. Neither region estimate is used in
+Propositions~\ref{g1:prop:S4} and~\ref{g1:prop:S5}, which hold for all $3/4<\sigma\le1$. Also, for $\sigma=1$ the
+second-difference bound needs a dilated time $\mathfrak d_0\tau$ with $\mathfrak d_0$ large: two-sided lattice
+Gaussian bounds have mismatched constants, and in the Poisson regime $|x|\gg\tau/h$ only the
+ratio estimate of Lemma~\ref{g1:lem:1d}(6) compares $P^h_\tau$ with $P^h_{\mathfrak d\tau}$.
+\end{remark}
+
+% ---------------------------------------------------------------------------
+\subsection{Status of G1}
+
+\begin{itemize}
+\item \emph{Proved here}, uniformly in $h$ and $L$: Theorem~\ref{g1:thm}(a)--(e). (S4) for $\sigma<1$ in the
+  exact form of tower3.tex; (S5) for $\sigma<1$ in the exact form of tower3.tex ($\mathcal S_1$, measure
+  supported in $[t/2,\infty)\times[\beta,1]$). The random-walk input (Lemmas~\ref{g1:lem:1d}--\ref{g1:lem:3d}) is
+  self-contained: Fourier/Bessel representation, a contour shift, the recurrence
+  $Q_r(n-1)-Q_r(n+1)=\frac nrQ_r(n)$ and a positivity argument. No local CLT is used. (Sharper
+  statements are in Lawler--Limic, \emph{Random Walk: A Modern Introduction}, CUP 2010, Ch.~2,
+  and, for $\sigma<1$, in Bass--Levin, Trans.\ Amer.\ Math.\ Soc.\ 354 (2002) 2933--2953. They are not used.)
+\item \emph{Cited}: Lemma~\ref{g1:lem:stable}(B1), i.e.\ boundedness and the tail asymptotics
+  $\eta(u)\sim\frac{\sigma}{\Gamma(1-\sigma)}u^{-1-\sigma}$ of the one-sided $\sigma$-stable density (Pollard 1946; Feller
+  Vol.~II, \S XIII.6, \S XVII.6). (B2) is proved.
+\item \emph{Changes to tower3.tex at $\sigma=1$}: (S4) holds with $\mathcal F_{t,\cdot}$ replaced by
+  $\mathcal F_{t/\mathfrak d_0,\cdot}$, and (S5) holds in $\mathcal S_{1+k_*}$ instead of $\mathcal S_1$, with
+  $k_*=\lceil\log_2\mathfrak d_0\rceil$, an absolute constant. In the closure this adds a fixed amount $k_*$ to the
+  index at each use of (S4)--(S5), which the index bookkeeping of tower3.tex absorbs (indices are
+  only required to be finite). \GAP{} (S4) and (S5) at $\sigma=1$ in the literal form of tower3.tex
+  (scale $t$, class $\mathcal S_1$) are \emph{not} proved; they are not needed once the index shift is allowed.
+  The far-region two-sided bound of G1 is false at $\sigma=1$ (Remark~\ref{g1:rem:sigma1}).
+\item Constants for $\sigma<1$ are not uniform as $\sigma\uparrow1$; nothing in tower3.tex requires such
+  uniformity, since $\sigma$ is fixed.
+\end{itemize}

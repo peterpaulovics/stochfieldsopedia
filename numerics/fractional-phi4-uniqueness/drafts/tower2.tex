@@ -1,0 +1,106 @@
+% Draft 2 of the general induction (9 November 2026): arc transfer and
+% zero-background power counting. Notation as in tower.tex.
+\section{Transfer and zero-background power counting (draft 2)}
+
+\begin{lemma}[Supersolution]
+Let $B$ be $B_V=(-\Delta_h)^\sigma+V$, or $B_0+V'=(-\Delta_h)^\sigma+V'$ with $V'\ge0$, and
+$\psi_u=(u+B)^{-1}V^\sharp1$ with $V^\sharp$ the potential of $B$. Then
+$B_0\psi_u\ge-u\psi_u$ and $B\psi_u\ge-u\psi_u$. Hence for every
+$f(B)=\int_0^\infty m(\tau)e^{-\tau B}d\tau$ with $m\ge0$, and for $f(B_0)$,
+$f(\cdot)\psi_u\le f(-u)\psi_u$ pointwise whenever $\int m(\tau)e^{u\tau}<\infty$.
+\end{lemma}
+\begin{proof}
+$(u+B)\psi_u=V^\sharp$, so $B\psi_u=V^\sharp-u\psi_u\ge-u\psi_u$ and
+$B_0\psi_u=V^\sharp(1-\psi_u)-u\psi_u\ge-u\psi_u$ since $\psi_u\le1$. Then
+$\partial_\tau e^{-\tau B}\psi_u=-e^{-\tau B}B\psi_u\le u\,e^{-\tau B}\psi_u$ by positivity of
+$e^{-\tau B}$; Gr\"onwall.
+\end{proof}
+Examples ($u'\le u$ allowed since $\psi_u\le\psi_{u'}$):
+$C_t\psi_u\le\psi_{u'}/(t-u')$, $\tilde G_t\psi_u\le\psi_{u'}/(t-u')$ ($V'=V$),
+$(a+B_0)^{-\beta}\psi_u\le(a-u')^{-\beta}\psi_{u'}$; with $u'=\min(u,t)/2$:
+$tC_t\psi_u\le2\psi_{\min(u,t)/2}$ and $a^\beta(a+B_0)^{-\beta}\psi_u\le2^\beta\psi_{\min(u,a)/2}$.
+
+\paragraph{Transfer property} A positive kernel $T(x\leftarrow x')$ has TP$(b,t)$ if
+$T\psi_u\le b\,\psi_{\min(u,t)/2}$ for all $u$ and all admissible potentials
+(all $V'\ge0$ for zero-background kernels, $V$ for kernels at background $y$).
+TP$(b_1,t)\circ$TP$(b_2,t)\subset$TP$(b_1b_2,t)$ up to halving the scale once more;
+superpositions $\int_t^\infty m(v)T_vdv$ of TP$(b_v,v)$ are TP$(\int mb_v,t)$.
+
+\paragraph{Fractional calculus at zero background} Let
+$\mathcal F_{a,\beta}=a^\beta(a/2+B_0)^{-\beta}$, $0<\beta<\vartheta$ (positive kernel, row sum
+$2^\beta$, TP$(2^{2\beta},a)$ by the lemma). Properties (lattice, uniform in the mesh;
+from the subordination formula and the lattice heat-kernel bounds
+$p_\tau(x)\asymp\tau^{-\vartheta}\wedge\tau|x|^{-3-s}$, $|\delta^2_ap_\tau(x)|\le
+c\,(|a|\tau^{-1/s})^{2}\sum_{\pm,0}p_{c\tau}(x\pm a)$):
+\begin{itemize}
+\item[(F1)] $\mathcal F_{a,\beta}*\mathcal F_{a',\gamma}\le c\,\mathcal F_{\min(a,a'),\beta+\gamma}$ (subordination);
+\item[(F2)] $|x|^{\zeta}\mathcal F_{a,\beta}(x)\le c\,a^{-\zeta/s}\mathcal F_{a,\beta+\zeta/s}(x)$ for $0\le\zeta<s$;
+\item[(F3)] $|\delta^2_aC_t(x)|\le c\,(|a|t^{1/s})^{\zeta}\,t^{-1}\sum_{\pm,0}\mathcal F_{t,1-\zeta/s}(x\pm a)$,
+  $0\le\zeta<s$ (second difference; interpolate between $3\max C$ and $|a|^2|\nabla^2C|$).
+\end{itemize}
+
+\begin{lemma}[Zero-background power counting]
+For every $i\ge2$ and $t\ge q_0$, kernelwise
+$|C_t\Theta_i(t)|\le c_i\,g_t^i\,\mathcal F_{t,i\epsilon}$, and for even $d\ge4$ the kernel
+$Z^d_i(t)=D^dW_i(t,0)$ is dominated by a finite sum of \emph{tree majorants}:
+products of kernels $\mathcal F_{a,\beta}$ along a tree joining its legs, with
+prefactor $c_ig_t^ir_t^{2-d}t$ and $a\ge t/2^{k_i}$. Consequently all these have TP.
+\end{lemma}
+\begin{proof}[Proof outline]
+Induction on $i$ jointly with the tower. (1) $D^dS_i(u,0)$ is a sum of loops at $y=0$
+(lines $C_u=u^{-1}\mathcal F_{u,1}$, vertices $\lambda$, $\mu_k$, $\Theta_k$, $Z_k$; odd
+vertices vanish). Bound the seam arc by its supremum ($a_2(u)$ times row sums):
+the cycle becomes a tree, so the loop is dominated by a tree majorant (F1).
+(2) $d\ge4$: $Z^d_i(t)=-\int_t^\infty D^dS_i(u,0)du$, prefactors
+$g_u^ir_u^{2-d}$ integrate since $d\ge4$, and $\mathcal F_{u,\beta}\le c\mathcal F_{t,\beta}$ for $u\ge t$.
+(3) $d=2$: $K_u:=D^2S_i(u,0)$ is even; $\Theta_i(t)=-\int_t^\infty(K_u-\delta\sum K_u)du$, so
+$C_t\Theta_i=-\tfrac12\int_t^\infty\sum_aK_u(a)\,\delta^2_aC_t\,du$. By (F3), (F2) and (F1),
+$\sum_a|K_u(a)||\delta^2_aC_t|\le c\,g_u^i\,(t/u)^{\zeta/s}\,\mathcal F_{t,\cdot}$ with $\zeta<s$ close to $s$,
+and $\int_t^\infty g_u^i(t/u)^{\zeta/s}du/u$ converges since $i\epsilon+\zeta/s>1$. The order of the
+fractional kernel is fixed by scaling: $\lambda^i$ has dimension $s i\epsilon$, so the
+result is $g_t^i\mathcal F_{t,i\epsilon}$ ($i\epsilon<\vartheta$ for $i\le M$, since $M\epsilon\le3/2+\epsilon$).
+\end{proof}
+
+\paragraph{Odd majorants with transfer} Replace (O) in $\mathcal T_i$ by:
+(O) $|D^dW_i(x_1..x_d)|\le\sum_xw(x)\bar O^d_i(x;x_1..x_d)$, where, for every pair of
+legs $(\ell,\ell')$ (all other legs summed),
+(O1) $t\,\bar O$ with mark weight $1$ has TP$(c_ig_t^ir_t^{3-d},t)$ for $V'=V$;
+(O2) $\bar O$ with mark weight $V$ regenerates: $\tilde G_t\widehat{(V\bar O)}\le c_ig_t^ir_t^{3-d}\psi_{t,k_i}$.
+Tree vertex $\mathsf V$: $\bar O=6\delta\delta\delta$, (O1) local, (O2) $\tilde G_tV1=\psi_t$.
+
+\begin{lemma}[Arc transfer]
+Let an arc from $x$ to $x'$ be a product of factors, each either (a) a killed line
+$G_t(y)$ ($|G_t|\le\tilde G_t$, TP$(1/t\cdot c,t)$ for $V'=V$ by the supersolution
+lemma and (P2)), a local factor ($\lambda,\mu$), a dressed $\Theta$ pair (by the power
+counting lemma and $|G\Theta|\le(\delta+3\tilde GV)|C\Theta|$, $\tilde G_tV1=\psi_t$), an even
+vertex at $y$ ($Z$ part: TP; $E$ part: regenerator), an odd vertex with mark
+weight $1$ or $\lambda$ ((O1)); or (b) a regenerator (a line difference
+$|G-C|\le3\tilde G_tVC_t$, a seam-pair difference, an $E$-vertex, an odd vertex with
+mark weight $V$ (O2)), preceded on the $x$ side by a killed line. If the arc contains
+a regenerator, or ends on a profile $\varphi\le\psi_u$, and the factors beyond the
+first regenerator are bounded in $\infty\to\infty$ norm, then
+$(\text{arc}\,\varphi)(x)\le(\prod b)\,\psi_{t,k}$ with $k\le$ (number of factors).
+\end{lemma}
+\begin{proof}
+From the far end: the first regenerator gives $\tilde G_t\hat R\le b\,\psi$ (the rest
+beyond it bounded); then each factor of type (a) maps $\psi_{\cdot}$ to $b\,\psi_{\cdot/2}$.
+\end{proof}
+
+\paragraph{Check against the first new classes ($j=3$)}
+$T_1=\mathrm{Tr}[G\,D^3A_2[x_1]\,G\,X[x_2]\,G]$: pair the marks,
+$w(m)w(x_2)\le\frac\lambda2(V(m)+V(x_2))$. $V(x_2)$: the tree vertex regenerates at
+$x_2$, the arc of killed lines carries $\psi$ to the loop leg of $D^3A_2$, which
+transfers it to $x_1$ by (O1) with mark weight $\lambda$; the seam arc is bounded.
+$V(m)$: (O2) at the root directly; $X$ with weight $\lambda$ is local and bounded.
+$T_2=\mathrm{Tr}[G\,D^3A_1\,G\,D^3A_1\,G]$: identical with both vertices marked. Both
+give $\tilde G_t\hat T\le c\,g_t^3\psi/t$, hence no loss in the $t$-integral.
+(Theorem~7.2, case $M_{c2}^{\mathsf T}$ with $V(a)$, is the order-2 instance of $T_1$.)
+
+\paragraph{Remaining in this draft}
+(R1) Prove (F1)--(F3) on the lattice uniformly in the mesh (cite or prove the
+lattice heat-kernel bounds; (F3) at short distance $|x|\lesssim|a|$ uses translates).
+(R2) Make the exponent bookkeeping in step (3) of the power counting
+explicit for general $i$ (including $\mu_k$, $\Theta_k$ insertions inside $K_u$).
+(R3) Write the closure proposition with (O1)--(O2), pairing chosen per
+root, and the per-class profile/size checks; then (L3) with the full
+resolvent, (L4) by $\zeta$-weights (the tree majorants have moments $<s$), (L5).

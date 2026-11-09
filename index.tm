@@ -70,9 +70,10 @@
   </cell>>|<row|<cell|<hlink|Fractional quartic field:
   uniqueness|fractional-phi4-uniqueness.tm>>|<cell|as above, small
   <math|\<lambda\>*m<rsup|-2*\<epsilon\>>>>|<\cell>
-    <with|par-mode|left|Conditional: uniqueness of the full-space limit at
-    large mass, under a stated hypothesis on the Legendre reference; proved
-    one- and two-loop bounds (also on a complex strip) and coupling argument>
+    <with|par-mode|left|Uniqueness of the full-space limit at large mass:
+    field-uniform Legendre bounds at every order by a marked-tower induction,
+    lattice estimates, infinite volume and continuum limit, synchronous
+    coupling>
   </cell>>|<row|<cell|<hlink|Massive sine-Gordon
   field|sine-gordon-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
@@ -108,15 +109,16 @@
   <hlink|The account|fractional-phi4-uniqueness.tm> adapts the uniqueness
   argument of the sine-Gordon account to the fractional quartic field. It
   builds a reference in Legendre coordinates, where the flowing cubic is the
-  tree level, proves field-uniform bounds for the one-loop and two-loop
-  coefficients with a calculus for resolvents killed by the background, and
-  proves that two solutions of the scale forward\Ubackward equation driven by
-  the same noise coincide. <strong|The uniqueness theorem is conditional>
-  (<hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>): it
-  assumes the field-uniform bounds of the Legendre coefficients of higher
-  order and of the truncation defect, and the locality of the reference in
-  infinite volume (<hlink|Hypothesis<nbsp>8.1|fractional-phi4-uniqueness.tm#hyp:L>),
-  which are proved only in part.
+  tree level, and proves field-uniform bounds for its coefficients at every
+  order (<hlink|Theorem<nbsp>8.1|fractional-phi4-uniqueness.tm#thm:L>) by an
+  induction over the loop order: a calculus for resolvents killed by the
+  background, a killing profile that makes the scale integrals converge,
+  marked majorants that pair the background weights, and power counting at
+  zero background. With lattice estimates, the infinite-volume and continuum
+  limits, and a synchronous coupling of two solutions of the scale
+  forward\Ubackward equation, this proves uniqueness of the full-space limit
+  at large mass (<hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>),
+  under the standing assumptions stated there.
 
   <subsection*|The massive sine-Gordon field in full space>
 
@@ -155,6 +157,19 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|account, now unconditional><next-line><with|font-series|bold|<hlink|Uniqueness
+    of the fractional quartic field at large
+    mass|fractional-phi4-uniqueness.tm>>
+
+    The hypothesis on the Legendre reference is now a theorem: field-uniform
+    bounds at every order, by an induction over the loop order with killing
+    profiles and marked majorants, together with lattice estimates and the
+    infinite-volume and continuum limits. The uniqueness of the full-space
+    limit at large mass no longer depends on an unproved hypothesis.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|9 November 2026> \<cdot\>
