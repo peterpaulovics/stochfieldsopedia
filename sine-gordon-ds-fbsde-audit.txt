@@ -214,3 +214,34 @@ Addendum A6 (9 November 2026): Subsection 11.1, synchronous coupling.
 SHA256 (after A6):
   sine-gordon-ds-fbsde.tm  1dec1e56254044bf207069ec755aa1f7adf7b1499d98ef0ed3810f39479b0012
   sine-gordon-ds-fbsde.pdf 28172c1a929941ebaf8245a12704b842707d8544a0488366befd1a1d40b42d9c
+
+Addendum A7 (9 November 2026): Subsection 11.2, quantitative renormalized
+equation.
+- Requested by the user: a natural quantitative form of the DS equation,
+  in a norm of the test weaker than smoothness, that closes the argument.
+  New Hypothesis 11.7: the DS defect at scale T, with the interaction
+  regularized by the reference force on the scale-T observation, tends to
+  zero uniformly over random trigonometric tests bounded in the scale-T
+  norm A_T (no rate). Theorem 11.8: for |g| < g_0 and all beta^2 < 8 pi,
+  Hyp 11.7 <=> Hyp 11.7 with rate T^{1-L delta} <=> selection <=> Fisher
+  tail; for |g| < g_* also <=> nu = nu_SG. Proof: the defect equals
+  -E<k, R_T> (Theorem 5.1), sup over tests = E||R_T||_{A_T*}, and the
+  pathwise propagator bound gives Lambda = 0 without contraction or g_1.
+  Remark: a quantitative mollifier form only measures F_T vs
+  E[F_n|F_T]; with quantitative regularization independence it implies
+  Hyp 11.7. Theorem 1.1 item 6 and Section 12 item 1 updated.
+- Audit A7: one independent referee. No errors, no circularity. Fixed:
+  dual norm defined as sup over trigonometric polynomials (countable
+  rational family; A_T not separable); extension of the pairing to
+  P_{T,t}h via Fejer means; eps(T) in [0, inf]; approximation of
+  indicators described; tests of [SG, Section 14] in the selection step;
+  only liminf eps(T) = 0 used; Hyp 11.7 => Hyp 11.2 directly and
+  Hyp 11.3 via Theorem 11.8; overclaim about K_T containing transported
+  tests removed; cutoff n(T) in the mollifier remark; "follows from the
+  two together" instead of "is the combination"; open question restated
+  (needs a quantitative (2.2) and quantitative regularization
+  independence); Theorem 1.1 item 6 wording.
+
+SHA256 (after A7):
+  sine-gordon-ds-fbsde.tm  750abfaa75ef961f6588bc21610f1df1ff93106886c4de5e48979bf3e486e8d7
+  sine-gordon-ds-fbsde.pdf 9b79bc962eb57c352cb8dcd5f7dc358f178821f21b53c10488a2bb334e35168d

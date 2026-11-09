@@ -126,13 +126,21 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-20>>
 
+    <with|par-left|1tab|11.2<space|2spc>A quantitative renormalized equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
+
+    <with|par-left|2tab|Why the regulator is the reference one
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-22>>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>What
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.2fn>
+    <no-break><pageref|auto-23><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-22><vspace|0.2fn>
+    <no-break><pageref|auto-24><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|ds:sec:results>
@@ -269,7 +277,14 @@
         <math|\<nu\>=\<nu\><rsub|<math-up|SG>>> if and only if <math|\<nu\>>
         satisfies the Dyson\USchwinger equation regularized by the reference
         potential and has a bounded renormalized force
-        (Corollary<nbsp><reference|ds:cor:renorm>). What separates this from
+        (Corollary<nbsp><reference|ds:cor:renorm>). With an error that tends
+        to zero uniformly over random trigonometric tests bounded in the
+        scale-<math|T> norm <math|\<cal-A\><rsub|T>>, the equation at scale
+        <math|T> regularized by the reference force is equivalent to the
+        Fisher tail for <math|<around|\||g|\|>\<less\> g<rsub|0>>, and to
+        <math|\<nu\>=\<nu\><rsub|<math-up|SG>>> for
+        <math|<around|\||g|\|>\<less\> g<rsub|\<ast\>>>
+        (Theorem<nbsp><reference|ds:thm:qds>). What separates this from
         Hypothesis<nbsp><reference|ds:hyp:DS> above <math|4*\<pi\>> is a
         regularization-independence statement
         (Section<nbsp><reference|ds:sec:renorm>).
@@ -2076,6 +2091,166 @@
   <math|<around|\||g|\|>*T<rsup|<around|(|1-2*\<delta\>|)>/2>>, which such a
   replacement would have to absorb.
 
+  <subsection|A quantitative renormalized equation><label|ds:sec:qds>
+
+  The selection identity needs the terminal identification against the
+  transported tests <math|P<rsub|T,t>*h>, which are random and oscillate at
+  scale <math|T<rsup|-1/2>>. We state the Dyson\USchwinger equation at scale
+  <math|T> with an error that is uniform over such tests. For
+  <math|T\<geqslant\>1> let <math|\<cal-K\><rsub|T>> be the set of random
+  tests <math|k=<big|sum><rsub|i\<leqslant\> n>\<xi\><rsub|i>*h<rsub|i>>,
+  with <math|\<xi\><rsub|i>> cylindrical functions of
+  <math|<around|(|\<Phi\><rsub|r>|)><rsub|r\<leqslant\> T>> as in
+  Hypothesis<nbsp><reference|ds:hyp:DSU>, trigonometric polynomials
+  <math|h<rsub|i>>, and <math|<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-A\><rsub|T>>\<leqslant\>1>
+  almost surely. For such <math|k> put
+
+  <\equation>
+    \<frak-d\><rsub|T><around|(|k|)>=<big|sum><rsub|i\<leqslant\>
+    n><around|(|\<bbb-E\><around|[|\<mathD\><rsub|h<rsub|i>>G<rsub|\<xi\><rsub|i>><around|(|\<varphi\>|)>|]>-\<bbb-E\><around|[|G<rsub|\<xi\><rsub|i>><around|(|\<varphi\>|)>*<around|\<langle\>|h<rsub|i>,K*\<varphi\>|\<rangle\>>|]>-\<bbb-E\><around|[|\<xi\><rsub|i>*<around|\<langle\>|h<rsub|i>,\<mathD\>
+    U<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>|]>|)>,<label|ds:eq:defect-T>
+  </equation>
+
+  the defect of the Dyson\USchwinger equation at scale <math|T> with the
+  interaction regularized by the reference force on the scale-<math|T>
+  observation.
+
+  <\hypothesis>
+    <dueto|Quantitative renormalized equation><label|ds:hyp:QDS><math|\<varepsilon\><around|(|T|)>=sup<rsub|k\<in\>\<cal-K\><rsub|T>><around|\||\<frak-d\><rsub|T><around|(|k|)>|\|>\<to\>0>
+    as <math|T\<to\>\<infty\>>.
+  </hypothesis>
+
+  No rate is required. The norm <math|\<cal-A\><rsub|T>> allows oscillation
+  at scale <math|T<rsup|-1/2>> with scaled derivatives, so the tests are not
+  uniformly bounded in any norm finer than <math|\<cal-A\><rsub|T>>; by the
+  proof of Theorem<nbsp><reference|ds:thm:qds>, the supremum over
+  <math|\<cal-K\><rsub|T>> controls the pairing of <math|R<rsub|T>> with
+  every <math|\<cal-F\><rsub|T>>-measurable test in the unit ball of
+  <math|\<cal-A\><rsub|T>>, in particular with
+  <math|P<rsub|T,t>*h/<around|(|\<frak-G\><rsub|N>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|t>>|)>>.
+
+  <\theorem>
+    <dueto|Selection from the quantitative equation><label|ds:thm:qds>Let
+    <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>,
+    <math|<around|\||g|\|>\<less\> g<rsub|0><around|(|\<beta\>|)>>, and let
+    <math|\<nu\>> be translation invariant on the torus with
+    Hypothesis<nbsp><reference|ds:hyp:M>. The following are equivalent:
+    Hypothesis<nbsp><reference|ds:hyp:QDS>;
+    Hypothesis<nbsp><reference|ds:hyp:QDS> with
+    <math|\<varepsilon\><around|(|T|)>\<leqslant\> C*T<rsup|1-L*\<delta\>>>;
+    <math|\<Lambda\>\<equiv\>0>, that is the record of the scale filtering
+    lies in the selected class; Hypothesis<nbsp><reference|ds:hyp:F>. If
+    <math|<around|\||g|\|>\<less\> g<rsub|\<ast\>><around|(|\<beta\>|)>>,
+    they are also equivalent to <math|\<nu\>=\<nu\><rsub|<math-up|SG>>>.
+  </theorem>
+
+  <\proof>
+    <em|The defect is the force error.> By
+    Theorem<nbsp><reference|ds:thm:terminal>, applied to each
+    <math|\<xi\><rsub|i>> at scale <math|T>,
+    <math|\<bbb-E\><around|[|G<rsub|\<xi\>>*<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>|]>-\<bbb-E\><around|[|\<mathD\><rsub|h>G<rsub|\<xi\>>|]>=\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>>,
+    so <math|\<frak-d\><rsub|T><around|(|k|)>=-\<bbb-E\><around|\<langle\>|k,R<rsub|T>|\<rangle\>>>
+    with <math|R<rsub|T>=F<rsub|T>+\<mathD\>
+    U<rsub|T><around|(|\<Phi\><rsub|T>|)>>. Here
+    <math|<around|\<\|\|\>|R|\<\|\|\>><rsub|\<cal-A\><rsub|T><rsup|\<ast\>>>>
+    is the supremum of <math|<around|\||<around|\<langle\>|h,R|\<rangle\>>|\|>>
+    over trigonometric polynomials with <math|<around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|T>>\<leqslant\>1>,
+    as before<nbsp><eqref|ds:eq:Rsel>. We claim
+    <math|\<varepsilon\><around|(|T|)>=\<bbb-E\><around|\<\|\|\>|R<rsub|T>|\<\|\|\>><rsub|\<cal-A\><rsub|T><rsup|\<ast\>>>\<in\><around|[|0,\<infty\>|]>>.
+    One inequality is immediate, pathwise. For the other, let <math|D> be the
+    countable family of trigonometric polynomials with rational coefficients
+    and <math|\<cal-A\><rsub|T>> norm at most one, so that
+    <math|sup<rsub|h\<in\> D><around|\||<around|\<langle\>|h,R|\<rangle\>>|\|>=<around|\<\|\|\>|R|\<\|\|\>><rsub|\<cal-A\><rsub|T><rsup|\<ast\>>>>
+    (polynomials of bounded degree form finite-dimensional spaces), and
+    <math|D<rsub|n>\<uparrow\> D> finite; a measurable choice <math|k=\<pm\>
+    h>, <math|h\<in\> D<rsub|n>>, maximizing
+    <math|<around|\||<around|\<langle\>|h,R<rsub|T>|\<rangle\>>|\|>> is of
+    the form <math|<big|sum><rsub|i>1<rsub|A<rsub|i>>*h<rsub|i>> with a
+    partition <math|A<rsub|i>\<in\>\<cal-F\><rsub|T>> and
+    <math|<around|\<\|\|\>|h<rsub|i>|\<\|\|\>><rsub|\<cal-A\><rsub|T>>\<leqslant\>1>.
+    Approximate the indicators in <math|L<rsup|2>> by smooth cylindrical
+    <math|\<xi\><rsub|i>\<geqslant\>0> with
+    <math|<big|sum><rsub|i>\<xi\><rsub|i>\<leqslant\>1> (standard:
+    approximate the partition by sets generated by finitely many pairings,
+    then smooth and normalize the indicators); then
+    <math|<big|sum><rsub|i>\<xi\><rsub|i>*h<rsub|i>\<in\>\<cal-K\><rsub|T>>
+    by convexity of the norm, and its pairing with <math|R<rsub|T>>
+    converges, since <math|<around|\<langle\>|h<rsub|i>,R<rsub|T>|\<rangle\>>\<in\>
+    L<rsup|2>> at the fixed scale <math|T>, by
+    Hypothesis<nbsp><reference|ds:hyp:M> and the field-uniform bound on
+    <math|\<mathD\> U<rsub|T>>. Monotone convergence in <math|n> gives the
+    claim.
+
+    <em|Selection.> For <math|t\<geqslant\>1> and every test <math|h> of
+    <hlink|[SG, Section<nbsp>14]|sine-gordon-full-space.tm#un:eq:order>,
+    Proposition<nbsp><reference|ds:prop:reduction> gives
+    <math|\<Lambda\><rsub|t><around|(|h|)>=lim<rsub|T>\<bbb-E\><around|[|<around|\<langle\>|R<rsub|T>,P<rsub|T,t>*h|\<rangle\>>\<mid\>\<cal-F\><rsub|t>|]>>
+    in <math|L<rsup|1>>, and by <hlink|[SG,
+    Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R>
+    <math|<around|\<\|\|\>|P<rsub|T,t>*h|\<\|\|\>><rsub|\<cal-A\><rsub|T>>\<leqslant\>\<frak-G\><rsub|N>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|t>>>
+    pathwise. The bound <math|<around|\||<around|\<langle\>|R<rsub|T>,k|\<rangle\>>|\|>\<leqslant\><around|\<\|\|\>|R<rsub|T>|\<\|\|\>><rsub|\<cal-A\><rsub|T><rsup|\<ast\>>>*<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-A\><rsub|T>>>
+    extends from trigonometric polynomials to <math|k=P<rsub|T,t>*h>, which
+    lies in <math|H<rsup|2+s<rsub|0>+\<varepsilon\>>> by
+    Corollary<nbsp><reference|ds:cor:propagator>: Fejér means do not increase
+    the translation-invariant convex norm <math|\<cal-A\><rsub|T>> and
+    converge in <math|H<rsup|2+s<rsub|0>+\<varepsilon\>>>, while
+    <math|R<rsub|T>\<in\> H<rsup|-2-s<rsub|0>-\<varepsilon\>>>. Hence
+
+    <\equation*>
+      \<bbb-E\><around|\||\<Lambda\><rsub|t><around|(|h|)>|\|>\<leqslant\>
+      lim inf<rsub|T\<to\>\<infty\>>\<bbb-E\><around|[|<around|\<\|\|\>|R<rsub|T>|\<\|\|\>><rsub|\<cal-A\><rsub|T><rsup|\<ast\>>>*<around|\<\|\|\>|P<rsub|T,t>*h|\<\|\|\>><rsub|\<cal-A\><rsub|T>>|]>\<leqslant\>\<frak-G\><rsub|N>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|t>>*lim
+      inf<rsub|T\<to\>\<infty\>>\<varepsilon\><around|(|T|)>=0,
+    </equation*>
+
+    and for <math|t\<less\>1> identity<nbsp><eqref|ds:eq:homogeneous> with
+    <math|t=1> gives <math|\<Lambda\><rsub|t>=0>. No contraction is used.
+
+    <em|The equivalences.> If <math|\<Lambda\>\<equiv\>0> then
+    <math|R=R<rsup|<math-up|sel>>>, and<nbsp><eqref|ds:eq:Rsel> gives
+    <math|<around|\<\|\|\>|R<rsub|T>|\<\|\|\>><rsub|\<cal-A\><rsub|T><rsup|\<ast\>>>\<leqslant\>
+    C*T<rsup|1-L*\<delta\>>> almost surely, hence the rate. The equivalence
+    with Hypothesis<nbsp><reference|ds:hyp:F> is
+    Proposition<nbsp><reference|ds:prop:tail-selection>, and the last
+    statement is Corollary<nbsp><reference|ds:cor:characterization>.
+  </proof>
+
+  In particular, convergence <math|\<varepsilon\><around|(|T|)>\<to\>0> at
+  any speed improves automatically to the rate <math|T<rsup|1-L*\<delta\>>>.
+  Only <math|lim inf<rsub|T>\<varepsilon\><around|(|T|)>=0> is used.
+  Hypothesis<nbsp><reference|ds:hyp:QDS> implies
+  Hypothesis<nbsp><reference|ds:hyp:DSU> directly, since
+  <math|\<xi\>*h/<around|(|<around|\<\|\|\>|\<xi\>|\<\|\|\>><rsub|\<infty\>>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|1>>|)>\<in\>\<cal-K\><rsub|t>>
+  for <math|t\<geqslant\> s\<geqslant\>1>, and
+  Hypothesis<nbsp><reference|ds:hyp:B> through
+  Theorem<nbsp><reference|ds:thm:qds> and<nbsp><eqref|ds:eq:Rsel>; compared
+  with Theorem<nbsp><reference|ds:thm:renorm>, it asks for decay instead of
+  boundedness, and in exchange needs neither the contraction nor the constant
+  <math|g<rsub|1>>.
+
+  <paragraph|Why the regulator is the reference one>A quantitative form of
+  Hypothesis<nbsp><reference|ds:hyp:DS>, bounding
+  <math|\<ell\><rsub|h><around|(|G|)>-\<bbb-E\><around|[|G*<around|\<langle\>|h,F<rsub|n<around|(|T|)>><around|(|\<varphi\>|)>|\<rangle\>>|]>>
+  uniformly over <math|\<cal-K\><rsub|T>>, for a cutoff
+  <math|n<around|(|T|)>\<to\>\<infty\>>, measures by
+  Theorem<nbsp><reference|ds:thm:terminal> the distance between
+  <math|F<rsub|T>> and <math|\<bbb-E\><around|[|F<rsub|n<around|(|T|)>><around|(|\<varphi\>|)>\<mid\>\<cal-F\><rsub|T>|]>>:
+  how fast the mollified averages approach the limit. Selection needs the
+  distance between <math|F<rsub|T>> and <math|-\<mathD\>
+  U<rsub|T><around|(|\<Phi\><rsub|T>|)>>. The two are bridged by a
+  quantitative form of the regularization independence<nbsp><eqref|ds:eq:RI>,
+
+  <\equation*>
+    sup<rsub|k\<in\>\<cal-K\><rsub|T>><around*|\||\<bbb-E\><around|\<langle\>|k,\<bbb-E\><around|[|F<rsub|n<around|(|T|)>><around|(|\<varphi\>|)>\<mid\>\<cal-F\><rsub|T>|]>+\<mathD\>
+    U<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>|\|>\<longrightarrow\>0,
+  </equation*>
+
+  which above <math|4*\<pi\>> requires the mollified sine and the degree-two
+  Legendre terms to cancel the neutral-pair self-energy of
+  Section<nbsp><reference|ds:sec:coupling>, a property of the fine scales of
+  <math|\<nu\>>. Hypothesis<nbsp><reference|ds:hyp:QDS> follows from the two
+  together, by the triangle inequality; it is the single statement that
+  selection needs.
+
   <section|What remains open><label|ds:sec:open>
 
   <\enumerate>
@@ -2087,11 +2262,15 @@
     Hypothesis<nbsp><reference|ds:hyp:DS> implies
     Hypothesis<nbsp><reference|ds:hyp:F> to the regularization
     independence<nbsp><eqref|ds:eq:RI> and the a priori bound of
-    Hypothesis<nbsp><reference|ds:hyp:B>; both are open. A natural route is a
-    quantitative form of<nbsp><eqref|ds:eq:DS>: a bound on
-    <math|\<ell\><rsub|h><around|(|G|)>-\<bbb-E\><around|[|G*<around|\<langle\>|h,F<rsub|n><around|(|\<varphi\>|)>|\<rangle\>>|]>>
-    in a norm of <math|h> weaker than smoothness, which would let the
-    terminal identification act on the tests <math|P<rsub|T,t>*h>.
+    Hypothesis<nbsp><reference|ds:hyp:B>; both are open. In quantitative form
+    the question closes: Theorem<nbsp><reference|ds:thm:qds> shows that the
+    Dyson\USchwinger equation at scale <math|T>, regularized by the reference
+    force and with an error tending to zero uniformly over tests of
+    resolution <math|T>, is equivalent to the Fisher tail. What remains open
+    is whether the mollifier form<nbsp><eqref|ds:eq:DS> implies it; by the
+    last paragraph of Section<nbsp><reference|ds:sec:qds> this would follow
+    from a quantitative form of<nbsp><eqref|ds:eq:DS> together with the
+    quantitative regularization independence.
 
     <item><strong|Small coupling.> The characterization uses uniqueness in
     the selected class, available only for <math|<around|\||g|\|>\<less\>
@@ -2142,92 +2321,98 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|1|1>>
-    <associate|auto-10|<tuple|4|7>>
-    <associate|auto-11|<tuple|7|7>>
-    <associate|auto-12|<tuple|8|9>>
-    <associate|auto-13|<tuple|9|10>>
-    <associate|auto-14|<tuple|10|12>>
-    <associate|auto-15|<tuple|11|14>>
-    <associate|auto-16|<tuple|5|15>>
-    <associate|auto-17|<tuple|6|15>>
-    <associate|auto-18|<tuple|11.1|16>>
-    <associate|auto-19|<tuple|1|17>>
+    <associate|auto-1|<tuple|1|2>>
+    <associate|auto-10|<tuple|4|8>>
+    <associate|auto-11|<tuple|7|8>>
+    <associate|auto-12|<tuple|8|10>>
+    <associate|auto-13|<tuple|9|11>>
+    <associate|auto-14|<tuple|10|13>>
+    <associate|auto-15|<tuple|11|15>>
+    <associate|auto-16|<tuple|5|16>>
+    <associate|auto-17|<tuple|6|16>>
+    <associate|auto-18|<tuple|11.1|17>>
+    <associate|auto-19|<tuple|1|18>>
     <associate|auto-2|<tuple|1|2>>
-    <associate|auto-20|<tuple|2|17>>
-    <associate|auto-21|<tuple|12|17>>
-    <associate|auto-22|<tuple|2|18>>
+    <associate|auto-20|<tuple|2|18>>
+    <associate|auto-21|<tuple|11.2|18>>
+    <associate|auto-22|<tuple|1|19>>
+    <associate|auto-23|<tuple|12|20>>
+    <associate|auto-24|<tuple|2|20>>
     <associate|auto-3|<tuple|2|3>>
     <associate|auto-4|<tuple|3|3>>
     <associate|auto-5|<tuple|2|3>>
     <associate|auto-6|<tuple|3|4>>
     <associate|auto-7|<tuple|4|5>>
     <associate|auto-8|<tuple|5|6>>
-    <associate|auto-9|<tuple|6|6>>
-    <associate|bib-GM|<tuple|GM|18>>
-    <associate|bib-JSW|<tuple|JSW|18>>
-    <associate|bib-SG|<tuple|SG|18>>
-    <associate|ds:cor:characterization|<tuple|9.5|11>>
-    <associate|ds:cor:propagator|<tuple|7.3|8>>
-    <associate|ds:cor:renorm|<tuple|11.5|15>>
-    <associate|ds:def:filtering|<tuple|3.1|4>>
+    <associate|auto-9|<tuple|6|7>>
+    <associate|bib-GM|<tuple|GM|20>>
+    <associate|bib-JSW|<tuple|JSW|20>>
+    <associate|bib-SG|<tuple|SG|20>>
+    <associate|ds:cor:characterization|<tuple|9.5|12>>
+    <associate|ds:cor:propagator|<tuple|7.3|9>>
+    <associate|ds:cor:renorm|<tuple|11.5|16>>
+    <associate|ds:def:filtering|<tuple|3.1|5>>
     <associate|ds:def:force|<tuple|4.1|5>>
-    <associate|ds:eq:DS|<tuple|2.2|3>>
-    <associate|ds:eq:DSU|<tuple|11.3|14>>
-    <associate|ds:eq:R|<tuple|6.1|6>>
-    <associate|ds:eq:RI|<tuple|11.4|15>>
-    <associate|ds:eq:Rsel|<tuple|11.1|14>>
-    <associate|ds:eq:backward|<tuple|4.3|5>>
-    <associate|ds:eq:coupling|<tuple|11.5|16>>
-    <associate|ds:eq:ell-nu|<tuple|2.3|3>>
-    <associate|ds:eq:filtering|<tuple|3.1|4>>
+    <associate|ds:eq:DS|<tuple|2.2|4>>
+    <associate|ds:eq:DSU|<tuple|11.3|15>>
+    <associate|ds:eq:R|<tuple|6.1|7>>
+    <associate|ds:eq:RI|<tuple|11.4|16>>
+    <associate|ds:eq:Rsel|<tuple|11.1|15>>
+    <associate|ds:eq:backward|<tuple|4.3|6>>
+    <associate|ds:eq:coupling|<tuple|11.5|17>>
+    <associate|ds:eq:defect-T|<tuple|11.6|18>>
+    <associate|ds:eq:ell-nu|<tuple|2.3|4>>
+    <associate|ds:eq:filtering|<tuple|3.1|5>>
     <associate|ds:eq:fisher-tail|<tuple|2.4|4>>
     <associate|ds:eq:force|<tuple|4.1|5>>
     <associate|ds:eq:forward|<tuple|4.2|5>>
-    <associate|ds:eq:homogeneous|<tuple|11.2|14>>
-    <associate|ds:eq:identities|<tuple|2.1|3>>
-    <associate|ds:eq:reconstruction|<tuple|7.1|7>>
-    <associate|ds:eq:selection-defect|<tuple|6.2|6>>
+    <associate|ds:eq:homogeneous|<tuple|11.2|15>>
+    <associate|ds:eq:identities|<tuple|2.1|4>>
+    <associate|ds:eq:reconstruction|<tuple|7.1|8>>
+    <associate|ds:eq:selection-defect|<tuple|6.2|7>>
     <associate|ds:eq:terminal-DS|<tuple|5.2|6>>
     <associate|ds:eq:terminal-any|<tuple|5.1|6>>
-    <associate|ds:hyp:B|<tuple|11.3|15>>
-    <associate|ds:hyp:DS|<tuple|2.2|3>>
-    <associate|ds:hyp:DSU|<tuple|11.2|14>>
+    <associate|ds:hyp:B|<tuple|11.3|16>>
+    <associate|ds:hyp:DS|<tuple|2.2|4>>
+    <associate|ds:hyp:DSU|<tuple|11.2|15>>
     <associate|ds:hyp:F|<tuple|2.4|4>>
     <associate|ds:hyp:H|<tuple|2.3|4>>
-    <associate|ds:hyp:M|<tuple|2.1|3>>
-    <associate|ds:lem:bare|<tuple|7.5|9>>
-    <associate|ds:lem:conditional|<tuple|3.2|4>>
-    <associate|ds:lem:curvature|<tuple|7.2|8>>
+    <associate|ds:hyp:M|<tuple|2.1|4>>
+    <associate|ds:hyp:QDS|<tuple|11.7|18>>
+    <associate|ds:lem:bare|<tuple|7.5|10>>
+    <associate|ds:lem:conditional|<tuple|3.2|5>>
+    <associate|ds:lem:curvature|<tuple|7.2|9>>
     <associate|ds:lem:inverse|<tuple|7.1|8>>
-    <associate|ds:lem:moment|<tuple|7.4|9>>
-    <associate|ds:lem:size|<tuple|9.2|11>>
-    <associate|ds:lem:tweedie|<tuple|9.1|10>>
-    <associate|ds:lem:vertex|<tuple|8.1|9>>
-    <associate|ds:prop:SG-tail|<tuple|9.4|11>>
-    <associate|ds:prop:coupling|<tuple|11.6|16>>
+    <associate|ds:lem:moment|<tuple|7.4|10>>
+    <associate|ds:lem:size|<tuple|9.2|12>>
+    <associate|ds:lem:tweedie|<tuple|9.1|11>>
+    <associate|ds:lem:vertex|<tuple|8.1|10>>
+    <associate|ds:prop:SG-tail|<tuple|9.4|12>>
+    <associate|ds:prop:coupling|<tuple|11.6|17>>
     <associate|ds:prop:forward|<tuple|4.2|5>>
-    <associate|ds:prop:martingale|<tuple|4.3|5>>
-    <associate|ds:prop:reduction|<tuple|6.1|6>>
-    <associate|ds:prop:tail-selection|<tuple|11.1|14>>
-    <associate|ds:sec:below|<tuple|8|9>>
-    <associate|ds:sec:coupling|<tuple|11.1|16>>
+    <associate|ds:prop:martingale|<tuple|4.3|6>>
+    <associate|ds:prop:reduction|<tuple|6.1|7>>
+    <associate|ds:prop:tail-selection|<tuple|11.1|15>>
+    <associate|ds:sec:below|<tuple|8|10>>
+    <associate|ds:sec:coupling|<tuple|11.1|17>>
     <associate|ds:sec:filtering|<tuple|3|4>>
-    <associate|ds:sec:fisher|<tuple|9|10>>
+    <associate|ds:sec:fisher|<tuple|9|11>>
     <associate|ds:sec:forward|<tuple|4|5>>
     <associate|ds:sec:notation|<tuple|2|3>>
-    <associate|ds:sec:open|<tuple|12|17>>
-    <associate|ds:sec:plane|<tuple|10|12>>
-    <associate|ds:sec:reduction|<tuple|6|6>>
-    <associate|ds:sec:reference|<tuple|7|7>>
-    <associate|ds:sec:renorm|<tuple|11|14>>
-    <associate|ds:sec:results|<tuple|1|1>>
+    <associate|ds:sec:open|<tuple|12|20>>
+    <associate|ds:sec:plane|<tuple|10|13>>
+    <associate|ds:sec:qds|<tuple|11.2|18>>
+    <associate|ds:sec:reduction|<tuple|6|7>>
+    <associate|ds:sec:reference|<tuple|7|8>>
+    <associate|ds:sec:renorm|<tuple|11|15>>
+    <associate|ds:sec:results|<tuple|1|2>>
     <associate|ds:sec:terminal|<tuple|5|6>>
-    <associate|ds:thm:below|<tuple|8.2|10>>
-    <associate|ds:thm:fisher|<tuple|9.3|11>>
-    <associate|ds:thm:main|<tuple|1.1|2>>
-    <associate|ds:thm:plane|<tuple|10.1|12>>
-    <associate|ds:thm:renorm|<tuple|11.4|15>>
+    <associate|ds:thm:below|<tuple|8.2|11>>
+    <associate|ds:thm:fisher|<tuple|9.3|12>>
+    <associate|ds:thm:main|<tuple|1.1|3>>
+    <associate|ds:thm:plane|<tuple|10.1|13>>
+    <associate|ds:thm:qds|<tuple|11.8|19>>
+    <associate|ds:thm:renorm|<tuple|11.4|16>>
     <associate|ds:thm:terminal|<tuple|5.1|6>>
   </collection>
 </references>
@@ -2329,13 +2514,21 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
+      <with|par-left|<quote|1tab>|11.2<space|2spc>A quantitative renormalized
+      equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-21>>
+
+      <with|par-left|<quote|2tab>|Why the regulator is the reference one
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-22>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>What
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.2fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.2fn>
+      <no-break><pageref|auto-24><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

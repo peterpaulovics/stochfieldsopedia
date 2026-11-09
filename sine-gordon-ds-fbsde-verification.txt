@@ -78,3 +78,13 @@ Addendum (9 November 2026, after audit A6): Subsection 11.1.
 SHA256:
   sine-gordon-ds-fbsde.tm  1dec1e56254044bf207069ec755aa1f7adf7b1499d98ef0ed3810f39479b0012
   sine-gordon-ds-fbsde.pdf 28172c1a929941ebaf8245a12704b842707d8544a0488366befd1a1d40b42d9c
+
+Addendum (9 November 2026, after audit A7): Subsection 11.2.
+- Checks: brackets balanced; no <leq>/<geq>; scan.py: no bare delimiters;
+  nbsp.py: 0 missing; three typesetting passes, last two identical, no ??
+  or [?]; 20 pages. 82 [SG] links.
+- HTML: 1220 formulas render (mathjax-check, no errors); no dead links.
+
+SHA256:
+  sine-gordon-ds-fbsde.tm  750abfaa75ef961f6588bc21610f1df1ff93106886c4de5e48979bf3e486e8d7
+  sine-gordon-ds-fbsde.pdf 9b79bc962eb57c352cb8dcd5f7dc358f178821f21b53c10488a2bb334e35168d
