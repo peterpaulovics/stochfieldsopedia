@@ -34,3 +34,5 @@ Addendum (revision, 10 November 2026): 12 pages, stable, no unresolved
 references; HTML 716 formulas, no MathJax errors, no dead internal or
 cross-document links.
 d33b0a2490097928efdccc9a831c6ab5ca045ebfe615429ae28bd5b7a99cd4f8  fractional-phi4-ds-uniqueness.tm
+Remark 6.7 added: 13 pages, stable, no unresolved references; HTML: 738 formulas pass MathJax, no dead links.
+03602c2310f81f564db329cfc1e59835610e8ae70b70d7697fdcc7426b364208  fractional-phi4-ds-uniqueness.tm

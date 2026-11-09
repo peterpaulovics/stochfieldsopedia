@@ -1354,6 +1354,35 @@
   Hypothesis<nbsp><reference|fu:hyp:DS>, with a mass condition, implies it is
   the open question, displaced.
 
+  <\remark>
+    <dueto|Lower-order tests do not suffice><label|fu:rem:lower-order>One may
+    ask whether it is enough to compare <math|F<rsub|T>> with a reference of
+    lower depth <math|j\<less\>M>, with some rate, and to recover the higher
+    degrees by a bootstrap. The higher degrees are not the obstruction: the
+    reference of depth <math|M> is obtained from the lower depths by
+    integrating the defect along the hierarchy, as in
+    <eqref|fu:eq:selection-defect>, so testing against it assumes nothing
+    more of <math|\<nu\>>. What cannot be bootstrapped is the term
+    <math|\<Lambda\>> at infinity. It solves the homogeneous backward
+    equation, and by Lemma<nbsp><reference|fu:lem:propagator> the propagator
+    grows like <math|T/q>, so a nonzero <math|\<Lambda\>> decays like
+    <math|1/T>: any bound on <math|Z<rsub|T>> weaker than
+    <math|o<around|(|1/T|)>> is compatible with <math|\<Lambda\>\<neq\>0>. A
+    comparison at depth <math|j> differs from the true force by explicit
+    terms of degree <math|j+1>, of size <math|r<rsub|T>*g<rsub|T><rsup|j+1>>,
+    and <math|T*r<rsub|T>*g<rsub|T><rsup|j+1>\<to\>\<infty\>> unless
+    <math|<around|(|j+1|)>*\<epsilon\>\<gtr\>3/2>; for <math|j\<less\>M> the
+    decomposition <eqref|fu:eq:selection-defect> is not even defined, since
+    <math|<big|int>r<rsub|t>*g<rsub|t><rsup|j+1>*\<mathd\>t> diverges.
+    Finally, the mass is invisible at low depth: a shift of the finite mass
+    changes <math|Z<rsub|T>> by about <math|<around|\||r-r<rprime|'>|\|>*T<rsup|-<around|(|1+\<epsilon\>|)>/2>>
+    (proof of Lemma<nbsp><reference|fu:lem:distinct>), less than the
+    neglected terms of degree two, since <math|1/2-2*\<epsilon\>\<gtr\>-<around|(|1+\<epsilon\>|)>/2>.
+    The depth <math|M> of the reference is therefore what makes the terminal
+    condition meaningful; the rate can be weakened, as in
+    Conjecture<nbsp><reference|fu:conj:wri>, but not the depth.
+  </remark>
+
   <paragraph|Synchronous coupling and the mass counterterm>The coupling
   identity <hlink|[DS, Proposition<nbsp>10.6]|sine-gordon-ds-fbsde.tm#ds:prop:coupling>
   holds here with the same proof: for two measures with
@@ -1440,8 +1469,8 @@
     <associate|auto-11|<tuple|5|9>>
     <associate|auto-12|<tuple|6|11>>
     <associate|auto-13|<tuple|7|12>>
-    <associate|auto-14|<tuple|8|12>>
-    <associate|auto-15|<tuple|8|12>>
+    <associate|auto-14|<tuple|8|13>>
+    <associate|auto-15|<tuple|8|13>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-3|<tuple|2|2>>
     <associate|auto-4|<tuple|3|3>>
@@ -1450,9 +1479,9 @@
     <associate|auto-7|<tuple|4|5>>
     <associate|auto-8|<tuple|5|7>>
     <associate|auto-9|<tuple|6|9>>
-    <associate|bib-DS|<tuple|DS|12>>
-    <associate|bib-FQ|<tuple|FQ|12>>
-    <associate|bib-FQU|<tuple|FQU|12>>
+    <associate|bib-DS|<tuple|DS|13>>
+    <associate|bib-FQ|<tuple|FQ|13>>
+    <associate|bib-FQU|<tuple|FQU|13>>
     <associate|fu:conj:wri|<tuple|6.6|11>>
     <associate|fu:cor:sobolev|<tuple|5.4|8>>
     <associate|fu:def:filtering|<tuple|3.1|3>>
@@ -1484,6 +1513,7 @@
     <associate|fu:prop:martingale|<tuple|3.5|4>>
     <associate|fu:prop:one-mass|<tuple|6.4|10>>
     <associate|fu:prop:reduction|<tuple|4.3|5>>
+    <associate|fu:rem:lower-order|<tuple|6.7|12>>
     <associate|fu:rem:lp|<tuple|5.5|9>>
     <associate|fu:rem:mass|<tuple|6.5|11>>
     <associate|fu:sec:filtering|<tuple|3|3>>
