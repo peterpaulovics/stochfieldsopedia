@@ -130,25 +130,25 @@
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Zero-background
     power counting> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24><vspace|0.2fn>
+    <no-break><pageref|auto-25><vspace|0.2fn>
 
     <with|par-left|2tab|Masses from their anchors
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25>>
+    <no-break><pageref|auto-26>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>The
     marked tower and its closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-27><vspace|0.2fn>
 
     <with|par-left|2tab|The tower <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-27>>
+    <no-break><pageref|auto-28>>
 
     <with|par-left|2tab|Transfer along an arc
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-28>>
+    <no-break><pageref|auto-29>>
 
     <with|par-left|2tab|The vertex table <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29>>
+    <no-break><pageref|auto-30>>
 
     <with|par-left|2tab|Bookkeeping <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-31>>
@@ -282,13 +282,9 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-64>>
 
-    <with|par-left|1tab|A.3<space|2spc>Complex backgrounds and the third
-    derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-65>>
-
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-66><vspace|0.2fn>
+    <no-break><pageref|auto-65><vspace|0.2fn>
   </table-of-contents>
 
   <part|Statement and strategy><label|part:statement>
@@ -393,10 +389,12 @@
   (Section<nbsp><reference|sec:profiles>), a zero-background power counting
   (Section<nbsp><reference|sec:zero>) and lattice heat-kernel estimates
   uniform in the mesh (Section<nbsp><reference|sec:lattice>). The basic
-  mechanism is the scale lemma (Lemma<nbsp><reference|lem:scale>): the
-  diagonal of <math|C<rsub|q>-G<rsub|q><around|(|y|)>>, which is not bounded
-  pointwise uniformly in <math|y> and in the mesh, becomes small after one
-  application of the killed resolvent. Orders one and two are computed in
+  mechanism, first seen in the scale lemma (Lemma<nbsp><reference|lem:scale>)
+  and made general by the profile integration of
+  Section<nbsp><reference|sec:profiles>, is that quantities which are not
+  bounded pointwise uniformly in <math|y> and in the mesh, such as the
+  diagonal of <math|C<rsub|q>-G<rsub|q><around|(|y|)>>, become small after
+  one application of the killed resolvent. Orders one and two are computed in
   closed form, and bounded directly, in Appendix<nbsp><reference|app:low>
   (Theorems<nbsp><reference|thm:one-loop> and<nbsp><reference|thm:two-loop>);
   they are the model for the induction and serve as its worked examples
@@ -439,13 +437,9 @@
     </theorem>
   </key-result>
 
-  The exponents used in the proof are <math|\<zeta\>=3/2> (moments) and
-  <math|\<beta\><rsub|0>=\<epsilon\>/4> (the fractional class), introduced in
-  Sections<nbsp><reference|sec:bounds> and<nbsp><reference|sec:profiles>; the
-  heat-kernel constants <math|c<rsub|p>> of Lemma<nbsp><reference|lem:fk> and
-  <math|c<rsub|2>> of<nbsp><eqref|eq:a2> depend only on <math|\<sigma\>>. The
-  condition <math|g<rsub|q<rsub|0>>\<less\>g<rsub|\<ast\>>> is a large-mass
-  condition: for fixed <math|\<lambda\>> it holds for <math|m> large.
+  The condition <math|g<rsub|q<rsub|0>>\<less\>g<rsub|\<ast\>>> is a
+  large-mass condition: for fixed <math|\<lambda\>> it holds for <math|m>
+  large.
 
   <\remark>
     <dueto|Scaling and constants><label|rem:scaling> Put
@@ -518,21 +512,12 @@
   killed by the background. All bounds are organized so that every factor
   growing with the background stands to the right of a killed resolvent.
 
-  Part<nbsp><reference|part:legendre> builds the reference.
-  Sections<nbsp><reference|sec:legendre>\U<reference|sec:calculus> set up the
-  hierarchy, its counterterms and the killed-resolvent calculus.
-  Section<nbsp><reference|sec:bounds> states the field-uniform bounds at
-  every order (Theorem<nbsp><reference|thm:L>) and the limits of the
-  reference (Theorem<nbsp><reference|thm:Llim>); they are proved in
-  Sections<nbsp><reference|sec:lattice>\U<reference|sec:L5> by an induction
-  on the order that carries killing profiles, transfer properties and marked
-  majorants, followed by the defect bound, kernel moments, and the
-  infinite-volume and continuum limits. Part<nbsp><reference|part:uniqueness>
-  runs the coupling argument and the existence of limits in the selected
-  class; Section<nbsp><reference|sec:scope> lists what is proved and what is
-  cited, and assembles the proof of Theorem<nbsp><reference|thm:main>.
-  Appendix<nbsp><reference|app:low> treats orders one and two in closed form,
-  as worked examples of the induction.
+  Part<nbsp><reference|part:legendre> builds the reference
+  (Sections<nbsp><reference|sec:legendre>\U<reference|sec:L5>);
+  Part<nbsp><reference|part:uniqueness> runs the coupling argument and the
+  existence of limits in the selected class, and
+  Section<nbsp><reference|sec:scope> assembles the proof of
+  Theorem<nbsp><reference|thm:main>.
 
   <part|The Legendre reference><label|part:legendre>
 
@@ -960,9 +945,7 @@
   generates a Markov jump process <math|X> on the lattice, and by the
   Feynman\UKac formula <math|e<rsup|-\<tau\>*B<rsub|V>>> has the kernel
   <math|\<bbb-E\><rsub|x>*<around|[|e<rsup|-<big|int><rsub|0><rsup|\<tau\>>V<around|(|X<rsub|\<varsigma\>>|)>\<mathd\>\<varsigma\>>;X<rsub|\<tau\>>=a|]>>,
-  in the normalization of kernels used throughout. On the torus of side
-  <math|L> we assume <math|L<rsup|3>*q<rsub|0><rsup|2-\<epsilon\>>\<geqslant\>1>,
-  which holds for all large volumes.
+  in the normalization of kernels used throughout.
 
   <\lemma>
     <dueto|Feynman\UKac bounds><label|lem:fk> There is <math|c<rsub|p>>,
@@ -1279,37 +1262,6 @@
   (Section<nbsp><reference|sec:tower>). The defect (L3), the moments (L4) and
   the infinite-volume and continuum statements (L4<math|<rprime|'>>), (L5)
   follow in Sections<nbsp><reference|sec:L3>\U<reference|sec:L5>.
-
-  <\remark>
-    <dueto|Complex backgrounds> Theorems<nbsp><reference|thm:one-loop>,<nbsp><reference|thm:two-loop>
-    and<nbsp><reference|thm:strip> of Appendix<nbsp><reference|app:low> prove
-    (L1) at orders one and two directly, the latter also on a complex strip,
-    and Corollary<nbsp><reference|cor:L2> gives (L2) there by Cauchy's
-    formula. The general induction below works with real backgrounds only; it
-    gives (L2) from the marked majorants of the odd derivatives, without the
-    strip.
-  </remark>
-
-  <\remark>
-    <dueto|Numerical tests><label|rem:numerics> Before the general proof was
-    available the bounds were tested in a scalar model (<math|n=1>) on
-    one-dimensional lattice tori with singularity index
-    <math|\<vartheta\>=d/s=1.6> (in the three-dimensional range
-    <math|<around|[|3/2,2|)>>), for constant, random, bump, spike and step
-    backgrounds of size up to <math|30*r<rsub|q>> and meshes up to
-    <math|N=384>: <math|<around|\<\|\|\>|<wide|G|~><rsub|q><around|\||A<rsub|1>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>/g<rsub|q>\<leqslant\>0.9>;
-    the two-loop Hessian computed from<nbsp><eqref|eq:two-loop> satisfies
-    <math|<around|\<\|\|\>|<wide|G|~><rsub|q><around|\||\<Psi\><rsub|2>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>0.85*<space|0.17em>g<rsub|q><rsup|2>>
-    (<math|N\<leqslant\>256>), also on the complex strip of
-    Theorem<nbsp><reference|thm:strip>; and the remainder of order at least
-    three satisfies <math|<around|\<\|\|\>|<around|(|K+A|)><rsup|-1>\<mathD\><rsub|y><around|(|\<cal-D\>+S<rsub|2>|)>|\<\|\|\>><rsub|\<infty\>>/<around|(|r<rsub|q>*g<rsub|q><rsup|3>/q|)>\<leqslant\>0.1>.
-    At order three (<math|\<vartheta\>=1.6> and <math|1.8>,
-    <math|N\<leqslant\>64>) the field-dependent part of the coefficient stays
-    below about <math|0.5*<space|0.17em>g<rsub|q><rsup|3>>. The ratios
-    increase slowly with <math|N> in this one-dimensional analogue (local
-    terms converge only like <math|N<rsup|-1/4>>); uniformity in the mesh
-    comes from the proofs, not from the numbers.
-  </remark>
 
   <section|Lattice estimates><label|sec:lattice>
 
@@ -2212,32 +2164,23 @@
     lines are <math|C<rsub|t>> and the same bounds hold.
   </proof>
 
-  <em|Sizes.> With <math|\<gamma\><rsub|0>\<assign\>1>, the vertices have,
-  after one killed resolvent and with the weights produced by the pairing
-  below, the following sizes; for each, the loop size <math|s> and the
-  external size <math|s<rsub|<math-up|ext>>> have the same value, because the
-  bounds (E), (Z), (O0), (O2) of Section<nbsp><reference|sec:tower> hold for
-  every root leg (for an odd vertex, its majorant
-  <math|<wide|O|\<bar\>><rsup|<around|(|\<ell\>|)>>> is taken with
-  <math|\<ell\>> the root-side loop leg when it is not the root vertex, and
-  with <math|\<ell\>> the external root leg when it is):
-  <math|\<mu\><rsub|i>>: <math|\<gamma\><rsub|i>> (<math|s> only); dressed
-  <math|\<Theta\><rsub|i>>: <math|8*\<gamma\><rsub|i>> (<math|s> only); an
-  even vertex <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i><around|(|y|)>>:
-  <math|c*\<gamma\><rsub|i>*r<rsub|t><rsup|-m>>;
-  <math|\<mathD\><rsup|4>\<cal-A\><rsup|<around|(|0|)>>> (norm
-  <math|6*\<lambda\>>): <math|2*r<rsub|t><rsup|-2>>; an odd vertex with
-  weight <math|V> at its mark: <math|\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>>;
-  with weight <math|\<lambda\>>: <math|\<lambda\>*\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>/t=\<gamma\><rsub|i>*r<rsub|t><rsup|-1-m>/3>;
-  with weight <math|1> (unpaired): <math|\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>/t>;
-  the tree vertex <math|<math-ss|V>>: <math|6> with weight <math|V>,
-  <math|2*r<rsub|t><rsup|-2>> with weight <math|\<lambda\>>. The only
-  external size not in this list is that of an unpaired odd root vertex
-  carrying the mark weight <math|w> itself, which occurs only in
-  Section<nbsp><reference|sec:L3>. Table<nbsp><reference|tab:vertices> in
-  Section<nbsp><reference|sec:tower> collects these sizes with the role of
-  each factor in the closure. A pair of odd vertices with weights <math|V>
-  and <math|\<lambda\>> has size <math|\<gamma\><rsub|i>*\<gamma\><rsub|i<rprime|'>>*r<rsub|t><rsup|-m-m<rprime|'>>/3>,
+  <em|Sizes.> With <math|\<gamma\><rsub|0>\<assign\>1>, the sizes of the
+  vertices after one killed resolvent, with the weights produced by the
+  pairing of Section<nbsp><reference|sec:tower>, are those of
+  Table<nbsp><reference|tab:vertices>, which also records the role of each
+  factor in the closure. For each, the loop size <math|s> and the external
+  size <math|s<rsub|<math-up|ext>>> have the same value
+  (<math|\<mu\><rsub|i>> and the dressed <math|\<Theta\><rsub|i>> only have a
+  loop size), because the bounds (E), (Z), (O0), (O2) of
+  Section<nbsp><reference|sec:tower> hold for every root leg (for an odd
+  vertex, its majorant <math|<wide|O|\<bar\>><rsup|<around|(|\<ell\>|)>>> is
+  taken with <math|\<ell\>> the root-side loop leg when it is not the root
+  vertex, and with <math|\<ell\>> the external root leg when it is). The only
+  external size of another kind is that of the last row, an unpaired odd root
+  vertex carrying the mark weight <math|w> itself, which occurs only in
+  Section<nbsp><reference|sec:L3>. A pair of odd vertices with weights
+  <math|V> and <math|\<lambda\>> has size
+  <math|\<gamma\><rsub|i>*\<gamma\><rsub|i<rprime|'>>*r<rsub|t><rsup|-m-m<rprime|'>>/3>,
   the product of the unmarked sizes <math|\<gamma\><rsub|i>*r<rsub|t><rsup|-m>>,
   <math|\<gamma\><rsub|i<rprime|'>>*r<rsub|t><rsup|-m<rprime|'>>>, because
   <math|\<lambda\>*r<rsub|t><rsup|2>=t/3>. With
@@ -2248,6 +2191,37 @@
   <math|a<rsub|2>*<big|prod>s\<leqslant\>c*\<gamma\><rsub|j><around|(|t|)>*r<rsub|t><rsup|2-d>/t>,
   and one with an unpaired weight-<math|1> vertex has
   <math|a<rsub|2>*<big|prod>s\<leqslant\>c*\<gamma\><rsub|j><around|(|t|)>*r<rsub|t><rsup|3-d>/t<rsup|2>>.
+
+  <big-table|<tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|2|2|cell-halign|c>|<cwith|1|-1|3|3|cell-halign|l>|<cwith|1|-1|4|4|cell-halign|l>|<cwith|1|-1|5|5|cell-halign|l>|<cwith|1|-1|5|5|cell-rborder|0ln>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|1|1|-1|cell-bborder|1ln>|<table|<row|<cell|factor>|<cell|role>|<cell|size>|<cell|index>|<cell|source>>|<row|<cell|<math|<math-ss|V>>,
+  mark weight <math|V>>|<cell|R>|<cell|<math|6>>|<cell|<math|k=0>>|<cell|order
+  zero>>|<row|<cell|<math|<math-ss|V>>, mark weight
+  <math|\<lambda\>>>|<cell|T>|<cell|<math|2*r<rsub|t><rsup|-2>>>|<cell|<math|\<Delta\>=1>>|<cell|order
+  zero, Lem.<nbsp><reference|lem:TP>(5)>>|<row|<cell|<math|\<mathD\><rsup|4>\<cal-A\><rsup|<around|(|0|)>>>,
+  local>|<cell|T>|<cell|<math|2*r<rsub|t><rsup|-2>>>|<cell|<math|\<Delta\>=1>>|<cell|Lem.<nbsp><reference|lem:TP>(5)>>|<row|<cell|<math|\<mu\><rsup|\<cal-A\>><rsub|i>>>|<cell|T>|<cell|<math|\<gamma\><rsub|i>>>|<cell|<math|\<Delta\>=1>>|<cell|Prop.<nbsp><reference|prop:zero>(M)>>|<row|<cell|dressed
+  <math|\<Theta\><rsup|\<cal-A\>><rsub|i>>>|<cell|T>|<cell|<math|8*\<gamma\><rsub|i>>>|<cell|<math|\<Delta\>=k<rsub|i>+2>>|<cell|Prop.<nbsp><reference|prop:zero>(M),
+  Lem.<nbsp><reference|t3:arc>>>|<row|<cell|<math|Z> part of even
+  <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>>|<cell|T>|<cell|<math|c*\<gamma\><rsub|i>*r<rsub|t><rsup|-m>>>|<cell|<math|\<Delta\>=k<rsub|i>+1>>|<cell|(Z)>>|<row|<cell|<math|E>
+  part of even <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>>|<cell|R>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|-m>>>|<cell|<math|k=k<rsub|i>>>|<cell|(E)>>|<row|<cell|odd
+  <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>, weight
+  <math|1>>|<cell|T>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>/t>>|<cell|<math|\<Delta\>=k<rsub|i>>>|<cell|(O0),
+  (O1)>>|<row|<cell|odd <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>, weight
+  <math|\<lambda\>>>|<cell|T>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|-1-m>/3>>|<cell|<math|\<Delta\>=k<rsub|i>>>|<cell|(O1)>>|<row|<cell|odd
+  <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>, weight
+  <math|V>>|<cell|R>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>>>|<cell|<math|k=k<rsub|i>>>|<cell|(O2)>>|<row|<cell|line
+  <math|G<rsub|t>>>|<cell|T>|<cell|<math|1/t>>|<cell|<math|\<Delta\>=1>>|<cell|Lem.<nbsp><reference|lem:TP>(5)>>|<row|<cell|line
+  difference <math|G<rsub|t>-C<rsub|t>>>|<cell|R>|<cell|<math|3/t>>|<cell|<math|k=0>>|<cell|Lem.<nbsp><reference|t3:arc>(R)>>|<row|<cell|seam
+  pair <math|G<rsub|t><rsup|2>-C<rsub|t><rsup|2>>>|<cell|R>|<cell|<math|3*a<rsub|2><around|(|t|)>>>|<cell|<math|k=0>>|<cell|Lem.<nbsp><reference|t3:arc>(R)>>|<row|<cell|odd
+  root vertex, weight <math|w>>|<cell|\U>|<cell|<math|\<gamma\><rsub|i>*<around|(|\<lambda\>/q|)><rsup|1/2>>>|<cell|none>|<cell|Cor.<nbsp><reference|cor:L1L2>>>>>><label|tab:vertices>|Factors
+  of a loop at order <math|j>, for <math|i\<less\>j>. T: transfer, R:
+  regenerator. The <math|E> part of <math|\<mathD\><rsup|2>\<cal-A\><rsub|i>>
+  is <math|\<Psi\><rsub|i>>. For a (T) factor the transfer constant is at
+  most twice the size (Lemma<nbsp><reference|t3:arc>); the <math|Z> sizes
+  contain the factors <math|4<rsup|n>*2<rsup|n<rprime|'>>> of tree majorants
+  (Lemma<nbsp><reference|lem:classS>(S3)). The last row gives an external
+  size <math|s<rsub|<math-up|ext>>> (<math|3*<around|(|\<lambda\>/q|)><rsup|1/2>>
+  for <math|<math-ss|V>>); it occurs only at the single scale <math|q> of
+  Section<nbsp><reference|sec:L3>. The weight <math|\<lambda\>> row uses
+  <math|\<lambda\>*r<rsub|t><rsup|2>=t/3>.>
 
   <section|Zero-background power counting><label|sec:zero>
 
@@ -2345,12 +2319,10 @@
   The anchors are what makes the masses independent of the mesh: at a
   relevant order the value at <math|q<rsub|0>> is fixed and only a finite
   scale window is integrated, while at an irrelevant order the terminal value
-  vanishes and the tail converges. The terminal masses
-  <math|\<mu\><rsub|j><around|(|\<infty\>|)>> of relevant orders, which need
-  not converge as the mesh tends to zero (for instance
-  <math|\<mu\><rsub|1,N><around|(|\<infty\>|)>> diverges), enter no bound;
-  they appear only at fixed cutoff. Constants depend only on
-  <math|j*\<epsilon\>>, <math|D> and <math|b>; in particular not on <math|m>.
+  vanishes and the tail converges; no terminal mass of a relevant order
+  enters a bound (Section<nbsp><reference|sec:results>). Constants depend
+  only on <math|j*\<epsilon\>>, <math|D> and <math|b>; in particular not on
+  <math|m>.
 
   <\proposition>
     <dueto|Zero-background power counting><label|prop:zero> For
@@ -2554,7 +2526,7 @@
       <math|\<leqslant\>t>.
 
       <item*|(R)>The unit <em|regenerates>,
-      <math|<wide|G|~><rsub|t><wide|<around|(|\<cdummy\>|)>|^>\<leqslant\>s<around|(|B|)><around|\<\|\|\>|<text|input>|\<\|\|\>><rsub|\<infty\>>*\<psi\><rsub|t,\<kappa\>>>,
+      <math|<wide|G|~><rsub|t><wide|<around|(|\<cdummy\>|)>|^>\<leqslant\>s<around|(|B|)><around|\<\|\|\>|<math-up|input>|\<\|\|\>><rsub|\<infty\>>*\<psi\><rsub|t,\<kappa\>>>,
       when <math|B> is an <math|E> part of an even vertex (by (E)) or an odd
       vertex with mark weight <math|V> (by (O2)). So do a line difference,
       <math|<around|\||G<rsub|t>-C<rsub|t>|\|>\<leqslant\>3*<wide|G|~><rsub|t>*V*C<rsub|t>>,
@@ -2586,8 +2558,9 @@
     seam, so its lines are exactly the root-side lines of its vertices.
   </proof>
 
-  <paragraph|The vertex table> Table<nbsp><reference|tab:vertices> lists
-  every factor that occurs in a loop of <math|\<mathD\><rsup|d>S<rsub|j>*<around|(|t,y|)>>,
+  <paragraph|The vertex table> Table<nbsp><reference|tab:vertices>
+  (Section<nbsp><reference|sec:profiles>) lists every factor that occurs in a
+  loop of <math|\<mathD\><rsup|d>S<rsub|j>*<around|(|t,y|)>>,
   <math|i\<less\>j>, with its role along a path to the root, its size, and
   the change of profile index it causes. A factor of type (T) maps an input
   profile <math|\<psi\><rsub|t,k>> to its size times
@@ -2597,37 +2570,6 @@
   index <math|k> shown, whatever the input. Sizes are at scale <math|t> and
   include the root-side line; <math|m> is the number of derivatives beyond
   the second, <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>.
-
-  <big-table|<tabular*|<tformat|<cwith|1|-1|1|1|cell-halign|l>|<cwith|1|-1|1|1|cell-lborder|0ln>|<cwith|1|-1|2|2|cell-halign|c>|<cwith|1|-1|3|3|cell-halign|l>|<cwith|1|-1|4|4|cell-halign|l>|<cwith|1|-1|5|5|cell-halign|l>|<cwith|1|-1|5|5|cell-rborder|0ln>|<cwith|1|-1|1|-1|cell-valign|c>|<cwith|1|1|1|-1|cell-bborder|1ln>|<table|<row|<cell|factor>|<cell|role>|<cell|size>|<cell|index>|<cell|source>>|<row|<cell|<math|<math-ss|V>>,
-  mark weight <math|V>>|<cell|R>|<cell|<math|6>>|<cell|<math|k=0>>|<cell|order
-  zero>>|<row|<cell|<math|<math-ss|V>>, mark weight
-  <math|\<lambda\>>>|<cell|T>|<cell|<math|2*r<rsub|t><rsup|-2>>>|<cell|<math|\<Delta\>=1>>|<cell|order
-  zero, Lem.<nbsp><reference|lem:TP>(5)>>|<row|<cell|<math|\<mathD\><rsup|4>\<cal-A\><rsup|<around|(|0|)>>>,
-  local>|<cell|T>|<cell|<math|2*r<rsub|t><rsup|-2>>>|<cell|<math|\<Delta\>=1>>|<cell|Lem.<nbsp><reference|lem:TP>(5)>>|<row|<cell|<math|\<mu\><rsup|\<cal-A\>><rsub|i>>>|<cell|T>|<cell|<math|\<gamma\><rsub|i>>>|<cell|<math|\<Delta\>=1>>|<cell|Prop.<nbsp><reference|prop:zero>(M)>>|<row|<cell|dressed
-  <math|\<Theta\><rsup|\<cal-A\>><rsub|i>>>|<cell|T>|<cell|<math|8*\<gamma\><rsub|i>>>|<cell|<math|\<Delta\>=k<rsub|i>+2>>|<cell|Prop.<nbsp><reference|prop:zero>(M),
-  Lem.<nbsp><reference|t3:arc>>>|<row|<cell|<math|Z> part of even
-  <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>>|<cell|T>|<cell|<math|c*\<gamma\><rsub|i>*r<rsub|t><rsup|-m>>>|<cell|<math|\<Delta\>=k<rsub|i>+1>>|<cell|(Z)>>|<row|<cell|<math|E>
-  part of even <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>>|<cell|R>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|-m>>>|<cell|<math|k=k<rsub|i>>>|<cell|(E)>>|<row|<cell|odd
-  <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>, weight
-  <math|1>>|<cell|T>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>/t>>|<cell|<math|\<Delta\>=k<rsub|i>>>|<cell|(O0),
-  (O1)>>|<row|<cell|odd <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>, weight
-  <math|\<lambda\>>>|<cell|T>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|-1-m>/3>>|<cell|<math|\<Delta\>=k<rsub|i>>>|<cell|(O1)>>|<row|<cell|odd
-  <math|\<mathD\><rsup|2+m>\<cal-A\><rsub|i>>, weight
-  <math|V>>|<cell|R>|<cell|<math|\<gamma\><rsub|i>*r<rsub|t><rsup|1-m>>>|<cell|<math|k=k<rsub|i>>>|<cell|(O2)>>|<row|<cell|line
-  <math|G<rsub|t>>>|<cell|T>|<cell|<math|1/t>>|<cell|<math|\<Delta\>=1>>|<cell|Lem.<nbsp><reference|lem:TP>(5)>>|<row|<cell|line
-  difference <math|G<rsub|t>-C<rsub|t>>>|<cell|R>|<cell|<math|3/t>>|<cell|<math|k=0>>|<cell|Lem.<nbsp><reference|t3:arc>(R)>>|<row|<cell|seam
-  pair <math|G<rsub|t><rsup|2>-C<rsub|t><rsup|2>>>|<cell|R>|<cell|<math|3*a<rsub|2><around|(|t|)>>>|<cell|<math|k=0>>|<cell|Lem.<nbsp><reference|t3:arc>(R)>>|<row|<cell|odd
-  root vertex, weight <math|w>>|<cell|\U>|<cell|<math|\<gamma\><rsub|i>*<around|(|\<lambda\>/q|)><rsup|1/2>>>|<cell|none>|<cell|Cor.<nbsp><reference|cor:L1L2>>>>>><label|tab:vertices>|Factors
-  of a loop at order <math|j>, for <math|i\<less\>j>. T: transfer, R:
-  regenerator. The <math|E> part of <math|\<mathD\><rsup|2>\<cal-A\><rsub|i>>
-  is <math|\<Psi\><rsub|i>>. For a (T) factor the transfer constant is at
-  most twice the size (Lemma<nbsp><reference|t3:arc>); the <math|Z> sizes
-  contain the factors <math|4<rsup|n>*2<rsup|n<rprime|'>>> of tree majorants
-  (Lemma<nbsp><reference|lem:classS>(S3)). The last row gives an external
-  size <math|s<rsub|<math-up|ext>>> (<math|3*<around|(|\<lambda\>/q|)><rsup|1/2>>
-  for <math|<math-ss|V>>); it occurs only at the single scale <math|q> of
-  Section<nbsp><reference|sec:L3>. The weight <math|\<lambda\>> row uses
-  <math|\<lambda\>*r<rsub|t><rsup|2>=t/3>.>
 
   <paragraph|Bookkeeping> The indices and constants of the closure can be
   read off the table. Every increment is at most <math|max<rsub|i\<less\>j>
@@ -2653,8 +2595,9 @@
   times the constants of the lower orders and the number of loop terms. For
   (O1) the input factor is one of the <math|v> vertices, and the change of
   scale in step (C) of the proof below adds one index and the factor
-  <math|3*<around|(|t/q|)>>. These are the bounds summarized under
-  <em|Indices> at the end of the proof.
+  <math|3*<around|(|t/q|)>>. All indices and constants of the closure
+  therefore depend only on <math|j\<leqslant\>M+1>, <math|M> and the model
+  constants.
 
   <paragraph|Pairing per root> Fix the root leg <math|\<ell\>> on
   <math|B<rsub|\<star\>>> and list the odd vertices in the cyclic order
@@ -2780,15 +2723,8 @@
     for <math|d\<geqslant\>3>, and superposition preserves TP
     (Lemma<nbsp><reference|lem:TP>(3)). The same change of scale handles an
     <math|E> part at the root of <math|<wide|O|\<bar\>><rsub|S><around|(|t|)>>,
-    so no transfer property of <math|E> itself is ever needed.
-
-    <em|Indices.> By the bookkeeping after
-    Table<nbsp><reference|tab:vertices>, each step adds at most
-    <math|<around|(|j+d<rsub|j>|)>*\<kappa\>+1\<leqslant\><around|(|2*<around|(|j+d<rsub|j>|)>+2|)>*\<kappa\>+1>
-    to the index, and the constants are products of the sizes in the table
-    with the factors <math|2<rsup|v+1>>, <math|1+2<rsup|k<rsub|<math-up|out>>+2>>
-    and <math|3*<around|(|t/q|)>>; all constants depend only on <math|j>,
-    <math|M> and the model constants, and <math|j\<leqslant\>M+1>.
+    so no transfer property of <math|E> itself is ever needed. The indices
+    and constants are those of the bookkeeping paragraph above.
   </proof>
 
   <\corollary>
@@ -2952,7 +2888,7 @@
     <label|L:D>\<cal-D\><rsup|\<leqslant\>M>=-<tfrac|1|2><big|sum><rsub|n\<geqslant\>1><around|(|-1|)><rsup|n>*<big|sum><rsub|<around|\||<math-bf|i>|\|>\<geqslant\>M><math-up|Tr><around|[|G*A<rsub|i<rsub|1>>*G*\<cdots\>*A<rsub|i<rsub|n>>*G|]>
   </equation>
 
-  (order <math|1+<around|\||w|\|>\<geqslant\>M+1>).
+  (order <math|1+<around|\||<math-bf|i>|\|>\<geqslant\>M+1>).
 
   <paragraph|Vertex sizes at scale <math|q>> With the two sizes of
   Section<nbsp><reference|sec:profiles>: the loop size <math|s<around|(|B|)>>
@@ -3276,9 +3212,7 @@
     by Lemma<nbsp><reference|L:words>.
   </proof>
 
-  The full <math|A<rsub|j>> is not claimed in this norm: its <math|\<Theta\>>
-  part is controlled through <math|C<rsub|q>*\<Theta\><rsup|\<cal-A\>><rsub|j>>
-  only. The volume enters only through <math|a<rsub|2>> (the anchors of
+  The volume enters only through <math|a<rsub|2>> (the anchors of
   Proposition<nbsp><reference|prop:masses> do not depend on it), and
   Lemmas<nbsp><reference|F:pruitt>,<nbsp><reference|L:KM> hold with the torus
   distance.
@@ -3847,8 +3781,7 @@
     the window converges by dominated convergence, and the tail is at most
     <math|c*<big|int><rsub|T<rprime|'>><rsup|\<infty\>>\<gamma\><rsub|j><around|(|u|)>\<mathd\>u>,
     which tends to zero as <math|T<rprime|'>\<to\>\<infty\>>, uniformly in
-    <math|h>, because <math|j*\<epsilon\>\<gtr\>1>. No terminal mass of a
-    relevant order and no convergence of terminal masses is involved.
+    <math|h> and <math|L>, because <math|j*\<epsilon\>\<gtr\>1>.
 
     <em|Centered kernels.> By Proposition<nbsp><reference|prop:masses>(1),
     <math|C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|t|)>=-<big|int><rsub|t><rsup|\<infty\>><around*|(|C<rsub|t>*K<rsub|j,u>-<wide|K|^><rsub|j,u><around|(|0|)>*C<rsub|t>|)>\<mathd\>u>.
@@ -3889,18 +3822,6 @@
     <math|\<beta\>\<less\>\<zeta\>>, not in
     <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>><rsub|1,t,\<zeta\>>>.
   </proof>
-
-  On a fixed torus, the corresponding statement for the masses and centered
-  kernels of [FQ] is the second item of <hlink|[FQ,
-  Lemma<nbsp>8.4]|fractional-phi4-full-space.tm#lem:reference-consistency>:
-  for fixed <math|q\<geqslant\>q<rsub|0>>,
-  <math|\<mu\><rsub|j,N><around|(|q|)>\<to\>\<mu\><rsub|j><around|(|q|)>> and
-  <math|C<rsub|q>*\<Theta\><rsub|j,N><around|(|q|)>\<to\>C<rsub|q>*\<Theta\><rsub|j><around|(|q|)>>
-  in <math|L<rsup|1>> (cell embedding) and in
-  <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>><rsub|1,q,\<zeta\><rprime|'>>>
-  for <math|\<zeta\><rprime|'>\<less\>\<zeta\>>; it is consistent with
-  Lemma<nbsp><reference|F:zero> through<nbsp><eqref|eq:quadratic-legendre>,
-  but is not used here.
 
   <paragraph|Killed convergence> A <em|vertex> is a symmetric kernel
   <math|B*<around|(|x<rsub|1>,\<ldots\>,x<rsub|d>|)>> (a measure; local
@@ -4494,41 +4415,27 @@
     profile integration of the difference and
     Proposition<nbsp><reference|L:Wclose>, as there.
 
-    At zero background, the multiplier at zero momentum of
-    <math|\<cal-M\><rsub|j>> satisfies <math|\<partial\><rsub|u>*\<mu\><rsup|\<cal-A\>><rsub|j>=<wide|K|^><rsub|j,u><around|(|0|)>>,
-    with <math|<around|\||<wide|K|^><rsub|j,u><around|(|0|)>|\|>\<leqslant\><big|sum><rsub|a><around|\||K<rsub|j,u><around|(|a|)>|\|>\<leqslant\>c*\<gamma\><rsub|j><around|(|u|)>>
-    on the torus and on <math|h*\<bbb-Z\><rsup|3>>, uniformly in <math|h> and
-    <math|L>, by (M) in the proof of Proposition<nbsp><reference|prop:zero>.
-    We write <math|<around|\<\|\|\>|F|\<\|\|\>><rsub|1>=u*<around|\<\|\|\>|C<rsub|u>*<wide|F|^>|\<\|\|\>><rsub|\<infty\>>>
+    At zero background we split the scale integrals exactly as in the proof
+    of Lemma<nbsp><reference|F:zero>, whose tail bounds hold on the torus and
+    on <math|h*\<bbb-Z\><rsup|3>> uniformly in <math|h> and <math|L>, with
+    (c) in place of the convergence of the integrand on the window. We write
+    <math|<around|\<\|\|\>|F|\<\|\|\>><rsub|1>=u*<around|\<\|\|\>|C<rsub|u>*<wide|F|^>|\<\|\|\>><rsub|\<infty\>>>
     for translation-invariant <math|F>. The anchors of
     Proposition<nbsp><reference|prop:masses>(2) are the same on the torus and
-    on <math|h*\<bbb-Z\><rsup|3>>. If <math|j*\<epsilon\>\<leqslant\>1>,
-    <math|\<mu\><rsup|\<cal-A\>><rsub|j><around|(|t|)>=r<rsup|j>*q<rsub|0><rsup|1-j>+<big|int><rsub|q<rsub|0>><rsup|t><wide|K|^><rsub|j,u><around|(|0|)>\<mathd\>u>,
-    a finite window with a volume-independent initial value, and
+    on <math|h*\<bbb-Z\><rsup|3>>, so for <math|j*\<epsilon\>\<leqslant\>1>
+    the window is <math|<around|[|q<rsub|0>,t|]>> and
     <math|<around|\||\<mu\><rsup|\<cal-A\>,<around|(|L|)>><rsub|j><around|(|t|)>-\<mu\><rsup|\<cal-A\>><rsub|j><around|(|t|)>|\|>\<leqslant\><big|int><rsub|q<rsub|0>><rsup|t><around|\<\|\|\>|K<rsup|<around|(|L|)>*\<natural\>><rsub|j,u>-K<rsub|j,u>|\<\|\|\>><rsub|1>\<mathd\>u>.
-    If <math|j*\<epsilon\>\<gtr\>1>, the initial value
-    <math|\<mu\><rsub|j><around|(|q<rsub|0>|)>=-<big|int><rsub|q<rsub|0>><rsup|\<infty\>>b<rsub|j>>
-    of [FQ, (6.18)] depends on <math|h> and <math|L> and is no anchor;
-    instead <math|\<mu\><rsup|\<cal-A\>><rsub|j><around|(|\<infty\>|)>=0>, so
-    <math|\<mu\><rsup|\<cal-A\>><rsub|j><around|(|t|)>=-<big|int><rsub|t><rsup|\<infty\>><wide|K|^><rsub|j,u><around|(|0|)>\<mathd\>u>.
-    Split at <math|T<rprime|'>> as for <math|\<Theta\>> below: on the window,
-    <math|<big|int><rsub|t><rsup|T<rprime|'>><around|\<\|\|\>|K<rsup|<around|(|L|)>*\<natural\>><rsub|u>-K<rsub|u>|\<\|\|\>><rsub|1>\<mathd\>u>
-    is controlled by (c); each of the two tails is at most
-    <math|c*<big|int><rsub|T<rprime|'>><rsup|\<infty\>>g<rsub|u><rsup|j>*\<frak-l\><rsub|u><rsup|D<rsub|j>>\<mathd\>u>,
-    which tends to zero as <math|T<rprime|'>\<to\>\<infty\>>, uniformly in
-    <math|h> and <math|L>, because <math|j*\<epsilon\>\<gtr\>1>; we include
-    it in <math|\<tau\><rsub|j><around|(|T<rprime|'>|)>>. The centered part
-    is <math|C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|t|)>=-C<rsub|t>*<big|int><rsub|t><rsup|\<infty\>><around|(|K<rsub|u>-<wide|K|^><rsub|u><around|(|0|)>*\<delta\>|)>\<mathd\>u>
-    (Proposition<nbsp><reference|prop:masses>(1)): on
-    <math|<around|[|t,T<rprime|'>|]>> use (c) and
-    <math|<around|\<\|\|\>|C<rsub|t>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>\<leqslant\>c<around|(|t|)>>;
-    the tail on <math|<around|[|T<rprime|'>,\<infty\>|)>> is, on the torus
-    and on <math|h*\<bbb-Z\><rsup|3>>, in
-    <math|\<cal-S\><around|(|c*<space|0.17em>t<rsup|-1>*<big|int><rsub|T<rprime|'>><rsup|\<infty\>>\<gamma\><rsub|j><around|(|u|)>*<around|(|t/u|)><rsup|\<zeta\>/s>\<mathd\>u,t|)>>
-    by the second-difference argument of Proposition<nbsp><reference|prop:zero>,
-    so its weighted <math|L<rsup|1>> norm tends to zero as
-    <math|T<rprime|'>\<to\>\<infty\>> (Lemma<nbsp><reference|L:Fmom>),
-    uniformly in <math|h> and <math|L>.
+    For <math|j*\<epsilon\>\<gtr\>1> (where
+    <math|\<mu\><rsup|\<cal-A\>><rsub|j><around|(|\<infty\>|)>=0>; the
+    initial value <math|\<mu\><rsub|j><around|(|q<rsub|0>|)>> of [FQ, (6.18)]
+    depends on <math|h> and <math|L> and is no anchor) and for
+    <math|C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j>> we split at
+    <math|T<rprime|'>>: the window <math|<around|[|t,T<rprime|'>|]>> is
+    controlled by (c), using <math|<around|\<\|\|\>|C<rsub|t>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>\<leqslant\>c<around|(|t|)>>
+    for <math|\<Theta\>>, and the tails on
+    <math|<around|[|T<rprime|'>,\<infty\>|)>>, of the mass and of the
+    second-difference representation of <math|\<Theta\>>, are included in
+    <math|\<tau\><rsub|j><around|(|T<rprime|'>|)>>.
 
     Altogether, for the objects of order <math|j> on
     <math|<around|[|q<rsub|0>,T|]>> the relative error is at most
@@ -4885,9 +4792,7 @@
     Proposition<nbsp><reference|L:Aq>(1). For the propagator,
     <math|\<partial\><rsub|t>*\<cal-U\><rsub|q,t>=\<cal-U\><rsub|q,t><math-ss|A><rsub|t>>
     and <math|<around|\<\|\|\>|<math-ss|A><rsub|t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\><around|(|1+c*g<rsub|t>*\<frak-l\><rsub|t><rsup|D>|)>/t>
-    give, by Grönwall's inequality (or the Dyson series, as in
-    Lemma<nbsp><reference|lem:propagator>(1)),
-    <math|<around|\<\|\|\>|\<cal-U\><rsub|q,t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>exp
+    give, by Grönwall's inequality, <math|<around|\<\|\|\>|\<cal-U\><rsub|q,t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>exp
     <big|int><rsub|q><rsup|t><around|(|1+c*g<rsub|u>*\<frak-l\><rsub|u><rsup|D>|)>\<mathd\>u/u\<leqslant\><around|(|t/q|)>*exp
     <around*|(|c*<big|int><rsub|q<rsub|0>><rsup|\<infty\>>g<rsub|u>*\<frak-l\><rsub|u><rsup|D>\<mathd\>u/u|)>\<leqslant\>c*<space|0.17em>t/q>,
     the last integral being finite since <math|\<epsilon\>\<gtr\>0>. (4) is
@@ -5092,16 +4997,6 @@
     inequalities pass to the limit; for <math|\<cal-E\><around|(|<wide|y|\<dot\>>|)>>
     use Fatou.
   </proof>
-
-  The inequality between inverses is thus reduced to the form bound for
-  <math|<wide|y|\<dot\>>=<math-ss|A><rsub|q>K<rsub|q>*\<phi\>> and a
-  Cauchy\USchwarz step, at fixed mesh where
-  <math|\<cal-E\><around|(|<wide|y|\<dot\>>|)>\<less\>\<infty\>> is trivial;
-  the locality of <math|<math-ss|A><rsub|q>> is used only to pass to the
-  continuum. A formulation that commutes <math|<math-ss|A><rsub|q>> with a
-  spatial cutoff would need <math|\<cal-E\><around|(|<wide|y|\<dot\>>|)>\<less\>\<infty\>>
-  a priori in the continuum, which is circular; an alternative would need an
-  <math|L<rsup|2>> identification of <math|<math-ss|A><rsub|q>>.
 
   <section|The selected class><label|sec:class>
 
@@ -5646,9 +5541,9 @@
     converges in <math|\<frak-B\>>, the <math|m>-th term being bounded by
     <math|<around|(|<big|int><rsub|q><rsup|t><around|\<\|\|\>|<math-ss|A><rsub|s>|\<\|\|\>><rsub|\<frak-B\>>\<mathd\>s|)><rsup|m>/m>!
     with <math|<around|\<\|\|\>|<math-ss|A><rsub|s>|\<\|\|\>><rsub|\<frak-B\>>\<leqslant\><around|(|1+c*g<rsub|s>*\<frak-l\><rsub|s><rsup|D>|)>/s>,
-    uniformly in <math|n>; the sum is <math|\<leqslant\>exp
-    <big|int><rsub|q><rsup|t><around|(|1+c*g<rsub|s>*\<frak-l\><rsub|s><rsup|D>|)>\<mathd\>s/s\<leqslant\>c*t/q>.
-    For each <math|s>, <math|<math-ss|A><rsup|n><rsub|s>=<math-ss|A><rsub|s><around|(|\<Phi\><rsup|n><rsub|s>|)>\<to\><math-ss|A><rsub|s><around|(|\<Phi\><rsub|s>|)>>
+    uniformly in <math|n>, so the sum is <math|\<leqslant\>c*t/q> as in
+    Lemma<nbsp><reference|lem:reference>(3). For each <math|s>,
+    <math|<math-ss|A><rsup|n><rsub|s>=<math-ss|A><rsub|s><around|(|\<Phi\><rsup|n><rsub|s>|)>\<to\><math-ss|A><rsub|s><around|(|\<Phi\><rsub|s>|)>>
     locally in rows (Theorem<nbsp><reference|thm:joint>,
     Propositions<nbsp><reference|F:leg>,<nbsp><reference|F:L5coef>(2)), with
     rows having <math|\<omega\>>-moments <math|\<leqslant\>c/s> uniformly
@@ -5960,12 +5855,9 @@
   (Section<nbsp><reference|sec:coupling-laws>), the terminal matching, the
   tightness of the records, the passage of the selection identity and the
   terminal identification (Lemmas<nbsp><reference|lem:tight>,<nbsp><reference|lem:propagator>,<nbsp><reference|lem:selection-limit>
-  and<nbsp><reference|lem:terminal-id>). The third-derivative bound (L2)
-  follows at every order from the marked majorants of
-  Section<nbsp><reference|sec:tower>. The explicit one- and two-loop bounds
-  of Appendix<nbsp><reference|app:low>, and the complex strip of
-  Section<nbsp><reference|sec:strip>, which gives an alternative proof of
-  (L2) at orders one and two, are not used by the general argument.
+  and<nbsp><reference|lem:terminal-id>). The explicit one- and two-loop
+  bounds of Appendix<nbsp><reference|app:low> are not used by the general
+  argument.
 
   <paragraph|Cited, not reproved>
 
@@ -6006,15 +5898,9 @@
   the boundedness of the cosine makes field-uniform bounds automatic; for the
   quartic interaction they come from the killing by the background. The
   restriction <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>
-  can presumably be removed by absorbing <math|r> in the Gaussian part, which
-  needs a comparison of counterterms for two base masses. The smallness of
-  <math|g<rsub|q<rsub|0>>> is a large-mass condition
-  (Remark<nbsp><reference|rem:scaling>). At <math|\<sigma\>=1> the lattice
-  estimates hold with a fixed dilation of scales
-  (Theorem<nbsp><reference|g1:thm>), which only shifts the profile indices by
-  multiples of <math|k<rsub|\<ast\>>>, as fixed by the index convention of
-  Section<nbsp><reference|sec:profiles>. Uniqueness is meant in the selected
-  class, not among all infinite-volume Gibbs states.
+  is discussed after Proposition<nbsp><reference|prop:counterterms>.
+  Uniqueness is meant in the selected class, not among all infinite-volume
+  Gibbs states.
 
   <subsection|Proof of Theorem<nbsp>1.1><label|sec:proof-main>
 
@@ -6112,9 +5998,7 @@
   Theorem<nbsp><reference|thm:L> does not use these results; they are its
   lowest instances, and Section<nbsp><reference|sec:order-two> shows how the
   closure of the marked tower reproduces the case analysis of
-  Theorem<nbsp><reference|thm:two-loop>. Subsection<nbsp><reference|sec:strip>
-  gives an alternative proof of (L2) at orders one and two, by Cauchy's
-  formula on a complex strip of backgrounds.
+  Theorem<nbsp><reference|thm:two-loop>.
 
   <subsection|One loop><label|sec:one-loop>
 
@@ -6451,209 +6335,16 @@
   single subgraph that needs its counterterm, the sunset, is handled by
   Lemma<nbsp><reference|lem:sunset>.
 
-  <subsection|Complex backgrounds and the third derivative><label|sec:strip>
-
-  The third-derivative bound (L2) of Theorem<nbsp><reference|thm:L> costs a
-  factor <math|<around|(|\<lambda\>/q|)><rsup|1/2>\<sim\>r<rsub|q><rsup|-1>>
-  per bounded direction. At every order it follows from the marked majorants
-  of Section<nbsp><reference|sec:tower>. At orders one and two this
-  subsection gives an alternative proof: the Hessian bounds hold on a complex
-  neighbourhood of the real backgrounds of width
-  <math|\<rho\><rsub|0>*r<rsub|q>>, and Cauchy's formula gives (L2). The
-  background dependence is analytic: <math|H<around|(|y|)>> is a quadratic
-  polynomial in <math|y>, and every coefficient below is a function of the
-  resolvent <math|G<rsub|q><around|(|y|)>> and of <math|y>.
-
-  <\lemma>
-    <dueto|Complex backgrounds><label|lem:complex> Let
-    <math|0\<less\>\<rho\>\<leqslant\><frac|1|4>>, let <math|y> be real and
-    <math|z\<in\><around|(|\<bbb-C\><rsup|n>|)><rsup|\<Lambda\>>> with
-    <math|<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<rho\>*<space|0.17em>r<rsub|q>>,
-    and <math|y<rprime|'>=y+z>. Put <math|V=\<lambda\><around|\||y|\|><rsup|2>>,
-    <math|q<rsub|\<flat\>>=<frac|1|2>*q*<around|(|1-7*\<rho\><rsup|2>|)>>,
-    <math|V<rsub|\<flat\>>=<frac|1|2>*V+q<rsub|\<flat\>>> and
-    <math|<wide|G|~><rsub|\<flat\>>=<around|(|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>|)><rsup|-1>=<around|(|K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V|)><rsup|-1>>.
-    Then <math|K<rsub|q>+H<around|(|y<rprime|'>|)>> is invertible and, for
-    <math|G<rsub|q><around|(|y<rprime|'>|)>=<around|(|K<rsub|q>+H<around|(|y<rprime|'>|)>|)><rsup|-1>>,
-    kernelwise:
-
-    <\enumerate>
-      <item><math|<around|\||G<rsub|q><around|(|y<rprime|'>|)>|\|>\<leqslant\><wide|G|~><rsub|\<flat\>>>;
-
-      <item><math|\<lambda\><around|\||y<rprime|'>|\|><rsup|2>\<leqslant\>4*V<rsub|\<flat\>>>,
-      <math|<around|\<\|\|\>|H<around|(|y<rprime|'>|)><around|(|x|)>|\<\|\|\>>\<leqslant\>12*V<rsub|\<flat\>><around|(|x|)>>,
-      <math|<around|\<\|\|\>|X<rsub|u><around|(|y<rprime|'>|)><around|(|x|)>|\<\|\|\>>\<leqslant\>6*\<lambda\>*<around|\||y<rprime|'><around|(|x|)><around|\|||\|>*u<around|(|x|)>|\|>>
-      and <math|\<lambda\><rsup|2>*<around|\||y<rprime|'><around|(|x|)><around|\|||\|>*y<rprime|'><around|(|a|)>|\|>\<leqslant\>2*\<lambda\>*<around|(|V<rsub|\<flat\>><around|(|x|)>+V<rsub|\<flat\>><around|(|a|)>|)>>;
-
-      <item><math|<around|\||C<rsub|q>-G<rsub|q><around|(|y<rprime|'>|)>|\|>\<leqslant\>12*<around|(|C<rsub|q<rsub|\<flat\>>>-<wide|G|~><rsub|\<flat\>>|)>>,
-      <math|<around|\||C<rsub|q><rsup|2>-G<rsub|q><around|(|y<rprime|'>|)><rsup|2>|\|>\<leqslant\>12*<around|(|C<rsub|q<rsub|\<flat\>>><rsup|2>-<wide|G|~><rsub|\<flat\>><rsup|2>|)>>
-      and <math|<around|\||C<rsub|q><rsup|\<otimes\>3>-G<rsub|q><around|(|y<rprime|'>|)><rsup|\<otimes\>3>|\|>\<leqslant\>12*<around|(|C<rsub|q<rsub|\<flat\>>><rsup|3>-<wide|G|~><rsub|\<flat\>><rsup|3>|)>>,
-      the last with pointwise cubes.
-    </enumerate>
-
-    In <math|H<around|(|y<rprime|'>|)>=\<lambda\>*<around|(|y<rprime|'>\<cdot\>y<rprime|'>*<space|0.17em>I+2*y<rprime|'>\<otimes\>y<rprime|'>|)>>
-    the products are bilinear, without conjugation, so <math|H> is analytic
-    in <math|y<rprime|'>>; <math|<around|\||y<rprime|'>|\|>> is the Hermitian
-    norm and <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>>> the operator norm
-    of complex matrices. Kato domination (Lemma<nbsp><reference|lem:elementary>(4))
-    applies to <math|\<bbb-C\><rsup|n>>-valued functions, identifying
-    <math|\<bbb-C\><rsup|n>> with <math|\<bbb-R\><rsup|2*n>>, on which the
-    real matrix <math|H<around|(|y|)>> acts blockwise and is still
-    <math|\<succeq\>V>.
-  </lemma>
-
-  <\proof>
-    (1) Let <math|G=G<rsub|q><around|(|y|)>> and
-    <math|<wide|G|~>=<around|(|K<rsub|q>+V|)><rsup|-1>>. Since
-    <math|y<rprime|'>\<cdot\>y<rprime|'>-y\<cdot\>y=2*y\<cdot\>z+z\<cdot\>z>
-    and <math|y<rprime|'>\<otimes\>y<rprime|'>-y\<otimes\>y=y\<otimes\>z+z\<otimes\>y+z\<otimes\>z>,
-    the multiplication operator <math|\<Delta\>*H=H<around|(|y<rprime|'>|)>-H<around|(|y|)>>
-    satisfies <math|<around|\<\|\|\>|\<Delta\>*H<around|(|x|)>|\<\|\|\>>\<leqslant\>b<rsub|z><around|(|x|)>\<assign\>6*\<lambda\><around|\||y|\|><around|\||z*<around|\||+3*\<lambda\><around|\||z|\|><rsup|2>\<leqslant\>6*\<rho\>*r<rsub|q>*\<lambda\>|\|>*y|\|>+\<rho\><rsup|2>*q>,
-    because <math|3*\<lambda\>*r<rsub|q><rsup|2>=q>. By
-    Lemma<nbsp><reference|lem:elementary>(3) and (1),
-    <math|<around|\<\|\|\>|<wide|G|~>*b<rsub|z>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>3*\<rho\>*r<rsub|q>*<around|(|\<lambda\>/q|)><rsup|1/2>+\<rho\><rsup|2>=<sqrt|3>*\<rho\>+\<rho\><rsup|2>\<less\><frac|1|2>>.
-    By Kato domination <math|<around|\||G*\<Delta\>*H*u|\|>\<leqslant\><wide|G|~>*b<rsub|z><around|\||u|\|>>,
-    so the Neumann series <math|G<rsub|q><around|(|y<rprime|'>|)>=<big|sum><rsub|k\<geqslant\>0><around|(|-G*\<Delta\>*H|)><rsup|k>*G>
-    converges in <math|\<infty\>\<to\>\<infty\>> norm and
-
-    <\equation*>
-      <around|\||G<rsub|q><around|(|y<rprime|'>|)>|\|>\<leqslant\><big|sum><rsub|k\<geqslant\>0><around|(|<wide|G|~>*b<rsub|z>|)><rsup|k>*<wide|G|~>=<around|(|K<rsub|q>+V-b<rsub|z>|)><rsup|-1>.
-    </equation*>
-
-    By the arithmetic\Ugeometric inequality
-    <math|6*\<rho\>*r<rsub|q>*\<lambda\><around|\||y|\|>\<leqslant\><frac|1|2>*V+18*\<rho\><rsup|2>*\<lambda\>*r<rsub|q><rsup|2>=<frac|1|2>*V+6*\<rho\><rsup|2>*q>,
-    so <math|K<rsub|q>+V-b<rsub|z>=K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V+W>
-    with <math|W\<geqslant\>0>, and Feynman\UKac monotonicity gives
-    <math|<around|(|K<rsub|q>+V-b<rsub|z>|)><rsup|-1>\<leqslant\><around|(|K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V|)><rsup|-1>=<wide|G|~><rsub|\<flat\>>>.
-    (2) <math|<around|\||y<rprime|'>|\|>\<leqslant\><around|\||y|\|>+\<rho\>*r<rsub|q>>
-    gives <math|\<lambda\><around|\||y<rprime|'>|\|><rsup|2>\<leqslant\>2*V+<frac|2|3>*\<rho\><rsup|2>*q\<leqslant\>2*V+4*q<rsub|\<flat\>>=4*V<rsub|\<flat\>>>.
-    The bounds on <math|H<around|(|y<rprime|'>|)>=\<lambda\>*<around|(|y<rprime|'>\<cdot\>y<rprime|'>*<space|0.17em>I+2*y<rprime|'>\<otimes\>y<rprime|'>|)>>
-    and on <math|X<rsub|u><around|(|y<rprime|'>|)>> follow as for real
-    backgrounds, and the last is the arithmetic\Ugeometric inequality. (3)
-    <math|C<rsub|q>-G<rsub|q><around|(|y<rprime|'>|)>=G<rsub|q><around|(|y<rprime|'>|)>*H<around|(|y<rprime|'>|)>*C<rsub|q>>,
-    and <math|C<rsub|q>\<leqslant\>C<rsub|q<rsub|\<flat\>>>> kernelwise; with
-    (1), (2) and <math|<wide|G|~><rsub|\<flat\>>*V<rsub|\<flat\>>*C<rsub|q<rsub|\<flat\>>>=C<rsub|q<rsub|\<flat\>>>-<wide|G|~><rsub|\<flat\>>>
-    (Lemma<nbsp><reference|lem:elementary>) this gives the first bound. Then
-    <math|C<rsup|2>-G<rsup|2>=C*<around|(|C-G|)>+<around|(|C-G|)>*G> gives
-    the second, and <math|<around|\<\|\|\>|C<rsup|\<otimes\>3>-G<rsup|\<otimes\>3>|\<\|\|\>>\<leqslant\><around|\<\|\|\>|C-G|\<\|\|\>>*<around|(|<around|\<\|\|\>|C*<around|\<\|\|\>|<rsup|2>+<around|\<\|\|\>|C|\<\|\|\>>|\<\|\|\>>*G|\<\|\|\>>+<around|\<\|\|\>|G|\<\|\|\>><rsup|2>|)>>
-    pointwise, bounded by <math|12*<around|(|C<rsub|\<flat\>>-<wide|G|~><rsub|\<flat\>>|)>*<around|(|C<rsub|\<flat\>><rsup|2>+C<rsub|\<flat\>>*<wide|G|~><rsub|\<flat\>>+<wide|G|~><rsub|\<flat\>><rsup|2>|)>=12*<around|(|C<rsub|\<flat\>><rsup|3>-<wide|G|~><rsub|\<flat\>><rsup|3>|)>>,
-    gives the third.
-  </proof>
-
-  The killed resolvent <math|<wide|G|~><rsub|\<flat\>>> has mass
-  <math|q<rsub|\<flat\>>\<geqslant\><frac|9|32>*q> and potential
-  <math|V<rsub|\<flat\>>\<geqslant\>0>, so the calculus of
-  Section<nbsp><reference|sec:calculus> applies to it. Masses down to
-  <math|q<rsub|0>/4> only change constants:
-  <math|a<rsub|2><around|(|t|)>\<leqslant\>16*a<rsub|2>*<around|(|4*t|)>>
-  gives <math|a<rsub|2><around|(|t|)>\<leqslant\>16*c<rsub|2>*t<rsup|-\<epsilon\>>>
-  for <math|t\<geqslant\>q<rsub|0>/4>, and<nbsp><eqref|eq:volume> gives
-  <math|<around|\<\|\|\>|\<cal-R\><rsub|t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\><around|(|c<rsub|H>+16|)>*t<rsup|-\<epsilon\>>>
-  there.
-
-  <\theorem>
-    <dueto|Hessians on a complex strip><label|thm:strip> Let
-    <math|\<rho\><rsub|0>=<frac|1|4>>. There is <math|c>, depending only on
-    <math|n>, <math|\<sigma\>>, <math|c<rsub|2>> and <math|c<rsub|p>>, such
-    that for <math|j=1,2>, every <math|q\<geqslant\>q<rsub|0>>, every mesh,
-    every volume<nbsp><eqref|eq:volume>, every real <math|y>, every complex
-    <math|z> with <math|<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<rho\><rsub|0>*r<rsub|q>>
-    and <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>:
-
-    <\equation*>
-      <around|\<\|\|\>|<wide|G|~><rsub|\<flat\>>*<around|\||\<Psi\><rsub|j>*<around|(|q,y+z|)>|\|>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c*<space|0.17em>g<rsub|q><rsup|j>,<space|2em><around|\||<around|\<langle\>|u,\<Psi\><rsub|j>*<around|(|q,y+z|)>*u|\<rangle\>>|\|>\<leqslant\>c*<space|0.17em>g<rsub|q><rsup|j>*<around|\<langle\>|u,<around|(|K<rsub|q>+H<around|(|y|)>|)>*u|\<rangle\>>
-    </equation*>
-
-    for real <math|u>, with <math|<wide|G|~><rsub|\<flat\>>> as in
-    Lemma<nbsp><reference|lem:complex>.
-  </theorem>
-
-  <\proof>
-    The formulas<nbsp><eqref|eq:one-loop-derivatives>
-    and<nbsp><eqref|eq:two-loop> for <math|\<Psi\><rsub|1>> and
-    <math|\<Psi\><rsub|2>> hold on the strip: they are compositions of
-    <math|G<rsub|q><around|(|y<rprime|'>|)>>, <math|C<rsub|q>> and
-    polynomials in <math|y<rprime|'>>, analytic in <math|y<rprime|'>>, and
-    they agree with the real formulas for real <math|y<rprime|'>>. The proofs
-    of Theorem<nbsp><reference|thm:one-loop>(2) and of
-    Theorem<nbsp><reference|thm:two-loop>(1) use the background only through
-    the bounds (F1)\U(F6) and the calculus of
-    Section<nbsp><reference|sec:calculus> (the sandwiches, Hadamard
-    domination, <math|d<rsup|<around|(|2|)>>\<leqslant\>d>, the sunset
-    inequality and the commutation of functions of <math|B<rsub|V>>), all
-    valid for an arbitrary potential. By Lemma<nbsp><reference|lem:complex>
-    the bounds hold for <math|y<rprime|'>> with
-    <math|<around|(|q,V,<wide|G|~>,w|)>> replaced by
-    <math|<around|(|q<rsub|\<flat\>>,V<rsub|\<flat\>>,<wide|G|~><rsub|\<flat\>>,\<lambda\><around|\||y<rprime|'>|\|>|)>>,
-    and the calculus applies to the scalar resolvent
-    <math|<wide|G|~><rsub|\<flat\>>=<around|(|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>|)><rsup|-1>>.
-    The point is that the pairing of Lemma<nbsp><reference|lem:complex>(2)
-    produces exactly the potential <math|V<rsub|\<flat\>>> that kills
-    <math|<wide|G|~><rsub|\<flat\>>>, so absorption at the root
-    (<math|<wide|G|~><rsub|\<flat\>>*V<rsub|\<flat\>>*1\<leqslant\>1>) and
-    the sandwiches survive. The constants of (F2) and (F3) are multiplied by
-    <math|4> or <math|12>; <math|d>, <math|d<rsup|<around|(|2|)>>>,
-    <math|d<rsub|3>> and <math|f> are defined with
-    <math|<wide|G|~><rsub|\<flat\>>> and <math|C<rsub|q<rsub|\<flat\>>>>;
-    <math|\<cal-R\>>, <math|\<cal-R\><rprime|'>> and
-    <math|<wide|G|~><rprime|'>> become <math|\<cal-R\><rsub|q<rsub|\<flat\>>><around|[|V<rsub|\<flat\>>|]>>,
-    <math|\<cal-R\><rsub|q<rsub|\<flat\>>>*<around|[|V<rsub|\<flat\>>/2|]>>
-    and <math|<around|(|q<rsub|\<flat\>>+B<rsub|V<rsub|\<flat\>>/2>|)><rsup|-1>>;
-    <math|a<rsub|2><around|(|q|)>\<leqslant\>a<rsub|2><around|(|q<rsub|\<flat\>>|)>>,
-    with the constants <math|16*c<rsub|2>> and <math|c<rsub|H>+16> of the
-    remark above. The objects at mass <math|q>
-    (<math|\<mu\><rsub|1><around|(|q|)>>, <math|a<rsub|2><around|(|q|)>>,
-    <math|C<rsub|q><rsup|\<otimes\>3>>) enter only through the differences of
-    Lemma<nbsp><reference|lem:complex>(3) and the weight
-    <math|<around|\||\<mu\><rsub|1><around|(|q|)>|\|>\<leqslant\>c*g<rsub|q>*q>.
-    The same case analysis gives the first bound with <math|q<rsub|\<flat\>>>
-    in place of <math|q>, and <math|q<rsub|\<flat\>>\<geqslant\><frac|9|32>*q>.
-    The Hessians are complex symmetric, so the proof of
-    Lemma<nbsp><reference|lem:schur> gives
-    <math|<around|\||<around|\<langle\>|u,\<Psi\>*u|\<rangle\>>|\|>\<leqslant\><around|\<\|\|\>|<wide|G|~><rsub|\<flat\>><around|\||\<Psi\>|\|>|\<\|\|\>><around|\<langle\>|<around|\||u|\|>,<around|(|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>|)><around|\||u|\|>|\<rangle\>>>,
-    and <math|K<rsub|q<rsub|\<flat\>>>+V<rsub|\<flat\>>=K<rsub|2*q<rsub|\<flat\>>>+<frac|1|2>*V\<preceq\>K<rsub|q>+V>;
-    the Markov property and <math|H<around|(|y|)>\<succeq\>V> conclude.
-  </proof>
-
-  <\proposition>
-    <dueto|Third derivatives from the strip><label|prop:cauchy> Let
-    <math|j\<geqslant\>1> and suppose that
-    <math|y<rprime|'>\<mapsto\>\<Psi\><rsub|j>*<around|(|q,y<rprime|'>|)>> is
-    analytic on <math|<around|{|y+z:<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>\<less\>\<rho\><rsub|0>*r<rsub|q>|}>>
-    and that <math|<around|\||<around|\<langle\>|u,\<Psi\><rsub|j>*<around|(|q,y+z|)>*u|\<rangle\>>|\|>\<leqslant\>B*<around|\<langle\>|u,<around|(|K<rsub|q>+H<around|(|y|)>|)>*u|\<rangle\>>>
-    there, for real <math|u>. Then, for real <math|u> and bounded real
-    <math|z>,
-
-    <\equation*>
-      <around|\||\<mathD\><rsup|3>\<cal-A\><rsub|j>*<around|(|q,y|)><around|[|u,u,z|]>|\|>\<leqslant\><frac|<sqrt|3>*B|\<rho\><rsub|0>><around*|(|<frac|\<lambda\>|q>|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>><around|\<langle\>|u,<around|(|K<rsub|q>+H<around|(|y|)>|)>*u|\<rangle\>>.
-    </equation*>
-  </proposition>
-
-  <\proof>
-    The quadratic part <math|\<cal-M\><rsub|j><around|(|q|)>> does not depend
-    on <math|y>, so <math|\<mathD\><rsup|3>\<cal-A\><rsub|j>*<around|[|u,u,z|]>=\<varphi\><rprime|'><around|(|0|)>>
-    with <math|\<varphi\><around|(|\<zeta\>|)>=<around|\<langle\>|u,\<Psi\><rsub|j>*<around|(|q,y+\<zeta\>*z|)>*u|\<rangle\>>>,
-    analytic for <math|<around|\||\<zeta\>|\|>\<less\>\<rho\><rsub|0>*r<rsub|q>/<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>.
-    Cauchy's estimate on the circles of radius
-    <math|R\<less\>\<rho\><rsub|0>*r<rsub|q>/<around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>
-    gives <math|<around|\||\<varphi\><rprime|'><around|(|0|)>|\|>\<leqslant\>B*<around|\<langle\>|u,<around|(|K<rsub|q>+H|)>*u|\<rangle\>>/R>,
-    and <math|r<rsub|q><rsup|-1>=<around|(|3*\<lambda\>/q|)><rsup|1/2>>.
-  </proof>
-
-  <\corollary>
-    <label|cor:L2>(L2) holds for <math|j=1> and <math|j=2>, in the
-    volumes<nbsp><eqref|eq:volume> and for
-    <math|<around|\||r|\|>\<leqslant\>g<rsub|q<rsub|0>>*q<rsub|0>>, with
-    <math|c<rsub|L>> replaced by <math|4*<sqrt|3>*c<rsub|L>>.
-  </corollary>
-
-  <\proof>
-    Theorem<nbsp><reference|thm:strip> and
-    Proposition<nbsp><reference|prop:cauchy>, with
-    <math|B=c*g<rsub|q><rsup|j>>; the Hessians are complex symmetric, so the
-    Schur step at the end of the proof of Theorem<nbsp><reference|thm:strip>
-    gives the form bound required by Proposition<nbsp><reference|prop:cauchy>.
-  </proof>
+  <\remark>
+    <dueto|Complex backgrounds><label|sec:strip> An alternative route to (L2)
+    at orders one and two is to prove the Hessian bounds of
+    Theorems<nbsp><reference|thm:one-loop> and<nbsp><reference|thm:two-loop>
+    on a complex neighbourhood of the real backgrounds, of width proportional
+    to <math|r<rsub|q>>, and to apply Cauchy's formula. It is not needed:
+    (L2) holds at every order by Corollary<nbsp><reference|cor:L1L2>, from
+    the marked majorants of Section<nbsp><reference|sec:tower>, with real
+    backgrounds only.
+  </remark>
 
   <section*|References>
 
@@ -6684,239 +6375,233 @@
 
 <\references>
   <\collection>
-    <associate|F:15|<tuple|14.4|44>>
-    <associate|F:2|<tuple|14.5|45>>
+    <associate|F:15|<tuple|14.4|43>>
+    <associate|F:2|<tuple|14.5|43>>
     <associate|F:C0|<tuple|13.13|33>>
     <associate|F:J|<tuple|7.11|15>>
     <associate|F:K|<tuple|13.15|34>>
-    <associate|F:L4|<tuple|13.19|36>>
+    <associate|F:L4|<tuple|13.19|35>>
     <associate|F:L5coef|<tuple|13.20|36>>
-    <associate|F:P|<tuple|14.3|44>>
+    <associate|F:P|<tuple|14.3|43>>
     <associate|F:Y|<tuple|13.9|32>>
-    <associate|F:alg|<tuple|13.7|32>>
-    <associate|F:bdd|<tuple|13.12|33>>
+    <associate|F:alg|<tuple|13.7|31>>
+    <associate|F:bdd|<tuple|13.12|32>>
     <associate|F:free|<tuple|13.10|32>>
-    <associate|F:ind|<tuple|13.18|36>>
+    <associate|F:ind|<tuple|13.18|35>>
     <associate|F:joint|<tuple|13.8|32>>
-    <associate|F:leg|<tuple|13.21|37>>
-    <associate|F:loc|<tuple|13.11|33>>
-    <associate|F:loop|<tuple|13.17|35>>
+    <associate|F:leg|<tuple|13.21|36>>
+    <associate|F:loc|<tuple|13.11|32>>
+    <associate|F:loop|<tuple|13.17|34>>
     <associate|F:pruitt|<tuple|7.12|15>>
-    <associate|F:qcont|<tuple|13.24|40>>
-    <associate|F:units|<tuple|13.16|35>>
+    <associate|F:qcont|<tuple|13.24|39>>
+    <associate|F:units|<tuple|13.16|34>>
     <associate|F:zero|<tuple|13.14|33>>
     <associate|L:Aq|<tuple|13.5|30>>
-    <associate|L:D|<tuple|11.1|26>>
-    <associate|L:Fmom|<tuple|12.2|28>>
-    <associate|L:KM|<tuple|7.13|16>>
-    <associate|L:L4|<tuple|12.5|29>>
+    <associate|L:D|<tuple|11.1|25>>
+    <associate|L:Fmom|<tuple|12.2|27>>
+    <associate|L:KM|<tuple|7.13|15>>
+    <associate|L:L4|<tuple|12.5|28>>
     <associate|L:Wclose|<tuple|12.4|28>>
     <associate|L:avg|<tuple|13.4|30>>
     <associate|L:avgbound|<tuple|13.1|30>>
-    <associate|L:cell|<tuple|13.3|38>>
+    <associate|L:cell|<tuple|13.3|37>>
     <associate|L:conv|<tuple|12.1|27>>
     <associate|L:dom|<tuple|13.1|29>>
     <associate|L:eta|<tuple|11.1|26>>
     <associate|L:grad|<tuple|11.4|27>>
-    <associate|L:hess|<tuple|11.3|27>>
-    <associate|L:larget|<tuple|13.2|30>>
-    <associate|L:leg|<tuple|13.6|31>>
+    <associate|L:hess|<tuple|11.3|26>>
+    <associate|L:larget|<tuple|13.2|29>>
+    <associate|L:leg|<tuple|13.6|30>>
     <associate|L:mloop|<tuple|12.3|28>>
-    <associate|L:path|<tuple|12.1|28>>
-    <associate|L:per|<tuple|13.3|30>>
-    <associate|L:seamwind|<tuple|13.4|38>>
-    <associate|L:unfold|<tuple|13.2|38>>
-    <associate|L:words|<tuple|11.2|27>>
-    <associate|app:low|<tuple|A|55>>
+    <associate|L:path|<tuple|12.1|27>>
+    <associate|L:per|<tuple|13.3|29>>
+    <associate|L:seamwind|<tuple|13.4|37>>
+    <associate|L:unfold|<tuple|13.2|37>>
+    <associate|L:words|<tuple|11.2|26>>
+    <associate|app:low|<tuple|A|53>>
     <associate|auto-1|<tuple|I|2>>
     <associate|auto-10|<tuple|4|6>>
     <associate|auto-11|<tuple|5|7>>
     <associate|auto-12|<tuple|5|8>>
     <associate|auto-13|<tuple|6|10>>
     <associate|auto-14|<tuple|6|10>>
-    <associate|auto-15|<tuple|7|12>>
+    <associate|auto-15|<tuple|7|11>>
     <associate|auto-16|<tuple|7|12>>
-    <associate|auto-17|<tuple|8|13>>
+    <associate|auto-17|<tuple|8|12>>
     <associate|auto-18|<tuple|9|15>>
     <associate|auto-19|<tuple|8|16>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-20|<tuple|10|16>>
     <associate|auto-21|<tuple|11|17>>
-    <associate|auto-22|<tuple|12|18>>
+    <associate|auto-22|<tuple|12|17>>
     <associate|auto-23|<tuple|13|18>>
-    <associate|auto-24|<tuple|9|19>>
-    <associate|auto-25|<tuple|14|19>>
-    <associate|auto-26|<tuple|10|21>>
-    <associate|auto-27|<tuple|15|21>>
-    <associate|auto-28|<tuple|16|22>>
-    <associate|auto-29|<tuple|17|22>>
+    <associate|auto-24|<tuple|8.1|19>>
+    <associate|auto-25|<tuple|9|19>>
+    <associate|auto-26|<tuple|14|19>>
+    <associate|auto-27|<tuple|10|21>>
+    <associate|auto-28|<tuple|15|21>>
+    <associate|auto-29|<tuple|16|22>>
     <associate|auto-3|<tuple|1|3>>
-    <associate|auto-30|<tuple|10.1|23>>
+    <associate|auto-30|<tuple|17|22>>
     <associate|auto-31|<tuple|18|23>>
     <associate|auto-32|<tuple|19|23>>
-    <associate|auto-33|<tuple|10.1|25>>
-    <associate|auto-34|<tuple|11|26>>
+    <associate|auto-33|<tuple|10.1|24>>
+    <associate|auto-34|<tuple|11|25>>
     <associate|auto-35|<tuple|1|26>>
     <associate|auto-36|<tuple|12|27>>
-    <associate|auto-37|<tuple|2|28>>
-    <associate|auto-38|<tuple|13|29>>
+    <associate|auto-37|<tuple|2|27>>
+    <associate|auto-38|<tuple|13|28>>
     <associate|auto-39|<tuple|13.1|29>>
     <associate|auto-4|<tuple|2|3>>
     <associate|auto-40|<tuple|1|29>>
-    <associate|auto-41|<tuple|2|32>>
-    <associate|auto-42|<tuple|13.2|32>>
-    <associate|auto-43|<tuple|1|32>>
-    <associate|auto-44|<tuple|2|33>>
+    <associate|auto-41|<tuple|2|31>>
+    <associate|auto-42|<tuple|13.2|31>>
+    <associate|auto-43|<tuple|1|31>>
+    <associate|auto-44|<tuple|2|32>>
     <associate|auto-45|<tuple|3|34>>
-    <associate|auto-46|<tuple|13.3|37>>
-    <associate|auto-47|<tuple|III|42>>
-    <associate|auto-48|<tuple|14|42>>
-    <associate|auto-49|<tuple|1|43>>
+    <associate|auto-46|<tuple|13.3|36>>
+    <associate|auto-47|<tuple|III|41>>
+    <associate|auto-48|<tuple|14|41>>
+    <associate|auto-49|<tuple|1|41>>
     <associate|auto-5|<tuple|2|4>>
-    <associate|auto-50|<tuple|15|45>>
-    <associate|auto-51|<tuple|2|46>>
-    <associate|auto-52|<tuple|16|46>>
-    <associate|auto-53|<tuple|17|48>>
-    <associate|auto-54|<tuple|3|48>>
-    <associate|auto-55|<tuple|4|48>>
-    <associate|auto-56|<tuple|18|53>>
-    <associate|auto-57|<tuple|18.1|53>>
-    <associate|auto-58|<tuple|1|53>>
-    <associate|auto-59|<tuple|2|53>>
+    <associate|auto-50|<tuple|15|44>>
+    <associate|auto-51|<tuple|2|44>>
+    <associate|auto-52|<tuple|16|45>>
+    <associate|auto-53|<tuple|17|47>>
+    <associate|auto-54|<tuple|3|47>>
+    <associate|auto-55|<tuple|4|47>>
+    <associate|auto-56|<tuple|18|51>>
+    <associate|auto-57|<tuple|18.1|51>>
+    <associate|auto-58|<tuple|1|52>>
+    <associate|auto-59|<tuple|2|52>>
     <associate|auto-6|<tuple|II|4>>
-    <associate|auto-60|<tuple|3|54>>
-    <associate|auto-61|<tuple|18.2|54>>
-    <associate|auto-62|<tuple|A|55>>
-    <associate|auto-63|<tuple|A.1|55>>
-    <associate|auto-64|<tuple|A.2|56>>
-    <associate|auto-65|<tuple|A.3|58>>
-    <associate|auto-66|<tuple|A.7|60>>
+    <associate|auto-60|<tuple|3|52>>
+    <associate|auto-61|<tuple|18.2|52>>
+    <associate|auto-62|<tuple|A|53>>
+    <associate|auto-63|<tuple|A.1|53>>
+    <associate|auto-64|<tuple|A.2|54>>
+    <associate|auto-65|<tuple|A.4|57>>
     <associate|auto-7|<tuple|3|4>>
     <associate|auto-8|<tuple|4|5>>
     <associate|auto-9|<tuple|3|6>>
-    <associate|bib-FQ|<tuple|FQ|60>>
-    <associate|bib-SG|<tuple|SG|60>>
-    <associate|cor:L1L2|<tuple|10.3|25>>
-    <associate|cor:L2|<tuple|A.7|60>>
-    <associate|cor:profile|<tuple|8.2|17>>
-    <associate|def:class|<tuple|15.1|45>>
+    <associate|bib-FQ|<tuple|FQ|57>>
+    <associate|bib-SG|<tuple|SG|57>>
+    <associate|cor:L1L2|<tuple|10.3|24>>
+    <associate|cor:profile|<tuple|8.2|16>>
+    <associate|def:class|<tuple|15.1|44>>
     <associate|eq:CE|<tuple|3.4|5>>
-    <associate|eq:Z-deterministic|<tuple|15.3|46>>
+    <associate|eq:Z-deterministic|<tuple|15.3|44>>
     <associate|eq:a2|<tuple|1.2|2>>
-    <associate|eq:class-backward|<tuple|15.4|46>>
-    <associate|eq:class-forward|<tuple|15.1|45>>
+    <associate|eq:class-backward|<tuple|15.4|45>>
+    <associate|eq:class-forward|<tuple|15.1|44>>
     <associate|eq:depth-u|<tuple|1.3|3>>
-    <associate|eq:energy-identity|<tuple|16.1|47>>
+    <associate|eq:energy-identity|<tuple|16.1|45>>
     <associate|eq:hierarchy|<tuple|4.1|5>>
     <associate|eq:legendre-identities|<tuple|3.2|5>>
     <associate|eq:legendre-map|<tuple|3.1|5>>
     <associate|eq:logint|<tuple|8.1|16>>
     <associate|eq:one-loop|<tuple|4.4|6>>
-    <associate|eq:one-loop-derivatives|<tuple|A.1|55>>
+    <associate|eq:one-loop-derivatives|<tuple|A.1|53>>
     <associate|eq:quadratic-legendre|<tuple|4.5|6>>
     <associate|eq:scale|<tuple|5.1|8>>
     <associate|eq:second-variations|<tuple|3.5|5>>
-    <associate|eq:selection|<tuple|15.2|45>>
+    <associate|eq:selection|<tuple|15.2|44>>
     <associate|eq:terminal-legendre|<tuple|4.2|6>>
     <associate|eq:theta-second-diff|<tuple|9.1|21>>
     <associate|eq:truncation-defect|<tuple|4.3|6>>
-    <associate|eq:two-loop|<tuple|A.2|56>>
+    <associate|eq:two-loop|<tuple|A.2|54>>
     <associate|eq:volume|<tuple|1.1|2>>
     <associate|eq:wetterich|<tuple|3.3|5>>
     <associate|eq:zeta|<tuple|6.1|10>>
-    <associate|g1:eq:1d|<tuple|7.2|13>>
+    <associate|g1:eq:1d|<tuple|7.2|12>>
     <associate|g1:eq:laplace|<tuple|7.1|12>>
-    <associate|g1:lem:1d|<tuple|7.3|13>>
+    <associate|g1:lem:1d|<tuple|7.3|12>>
     <associate|g1:lem:3d|<tuple|7.5|13>>
     <associate|g1:lem:dilation|<tuple|7.4|13>>
-    <associate|g1:lem:env|<tuple|7.7|14>>
+    <associate|g1:lem:env|<tuple|7.7|13>>
     <associate|g1:lem:reduce|<tuple|7.2|12>>
     <associate|g1:lem:stable|<tuple|7.6|13>>
     <associate|g1:lem:star|<tuple|7.9|14>>
-    <associate|g1:lem:weights|<tuple|7.10|15>>
+    <associate|g1:lem:weights|<tuple|7.10|14>>
     <associate|g1:prop:twosided|<tuple|7.8|14>>
     <associate|g1:thm|<tuple|7.1|12>>
     <associate|lem:TP|<tuple|8.3|17>>
-    <associate|lem:classS|<tuple|8.4|18>>
-    <associate|lem:complex|<tuple|A.4|58>>
+    <associate|lem:classS|<tuple|8.4|17>>
     <associate|lem:defect-identities|<tuple|3.2|5>>
-    <associate|lem:difference|<tuple|16.1|46>>
+    <associate|lem:difference|<tuple|16.1|45>>
     <associate|lem:elementary|<tuple|5.1|7>>
-    <associate|lem:fk|<tuple|5.4|9>>
-    <associate|lem:forward|<tuple|16.2|47>>
+    <associate|lem:fk|<tuple|5.4|8>>
+    <associate|lem:forward|<tuple|16.2|46>>
     <associate|lem:legendre|<tuple|3.1|5>>
-    <associate|lem:propagator|<tuple|17.2|50>>
-    <associate|lem:reference|<tuple|14.1|43>>
+    <associate|lem:propagator|<tuple|17.2|49>>
+    <associate|lem:reference|<tuple|14.1|42>>
     <associate|lem:scale|<tuple|5.3|8>>
     <associate|lem:scale-R|<tuple|5.5|9>>
     <associate|lem:schur|<tuple|5.2|8>>
-    <associate|lem:schur-cont|<tuple|14.2|43>>
-    <associate|lem:selection-limit|<tuple|17.3|50>>
-    <associate|lem:sunset|<tuple|5.6|10>>
-    <associate|lem:terminal-id|<tuple|17.4|51>>
-    <associate|lem:tight|<tuple|17.1|49>>
-    <associate|lem:two-loop-closed|<tuple|A.2|56>>
-    <associate|lem:winding|<tuple|13.22|37>>
+    <associate|lem:schur-cont|<tuple|14.2|42>>
+    <associate|lem:selection-limit|<tuple|17.3|49>>
+    <associate|lem:sunset|<tuple|5.6|9>>
+    <associate|lem:terminal-id|<tuple|17.4|50>>
+    <associate|lem:tight|<tuple|17.1|48>>
+    <associate|lem:two-loop-closed|<tuple|A.2|54>>
+    <associate|lem:winding|<tuple|13.22|36>>
     <associate|part:legendre|<tuple|II|4>>
     <associate|part:statement|<tuple|I|2>>
-    <associate|part:uniqueness|<tuple|III|42>>
-    <associate|prop:cauchy|<tuple|A.6|59>>
+    <associate|part:uniqueness|<tuple|III|41>>
     <associate|prop:counterterms|<tuple|4.1|6>>
-    <associate|prop:curvature|<tuple|16.3|47>>
+    <associate|prop:curvature|<tuple|16.3|46>>
     <associate|prop:masses|<tuple|9.1|20>>
     <associate|prop:zero|<tuple|9.2|20>>
-    <associate|rem:numerics|<tuple|6.4|12>>
-    <associate|rem:scaling|<tuple|1.2|3>>
+    <associate|rem:scaling|<tuple|1.2|4>>
     <associate|rem:status|<tuple|1.3|4>>
-    <associate|sec:L3|<tuple|11|26>>
+    <associate|sec:L3|<tuple|11|25>>
     <associate|sec:L4|<tuple|12|27>>
-    <associate|sec:L5|<tuple|13|29>>
+    <associate|sec:L5|<tuple|13|28>>
     <associate|sec:bounds|<tuple|6|10>>
     <associate|sec:calculus|<tuple|5|7>>
-    <associate|sec:class|<tuple|15|45>>
-    <associate|sec:continuum|<tuple|13.2|32>>
-    <associate|sec:coupling|<tuple|16|46>>
-    <associate|sec:coupling-laws|<tuple|17|48>>
-    <associate|sec:existence|<tuple|4|48>>
+    <associate|sec:class|<tuple|15|44>>
+    <associate|sec:continuum|<tuple|13.2|31>>
+    <associate|sec:coupling|<tuple|16|45>>
+    <associate|sec:coupling-laws|<tuple|17|47>>
+    <associate|sec:existence|<tuple|4|47>>
     <associate|sec:fixedmesh|<tuple|13.1|29>>
     <associate|sec:hierarchy|<tuple|4|5>>
-    <associate|sec:joint|<tuple|13.3|37>>
-    <associate|sec:lattice|<tuple|7|12>>
+    <associate|sec:joint|<tuple|13.3|36>>
+    <associate|sec:lattice|<tuple|7|11>>
     <associate|sec:legendre|<tuple|3|4>>
-    <associate|sec:one-loop|<tuple|A.1|55>>
-    <associate|sec:order-two|<tuple|10.1|25>>
+    <associate|sec:one-loop|<tuple|A.1|53>>
+    <associate|sec:order-two|<tuple|10.1|24>>
     <associate|sec:profiles|<tuple|8|16>>
-    <associate|sec:proof-main|<tuple|18.2|54>>
-    <associate|sec:reference|<tuple|14|42>>
+    <associate|sec:proof-main|<tuple|18.2|52>>
+    <associate|sec:reference|<tuple|14|41>>
     <associate|sec:results|<tuple|1|2>>
-    <associate|sec:scope|<tuple|18|53>>
-    <associate|sec:status|<tuple|18.1|53>>
+    <associate|sec:scope|<tuple|18|51>>
+    <associate|sec:status|<tuple|18.1|51>>
     <associate|sec:strategy|<tuple|2|4>>
-    <associate|sec:strip|<tuple|A.3|58>>
+    <associate|sec:strip|<tuple|A.4|57>>
     <associate|sec:tower|<tuple|10|21>>
-    <associate|sec:two-loop|<tuple|A.2|56>>
+    <associate|sec:two-loop|<tuple|A.2|54>>
     <associate|sec:zero|<tuple|9|19>>
     <associate|t3:arc|<tuple|10.1|22>>
-    <associate|t3:loop|<tuple|8.5|19>>
+    <associate|t3:loop|<tuple|8.5|18>>
     <associate|t3:super|<tuple|8.1|16>>
-    <associate|tab:vertices|<tuple|10.1|23>>
+    <associate|tab:vertices|<tuple|8.1|19>>
     <associate|thm:L|<tuple|6.1|10>>
     <associate|thm:Llim|<tuple|6.2|11>>
     <associate|thm:closure|<tuple|10.2|23>>
-    <associate|thm:joint|<tuple|13.23|40>>
+    <associate|thm:joint|<tuple|13.23|39>>
     <associate|thm:main|<tuple|1.1|3>>
-    <associate|thm:one-loop|<tuple|A.1|55>>
-    <associate|thm:strip|<tuple|A.5|59>>
-    <associate|thm:sync|<tuple|16.4|48>>
-    <associate|thm:two-loop|<tuple|A.3|56>>
+    <associate|thm:one-loop|<tuple|A.1|53>>
+    <associate|thm:sync|<tuple|16.4|46>>
+    <associate|thm:two-loop|<tuple|A.3|55>>
   </collection>
 </references>
 
 <\auxiliary>
   <\collection>
     <\associate|table>
-      <tuple|normal|<surround|<hidden-binding|<tuple>|10.1>||Factors of a
-      loop at order <with|mode|<quote|math>|j>, for
+      <tuple|normal|<surround|<hidden-binding|<tuple>|8.1>||Factors of a loop
+      at order <with|mode|<quote|math>|j>, for
       <with|mode|<quote|math>|i\<less\>j>. T: transfer, R: regenerator. The
       <with|mode|<quote|math>|E> part of <with|mode|<quote|math>|\<mathD\><rsup|2>\<cal-A\><rsub|i>>
       is <with|mode|<quote|math>|\<Psi\><rsub|i>>. For a (T) factor the
@@ -6932,7 +6617,7 @@
       it occurs only at the single scale <with|mode|<quote|math>|q> of
       Section <no-break><specific|screen|<resize|<move|<with|color|<quote|#A0A0FF>|->|-0.3em|>|0em||0em|>><reference|sec:L3>.
       The weight <with|mode|<quote|math>|\<lambda\>> row uses
-      <with|mode|<quote|math>|\<lambda\>*r<rsub|t><rsup|2>=t/3>.>|<pageref|auto-30>>
+      <with|mode|<quote|math>|\<lambda\>*r<rsub|t><rsup|2>=t/3>.>|<pageref|auto-24>>
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>Statement
@@ -7029,27 +6714,27 @@
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Zero-background
       power counting> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24><vspace|0.2fn>
+      <no-break><pageref|auto-25><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Masses from their anchors
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25>>
+      <no-break><pageref|auto-26>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>The
       marked tower and its closure> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|The tower
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27>>
+      <no-break><pageref|auto-28>>
 
       <with|par-left|<quote|2tab>|Transfer along an arc
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-28>>
+      <no-break><pageref|auto-29>>
 
       <with|par-left|<quote|2tab>|The vertex table
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29>>
+      <no-break><pageref|auto-30>>
 
       <with|par-left|<quote|2tab>|Bookkeeping
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -7191,13 +6876,9 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-64>>
 
-      <with|par-left|<quote|1tab>|A.3<space|2spc>Complex backgrounds and the
-      third derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-65>>
-
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-66><vspace|0.2fn>
+      <no-break><pageref|auto-65><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

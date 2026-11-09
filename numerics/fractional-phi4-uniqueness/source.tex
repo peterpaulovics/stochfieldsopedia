@@ -118,9 +118,10 @@ Both are proved (Sections~\ref{sec:lattice}--\ref{sec:L5}) by induction on the o
 \emph{marked tower} of Section~\ref{sec:tower}, built on a profile and transfer calculus
 (Section~\ref{sec:profiles}), a zero-background power counting (Section~\ref{sec:zero}) and
 lattice heat-kernel estimates uniform in the mesh (Section~\ref{sec:lattice}). The basic
-mechanism is the scale lemma (Lemma~\ref{lem:scale}): the diagonal of $C_q-G_q(y)$, which is
-not bounded pointwise uniformly in $y$ and in the mesh, becomes small after one
-application of the killed resolvent. Orders one and two are computed in closed form, and
+mechanism, first seen in the scale lemma (Lemma~\ref{lem:scale}) and made general by the
+profile integration of Section~\ref{sec:profiles}, is that quantities which are not bounded
+pointwise uniformly in $y$ and in the mesh, such as the diagonal of $C_q-G_q(y)$, become small
+after one application of the killed resolvent. Orders one and two are computed in closed form, and
 bounded directly, in Appendix~\ref{app:low} (Theorems~\ref{thm:one-loop}
 and~\ref{thm:two-loop}); they are the model for the induction and serve as its worked
 examples (Section~\ref{sec:order-two}).
@@ -149,9 +150,6 @@ $g_{q_0}=3\lambda m^{-2\epsilon}<g_*$:
 \end{enumerate}
 \end{theorem}
 
-The exponents used in the proof are $\zeta=3/2$ (moments) and $\beta_0=\epsilon/4$ (the
-fractional class), introduced in Sections~\ref{sec:bounds} and~\ref{sec:profiles}; the
-heat-kernel constants $c_p$ of Lemma~\ref{lem:fk} and $c_2$ of \eqref{eq:a2} depend only on $\sigma$.
 The condition $g_{q_0}<g_*$ is a large-mass condition: for fixed $\lambda$ it holds for $m$ large.
 
 \begin{remark}[Scaling and constants]\label{rem:scaling}
@@ -203,17 +201,9 @@ resolvent $G_q(y)$ of the operator killed by the background. All bounds
 are organized so that every factor growing with the background stands to the
 right of a killed resolvent.
 
-Part~\ref{part:legendre} builds the reference. Sections~\ref{sec:legendre}--\ref{sec:calculus}
-set up the hierarchy, its counterterms and the killed-resolvent calculus.
-Section~\ref{sec:bounds} states the field-uniform bounds at every order
-(Theorem~\ref{thm:L}) and the limits of the reference (Theorem~\ref{thm:Llim}); they are
-proved in Sections~\ref{sec:lattice}--\ref{sec:L5} by an induction on the order that
-carries killing profiles, transfer properties and marked majorants, followed by the
-defect bound, kernel moments, and the infinite-volume and continuum limits.
+Part~\ref{part:legendre} builds the reference (Sections~\ref{sec:legendre}--\ref{sec:L5});
 Part~\ref{part:uniqueness} runs the coupling argument and the existence of limits in the
-selected class; Section~\ref{sec:scope} lists what is proved and what is cited, and
-assembles the proof of Theorem~\ref{thm:main}. Appendix~\ref{app:low} treats orders one and
-two in closed form, as worked examples of the induction.
+selected class, and Section~\ref{sec:scope} assembles the proof of Theorem~\ref{thm:main}.
 
 \part{The Legendre reference}\label{part:legendre}
 
@@ -552,8 +542,7 @@ $(-\Delta_h)^\sigma$ is a Bernstein function of the generator of the simple
 random walk, so it generates a Markov jump process $X$ on the lattice, and by
 the Feynman--Kac formula $e^{-\tau B_V}$ has the kernel
 $\mathbb{E}_x[e^{-\int_0^\tau V(X_\varsigma)\mathrm{d}\varsigma};X_\tau =a]$, in the normalization of kernels
-used throughout. On the torus of side $L$ we assume $L^3q_0^{2-\epsilon}\geqslant1$,
-which holds for all large volumes.
+used throughout.
 
 \begin{lemma}[Feynman--Kac bounds]\label{lem:fk}
 There is $c_p$, depending only on $\sigma$, such that for $t\geqslant q_0$ and
@@ -773,31 +762,6 @@ order carry exactly one unpaired background weight $w=\lambda|y|$, whose positio
 factors $V$ that sit on killed lines (Section~\ref{sec:tower}). The defect
 (L3), the moments (L4) and the infinite-volume and continuum statements (L4$'$), (L5)
 follow in Sections~\ref{sec:L3}--\ref{sec:L5}.
-
-\begin{remark}[Complex backgrounds]
-Theorems~\ref{thm:one-loop}, \ref{thm:two-loop} and~\ref{thm:strip} of Appendix~\ref{app:low}
-prove (L1) at orders one and two directly, the latter also on a complex strip, and
-Corollary~\ref{cor:L2} gives (L2) there by Cauchy's formula. The general
-induction below works with real backgrounds only; it gives (L2) from the
-marked majorants of the odd derivatives, without the strip.
-\end{remark}
-
-\begin{remark}[Numerical tests]\label{rem:numerics}
-Before the general proof was available the bounds were tested in a scalar
-model ($n=1$) on one-dimensional lattice tori with singularity index
-$\vartheta=d/s=1.6$ (in the three-dimensional range $[3/2,2)$), for constant,
-random, bump, spike and step backgrounds of size up to $30r_q$ and meshes up
-to $N=384$: $\|\tilde G_q|A_1|\|_{\infty\to\infty}/g_q\leqslant0.9$; the two-loop Hessian
-computed from \eqref{eq:two-loop} satisfies $\|\tilde G_q|\Psi_2|\|_{\infty\to\infty}\leqslant0.85\,g_q^2$
-($N\leqslant256$), also on the complex strip of Theorem~\ref{thm:strip}; and the
-remainder of order at least three satisfies
-$\|(K+A)^{-1}\mathrm{D}_y(\mathcal{D}+S_2)\|_\infty/(r_qg_q^3/q)\leqslant0.1$. At order three
-($\vartheta=1.6$ and $1.8$, $N\leqslant64$) the field-dependent part of the
-coefficient stays below about $0.5\,g_q^3$. The ratios increase slowly with
-$N$ in this one-dimensional analogue (local terms converge only like
-$N^{-1/4}$); uniformity in the mesh comes from the proofs, not from the
-numbers.
-\end{remark}
 
 \section{Lattice estimates}\label{sec:lattice}
 
@@ -1270,24 +1234,49 @@ For $\Theta$: $G\Theta=GK_tC_t\Theta=(I-GH)C_t\Theta$ and $|GH|\leqslant3\tilde 
 lines are $C_t$ and the same bounds hold.
 \end{proof}
 
-\emph{Sizes.} With $\gamma_0:=1$, the vertices have, after one killed resolvent and with
-the weights produced by the pairing below, the following sizes; for each, the loop size
-$s$ and the external size $s_{\rm ext}$ have the same value, because the bounds (E), (Z), (O0),
+\emph{Sizes.} With $\gamma_0:=1$, the sizes of the vertices after one killed resolvent, with
+the weights produced by the pairing of Section~\ref{sec:tower}, are those of
+Table~\ref{tab:vertices}, which also records the role of each factor in the closure. For
+each, the loop size $s$ and the external size $s_{\rm ext}$ have the same value ($\mu_i$ and the
+dressed $\Theta_i$ only have a loop size), because the bounds (E), (Z), (O0),
 (O2) of Section~\ref{sec:tower} hold for every root leg (for an odd vertex, its majorant
 $\bar O^{(\ell)}$ is taken with $\ell$ the root-side loop leg when it is not the root vertex, and with
-$\ell$ the external root leg when it is): $\mu_i$: $\gamma_i$ ($s$ only); dressed $\Theta_i$: $8\gamma_i$ ($s$ only);
-an even vertex $\mathrm D^{2+m}\mathcal A_i(y)$: $c\gamma_ir_t^{-m}$;
-$\mathrm D^4\mathcal A^{(0)}$ (norm $6\lambda$): $2r_t^{-2}$; an odd vertex with weight $V$ at its mark: $\gamma_ir_t^{1-m}$;
-with weight $\lambda$: $\lambda\gamma_ir_t^{1-m}/t=\gamma_ir_t^{-1-m}/3$; with weight $1$ (unpaired): $\gamma_ir_t^{1-m}/t$; the
-tree vertex $\mathsf V$: $6$ with weight $V$, $2r_t^{-2}$ with weight $\lambda$. The only
-external size not in this list is that of an unpaired odd root vertex carrying the mark
-weight $w$ itself, which occurs only in Section~\ref{sec:L3}. Table~\ref{tab:vertices} in
-Section~\ref{sec:tower} collects these sizes with the role of each factor in the closure. A pair of odd
+$\ell$ the external root leg when it is). The only external size of another kind is that of
+the last row, an unpaired odd root vertex carrying the mark
+weight $w$ itself, which occurs only in Section~\ref{sec:L3}. A pair of odd
 vertices with weights $V$ and $\lambda$ has size $\gamma_i\gamma_{i'}r_t^{-m-m'}/3$, the product of the
 unmarked sizes $\gamma_ir_t^{-m}$, $\gamma_{i'}r_t^{-m'}$, because $\lambda r_t^2=t/3$. With $a_2\leqslant c_2g_tr_t^2/t$,
 $\prod\gamma_{i_k}\leqslant c\gamma_{j-1}$ and $D_j\geqslant\sum_kD_{i_k}$, a loop term of $\mathrm D^dS_j$ with all odd vertices
 paired has $a_2\prod s\leqslant c\gamma_j(t)r_t^{2-d}/t$, and one with an unpaired weight-$1$ vertex has
 $a_2\prod s\leqslant c\gamma_j(t)r_t^{3-d}/t^2$.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{lclll}
+factor & role & size & index & source\\
+\hline
+$\mathsf V$, mark weight $V$ & R & $6$ & $k=0$ & order zero\\
+$\mathsf V$, mark weight $\lambda$ & T & $2r_t^{-2}$ & $\Delta=1$ & order zero, Lem.~\ref{lem:TP}(5)\\
+$\mathrm D^4\mathcal A^{(0)}$, local & T & $2r_t^{-2}$ & $\Delta=1$ & Lem.~\ref{lem:TP}(5)\\
+$\mu^{\mathcal A}_i$ & T & $\gamma_i$ & $\Delta=1$ & Prop.~\ref{prop:zero}(M)\\
+dressed $\Theta^{\mathcal A}_i$ & T & $8\gamma_i$ & $\Delta=k_i+2$ & Prop.~\ref{prop:zero}(M), Lem.~\ref{t3:arc}\\
+$Z$ part of even $\mathrm D^{2+m}\mathcal A_i$ & T & $c\gamma_ir_t^{-m}$ & $\Delta=k_i+1$ & (Z)\\
+$E$ part of even $\mathrm D^{2+m}\mathcal A_i$ & R & $\gamma_ir_t^{-m}$ & $k=k_i$ & (E)\\
+odd $\mathrm D^{2+m}\mathcal A_i$, weight $1$ & T & $\gamma_ir_t^{1-m}/t$ & $\Delta=k_i$ & (O0), (O1)\\
+odd $\mathrm D^{2+m}\mathcal A_i$, weight $\lambda$ & T & $\gamma_ir_t^{-1-m}/3$ & $\Delta=k_i$ & (O1)\\
+odd $\mathrm D^{2+m}\mathcal A_i$, weight $V$ & R & $\gamma_ir_t^{1-m}$ & $k=k_i$ & (O2)\\
+line $G_t$ & T & $1/t$ & $\Delta=1$ & Lem.~\ref{lem:TP}(5)\\
+line difference $G_t-C_t$ & R & $3/t$ & $k=0$ & Lem.~\ref{t3:arc}(R)\\
+seam pair $G_t^2-C_t^2$ & R & $3a_2(t)$ & $k=0$ & Lem.~\ref{t3:arc}(R)\\
+odd root vertex, weight $w$ & -- & $\gamma_i(\lambda/q)^{1/2}$ & none & Cor.~\ref{cor:L1L2}
+\end{tabular}
+\caption{Factors of a loop at order $j$, for $i<j$. T: transfer, R: regenerator. The $E$
+part of $\mathrm D^2\mathcal A_i$ is $\Psi_i$. For a (T) factor the transfer constant is at most twice the
+size (Lemma~\ref{t3:arc}); the $Z$ sizes contain the factors $4^n2^{n'}$ of tree majorants
+(Lemma~\ref{lem:classS}(S3)). The last row gives an external size $s_{\rm ext}$ ($3(\lambda/q)^{1/2}$ for $\mathsf V$); it occurs only at
+the single scale $q$ of Section~\ref{sec:L3}. The weight $\lambda$ row uses $\lambda r_t^2=t/3$.}
+\label{tab:vertices}
+\end{table}
 
 \section{Zero-background power counting}\label{sec:zero}
 
@@ -1344,9 +1333,8 @@ $|\mu^{\mathcal A}_j(t)|\leqslant\int_t^\infty bg_u^j\mathfrak l_u^D\mathrm du\l
 
 The anchors are what makes the masses independent of the mesh: at a relevant order
 the value at $q_0$ is fixed and only a finite scale window is integrated, while at an
-irrelevant order the terminal value vanishes and the tail converges. The terminal masses
-$\mu_j(\infty)$ of relevant orders, which need not converge as the mesh tends to zero (for instance
-$\mu_{1,N}(\infty)$ diverges), enter no bound; they appear only at fixed cutoff.
+irrelevant order the terminal value vanishes and the tail converges; no terminal mass of a
+relevant order enters a bound (Section~\ref{sec:results}).
 Constants depend only on $j\epsilon$, $D$ and $b$; in particular not on $m$.
 
 \begin{proposition}[Zero-background power counting]\label{prop:zero}
@@ -1461,7 +1449,7 @@ Let $\kappa=\max_{i<j}k_i+3$.
   with mark weight $1$ or $\lambda$ (by (O1)), or a dressed $\Theta^{\mathcal A}_i$, for which
   $|G_t\Theta|\psi'\leqslant(\delta+3\tilde G_tV)|C_t\Theta|\psi'\leqslant16\gamma_i\psi_{2^{-k_i-2}\min(u,t)}$ by (M) and $\tilde G_tV\psi''\leqslant\psi_t\leqslant\psi''$ for
   a profile $\psi''$ at a scale $\leqslant t$.
-\item[(R)] The unit \emph{regenerates}, $\tilde G_t\widehat{(\cdot)}\leqslant s(B)\|\text{input}\|_\infty\psi_{t,\kappa}$, when $B$ is an $E$ part
+\item[(R)] The unit \emph{regenerates}, $\tilde G_t\widehat{(\cdot)}\leqslant s(B)\|\mathrm{input}\|_\infty\psi_{t,\kappa}$, when $B$ is an $E$ part
   of an even vertex (by (E)) or an odd vertex with mark weight $V$ (by (O2)). So do a
   line difference, $|G_t-C_t|\leqslant3\tilde G_tVC_t$, which maps $\varphi$ to at most $3\|C_t\varphi\|_\infty\psi_t$; a
   line difference followed by any vertex $B$ on the far side,
@@ -1484,41 +1472,13 @@ seam, so its lines are exactly the root-side lines of its vertices.
 \end{proof}
 
 \paragraph{The vertex table}
-Table~\ref{tab:vertices} lists every factor that occurs in a loop of $\mathrm D^dS_j(t,y)$, $i<j$,
+Table~\ref{tab:vertices} (Section~\ref{sec:profiles}) lists every factor that occurs in a loop of $\mathrm D^dS_j(t,y)$, $i<j$,
 with its role along a path to the root, its size, and the change of profile index it
 causes. A factor of type (T) maps an input profile $\psi_{t,k}$ to its size times $\psi_{t,k+\Delta}$,
 where $\Delta$ is the increment in the table (Lemma~\ref{lem:TP}(2)); a factor of type (R) maps a
 bounded input to its size times $\psi_{t,k}$ with the fixed index $k$ shown, whatever the input.
 Sizes are at scale $t$ and include the root-side line; $m$ is the number of derivatives
 beyond the second, $\mathrm D^{2+m}\mathcal A_i$.
-
-\begin{table}[ht]
-\centering\footnotesize
-\begin{tabular}{lclll}
-factor & role & size & index & source\\
-\hline
-$\mathsf V$, mark weight $V$ & R & $6$ & $k=0$ & order zero\\
-$\mathsf V$, mark weight $\lambda$ & T & $2r_t^{-2}$ & $\Delta=1$ & order zero, Lem.~\ref{lem:TP}(5)\\
-$\mathrm D^4\mathcal A^{(0)}$, local & T & $2r_t^{-2}$ & $\Delta=1$ & Lem.~\ref{lem:TP}(5)\\
-$\mu^{\mathcal A}_i$ & T & $\gamma_i$ & $\Delta=1$ & Prop.~\ref{prop:zero}(M)\\
-dressed $\Theta^{\mathcal A}_i$ & T & $8\gamma_i$ & $\Delta=k_i+2$ & Prop.~\ref{prop:zero}(M), Lem.~\ref{t3:arc}\\
-$Z$ part of even $\mathrm D^{2+m}\mathcal A_i$ & T & $c\gamma_ir_t^{-m}$ & $\Delta=k_i+1$ & (Z)\\
-$E$ part of even $\mathrm D^{2+m}\mathcal A_i$ & R & $\gamma_ir_t^{-m}$ & $k=k_i$ & (E)\\
-odd $\mathrm D^{2+m}\mathcal A_i$, weight $1$ & T & $\gamma_ir_t^{1-m}/t$ & $\Delta=k_i$ & (O0), (O1)\\
-odd $\mathrm D^{2+m}\mathcal A_i$, weight $\lambda$ & T & $\gamma_ir_t^{-1-m}/3$ & $\Delta=k_i$ & (O1)\\
-odd $\mathrm D^{2+m}\mathcal A_i$, weight $V$ & R & $\gamma_ir_t^{1-m}$ & $k=k_i$ & (O2)\\
-line $G_t$ & T & $1/t$ & $\Delta=1$ & Lem.~\ref{lem:TP}(5)\\
-line difference $G_t-C_t$ & R & $3/t$ & $k=0$ & Lem.~\ref{t3:arc}(R)\\
-seam pair $G_t^2-C_t^2$ & R & $3a_2(t)$ & $k=0$ & Lem.~\ref{t3:arc}(R)\\
-odd root vertex, weight $w$ & -- & $\gamma_i(\lambda/q)^{1/2}$ & none & Cor.~\ref{cor:L1L2}
-\end{tabular}
-\caption{Factors of a loop at order $j$, for $i<j$. T: transfer, R: regenerator. The $E$
-part of $\mathrm D^2\mathcal A_i$ is $\Psi_i$. For a (T) factor the transfer constant is at most twice the
-size (Lemma~\ref{t3:arc}); the $Z$ sizes contain the factors $4^n2^{n'}$ of tree majorants
-(Lemma~\ref{lem:classS}(S3)). The last row gives an external size $s_{\rm ext}$ ($3(\lambda/q)^{1/2}$ for $\mathsf V$); it occurs only at
-the single scale $q$ of Section~\ref{sec:L3}. The weight $\lambda$ row uses $\lambda r_t^2=t/3$.}
-\label{tab:vertices}
-\end{table}
 
 \paragraph{Bookkeeping}
 The indices and constants of the closure can be read off the table. Every increment is at
@@ -1535,8 +1495,8 @@ integration (P5) costs the factor $1+2^{k_{\rm out}+2}$ and one more index. Henc
 $j$ holds with any $k_j\geqslant(j+d_j)\kappa+1$ and a constant $c_j$ containing the factor
 $2^{j+d_j}(1+2^{(j+d_j)\kappa+2})$ times the constants of the lower orders and the number of
 loop terms. For (O1) the input factor is one of the $v$ vertices, and the change of scale
-in step (C) of the proof below adds one index and the factor $3(t/q)$. These are the
-bounds summarized under \emph{Indices} at the end of the proof.
+in step (C) of the proof below adds one index and the factor $3(t/q)$. All indices and
+constants of the closure therefore depend only on $j\leqslant M+1$, $M$ and the model constants.
 
 \paragraph{Pairing per root}
 Fix the root leg $\ell$ on $B_\star$ and list the odd vertices in the cyclic order starting
@@ -1613,11 +1573,7 @@ $\tilde G_q\circ T\in\mathrm{TP}_{\kappa+1}(3(t/q)b,q)$. The loss $t/q$ is affor
 $\int_q^\infty(t/q)c\gamma_jr_t^{3-d}t^{-2}\mathrm dt\leqslant c\gamma_j(q)r_q^{3-d}/q$ for $d\geqslant3$, and superposition preserves TP
 (Lemma~\ref{lem:TP}(3)). The same change of scale handles an $E$ part at the root of
 $\bar O_S(t)$, so no transfer property of $E$ itself is ever needed.
-
-\emph{Indices.} By the bookkeeping after Table~\ref{tab:vertices}, each step adds at most
-$(j+d_j)\kappa+1\leqslant(2(j+d_j)+2)\kappa+1$ to the index, and the constants are products of the
-sizes in the table with the factors $2^{v+1}$, $1+2^{k_{\rm out}+2}$ and $3(t/q)$; all constants
-depend only on $j$, $M$ and the model constants, and $j\leqslant M+1$.
+The indices and constants are those of the bookkeeping paragraph above.
 \end{proof}
 
 \begin{corollary}[(L1) and (L2)]\label{cor:L1L2}
@@ -1708,7 +1664,7 @@ $|\mathbf i|=\sum_ki_k\leqslant M-1$, so by \eqref{eq:truncation-defect}
 \begin{equation}\label{L:D}
 \mathcal D^{\leqslant M}=-\tfrac12\sum_{n\geqslant1}(-1)^n\sum_{|\mathbf i|\geqslant M}\mathrm{Tr}[GA_{i_1}G\cdots A_{i_n}G]
 \end{equation}
-(order $1+|w|\geqslant M+1$).
+(order $1+|\mathbf i|\geqslant M+1$).
 
 \paragraph{Vertex sizes at scale $q$}
 With the two sizes of Section~\ref{sec:profiles}: the loop size $s(B)$ (between the two loop
@@ -1899,8 +1855,7 @@ holds with the weight $1+(q^{1/s}d(x_1,x_2))^\zeta$ inside the summed measure; u
 (W). (3) Repeat Proposition~\ref{L:hess} with Lemma~\ref{L:mloop} at $u=q$; the factor
 $(2n+3)^{3/2}$ is absorbed by Lemma~\ref{L:words}.
 \end{proof}
-The full $A_j$ is not claimed in this norm: its $\Theta$ part is controlled through
-$C_q\Theta^{\mathcal A}_j$ only. The volume enters only through $a_2$ (the anchors of
+The volume enters only through $a_2$ (the anchors of
 Proposition~\ref{prop:masses} do not depend on it), and Lemmas~\ref{F:pruitt}, \ref{L:KM} hold with the
 torus distance.
 
@@ -2201,8 +2156,7 @@ $|\hat K^h_{j,u}(0)|\leqslant c\gamma_j(u)$. If $j\epsilon\leqslant1$, $\mu^{\ma
 (Proposition~\ref{prop:masses}), with an $h$-independent anchor and a finite window, and
 dominated convergence applies. If $j\epsilon>1$, $\mu^{\mathcal A}_j(t)=-\int_t^{T'}\hat K_{j,u}(0)\,\mathrm du-\int_{T'}^\infty\hat K_{j,u}(0)\,\mathrm du$:
 the window converges by dominated convergence, and the tail is at most
-$c\int_{T'}^\infty\gamma_j(u)\,\mathrm du$, which tends to zero as $T'\to\infty$, uniformly in $h$, because $j\epsilon>1$.
-No terminal mass of a relevant order and no convergence of terminal masses is involved.
+$c\int_{T'}^\infty\gamma_j(u)\,\mathrm du$, which tends to zero as $T'\to\infty$, uniformly in $h$ and $L$, because $j\epsilon>1$.
 
 \emph{Centered kernels.} By Proposition~\ref{prop:masses}(1),
 $C_t\Theta^{\mathcal A}_j(t)=-\int_t^\infty\bigl(C_tK_{j,u}-\hat K_{j,u}(0)C_t\bigr)\mathrm du$. Split at $T'\geqslant t$. On the window,
@@ -2227,12 +2181,6 @@ not use the present lemma. The bounds of the limit hold by Proposition~\ref{prop
 and Lemma~\ref{L:Fmom}, uniformly in $h$ and $L$, and pass to the limit by Fatou's lemma; the
 convergence itself is only claimed with weights $(1+|x|)^\beta$, $\beta<\zeta$, not in $\|\cdot\|_{1,t,\zeta}$.
 \end{proof}
-
-On a fixed torus, the corresponding statement for the masses and centered kernels of [FQ]
-is the second item of \href{fractional-phi4-full-space.tm#lem:reference-consistency}{[FQ, Lemma 8.4]}:
-for fixed $q\geqslant q_0$, $\mu_{j,N}(q)\to\mu_j(q)$ and $C_q\Theta_{j,N}(q)\to C_q\Theta_j(q)$ in $L^1$ (cell
-embedding) and in $\|\cdot\|_{1,q,\zeta'}$ for $\zeta'<\zeta$; it is consistent with Lemma~\ref{F:zero} through
-\eqref{eq:quadratic-legendre}, but is not used here.
 
 \paragraph{Killed convergence}
 A \emph{vertex} is a symmetric kernel $B(x_1,\dots,x_d)$ (a measure; local vertices contain
@@ -2538,23 +2486,16 @@ is Step 2 of Theorem~\ref{F:ind}. For $d=2$, $\Psi_j=-\int_t^\infty[\mathrm D^2S
 $K_u=\mathrm D^2S_j(u,0)$: on the window the two terms are treated separately by (c), and the
 tail by profile integration of the difference and Proposition~\ref{L:Wclose}, as there.
 
-At zero background, the multiplier at zero momentum of $\mathcal M_j$ satisfies
-$\partial_u\mu^{\mathcal A}_j=\hat K_{j,u}(0)$, with $|\hat K_{j,u}(0)|\leqslant\sum_a|K_{j,u}(a)|\leqslant c\gamma_j(u)$ on the torus and on
-$h\mathbb Z^3$, uniformly in $h$ and $L$, by (M) in the proof of Proposition~\ref{prop:zero}. We write
+At zero background we split the scale integrals exactly as in the proof of
+Lemma~\ref{F:zero}, whose tail bounds hold on the torus and on $h\mathbb Z^3$ uniformly in $h$ and $L$,
+with (c) in place of the convergence of the integrand on the window. We write
 $\|F\|_1=u\|C_u\hat F\|_\infty$ for translation-invariant $F$. The anchors of Proposition~\ref{prop:masses}(2)
-are the same on the torus and on $h\mathbb Z^3$. If $j\epsilon\leqslant1$,
-$\mu^{\mathcal A}_j(t)=r^jq_0^{1-j}+\int_{q_0}^t\hat K_{j,u}(0)\,\mathrm du$, a finite window with a volume-independent initial
-value, and $|\mu^{\mathcal A,(L)}_j(t)-\mu^{\mathcal A}_j(t)|\leqslant\int_{q_0}^t\|K^{(L)\natural}_{j,u}-K_{j,u}\|_1\,\mathrm du$.
-If $j\epsilon>1$, the initial value $\mu_j(q_0)=-\int_{q_0}^\infty b_j$ of [FQ, (6.18)] depends on $h$ and $L$ and is
-no anchor; instead $\mu^{\mathcal A}_j(\infty)=0$, so $\mu^{\mathcal A}_j(t)=-\int_t^\infty\hat K_{j,u}(0)\,\mathrm du$. Split at $T'$
-as for $\Theta$ below: on the window, $\int_t^{T'}\|K^{(L)\natural}_u-K_u\|_1\,\mathrm du$ is controlled by (c); each of
-the two tails is at most $c\int_{T'}^\infty g_u^j\mathfrak l_u^{D_j}\,\mathrm du$, which tends to zero as $T'\to\infty$, uniformly in
-$h$ and $L$, because $j\epsilon>1$; we include it in $\tau_j(T')$. The centered part is
-$C_t\Theta^{\mathcal A}_j(t)=-C_t\int_t^\infty(K_u-\hat K_u(0)\delta)\,\mathrm du$ (Proposition~\ref{prop:masses}(1)): on $[t,T']$ use (c) and $\|C_t\|_{L^1((1+|x|)^\beta)}\leqslant c(t)$; the tail on
-$[T',\infty)$ is, on the torus and on $h\mathbb Z^3$, in
-$\mathcal S(c\,t^{-1}\int_{T'}^\infty\gamma_j(u)(t/u)^{\zeta/s}\mathrm du,t)$ by the second-difference argument of
-Proposition~\ref{prop:zero}, so its weighted $L^1$ norm tends to zero as $T'\to\infty$ (Lemma~\ref{L:Fmom}),
-uniformly in $h$ and $L$.
+are the same on the torus and on $h\mathbb Z^3$, so for $j\epsilon\leqslant1$ the window is $[q_0,t]$ and
+$|\mu^{\mathcal A,(L)}_j(t)-\mu^{\mathcal A}_j(t)|\leqslant\int_{q_0}^t\|K^{(L)\natural}_{j,u}-K_{j,u}\|_1\,\mathrm du$.
+For $j\epsilon>1$ (where $\mu^{\mathcal A}_j(\infty)=0$; the initial value $\mu_j(q_0)$ of [FQ, (6.18)] depends on $h$ and $L$
+and is no anchor) and for $C_t\Theta^{\mathcal A}_j$ we split at $T'$: the window $[t,T']$ is controlled by (c), using
+$\|C_t\|_{L^1((1+|x|)^\beta)}\leqslant c(t)$ for $\Theta$, and the tails on $[T',\infty)$, of the mass and of the second-difference
+representation of $\Theta$, are included in $\tau_j(T')$.
 
 Altogether, for the objects of order $j$ on $[q_0,T]$ the relative error is at most
 \[
@@ -2757,8 +2698,7 @@ $y\mapsto\mathcal{A}(y)+\frac12\langle y,K_qy\rangle-\langle K_q\phi,y\rangle$ i
 (2) $\mathrm{D}^2U=K-K(K+A)^{-1}K$ and $K+A\succeq(1-\eta)K$, so $\mathrm D^2U\succeq-\frac\eta{1-\eta}K$, with
 $\eta\leqslant c\,g_q\mathfrak l_q^D$ by the size list of Section~\ref{sec:L3}.
 (3) Proposition~\ref{L:Aq}(1). For the propagator, $\partial_t\mathcal U_{q,t}=\mathcal U_{q,t}\mathsf A_t$ and
-$\|\mathsf A_t\|_{\infty\to\infty}\leqslant(1+cg_t\mathfrak l_t^D)/t$ give, by Gr\"onwall's inequality (or the Dyson series, as in
-Lemma~\ref{lem:propagator}(1)), $\|\mathcal U_{q,t}\|_{\infty\to\infty}\leqslant\exp\int_q^t(1+cg_u\mathfrak l_u^D)\,\mathrm du/u\leqslant
+$\|\mathsf A_t\|_{\infty\to\infty}\leqslant(1+cg_t\mathfrak l_t^D)/t$ give, by Gr\"onwall's inequality, $\|\mathcal U_{q,t}\|_{\infty\to\infty}\leqslant\exp\int_q^t(1+cg_u\mathfrak l_u^D)\,\mathrm du/u\leqslant
 (t/q)\exp\bigl(c\int_{q_0}^\infty g_u\mathfrak l_u^D\,\mathrm du/u\bigr)\leqslant c\,t/q$, the last integral being finite since $\epsilon>0$.
 (4) is (L3) and \eqref{eq:CE}. (5) The tree part of $\mathrm{D}^3\mathcal{A}$ is
 $\sum_x z\cdot\mathrm{D}H[u](x)u$, bounded by $6\lambda\sum_x|y||u|^2|z|\leqslant3(\lambda/q)^{1/2}\|z\|_\infty\langle u,(q+V)u\rangle$; the
@@ -2868,13 +2808,6 @@ $\mathsf A^h_q\to\mathsf A_q$ locally in rows, tightly (Proposition~\ref{F:L5coe
 of $\mathsf A_q$ enters). By Lemma~\ref{F:alg} and dominated convergence the lattice inequalities
 pass to the limit; for $\mathcal E(\dot y)$ use Fatou.
 \end{proof}
-The inequality between inverses is thus reduced to the form bound for
-$\dot y=\mathsf A_qK_q\phi$ and a Cauchy--Schwarz step, at fixed mesh where $\mathcal E(\dot y)<\infty$ is
-trivial; the locality of $\mathsf A_q$ is used only to pass to the continuum. A
-formulation that commutes $\mathsf A_q$ with a spatial cutoff would need $\mathcal E(\dot y)<\infty$ a
-priori in the continuum, which is circular; an alternative would need an $L^2$
-identification of $\mathsf A_q$.
-
 \section{The selected class}\label{sec:class}
 
 We work on $\mathbb{R}^3$ (or on $h\mathbb{Z}^3$ at fixed mesh) with the continuum reference of
@@ -3230,8 +3163,8 @@ Let $g_{q_0}<g_1$ and $\Phi^n\to\Phi$ in $C([q_0,Q];\mathsf Y_\alpha)$ for every
 \begin{proof}
 (1) Since $\partial_t\mathcal U_{q,t}=\mathcal U_{q,t}\mathsf A_t$, the Dyson series
 $\mathcal U_{q,t}=\sum_{m\geqslant0}\int_{q\leqslant s_1\leqslant\cdots\leqslant s_m\leqslant t}\mathsf A_{s_1}\cdots\mathsf A_{s_m}\,\mathrm ds$ converges in $\mathfrak B$, the $m$-th term being
-bounded by $(\int_q^t\|\mathsf A_s\|_{\mathfrak B}\mathrm ds)^m/m!$ with $\|\mathsf A_s\|_{\mathfrak B}\leqslant(1+cg_s\mathfrak l_s^D)/s$, uniformly in $n$; the sum is
-$\leqslant\exp\int_q^t(1+cg_s\mathfrak l_s^D)\mathrm ds/s\leqslant ct/q$. For each $s$, $\mathsf A^n_s=\mathsf A_s(\Phi^n_s)\to\mathsf A_s(\Phi_s)$ locally in rows
+bounded by $(\int_q^t\|\mathsf A_s\|_{\mathfrak B}\mathrm ds)^m/m!$ with $\|\mathsf A_s\|_{\mathfrak B}\leqslant(1+cg_s\mathfrak l_s^D)/s$, uniformly in $n$, so the sum is
+$\leqslant ct/q$ as in Lemma~\ref{lem:reference}(3). For each $s$, $\mathsf A^n_s=\mathsf A_s(\Phi^n_s)\to\mathsf A_s(\Phi_s)$ locally in rows
 (Theorem~\ref{thm:joint}, Propositions~\ref{F:leg}, \ref{F:L5coef}(2)), with rows having $\omega$-moments
 $\leqslant c/s$ uniformly (Proposition~\ref{L:Aq}(2)). Each $m$-fold product converges locally in rows by
 Lemma~\ref{F:alg}, its rows have moments $\leqslant cm^{3/2}\prod_i(c/s_i)$ by Lemma~\ref{L:path}, and dominated
@@ -3405,10 +3338,8 @@ field-uniform Legendre bounds at every order and the limits of the reference
 existence part (Section~\ref{sec:coupling-laws}), the terminal matching, the tightness of the
 records, the passage of the selection identity and the terminal identification
 (Lemmas~\ref{lem:tight}, \ref{lem:propagator}, \ref{lem:selection-limit}
-and~\ref{lem:terminal-id}). The third-derivative bound (L2) follows at every order from the
-marked majorants of Section~\ref{sec:tower}. The explicit one- and two-loop bounds of
-Appendix~\ref{app:low}, and the complex strip of Section~\ref{sec:strip}, which gives an
-alternative proof of (L2) at orders one and two, are not used by the general argument.
+and~\ref{lem:terminal-id}). The explicit one- and two-loop bounds of
+Appendix~\ref{app:low} are not used by the general argument.
 
 \paragraph{Cited, not reproved}
 \begin{enumerate}
@@ -3435,12 +3366,8 @@ alternative proof of (L2) at orders one and two, are not used by the general arg
 Theorem~\ref{thm:L} is the analogue of the coefficient bounds of the sine-Gordon
 account, Sections 16--17, where the boundedness of the cosine makes field-uniform
 bounds automatic; for the quartic interaction they come from the killing by the
-background. The restriction $|r|\leqslant g_{q_0}q_0$ can presumably be removed by absorbing $r$
-in the Gaussian part, which needs a comparison of counterterms for two base masses.
-The smallness of $g_{q_0}$ is a large-mass condition (Remark~\ref{rem:scaling}). At $\sigma=1$ the
-lattice estimates hold with a fixed dilation of scales (Theorem~\ref{g1:thm}), which only
-shifts the profile indices by multiples of $k_*$, as fixed by the index convention of
-Section~\ref{sec:profiles}. Uniqueness is meant in the selected class, not among all
+background. The restriction $|r|\leqslant g_{q_0}q_0$ is discussed after
+Proposition~\ref{prop:counterterms}. Uniqueness is meant in the selected class, not among all
 infinite-volume Gibbs states.
 
 \subsection{Proof of Theorem 1.1}\label{sec:proof-main}
@@ -3509,9 +3436,7 @@ This appendix treats orders one and two explicitly. The coefficients are compute
 closed form and bounded directly with the calculus of Section~\ref{sec:calculus}. The
 general proof of Theorem~\ref{thm:L} does not use these results; they are its lowest
 instances, and Section~\ref{sec:order-two} shows how the closure of the marked tower
-reproduces the case analysis of Theorem~\ref{thm:two-loop}. Subsection~\ref{sec:strip}
-gives an alternative proof of (L2) at orders one and two, by Cauchy's formula on a
-complex strip of backgrounds.
+reproduces the case analysis of Theorem~\ref{thm:two-loop}.
 
 \subsection{One loop}\label{sec:one-loop}
 
@@ -3752,143 +3677,13 @@ two points is either a composite line or is replaced by $\mathcal{R}$. The
 single subgraph that needs its counterterm, the sunset, is handled by
 Lemma~\ref{lem:sunset}.
 
-\subsection{Complex backgrounds and the third derivative}\label{sec:strip}
-
-The third-derivative bound (L2) of Theorem~\ref{thm:L} costs a factor
-$(\lambda/q)^{1/2}\sim r_q^{-1}$ per bounded direction. At every order it follows from
-the marked majorants of Section~\ref{sec:tower}. At orders one and two this
-subsection gives an alternative proof: the Hessian bounds hold on a complex
-neighbourhood of the real backgrounds of width $\rho_0r_q$, and Cauchy's formula
-gives (L2). The background dependence is analytic: $H(y)$
-is a quadratic polynomial in $y$, and every coefficient below is a function
-of the resolvent $G_q(y)$ and of $y$.
-
-\begin{lemma}[Complex backgrounds]\label{lem:complex}
-Let $0<\rho\leqslant\frac14$, let $y$ be real and $z\in(\mathbb{C}^n)^{\Lambda}$ with
-$\|z\|_\infty\leqslant\rho\,r_q$, and $y'=y+z$. Put $V=\lambda|y|^2$, $q_\flat=\frac12q(1-7\rho^2)$,
-$V_\flat=\frac12V+q_\flat$ and $\tilde G_\flat=(K_{q_\flat}+V_\flat)^{-1}=(K_{2q_\flat}+\frac12V)^{-1}$.
-Then $K_q+H(y')$ is invertible and, for $G_q(y')=(K_q+H(y'))^{-1}$, kernelwise:
-\begin{enumerate}
-\item $|G_q(y')|\leqslant\tilde G_\flat$;
-\item $\lambda|y'|^2\leqslant4V_\flat$, $\|H(y')(x)\|\leqslant12V_\flat(x)$,
-  $\|X_u(y')(x)\|\leqslant6\lambda|y'(x)||u(x)|$ and
-  $\lambda^2|y'(x)||y'(a)|\leqslant2\lambda(V_\flat(x)+V_\flat(a))$;
-\item $|C_q-G_q(y')|\leqslant12(C_{q_\flat}-\tilde G_\flat)$,
-  $|C_q^2-G_q(y')^2|\leqslant12(C_{q_\flat}^2-\tilde G_\flat^2)$ and
-  $|C_q^{\otimes3}-G_q(y')^{\otimes3}|\leqslant12(C_{q_\flat}^3-\tilde G_\flat^3)$,
-  the last with pointwise cubes.
-\end{enumerate}
-In $H(y')=\lambda(y'\cdot y'\,I+2y'\otimes y')$ the products are bilinear, without
-conjugation, so $H$ is analytic in $y'$; $|y'|$ is the Hermitian norm and
-$\|\cdot\|$ the operator norm of complex matrices. Kato domination
-(Lemma~\ref{lem:elementary}(4)) applies to $\mathbb{C}^n$-valued functions, identifying
-$\mathbb{C}^n$ with $\mathbb{R}^{2n}$, on which the real matrix $H(y)$ acts blockwise
-and is still $\succeq V$.
-\end{lemma}
-
-\begin{proof}
-(1) Let $G=G_q(y)$ and $\tilde G=(K_q+V)^{-1}$. Since
-$y'\cdot y'-y\cdot y=2y\cdot z+z\cdot z$ and
-$y'\otimes y'-y\otimes y=y\otimes z+z\otimes y+z\otimes z$,
-the multiplication operator $\Delta H=H(y')-H(y)$ satisfies
-$\|\Delta H(x)\|\leqslant b_z(x):=6\lambda|y||z|+3\lambda|z|^2\leqslant6\rho r_q\lambda|y|+\rho^2q$,
-because $3\lambda r_q^2=q$. By Lemma~\ref{lem:elementary}(3) and (1),
-$\|\tilde Gb_z\|_{\infty\to\infty}\leqslant3\rho r_q(\lambda/q)^{1/2}+\rho^2=\sqrt3\rho+\rho^2<\frac12$.
-By Kato domination $|G\Delta Hu|\leqslant\tilde Gb_z|u|$, so the Neumann series
-$G_q(y')=\sum_{k\geqslant0}(-G\Delta H)^kG$ converges in $\infty\to\infty$ norm and
-\[
-|G_q(y')|\leqslant\sum_{k\geqslant0}(\tilde Gb_z)^k\tilde G=(K_q+V-b_z)^{-1}.
-\]
-By the arithmetic--geometric inequality $6\rho r_q\lambda|y|\leqslant\frac12V+18\rho^2\lambda r_q^2=\frac12V+6\rho^2q$,
-so $K_q+V-b_z=K_{2q_\flat}+\frac12V+W$ with $W\geqslant0$, and Feynman--Kac
-monotonicity gives $(K_q+V-b_z)^{-1}\leqslant(K_{2q_\flat}+\frac12V)^{-1}=\tilde G_\flat$.
-(2) $|y'|\leqslant|y|+\rho r_q$ gives $\lambda|y'|^2\leqslant2V+\frac23\rho^2q\leqslant2V+4q_\flat=4V_\flat$.
-The bounds on $H(y')=\lambda(y'\cdot y'\,I+2y'\otimes y')$ and on $X_u(y')$ follow as for real
-backgrounds, and the last is the arithmetic--geometric inequality.
-(3) $C_q-G_q(y')=G_q(y')H(y')C_q$, and $C_q\leqslant C_{q_\flat}$ kernelwise; with (1),
-(2) and $\tilde G_\flat V_\flat C_{q_\flat}=C_{q_\flat}-\tilde G_\flat$ (Lemma~\ref{lem:elementary}) this
-gives the first bound. Then $C^2-G^2=C(C-G)+(C-G)G$ gives the second, and
-$\|C^{\otimes3}-G^{\otimes3}\|\leqslant\|C-G\|(\|C\|^2+\|C\|\|G\|+\|G\|^2)$ pointwise,
-bounded by $12(C_\flat-\tilde G_\flat)(C_\flat^2+C_\flat\tilde G_\flat+\tilde G_\flat^2)=12(C_\flat^3-\tilde G_\flat^3)$,
-gives the third.
-\end{proof}
-
-The killed resolvent $\tilde G_\flat$ has mass $q_\flat\geqslant\frac9{32}q$ and
-potential $V_\flat\geqslant0$, so the calculus of Section~\ref{sec:calculus}
-applies to it. Masses down to $q_0/4$ only change constants: $a_2(t)\leqslant16a_2(4t)$
-gives $a_2(t)\leqslant16c_2t^{-\epsilon}$ for $t\geqslant q_0/4$, and \eqref{eq:volume}
-gives $\|\mathcal{R}_t\|_{\infty\to\infty}\leqslant(c_H+16)t^{-\epsilon}$ there.
-
-\begin{theorem}[Hessians on a complex strip]\label{thm:strip}
-Let $\rho_0=\frac14$. There is $c$, depending only on $n$, $\sigma$, $c_2$ and
-$c_p$, such that for $j=1,2$, every $q\geqslant q_0$, every mesh, every volume
-\eqref{eq:volume}, every real $y$, every complex $z$ with
-$\|z\|_\infty\leqslant\rho_0r_q$ and $|r|\leqslant g_{q_0}q_0$:
-\[
-\|\tilde G_\flat|\Psi_j(q,y+z)|\|_{\infty\to\infty}\leqslant c\,g_q^j,\qquad
-|\langle u,\Psi_j(q,y+z)u\rangle|\leqslant c\,g_q^j\langle u,(K_q+H(y))u\rangle
-\]
-for real $u$, with $\tilde G_\flat$ as in Lemma~\ref{lem:complex}.
-\end{theorem}
-
-\begin{proof}
-The formulas \eqref{eq:one-loop-derivatives} and \eqref{eq:two-loop} for
-$\Psi_1$ and $\Psi_2$ hold on the strip: they are compositions of $G_q(y')$,
-$C_q$ and polynomials in $y'$, analytic in $y'$, and they agree with the real
-formulas for real $y'$. The proofs of Theorem~\ref{thm:one-loop}(2) and of
-Theorem~\ref{thm:two-loop}(1) use the background only through the bounds
-(F1)--(F6) and the calculus of Section~\ref{sec:calculus} (the sandwiches,
-Hadamard domination, $d^{(2)}\leqslant d$, the sunset inequality and the commutation of
-functions of $B_V$), all valid for an arbitrary potential. By
-Lemma~\ref{lem:complex} the bounds hold for $y'$ with $(q,V,\tilde G,w)$
-replaced by $(q_\flat,V_\flat,\tilde G_\flat,\lambda|y'|)$, and the calculus applies to
-the scalar resolvent $\tilde G_\flat=(K_{q_\flat}+V_\flat)^{-1}$. The point is that
-the pairing of Lemma~\ref{lem:complex}(2) produces exactly the potential
-$V_\flat$ that kills $\tilde G_\flat$, so absorption at the root
-($\tilde G_\flat V_\flat1\leqslant1$) and the sandwiches survive. The constants of (F2) and (F3)
-are multiplied by $4$ or $12$; $d$, $d^{(2)}$, $d_3$ and $f$ are defined with
-$\tilde G_\flat$ and $C_{q_\flat}$; $\mathcal{R}$, $\mathcal{R}'$ and $\tilde G'$ become
-$\mathcal{R}_{q_\flat}[V_\flat]$, $\mathcal{R}_{q_\flat}[V_\flat/2]$ and $(q_\flat+B_{V_\flat/2})^{-1}$;
-$a_2(q)\leqslant a_2(q_\flat)$, with the constants $16c_2$ and $c_H+16$ of the remark above.
-The objects at mass $q$ ($\mu_1(q)$, $a_2(q)$, $C_q^{\otimes3}$) enter only through
-the differences of Lemma~\ref{lem:complex}(3) and the weight $|\mu_1(q)|\leqslant cg_qq$. The same case analysis
-gives the first bound with $q_\flat$ in place of $q$, and $q_\flat\geqslant\frac9{32}q$.
-The Hessians are complex symmetric, so the proof of Lemma~\ref{lem:schur}
-gives $|\langle u,\Psi u\rangle|\leqslant\|\tilde G_\flat|\Psi|\|\langle|u|,(K_{q_\flat}+V_\flat)|u|\rangle$, and
-$K_{q_\flat}+V_\flat=K_{2q_\flat}+\frac12V\preceq K_q+V$; the Markov property and $H(y)\succeq V$
-conclude.
-\end{proof}
-
-\begin{proposition}[Third derivatives from the strip]\label{prop:cauchy}
-Let $j\geqslant1$ and suppose that $y'\mapsto\Psi_j(q,y')$ is analytic on
-$\{y+z:\|z\|_\infty<\rho_0r_q\}$ and that
-$|\langle u,\Psi_j(q,y+z)u\rangle|\leqslant B\langle u,(K_q+H(y))u\rangle$ there,
-for real $u$. Then, for real $u$ and bounded real $z$,
-\[
-|\mathrm{D}^3\mathcal{A}_j(q,y)[u,u,z]|\leqslant\frac{\sqrt3B}{\rho_0}\Bigl(\frac{\lambda}{q}\Bigr)^{1/2}
-\|z\|_\infty\langle u,(K_q+H(y))u\rangle .
-\]
-\end{proposition}
-
-\begin{proof}
-The quadratic part $\mathcal{M}_j(q)$ does not depend on $y$, so
-$\mathrm{D}^3\mathcal{A}_j[u,u,z]=\varphi'(0)$ with $\varphi(\zeta)=\langle u,\Psi_j(q,y+\zeta z)u\rangle$,
-analytic for $|\zeta|<\rho_0r_q/\|z\|_\infty$. Cauchy's estimate on the circles of radius
-$R<\rho_0r_q/\|z\|_\infty$ gives $|\varphi'(0)|\leqslant B\langle u,(K_q+H)u\rangle/R$, and
-$r_q^{-1}=(3\lambda/q)^{1/2}$.
-\end{proof}
-
-\begin{corollary}\label{cor:L2}
-(L2) holds for $j=1$ and $j=2$, in the volumes \eqref{eq:volume} and for
-$|r|\leqslant g_{q_0}q_0$, with $c_L$ replaced by $4\sqrt3c_L$.
-\end{corollary}
-
-\begin{proof}
-Theorem~\ref{thm:strip} and Proposition~\ref{prop:cauchy}, with
-$B=cg_q^j$; the Hessians are complex symmetric, so the Schur step at the end of
-the proof of Theorem~\ref{thm:strip} gives the form bound required by
-Proposition~\ref{prop:cauchy}.
-\end{proof}
+\begin{remark}[Complex backgrounds]\label{sec:strip}
+An alternative route to (L2) at orders one and two is to prove the Hessian bounds of
+Theorems~\ref{thm:one-loop} and~\ref{thm:two-loop} on a complex neighbourhood of the real
+backgrounds, of width proportional to $r_q$, and to apply Cauchy's formula. It is not
+needed: (L2) holds at every order by Corollary~\ref{cor:L1L2}, from the marked majorants
+of Section~\ref{sec:tower}, with real backgrounds only.
+\end{remark}
 
 \begin{thebibliography}{9}
 \bibitem{FQ} The massive fractional quartic field in full space, this collection.

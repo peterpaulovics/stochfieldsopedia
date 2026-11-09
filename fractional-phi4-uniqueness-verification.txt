@@ -85,3 +85,8 @@ small text; HTML: 4820 formulas, no errors, no dead links):
 7c68ec87f9e30abdcad37210f8ee82360a295e39308908a4467b5598e9f3f3a1  fractional-phi4-uniqueness.tm
 369c78664498d9c5757e296d1348b8c1d9cd2aa847303243483efac64b86c808  numerics/fractional-phi4-uniqueness/source.tex
 b34101bedac0c59a2b36ae6f1be60d79ea02db255f9a8122432aaaaa23b6b445  fractional-phi4-full-space.tm
+
+Addendum (streamlining, 10 November 2026): 57 pages, stable, no unresolved
+references; HTML 4584 formulas, no MathJax errors, no dead links.
+012ce3cf29f0c3291e6408b8abb2923e95a14591540734bfe6ca24744168e5f2  fractional-phi4-uniqueness.tm
+b934b7e22f0cee7f5471925b99765fc39da556789a6eab4df2084f6cb331c61e  numerics/fractional-phi4-uniqueness/source.tex

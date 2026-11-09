@@ -157,3 +157,17 @@ now state the coefficient asymptotics and mesh convergence (L^1 and
 zeta' < zeta norms); terminal masses "need not converge"; Theorem 7.6 range;
 chi_q via the lattice sup; Lemma 15.1 reduced to a remark; Theorem 2.1 states
 the lattice convention. Re-audit: accept; numbering of cited results unchanged.
+
+Streamlining pass (10 November 2026). Redundant material removed with no
+change to any statement: the complex-strip section of Appendix A (Lemma on
+complex backgrounds, strip theorem, Cauchy proposition, Corollary (L2) at
+orders one and two), superseded by Corollary cor:L1L2 at every order; the
+label sec:strip now marks a short remark; two remarks of Section 6
+(complex backgrounds, numerical tests); duplicated size list, indices
+paragraph, status and roadmap prose; the zero-background part of the
+winding lemma now reuses the split of Lemma F:zero; one propagator bound
+cites Lemma lem:reference(3). Formula typo fixed in (L:D) (word weight).
+Section 1 now says the basic mechanism is first seen in the scale lemma and
+made general by profile integration. Independent diff check: no statement
+changed, every shortened proof covered by the cited result, no dangling
+reference. 57 pages (was 60).
