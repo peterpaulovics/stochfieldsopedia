@@ -1,0 +1,61 @@
+/* stochfieldsopedia.css: colours and blocks of the stochfieldsopedia
+   digests on top of max-html.css (loaded first). The palette follows the
+   PDF style package stochfieldsopedia.ts: accent #8c1c13. */
+:root { --strong: #8c1c13; --link: #8c1c13; --frame: #d9c3bd;
+        --current-fg: #8c1c13; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --strong: #e8a598; --link: #e8a598;
+                                    --frame: #6b4a44; --current-fg: #f0b8ab; }
+}
+:root[data-theme="dark"] { --strong: #e8a598; --link: #e8a598;
+                           --frame: #6b4a44; --current-fg: #f0b8ab; }
+
+/* Sans-serif font of the website (Source Sans Pro, SIL Open Font License),
+   for the header of the entry page. */
+@font-face { font-family: 'Source Sans Pro'; font-weight: 400; font-style: normal;
+             src: url('fonts/SourceSansPro-Regular.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'Source Sans Pro'; font-weight: 700; font-style: normal;
+             src: url('fonts/SourceSansPro-Bold.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'Source Sans Pro'; font-weight: 400; font-style: italic;
+             src: url('fonts/SourceSansPro-It.otf') format('opentype'); font-display: swap; }
+
+/* Header of the entry page: logo on the left, text left aligned. */
+.sfo-header { display: flex; align-items: center; gap: 1.6rem; text-align: left;
+              font-family: 'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif;
+              margin: 1em 0 2.5em; }
+.sfo-logo img { width: 11rem; height: auto; display: block; }
+/* the logo is transparent: no white background (max-html gives images one in dark mode) */
+:root img.sfo-logo-img, :root .sfo-header .sfo-logo img { background: none; }
+.sfo-head-text { flex: 1; }
+.sfo-title { font-size: 2.6em; font-weight: 700; color: var(--strong);
+             letter-spacing: .01em; line-height: 1.1; }
+.sfo-subtitle { font-size: 1.3em; color: var(--muted); margin: .2em 0 .8em; }
+.sfo-authors { font-size: 1.1em; font-weight: 700; }
+:root { --muted: #5a5a5a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --muted: #a9a6a0; } }
+:root[data-theme="dark"] { --muted: #a9a6a0; }
+@media (max-width: 600px) { .sfo-header { flex-direction: column; align-items: flex-start; } }
+
+/* key-result: rule on the left and a tinted background (palette-tint). */
+.key-result, .framed-note { border-left: 3px solid var(--strong);
+              background: color-mix(in srgb, var(--strong) 6%, transparent);
+              padding: .4em 1em; margin: 1em 0; }
+.key-result .theorem { border: none; padding: 0; margin: 0; }
+
+/* The accent colour of the PDF style reaches the HTML as <font color>
+   (bold TOC entries): follow the theme instead. */
+font[color="#8c1c13"] { color: var(--strong); }
+
+/* data-table: rules above and below the header and at the end. */
+table { border-collapse: collapse; }
+
+/* Link back to the entry page, at the top of each account. */
+.sfo-back { font-size: .9em; margin: 0 0 1.5em; }
+.sfo-back a::before { content: "\2190\00a0"; }
+
+/* Framed note: ragged right, so that the grant number is not split. */
+.framed-note p { text-align: left; }
+
+/* What's new: as on the author's website, a thin grey rule on the left. */
+.whats-new-item { margin: 1.2em 0; padding-left: .9em; border-left: 2px solid var(--muted); }
+.whats-new-item p { margin: .25em 0; }

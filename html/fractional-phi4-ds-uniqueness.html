@@ -1,0 +1,1112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>Uniqueness of the fractional quartic field from the
+    Dyson&ndash;Schwinger equation</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-back">
+      <a href="index.html">Stochfieldsopedia</a>
+    </div>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+    </div>
+    <table class="title-block" style="margin-bottom: 2em">
+      <tr>
+        <td><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 168.2%"><strong>Uniqueness of the fractional quartic
+            field from the Dyson&ndash;Schwinger equation</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 129.7%"><strong>Scale filtering, selection and a
+            quantitative renormalized equation at large
+            mass</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><i>10 November 2026</i></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+    <div style="margin-top: 2em; margin-bottom: 0.5em; margin-left: 60px; margin-right: 60px">
+      <p style="margin-bottom: 0.5em">
+        <font style="font-size: 84.1%"><strong>Abstract</strong></font>
+      </p>
+    </div>
+    <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
+      <p>
+        <font style="font-size: 84.1%">Let \(\nu\) be a translation-invariant law of a vector
+        field on \(\mathbb{R}^3\) with local moments, a candidate for the
+        massive fractional quartic field. We filter \(\nu\) along the
+        total-mass scale of the companion construction: the filtered process
+        is the observation \((q - m^2) \varphi + B_{q - m^2}\) of the field,
+        that is \(\varphi\) seen through white noise of variance \((q -
+        m^2)^{- 1}\). For every such measure this process solves the forward
+        equation of the companion accounts with its own innovation Brownian
+        motion, its force is a martingale, and the force at every scale is
+        identified by an integration-by-parts identity. Combined with the
+        Legendre reference potential and the uniqueness theorem of the
+        companion uniqueness account, and assuming It&ocirc;'s formula for the
+        reference force along the filtered process, this gives a
+        characterization of the full-space fractional quartic field at large
+        mass: \(\nu\) is that field if and only if it satisfies the
+        Dyson&ndash;Schwinger equation at scale \(T\), with the interaction
+        regularized by the reference force, up to an error that is \(o (1 /
+        T)\) uniformly over tests of resolution \(T\) in a weighted \(L^1\)
+        norm; equivalently, the forecast error at scale \(T\) is \(o (1 / T)\)
+        in a weighted supremum norm. The rate \(1 / T\) matches the growth of
+        the propagator; the quartic field meets it with a polynomial margin
+        \(T^{3 / 2 - \ell \varepsilon}\), which is positive exactly because
+        \(\ell \varepsilon > 3 / 2\). Whether the Dyson&ndash;Schwinger
+        equation with a mollified cubic suffices is reduced to a quantitative
+        form of that equation together with a regularization-independence
+        statement, as for the sine&ndash;Gordon field above \(4 \pi\).</font>
+      </p>
+    </div>
+    <div class="max-toc">
+      <div class="max-toc-title">
+        Contents
+      </div>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">1<span style="margin-left: 1em"></span>Question and results</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-1">1</a>
+      </p>
+      <p>
+        What is proved and what is imported <span style="margin-left: 5mm"></span> <a href="#auto-2">2</a>
+      </p>
+      <p>
+        Why the regulator is the reference one <span style="margin-left: 5mm"></span> <a href="#auto-3">2</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Notation and
+        hypotheses</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-4">2</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Scale filtering and the field
+        equation at every scale</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-5">3</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>Reduction to the selected
+        class</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">4</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The quantitative renormalized
+        equation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">6</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Remarks</font></b> <span style="margin-left: 5mm"></span>
+        <a href="#auto-8">8</a>
+      </p>
+      <p>
+        From the mollifier to the reference regularization <span style="margin-left: 5mm"></span>
+        <a href="#auto-9">8</a>
+      </p>
+      <p>
+        Synchronous coupling and the mass counterterm <span style="margin-left: 5mm"></span> <a
+        href="#auto-10">8</a>
+      </p>
+      <p>
+        Scope <span style="margin-left: 5mm"></span> <a href="#auto-11">8</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">8</a>
+      </p>
+    </div>
+    <h2 id="auto-1"><a id="fu:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
+    <p>
+      The <a href="fractional-phi4-full-space.html">construction account</a>, cited as <a href="fractional-phi4-full-space.html">[FQ]</a>,
+      builds translation-invariant full-space limits of the lattice fractional
+      quartic laws. The <a href="fractional-phi4-uniqueness.html">uniqueness account</a>, cited as <a href="fractional-phi4-uniqueness.html">[FQU]</a>,
+      proves that at large mass these limits coincide: a selected class of
+      forward&ndash;backward records has at most one law, the lattice scale
+      processes converge to it, and the lattice laws converge to a single
+      full-space law <a href="fractional-phi4-uniqueness.html#thm:main">[FQU, Theorem 1.1]</a>, which we denote
+      \(\nu_{\text{FQ}}\). Here we start from a measure \(\nu\) known only
+      through an integration-by-parts equation, and ask whether it is
+      \(\nu_{\text{FQ}}\). The strategy is that of the <a href="sine-gordon-ds-fbsde.html">sine&ndash;Gordon
+      companion</a>, cited as <a href="sine-gordon-ds-fbsde.html">[DS]</a>: filter \(\nu\) along the
+      scales, identify the force at every scale by the equation, reduce
+      membership in the selected class to a single terminal condition, and
+      close it with a quantitative form of the equation.
+    </p>
+    <p>
+      We fix \(n < \infty\) components, \(3 / 4 < \sigma \leqslant 1\), \(s =
+      2 \sigma\), \(\varepsilon = 2 - 3 / s \in (0, 1 / 2]\), a coupling
+      \(\lambda > 0\), a mass \(m > 0\) with \(q_0 = m^2\), the finite mass
+      parameter \(r\) of <a href="fractional-phi4-full-space.html">[FQ]</a> with \(|r| \leqslant g_{q_0} q_0\),
+      and the depth \(M = \ell - 1\) of the Legendre reference with \(\ell
+      \varepsilon > 3 / 2\) <a href="fractional-phi4-uniqueness.html#eq:depth-u">[FQU, (1.3)]</a>. As in <a href="fractional-phi4-uniqueness.html">[FQU]</a>,
+      \(\gamma = 3 \lambda\), \(r_q = (q / \gamma)^{1 / 2}\), \(g_q = \gamma
+      q^{- \varepsilon}\), \(\mathfrak{l}_q = \log (2 + q / q_0)\) and
+      \(\varkappa_q = g_q^{\ell} \mathfrak{l}_q^D\). The large-mass condition
+      is \(g_{q_0} = 3 \lambda m^{- 2 \varepsilon}\) small. We work in full
+      space \(\mathbb{R}^3\).
+    </p>
+    <div class="key-result">
+      <div class="theorem">
+        <p style="margin-top: 1em">
+          <strong class="enunciation-name">Theorem <class style="font-style: normal">1.1</class>. </strong><i><class
+          style="font-style: normal"><strong>(The fractional quartic field from the
+          Dyson&ndash;Schwinger equation) </strong></class><a id="fu:thm:main"></a>Let
+          \(\nu\) be a translation-invariant probability measure on
+          \(\mathcal{D}' (\mathbb{R}^3 ; \mathbb{R}^n)\) satisfying the moment
+          Hypothesis <a href="#fu:hyp:M">2.1</a>, and let \(\Phi\) be its scale filtering
+          (Definition <a href="#fu:def:filtering">3.1</a>).</i>
+        </p>
+        <div style="margin-bottom: 1em">
+          <i><ol>
+            <li>
+              <p>
+                The process \(\Phi\) solves the forward equation of <a href="fractional-phi4-full-space.html">[FQ]</a>
+                with a cylindrical Brownian motion of its own filtration, its
+                force is a martingale, and the force at every scale is
+                identified by the field equation of \(\nu\) (Propositions <a
+                href="#fu:prop:forward">3.4</a>, <a href="#fu:prop:martingale">3.5</a>, Theorem <a href="#fu:thm:scale">3.6</a>).
+              </p>
+            </li>
+            <li>
+              <p>
+                Let \(g_{q_0} < g_1\), the constant of <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU, Lemma
+                14.1]</a> below which the Legendre reference is defined. Then
+                the following are equivalent, the implication from the first
+                to the third assuming It&ocirc;'s formula for the reference
+                (Hypothesis <a href="#fu:hyp:ito">4.2</a>): \(\nu\) satisfies the
+                quantitative renormalized equation of Hypothesis <a href="#fu:hyp:QDS">5.1</a>;
+                it satisfies it with the error \(\delta (T) \leqslant Cr_T
+                \varkappa_T\); the record of its scale filtering lies in the
+                selected class <a href="fractional-phi4-uniqueness.html#def:class">[FQU, Definition 15.1]</a> (Theorem <a
+                href="#fu:thm:qds">5.3</a>).
+              </p>
+            </li>
+            <li>
+              <p>
+                If moreover \(g_{q_0} < g_{\ast}\), the constant of <a href="fractional-phi4-uniqueness.html#thm:main">[FQU,
+                Theorem 1.1]</a> (where \(g_{\ast} \leqslant g_1\) <a href="fractional-phi4-uniqueness.html#sec:proof-main">[FQU,
+                Section 18.2]</a>), these conditions are also equivalent to
+                \(\nu = \nu_{\text{FQ}}\).
+              </p>
+            </li>
+          </ol></i>
+        </div>
+      </div>
+    </div>
+    <p>
+      <div style="display: inline">
+        <a id="auto-2"></a>
+      </div>
+      <h5>What is proved and what is imported.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Item 1 is proved here for every measure with the moments of Hypothesis
+        <a href="#fu:hyp:M">2.1</a>. Items 2 and 3 use the Legendre reference of <a href="fractional-phi4-uniqueness.html#sec:reference">[FQU,
+        Section 14]</a> through its bounds <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU, Lemma 14.1]</a> and
+        <a href="fractional-phi4-uniqueness.html#L:Aq">[FQU, Proposition 13.5]</a>, the deterministic consequence <a
+        href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a> of the selection identity, and the uniqueness
+        theorem <a href="fractional-phi4-uniqueness.html#thm:main">[FQU, Theorem 1.1]</a>. One estimate, the propagator
+        bound in the polynomially weighted norms of <a href="fractional-phi4-full-space.html#sec:weights">[FQ, Section
+        7.1]</a> (Lemma <a href="#fu:lem:propagator">4.1</a>), is the weighted form of <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU,
+        Lemma 14.1]</a> and is proved here as in <a href="fractional-phi4-full-space.html#eq:propagator">[FQ, (7.12)]</a>.
+        It&ocirc;'s formula for the continuum reference force \(f_q (\Phi_q)\)
+        along the filtered process is assumed (Hypothesis <a href="#fu:hyp:ito">4.2</a>):
+        <a href="fractional-phi4-uniqueness.html">[FQU]</a> derives its backward equation inside the selected
+        class from the selection identity, and uses It&ocirc;'s formula only
+        at finite mesh; the smoothness of the continuum reference in the field
+        that the formula needs is not stated there. Only the implication from
+        the quantitative equation to the selected class uses it.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-3"></a>
+      </div>
+      <h5>Why the regulator is the reference one.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The cubic Wick power of the free field is not a random distribution
+        for any \(3 / 4 < \sigma \leqslant 1\): its covariance kernel behaves
+        like \(|x|^{- 3 (3 - s)}\), which is not locally integrable when \(s
+        \leqslant 2\). In <a href="fractional-phi4-full-space.html">[FQ]</a> the endpoint cubic appears only
+        through a renormalized correlation insertion <a href="fractional-phi4-full-space.html#prop:tested-eom">[FQ, Proposition
+        10.5]</a>, and a Dyson&ndash;Schwinger equation with a mollified cubic
+        defines the interaction only after averaging. This is the situation of
+        the sine&ndash;Gordon field above \(4 \pi\) <a href="sine-gordon-ds-fbsde.html#ds:sec:renorm">[DS, Section
+        11]</a>, and the remedy is the same: the closing hypothesis
+        regularizes the interaction by the reference force of <a href="fractional-phi4-uniqueness.html">[FQU]</a>
+        at the scale of observation. Section <a href="#fu:sec:remarks">6</a> explains what
+        separates it from the mollified equation.
+      </div>
+    </p>
+    <h2 id="auto-4"><a id="fu:sec:notation"></a>2<span style="margin-left: 1em"></span>Notation and hypotheses<span
+    style="margin-left: 1em"></span></h2>
+    <p>
+      The operators are those of <a href="fractional-phi4-full-space.html#sec:scales">[FQ, Section 4]</a> on
+      \(\mathbb{R}^3\): for \(q \geqslant q_0\),
+    </p>
+    <center>
+      \(\displaystyle K_q = q + (- \Delta)^{\sigma}, \quad C_q = K_q^{- 1},
+      \quad C = C_{q_0}, \quad
+\mathcal{R}_q = q - q_0, \quad Q_q = C - C_q,
+      \quad J_q =\mathcal{R}_q C_q,
+\quad \dot{Q}_q = C_q^2 .\)
+    </center>
+    <p>
+      They are Fourier multipliers; \(C_q\), \(Q_q\), \(J_q\) and
+      \(\dot{Q}_q\) have positive kernels, with tails at most \(C |z|^{- 3 -
+      s}\). Since \(K_q -\mathcal{R}_q = K_{q_0}\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="fu:eq:identities"></a>\(\displaystyle K_{q_0} C_q = 1 - J_q,
+        \qquad Q_q =\mathcal{R}_q CC_q, \qquad Q_q K_{q_0} =
+J_q . \)</td>
+        <td align="right">(2.1)</td>
+      </tr>
+    </table>
+    <p>
+      For \(0 \leqslant \alpha \leqslant \alpha_{\ast}\) we use the weights
+      \(w_x (y) = (1 + |y - x|^2 / \ell_0^2)^{- \alpha / 2}\) of <a href="fractional-phi4-full-space.html#sec:weights">[FQ,
+      Section 7.1]</a>, with the length \(\ell_0\) of <a href="fractional-phi4-full-space.html">[FQ]</a> and
+      the exponent \(\alpha_{\ast}\) of <a href="fractional-phi4-uniqueness.html">[FQU]</a>, and the norms
+      \(\|a\|_{w_x^3} = \sup_y w_x (y)^3  |a (y) |\). Fix \(0 < \alpha
+      \leqslant \alpha_{\ast}\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">2.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(Moments) </strong></class><a id="fu:hyp:M"></a>There
+        is \(a < 3 / 2\) such that, for every compactly supported smooth
+        \(\chi\) and every \(p < \infty\), \(\mathbb{E}_{\nu} \| \chi \varphi
+        \|_{C^{- a}}^p < \infty\).</i>
+      </p>
+    </div>
+    <p>
+      By translation invariance the bound is uniform over translates of
+      \(\chi\). The measure \(\nu_{\text{FQ}}\) satisfies the hypothesis with
+      \(a = 3 / 4 + \kappa\), by the quartic exponential bound of <a href="fractional-phi4-full-space.html#intro:main">[FQ,
+      Theorem 2.1]</a>, since \(3 / 4 < 3 / 2\). Note \(3 / 2 < 2 \sigma\), so
+      \(a < 2 \sigma\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">2.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Dyson&ndash;Schwinger equation)
+        </strong></class><a id="fu:hyp:DS"></a>Let \(\rho_j\) be a smooth approximate
+        identity, \(\varphi_j = \rho_j \varphi\), and let \(\mu_j\) be real
+        numbers. Put \(F_j (\varphi) = - (\lambda | \varphi_j |^2 \varphi_j +
+        \mu_j \varphi_j)\). For every cylindrical \(G\) and compactly
+        supported smooth \(h\), the limit \(\ell_h (G) = \lim_{j \to \infty}
+        \mathbb{E}_{\nu} [G (\varphi) \langle h, F_j
+(\varphi) \rangle]\)
+        exists and</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="fu:eq:DS"></a>\(\displaystyle \mathbb{E}_{\nu}
+            [\mathrm{D}_h G (\varphi)] =\mathbb{E}_{\nu} [G (\varphi)
+\langle
+            h, K_{q_0} \varphi \rangle] - \ell_h (G) . \)</td>
+            <td align="right">(2.2)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p>
+      Cylindrical functions are smooth bounded functions, with bounded
+      derivatives, of finitely many pairings with compactly supported smooth
+      tests. The limit is taken after the average, and no random cubic is
+      assumed. For every \(\nu\) with Hypothesis <a href="#fu:hyp:M">2.1</a> write
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="fu:eq:ell-nu"></a>\(\displaystyle \ell^{\nu}_h (G)
+        =\mathbb{E}_{\nu} [G (\varphi) \langle h, K_{q_0} \varphi
+\rangle -
+        \mathrm{D}_h G (\varphi)], \)</td>
+        <td align="right">(2.3)</td>
+      </tr>
+    </table>
+    <p>
+      so that <class style="font-style: normal">(<a href="#fu:eq:DS">2.2</a>)</class> reads \(\ell^{\nu} =
+      \ell\). The main theorem does not use Hypothesis <a href="#fu:hyp:DS">2.2</a>; it
+      enters the identification of Theorem <a href="#fu:thm:scale">3.6</a> and the remarks of
+      Section <a href="#fu:sec:remarks">6</a>.
+    </p>
+    <h2 id="auto-5"><a id="fu:sec:filtering"></a>3<span style="margin-left: 1em"></span>Scale filtering and the field
+    equation at every scale<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">3.1</class>. </strong><i><a
+        id="fu:def:filtering"></a>Let \(B\) be a cylindrical Brownian motion on \(L^2
+        (\mathbb{R}^3 ; \mathbb{R}^n)\), independent of \(\varphi \sim \nu\).
+        The <em>scale filtering</em> of \(\nu\) is</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="fu:eq:filtering"></a>\(\displaystyle P_q =\mathcal{R}_q
+          \varphi + B_{\mathcal{R}_q}, \qquad \Phi_q = C_q P_q = J_q
+\varphi +
+          C_q B_{\mathcal{R}_q}, \qquad q \geqslant q_0, \)</td>
+          <td align="right">(3.1)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>with the filtration \(\mathcal{F}_q = \sigma (P_t : q_0 \leqslant t
+        \leqslant q)\).</i>
+      </p>
+    </div>
+    <p>
+      This is the realization of <a href="fractional-phi4-full-space.html#sec:exact-flow">[FQ, Section 5]</a>, used there for
+      the lattice laws, here for an arbitrary endpoint law. In particular
+      \(\Phi_{q_0} = 0\), and the noise \(C_q B_{\mathcal{R}_q}\) has
+      covariance \(\mathcal{R}_q C_q^2\), which is the conditional covariance
+      of the Gaussian scale path given its endpoint.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">3.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Conditional structure) </strong></class><a id="fu:lem:conditional"></a>For
+        \(t \leqslant q\), \(P_t - (\mathcal{R}_t /\mathcal{R}_q) P_q =
+        B_{\mathcal{R}_t} - (\mathcal{R}_t
+/\mathcal{R}_q) B_{\mathcal{R}_q}\)
+        is a Brownian bridge independent of \(\varphi\), of
+        \(B_{\mathcal{R}_q}\) and of the increments of \(B\) after
+        \(\mathcal{R}_q\). Hence the past \(\mathcal{F}_q\) is conditionally
+        independent of \(\varphi\) and of the future given \(P_q\), the
+        process is Markov, and \(\mathbb{E} [\varphi \mid \mathcal{F}_q]
+        =\mathbb{E} [\varphi \mid P_q]\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>The endpoint cancels in the displayed
+      difference, which is a Brownian bridge of \(B\) on \([0,
+      \mathcal{R}_q]\); such a bridge is independent of \(B_{\mathcal{R}_q}\)
+      and of later increments, and \(\varphi\) is independent of \(B\). The
+      past is therefore a function of \(P_q\) and of a variable independent of
+      \(\varphi\), of \(P_q\) and of the future increments.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">3.3</class>. </strong><i><a
+        id="fu:def:force"></a>The forecast and the force of the filtered process are</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="fu:eq:force"></a>\(\displaystyle \psi_q =\mathbb{E}
+          [\varphi \mid \mathcal{F}_q], \qquad F_q = K_q  (\psi_q -
+\Phi_q),
+          \)</td>
+          <td align="right">(3.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>so that \(\psi_q = \Phi_q + C_q F_q\), the convention of <a href="fractional-phi4-full-space.html#sec:exact-flow">[FQ,
+        Section 5]</a>.</i>
+      </p>
+    </div>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">3.4</class>.
+        </strong><i><class style="font-style: normal"><strong>(Forward equation)
+        </strong></class><a id="fu:prop:forward"></a>Assume Hypothesis <a href="#fu:hyp:M">2.1</a>. The
+        innovation \(W_q = P_q - \int_{q_0}^q \psi_r \mathrm{d} r\) is a
+        cylindrical Brownian motion of \((\mathcal{F}_q)\), with increments
+        independent of the past, and</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="fu:eq:forward"></a>\(\displaystyle \mathrm{d} \Phi_q =
+            C_q^2 F_q \mathrm{d} q + C_q \mathrm{d} W_q, \qquad
+\Phi_{q_0} =
+            0. \)</td>
+            <td align="right">(3.3)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(W\) is adapted, with continuous paths.
+      For \(p \leqslant q\) and bounded \(\mathcal{F}_p\)-measurable \(\xi\),
+      \(W_q - W_p = (B_{\mathcal{R}_q} - B_{\mathcal{R}_p}) + \int_p^q
+      (\varphi -
+\psi_r) \mathrm{d} r\). The first term is independent of
+      \(\mathcal{F}_p \vee \sigma (\varphi)\), and \(\mathbb{E} [\xi (\varphi
+      - \psi_r)] = 0\) for \(r \geqslant p\) by the definition of \(\psi_r\),
+      tested against compactly supported smooth functions; the moments come
+      from Hypothesis <a href="#fu:hyp:M">2.1</a>. So \(W\) is a continuous martingale
+      with the quadratic variation of \(B\), hence a Brownian motion by
+      L&eacute;vy's theorem. Finally \(\mathrm{d} (C_q P_q) = - C_q^2 P_q
+      \mathrm{d} q + C_q \psi_q \mathrm{d} q +
+C_q \mathrm{d} W_q\) and \(K_q
+      \psi_q - P_q = K_q  (\psi_q - \Phi_q) = F_q\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">3.5</class>.
+        </strong><i><class style="font-style: normal"><strong>(The force is a martingale)
+        </strong></class><a id="fu:prop:martingale"></a>Assume Hypothesis <a href="#fu:hyp:M">2.1</a>. For
+        \(q \leqslant T\) and every compactly supported smooth \(h\),
+        \(\mathbb{E} [\langle h, F_T \rangle \mid \mathcal{F}_q] = \langle h,
+        F_q
+\rangle\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Lemma <a href="#fu:lem:conditional">3.2</a> and the
+      independence of the increments, \(\mathbb{E} [P_T \mid \mathcal{F}_q] =
+      P_q + (T - q) \psi_q\), so \(\psi_q -\mathbb{E} [\Phi_T \mid
+      \mathcal{F}_q] = (1 - (T - q) C_T) \psi_q -
+C_T P_q = C_T  (K_q \psi_q -
+      P_q) = C_T F_q\), since \(K_T - (T - q) = K_q\). Applying \(K_T\) to
+      \(\mathbb{E} [\psi_T - \Phi_T \mid \mathcal{F}_q]\) gives the
+      claim.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">3.6</class>. </strong><i><class
+        style="font-style: normal"><strong>(Field equation at every scale) </strong></class><a id="fu:thm:scale"></a>Assume
+        Hypothesis <a href="#fu:hyp:M">2.1</a>. Let \(q_0 < t_1 < \cdots < t_k = q\), let
+        \(g = g (P_{t_1}, \ldots, P_{t_k})\) be cylindrical in each argument,
+        and put \(G (\varphi) =\mathbb{E} [g \mid \varphi]\). Then \(G\) is
+        cylindrical and, for every compactly supported smooth \(h\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="fu:eq:scale"></a>\(\displaystyle \mathbb{E} [g \langle
+          h, F_q \rangle] = \ell^{\nu}_h (G) . \)</td>
+          <td align="right">(3.4)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>The identity extends to directions \(h = C_T h'\), \(T \geqslant
+        q_0\), with \(h'\) compactly supported and smooth. Under Hypothesis <a
+        href="#fu:hyp:DS">2.2</a>, for compactly supported \(h\), \(\mathbb{E} [g \langle
+        h, F_q \rangle] = \lim_j \mathbb{E} [g \langle h, F_j
+(\varphi)
+        \rangle]\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Since \(K_q \Phi_q = P_q =\mathcal{R}_q
+      \varphi + B_{\mathcal{R}_q}\) and \(K_q -\mathcal{R}_q = K_{q_0}\),
+      \(K_q  (\varphi - \Phi_q) = K_{q_0} \varphi - B_{\mathcal{R}_q}\). As
+      \(g\) is \(\mathcal{F}_q\)-measurable,
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [g \langle h, F_q \rangle] =\mathbb{E} [g
+      \langle h, K_q (\varphi -
+\Phi_q) \rangle] =\mathbb{E} [g \langle h,
+      K_{q_0} \varphi \rangle]
+-\mathbb{E} [g \langle h, B_{\mathcal{R}_q}
+      \rangle] .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Conditionally on \(\varphi\), the arguments of \(g\) are Gaussian with
+      \(\text{Cov}  (B_{\mathcal{R}_{t_i}}, B_{\mathcal{R}_q})
+      =\mathcal{R}_{t_i}\) times the identity, so integration by parts gives
+      \(\mathbb{E} [g \langle h, B_{\mathcal{R}_q} \rangle \mid \varphi] =
+      \sum_i
+\mathcal{R}_{t_i} \mathbb{E} [\mathrm{D}_h^{(i)} g \mid
+      \varphi]\), where \(\mathrm{D}^{(i)}\) differentiates the \(i\)-th
+      argument. Since \(P_{t_i} =\mathcal{R}_{t_i} \varphi +
+      B_{\mathcal{R}_{t_i}}\), the right side is \(\mathrm{D}_h G (\varphi)\),
+      which proves <class style="font-style: normal">(<a href="#fu:eq:scale">3.4</a>)</class>. For \(h = C_T
+      h'\), approximate by \(\chi_R C_T h'\) with cut-offs \(\chi_R\): the
+      kernels of \(C_T\) and \(K_{q_0} C_T\) decay like \(|z|^{- 3 - s}\), and
+      Hypothesis <a href="#fu:hyp:M">2.1</a> controls the tails of both sides. The last
+      statement is <class style="font-style: normal">(<a href="#fu:eq:DS">2.2</a>)</class> applied to \(G\),
+      for compactly supported \(h\). In the extension, \(K_{q_0} C_T = I
+      -\mathcal{R}_T C_T\) consists of the identity and a positive kernel with
+      the same tails.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      At a single scale this is the field equation <a href="fractional-phi4-full-space.html#eq:nelson-noise">[FQ, (5.3)]</a>
+      with Nelson's noise, derived there for the lattice laws and here for an
+      arbitrary measure: the force at scale \(q\) has, against the past, the
+      averages of the interaction term of the equation of \(\nu\).
+    </p>
+    <h2 id="auto-6"><a id="fu:sec:reduction"></a>4<span style="margin-left: 1em"></span>Reduction to the selected
+    class<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let \(g_{q_0} < g_1\) and let \(U_q\), \(f_q = - \mathrm{D} U_q\),
+      \(A_q\) and the force defect \(\mathcal{P}f_q\) be the continuum
+      reference objects of <a href="fractional-phi4-uniqueness.html#sec:reference">[FQU, Section 14]</a>, defined on fields
+      of growth at most \(\alpha_{\ast}\) by <a href="fractional-phi4-uniqueness.html#thm:Llim">[FQU, Theorem 6.2]</a>.
+      Recall \(C_q \mathrm{D}^2 U_q = A_q A\) and \(A_q  (K_q + A) = I\) from
+      <a href="fractional-phi4-uniqueness.html#L:Aq">[FQU, Proposition 13.5]</a>, with \(A\) the Legendre Hessian.
+      Along the filtered process define the force error and the forecast error
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="fu:eq:RZ"></a>\(\displaystyle R_q = F_q - f_q (\Phi_q),
+        \qquad Z_q = C_q R_q, \)</td>
+        <td align="right">(4.1)</td>
+      </tr>
+    </table>
+    <p>
+      and the propagator \(\partial_t \mathcal{U}_{q, t} =\mathcal{U}_{q, t}
+      A_t (\Phi_t)\), \(\mathcal{U}_{q, q} = I\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">4.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(Weighted propagator) </strong></class><a id="fu:lem:propagator"></a>Let
+        \(g_{q_0} < g_1\) and \(0 < \alpha \leqslant \alpha_{\ast}\).
+        Pathwise, for every continuous path in \(Y_{\alpha}\) and uniformly in
+        \(x \in \mathbb{R}^3\), \(\|\mathcal{U}_{q, t} \|_{w_x^3 \to w_x^3}
+        \leqslant Ct / q\) for \(t \geqslant q \geqslant q_0\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By <a href="fractional-phi4-uniqueness.html#L:Aq">[FQU, Proposition
+      13.5(1)]</a> the Neumann series \(A_t = \sum_{j \geqslant 0} (- \bar{G} 
+      \bar{A}_c)^j  \bar{G}\) converges on the weighted spaces of <a href="fractional-phi4-full-space.html#sec:weights">[FQ,
+      Section 7.1]</a> with weight order at most \(\zeta / 2 \geqslant 3
+      \alpha\). The term \(j = 0\) is the killed resolvent, dominated by
+      \(C_t\) by Kato's inequality. By <a href="fractional-phi4-full-space.html#lem:weighted-resolvents">[FQ, Lemma 7.1]</a>, the
+      \(w_x^3\) operator norms of the free and killed resolvents are at most
+      \((t - c \ell_0^{- s})^{- 1}\), on \(h\mathbb{Z}^3\) and, by <a href="fractional-phi4-uniqueness.html#thm:Llim">[FQU,
+      Theorem 6.2]</a> and Fatou's lemma as in the proof of <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU,
+      Lemma 14.1]</a>, on \(\mathbb{R}^3\). The leading term is exactly \(1 /
+      t\) because the weight enters through a barrier, so constants in the
+      comparison of weights only affect \(c \ell_0^{- s}\); a Schur bound with
+      Peetre's constant \(2^{3 \alpha / 2}\) would give only \(c / t\). By the
+      proof of <a href="fractional-phi4-uniqueness.html#L:Aq">[FQU, Proposition 13.5(2)]</a>, the terms \(j
+      \geqslant 1\) have weighted row moments at most \(cg_t
+      \mathfrak{l}_t^{D_1} / t\). Hence \(\|A_t \|_{w_x^3 \to w_x^3} \leqslant
+      (1 + \eta_t) / t\) with \(\int^{\infty} \eta_t \mathrm{d} t / t <
+      \infty\), and Gronwall's inequality for \(\partial_t \mathcal{U}_{q, t}
+      =\mathcal{U}_{q, t} A_t\) gives the bound. This is the argument of <a
+      href="fractional-phi4-full-space.html#eq:propagator">[FQ, (7.12)]</a> and of <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU, Lemma 14.1(3)]</a> in the
+      weighted norm.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">4.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(It&ocirc;'s formula for the
+        reference) </strong></class><a id="fu:hyp:ito"></a>Along the filtered process
+        <class style="font-style: normal">(<a href="#fu:eq:forward">3.3</a>)</class>, tested against compactly
+        supported smooth functions, \(\mathrm{d} f_q (\Phi_q) = (\partial_q
+        f_q + \frac{1}{2} \text{Tr} (C_q^2
+\mathrm{D}^2 f_q) + \mathrm{D} f_q
+        [C_q^2 F_q]) (\Phi_q) \mathrm{d} q +
+\mathrm{D} f_q (\Phi_q) C_q
+        \mathrm{d} W_q\).</i>
+      </p>
+    </div>
+    <p>
+      This is the continuum counterpart of the finite-mesh computation of <a
+      href="fractional-phi4-uniqueness.html">[FQU]</a>; it needs two continuous field derivatives of \(f_q\) on
+      the weighted spaces and a finite trace term, which holds since \(4
+      \sigma > 3\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">4.3</class>.
+        </strong><i><class style="font-style: normal"><strong>(Everything but the selection
+        identity) </strong></class><a id="fu:prop:reduction"></a>Let \(\nu\) be translation
+        invariant with Hypothesis <a href="#fu:hyp:M">2.1</a>, and \(g_{q_0} < g_1\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              The record \((\Phi, Z, W)\) satisfies <a href="fractional-phi4-uniqueness.html#eq:class-forward">[FQU, (15.1)]</a>
+              and the requirements 1, 2 and 4 of <a href="fractional-phi4-uniqueness.html#def:class">[FQU, Definition
+              15.1]</a>.
+            </p>
+          </li>
+          <li>
+            <p>
+              Assume Hypothesis <a href="#fu:hyp:ito">4.2</a> and \(\mathbb{E} \|Z_T
+              \|_{w_0^3} < \infty\) for arbitrarily large \(T\), the norm
+              being as in Lemma <a href="#fu:lem:defect">5.2</a>. Then \(Z_q\) is a
+              weighted-bounded function for every \(q\),
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="fu:eq:Z"></a>\(\displaystyle \mathrm{d} Z_q =
+                - (A_q Z_q + C_q \mathcal{P}f_q (\Phi_q)) \mathrm{d} q
+                +
+\mathrm{d} \mathcal{M}_q \)</td>
+                <td align="right">(4.2)</td>
+              </tr>
+            </table>
+            <p>
+              with a martingale \(\mathcal{M}\), and for \(q \geqslant q_0\)
+              and compactly supported smooth \(h\) the limit \(\Lambda_q (h) =
+              \lim_{T \to \infty} \mathbb{E} [\langle h, \mathcal{U}_{q,
+              T}
+Z_T \rangle \mid \mathcal{F}_q]\) exists in \(L^1\), and
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="fu:eq:selection-defect"></a>\(\displaystyle \langle h, Z_q
+                \rangle = \Lambda_q (h) +\mathbb{E} [\int_q^{\infty} \langle
+                h,
+\mathcal{U}_{q, t} C_t \mathcal{P}f_t (\Phi_t) \rangle
+                \mathrm{d} t \mid
+\mathcal{F}_q], \)</td>
+                <td align="right">(4.3)</td>
+              </tr>
+            </table>
+            <p>
+              the integral converging absolutely. If \(\Lambda \equiv 0\), the
+              record lies in the selected class of <a href="fractional-phi4-uniqueness.html#def:class">[FQU, Definition
+              15.1]</a>. Conversely, if the selection identity holds for
+              almost every \(q\), then the assumption of this item holds and
+              \(\Lambda \equiv 0\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Forward equation.</em> Writing \(F =
+      f + R\) and \(C_q^2 R = C_q Z\) in <class style="font-style: normal">(<a href="#fu:eq:forward">3.3</a>)</class>
+      gives <a href="fractional-phi4-uniqueness.html#eq:class-forward">[FQU, (15.1)]</a> with \(B = W\). The backward equation
+      <class style="font-style: normal">(<a href="#fu:eq:Z">4.2</a>)</class> is derived below, once \(Z\) is
+      known to be a function.
+    </p>
+    <p>
+      <em>Requirements.</em> (1) The construction is translation covariant, so
+      the record is jointly stationary; \(W\) is Brownian with independent
+      future increments by Proposition <a href="#fu:prop:forward">3.4</a>. (2) \(\Phi_{q_0} =
+      0\). The operator \(J_q\) smooths by \(2 \sigma\), so by Hypothesis <a
+      href="#fu:hyp:M">2.1</a> \(J_q \varphi\) is locally H&ouml;lder continuous of order
+      \(2 \sigma - a - 0 > 0\), with moments of every order, continuously in
+      \(q\); the Gaussian part \(C_q B_{\mathcal{R}_q}\) is continuous in
+      \((q, x)\) since \(\sigma > 3 / 4\). Stationarity turns local moments
+      into weighted supremum moments of every order on compact scale
+      intervals, so \(\Phi\) has growth at most \(\alpha\) for every \(\alpha
+      > 0\). (4) As \(q \to \infty\), \(J_q \varphi \to \varphi\) and the
+      covariance \(\mathcal{R}_q C_q^2\) of the noise tends to zero in local
+      trace norm on \(H^{- \rho}\), \(\rho > 3 / 2\), by dominated
+      convergence; hence \(\Phi_q \to \varphi\) in probability, locally in
+      \(H^{- \rho}\) for every \(\rho > 3 / 2\), using \(a < 3 / 2\).
+    </p>
+    <p>
+      <em>The forecast error is a function.</em> Write \(y_q = \Phi_q + C_q
+      f_q (\Phi_q)\); this is the Legendre coordinate of \(\Phi_q\), and <a
+      href="fractional-phi4-uniqueness.html#L:leg">[FQU, Proposition 13.6(2)]</a> bounds it by \(\sum |\mathfrak{D}| 
+      | \Phi_q |\) with a kernel \(\mathfrak{D}\) having weighted moments, so
+      it is a continuous field with weighted moments, and \(Z_q = \psi_q -
+      y_q\). Under the assumption of item 2, \(\psi_q =\mathbb{E} [\psi_T \mid
+      \mathcal{F}_q]\) and \(\psi_T = Z_T + y_T\) give, for each \(h\) of the
+      countable family of Lemma <a href="#fu:lem:defect">5.2</a> and almost surely
+      simultaneously, \(| \langle h, \psi_q \rangle | \leqslant \mathbb{E} [|
+      \langle h, \psi_T
+\rangle | \mid \mathcal{F}_q] \leqslant \int |h|
+      w_0^{- 3} \mathrm{d}
+x\mathbb{E} [\| \psi_T \|_{w_0^3} \mid
+      \mathcal{F}_q]\); the supremum over \(h\) shows that \(\psi_q\), hence
+      \(Z_q\), is a weighted-bounded function for every \(q \leqslant T\), on
+      which \(\mathcal{U}_{q, t}\) acts.
+    </p>
+    <p>
+      <em>Backward equation.</em> By Proposition <a href="#fu:prop:martingale">3.5</a>, \(F\) is a
+      martingale, and Hypothesis <a href="#fu:hyp:ito">4.2</a> gives, with \(\mathcal{P}f =
+      \partial_q f + \frac{1}{2} \text{Tr}  (C_q^2 \mathrm{D}^2 f)
+      +
+\mathrm{D} f [C_q^2 f]\) and \(\mathrm{D} f = - \mathrm{D}^2 U\),
+      \(\mathrm{d} R = (-\mathcal{P}f + \mathrm{D}^2 UC_q^2 R) \mathrm{d} q
+      +
+\mathrm{d} N\), which is <a href="fractional-phi4-uniqueness.html#eq:class-backward">[FQU, (15.4)]</a>. Then \(\mathrm{d}
+      Z = - C_q^2 R \mathrm{d} q + C_q \mathrm{d} R = - (C_q -
+      C_q
+\mathrm{D}^2 UC_q) Z \mathrm{d} q - C_q \mathcal{P}f \mathrm{d} q +
+      C_q
+\mathrm{d} N\), and \(C_q - C_q \mathrm{D}^2 UC_q = C_q - A_q AC_q =
+      A_q K_q C_q = A_q\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Variation of constants.</em> By <class style="font-style: normal">(<a href="#fu:eq:Z">4.2</a>)</class>,
+      \(\mathrm{d} (\mathcal{U}_{q, t} Z_t) = -\mathcal{U}_{q, t} C_t
+      \mathcal{P}f_t
+\mathrm{d} t +\mathcal{U}_{q, t} \mathrm{d}
+      \mathcal{M}_t\); tested against \(h\), the martingale part is a true
+      martingale on \([q, T]\): by Lemma <a href="#fu:lem:propagator">4.1</a> it is dominated by
+      \(C (T / q)  \int |h (x) |  (\mathbb{E}[\| \psi_T \|_{w_x^3} \mid
+      \mathcal{F}_t]
++ \sup_{u \leqslant T} \|y_u \|_{w_x^3}) \mathrm{d} x\)
+      plus deterministic terms, which is of class (D) since conditional
+      expectations of an integrable variable are uniformly integrable over
+      stopping times. By <a href="fractional-phi4-uniqueness.html#lem:reference">[FQU, Lemma 14.1(3)&ndash;(4)]</a>, \(|
+      \langle h, \mathcal{U}_{q, t} C_t \mathcal{P}f_t \rangle |
+      \leqslant
+\|h\|_{L^1} cr_t \varkappa_t / q\) deterministically, and
+      \(r_t \varkappa_t\) is integrable because \(\ell \varepsilon > 3 / 2\).
+      Letting \(T \to \infty\) in the identity on \([q, T]\) gives the
+      existence of \(\Lambda\) and <class style="font-style: normal">(<a href="#fu:eq:selection-defect">4.3</a>)</class>.
+      If \(\Lambda \equiv 0\), this is the selection identity <a href="fractional-phi4-uniqueness.html#eq:selection">[FQU,
+      (15.2)]</a> at every \(q\), and <a href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a> makes \(Z\)
+      bounded on compact scale intervals; it is adapted, so its tested
+      histories are continuous and adapted, which completes requirement 3.
+      Conversely, if the selection identity holds for almost every \(q\), <a
+      href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU, (15.3)]</a> gives \(\|Z_T \|_{\infty} \leqslant cr_T
+      \varkappa_T\) for almost every \(T\), which is the assumption of item 2,
+      and \(|\mathbb{E}[\langle h, \mathcal{U}_{q, T} Z_T \rangle \mid
+      \mathcal{F}_q] |
+\leqslant c \|h\|_{L^1}  (T / q) r_T \varkappa_T \to
+      0\) along almost every \(T\); since the limit \(\Lambda_q (h)\) exists,
+      it vanishes for every \(q\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-7"><a id="fu:sec:qds"></a>5<span style="margin-left: 1em"></span>The quantitative renormalized
+    equation<span style="margin-left: 1em"></span></h2>
+    <p>
+      The selection identity needs the terminal identification against the
+      transported tests \(\mathcal{U}_{q, T}^{\ast} h\), at resolution \(T\),
+      and these grow like \(T / q\) (Lemma <a href="#fu:lem:propagator">4.1</a>). We therefore
+      state the field equation at scale \(T\) in the forecast norm, with an
+      error that beats this growth. For \(T \geqslant q_0\) let
+      \(\mathcal{K}_T\) be the set of random tests \(k = \sum_{i \leqslant N}
+      \xi_i h_i\), with \(\xi_i\) cylindrical functions of \((P_r)_{r
+      \leqslant T}\) as in Theorem <a href="#fu:thm:scale">3.6</a>, compactly supported
+      smooth \(h_i\), and \(\int |k (x) | w_0 (x)^{- 3} \mathrm{d} x \leqslant
+      1\) almost surely. For such \(k\), with \(G_{\xi} =\mathbb{E} [\xi \mid
+      \varphi]\), put
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="fu:eq:defect"></a>\(\displaystyle \mathfrak{d}_T (k) =
+        \sum_{i \leqslant N} (\mathbb{E}[G_{\xi_i} \langle C_T
+h_i, K_{q_0}
+        \varphi \rangle] -\mathbb{E}[\mathrm{D}_{C_T h_i}
+        G_{\xi_i}]
+-\mathbb{E}[\xi_i \langle C_T h_i, f_T (\Phi_T) \rangle]),
+        \)</td>
+        <td align="right">(5.1)</td>
+      </tr>
+    </table>
+    <p>
+      the defect of the field equation of \(\nu\) in the direction \(C_T
+      h_i\), with the interaction replaced by the reference force at scale
+      \(T\) evaluated on the observation.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">5.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(Quantitative renormalized equation)
+        </strong></class><a id="fu:hyp:QDS"></a>\(\delta (T) = \sup_{k \in \mathcal{K}_T}
+        |\mathfrak{d}_T (k) |\) satisfies \(\lim \inf_{T \to \infty} T \delta
+        (T) = 0\).</i>
+      </p>
+    </div>
+    <p>
+      The tests are weighted \(L^1\) functions at resolution \(T\), smoothed
+      once by \(C_T\): the norm is far weaker than smoothness. The factor
+      \(T\) compensates the growth of the propagator.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">5.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(The defect is the forecast error) </strong></class><a
+        id="fu:lem:defect"></a>Assume Hypothesis <a href="#fu:hyp:M">2.1</a> and \(g_{q_0} < g_1\). For
+        \(k \in \mathcal{K}_T\), \(\mathfrak{d}_T (k) =\mathbb{E} \langle k,
+        Z_T \rangle\), and \(\delta (T) =\mathbb{E} \|Z_T \|_{w_0^3} \in [0,
+        \infty]\), the norm being the supremum of \(| \langle h, Z_T \rangle
+        |\) over compactly supported smooth \(h\) with \(\int |h| w_0^{- 3}
+        \leqslant 1\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Theorem <a href="#fu:thm:scale">3.6</a> in the
+      direction \(C_T h_i\), \(\mathbb{E} [G_{\xi} \langle C_T h, K_{q_0}
+      \varphi \rangle] -\mathbb{E}
+[\mathrm{D}_{C_T h} G_{\xi}] =\mathbb{E}
+      [\xi \langle C_T h, F_T \rangle]\), so \(\mathfrak{d}_T (k) =\mathbb{E}
+      \langle k, C_T (F_T - f_T) \rangle =\mathbb{E}
+\langle k, Z_T \rangle\).
+      One inequality in the second claim is immediate. For the other, take a
+      countable family \(D\) of compactly supported smooth functions, dense in
+      the unit ball of \(L^1 (w_0^{- 3} \mathrm{d} x)\), finite subfamilies
+      \(D_n \uparrow D\), and a measurable choice \(k = \pm h\), \(h \in
+      D_n\), maximizing \(| \langle h, Z_T \rangle |\). It has the form
+      \(\sum_i 1_{A_i} h_i\) with a partition \(A_i \in \mathcal{F}_T\).
+      Approximating the indicators in \(L^2\) by smooth cylindrical \(\xi_i
+      \geqslant 0\) with \(\sum_i \xi_i \leqslant 1\) gives tests in
+      \(\mathcal{K}_T\) by convexity, whose pairings with \(Z_T\) converge
+      since \(\langle h_i, Z_T \rangle \in L^2\) at fixed \(T\). Monotone
+      convergence in \(n\) concludes.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">5.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Uniqueness from the quantitative equation)
+        </strong></class><a id="fu:thm:qds"></a>Let \(\nu\) be translation invariant on
+        \(\mathbb{R}^3\) with Hypothesis <a href="#fu:hyp:M">2.1</a>, and \(g_{q_0} <
+        g_1\). The following are equivalent, the implication from (a) to (c)
+        under Hypothesis <a href="#fu:hyp:ito">4.2</a>:</i>
+      </p>
+      <i><div class="enum-alpha">
+        <ol>
+          <li>
+            <p>
+              Hypothesis <a href="#fu:hyp:QDS">5.1</a>;
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\delta (T) \leqslant Cr_T \varkappa_T\) for \(T \geqslant
+              q_0\);
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\Lambda \equiv 0\), that is the record of the scale filtering
+              lies in the selected class of <a href="fractional-phi4-uniqueness.html#def:class">[FQU, Definition
+              15.1]</a>.
+            </p>
+          </li>
+        </ol>
+      </div></i>
+      <p style="margin-bottom: 1em">
+        <i>If \(g_{q_0} < g_{\ast}\), where \(g_{\ast} \leqslant g_1\) <a
+        href="fractional-phi4-uniqueness.html#sec:proof-main">[FQU, Section 18.2]</a>, they are also equivalent to (d): \(\nu
+        = \nu_{\text{FQ}}\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>(a) implies (c).</em> Let \(T_j \to
+      \infty\) with \(T_j \delta (T_j) \to 0\). By Lemma <a href="#fu:lem:defect">5.2</a>,
+      \(Z_{T_j}\) is almost surely a function with finite weighted supremum,
+      so \(\mathcal{U}_{q, T_j} Z_{T_j}\) is a function and, since \(w_x (x) =
+      1\), \(| (\mathcal{U}_{q, T} Z_T) (x) | \leqslant \|\mathcal{U}_{q, T}
+      \|_{w_x^3 \to
+w_x^3}  \|Z_T \|_{w_x^3}\). By Lemma <a href="#fu:lem:propagator">4.1</a> and
+      stationarity, \(\mathbb{E} \|Z_T \|_{w_x^3} = \delta (T)\) for every
+      \(x\), so for compactly supported smooth \(h\)
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} | \Lambda_q (h) | \leqslant \lim \inf_j
+      \mathbb{E} \int |h (x) |  |
+(\mathcal{U}_{q, T_j} Z_{T_j}) (x) |
+      \mathrm{d} x \leqslant \frac{C}{q} 
+\|h\|_{L^1} \lim \inf_j T_j \delta
+      (T_j) = 0.\)
+    </center>
+    <p>
+      Here Proposition <a href="#fu:prop:reduction">4.3</a>(2) applies, since \(\mathbb{E}
+      \|Z_{T_j} \|_{w_0^3} < \infty\). So \(\Lambda \equiv 0\), and
+      Proposition <a href="#fu:prop:reduction">4.3</a> gives (c).
+    </p>
+    <p>
+      <em>(c) implies (b).</em> If \(\Lambda \equiv 0\), <a href="fractional-phi4-uniqueness.html#eq:Z-deterministic">[FQU,
+      (15.3)]</a> gives \(\|Z_T \|_{\infty} \leqslant cr_T \varkappa_T\)
+      almost surely, and \(w_0 \leqslant 1\).
+    </p>
+    <p>
+      <em>(b) implies (a).</em> \(Tr_T \varkappa_T = \gamma^{\ell - 1 / 2}
+      T^{3 / 2 - \ell \varepsilon}
+\mathfrak{l}_T^D \to 0\), since \(\ell
+      \varepsilon > 3 / 2\) <a href="fractional-phi4-uniqueness.html#eq:depth-u">[FQU, (1.3)]</a>.
+    </p>
+    <p>
+      <em>(c) implies (d).</em> By <a href="fractional-phi4-uniqueness.html#thm:main">[FQU, Theorem 1.1]</a> the
+      selected class has at most one law and the limits of the lattice scale
+      processes lie in it; by <a href="fractional-phi4-uniqueness.html#lem:terminal-id">[FQU, Lemma 17.4(2)]</a> and step 4 of
+      the proof of that theorem <a href="fractional-phi4-uniqueness.html#sec:proof-main">[FQU, Section 18.2]</a>, the limit of
+      the lattice laws, \(\nu_{\text{FQ}}\), is the law of the terminal field
+      of the limit record. The record of the scale filtering of \(\nu\) has
+      terminal field \(\varphi\) (requirement 4), so \(\nu =
+      \nu_{\text{FQ}}\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>(d) implies (c).</em> The lattice scale processes are the
+      realizations <class style="font-style: normal">(<a href="#fu:eq:filtering">3.1</a>)</class> of the lattice
+      laws <a href="fractional-phi4-full-space.html#sec:exact-flow">[FQ, Section 5]</a>, and these converge to
+      \(\nu_{\text{FQ}}\) <a href="fractional-phi4-uniqueness.html#thm:main">[FQU, Theorem 1.1]</a>; by the bridge
+      decomposition in the proof of <a href="fractional-phi4-uniqueness.html#lem:terminal-id">[FQU, Lemma 17.4(1)]</a>, the
+      lattice operators converge with the noise, so the scale process of the
+      selected law is the scale filtering of \(\nu_{\text{FQ}}\). The selected
+      record may be adapted to a larger filtration, while \(\mathcal{F}_q\) is
+      the natural filtration of \(\Phi\), since \(P_q = K_q \Phi_q\). The
+      drift of \(\Phi\) in its own filtration is a measurable functional of
+      the path, determined by the law of \(\Phi\) for almost every \(q\); both
+      spaces carry the same law, and on the selected space Brownian
+      compatibility makes the innovation a Brownian motion of
+      \(\mathcal{F}^{\Phi}\). Uniqueness of the semimartingale decomposition,
+      compared with <class style="font-style: normal">(<a href="#fu:eq:forward">3.3</a>)</class> and the
+      injectivity of \(C_q\), therefore gives \(Z_q =\mathbb{E}
+      [Z^{\text{sel}}_q \mid \mathcal{F}_q]\) for almost every \(q\), which is
+      enough since these are statements about the law of \(\Phi\) and the
+      class requires the identity almost everywhere. The tower property
+      carries the selection identity <a href="fractional-phi4-uniqueness.html#eq:selection">[FQU, (15.2)]</a>, whose
+      integrand is a functional of \(\Phi\), to \(Z\), so \(\Lambda \equiv
+      0\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The rate in (b) is \(T^{1 / 2 - \ell \varepsilon}\) up to logarithms,
+      and (a) asks only for \(o (1 / T)\) along a sequence: the quartic field
+      satisfies the hypothesis with the polynomial margin \(T^{3 / 2 - \ell
+      \varepsilon}\), positive exactly because of the margin \(\ell
+      \varepsilon > 3 / 2\) of <a href="fractional-phi4-uniqueness.html">[FQU]</a>. The Dyson&ndash;Schwinger
+      equation in the mollified form of Hypothesis <a href="#fu:hyp:DS">2.2</a> is not
+      used.
+    </p>
+    <h2 id="auto-8"><a id="fu:sec:remarks"></a>6<span style="margin-left: 1em"></span>Remarks<span style="margin-left: 1em"></span></h2>
+    <p>
+      <div style="display: inline">
+        <a id="auto-9"></a>
+      </div>
+      <h5>From the mollifier to the reference regularization.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        By Theorem <a href="#fu:thm:scale">3.6</a>, a measure satisfying Hypothesis <a href="#fu:hyp:DS">2.2</a>,
+        extended to the directions \(C_T h\), has \(\mathbb{E} [\xi \langle
+        C_T h, F_T \rangle] = \lim_j \mathbb{E} [\xi \langle
+C_T h, F_j
+        (\varphi) \rangle]\). A quantitative form of that limit, uniform over
+        \(\mathcal{K}_T\) for a cutoff \(j (T) \to \infty\), measures the
+        distance between \(C_T F_T\) and \(C_T \mathbb{E} [F_{j (T)} (\varphi)
+        \mid \mathcal{F}_T]\). Hypothesis <a href="#fu:hyp:QDS">5.1</a> asks for the
+        distance between \(C_T F_T\) and \(C_T f_T (\Phi_T)\). The two are
+        bridged by a quantitative regularization independence,
+      </div>
+    </p>
+    <center>
+      \(\displaystyle T \sup_{k \in \mathcal{K}_T} | \mathbb{E} \langle C_T k,
+      \mathbb{E}[F_{j (T)}
+(\varphi) \mid \mathcal{F}_T] - f_T (\Phi_T)
+      \rangle | \longrightarrow 0,\)
+    </center>
+    <p>
+      and Hypothesis <a href="#fu:hyp:QDS">5.1</a> follows from the two together. The
+      regularization independence is a statement about the fine scales of
+      \(\nu\). The mollified cubic has no pathwise limit: under the free field
+      the variance of \(\langle k, \varphi_j^3 \rangle\), Wick ordered, is an
+      integral of the cube of the covariance, whose kernel behaves like
+      \(|x|^{- 3 (3 - s)}\) and is not locally integrable for \(s \leqslant
+      2\). The cancellations that make the averaged limit exist are the ones
+      that the counterterms of <a href="fractional-phi4-full-space.html#sec:recursion">[FQ, Section 6.3]</a> and the Legendre
+      corrections of the reference organize scale by scale. Whether Hypothesis
+      <a href="#fu:hyp:DS">2.2</a> alone implies Hypothesis <a href="#fu:hyp:QDS">5.1</a> is open, as
+      for the sine&ndash;Gordon field above \(4 \pi\) <a href="sine-gordon-ds-fbsde.html#ds:sec:open">[DS, Section
+      12]</a>.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-10"></a>
+      </div>
+      <h5>Synchronous coupling and the mass counterterm.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The coupling identity <a href="sine-gordon-ds-fbsde.html#ds:prop:coupling">[DS, Proposition 11.6]</a> holds here
+        with the same proof: for two measures with Hypothesis <a href="#fu:hyp:M">2.1</a>
+        whose per-unit-volume moments below are finite, glued conditionally
+        independently given a common innovation, and \(\eta = \Phi^1 -
+        \Phi^2\),
+      </div>
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \int_{q_0}^T \|C_q (F^1_q - F^2_q)\|^2
+      \mathrm{d} q =\mathbb{E}
+\langle \eta_T, F^1_T - F^2_T \rangle,\)
+    </center>
+    <p>
+      per unit volume, since \(\mathrm{d} \eta = C_q^2  (F^1 - F^2) \mathrm{d}
+      q\). Formally the endpoint term is \(-\mathbb{E} \langle \varphi^1 -
+      \varphi^2, \lambda (| \varphi^1 |^2 \varphi^1
+- | \varphi^2 |^2
+      \varphi^2) + \mu_{\infty} (\varphi^1 - \varphi^2) \rangle\). The quartic
+      part is monotone and contributes with the good sign, but the mass
+      counterterm diverges to \(- \infty\), its leading part being the Wick
+      subtraction, so the endpoint term has the wrong sign and diverges. This
+      is why, even though the quartic part is monotone, uniqueness goes
+      through the reference of <a href="fractional-phi4-uniqueness.html">[FQU]</a>, whose curvature term is
+      controlled in <a href="fractional-phi4-uniqueness.html#sec:coupling">[FQU, Section 16]</a>, and through a terminal
+      condition such as Hypothesis <a href="#fu:hyp:QDS">5.1</a>.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-11"></a>
+      </div>
+      <h5>Scope.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Everything is stated in full space; the lattice and the torus enter
+        through <a href="fractional-phi4-uniqueness.html#thm:main">[FQU, Theorem 1.1]</a> and through the lattice
+        estimates behind <a href="fractional-phi4-uniqueness.html#L:Aq">[FQU, Proposition 13.5]</a>, used in Lemma
+        <a href="#fu:lem:propagator">4.1</a>. The constants \(g_1\) and \(g_{\ast}\) are those of
+        <a href="fractional-phi4-uniqueness.html">[FQU]</a>, and the large-mass condition is the only smallness
+        used. Open are the implication from Hypothesis <a href="#fu:hyp:DS">2.2</a> to
+        Hypothesis <a href="#fu:hyp:QDS">5.1</a>, and a version with an energy
+        (Fisher-information) tail of \(Z\), which would follow the
+        sine&ndash;Gordon pattern but needs a pairing of \(Z_T\) with the
+        transported tests in \(L^2\) rather than in a weighted supremum norm.
+      </div>
+    </p>
+    <h2 id="auto-12">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[DS]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DS"></a> <a href="sine-gordon-ds-fbsde.html"><em>From the Dyson&ndash;Schwinger equation
+            to the sine&ndash;Gordon FBSDE</em></a>, companion account of this
+            collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[FQ]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-FQ"></a> <a href="fractional-phi4-full-space.html"><em>The massive fractional quartic field in
+            full space</em></a>, companion account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[FQU]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-FQU"></a> <a href="fractional-phi4-uniqueness.html"><em>Uniqueness of the massive fractional
+            quartic field at large mass</em></a>, companion account of this
+            collection.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>

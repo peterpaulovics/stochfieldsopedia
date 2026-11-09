@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>Stochfieldsopedia</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-header">
+      <div class="sfo-logo">
+        <img class="image sfo-logo-img" src="index-1.png" width="176"></img>
+      </div>
+      <div class="sfo-head-text">
+        <div class="sfo-title">
+          Stochfieldsopedia
+        </div>
+        <div class="sfo-subtitle">
+          Euclidean fields constructed in one stochastic framework
+        </div>
+        <div class="sfo-authors">
+          Massimiliano Gubinelli and Sarah-Jean Meyer
+        </div>
+        <div class="sfo-affiliation">
+          Mathematical Institute, University of Oxford
+        </div>
+      </div>
+    </div>
+    <div class="framed-note">
+      <p>
+        The project is supported by UK Research and Innovation via the grant
+        <a href="https://gtr.ukri.org/projects?ref=EP%2FZ534328%2F1">&ldquo;StochFields&rdquo; EP/Z534328/1</a>, and by the <a
+        href="https://probabilistic-qft.org/">Simons Collaboration on Probabilistic Paths to QFT</a>.
+      </p>
+    </div>
+    <h2 id="auto-1">The project<span style="margin-left: 1em"></span></h2>
+    <p>
+      The goal of the project is a comprehensive construction of various
+      models of Euclidean fields in a unified framework. 
+    </p>
+    <p>
+      
+    </p>
+    <p>
+      In every account the field is revealed by resolution. A Gaussian
+      observation process of the field defines a filtration; the interacting
+      law tilts the Gaussian path, whose drift is the exact force, minus the
+      gradient of the effective potential of Polchinski's renormalization
+      group. The conditional mean of the field given the observations, the
+      forecast, is the variable of Wetterich's description. Observables are
+      martingales of the filtration: the stochastic observables. Conditioning
+      Nelson's Euclidean noise on the resolution gives a field equation at
+      every scale, with a noise that is sub-Gaussian whatever the interaction.
+      This is the a priori estimate on which the constructions rest. On this
+      common ground each account develops the estimates its model requires.
+      For fermions the noise is a bounded Grassmann noise on a Fock space.
+    </p>
+    <p>
+      
+    </p>
+    <p>
+      The accounts are written in GNU TeXmacs. This document is the entry
+      point of the collection. The sources are in the <a href="https://github.com/mgubi/stochfieldsopedia">GitHub
+      repository</a> of the collection.
+    </p>
+    <h2 id="auto-2">Introductory material<span style="margin-left: 1em"></span></h2>
+    <p>
+      The lecture notes <a href="https://mgubi.github.io/docs/teaching/lectures-constructive-qft-sissa-2026.html"><em>A constructive introduction to quantum
+      field theory</em></a> [<a href="#bib-Gub26">Gub26</a>], given at SISSA, Trieste, in
+      October and November 2026, introduce the framework. Lectures 1&ndash;3
+      cover relativistic and Euclidean fields, the Gaussian free field,
+      stochastic quantization and stochastic observables. Lectures 4&ndash;7
+      present forward&ndash;backward equations, Nelson's Euclidean noise and
+      the field equation at every resolution, and an FBSDE construction of
+      \(\phi^4_3\) on the torus. The accounts below follow the notation of
+      Lectures 4&ndash;6.
+    </p>
+    <p>
+      The picture of stochastic observables, and the sub-Gaussian estimates
+      for Nelson's Euclidean noise at every resolution, originate in the work
+      of Bailleul, Chevyrev and Gubinelli on stochastic observables and
+      Wilson&ndash;It&ocirc; diffusions [<a href="#bib-BCG26">BCG26</a>].
+    </p>
+    <h2 id="auto-3">The accounts<span style="margin-left: 1em"></span></h2>
+    <p>
+      <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
+        <tbody><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-top: 1px solid; border-bottom: 1px solid">Model</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-top: 1px solid; border-bottom: 1px solid">Setting</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; border-top: 1px solid; border-bottom: 1px solid">Main results</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="fractional-phi4-full-space.html">Massive fractional quartic field</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">\(d = 3\), \(3 / 4 < \sigma \leqslant 1\), \(\lambda, m >
+          0\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            UV convergence on a fixed torus; translation-invariant full-space
+            limits; quartic exponential and Sobolev bounds; field equations
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="fractional-phi4-uniqueness.html">Fractional quartic field: uniqueness</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">as above, small \(\lambda m^{- 2 \epsilon}\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            Uniqueness of the full-space limit at large mass: field-uniform
+            Legendre bounds at every order by a marked-tower induction,
+            lattice estimates, infinite volume and continuum limit,
+            synchronous coupling
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="fractional-phi4-ds-uniqueness.html">Fractional quartic field: from the
+          Dyson&ndash;Schwinger equation</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">as above, full space</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            The scale filtering of a measure solves the forward equation with
+            a martingale force identified by its field equation; at large
+            mass, a quantitative Dyson&ndash;Schwinger equation renormalized
+            by the Legendre reference characterizes the full-space law
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="sine-gordon-full-space.html">Massive sine-Gordon field</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">\(d = 2\), \(0 < \beta^2 < 8 \pi\), \(m > 0\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            Full-space construction at every coupling; uniqueness and
+            convergence of the whole family at small rescaled coupling
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="sine-gordon-ds-fbsde.html">Sine-Gordon: from the Dyson&ndash;Schwinger
+          equation to the FBSDE</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">torus and plane, \(0 < \beta^2 < 8 \pi\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            The Gaussian scale filtering of a measure solves the FBSDE; the
+            Dyson&ndash;Schwinger equation identifies its averaged terminal
+            value; selected class below \(4 \pi\) from a free-field coupling,
+            and in the whole range from a Fisher-information tail, which
+            characterizes the sine-Gordon measure at small coupling
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="scalar-wilson-fisher.html">Scalar Wilson&ndash;Fisher field</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">\(d = 3\), \(\beta = (3 + \varepsilon) / 2\), small
+          \(\varepsilon > 0\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            Critical mass selection; the Gaussian&ndash;Wilson&ndash;Fisher
+            trajectory; massless fields through an FBSDE; non-Gaussianity
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-bottom: 1px solid; vertical-align: top"><a href="long-range-symplectic-fermions.html">Long-range symplectic fermions</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-bottom: 1px solid; vertical-align: top">\(d = 4\), even \(N > 8\), small \(\sigma > 0\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+            Global critical Polchinski trajectory; infrared limit at a
+            scale-invariant fixed point; scaling limit of the field law
+          </div></td>
+        </tr></tbody>
+      </table></font>
+    </p>
+    <h3 id="auto-4">The massive fractional quartic field in full space<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="fractional-phi4-full-space.html">The account</a> constructs the massive fractional quartic field
+      in three dimensions, for every finite component number and the whole
+      strictly subcritical range \(3 / 4 < \sigma \leqslant 1\) (<a href="fractional-phi4-full-space.html#intro:main">Theorem
+      2.1</a>). The approximate force is a flowing cubic, an interpolation
+      between the Polchinski and Wetterich descriptions, corrected by a finite
+      recursion of counterterms. Further parts prove quartic exponential
+      bounds, the sharp Sobolev estimate and the field equations at every
+      scale.
+    </p>
+    <h3 id="auto-5">Uniqueness of the fractional quartic field at large mass<span
+    style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="fractional-phi4-uniqueness.html">The account</a> adapts the uniqueness argument of the
+      sine-Gordon account to the fractional quartic field. It builds a
+      reference in Legendre coordinates, where the flowing cubic is the tree
+      level, and proves field-uniform bounds for its coefficients at every
+      order (<a href="fractional-phi4-uniqueness.html#thm:L">Theorem 6.1</a>) by an induction over the loop order: a
+      calculus for resolvents killed by the background, a killing profile that
+      makes the scale integrals converge, marked majorants that pair the
+      background weights, and power counting at zero background. With lattice
+      estimates, the infinite-volume and continuum limits, and a synchronous
+      coupling of two solutions of the scale forward&ndash;backward equation,
+      this proves uniqueness of the full-space limit at large mass (<a href="fractional-phi4-uniqueness.html#thm:main">Theorem
+      1.1</a>), under the standing assumptions stated there.
+    </p>
+    <h3 id="auto-6">The fractional quartic field from the Dyson&ndash;Schwinger
+    equation<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="fractional-phi4-ds-uniqueness.html">The account</a> applies the strategy of the sine-Gordon
+      companion to the fractional quartic field in full space. The Gaussian
+      observation of a translation-invariant measure along the total-mass
+      scale solves the forward equation of the construction, its force is a
+      martingale, and the force at every scale is identified by the field
+      equation of the measure. At large mass, and assuming It&ocirc;'s formula
+      for the reference force along the filtered process, the measure is the
+      full-space law of the uniqueness account if and only if its
+      Dyson&ndash;Schwinger equation at scale \(T\), regularized by the
+      Legendre reference force, holds up to an error \(o (1 / T)\) uniformly
+      over tests of resolution \(T\) (<a href="fractional-phi4-ds-uniqueness.html#fu:thm:main">Theorem 1.1</a>). Whether a
+      mollified cubic suffices is reduced to a regularization-independence
+      statement.
+    </p>
+    <h3 id="auto-7">The massive sine-Gordon field in full space<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="sine-gordon-full-space.html">The account</a> constructs the two-dimensional massive
+      sine-Gordon field throughout the subcritical range \(0 < \beta^2 < 8
+      \pi\) (<a href="sine-gordon-full-space.html#thm:consolidated">Theorem 1.1</a>). The finite multipole renormalization
+      is given by explicit rules. At small rescaled coupling a terminal
+      selection argument gives uniqueness and the convergence of the whole
+      family.
+    </p>
+    <h3 id="auto-8">Sine-Gordon: from the Dyson&ndash;Schwinger equation to the
+    FBSDE<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="sine-gordon-ds-fbsde.html">The companion account</a> starts from a measure that satisfies
+      the Dyson&ndash;Schwinger equation of the sine-Gordon model and filters
+      it along the heat scales. The filtered process always solves the forward
+      equation with a martingale force, and the Dyson&ndash;Schwinger equation
+      identifies the averaged terminal value of that force. Membership in the
+      selected class of the uniqueness theorem follows below \(4 \pi\) from a
+      coupling with the free field, and in the whole subcritical range from a
+      renormalized Fisher-information tail, which at small coupling
+      characterizes the sine-Gordon measure. The field-uniform bounds on the
+      reference potential that these arguments need are derived from the
+      estimates of the sine-Gordon account, and all results hold on the torus
+      and on the plane. Above \(4 \pi\) the question whether the
+      Dyson&ndash;Schwinger equation alone gives the Fisher-information tail
+      is reduced to a regularization-independence statement: the equation
+      regularized by the reference potential, with a bounded renormalized
+      force, characterizes the sine-Gordon measure in the whole subcritical
+      range (<a href="sine-gordon-ds-fbsde.html#ds:thm:main">Theorem 1.1</a>).
+    </p>
+    <h3 id="auto-9">The scalar Wilson&ndash;Fisher field at small epsilon<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="scalar-wilson-fisher.html">The account</a> constructs the entire trajectory from the
+      Gaussian theory to the Wilson&ndash;Fisher fixed point for the scalar
+      fractional quartic model in three dimensions, at small \(\varepsilon\)
+      (<a href="scalar-wilson-fisher.html#thm:main-continuous-trajectory">Theorem 2.2</a>). It selects the bare mass, proves uniqueness
+      in an explicit admitted class, removes the infrared regulator, and
+      identifies the massless fields through a heat-precision
+      field&ndash;force FBSDE. Non-Gaussianity follows from the fluctuations
+      of the posterior covariance.
+    </p>
+    <h3 id="auto-10">Long-range symplectic fermions<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="long-range-symplectic-fermions.html">The account</a>, joint work with Pawe&#x0142; Duch and Martin
+      Peev, gives the continuous renormalization group construction of the
+      four-dimensional long-range symplectic fermion model with an even number
+      \(N > 8\) of components and small positive \(\sigma\). It computes the
+      beta functions, solves the Polchinski equation globally by a single
+      fixed point, proves convergence under infrared rescaling to a
+      scale-invariant fixed point, and passes from the potentials to the
+      fields: the forward&ndash;backward field equation and the fermionic
+      correlation functionals converge to a dilation-invariant field law (<a
+      href="long-range-symplectic-fermions.html#thm:global">Theorem 2.1</a>).
+    </p>
+    <h2 id="auto-11">What's new<span style="margin-left: 1em"></span></h2>
+    <p>
+      Important events of the collection, most recent first.
+    </p>
+    <div class="whats-new-item">
+      <p>
+        <b>10 November 2026</b> &sdot; <i>account</i><br /><b><a href="fractional-phi4-ds-uniqueness.html">The
+        fractional quartic field from the Dyson&ndash;Schwinger
+        equation</a></b>
+      </p>
+      <p>
+        A companion to the fractional quartic accounts: scale filtering of a
+        measure, the field equation at every scale, and a characterization of
+        the full-space law at large mass by a quantitative
+        Dyson&ndash;Schwinger equation renormalized by the Legendre reference.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>10 November 2026</b> &sdot; <i>revision</i><br /><b><a href="fractional-phi4-uniqueness.html">Uniqueness
+        of the fractional quartic field at large mass</a></b> and <b><a href="fractional-phi4-full-space.html">the
+        massive fractional quartic field</a></b>
+      </p>
+      <p>
+        Both accounts revised after independent reviews. The uniqueness
+        account now proves its mass bounds, the terminal identification and
+        the limiting selection identity itself, so the large-mass threshold
+        does not depend on the mass; it is reorganized, with the explicit low
+        orders in an appendix and a closing proof of the main theorem. The
+        construction account corrects the zero-mode note, the
+        volume-uniformity argument, and states the coefficient asymptotics and
+        their mesh convergence explicitly.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>10 November 2026</b> &sdot; <i>account, now unconditional</i><br
+        /><b><a href="fractional-phi4-uniqueness.html">Uniqueness of the fractional quartic field at large
+        mass</a></b>
+      </p>
+      <p>
+        The hypothesis on the Legendre reference is now a theorem:
+        field-uniform bounds at every order, by an induction over the loop
+        order with killing profiles and marked majorants, together with
+        lattice estimates and the infinite-volume and continuum limits. The
+        uniqueness of the full-space limit at large mass no longer depends on
+        an unproved hypothesis.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>9 November 2026</b> &sdot; <i>account</i><br /><b><a href="sine-gordon-ds-fbsde.html">Sine-Gordon:
+        from the Dyson&ndash;Schwinger equation to the FBSDE</a></b>
+      </p>
+      <p>
+        A companion to the sine-Gordon account: the Gaussian scale filtering
+        of a measure solving the Dyson&ndash;Schwinger equation solves the
+        FBSDE with an averaged terminal condition; regularity or
+        Fisher-information properties of the measure place it in the selected
+        class of the uniqueness theorem.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>9 November 2026</b> &sdot; <i>revision</i><br /><b><a href="fractional-phi4-uniqueness.html#sec:strip">Uniqueness
+        of the fractional quartic field at large mass</a></b>
+      </p>
+      <p>
+        The one- and two-loop Hessian bounds now hold for complex backgrounds
+        in a strip of width proportional to the field radius. By Cauchy's
+        formula this gives the third-derivative bounds at these orders, and
+        reduces them to the Hessian bounds at every order, so they are no
+        longer a separate assumption.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>8 November 2026</b> &sdot; <i>account, conditional</i><br /><b><a
+        href="fractional-phi4-uniqueness.html">Uniqueness of the fractional quartic field at large mass</a></b>
+      </p>
+      <p>
+        A new account: a Legendre reference with field-uniform one- and
+        two-loop bounds and a synchronous coupling argument give uniqueness of
+        the full-space limit at large mass, under a stated hypothesis on the
+        higher orders.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>8 November 2026</b> &sdot; <i>revision</i><br /><b><a href="fractional-phi4-full-space.html">The
+        massive fractional quartic field</a></b>
+      </p>
+      <p>
+        The account is reorganized: the model and the main theorem come first,
+        then the stochastic representation, the tools and the intermediate
+        results, stated without proofs; the proofs follow in separate modules.
+        The a priori estimates are proved once, in weighted norms on the full
+        lattice, for the fixed torus and uniformly in volume; the field
+        equations have their own section.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>7 November 2026</b> &sdot; <i>account</i><br /><b><a href="long-range-symplectic-fermions.html">Long-range
+        symplectic fermions</a></b>
+      </p>
+      <p>
+        A new account, joint work with Pawe&#x0142; Duch and Martin Peev: the
+        continuous renormalization group for four-dimensional long-range
+        symplectic fermions, from the beta functions to the scaling limit of
+        the fermionic field law.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>7 November 2026</b> &sdot; <i>edition</i><br /><b>The collection
+        and its HTML edition</b>
+      </p>
+      <p>
+        The accounts move to their own repository, with a common style, this
+        entry page and an HTML edition of every document.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>4 November 2026</b> &sdot; <i>account</i><br /><b><a href="scalar-wilson-fisher.html">The
+        scalar Wilson&ndash;Fisher field at small epsilon</a></b>
+      </p>
+      <p>
+        The critical trajectory from the Gaussian theory to the
+        Wilson&ndash;Fisher fixed point, its massless fields and their
+        non-Gaussianity.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>3 November 2026</b> &sdot; <i>account</i><br /><b><a href="sine-gordon-full-space.html">The
+        massive sine-Gordon field in full space</a></b>
+      </p>
+      <p>
+        Construction in the whole subcritical range, with uniqueness at small
+        rescaled coupling.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>3 November 2026</b> &sdot; <i>account</i><br /><b><a href="fractional-phi4-full-space.html">The
+        massive fractional quartic field in full space</a></b>
+      </p>
+      <p>
+        The first account of the collection: ultraviolet convergence on the
+        torus and full-space limits.
+      </p>
+    </div>
+    <h2 id="auto-12">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[BCG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG26"></a>I. Bailleul, I. Chevyrev, M. Gubinelli. Stochastic
+            observables and Wilson&ndash;It&ocirc; diffusions. In preparation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Gub26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Gub26"></a>M. Gubinelli. A constructive introduction to quantum
+            field theory. Lecture notes, SISSA, Trieste, 2026. <a href="https://mgubi.github.io/docs/teaching/lectures-constructive-qft-sissa-2026.html">https://mgubi.github.io/docs/teaching/lectures-constructive-qft-sissa-2026.html</a>.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>
