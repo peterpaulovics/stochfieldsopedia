@@ -1,0 +1,37 @@
+Verification record: theory-space-tangent-observables.tm
+
+10 November 2026 (after audit A1).
+- Written as TeXmacs markup, encoded to Cork with tmpatch (round trip
+  checked), structure check clean.
+- Checks: no <leq>/<geq>; scan.py: evaluation bars written as around*,
+  no other bare delimiters; around_pairs.py clean; nbsp.py: 0 missing;
+  three typesetting passes in separate processes, last two texts identical,
+  no ?? or [?]; 9 pages; all pages rendered and inspected.
+
+SHA256:
+  805f1e9957b65f68f460d38673142440cb0d278b8166e6d9d582c865ca92a630  theory-space-tangent-observables.tm
+  0549eefaa04a61abd30273f364fb7a4d11f3af114e25498efbff5321a550d18f  theory-space-tangent-observables.pdf
+- index.tm: recap row, entry and news item (10 November 2026); three
+  passes, no unresolved references.
+- HTML (build-html.sh) for the note and index.html: 428 formulas,
+  mathjax-check without errors, no empty formulas, no dead internal or
+  cross-document links.
+  index.tm  cdaa83b6c99a4bd587993d886e44df405cf61460ed5ca0b31105013b9e1c617c
+
+Addendum (10 November 2026): Section 7, forces instead of potentials.
+- New Section 7 (Lemma 7.1, symmetric Jacobian; Proposition 7.2, force
+  variations at finite cutoff; comparison table); "What remains open" is
+  now Section 8; one sentence added to the abstract and to the index
+  entry. Merged onto the user's edit of 08:45 (five inline formulas made
+  displays), which is kept.
+- Checks: scan.py and nbsp.py clean; three passes, last two identical, no
+  ?? or [?]; 12 pages; the new pages rendered and inspected. HTML: 498
+  formulas in this page and index.html, mathjax-check without errors, no
+  empty formulas, no dead links.
+- Not yet audited: Section 7. The force-form coherence argument at the
+  interacting measures is described there but not written.
+
+SHA256:
+  e09daeb61302bfb6157374abbf13306be0ef75c13ff3e96fae9452527c24528f  theory-space-tangent-observables.tm
+  e4858c4b3c1046b8fb4b6adfe07dd7c441a8d39b624f8e7679a4bb58b7a53af9  theory-space-tangent-observables.pdf
+  bbc31cdd6c8ec804739787d4810b0fde41b4fabb0f344d2914c1bd95df9ebe0b  index.tm

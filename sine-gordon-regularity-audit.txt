@@ -115,3 +115,31 @@ garbled sentences, torus tests, imported torus uniqueness declared, fixed
 mollifier). The detailed write-up of the proof is kept in the session
 scratchpad (sg-gradient-bound.md); not re-verified: the multi-cluster proof
 of [SG, (16.1)] itself, used as a black box.
+
+Addendum A3 (10 November 2026): Section 14, large coupling.
+New Section 14 (threshold scale t_g; Proposition 14.1, the fine-scale
+statements at every coupling; Lemma 14.2, field-uniform scalar defect of the
+finite-terminal Legendre reference from [SG, (16.4), (17.1)]; Theorem 14.3,
+Fisher tail of every accumulation point of [SG, Theorem 13.1] by an entropy
+bound against a reference law, exact Gaussian flow below t_g; Remark 14.4,
+path in the coupling). Audit by one independent referee agent (on the
+Markdown rendering and the [SG] source): main line correct (Girsanov sign,
+(17.1), trace constant, entropy step, Wick factor re-derived); accept after
+revisions. Findings applied:
+- F1 Remark 14.4: "tangent uniquely solvable exactly where unique" reduced
+  to the proved direction; Taylor-coefficient claim marked heuristic; Wick
+  identity stated at the mollified level.
+- F2 Proposition 14.1: Corollary 6.4 item 2 (Hoelder) holds with a factor
+  t_g^{s/2}; frak G_N listed among the constants bounded at g-hat.
+- F3 depth: the ultraviolet class, g-hat and t_g depend on N; Section 1
+  sentence and Section 15 item 3 now say "for a depth with L delta > 2".
+- F4 Tweedie identity extended to the tests Sigma_u e^{-K/theta} h
+  (theta < 2u).
+- F5 weight omega = e^{-c<x>}, density argument, equicontinuity of
+  D U^{N,T}_u (SG (16.3), chi 2-Lipschitz), image terms, periodized weight.
+- F6 Section 1 sentence: no longer "only uniqueness needs small coupling".
+- F7 wording: "is not available"; constants C_g in the pointwise bounds;
+  definition of the ultraviolet class via Lambda_t in (7.2); g_* of the
+  chosen depth in the identification with nu_SG; ell^nu vs torus side.
+Not re-verified: the multi-cluster proof of [SG, (16.1)], used as a black
+box as before.

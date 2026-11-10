@@ -95,6 +95,9 @@ each account) is the "Stochfieldsopedia" section of
   `<with|math-font|cal*|X>`, which exports as `\mathscr{X}`. It also
   inserts `<sfo-backlink>` (defined in `stochfieldsopedia-html.ts`) at the
   top of each account: a link back to `index.html`.
+  The browser icon (a white φ on a blue square) is `html-assets/favicon.svg`,
+  rendered with `rsvg-convert -w 32 -h 32` to `html-assets/favicon-32x32.png`
+  and set by `html-head-favicon` in `stochfieldsopedia-html.ts`.
 - **Entry page (`index.tm`):** its header is the macro `index-header`
   (`stochfieldsopedia.ts`): the logo `stochfields-logo.png` on the left,
   title, grey subtitle, authors and affiliation left aligned, in Source

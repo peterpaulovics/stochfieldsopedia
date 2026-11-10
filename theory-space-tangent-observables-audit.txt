@@ -1,0 +1,51 @@
+Audit record: Theory space and tangent observables
+(theory-space-tangent-observables.tm)
+
+10 November 2026. A short original note of the collection, written from the
+user's question on a geometric picture of curves of Euclidean field theories
+with tangent spaces of local observables. Sources: the regularity account
+(sine-gordon-regularity.tm, Sections 2-7 and 14), the sine-Gordon account
+(sine-gordon-full-space.tm, Part V), and Lectures 4-5 of the SISSA notes
+"A constructive introduction to quantum field theory" (lectures-sissa,
+cqft_lecture_4.tm and cqft_lecture_5.tm: Sections 7.3, 8, 9.1, 9.3-9.5,
+Proposition 9.10), in the framework of stochastic observables (BCG26).
+
+Audit A1 (10 November 2026), one independent referee agent, on the Markdown
+rendering of the note, of the regularity account, of the SISSA lectures and
+on the decoded source of the sine-Gordon account. Verified by hand:
+Lemma 2.2 (Doob transform), Lemma 2.4, Example 2.3, Propositions 3.1-3.2
+(response formula, Wick factor, exact caloricity), Section 4 (relative
+entropy, the cosh formula, heat-kernel asymptotics, three regimes), the
+drift formula of Proposition 5.2, and Proposition 6.2. Verdict: acceptable
+after revisions. Findings applied:
+- 1 (gap) Proposition 5.2: the scalar defect bound is a localized form of
+  REG (14.2), modulo a deterministic vacuum term c_t(theta) whose theta
+  derivative need not be integrable above 4 pi; Hypothesis 5.1 now states
+  the localized bound, and the observable is defined with the identity
+  counterterm -int partial_theta c_r dr, up to an additive constant.
+- 2 (gap) second drift term: the e^{a sqrt t} constant of REG (6.5) is
+  avoided by a cell decomposition at scale t^{-1/2} with REG Lemma 6.7
+  item 3; a local moment bound with exponent kappa < L delta - 1 is now an
+  explicit assumption, and the rate is t^{1+kappa-L delta}.
+- 3 Hypothesis 5.1 for complex theta; t_g for the coupling
+  (|lambda| + ||f||_inf)|g|; REG Hypothesis 2.1 stated.
+- 4 lambda = 0 statement up to an additive constant (REG Lemma 6.6).
+- 5 (overclaim) Section 6, abstract and introduction: besides decay of
+  correlations, an ultraviolet identification of the exact tangent with
+  the germ-defined one, and uniqueness (REG Remark 14.4), are required.
+- 6 anchor to REG Remark 14.4; Theorem 14.3 called proved.
+- 7 Remark 6.3: CQFT Proposition 9.10 is formal; at finite cutoff the tilt
+  is exact; no germ version for tangents not closed in L^1.
+- 8 Remark 6.4 softened (Cole-Hopf: same object, other method; the
+  comparison bound is extensive, the tail needs the per-volume argument).
+- 9 entropy threshold stated for the torus measure.
+- 10-11 vector field written X_lambda; at finite cutoff built from the
+  exact tangent.
+- 12 f not zero; Fourier argument for the L^2 threshold.
+- 13 wording: g_s(U,U) increasing; H^s = B^s_{2,2}; bounded first
+  derivatives in Proposition 6.2; local observable defined; scaling
+  dimension renamed x_beta.
+Citations (Zamolodchikov 1986, Kutasov 1989, Balasubramanian-Heckman-Maloney
+2015, Junnila-Saksman-Webb 2020) checked against the publishers or arXiv.
+Not verified: Hypothesis 5.1 itself (the [SG] estimates with a
+position-dependent coupling), stated as a hypothesis.

@@ -31,6 +31,7 @@
       text-decoration: line-through; } del { text-decoration: line-through
       wavy red; } .fill-out { text-decoration: underline dotted; } 
     </style>
+    <link href="favicon-32x32.png" rel="icon"></link>
     <link href="max-html.css" type="text/css" rel="stylesheet"></link>
     <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
     <script src="max-html.js" language="javascript" defer></script>
@@ -116,7 +117,7 @@
         What is proved and what is imported <span style="margin-left: 5mm"></span> <a href="#auto-3">4</a>
       </p>
       <p>
-        Two thresholds <span style="margin-left: 5mm"></span> <a href="#auto-4">4</a>
+        Two thresholds <span style="margin-left: 5mm"></span> <a href="#auto-4">5</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Setting and notation</font></b>
@@ -141,7 +142,7 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The Dyson&ndash;Schwinger
-        equation in the observables</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">9</a>
+        equation in the observables</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">8</a>
       </p>
       <p>
         From the approximate equation to the exact one <span style="margin-left: 5mm"></span> <a
@@ -240,11 +241,18 @@
         Compatibility with the filtering <span style="margin-left: 5mm"></span> <a href="#auto-37">29</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">14<span style="margin-left: 1em"></span>What remains open</font></b>
-        <span style="margin-left: 5mm"></span> <a href="#auto-38">30</a>
+        <b><font color="#8c1c13">14<span style="margin-left: 1em"></span>Large coupling: the fine
+        scales</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-38">30</a>
+      </p>
+      <p>
+        The threshold scale <span style="margin-left: 5mm"></span> <a href="#auto-39">31</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-39">31</a>
+        <b><font color="#8c1c13">15<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-40">34</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-41">34</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="rg:sec:results"></a>1<span style="margin-left: 1em"></span>A regularity theory for Euclidean
@@ -564,11 +572,18 @@
         (Lemma <a href="#rg:lem:moment">6.5</a>). Item 5 uses the uniqueness theorem <a href="sine-gordon-full-space.html#un:thm:main">[SG,
         Theorem 14.1]</a>, and item 6 its torus version, which is derived from
         its proof in Section <a href="#rg:sec:torus">12</a>. Everything imported from <a
-        href="sine-gordon-full-space.html">[SG]</a> is quoted with its number. The material overlaps with
-        the <a href="sine-gordon-ds-fbsde.html">Dyson&ndash;Schwinger account</a> of this collection,
-        which follows the order of the proofs; here it is arranged in the
-        order of the regularity theory, and the matching theorem of Section <a
-        href="#rg:sec:matching">8</a> is new.
+        href="sine-gordon-full-space.html">[SG]</a> is quoted with its number. Section <a href="#rg:sec:large">14</a>
+        shows that the regularity statements hold at every coupling on the
+        fine scales, with the reference started at a scale that depends on the
+        coupling, and that the measures constructed at arbitrary coupling in
+        <a href="sine-gordon-full-space.html#ex:thm:plane">[SG, Theorem 13.1]</a> lie, for a depth \(N\) with \(L \delta
+        > 2\), in the ultraviolet selected class and satisfy Hypotheses <a
+        href="#rg:hyp:QDS">8.1</a> and <a href="#rg:hyp:F">10.1</a> on those scales; only the coarse
+        scales \(t < t_g\), and uniqueness, need small coupling. The material
+        overlaps with the <a href="sine-gordon-ds-fbsde.html">Dyson&ndash;Schwinger account</a> of this
+        collection, which follows the order of the proofs; here it is arranged
+        in the order of the regularity theory, and the matching theorem of
+        Section <a href="#rg:sec:matching">8</a> is new.
       </div>
     </p>
     <p>
@@ -3832,7 +3847,7 @@ y)} \mathrm{d} x \mathrm{d} y,\)
 \|^{\ast}_{T, 0}\). A
       nonzero homogeneous solution therefore cannot decay, and any decay of
       \(R\) in mean, hence of \(\Lambda\), forces \(\Lambda \equiv 0\). In
-      this language the question left open above \(4 \pi\) (Section <a href="#rg:sec:open">14</a>)
+      this language the question left open above \(4 \pi\) (Section <a href="#rg:sec:open">15</a>)
       is whether Hypothesis <a href="#rg:hyp:DS">5.1</a> implies the decay of Hypothesis
       <a href="#rg:hyp:QDS">8.1</a>, or the bound of Hypothesis <a href="#rg:hyp:B">8.6</a> together
       with <class style="font-style: normal">(<a href="#rg:eq:RI">8.4</a>)</class>. Once either holds,
@@ -3840,7 +3855,423 @@ y)} \mathrm{d} x \mathrm{d} y,\)
       selected class, and for \(|g| < g_{\ast}\) identify it as
       \(\nu_{\text{SG}}\).
     </p>
-    <h2 id="auto-38"><a id="rg:sec:open"></a>14<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-38"><a id="rg:sec:large"></a>14<span style="margin-left: 1em"></span>Large coupling: the fine
+    scales<span style="margin-left: 1em"></span></h2>
+    <p>
+      The smallness \(|g| < g_0\) of Sections <a href="#rg:sec:germs">6</a>&ndash;<a href="#rg:sec:fisher">10</a>
+      has two roles. At the scales \(u \geqslant 1\) it enters only through
+      the envelope \(e_N (u) = \sum_{j \leqslant N} (|g|u^{- \delta})^j\): in
+      the contraction of the Legendre change of coordinates (Lemma <a href="#rg:lem:inverse">6.2</a>),
+      in the curvature and propagator bounds (Lemma <a href="#rg:lem:curvature">6.3</a> and
+      Corollary <a href="#rg:cor:propagator">6.4</a>, through \(\int e_N (r) r^{- 1} \mathrm{d}
+      r\)), in the defect bound <class style="font-style: normal">(<a href="#rg:eq:coherence">6.2</a>)</class> and
+      in the constant \(\varepsilon_0\) of Theorem <a href="#rg:thm:renorm">8.7</a>. At the
+      scales \(u < 1\) it enters through the low-scale versions of Lemmas <a
+      href="#rg:lem:inverse">6.2</a>, <a href="#rg:lem:curvature">6.3</a> and <a href="#rg:lem:fixed">6.7</a>, which serve only
+      to transport the conclusions from \(u = 1\) down to \(u \to 0\), and in
+      <a href="sine-gordon-full-space.html">[SG]</a> through the absorption of the uniqueness argument,
+      which integrates over all scales. The effective coupling at scale \(u\)
+      is \(|g| u^{- \delta}\), small at fine scales for every \(g\). This
+      section separates the two roles: the fine-scale theory holds at every
+      coupling once the reference is started at a scale that depends on \(g\),
+      and the measures constructed at arbitrary coupling in <a href="sine-gordon-full-space.html#ex:thm:plane">[SG,
+      Theorem 13.1]</a> belong to it. Only the coarse scales, and uniqueness,
+      need small coupling.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-39"></a>
+      </div>
+      <h5>The threshold scale.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Fix \(0 < \hat{g} \leqslant g_1\), depending on \(\beta\) and \(N\)
+        only and decreased once more in Lemma <a href="#rg:lem:scalar-defect">14.2</a>, and put
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="rg:eq:tg"></a>\(\displaystyle t_g = \max \left( 1,
+        \left( \frac{|g|}{\hat{g}} \right)^{1 / \delta} \right),
+\qquad g \in
+        \mathbb{R}. \)</td>
+        <td align="right">(14.1)</td>
+      </tr>
+    </table>
+    <p>
+      For \(u \geqslant t \geqslant t_g\), \(|g| u^{- \delta} = |g| t^{-
+      \delta}  (u / t)^{- \delta}\) with \(|g| t^{- \delta} \leqslant
+      \hat{g}\): on \([t, \infty)\) the envelope of the coupling \(g\) is the
+      envelope on \([1, \infty)\) of the coupling \(|g| t^{- \delta}\), after
+      the change of scale \(u \mapsto u / t\), and the integrals of \(e_N (r)
+      r^{- 1}\), which are invariant under this change, are bounded by their
+      values for the coupling \(\hat{g}\): \(\int_t^{\infty} e_N (r) r^{- 1}
+      \mathrm{d} r = \sum_{j \leqslant N} (|g|t^{-
+\delta})^j / (j \delta)\).
+      The <em>reference started at \(t_g\)</em> is \(U_u = U_u^{N, \infty}\)
+      for \(u \geqslant t_g\), defined by the reconstruction of Lemma <a href="#rg:lem:fixed">6.7</a>,
+      item 2; for \(u < t_g\) no reference is used. We say that the record of
+      the scale filtering of \(\nu\) lies in the <em>ultraviolet selected
+      class</em> if \(\Lambda_t = 0\) in <class style="font-style: normal">(<a href="#rg:eq:selection-defect">7.2</a>)</class>
+      for every \(t \geqslant t_g\). Like the selected class, it depends on
+      the depth \(N\), and so do \(\hat{g}\) and \(t_g\). For \(|g| <
+      \hat{g}\), \(t_g = 1\), and by <class style="font-style: normal">(<a href="#rg:eq:homogeneous">7.4</a>)</class>
+      with \(t = 1\) this is the selected class.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">14.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(The fine scales at every coupling)
+        </strong></class><a id="rg:prop:large-uv"></a>Let \(0 < \beta^2 < 8 \pi\), \(g \in
+        \mathbb{R}\), and let \(U\) be the reference started at \(t_g\).
+        Lemmas <a href="#rg:lem:inverse">6.2</a>, <a href="#rg:lem:curvature">6.3</a>, <a href="#rg:lem:bare">6.6</a>, <a href="#rg:lem:fixed">6.7</a>
+        and <a href="#rg:lem:filt-moments">6.8</a>, Corollary <a href="#rg:cor:propagator">6.4</a>, items 1 and 3, and
+        the bounds <class style="font-style: normal">(<a href="#rg:eq:coherence">6.2</a>)</class> and <class style="font-style: normal">(<a
+        href="#rg:eq:Rsel">7.3</a>)</class> hold for \(u, t \geqslant t_g\), with constants
+        that do not depend on \(g\). For a translation-invariant \(\nu\) with
+        Hypothesis <a href="#rg:hyp:M">2.1</a>, Proposition <a href="#rg:prop:reduction">7.1</a> holds for
+        \(t \geqslant t_g\), and the following are equivalent: \(\lim \inf_{T
+        \to \infty} \varepsilon (T) = 0\); Hypothesis <a href="#rg:hyp:QDS">8.1</a>;
+        Hypothesis <a href="#rg:hyp:QDS">8.1</a> with \(\varepsilon (T) \leqslant CT^{1 - L
+        \delta}\); the record lies in the ultraviolet selected class;
+        Hypothesis <a href="#rg:hyp:F">10.1</a>; Hypothesis <a href="#rg:hyp:DSU">8.5</a> together
+        with Hypothesis <a href="#rg:hyp:B">8.6</a>, the supremum taken over \(t
+        \geqslant t_g\). In that case \(|v_t (x) | \leqslant Ct^{- L \delta}\)
+        for \(t \geqslant t_g\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>The proofs are those of the cited
+      statements and of Theorems <a href="#rg:thm:qds">8.2</a>, <a href="#rg:thm:renorm">8.7</a> and <a
+      href="#rg:thm:fisher">10.3</a> and Proposition <a href="#rg:prop:tail-selection">10.4</a>, restricted to the
+      scales \([t_g, \infty)\). In them the coupling enters through \(e_N
+      (u)\) at \(u \geqslant 1\), through the integrals \(\int_t^{\infty} e_N
+      (r) r^{- 1} \mathrm{d} r\), and through the bounds of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG,
+      Sections 16&ndash;18]</a> at the scales \(u \geqslant 1\), which are
+      homogeneous of degree \(j\) in \(gu^{- \delta}\) for the coefficient
+      \(\mathcal{A}_j\) (<a href="sine-gordon-full-space.html#un:eq:weightedB">[SG, (16.3)&ndash;(16.4)]</a>) and are
+      otherwise uniform in \(u \geqslant 1\). By the remark after <class
+      style="font-style: normal">(<a href="#rg:eq:tg">14.1</a>)</class>, each smallness condition imposed on
+      \(g\) at \(u \geqslant 1\) holds for \(u \geqslant t_g\), because
+      \(\hat{g} \leqslant g_1 \leqslant g_0\); in particular \(C_0 e_N (u)
+      \leqslant 1 / 2\), \(\mathfrak{G}\), \(\mathfrak{G}_1\) and
+      \(\mathfrak{G}_N\) are bounded by their values for the coupling
+      \(\hat{g}\) (without the low-scale term of \(\mathfrak{G}_N\)), and the
+      constant \(\varepsilon_0\) of Theorem <a href="#rg:thm:renorm">8.7</a>, computed from
+      the scale \(s \geqslant t_g\), is at most \(C\mathfrak{G}_1  \sum_j
+      \hat{g}^j / (j \delta)\), so the contraction closes. The steps that use
+      scales below \(t = 1\), namely the last sentences of the proofs of
+      Theorems <a href="#rg:thm:qds">8.2</a> and <a href="#rg:thm:renorm">8.7</a>, which transport
+      \(\Lambda\) below \(t = 1\) by <class style="font-style: normal">(<a href="#rg:eq:homogeneous">7.4</a>)</class>,
+      and the low-scale case of Lemma <a href="#rg:lem:size">10.2</a>, are not needed, since
+      the ultraviolet selected class concerns \(t \geqslant t_g\) only. Item 2
+      of Corollary <a href="#rg:cor:propagator">6.4</a>, the unscaled H&ouml;lder bound, holds
+      with its constant multiplied by \(t_g^{s / 2}\), since
+      \(\int_{t_g}^{\infty} r^{s / 2 - 1} e_N (r) \mathrm{d} r \leqslant
+      t_g^{s / 2} 
+\sum_j \hat{g}^j / (j \delta - s / 2)\); it is not used in
+      the equivalences. Uniqueness is not used.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The second ingredient is a bound on the scalar defect of the reference,
+      uniform in the field. Above \(4 \pi\) the reference force itself is not
+      bounded uniformly in the field (Lemma <a href="#rg:lem:fixed">6.7</a>), but its scalar
+      defect is, up to a constant.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">14.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Scalar defect of the finite-terminal reference)
+        </strong></class><a id="rg:lem:scalar-defect"></a>On a torus \(\mathbb{T}^2_{\ell}\), \(\ell
+        \geqslant 16\), let \(T \geqslant t \geqslant t_g\), let \(U^{N,
+        T}_t\) be the finite-terminal reference of <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section
+        17]</a>, built with \(C_{t, T} = Q_T - Q_t\), and let
+        \(\mathcal{D}^{N, T}_t\) be its scalar defect, defined by the formula
+        before <class style="font-style: normal">(<a href="#rg:eq:coherence">6.2</a>)</class> with \(U^{N, T}\) in
+        place of \(U\). There are constants \(c_{t, T}\), independent of the
+        field, such that for every smooth periodic field \(\varphi\)</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="rg:eq:scalar-defect"></a>\(\displaystyle |\mathcal{D}^{N, T}_t
+          (\varphi) - c_{t, T} | \leqslant C \ell^2  (|g|t^{-
+\delta})^L,
+          \)</td>
+          <td align="right">(14.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>with \(C\) depending only on \(\beta\) and \(N\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Let \(y = \chi (\varphi)\) be the
+      Legendre coordinate, \(B_j = C_t^{1 / 2} \mathrm{D}^2 \mathcal{A}_j (y)
+      C_t^{1 / 2}\), \(B = \sum_{j \leqslant N} B_j\), \(D = C_t^{- 1 / 2}
+      C_{t, T} C_t^{- 1 / 2}\), \(\mathcal{T}= C_t^{- 1 / 2} \Gamma_t C_t^{- 1
+      / 2}\), \(F = (I + BD)^{- 1} B\), and let \(F_k\) and \(P_N = \sum_{k
+      \leqslant N} F_k\) be as in <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section 17]</a>. There the
+      cancellation of the coefficient flow through degree \(N\) shows that, up
+      to a scalar that does not depend on the field, the defect at \(\varphi\)
+      is \(\frac{1}{2} \text{Tr} (\mathcal{T}(F - P_N))\) evaluated at \(y\),
+      with \(F - P_N\) given by <a href="sine-gordon-full-space.html#un:eq:tail">[SG, (17.1)]</a>. By <a href="sine-gordon-full-space.html#un:eq:weightedB">[SG,
+      (16.4)]</a> with no weight and no extra directions, \(\|B_j \|_{2 \to 2}
+      \leqslant C_1  (|g|t^{- \delta})^j\) for every background \(y\),
+      uniformly in \(T\) and in the periodic volume. The multiplier \(D\) has
+      symbol \(C_{t, T} / C_t \in [0, 1]\), so \(\|D\|_{2 \to 2} \leqslant
+      1\). Decrease \(\hat{g}\) so that \(C_1  \sum_{j \geqslant 1} \hat{g}^j
+      \leqslant 1 / 2\); then \(\|BD\| \leqslant 1 / 2\) for \(t \geqslant
+      t_g\), the Neumann series converges with \(\|(I + BD)^{- 1} \| \leqslant
+      2\), the recursion \(F_k = B_k - \sum_{j < k} B_j DF_{k - j}\) gives
+      \(\|F_k \| \leqslant C_k  (|g|t^{- \delta})^k\) by induction, and since
+      every one of the finitely many terms of <a href="sine-gordon-full-space.html#un:eq:tail">[SG, (17.1)]</a> has
+      degree at least \(L = N + 1\), \(\|F - P_N \|_{2 \to 2} \leqslant C
+      (|g|t^{- \delta})^L\). Finally \(\text{Tr} (\mathcal{T}X) = \int \langle
+      \mathcal{T}^{1 / 2} \delta_x,
+X\mathcal{T}^{1 / 2} \delta_x \rangle
+      \mathrm{d} x\) for bounded \(X\), and \(\|\mathcal{T}^{1 / 2} \delta_x
+      \|_2^2 = \ell^{- 2}  \sum_k \mathcal{T} (k)\) is bounded uniformly in
+      \(\ell \geqslant 16\) and \(t \geqslant 1\): it is a Riemann sum of the
+      integral computed in <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section 17]</a>, at most \(\pi / 24\)
+      on the plane, of a function with Gaussian decay. Hence the
+      field-dependent part of the defect is at most \(C \ell^2  (|g|t^{-
+      \delta})^L\) in absolute value.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">14.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Large-coupling measures have the Fisher tail)
+        </strong></class><a id="rg:thm:large"></a>Let \(0 < \beta^2 < 8 \pi\) and \(g \in
+        \mathbb{R}\), and fix the depth \(N\) with \(L \delta > 2\), which is
+        admissible in <a href="sine-gordon-full-space.html#un:eq:order">[SG, (14.1)]</a>. Let \(\nu\) be an
+        accumulation point, as \(\ell, T \to \infty\), of the periodic
+        finite-terminal Gibbs measures \(\nu_{\ell, T}\) at unit mass, which
+        exist and are tight for every coupling by <a href="sine-gordon-full-space.html#ex:thm:plane">[SG, Theorem
+        13.1]</a>. Then \(\nu\) is translation invariant, satisfies Hypothesis
+        <a href="#rg:hyp:M">2.1</a>, and for \(S \geqslant t_g\)</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="rg:eq:large-tail"></a>\(\displaystyle \int_S^{\infty}
+          \mathbb{E} |v_u (0) |^2 \mathrm{d} u \leqslant \frac{C
+|g|^L}{L
+          \delta - 1} S^{1 - L \delta}, \)</td>
+          <td align="right">(14.3)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>with \(v\) the control of the reference started at \(t_g\) and
+        \(C\) depending only on \(\beta\) and \(N\). In particular \(\nu\)
+        satisfies Hypothesis <a href="#rg:hyp:F">10.1</a>, the record of its scale
+        filtering lies in the ultraviolet selected class of depth \(N\), and,
+        with constants \(C_g\) that depend also on \(g\), \(|v_t (x) |
+        \leqslant C_g t^{- L \delta}\) for \(t \geqslant t_g\) and the
+        observable Dyson&ndash;Schwinger equation of Hypothesis <a href="#rg:hyp:QDS">8.1</a>
+        holds with \(\varepsilon (T) \leqslant C_g T^{1 - L \delta}\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>The reference law.</em> Fix \(\ell
+      \geqslant 16\) and \(T \geqslant t_g\), and let \(\mathbb{P}\) be the
+      law of the exact scale process of \(\nu_{\ell, T}\) on \([0, T]\): the
+      Gaussian scale path on the torus tilted by \(e^{- V_T (\Phi_T)}
+      /\mathcal{Z}\). It is the scale filtering of \(\nu_{\ell, T}\) with
+      terminal time \(T\), and its drift in its own filtration is \(\Gamma_t
+      F_t\), with \(F_t\) the score of the law of \(\Phi_t\) relative to
+      \(\mu_{Q_t}\) (Proposition <a href="#rg:prop:forward">4.2</a>, Lemma <a href="#rg:lem:tweedie">4.4</a> and
+      Theorem <a href="#rg:thm:torus">12.1</a>, with \(Q_T\) in place of \(C\)). Define \(U_t
+      = U^{N, T}_t\) for \(t_g \leqslant t \leqslant T\) and, for \(t < t_g\),
+      the exact Gaussian flow \(U_t (\varphi) = - \log \mathbb{E}e^{- U_{t_g}
+      (\varphi + \zeta)}\), \(\zeta \sim N (0, Q_{t_g} - Q_t)\), whose defect
+      vanishes. At fixed \(\ell\) and \(T\) the coefficient kernels are built
+      with the bounded covariance \(C_{t, T}\), so \(\mathrm{D} U_t\) is
+      bounded and Lipschitz on smooth periodic fields, and \(\mathrm{d} \Phi_t
+      = - \Gamma_t \mathrm{D} U_t (\Phi_t) \mathrm{d} t + \Sigma_t
+\mathrm{d}
+      B_t\), \(\Phi_0 = 0\), has a unique strong solution; let \(\mathbb{Q}\)
+      be its law. By Girsanov's theorem and It&ocirc;'s formula for \(U_t
+      (\Phi_t)\), the density of \(\mathbb{Q}\) relative to the Gaussian scale
+      path is \(\exp (U_0 (0) - U_T (\Phi_T) + \int_0^T \mathcal{D}_t (\Phi_t)
+      \mathrm{d} t)\). Since \(C_{T, T} = 0\), all coefficients of degree \(j
+      \geqslant 2\) vanish at \(t = T\) and \(U_T = V_T\) up to a constant, so
+    </p>
+    <center>
+      \(\displaystyle \frac{\mathrm{d} \mathbb{P}}{\mathrm{d} \mathbb{Q}} =
+      \frac{1}{\mathcal{Z}'}
+\exp \left( - \int_{t_g}^T \mathcal{D}^{N, T}_t
+      (\Phi_t) \mathrm{d} t \right)
+.\)
+    </center>
+    <p>
+      <em>Entropy.</em> Let \(\mathfrak{R}_t =\mathbb{E}_{\mathbb{Q}}
+      [\mathrm{d} \mathbb{P}/ \mathrm{d}
+\mathbb{Q} \mid \mathcal{F}_t]\).
+      Under \(\mathbb{Q}\) the filtration of \(\Phi\) is that of \(B\), so
+      \(\mathfrak{R}_t = \exp (\int_0^t \langle w_s, \mathrm{d} B_s \rangle
+      -
+\frac{1}{2}  \int_0^t \|w_s \|^2 \mathrm{d} s)\) for a predictable
+      \(w\), and under \(\mathbb{P}\) the drift of \(\Phi\) is \(- \Gamma_t
+      \mathrm{D} U_t + \Sigma_t w_t\). Comparing with \(\Gamma_t F_t\) and
+      using the injectivity of \(\Sigma_t\), \(w_t = \Sigma_t  (F_t +
+      \mathrm{D} U_t (\Phi_t)) = v_t\). Hence, for \(t_g \leqslant S \leqslant
+      T\),
+    </p>
+    <center>
+      \(\displaystyle \frac{1}{2} \mathbb{E}_{\mathbb{P}}  \int_S^T \|v_t
+      \|_{L^2
+(\mathbb{T}^2_{\ell})}^2 \mathrm{d} t =\mathbb{E}_{\mathbb{P}}
+      \log
+\frac{\mathfrak{R}_T}{\mathfrak{R}_S} .\)
+    </center>
+    <p>
+      Write \(\mathcal{D}^{N, T}_t = c_{t, T} + d_t\), as in Lemma <a href="#rg:lem:scalar-defect">14.2</a>.
+      Then \(\mathfrak{R}_T /\mathfrak{R}_S = \exp (- \int_S^T d_t \mathrm{d}
+      t)
+/\mathbb{E}_{\mathbb{Q}} [\exp (- \int_S^T d_t \mathrm{d} t)
+      \mid
+\mathcal{F}_S]\): the constants cancel, and so does everything
+      before \(S\). By <class style="font-style: normal">(<a href="#rg:eq:scalar-defect">14.2</a>)</class>, \(\log
+      (\mathfrak{R}_T /\mathfrak{R}_S) \leqslant 2 \int_S^T \sup_{\varphi}
+      |d_t
+(\varphi) | \mathrm{d} t \leqslant 2 C \ell^2  \int_S^{\infty}
+      (|g|t^{-
+\delta})^L \mathrm{d} t\) pathwise. By stationarity
+      \(\mathbb{E} |v_t (x) |^2\) does not depend on \(x\), so
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="rg:eq:large-finite"></a>\(\displaystyle \int_S^T
+        \mathbb{E}_{\mathbb{P}} |v_t (0) |^2 \mathrm{d} t \leqslant \frac{4
+        C
+|g|^L}{L \delta - 1} S^{1 - L \delta}, \qquad t_g \leqslant S
+        \leqslant T,
+\quad \ell \geqslant 16. \)</td>
+        <td align="right">(14.4)</td>
+      </tr>
+    </table>
+    <p>
+      No estimate on the scales below \(t_g\) and none on the law
+      \(\mathbb{Q}\) is used: the bound on the defect holds for every field.
+    </p>
+    <p>
+      <em>The limit.</em> The specific Fisher information at a fixed scale is
+      lower semicontinuous. Let \(u \geqslant t_g\), let \(\omega (x) = e^{- c
+      \langle x \rangle}\), \(c > 0\), and let \(k = \sum_i \xi_i e^{- K /
+      \theta} h_i\), with \(\xi_i\) bounded cylindrical functions of
+      \(\Phi_u\), \(h_i\) smooth and compactly supported, and \(\theta < 2
+      u\). The pointwise inequality \(2 kv - k^2 / \omega \leqslant \omega
+      v^2\), with equality at \(k = \omega v\), and stationarity give
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} |v_u (0) |^2  \int \omega = \sup_k \left\{
+      2\mathbb{E} \langle k,
+v_u \rangle -\mathbb{E} \int k^2 / \omega
+      \right\},\)
+    </center>
+    <p>
+      since these \(k\) are dense in \(L^2 (\omega^{- 1} \mathrm{d} x \otimes
+      \mathrm{d} \mathbb{P})\) over \(\sigma (\Phi_u)\): they lie in that
+      space because \(e^{- K / \theta} h_i\) decays like a Gaussian, and a
+      \(\sigma (\Phi_u)\)-measurable element of the dual space \(L^2 (\omega
+      \mathrm{d} x \otimes \mathrm{d} \mathbb{P})\) orthogonal to all of them
+      is annihilated by the injective operator \(e^{- K / \theta}\). For such
+      \(k\), the proof of Lemma <a href="#rg:lem:tweedie">4.4</a> applies to the tests
+      \(\Sigma_u e^{- K / \theta} h_i\) in place of tests with compactly
+      supported Fourier transform, since it needs only that their images under
+      \(Q_u^{- 1}\) and \(\mathfrak{C}_u^{- 1} = Q_u^{- 1}  (1 - J_u)^{- 1}\)
+      be Schwartz functions, which holds because \(\theta < 2 u\); it gives
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \langle k, v_u \rangle = \sum_i \mathbb{E}
+      [\xi_i \langle Q_u^{- 1}
+\Sigma_u e^{- K / \theta} h_i, \Phi_u \rangle -
+      \mathrm{D}_{\Sigma_u e^{- K /
+\theta} h_i} \xi_i] +\mathbb{E} \langle
+      \Sigma_u k, \mathrm{D} U_u (\Phi_u)
+\rangle,\)
+    </center>
+    <p>
+      a functional of the law of \(\Phi_u\) alone. On the torus at terminal
+      time \(T\) the same identity holds with the periodic multipliers and
+      \(U^{N, T}_u\), since \(F_u\) is again the score of the law of
+      \(\Phi_u\) relative to \(\mu_{Q_u}\); there \(\omega\) is replaced by
+      its periodization, and only the inequality \(\geqslant\) of the
+      variational formula is used. Along the subsequence \(\nu_{\ell, T} \to
+      \nu\), the laws of \(\Phi_u\) converge, because the periodic
+      finite-terminal bridges converge to the plane bridges, as in the proof
+      of Proposition <a href="#rg:prop:SG-tail">11.1</a>; the periodic multipliers converge to
+      the plane ones on these tests; the coefficient kernels built with
+      \(C_{u, T}\) converge to those built with \(C_u\) with the integrable
+      bounds of <a href="sine-gordon-full-space.html#un:eq:moment">[SG, (16.1)]</a>, so \(\mathrm{D} U^{N, T}_u \to
+      \mathrm{D} U_u\) on the weighted spaces of Lemma <a href="#rg:lem:fixed">6.7</a>, with
+      the linear bound <class style="font-style: normal">(<a href="#rg:eq:DU-local">6.5</a>)</class> uniform in
+      \(T\): the periodic and plane kernels differ by image terms that are
+      exponentially small in \(\ell\), \(\mathrm{D} \mathcal{A}\) is Lipschitz
+      from the weighted \(H^{\upsilon}_u\) to \(H^{- \upsilon}_u\) uniformly
+      in the field by <a href="sine-gordon-full-space.html#un:eq:weightedH">[SG, (16.3)]</a>, and \(\chi\) is
+      \(2\)-Lipschitz by Lemma <a href="#rg:lem:fixed">6.7</a>, item 2, so the convergence is
+      uniform on bounded sets and the laws of \(\Phi_u\) converge in the
+      weighted \(H^{\upsilon}_u\), where the linear bound and the uniform
+      second moments give uniform integrability; and the moments of Lemma <a
+      href="#rg:lem:filt-moments">6.8</a> are uniform in \(\ell, T\) by <a href="sine-gordon-full-space.html#ex:eq:plane-field-bound">[SG, (13.6)]</a>.
+      Hence each functional in the supremum converges, and \(\mathbb{E}_{\nu}
+      |v_u (0) |^2 \leqslant \lim \inf \mathbb{E}_{\nu_{\ell, T}}
+|v_u (0)
+      |^2\). Fatou's lemma in \(u\) and <class style="font-style: normal">(<a href="#rg:eq:large-finite">14.4</a>)</class>
+      give <class style="font-style: normal">(<a href="#rg:eq:large-tail">14.3</a>)</class>.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Conclusion.</em> Translation invariance and Hypothesis <a href="#rg:hyp:M">2.1</a>
+      follow from <a href="sine-gordon-full-space.html#ex:eq:plane-field-bound">[SG, (13.6)]</a>. By <class style="font-style: normal">(<a href="#rg:eq:large-tail">14.3</a>)</class>,
+      \(T \int_T^{2 T} \mathbb{E} |v_u (0) |^2 \mathrm{d} u \leqslant CT^{2 -
+      L
+\delta} \to 0\) since \(L \delta > 2\), which is Hypothesis <a href="#rg:hyp:F">10.1</a>,
+      and Proposition <a href="#rg:prop:large-uv">14.1</a> gives the rest.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      For \(|g| < g_{\ast}\), Theorem <a href="#rg:thm:large">14.3</a> derives the Fisher
+      tail of \(\nu_{\text{SG}}\) directly from the finite-volume Gibbs
+      measures, without the selected-class bounds used in Proposition <a href="#rg:prop:SG-tail">11.1</a>,
+      for a depth with \(L \delta > 2\); the identification of the
+      accumulation point with \(\nu_{\text{SG}}\) uses the convergence part of
+      <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>, with the threshold \(g_{\ast}\) of that
+      depth. At large coupling it shows that every accumulation point of <a
+      href="sine-gordon-full-space.html#ex:thm:plane">[SG, Theorem 13.1]</a> is, at fine scales, a regular solution: the
+      terminal value of the forward&ndash;backward system on \([t_g, \infty)\)
+      with the selection condition, solving the observable
+      Dyson&ndash;Schwinger equation. What is not known is whether these
+      measures coincide.
+    </p>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Remark <class style="font-style: normal">14.4</class>. </strong><class style="font-style: normal"><strong>(A
+      path in the coupling) </strong></class><a id="rg:rem:path"></a>Let \(\nu (\lambda)\)
+      denote a measure at coupling \(\lambda g\), \(0 \leqslant \lambda
+      \leqslant 1\), starting from \(\nu (0) = \mu_C\). The
+      Dyson&ndash;Schwinger equation <class style="font-style: normal">(<a href="#rg:eq:DS">5.1</a>)</class>
+      is linear in \(\nu\): with \(L^{\nu}_h (G)\) the limit of Hypothesis <a
+      href="#rg:hyp:DS">5.1</a> at unit coupling, it reads \(\ell^{\nu} = \lambda
+      L^{\nu}\), with \(\ell^{\nu}\) the functional <class style="font-style: normal">(<a href="#rg:eq:ell-nu">5.2</a>)</class>
+      (not the side of a torus), so the solutions at coupling \(\lambda g\)
+      form the probability measures in the kernel of a linear pencil.
+      Formally, differentiating at \(\lambda = 0\) and using Theorem <a href="#rg:thm:terminal">5.2</a>,
+      the tangent of the force is \((\partial_{\lambda}
+      F^{\lambda}_t)_{\lambda = 0} =\mathbb{E}_{\mu_C} [F_n
+(\varphi) \mid
+      \Phi_t] \to F^{\text{bare}}_t (\Phi_t)\): the bare germ, since the Wick
+      factors satisfy \(e^{\beta^2 c_n / 2} e^{- \beta^2  (\rho_n C_t \rho_n)
+      (0) / 2} = e^{\beta^2 
+(\rho_n Q_t \rho_n) (0) / 2} \to a_t\).
+      Heuristically, the higher germs of Section <a href="#rg:sec:germs">6</a> correspond to
+      its higher Taylor coefficients in Legendre coordinates. If the equation
+      at \(\lambda\) has two solutions, their difference lies in the kernel of
+      the same linear operator, so the tangent is not determined there, and an
+      integral curve cannot be continued past a point of non-uniqueness
+      without a selection principle; whether uniqueness of probability
+      solutions makes the tangent equation uniquely solvable is not addressed.
+      Theorem <a href="#rg:thm:large">14.3</a> replaces the path by compactness at fixed
+      \(\lambda\), and locates the question of uniqueness at the coarse scales
+      \(t < t_{\lambda g}\).
+    </p>
+    <h2 id="auto-40"><a id="rg:sec:open"></a>15<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
     <ol>
       <li>
         <p>
@@ -3874,17 +4305,22 @@ y)} \mathrm{d} x \mathrm{d} y,\)
       </li>
       <li>
         <p>
-          <strong>Small coupling.</strong> The characterization uses
-          uniqueness in the selected class, available only for \(|g| <
-          g_{\ast} (\beta)\). The regularity statements need only \(|g| <
-          g_0\), and Theorem <a href="#rg:thm:renorm">8.7</a> needs \(|g| < g_1\); \(g_0\) is
-          the smallness that defines the coherent germ (its change of
-          coordinates is a contraction for small \(g\), <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section
-          17]</a>) and gives the bounds of Section <a href="#rg:sec:reference">6.1</a>.
+          <strong>Coarse scales at large coupling.</strong> The
+          characterization uses uniqueness in the selected class, available
+          only for \(|g| < g_{\ast} (\beta)\). The regularity statements hold
+          at every coupling on the scales \(t \geqslant t_g\) (Proposition <a
+          href="#rg:prop:large-uv">14.1</a>), and the measures constructed at arbitrary coupling
+          in <a href="sine-gordon-full-space.html#ex:thm:plane">[SG, Theorem 13.1]</a> lie in the ultraviolet selected
+          class of a depth with \(L \delta > 2\) (Theorem <a href="#rg:thm:large">14.3</a>).
+          Whether that class has a single law is a question about the scales
+          \(t < t_g\), where the effective coupling is not small and the
+          absorption of <a href="sine-gordon-full-space.html#un:eq:R">[SG, Section 18]</a> is not available; it is
+          open, as is the relation between these measures and the states
+          defined by the Dobrushin&ndash;Lanford&ndash;Ruelle equations.
         </p>
       </li>
     </ol>
-    <h2 id="auto-39">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-41">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>

@@ -35,6 +35,15 @@
 
   <\active*>
     <\src-comment>
+      Browser icon: a white phi on a blue square (html-assets/favicon.svg,
+      rendered to favicon-32x32.png), copied next to the pages.
+    </src-comment>
+  </active*>
+
+  <assign|html-head-favicon|favicon-32x32.png>
+
+  <\active*>
+    <\src-comment>
       Link back to the entry page of the collection (index.html), inserted
       by build-html.sh at the top of each account.
     </src-comment>

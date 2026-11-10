@@ -101,6 +101,13 @@
     equation as a regularity theory: filtering as a caloric extension, germs
     of the force, matching with the coherent germ, identification of the
     force, the field as terminal value of the FBSDE>
+  </cell>>|<row|<cell|<hlink|Theory space and tangent
+  observables|theory-space-tangent-observables.tm>>|<cell|note; sine-Gordon
+  example, <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>>|<\cell>
+    <with|par-mode|left|Observables as caloric functions; tangent vectors of
+    theory space as tangent observables; the metric as a scale-indexed
+    quadratic variation whose growth is the scaling dimension; the coupling
+    as a curve, conditionally>
   </cell>>|<row|<cell|<hlink|Exponential interaction:
   uniqueness|exponential-interaction-uniqueness.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, any
@@ -211,6 +218,33 @@
   to a remainder of positive order, and the Euclidean field is the terminal
   value of the FBSDE of the sine-Gordon account, whose uniqueness theorem
   identifies the measure (<hlink|Theorem<nbsp>1.1|sine-gordon-regularity.tm#rg:thm:main>).
+  On the fine scales the theory holds at every coupling, with the reference
+  started at a scale that depends on the coupling, and the measures
+  constructed at arbitrary coupling satisfy it
+  (<hlink|Theorem<nbsp>14.3|sine-gordon-regularity.tm#rg:thm:large>); only
+  the coarse scales, and uniqueness, need small coupling.
+
+  <subsection*|Theory space and tangent observables>
+
+  <hlink|The note|theory-space-tangent-observables.tm> describes a geometry
+  on the space of Euclidean field theories in the language of stochastic
+  observables. Observables are caloric functions of the backward generator of
+  the filtered process, and local ones need not be closed by a terminal
+  random variable. The tangent vectors are the tangent observables of the
+  couplings, which act on observables of the past by covariance at finite
+  resolution (<hlink|Proposition<nbsp>3.1|theory-space-tangent-observables.tm#ts:prop:tangent>).
+  The Fisher\URao metric is the limit of a family of metrics indexed by the
+  resolution; for the sine-Gordon cosine at the free field their growth is
+  the scaling dimension, and the limit is finite only below <math|4*\<pi\>>
+  (<hlink|Proposition<nbsp>4.3|theory-space-tangent-observables.tm#ts:prop:cos-metric>).
+  The coupling family is an integral curve of the field of tangent
+  observables under stated conditions: a hypothesis on the reference with a
+  local coupling, an ultraviolet identification of the tangent, and decay of
+  correlations with uniqueness. A last section compares this description by
+  potentials, which on the plane needs a localized perturbation, with the
+  intensive one by force variations, natural in the setting of Wilson\UItô
+  diffusions, where the force of a filtered measure always has a symmetric
+  Jacobian.
 
   <subsection*|Uniqueness for the exponential interaction>
 
@@ -254,6 +288,31 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|note><next-line><with|font-series|bold|<hlink|Theory
+    space and tangent observables|theory-space-tangent-observables.tm>>
+
+    A short note on the geometry of the space of Euclidean theories in the
+    language of stochastic observables: observables as caloric functions,
+    tangent vectors as tangent observables of the couplings, and the metric
+    as a quadratic variation indexed by the resolution, computed for the
+    sine-Gordon cosine at the free field.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|extension><next-line><with|font-series|bold|<hlink|A
+    regularity theory for Euclidean fields|sine-gordon-regularity.tm>>
+
+    A new section on large coupling. The fine-scale theory holds at every
+    coupling once the reference is started at a scale that depends on the
+    coupling, and every sine-Gordon measure constructed at arbitrary coupling
+    lies in the ultraviolet selected class and solves the observable
+    Dyson\USchwinger equation, by an entropy bound against a reference law.
+    Uniqueness at large coupling remains a question about the coarse scales.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|10 November 2026> \<cdot\>
@@ -466,8 +525,9 @@
     <associate|auto-10|<tuple|?|4>>
     <associate|auto-11|<tuple|?|4>>
     <associate|auto-12|<tuple|?|4>>
-    <associate|auto-13|<tuple|?|4>>
-    <associate|auto-14|<tuple|?|6>>
+    <associate|auto-13|<tuple|?|5>>
+    <associate|auto-14|<tuple|?|5>>
+    <associate|auto-15|<tuple|?|7>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|2>>
@@ -475,9 +535,9 @@
     <associate|auto-6|<tuple|?|3>>
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
-    <associate|auto-9|<tuple|?|3>>
-    <associate|bib-BCG26|<tuple|BCG26|6>>
-    <associate|bib-Gub26|<tuple|Gub26|6>>
+    <associate|auto-9|<tuple|?|4>>
+    <associate|bib-BCG26|<tuple|BCG26|7>>
+    <associate|bib-Gub26|<tuple|Gub26|7>>
   </collection>
 </references>
 
@@ -525,25 +585,29 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <with|par-left|<quote|1tab>|Uniqueness for the exponential interaction
+      <with|par-left|<quote|1tab>|Theory space and tangent observables
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
+      <with|par-left|<quote|1tab>|Uniqueness for the exponential interaction
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-11>>
+
       <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
       epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11>>
+      <no-break><pageref|auto-12>>
 
       <with|par-left|<quote|1tab>|Long-range symplectic fermions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12>>
+      <no-break><pageref|auto-13>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.2fn>
+      <no-break><pageref|auto-14><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14><vspace|0.2fn>
+      <no-break><pageref|auto-15><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

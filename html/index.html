@@ -31,6 +31,7 @@
       text-decoration: line-through; } del { text-decoration: line-through
       wavy red; } .fill-out { text-decoration: underline dotted; } 
     </style>
+    <link href="favicon-32x32.png" rel="icon"></link>
     <link href="max-html.css" type="text/css" rel="stylesheet"></link>
     <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
     <script src="max-html.js" language="javascript" defer></script>
@@ -174,6 +175,15 @@
             force, the field as terminal value of the FBSDE
           </div></td>
         </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="theory-space-tangent-observables.html">Theory space and tangent observables</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">note; sine-Gordon example, \(0 < \beta^2 < 8 \pi\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 42%; vertical-align: top"><div align="left">
+            Observables as caloric functions; tangent vectors of theory space
+            as tangent observables; the metric as a scale-indexed quadratic
+            variation whose growth is the scaling dimension; the coupling as a
+            curve, conditionally
+          </div></td>
+        </tr><tr>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top"><a href="exponential-interaction-uniqueness.html">Exponential interaction: uniqueness</a></td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; vertical-align: top">\(d = 2\), \(0 < \alpha^2 < 8 \pi\), any \(\lambda > 0\),
           \(m > 0\)</td>
@@ -289,9 +299,33 @@
       with the coherent germ up to a remainder of positive order, and the
       Euclidean field is the terminal value of the FBSDE of the sine-Gordon
       account, whose uniqueness theorem identifies the measure (<a href="sine-gordon-regularity.html#rg:thm:main">Theorem
-      1.1</a>).
+      1.1</a>). On the fine scales the theory holds at every coupling, with
+      the reference started at a scale that depends on the coupling, and the
+      measures constructed at arbitrary coupling satisfy it (<a href="sine-gordon-regularity.html#rg:thm:large">Theorem
+      14.3</a>); only the coarse scales, and uniqueness, need small coupling.
     </p>
-    <h3 id="auto-10">Uniqueness for the exponential interaction<span style="margin-left: 1em"></span></h3>
+    <h3 id="auto-10">Theory space and tangent observables<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a href="theory-space-tangent-observables.html">The note</a> describes a geometry on the space of Euclidean
+      field theories in the language of stochastic observables. Observables
+      are caloric functions of the backward generator of the filtered process,
+      and local ones need not be closed by a terminal random variable. The
+      tangent vectors are the tangent observables of the couplings, which act
+      on observables of the past by covariance at finite resolution (<a href="theory-space-tangent-observables.html#ts:prop:tangent">Proposition
+      3.1</a>). The Fisher&ndash;Rao metric is the limit of a family of
+      metrics indexed by the resolution; for the sine-Gordon cosine at the
+      free field their growth is the scaling dimension, and the limit is
+      finite only below \(4 \pi\) (<a href="theory-space-tangent-observables.html#ts:prop:cos-metric">Proposition 4.3</a>). The coupling
+      family is an integral curve of the field of tangent observables under
+      stated conditions: a hypothesis on the reference with a local coupling,
+      an ultraviolet identification of the tangent, and decay of correlations
+      with uniqueness. A last section compares this description by potentials,
+      which on the plane needs a localized perturbation, with the intensive
+      one by force variations, natural in the setting of
+      Wilson&ndash;It&ocirc; diffusions, where the force of a filtered measure
+      always has a symmetric Jacobian.
+    </p>
+    <h3 id="auto-11">Uniqueness for the exponential interaction<span style="margin-left: 1em"></span></h3>
     <p>
       <a href="exponential-interaction-uniqueness.html">The account</a> develops, from scratch, a uniqueness theory for
       the massive exponential (H&oslash;egh-Krohn) interaction on the plane,
@@ -306,7 +340,7 @@
       same innovation, under an integrability condition of the scale potential
       against the chaos (<a href="exponential-interaction-uniqueness.html#xp:thm:main">Theorem 1.1</a>).
     </p>
-    <h3 id="auto-11">The scalar Wilson&ndash;Fisher field at small epsilon<span style="margin-left: 1em"></span></h3>
+    <h3 id="auto-12">The scalar Wilson&ndash;Fisher field at small epsilon<span style="margin-left: 1em"></span></h3>
     <p>
       <a href="scalar-wilson-fisher.html">The account</a> constructs the entire trajectory from the
       Gaussian theory to the Wilson&ndash;Fisher fixed point for the scalar
@@ -317,7 +351,7 @@
       field&ndash;force FBSDE. Non-Gaussianity follows from the fluctuations
       of the posterior covariance.
     </p>
-    <h3 id="auto-12">Long-range symplectic fermions<span style="margin-left: 1em"></span></h3>
+    <h3 id="auto-13">Long-range symplectic fermions<span style="margin-left: 1em"></span></h3>
     <p>
       <a href="long-range-symplectic-fermions.html">The account</a>, joint work with Pawe&#x0142; Duch and Martin
       Peev, gives the continuous renormalization group construction of the
@@ -330,10 +364,38 @@
       correlation functionals converge to a dilation-invariant field law (<a
       href="long-range-symplectic-fermions.html#thm:global">Theorem 2.1</a>).
     </p>
-    <h2 id="auto-13">What's new<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-14">What's new<span style="margin-left: 1em"></span></h2>
     <p>
       Important events of the collection, most recent first.
     </p>
+    <div class="whats-new-item">
+      <p>
+        <b>10 November 2026</b> &sdot; <i>note</i><br /><b><a href="theory-space-tangent-observables.html">Theory
+        space and tangent observables</a></b>
+      </p>
+      <p>
+        A short note on the geometry of the space of Euclidean theories in the
+        language of stochastic observables: observables as caloric functions,
+        tangent vectors as tangent observables of the couplings, and the
+        metric as a quadratic variation indexed by the resolution, computed
+        for the sine-Gordon cosine at the free field.
+      </p>
+    </div>
+    <div class="whats-new-item">
+      <p>
+        <b>10 November 2026</b> &sdot; <i>extension</i><br /><b><a href="sine-gordon-regularity.html">A
+        regularity theory for Euclidean fields</a></b>
+      </p>
+      <p>
+        A new section on large coupling. The fine-scale theory holds at every
+        coupling once the reference is started at a scale that depends on the
+        coupling, and every sine-Gordon measure constructed at arbitrary
+        coupling lies in the ultraviolet selected class and solves the
+        observable Dyson&ndash;Schwinger equation, by an entropy bound against
+        a reference law. Uniqueness at large coupling remains a question about
+        the coarse scales.
+      </p>
+    </div>
     <div class="whats-new-item">
       <p>
         <b>10 November 2026</b> &sdot; <i>account</i><br /><b><a href="fractional-phi4-ds-uniqueness.html">The
@@ -522,7 +584,7 @@
         torus and full-space limits.
       </p>
     </div>
-    <h2 id="auto-14">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-15">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>

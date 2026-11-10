@@ -39,3 +39,37 @@ Addendum (9 November 2026, after audit A2): bound on the reference force.
 SHA256:
   sine-gordon-regularity.tm  a8e66643736c087fd01fcd255b4cc4a2c909b564bddb386163007d17acfac372
   sine-gordon-regularity.pdf 324e9d7352c0d8bd61066633912aa3489d506fd9af9719f0e357aefa6ecac568
+
+Addendum (9 November 2026): Section 14, large coupling (fine scales).
+- New Section 14 (threshold scale t_g, Proposition 14.1, Lemma 14.2,
+  Theorem 14.3, Remark 14.4); "What remains open" is now Section 15, its
+  item 3 rewritten; one sentence added to "What is proved and what is
+  imported". Edits by tmpatch (Cork round trip checked by TeXmacs).
+- Checks: no <leq>/<geq>; scan.py and around_pairs.py: no new bare or
+  mismatched delimiters; nbsp.py: 0 missing; three typesetting passes,
+  last two identical, no ?? or [?]; 34 pages; pages 30-33 rendered and
+  inspected.
+- Not yet done: independent audit of Section 14; HTML rebuild; index.tm
+  news item. The limit step of Theorem 14.3 (convergence of the periodic
+  finite-terminal references and multipliers) is argued at the level of
+  Proposition 11.1 and should be checked in the audit.
+
+SHA256:
+  sine-gordon-regularity.tm  d118e558b4970f38068b4f0e8353f8df3ec672dc78379e9e30f96f4d73c52688
+  sine-gordon-regularity.pdf 0f9f55db1c533118632d27252870ffb9e0b9d6a8361a86f0dcb0f39236a05eca
+
+Addendum (10 November 2026, after audit A3).
+- Findings F1-F7 applied with tmpatch (Cork round trip checked by
+  TeXmacs); scan.py: no new bare delimiters; nbsp.py: 0 missing; no
+  <leq>/<geq>; three typesetting passes, last two identical, no ?? or [?];
+  35 pages; pages 30-34 rendered and inspected.
+- index.tm: news item (extension) and one sentence in the entry; three
+  passes, no unresolved references.
+- HTML (build-html.sh) for this account and index.html: 2185 formulas,
+  mathjax-check without errors, no empty formulas, no dead internal or
+  cross-document links.
+
+SHA256:
+  e1a676a33d85fc0e7237b1265cf098b4f16fe7dd2971d2c9bea75c6fa4116fc7  sine-gordon-regularity.tm
+  5a54ac154758ff45004419ff09a6ac659dd6330a0305f94f0bece2c0e613b861  sine-gordon-regularity.pdf
+  1d6859ac46de9d41b59928193695016e7a1d96052d9b7f18407e9ce40a88dd29  index.tm

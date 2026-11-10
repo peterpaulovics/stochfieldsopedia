@@ -193,13 +193,21 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-37>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>What
-    remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Large
+    coupling: the fine scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-38><vspace|0.2fn>
+
+    <with|par-left|2tab|The threshold scale
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-39>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>What
+    remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-40><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-39><vspace|0.2fn>
+    <no-break><pageref|auto-41><vspace|0.2fn>
   </table-of-contents>
 
   <section|A regularity theory for Euclidean fields><label|rg:sec:results>
@@ -476,7 +484,15 @@
   <hlink|[SG, Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main>, and
   item 6 its torus version, which is derived from its proof in
   Section<nbsp><reference|rg:sec:torus>. Everything imported from
-  <hlink|[SG]|sine-gordon-full-space.tm> is quoted with its number. The
+  <hlink|[SG]|sine-gordon-full-space.tm> is quoted with its number.
+  Section<nbsp><reference|rg:sec:large> shows that the regularity statements
+  hold at every coupling on the fine scales, with the reference started at a
+  scale that depends on the coupling, and that the measures constructed at
+  arbitrary coupling in <hlink|[SG, Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane>
+  lie, for a depth <math|N> with <math|L*\<delta\>\<gtr\>2>, in the
+  ultraviolet selected class and satisfy Hypotheses<nbsp><reference|rg:hyp:QDS>
+  and<nbsp><reference|rg:hyp:F> on those scales; only the coarse scales
+  <math|t\<less\>t<rsub|g>>, and uniqueness, need small coupling. The
   material overlaps with the <hlink|Dyson\USchwinger
   account|sine-gordon-ds-fbsde.tm> of this collection, which follows the
   order of the proofs; here it is arranged in the order of the regularity
@@ -3441,6 +3457,415 @@
   and for <math|<around|\||g|\|>\<less\> g<rsub|\<ast\>>> identify it as
   <math|\<nu\><rsub|<math-up|SG>>>.
 
+  <section|Large coupling: the fine scales><label|rg:sec:large>
+
+  The smallness <math|<around|\||g|\|>\<less\>g<rsub|0>> of
+  Sections<nbsp><reference|rg:sec:germs>\U<reference|rg:sec:fisher> has two
+  roles. At the scales <math|u\<geqslant\>1> it enters only through the
+  envelope <math|e<rsub|N><around|(|u|)>=<big|sum><rsub|j\<leqslant\>N><around|(|<around|\||g|\|>*u<rsup|-\<delta\>>|)><rsup|j>>:
+  in the contraction of the Legendre change of coordinates
+  (Lemma<nbsp><reference|rg:lem:inverse>), in the curvature and propagator
+  bounds (Lemma<nbsp><reference|rg:lem:curvature> and
+  Corollary<nbsp><reference|rg:cor:propagator>, through
+  <math|<big|int>e<rsub|N><around|(|r|)>*r<rsup|-1>*\<mathd\>r>), in the
+  defect bound<nbsp><eqref|rg:eq:coherence> and in the constant
+  <math|\<varepsilon\><rsub|0>> of Theorem<nbsp><reference|rg:thm:renorm>. At
+  the scales <math|u\<less\>1> it enters through the low-scale versions of
+  Lemmas<nbsp><reference|rg:lem:inverse>,<nbsp><reference|rg:lem:curvature>
+  and<nbsp><reference|rg:lem:fixed>, which serve only to transport the
+  conclusions from <math|u=1> down to <math|u\<to\>0>, and in
+  <hlink|[SG]|sine-gordon-full-space.tm> through the absorption of the
+  uniqueness argument, which integrates over all scales. The effective
+  coupling at scale <math|u> is <math|<around|\||g|\|>*u<rsup|-\<delta\>>>,
+  small at fine scales for every <math|g>. This section separates the two
+  roles: the fine-scale theory holds at every coupling once the reference is
+  started at a scale that depends on <math|g>, and the measures constructed
+  at arbitrary coupling in <hlink|[SG, Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane>
+  belong to it. Only the coarse scales, and uniqueness, need small coupling.
+
+  <paragraph|The threshold scale>Fix <math|0\<less\><wide|g|^>\<leqslant\>g<rsub|1>>,
+  depending on <math|\<beta\>> and <math|N> only and decreased once more in
+  Lemma<nbsp><reference|rg:lem:scalar-defect>, and put
+
+  <\equation>
+    t<rsub|g>=max <around*|(|1,<around*|(|<frac|<around|\||g|\|>|<wide|g|^>>|)><rsup|1/\<delta\>>|)>,<space|2em>g\<in\>\<bbb-R\>.<label|rg:eq:tg>
+  </equation>
+
+  For <math|u\<geqslant\>t\<geqslant\>t<rsub|g>>,
+  <math|<around|\||g|\|>*u<rsup|-\<delta\>>=<around|\||g|\|>*t<rsup|-\<delta\>>*<around|(|u/t|)><rsup|-\<delta\>>>
+  with <math|<around|\||g|\|>*t<rsup|-\<delta\>>\<leqslant\><wide|g|^>>: on
+  <math|<around|[|t,\<infty\>|)>> the envelope of the coupling <math|g> is
+  the envelope on <math|<around|[|1,\<infty\>|)>> of the coupling
+  <math|<around|\||g|\|>*t<rsup|-\<delta\>>>, after the change of scale
+  <math|u\<mapsto\>u/t>, and the integrals of
+  <math|e<rsub|N><around|(|r|)>*r<rsup|-1>>, which are invariant under this
+  change, are bounded by their values for the coupling <math|<wide|g|^>>:
+  <math|<big|int><rsub|t><rsup|\<infty\>>e<rsub|N><around|(|r|)>*r<rsup|-1>*\<mathd\>r=<big|sum><rsub|j\<leqslant\>N><around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|j>/<around|(|j*\<delta\>|)>>.
+  The <em|reference started at <math|t<rsub|g>>> is
+  <math|U<rsub|u>=U<rsub|u><rsup|N,\<infty\>>> for
+  <math|u\<geqslant\>t<rsub|g>>, defined by the reconstruction of
+  Lemma<nbsp><reference|rg:lem:fixed>, item 2; for <math|u\<less\>t<rsub|g>>
+  no reference is used. We say that the record of the scale filtering of
+  <math|\<nu\>> lies in the <em|ultraviolet selected class> if
+  <math|\<Lambda\><rsub|t>=0> in<nbsp><eqref|rg:eq:selection-defect> for
+  every <math|t\<geqslant\>t<rsub|g>>. Like the selected class, it depends on
+  the depth <math|N>, and so do <math|<wide|g|^>> and <math|t<rsub|g>>. For
+  <math|<around|\||g|\|>\<less\><wide|g|^>>, <math|t<rsub|g>=1>, and
+  by<nbsp><eqref|rg:eq:homogeneous> with <math|t=1> this is the selected
+  class.
+
+  <\proposition>
+    <dueto|The fine scales at every coupling><label|rg:prop:large-uv>Let
+    <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>,
+    <math|g\<in\>\<bbb-R\>>, and let <math|U> be the reference started at
+    <math|t<rsub|g>>. Lemmas<nbsp><reference|rg:lem:inverse>,<nbsp><reference|rg:lem:curvature>,<nbsp><reference|rg:lem:bare>,<nbsp><reference|rg:lem:fixed>
+    and<nbsp><reference|rg:lem:filt-moments>,
+    Corollary<nbsp><reference|rg:cor:propagator>, items 1 and 3, and the
+    bounds<nbsp><eqref|rg:eq:coherence> and<nbsp><eqref|rg:eq:Rsel> hold for
+    <math|u,t\<geqslant\>t<rsub|g>>, with constants that do not depend on
+    <math|g>. For a translation-invariant <math|\<nu\>> with
+    Hypothesis<nbsp><reference|rg:hyp:M>,
+    Proposition<nbsp><reference|rg:prop:reduction> holds for
+    <math|t\<geqslant\>t<rsub|g>>, and the following are equivalent:
+    <math|lim inf<rsub|T\<to\>\<infty\>> \<varepsilon\><around|(|T|)>=0>;
+    Hypothesis<nbsp><reference|rg:hyp:QDS>;
+    Hypothesis<nbsp><reference|rg:hyp:QDS> with
+    <math|\<varepsilon\><around|(|T|)>\<leqslant\>C*T<rsup|1-L*\<delta\>>>;
+    the record lies in the ultraviolet selected class;
+    Hypothesis<nbsp><reference|rg:hyp:F>;
+    Hypothesis<nbsp><reference|rg:hyp:DSU> together with
+    Hypothesis<nbsp><reference|rg:hyp:B>, the supremum taken over
+    <math|t\<geqslant\>t<rsub|g>>. In that case
+    <math|<around|\||v<rsub|t><around|(|x|)>|\|>\<leqslant\>C*t<rsup|-L*\<delta\>>>
+    for <math|t\<geqslant\>t<rsub|g>>.
+  </proposition>
+
+  <\proof>
+    The proofs are those of the cited statements and of
+    Theorems<nbsp><reference|rg:thm:qds>,<nbsp><reference|rg:thm:renorm>
+    and<nbsp><reference|rg:thm:fisher> and
+    Proposition<nbsp><reference|rg:prop:tail-selection>, restricted to the
+    scales <math|<around|[|t<rsub|g>,\<infty\>|)>>. In them the coupling
+    enters through <math|e<rsub|N><around|(|u|)>> at <math|u\<geqslant\>1>,
+    through the integrals <math|<big|int><rsub|t><rsup|\<infty\>>e<rsub|N><around|(|r|)>*r<rsup|-1>*\<mathd\>r>,
+    and through the bounds of <hlink|[SG,
+    Sections<nbsp>16\U18]|sine-gordon-full-space.tm#un:lem:gaussian> at the
+    scales <math|u\<geqslant\>1>, which are homogeneous of degree <math|j> in
+    <math|g*u<rsup|-\<delta\>>> for the coefficient <math|\<cal-A\><rsub|j>>
+    (<hlink|[SG, (16.3)\U(16.4)]|sine-gordon-full-space.tm#un:eq:weightedB>)
+    and are otherwise uniform in <math|u\<geqslant\>1>. By the remark
+    after<nbsp><eqref|rg:eq:tg>, each smallness condition imposed on <math|g>
+    at <math|u\<geqslant\>1> holds for <math|u\<geqslant\>t<rsub|g>>, because
+    <math|<wide|g|^>\<leqslant\>g<rsub|1>\<leqslant\>g<rsub|0>>; in
+    particular <math|C<rsub|0>*e<rsub|N><around|(|u|)>\<leqslant\>1/2>,
+    <math|\<frak-G\>>, <math|\<frak-G\><rsub|1>> and
+    <math|\<frak-G\><rsub|N>> are bounded by their values for the coupling
+    <math|<wide|g|^>> (without the low-scale term of
+    <math|\<frak-G\><rsub|N>>), and the constant
+    <math|\<varepsilon\><rsub|0>> of Theorem<nbsp><reference|rg:thm:renorm>,
+    computed from the scale <math|s\<geqslant\>t<rsub|g>>, is at most
+    <math|C*\<frak-G\><rsub|1>*<big|sum><rsub|j><wide|g|^><rsup|j>/<around|(|j*\<delta\>|)>>,
+    so the contraction closes. The steps that use scales below <math|t=1>,
+    namely the last sentences of the proofs of
+    Theorems<nbsp><reference|rg:thm:qds> and<nbsp><reference|rg:thm:renorm>,
+    which transport <math|\<Lambda\>> below <math|t=1>
+    by<nbsp><eqref|rg:eq:homogeneous>, and the low-scale case of
+    Lemma<nbsp><reference|rg:lem:size>, are not needed, since the ultraviolet
+    selected class concerns <math|t\<geqslant\>t<rsub|g>> only. Item 2 of
+    Corollary<nbsp><reference|rg:cor:propagator>, the unscaled Hölder bound,
+    holds with its constant multiplied by <math|t<rsub|g><rsup|s/2>>, since
+    <math|<big|int><rsub|t<rsub|g>><rsup|\<infty\>>r<rsup|s/2-1>*e<rsub|N><around|(|r|)>*\<mathd\>r\<leqslant\>t<rsub|g><rsup|s/2>*<big|sum><rsub|j><wide|g|^><rsup|j>/<around|(|j*\<delta\>-s/2|)>>;
+    it is not used in the equivalences. Uniqueness is not used.
+  </proof>
+
+  The second ingredient is a bound on the scalar defect of the reference,
+  uniform in the field. Above <math|4*\<pi\>> the reference force itself is
+  not bounded uniformly in the field (Lemma<nbsp><reference|rg:lem:fixed>),
+  but its scalar defect is, up to a constant.
+
+  <\lemma>
+    <dueto|Scalar defect of the finite-terminal
+    reference><label|rg:lem:scalar-defect>On a torus
+    <math|\<bbb-T\><rsup|2><rsub|\<ell\>>>, <math|\<ell\>\<geqslant\>16>, let
+    <math|T\<geqslant\>t\<geqslant\>t<rsub|g>>, let
+    <math|U<rsup|N,T><rsub|t>> be the finite-terminal reference of
+    <hlink|[SG, Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>, built
+    with <math|C<rsub|t,T>=Q<rsub|T>-Q<rsub|t>>, and let
+    <math|\<cal-D\><rsup|N,T><rsub|t>> be its scalar defect, defined by the
+    formula before<nbsp><eqref|rg:eq:coherence> with <math|U<rsup|N,T>> in
+    place of <math|U>. There are constants <math|c<rsub|t,T>>, independent of
+    the field, such that for every smooth periodic field <math|\<varphi\>>
+
+    <\equation>
+      <around|\||\<cal-D\><rsup|N,T><rsub|t><around|(|\<varphi\>|)>-c<rsub|t,T>|\|>\<leqslant\>C*\<ell\><rsup|2>*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|L>,<label|rg:eq:scalar-defect>
+    </equation>
+
+    with <math|C> depending only on <math|\<beta\>> and <math|N>.
+  </lemma>
+
+  <\proof>
+    Let <math|y=\<chi\><around|(|\<varphi\>|)>> be the Legendre coordinate,
+    <math|B<rsub|j>=C<rsub|t><rsup|1/2>*\<mathD\><rsup|2>\<cal-A\><rsub|j><around|(|y|)>*C<rsub|t><rsup|1/2>>,
+    <math|B=<big|sum><rsub|j\<leqslant\>N>B<rsub|j>>,
+    <math|D=C<rsub|t><rsup|-1/2>*C<rsub|t,T>*C<rsub|t><rsup|-1/2>>,
+    <math|\<cal-T\>=C<rsub|t><rsup|-1/2>*\<Gamma\><rsub|t>*C<rsub|t><rsup|-1/2>>,
+    <math|F=<around|(|I+B*D|)><rsup|-1>*B>, and let <math|F<rsub|k>> and
+    <math|P<rsub|N>=<big|sum><rsub|k\<leqslant\>N>F<rsub|k>> be as in
+    <hlink|[SG, Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>. There
+    the cancellation of the coefficient flow through degree <math|N> shows
+    that, up to a scalar that does not depend on the field, the defect at
+    <math|\<varphi\>> is <math|<frac|1|2><math-up|Tr><around|(|\<cal-T\>*<around|(|F-P<rsub|N>|)>|)>>
+    evaluated at <math|y>, with <math|F-P<rsub|N>> given by <hlink|[SG,
+    (17.1)]|sine-gordon-full-space.tm#un:eq:tail>. By <hlink|[SG,
+    (16.4)]|sine-gordon-full-space.tm#un:eq:weightedB> with no weight and no
+    extra directions, <math|<around|\<\|\|\>|B<rsub|j>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>C<rsub|1>*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|j>>
+    for every background <math|y>, uniformly in <math|T> and in the periodic
+    volume. The multiplier <math|D> has symbol
+    <math|C<rsub|t,T>/C<rsub|t>\<in\><around|[|0,1|]>>, so
+    <math|<around|\<\|\|\>|D|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>1>. Decrease
+    <math|<wide|g|^>> so that <math|C<rsub|1>*<big|sum><rsub|j\<geqslant\>1><wide|g|^><rsup|j>\<leqslant\>1/2>;
+    then <math|<around|\<\|\|\>|B*D|\<\|\|\>>\<leqslant\>1/2> for
+    <math|t\<geqslant\>t<rsub|g>>, the Neumann series converges with
+    <math|<around|\<\|\|\>|<around|(|I+B*D|)><rsup|-1>|\<\|\|\>>\<leqslant\>2>,
+    the recursion <math|F<rsub|k>=B<rsub|k>-<big|sum><rsub|j\<less\>k>B<rsub|j>*D*F<rsub|k-j>>
+    gives <math|<around|\<\|\|\>|F<rsub|k>|\<\|\|\>>\<leqslant\>C<rsub|k>*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|k>>
+    by induction, and since every one of the finitely many terms of
+    <hlink|[SG, (17.1)]|sine-gordon-full-space.tm#un:eq:tail> has degree at
+    least <math|L=N+1>, <math|<around|\<\|\|\>|F-P<rsub|N>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>C*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|L>>.
+    Finally <math|<math-up|Tr><around|(|\<cal-T\>*X|)>=<big|int><around|\<langle\>|\<cal-T\><rsup|1/2>*\<delta\><rsub|x>,X*\<cal-T\><rsup|1/2>*\<delta\><rsub|x>|\<rangle\>>*\<mathd\>x>
+    for bounded <math|X>, and <math|<around|\<\|\|\>|\<cal-T\><rsup|1/2>*\<delta\><rsub|x>|\<\|\|\>><rsub|2><rsup|2>=\<ell\><rsup|-2>*<big|sum><rsub|k>\<cal-T\><around|(|k|)>>
+    is bounded uniformly in <math|\<ell\>\<geqslant\>16> and
+    <math|t\<geqslant\>1>: it is a Riemann sum of the integral computed in
+    <hlink|[SG, Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>, at
+    most <math|\<pi\>/24> on the plane, of a function with Gaussian decay.
+    Hence the field-dependent part of the defect is at most
+    <math|C*\<ell\><rsup|2>*<around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|L>>
+    in absolute value.
+  </proof>
+
+  <\theorem>
+    <dueto|Large-coupling measures have the Fisher
+    tail><label|rg:thm:large>Let <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>
+    and <math|g\<in\>\<bbb-R\>>, and fix the depth <math|N> with
+    <math|L*\<delta\>\<gtr\>2>, which is admissible in <hlink|[SG,
+    (14.1)]|sine-gordon-full-space.tm#un:eq:order>. Let <math|\<nu\>> be an
+    accumulation point, as <math|\<ell\>,T\<to\>\<infty\>>, of the periodic
+    finite-terminal Gibbs measures <math|\<nu\><rsub|\<ell\>,T>> at unit
+    mass, which exist and are tight for every coupling by <hlink|[SG,
+    Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane>. Then
+    <math|\<nu\>> is translation invariant, satisfies
+    Hypothesis<nbsp><reference|rg:hyp:M>, and for
+    <math|S\<geqslant\>t<rsub|g>>
+
+    <\equation>
+      <big|int><rsub|S><rsup|\<infty\>>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*\<mathd\>u\<leqslant\><frac|C*<around|\||g|\|><rsup|L>|L*\<delta\>-1>*S<rsup|1-L*\<delta\>>,<label|rg:eq:large-tail>
+    </equation>
+
+    with <math|v> the control of the reference started at <math|t<rsub|g>>
+    and <math|C> depending only on <math|\<beta\>> and <math|N>. In
+    particular <math|\<nu\>> satisfies Hypothesis<nbsp><reference|rg:hyp:F>,
+    the record of its scale filtering lies in the ultraviolet selected class
+    of depth <math|N>, and, with constants <math|C<rsub|g>> that depend also
+    on <math|g>, <math|<around|\||v<rsub|t><around|(|x|)>|\|>\<leqslant\>C<rsub|g>*t<rsup|-L*\<delta\>>>
+    for <math|t\<geqslant\>t<rsub|g>> and the observable Dyson\USchwinger
+    equation of Hypothesis<nbsp><reference|rg:hyp:QDS> holds with
+    <math|\<varepsilon\><around|(|T|)>\<leqslant\>C<rsub|g>*T<rsup|1-L*\<delta\>>>.
+  </theorem>
+
+  <\proof>
+    <em|The reference law.> Fix <math|\<ell\>\<geqslant\>16> and
+    <math|T\<geqslant\>t<rsub|g>>, and let <math|\<bbb-P\>> be the law of the
+    exact scale process of <math|\<nu\><rsub|\<ell\>,T>> on
+    <math|<around|[|0,T|]>>: the Gaussian scale path on the torus tilted by
+    <math|e<rsup|-V<rsub|T><around|(|\<Phi\><rsub|T>|)>>/\<cal-Z\>>. It is
+    the scale filtering of <math|\<nu\><rsub|\<ell\>,T>> with terminal time
+    <math|T>, and its drift in its own filtration is
+    <math|\<Gamma\><rsub|t>*F<rsub|t>>, with <math|F<rsub|t>> the score of
+    the law of <math|\<Phi\><rsub|t>> relative to
+    <math|\<mu\><rsub|Q<rsub|t>>> (Proposition<nbsp><reference|rg:prop:forward>,
+    Lemma<nbsp><reference|rg:lem:tweedie> and
+    Theorem<nbsp><reference|rg:thm:torus>, with <math|Q<rsub|T>> in place of
+    <math|C>). Define <math|U<rsub|t>=U<rsup|N,T><rsub|t>> for
+    <math|t<rsub|g>\<leqslant\>t\<leqslant\>T> and, for
+    <math|t\<less\>t<rsub|g>>, the exact Gaussian flow
+    <math|U<rsub|t><around|(|\<varphi\>|)>=-log
+    \<bbb-E\>*e<rsup|-U<rsub|t<rsub|g>><around|(|\<varphi\>+\<zeta\>|)>>>,
+    <math|\<zeta\>\<sim\>N<around|(|0,Q<rsub|t<rsub|g>>-Q<rsub|t>|)>>, whose
+    defect vanishes. At fixed <math|\<ell\>> and <math|T> the coefficient
+    kernels are built with the bounded covariance <math|C<rsub|t,T>>, so
+    <math|\<mathD\>U<rsub|t>> is bounded and Lipschitz on smooth periodic
+    fields, and <math|\<mathd\>\<Phi\><rsub|t>=-\<Gamma\><rsub|t>*\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>>,
+    <math|\<Phi\><rsub|0>=0>, has a unique strong solution; let
+    <math|\<bbb-Q\>> be its law. By Girsanov's theorem and Itô's formula for
+    <math|U<rsub|t><around|(|\<Phi\><rsub|t>|)>>, the density of
+    <math|\<bbb-Q\>> relative to the Gaussian scale path is <math|exp
+    <around|(|U<rsub|0><around|(|0|)>-U<rsub|T><around|(|\<Phi\><rsub|T>|)>+<big|int><rsub|0><rsup|T>\<cal-D\><rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t|)>>.
+    Since <math|C<rsub|T,T>=0>, all coefficients of degree
+    <math|j\<geqslant\>2> vanish at <math|t=T> and <math|U<rsub|T>=V<rsub|T>>
+    up to a constant, so
+
+    <\equation*>
+      <frac|\<mathd\>\<bbb-P\>|\<mathd\>\<bbb-Q\>>=<frac|1|\<cal-Z\><rprime|'>>*exp
+      <around*|(|-<big|int><rsub|t<rsub|g>><rsup|T>\<cal-D\><rsup|N,T><rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t|)>.
+    </equation*>
+
+    <em|Entropy.> Let <math|\<frak-R\><rsub|t>=\<bbb-E\><rsub|\<bbb-Q\>><around|[|\<mathd\>\<bbb-P\>/\<mathd\>\<bbb-Q\>\<mid\>\<cal-F\><rsub|t>|]>>.
+    Under <math|\<bbb-Q\>> the filtration of <math|\<Phi\>> is that of
+    <math|B>, so <math|\<frak-R\><rsub|t>=exp
+    <around|(|<big|int><rsub|0><rsup|t><around|\<langle\>|w<rsub|s>,\<mathd\>B<rsub|s>|\<rangle\>>-<frac|1|2>*<big|int><rsub|0><rsup|t><around|\<\|\|\>|w<rsub|s>|\<\|\|\>><rsup|2>*\<mathd\>s|)>>
+    for a predictable <math|w>, and under <math|\<bbb-P\>> the drift of
+    <math|\<Phi\>> is <math|-\<Gamma\><rsub|t>*\<mathD\>U<rsub|t>+\<Sigma\><rsub|t>*w<rsub|t>>.
+    Comparing with <math|\<Gamma\><rsub|t>*F<rsub|t>> and using the
+    injectivity of <math|\<Sigma\><rsub|t>>,
+    <math|w<rsub|t>=\<Sigma\><rsub|t>*<around|(|F<rsub|t>+\<mathD\>U<rsub|t><around|(|\<Phi\><rsub|t>|)>|)>=v<rsub|t>>.
+    Hence, for <math|t<rsub|g>\<leqslant\>S\<leqslant\>T>,
+
+    <\equation*>
+      <frac|1|2>*\<bbb-E\><rsub|\<bbb-P\>>*<big|int><rsub|S><rsup|T><around|\<\|\|\>|v<rsub|t>|\<\|\|\>><rsub|L<rsup|2><around|(|\<bbb-T\><rsup|2><rsub|\<ell\>>|)>><rsup|2>*\<mathd\>t=\<bbb-E\><rsub|\<bbb-P\>>*log
+      <frac|\<frak-R\><rsub|T>|\<frak-R\><rsub|S>>.
+    </equation*>
+
+    Write <math|\<cal-D\><rsup|N,T><rsub|t>=c<rsub|t,T>+d<rsub|t>>, as in
+    Lemma<nbsp><reference|rg:lem:scalar-defect>. Then
+    <math|\<frak-R\><rsub|T>/\<frak-R\><rsub|S>=exp
+    <around|(|-<big|int><rsub|S><rsup|T>d<rsub|t>*\<mathd\>t|)>/\<bbb-E\><rsub|\<bbb-Q\>><around|[|exp
+    <around|(|-<big|int><rsub|S><rsup|T>d<rsub|t>*\<mathd\>t|)>\<mid\>\<cal-F\><rsub|S>|]>>:
+    the constants cancel, and so does everything before <math|S>.
+    By<nbsp><eqref|rg:eq:scalar-defect>, <math|log
+    <around|(|\<frak-R\><rsub|T>/\<frak-R\><rsub|S>|)>\<leqslant\>2*<big|int><rsub|S><rsup|T>sup<rsub|\<varphi\>><around|\||d<rsub|t><around|(|\<varphi\>|)>|\|>*\<mathd\>t\<leqslant\>2*C*\<ell\><rsup|2>*<big|int><rsub|S><rsup|\<infty\>><around|(|<around|\||g|\|>*t<rsup|-\<delta\>>|)><rsup|L>*\<mathd\>t>
+    pathwise. By stationarity <math|\<bbb-E\><around|\||v<rsub|t><around|(|x|)>|\|><rsup|2>>
+    does not depend on <math|x>, so
+
+    <\equation>
+      <big|int><rsub|S><rsup|T>\<bbb-E\><rsub|\<bbb-P\>><around|\||v<rsub|t><around|(|0|)>|\|><rsup|2>*\<mathd\>t\<leqslant\><frac|4*C*<around|\||g|\|><rsup|L>|L*\<delta\>-1>*S<rsup|1-L*\<delta\>>,<space|2em>t<rsub|g>\<leqslant\>S\<leqslant\>T,<space|1em>\<ell\>\<geqslant\>16.<label|rg:eq:large-finite>
+    </equation>
+
+    No estimate on the scales below <math|t<rsub|g>> and none on the law
+    <math|\<bbb-Q\>> is used: the bound on the defect holds for every field.
+
+    <em|The limit.> The specific Fisher information at a fixed scale is lower
+    semicontinuous. Let <math|u\<geqslant\>t<rsub|g>>, let
+    <math|\<omega\><around|(|x|)>=e<rsup|-c*<around|\<langle\>|x|\<rangle\>>>>,
+    <math|c\<gtr\>0>, and let <math|k=<big|sum><rsub|i>\<xi\><rsub|i>*e<rsup|-K/\<theta\>>*h<rsub|i>>,
+    with <math|\<xi\><rsub|i>> bounded cylindrical functions of
+    <math|\<Phi\><rsub|u>>, <math|h<rsub|i>> smooth and compactly supported,
+    and <math|\<theta\>\<less\>2*u>. The pointwise inequality
+    <math|2*k*v-k<rsup|2>/\<omega\>\<leqslant\>\<omega\>*v<rsup|2>>, with
+    equality at <math|k=\<omega\>*v>, and stationarity give
+
+    <\equation*>
+      \<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*<big|int>\<omega\>=sup<rsub|k><around*|{|2*\<bbb-E\>*<around|\<langle\>|k,v<rsub|u>|\<rangle\>>-\<bbb-E\>*<big|int>k<rsup|2>/\<omega\>|}>,
+    </equation*>
+
+    since these <math|k> are dense in <math|L<rsup|2><around|(|\<omega\><rsup|-1>*\<mathd\>x\<otimes\>\<mathd\>\<bbb-P\>|)>>
+    over <math|\<sigma\><around|(|\<Phi\><rsub|u>|)>>: they lie in that space
+    because <math|e<rsup|-K/\<theta\>>*h<rsub|i>> decays like a Gaussian, and
+    a <math|\<sigma\><around|(|\<Phi\><rsub|u>|)>>-measurable element of the
+    dual space <math|L<rsup|2><around|(|\<omega\>*\<mathd\>x\<otimes\>\<mathd\>\<bbb-P\>|)>>
+    orthogonal to all of them is annihilated by the injective operator
+    <math|e<rsup|-K/\<theta\>>>. For such <math|k>, the proof of
+    Lemma<nbsp><reference|rg:lem:tweedie> applies to the tests
+    <math|\<Sigma\><rsub|u>*e<rsup|-K/\<theta\>>*h<rsub|i>> in place of tests
+    with compactly supported Fourier transform, since it needs only that
+    their images under <math|Q<rsub|u><rsup|-1>> and
+    <math|\<frak-C\><rsub|u><rsup|-1>=Q<rsub|u><rsup|-1>*<around|(|1-J<rsub|u>|)><rsup|-1>>
+    be Schwartz functions, which holds because <math|\<theta\>\<less\>2*u>;
+    it gives
+
+    <\equation*>
+      \<bbb-E\>*<around|\<langle\>|k,v<rsub|u>|\<rangle\>>=<big|sum><rsub|i>\<bbb-E\>*<around*|[|\<xi\><rsub|i>*<around|\<langle\>|Q<rsub|u><rsup|-1>*\<Sigma\><rsub|u>*e<rsup|-K/\<theta\>>*h<rsub|i>,\<Phi\><rsub|u>|\<rangle\>>-\<mathD\><rsub|\<Sigma\><rsub|u>*e<rsup|-K/\<theta\>>*h<rsub|i>>\<xi\><rsub|i>|]>+\<bbb-E\>*<around|\<langle\>|\<Sigma\><rsub|u>*k,\<mathD\>U<rsub|u><around|(|\<Phi\><rsub|u>|)>|\<rangle\>>,
+    </equation*>
+
+    a functional of the law of <math|\<Phi\><rsub|u>> alone. On the torus at
+    terminal time <math|T> the same identity holds with the periodic
+    multipliers and <math|U<rsup|N,T><rsub|u>>, since <math|F<rsub|u>> is
+    again the score of the law of <math|\<Phi\><rsub|u>> relative to
+    <math|\<mu\><rsub|Q<rsub|u>>>; there <math|\<omega\>> is replaced by its
+    periodization, and only the inequality <math|\<geqslant\>> of the
+    variational formula is used. Along the subsequence
+    <math|\<nu\><rsub|\<ell\>,T>\<to\>\<nu\>>, the laws of
+    <math|\<Phi\><rsub|u>> converge, because the periodic finite-terminal
+    bridges converge to the plane bridges, as in the proof of
+    Proposition<nbsp><reference|rg:prop:SG-tail>; the periodic multipliers
+    converge to the plane ones on these tests; the coefficient kernels built
+    with <math|C<rsub|u,T>> converge to those built with <math|C<rsub|u>>
+    with the integrable bounds of <hlink|[SG,
+    (16.1)]|sine-gordon-full-space.tm#un:eq:moment>, so
+    <math|\<mathD\>U<rsup|N,T><rsub|u>\<to\>\<mathD\>U<rsub|u>> on the
+    weighted spaces of Lemma<nbsp><reference|rg:lem:fixed>, with the linear
+    bound<nbsp><eqref|rg:eq:DU-local> uniform in <math|T>: the periodic and
+    plane kernels differ by image terms that are exponentially small in
+    <math|\<ell\>>, <math|\<mathD\>\<cal-A\>> is Lipschitz from the weighted
+    <math|H<rsup|\<upsilon\>><rsub|u>> to <math|H<rsup|-\<upsilon\>><rsub|u>>
+    uniformly in the field by <hlink|[SG,
+    (16.3)]|sine-gordon-full-space.tm#un:eq:weightedH>, and <math|\<chi\>> is
+    <math|2>-Lipschitz by Lemma<nbsp><reference|rg:lem:fixed>, item 2, so the
+    convergence is uniform on bounded sets and the laws of
+    <math|\<Phi\><rsub|u>> converge in the weighted
+    <math|H<rsup|\<upsilon\>><rsub|u>>, where the linear bound and the
+    uniform second moments give uniform integrability; and the moments of
+    Lemma<nbsp><reference|rg:lem:filt-moments> are uniform in
+    <math|\<ell\>,T> by <hlink|[SG, (13.6)]|sine-gordon-full-space.tm#ex:eq:plane-field-bound>.
+    Hence each functional in the supremum converges, and
+    <math|\<bbb-E\><rsub|\<nu\>><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>\<leqslant\>lim
+    inf \<bbb-E\><rsub|\<nu\><rsub|\<ell\>,T>><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>>.
+    Fatou's lemma in <math|u> and<nbsp><eqref|rg:eq:large-finite>
+    give<nbsp><eqref|rg:eq:large-tail>.
+
+    <em|Conclusion.> Translation invariance and
+    Hypothesis<nbsp><reference|rg:hyp:M> follow from <hlink|[SG,
+    (13.6)]|sine-gordon-full-space.tm#ex:eq:plane-field-bound>.
+    By<nbsp><eqref|rg:eq:large-tail>, <math|T*<big|int><rsub|T><rsup|2*T>\<bbb-E\><around|\||v<rsub|u><around|(|0|)>|\|><rsup|2>*\<mathd\>u\<leqslant\>C*T<rsup|2-L*\<delta\>>\<to\>0>
+    since <math|L*\<delta\>\<gtr\>2>, which is
+    Hypothesis<nbsp><reference|rg:hyp:F>, and
+    Proposition<nbsp><reference|rg:prop:large-uv> gives the rest.
+  </proof>
+
+  For <math|<around|\||g|\|>\<less\>g<rsub|\<ast\>>>,
+  Theorem<nbsp><reference|rg:thm:large> derives the Fisher tail of
+  <math|\<nu\><rsub|<math-up|SG>>> directly from the finite-volume Gibbs
+  measures, without the selected-class bounds used in
+  Proposition<nbsp><reference|rg:prop:SG-tail>, for a depth with
+  <math|L*\<delta\>\<gtr\>2>; the identification of the accumulation point
+  with <math|\<nu\><rsub|<math-up|SG>>> uses the convergence part of
+  <hlink|[SG, Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main>, with
+  the threshold <math|g<rsub|\<ast\>>> of that depth. At large coupling it
+  shows that every accumulation point of <hlink|[SG,
+  Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane> is, at fine
+  scales, a regular solution: the terminal value of the forward\Ubackward
+  system on <math|<around|[|t<rsub|g>,\<infty\>|)>> with the selection
+  condition, solving the observable Dyson\USchwinger equation. What is not
+  known is whether these measures coincide.
+
+  <\remark>
+    <dueto|A path in the coupling><label|rg:rem:path>Let
+    <math|\<nu\><around|(|\<lambda\>|)>> denote a measure at coupling
+    <math|\<lambda\>*g>, <math|0\<leqslant\>\<lambda\>\<leqslant\>1>,
+    starting from <math|\<nu\><around|(|0|)>=\<mu\><rsub|C>>. The
+    Dyson\USchwinger equation<nbsp><eqref|rg:eq:DS> is linear in
+    <math|\<nu\>>: with <math|L<rsup|\<nu\>><rsub|h><around|(|G|)>> the limit
+    of Hypothesis<nbsp><reference|rg:hyp:DS> at unit coupling, it reads
+    <math|\<ell\><rsup|\<nu\>>=\<lambda\>*L<rsup|\<nu\>>>, with
+    <math|\<ell\><rsup|\<nu\>>> the functional<nbsp><eqref|rg:eq:ell-nu> (not
+    the side of a torus), so the solutions at coupling <math|\<lambda\>*g>
+    form the probability measures in the kernel of a linear pencil. Formally,
+    differentiating at <math|\<lambda\>=0> and using
+    Theorem<nbsp><reference|rg:thm:terminal>, the tangent of the force is
+    <math|<around|(|\<partial\><rsub|\<lambda\>>F<rsup|\<lambda\>><rsub|t>|)><rsub|\<lambda\>=0>=\<bbb-E\><rsub|\<mu\><rsub|C>><around|[|F<rsub|n><around|(|\<varphi\>|)>\<mid\>\<Phi\><rsub|t>|]>\<to\>F<rsup|<math-up|bare>><rsub|t><around|(|\<Phi\><rsub|t>|)>>:
+    the bare germ, since the Wick factors satisfy
+    <math|e<rsup|\<beta\><rsup|2>*c<rsub|n>/2>*e<rsup|-\<beta\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>=e<rsup|\<beta\><rsup|2>*<around|(|\<rho\><rsub|n>*Q<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>\<to\>a<rsub|t>>.
+    Heuristically, the higher germs of Section<nbsp><reference|rg:sec:germs>
+    correspond to its higher Taylor coefficients in Legendre coordinates. If
+    the equation at <math|\<lambda\>> has two solutions, their difference
+    lies in the kernel of the same linear operator, so the tangent is not
+    determined there, and an integral curve cannot be continued past a point
+    of non-uniqueness without a selection principle; whether uniqueness of
+    probability solutions makes the tangent equation uniquely solvable is not
+    addressed. Theorem<nbsp><reference|rg:thm:large> replaces the path by
+    compactness at fixed <math|\<lambda\>>, and locates the question of
+    uniqueness at the coarse scales <math|t\<less\>t<rsub|\<lambda\>*g>>.
+  </remark>
+
   <section|What remains open><label|rg:sec:open>
 
   <\enumerate>
@@ -3471,16 +3896,20 @@
     and<nbsp><reference|rg:lem:vertex>, and the question needs the exchange
     of limits discussed after Theorem<nbsp><reference|rg:thm:terminal>.
 
-    <item><strong|Small coupling.> The characterization uses uniqueness in
-    the selected class, available only for <math|<around|\||g|\|>\<less\>
-    g<rsub|\<ast\>><around|(|\<beta\>|)>>. The regularity statements need
-    only <math|<around|\||g|\|>\<less\> g<rsub|0>>, and
-    Theorem<nbsp><reference|rg:thm:renorm> needs
-    <math|<around|\||g|\|>\<less\> g<rsub|1>>; <math|g<rsub|0>> is the
-    smallness that defines the coherent germ (its change of coordinates is a
-    contraction for small <math|g>, <hlink|[SG,
-    Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>) and gives the
-    bounds of Section<nbsp><reference|rg:sec:reference>.
+    <item><strong|Coarse scales at large coupling.> The characterization uses
+    uniqueness in the selected class, available only for
+    <math|<around|\||g|\|>\<less\> g<rsub|\<ast\>><around|(|\<beta\>|)>>. The
+    regularity statements hold at every coupling on the scales
+    <math|t\<geqslant\>t<rsub|g>> (Proposition<nbsp><reference|rg:prop:large-uv>),
+    and the measures constructed at arbitrary coupling in <hlink|[SG,
+    Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane> lie in the
+    ultraviolet selected class of a depth with <math|L*\<delta\>\<gtr\>2>
+    (Theorem<nbsp><reference|rg:thm:large>). Whether that class has a single
+    law is a question about the scales <math|t\<less\>t<rsub|g>>, where the
+    effective coupling is not small and the absorption of <hlink|[SG,
+    Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R> is not available; it
+    is open, as is the relation between these measures and the states defined
+    by the Dobrushin\ULanford\URuelle equations.
   </enumerate>
 
   <section*|References>
@@ -3547,7 +3976,7 @@
   <\collection>
     <associate|auto-1|<tuple|1|2>>
     <associate|auto-10|<tuple|6|8>>
-    <associate|auto-11|<tuple|5|9>>
+    <associate|auto-11|<tuple|5|8>>
     <associate|auto-12|<tuple|7|9>>
     <associate|auto-13|<tuple|6|10>>
     <associate|auto-14|<tuple|8|10>>
@@ -3577,22 +4006,24 @@
     <associate|auto-36|<tuple|13|29>>
     <associate|auto-37|<tuple|5|29>>
     <associate|auto-38|<tuple|14|30>>
-    <associate|auto-39|<tuple|3|31>>
-    <associate|auto-4|<tuple|3|4>>
+    <associate|auto-39|<tuple|6|31>>
+    <associate|auto-4|<tuple|3|5>>
+    <associate|auto-40|<tuple|15|34>>
+    <associate|auto-41|<tuple|3|34>>
     <associate|auto-5|<tuple|2|5>>
     <associate|auto-6|<tuple|3|5>>
     <associate|auto-7|<tuple|4|6>>
     <associate|auto-8|<tuple|4|6>>
     <associate|auto-9|<tuple|5|8>>
-    <associate|bib-BCD11|<tuple|BCD11|31>>
-    <associate|bib-BCG26|<tuple|BCG26|31>>
-    <associate|bib-CZ20|<tuple|CZ20|31>>
-    <associate|bib-DPD03|<tuple|DPD03|31>>
-    <associate|bib-Fol85|<tuple|Fol85|31>>
-    <associate|bib-GM|<tuple|GM|31>>
-    <associate|bib-Hai14|<tuple|Hai14|31>>
-    <associate|bib-JSW|<tuple|JSW|31>>
-    <associate|bib-SG|<tuple|SG|31>>
+    <associate|bib-BCD11|<tuple|BCD11|34>>
+    <associate|bib-BCG26|<tuple|BCG26|34>>
+    <associate|bib-CZ20|<tuple|CZ20|34>>
+    <associate|bib-DPD03|<tuple|DPD03|35>>
+    <associate|bib-Fol85|<tuple|Fol85|35>>
+    <associate|bib-GM|<tuple|GM|35>>
+    <associate|bib-Hai14|<tuple|Hai14|35>>
+    <associate|bib-JSW|<tuple|JSW|35>>
+    <associate|bib-SG|<tuple|SG|35>>
     <associate|rg:cor:bare|<tuple|9.4|23>>
     <associate|rg:cor:characterization|<tuple|11.2|25>>
     <associate|rg:cor:matching|<tuple|11.3|25>>
@@ -3603,7 +4034,7 @@
     <associate|rg:def:germ|<tuple|6.1|10>>
     <associate|rg:def:matching|<tuple|8.3|18>>
     <associate|rg:eq:DA|<tuple|6.4|13>>
-    <associate|rg:eq:DS|<tuple|5.1|9>>
+    <associate|rg:eq:DS|<tuple|5.1|8>>
     <associate|rg:eq:DSU|<tuple|8.3|20>>
     <associate|rg:eq:DU-local|<tuple|6.5|13>>
     <associate|rg:eq:R|<tuple|7.1|15>>
@@ -3622,14 +4053,18 @@
     <associate|rg:eq:germ-DS|<tuple|6.1|10>>
     <associate|rg:eq:homogeneous|<tuple|7.4|16>>
     <associate|rg:eq:identities|<tuple|2.1|5>>
+    <associate|rg:eq:large-finite|<tuple|14.4|33>>
+    <associate|rg:eq:large-tail|<tuple|14.3|32>>
     <associate|rg:eq:localize|<tuple|7.5|17>>
     <associate|rg:eq:matching|<tuple|8.2|18>>
     <associate|rg:eq:reconstruction|<tuple|6.3|11>>
+    <associate|rg:eq:scalar-defect|<tuple|14.2|31>>
     <associate|rg:eq:selection-defect|<tuple|7.2|15>>
     <associate|rg:eq:terminal-DS|<tuple|5.4|9>>
     <associate|rg:eq:terminal-any|<tuple|5.3|9>>
+    <associate|rg:eq:tg|<tuple|14.1|31>>
     <associate|rg:hyp:B|<tuple|8.6|20>>
-    <associate|rg:hyp:DS|<tuple|5.1|9>>
+    <associate|rg:hyp:DS|<tuple|5.1|8>>
     <associate|rg:hyp:DSU|<tuple|8.5|20>>
     <associate|rg:hyp:F|<tuple|10.1|23>>
     <associate|rg:hyp:H|<tuple|9.1|21>>
@@ -3642,6 +4077,7 @@
     <associate|rg:lem:fixed|<tuple|6.7|13>>
     <associate|rg:lem:inverse|<tuple|6.2|11>>
     <associate|rg:lem:moment|<tuple|6.5|12>>
+    <associate|rg:lem:scalar-defect|<tuple|14.2|31>>
     <associate|rg:lem:size|<tuple|10.2|23>>
     <associate|rg:lem:tweedie|<tuple|4.4|8>>
     <associate|rg:lem:vertex|<tuple|9.2|22>>
@@ -3649,30 +4085,34 @@
     <associate|rg:prop:SG-tail|<tuple|11.1|25>>
     <associate|rg:prop:coupling|<tuple|11.6|26>>
     <associate|rg:prop:forward|<tuple|4.2|7>>
+    <associate|rg:prop:large-uv|<tuple|14.1|31>>
     <associate|rg:prop:martingale|<tuple|4.3|7>>
     <associate|rg:prop:reduction|<tuple|7.1|15>>
     <associate|rg:prop:tail-selection|<tuple|10.4|24>>
+    <associate|rg:rem:path|<tuple|14.4|34>>
     <associate|rg:sec:below|<tuple|9|21>>
     <associate|rg:sec:coupling|<tuple|11.1|26>>
     <associate|rg:sec:filtering|<tuple|3|5>>
     <associate|rg:sec:fisher|<tuple|10|23>>
     <associate|rg:sec:forward|<tuple|4|6>>
     <associate|rg:sec:germs|<tuple|6|10>>
+    <associate|rg:sec:large|<tuple|14|30>>
     <associate|rg:sec:match|<tuple|8.2|18>>
     <associate|rg:sec:matching|<tuple|8|17>>
     <associate|rg:sec:notation|<tuple|2|5>>
-    <associate|rg:sec:open|<tuple|14|30>>
+    <associate|rg:sec:open|<tuple|15|34>>
     <associate|rg:sec:qds|<tuple|8.1|17>>
     <associate|rg:sec:reduction|<tuple|7|15>>
     <associate|rg:sec:reference|<tuple|6.1|11>>
     <associate|rg:sec:renorm|<tuple|8.3|19>>
     <associate|rg:sec:results|<tuple|1|2>>
     <associate|rg:sec:scale|<tuple|13|29>>
-    <associate|rg:sec:terminal|<tuple|5|9>>
+    <associate|rg:sec:terminal|<tuple|5|8>>
     <associate|rg:sec:torus|<tuple|12|28>>
     <associate|rg:sec:uniqueness|<tuple|11|24>>
     <associate|rg:thm:below|<tuple|9.3|22>>
     <associate|rg:thm:fisher|<tuple|10.3|24>>
+    <associate|rg:thm:large|<tuple|14.3|32>>
     <associate|rg:thm:main|<tuple|1.1|4>>
     <associate|rg:thm:matching|<tuple|8.4|19>>
     <associate|rg:thm:qds|<tuple|8.2|18>>
@@ -3872,13 +4312,21 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-37>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>What
-      remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Large
+      coupling: the fine scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-38><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|The threshold scale
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-39>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>What
+      remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-40><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-39><vspace|0.2fn>
+      <no-break><pageref|auto-41><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

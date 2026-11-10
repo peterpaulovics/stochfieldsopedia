@@ -1,0 +1,1574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>Theory space and tangent observables</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="favicon-32x32.png" rel="icon"></link>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-back">
+      <a href="index.html">Stochfieldsopedia</a>
+    </div>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+    </div>
+    <table class="title-block" style="margin-bottom: 2em">
+      <tr>
+        <td><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 168.2%"><strong>Theory space and tangent
+            observables</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 129.7%"><strong>The sine&ndash;Gordon coupling as a curve
+            of Euclidean fields</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><i>10 November 2026</i></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+    <div style="margin-top: 2em; margin-bottom: 0.5em; margin-left: 60px; margin-right: 60px">
+      <p style="margin-bottom: 0.5em">
+        <font style="font-size: 84.1%"><strong>Abstract</strong></font>
+      </p>
+    </div>
+    <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
+      <p>
+        <font style="font-size: 84.1%">We describe a geometry on the space of Euclidean field
+        theories in the language of stochastic observables. A theory is a
+        measure on fields, filtered along the heat scales; its observables are
+        the martingales of the filtration, equivalently caloric functions of
+        the backward generator of the filtered process, and a local observable
+        need not be closed by a terminal random variable. The tangent vectors
+        of theory space are the tangent observables of the couplings: they
+        solve the same backward equation, they act on observables of the past
+        through covariances at finite resolution, and they move the force by
+        minus their gradient. The Fisher&ndash;Rao metric decomposes over the
+        scales as the quadratic variation of the tangent observable; it is
+        finite only for tangents closed in \(L^2\), and in general it is
+        replaced by a family of metrics indexed by the resolution, whose
+        growth is the scaling dimension. For the massive sine&ndash;Gordon
+        model the tangent of the coupling at the free field is the
+        Wick-ordered cosine, an exact caloric function which for \(\beta^2
+        \geqslant 4 \pi\) is not closed in \(L^2\); at the interacting
+        measures of the regularity account it is defined by a coherent germ,
+        the coupling derivative of the reference potential. The coupling
+        family is then, conditionally, an integral curve of the vector field
+        of these tangent observables: the conditions are an ultraviolet
+        identification of the derivative with the germ-defined tangent and
+        decay of correlations at large distances, which includes uniqueness.
+        We separate what is proved, at finite cutoff and at the free field,
+        from what is conditional. A final section compares this description,
+        at the level of potentials and with a localized perturbation, with the
+        intensive one by force variations, natural in the setting of
+        Wilson&ndash;It&ocirc; diffusions, where the force of a filtered
+        measure always has a symmetric Jacobian.</font>
+      </p>
+    </div>
+    <div class="max-toc">
+      <div class="max-toc-title">
+        Contents
+      </div>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">1<span style="margin-left: 1em"></span>Introduction</font></b> <span
+        style="margin-left: 5mm"></span> <a href="#auto-1">1</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Observables as caloric
+        functions</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-2">2</a>
+      </p>
+      <p>
+        Finite cutoff <span style="margin-left: 5mm"></span> <a href="#auto-3">2</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Tangent observables</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-4">4</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>The metric</font></b> <span
+        style="margin-left: 5mm"></span> <a href="#auto-5">5</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>Tangent observables of the
+        interacting measures</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">6</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Curves of theories</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-7">8</a>
+      </p>
+      <p>
+        The vector field <span style="margin-left: 5mm"></span> <a href="#auto-8">8</a>
+      </p>
+      <p>
+        What is missing for a curve <span style="margin-left: 5mm"></span> <a href="#auto-9">8</a>
+      </p>
+      <p>
+        The selection condition as transversality <span style="margin-left: 5mm"></span> <a
+        href="#auto-10">9</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">7<span style="margin-left: 1em"></span>Forces instead of
+        potentials</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">9</a>
+      </p>
+      <p>
+        The setting of Wilson&ndash;It&ocirc; diffusions <span style="margin-left: 5mm"></span>
+        <a href="#auto-12">9</a>
+      </p>
+      <p>
+        The force is a gradient <span style="margin-left: 5mm"></span> <a href="#auto-13">10</a>
+      </p>
+      <p>
+        Tangent vectors as force variations <span style="margin-left: 5mm"></span> <a href="#auto-14">10</a>
+      </p>
+      <p>
+        What changes <span style="margin-left: 5mm"></span> <a href="#auto-15">11</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-16">11</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">12</a>
+      </p>
+    </div>
+    <h2 id="auto-1"><a id="ts:sec:intro"></a>1<span style="margin-left: 1em"></span>Introduction<span style="margin-left: 1em"></span></h2>
+    <p>
+      In perturbative quantum field theory one speaks of the space of
+      theories: a theory is a point, a coupling is a coordinate, the operator
+      conjugate to the coupling is a tangent vector, and the two-point
+      function of tangent operators is a metric, Zamolodchikov's metric at a
+      fixed point [<a href="#bib-Zam86">Zam86</a>], with a connection given by contact
+      terms [<a href="#bib-Kut89">Kut89</a>]. For Euclidean theories viewed as probability
+      measures, the relative entropy gives a notion of proximity which reduces
+      to Zamolodchikov's metric near a conformal point [<a href="#bib-BHM15">BHM15</a>].
+      These constructions treat local operators as random variables, and the
+      metric as a covariance of integrated operators. Many local operators are
+      not random variables: the Wick-ordered cosine of the sine&ndash;Gordon
+      model for \(\beta^2 \geqslant 4 \pi\), the cube of \(\Phi^4_3\), the
+      field itself at a point. The metric of two such operators diverges at
+      short distance.
+    </p>
+    <p>
+      This note writes the same geometry in the framework of stochastic
+      observables [<a href="#bib-BCG26">BCG26</a>], as presented in Lectures 4&ndash;5 of
+      the notes [<a href="#bib-CQFT">CQFT</a>] and used in the <a href="sine-gordon-regularity.html">regularity
+      account</a> of this collection, cited as <a href="sine-gordon-regularity.html">[REG]</a>. A measure
+      is filtered along the heat scales; its observables are the martingales
+      of the filtration, and a local observable is specified by a germ, a
+      functional of the field at each resolution, without a terminal value. In
+      the dictionary of the regularity account, where the filtering is the
+      caloric extension of a measure, observables are caloric functions, and
+      the observables that are not closed correspond to caloric extensions of
+      distributions. The tangent vectors are the tangent observables of the
+      couplings, which solve the same backward equation. This removes the
+      short-distance problem from the definitions: a tangent vector acts on
+      observables of the past through covariances at finite resolution, and
+      the metric becomes a family indexed by the resolution.
+    </p>
+    <p>
+      <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
+        <tbody><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; border-top: 1px solid; border-bottom: 1px solid">Theory space</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; border-top: 1px solid; border-bottom: 1px solid">Stochastic observables</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">a theory</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">a measure \(\nu\), with its scale filtering \(\Phi\) and
+          force \(F\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">observable</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">martingale \(G_t (\Phi_t)\), with \(G\) caloric for the
+          backward generator (Lemma <a href="#ts:lem:caloric">2.2</a>)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">local operator that is not a random variable</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">local observable that is not closed, given by a coherent
+          germ (Lemma <a href="#ts:lem:coherent">2.4</a>)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">tangent vector of a coupling</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">tangent observable \(U_t = \partial_{\theta} V_t\), same
+          backward equation (Proposition <a href="#ts:prop:tangent">3.1</a>)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">response of the theory</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">\(\partial_{\theta} \mathbb{E} [G] = - \text{Cov} (G,
+          U_s)\) for \(G\) observed up to resolution \(s\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">metric</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">quadratic variation \(\mathbb{E} \langle U \rangle_s\), a
+          family in the resolution (Section <a href="#ts:sec:metric">4</a>)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; vertical-align: top">scaling dimension</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; vertical-align: top">growth of \(\mathbb{E} \langle U \rangle_s\) in \(s\)
+          (Proposition <a href="#ts:prop:cos-metric">4.3</a>)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 36%; border-bottom: 1px solid; vertical-align: top">curve of theories</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 58.0%; border-bottom: 1px solid; vertical-align: top">weak integral curve of a field of tangent observables
+          (Section <a href="#ts:sec:curve">6</a>)</td>
+        </tr></tbody>
+      </table></font>
+    </p>
+    <p>
+      What is proved and what is not. At finite cutoff all statements are
+      theorems, by It&ocirc; calculus for smooth functionals in a
+      finite-dimensional approximation, as in [<a href="#bib-CQFT">CQFT</a>]. At the free
+      field on the plane the tangent of the cosine coupling and its metric are
+      computed exactly. At the interacting measures, the tangent observable of
+      the cosine is constructed under a hypothesis on the reference potential
+      with a position-dependent coupling (Hypothesis <a href="#ts:hyp:local">5.1</a>), and
+      the integral-curve statements are conditional on an ultraviolet
+      identification of the tangent and on the decay of correlations at large
+      distances. Statements of the last kind are marked.
+    </p>
+    <h2 id="auto-2"><a id="ts:sec:observables"></a>2<span style="margin-left: 1em"></span>Observables as caloric
+    functions<span style="margin-left: 1em"></span></h2>
+    <p>
+      We use the operators of <a href="sine-gordon-regularity.html#rg:sec:notation">[REG, Section 2]</a>: \(K = m^2 -
+      \Delta\), \(C = K^{- 1}\), \(Q_t = K^{- 1} e^{- K / t}\), \(\Sigma_t =
+      t^{- 1} e^{- K / (2 t)}\), \(\Gamma_t = \Sigma_t^2 = \partial_t Q_t\),
+      \(C_t = C - Q_t\), and the Wick factor \(a_t = e^{\beta^2 Q_t (0) /
+      2}\). In the notation of [<a href="#bib-CQFT">CQFT</a>], \(\Gamma_t\) is
+      \(\dot{Q}_t\) and \(C_t\) is the unresolved covariance \(S_t\) at
+      terminal resolution \(T = \infty\).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-3"></a>
+      </div>
+      <h5>Finite cutoff.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        On a torus \(\mathbb{T}^2_{\ell}\), at terminal resolution \(T <
+        \infty\), let \(X_t = \int_0^t \Sigma_r \mathrm{d} B_r\) be the
+        Gaussian scale process, \(\mathbb{P}_0\) its law, and \(V_T\) a
+        bounded smooth interaction, for sine&ndash;Gordon \(V_T (\varphi) = -
+        \lambda ga_T  \int \cos (\beta \varphi)\). The interacting scale
+        process has law \(\mathbb{P}=\mathcal{Z}^{- 1} e^{- V_T (X_T)}
+        \mathbb{P}_0\), and its effective potential
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ts:eq:Vt"></a>\(\displaystyle V_t (\varphi) = - \log
+        \mathbb{E}e^{- V_T (\varphi + X_T - X_t)} \)</td>
+        <td align="right">(2.1)</td>
+      </tr>
+    </table>
+    <p>
+      solves the Polchinski equation \(\partial_t V_t + \frac{1}{2} \text{Tr}
+      (\Gamma_t \mathrm{D}^2 V_t) -
+\frac{1}{2} \langle \mathrm{D} V_t,
+      \Gamma_t \mathrm{D} V_t \rangle = 0\). Under \(\mathbb{P}\),
+      \(\mathrm{d} \Phi_t = \Gamma_t F_t \mathrm{d} t + \Sigma_t \mathrm{d}
+      W_t\) with \(F_t = - \mathrm{D} V_t (\Phi_t)\) and a Brownian motion
+      \(W\) that generates the filtration \((\mathcal{F}_t)\) of \(\Phi\) [<a
+      href="#bib-CQFT">CQFT</a>]. The backward generator of \(\Phi\) acts on
+      time-dependent functionals by
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ts:eq:L"></a>\(\displaystyle \mathcal{L}G_t =
+        \partial_t G_t + \frac{1}{2} \text{Tr} (\Gamma_t \mathrm{D}^2
+G_t) -
+        \langle \Gamma_t \mathrm{D} V_t, \mathrm{D} G_t \rangle . \)</td>
+        <td align="right">(2.2)</td>
+      </tr>
+    </table>
+    <p>
+      At finite cutoff all statements below are made in a finite-dimensional
+      approximation (a Fourier truncation of the field), where the functionals
+      are smooth and It&ocirc;'s formula applies, as in [<a href="#bib-CQFT">CQFT</a>].
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">2.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(After [<a href="#bib-BCG26">BCG26</a>])
+        </strong></class><a id="ts:def:obs"></a>An <em>observable</em> of a filtered
+        process \(\Phi\) is a martingale \(O = (O_t)_{t \geqslant 0}\) of its
+        filtration. It is <em>closed</em> if \(O_t =\mathbb{E} [O_{\infty}
+        \mid \mathcal{F}_t]\) for some \(O_{\infty} \in L^1\), and closed in
+        \(L^2\) if moreover \(O_{\infty} \in L^2\). A <em>germ</em> of \(O\)
+        is a family of functionals \((\mathcal{V}_t)\) with \(\|O_t
+        -\mathcal{V}_t (\Phi_t)\|_{L^1} \to 0\) as \(t \to \infty\); two
+        observables with a common germ coincide. An observable is
+        <em>local</em> if it has a germ such that \(\mathcal{V}_t (\varphi)\)
+        depends on \(\varphi\) only near a fixed compact set, up to tails
+        decaying faster than any power at the scale \(t^{- 1 / 2}\).</i>
+      </p>
+    </div>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">2.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Observables are caloric) </strong></class><a id="ts:lem:caloric"></a>At
+        finite cutoff, let \((G_t)_{t \leqslant T}\) be smooth, with
+        derivatives of polynomial growth. Then \(G_t (\Phi_t)\) is a
+        \(\mathbb{P}\)-martingale on \([0, T]\) if and only if \(\mathcal{L}G
+        = 0\), and</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="ts:eq:doob"></a>\(\displaystyle \mathcal{L}G_t =
+          e^{V_t}  \left( \partial_t + \tfrac{1}{2} \text{Tr}
+          (\Gamma_t
+\mathrm{D}^2) \right) (e^{- V_t} G_t), \)</td>
+          <td align="right">(2.3)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>so \(\mathcal{L}G = 0\) if and only if \(e^{- V_t} G_t\) is caloric
+        for the free Gaussian flow. In that case \(\mathrm{d} G_t (\Phi_t) =
+        \langle \Sigma_t \mathrm{D} G_t (\Phi_t), \mathrm{d}
+W_t \rangle\),
+        and \(G_t (\Phi_t) =\mathbb{E} [G_T (\Phi_T) \mid \mathcal{F}_t]\)
+        with</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="ts:eq:poisson"></a>\(\displaystyle G_t (\varphi) =
+            e^{V_t (\varphi)} \mathbb{E} [(e^{- V_T} G_T) (\varphi + X_T
+            -
+X_t)] . \)</td>
+            <td align="right">(2.4)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By It&ocirc;'s formula along \(\mathrm{d}
+      \Phi_t = - \Gamma_t \mathrm{D} V_t \mathrm{d} t + \Sigma_t
+\mathrm{d}
+      W_t\), \(\mathrm{d} G_t (\Phi_t) =\mathcal{L}G_t (\Phi_t) \mathrm{d} t +
+      \langle
+\Sigma_t \mathrm{D} G_t, \mathrm{d} W_t \rangle\), and a
+      continuous semimartingale is a martingale exactly when its drift
+      vanishes; the drift vanishes for all paths since the law of \(\Phi_t\)
+      has full support in the finite-dimensional approximation. Write \(H =
+      \partial_t + \frac{1}{2} \text{Tr} (\Gamma_t \mathrm{D}^2)\) and \(h =
+      e^{- V_t}\). The Polchinski equation is \(Hh = 0\), and \(H (hG) = hHG +
+      GHh + \langle \Gamma_t \mathrm{D} h, \mathrm{D} G \rangle = h
+(HG -
+      \langle \Gamma_t \mathrm{D} V_t, \mathrm{D} G \rangle) =
+      h\mathcal{L}G\), which is <class style="font-style: normal">(<a href="#ts:eq:doob">2.3</a>)</class>. The
+      representation <class style="font-style: normal">(<a href="#ts:eq:poisson">2.4</a>)</class> is the solution
+      of the free heat equation for \(hG\) with terminal value \(e^{- V_T}
+      G_T\) at \(T\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      So at finite cutoff every observable of the form \(G_t (\Phi_t)\) is
+      closed, with terminal value \(G_T (\Phi_T)\), and <class style="font-style: normal">(<a
+      href="#ts:eq:poisson">2.4</a>)</class> is its Poisson (heat) representation: a caloric
+      function with prescribed boundary value. As \(T \to \infty\) a solution
+      of \(\mathcal{L}G = 0\) on \((0, \infty)\) need not have a boundary
+      value that is a random variable, as the caloric extension \(e^{\tau
+      \Delta} f\) of a distribution \(f\) has no function as its trace. This
+      is the setting of the regularity account (<a href="sine-gordon-regularity.html#rg:sec:filtering">[REG, Sections
+      3&ndash;4]</a>), where the filtering of a measure \(\nu\) on the plane
+      is a Markov process, so every observable of the form \(\mathbb{E} [G
+      (\varphi) \mid \mathcal{F}_t]\) is a function of \(\Phi_t\) alone (<a
+      href="sine-gordon-regularity.html#rg:lem:conditional">[REG, Lemma 3.2]</a>).
+    </p>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Example <class style="font-style: normal">2.3</class>. </strong><class style="font-style: normal"><strong>(Local
+      observables that are not closed) </strong></class><a id="ts:ex:not-closed"></a> For the
+      free field on the plane, \(\Phi_t = X_t\).
+    </p>
+    <ol>
+      <li>
+        <p>
+          The point evaluation \(X_t (x)\) is a local observable with variance
+          \(Q_t (0) = \frac{1}{4 \pi} \log t + O (1)\), so it is not bounded
+          in \(L^2\); being Gaussian, it is not bounded in \(L^1\) either,
+          hence not closed.
+        </p>
+      </li>
+      <li>
+        <p>
+          For \(f \neq 0\) smooth and compactly supported, the Wick vertex
+          \(\int fa_t e^{i \beta X_t}\) is a martingale (Proposition <a href="#ts:prop:free">3.2</a>
+          below), with
+        </p>
+        <center>
+          \(\displaystyle \mathbb{E} \left| \int fa_t e^{i \beta X_t}
+          \right|^2 = \int \int f (x) f (y)
+e^{\beta^2 Q_t (x - y)} \mathrm{d}
+          x \mathrm{d} y.\)
+        </center>
+        <p>
+          This stays bounded as \(t \to \infty\) if and only if \(\beta^2 < 4
+          \pi\): the Fourier transform of \(e^{\beta^2 Q_t}\) is nonnegative
+          and increasing in \(t\), with a limit that is integrable at large
+          frequencies only below \(4 \pi\); below \(4 \pi\) the vertex is
+          closed in \(L^2\) by the imaginary chaos, and above it is not, and
+          no imaginary chaos exists [<a href="#bib-JSW">JSW</a>].
+        </p>
+      </li>
+    </ol>
+    <p style="margin-bottom: 1em">
+      In the interacting theories the force of \(\Phi^4_3\) and Nelson's
+      Euclidean noise are expected to be local observables that are not closed
+      ([<a href="#bib-CQFT">CQFT</a>], Lecture 5, Remark 9.5 and Section 9.4).
+    </p>
+    <p>
+      A local observable that is not closed is specified by a germ. The
+      following criterion is the one of [<a href="#bib-BCG26">BCG26</a>], in the form of
+      the coherent germs of <a href="sine-gordon-regularity.html#rg:sec:germs">[REG, Section 6]</a>.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">2.4</class>. </strong><i><class
+        style="font-style: normal"><strong>(Coherent germs) </strong></class><a id="ts:lem:coherent"></a>Let
+        \(\mathcal{Y}_t\) be adapted and integrable, with \(\mathcal{Y}_t -
+        \int_0^t b_r \mathrm{d} r\) a martingale for an adapted \(b\) with
+        \(\int_0^{\infty} \mathbb{E} |b_r | \mathrm{d} r < \infty\). Then</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle O_t =\mathcal{Y}_t +\mathbb{E} \left[
+          \int_t^{\infty} b_r \mathrm{d} r \mid
+\mathcal{F}_t \right]\)
+        </center></i>
+      </p>
+      <p>
+        <i>is the unique observable with</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \|O_t -\mathcal{Y}_t \|_{L^1} \to 0,\)
+        </center></i>
+      </p>
+      <p>
+        <i>and</i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i><center>
+          \(\displaystyle \|O_t -\mathcal{Y}_t \|_{L^1} \leqslant
+          \int_t^{\infty} \mathbb{E} |b_r |
+\mathrm{d} r.\)
+        </center></i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>For \(t \leqslant t'\),
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [\mathcal{Y}_{t'} \mid \mathcal{F}_t]
+      =\mathcal{Y}_t +\mathbb{E}
+[\int_t^{t'} b_r \mathrm{d} r \mid
+      \mathcal{F}_t],\)
+    </center>
+    <p>
+      which converges in \(L^1\) to \(O_t\) as \(t' \to \infty\). For \(s
+      \leqslant t\),
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [O_t \mid \mathcal{F}_s] = \lim_{t'}
+      \mathbb{E} [\mathcal{Y}_{t'}
+\mid \mathcal{F}_s] = O_s\)
+    </center>
+    <p>
+      by continuity of conditional expectation in \(L^1\). The bound is
+      immediate. If \(O'\) is another observable with the same property, then
+    </p>
+    <center>
+      \(\displaystyle O_t - O'_t =\mathbb{E} [O_{t'} - O'_{t'} \mid
+      \mathcal{F}_t] \to 0\)
+    </center>
+    <p style="margin-bottom: 1em">
+      in \(L^1\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-4"><a id="ts:sec:tangent"></a>3<span style="margin-left: 1em"></span>Tangent observables<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let the interaction depend on a parameter, \(V_T = V_T^{\theta}\),
+      smoothly, and let \(V^{\theta}_t\) be its effective potential and
+      \(\mathbb{P}^{\theta}\) its scale law. The <em>tangent observable</em>
+      of \(\theta\) ([<a href="#bib-CQFT">CQFT</a>], Lecture 5, Section 9.1) is
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ts:eq:tangent"></a>\(\displaystyle U_t = \partial_{\theta}
+        V^{\theta}_t, \qquad U_t (\Phi_t)
+        =\mathbb{E}^{\theta}
+[\partial_{\theta} V^{\theta}_T (\Phi_T) \mid
+        \mathcal{F}_t] . \)</td>
+        <td align="right">(3.1)</td>
+      </tr>
+    </table>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">3.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(Tangent observables at finite
+        cutoff) </strong></class><a id="ts:prop:tangent"></a>At finite cutoff:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\mathcal{L}U = 0\): the tangent observable solves the backward
+              equation of the theory, the linearization of the Polchinski
+              equation, and <class style="font-style: normal">(<a href="#ts:eq:tangent">3.1</a>)</class> holds;
+            </p>
+          </li>
+          <li>
+            <p>
+              the force moves by minus its gradient, \(\partial_{\theta} F_t =
+              - \mathrm{D} U_t (\Phi_t)\), at fixed observation;
+            </p>
+          </li>
+          <li>
+            <p>
+              for every bounded measurable functional \(G\) of \((\Phi_r)_{r
+              \leqslant s}\), \(s \leqslant T\),
+            </p>
+            <table width="100%">
+              <tr>
+                <td width="100%" align="center"><a id="ts:eq:response"></a>\(\displaystyle \partial_{\theta}
+                \mathbb{E}^{\theta} [G] = - \text{Cov}^{\theta}  (G,
+                U_s
+(\Phi_s)) = -\mathbb{E}^{\theta}  \int_0^s \langle Z_r,
+                \Sigma_r \mathrm{D}
+U_r (\Phi_r) \rangle \mathrm{d} r, \)</td>
+                <td align="right">(3.2)</td>
+              </tr>
+            </table>
+            <p>
+              where \(G -\mathbb{E} [G] = \int_0^s \langle Z_r, \mathrm{d} W_r
+              \rangle\) is the martingale representation of \(G\). The right
+              side does not depend on \(s\) among the resolutions at which
+              \(G\) is observed.
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>(1) Differentiate the Polchinski equation
+      in \(\theta\): \(\partial_t U + \frac{1}{2} \text{Tr} (\Gamma_t
+      \mathrm{D}^2 U) - \langle
+\Gamma_t \mathrm{D} V_t, \mathrm{D} U \rangle
+      = 0\), which is \(\mathcal{L}U = 0\). Since \(U_T = \partial_{\theta}
+      V_T^{\theta}\), Lemma <a href="#ts:lem:caloric">2.2</a> gives <class style="font-style: normal">(<a href="#ts:eq:tangent">3.1</a>)</class>.
+      (2) \(F_t = - \mathrm{D} V_t (\Phi_t)\). (3) The path law has density
+      \(\mathcal{Z}_{\theta}^{- 1} e^{- V^{\theta}_T (X_T)}\) relative to
+      \(\mathbb{P}_0\), so \(\partial_{\theta} \mathbb{E}^{\theta} [G] = -
+      \text{Cov}^{\theta} (G,
+\partial_{\theta} V^{\theta}_T (\Phi_T))\).
+      Since \(G\) is \(\mathcal{F}_s\)-measurable, the martingale property
+      <class style="font-style: normal">(<a href="#ts:eq:tangent">3.1</a>)</class> replaces the terminal value by
+      \(U_s (\Phi_s)\). By Lemma <a href="#ts:lem:caloric">2.2</a>, \(U_s (\Phi_s) - U_0 (0) =
+      \int_0^s \langle \Sigma_r \mathrm{D} U_r, \mathrm{d}
+W_r \rangle\), and
+      It&ocirc;'s isometry gives the last expression. For \(s' \geqslant s\),
+      \(\text{Cov} (G, U_{s'}) = \text{Cov} (G, U_s)\) by the martingale
+      property.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      Identity <class style="font-style: normal">(<a href="#ts:eq:response">3.2</a>)</class> is the form of the
+      response formula that survives the limit: only the tangent observable at
+      the resolutions where \(G\) is observed enters, and no terminal value of
+      \(U\) is needed. A tangent vector of theory space is therefore a tangent
+      observable, a solution of the backward equation of the theory, and it
+      acts on the observables of the past by covariance at finite resolution.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">3.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(The tangent of the cosine at the
+        free field) </strong></class><a id="ts:prop:free"></a>Let \(V_T^{\lambda} (\varphi)
+        = - \lambda ga_T  \int f (x) \cos (\beta \varphi (x))
+\mathrm{d} x\),
+        with \(f \neq 0\) smooth and compactly supported on the plane, or \(f
+        \equiv 1\) on a torus. At \(\lambda = 0\) the tangent observable
+        is</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="ts:eq:free-tangent"></a>\(\displaystyle U_t (\varphi) = - ga_t 
+          \int f (x) \cos (\beta \varphi (x)) \mathrm{d} x,
+\qquad
+          \partial_{\lambda} F_t = - g \beta a_t f \sin (\beta \Phi_t),
+          \)</td>
+          <td align="right">(3.3)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>for every \(t \leqslant T\), and it does not depend on \(T\). It is
+        an exact caloric function, \((\partial_t + \frac{1}{2} \text{Tr}
+        (\Gamma_t \mathrm{D}^2)) U = 0\), so \(U_t (X_t)\) is an observable of
+        the free field for \(0 < t < \infty\). On the plane it is closed in
+        \(L^2\) if and only if \(\beta^2 < 4 \pi\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>At \(\lambda = 0\), \(V_t = 0\), and
+      differentiating <class style="font-style: normal">(<a href="#ts:eq:Vt">2.1</a>)</class> gives \(U_t
+      (\varphi) =\mathbb{E} \partial_{\lambda} V_T (\varphi + X_T - X_t)\).
+      Since \(X_T - X_t\) is Gaussian with covariance \(Q_T - Q_t\),
+      \(\mathbb{E} \cos (\beta (\varphi (x) + \xi)) = \cos (\beta \varphi (x))
+      e^{-
+\beta^2  (Q_T - Q_t) (0) / 2}\), and \(a_T e^{- \beta^2  (Q_T -
+      Q_t) (0) / 2} = a_t\). This is <class style="font-style: normal">(<a href="#ts:eq:free-tangent">3.3</a>)</class>;
+      the formula for the force follows from Proposition <a href="#ts:prop:tangent">3.1</a>,
+      item 2. The same computation with \(t'\) in place of \(T\) shows that
+      \(U_t\) is the heat flow of \(U_{t'}\), i.e. caloric; on the plane, at
+      \(T = \infty\), It&ocirc;'s formula applies to the smooth field \(X_t\)
+      and the integrable vertex. The \(L^2\) statement is the computation of
+      Example <a href="#ts:ex:not-closed">2.3</a>, with \(\cos\) in place of the
+      exponential.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The tangent of the coupling at the free field is the bare germ of <a
+      href="sine-gordon-regularity.html#rg:sec:germs">[REG, Section 6]</a>: the Wick-ordered cosine at the resolution of
+      the observation. For \(\beta^2 \geqslant 4 \pi\) it is a local
+      observable that is not closed in \(L^2\); the operator \(\int f \text{:}
+      \cos \beta \varphi \text{:}\) is not a random variable, but its
+      observable is defined at every resolution.
+    </p>
+    <h2 id="auto-5"><a id="ts:sec:metric"></a>4<span style="margin-left: 1em"></span>The metric<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">4.1</class>. </strong><i><a
+        id="ts:def:metric"></a>For two tangent observables \(U_t (\Phi_t)\), \(U'_t
+        (\Phi_t)\) of the same theory, the <em>metric at resolution</em> \(s\)
+        is the expected covariation</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="ts:eq:metric"></a>\(\displaystyle g_s (U, U') =\mathbb{E}
+          \langle U, U' \rangle_s =\mathbb{E} \int_0^s \langle
+\Sigma_r
+          \mathrm{D} U_r (\Phi_r), \Sigma_r \mathrm{D} U'_r (\Phi_r)
+          \rangle
+\mathrm{d} r = \text{Cov} (U_s, U'_s) . \)</td>
+          <td align="right">(4.1)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>For stationary tangent observables of the form \(U_t = \int u_t (x)
+        \mathrm{d} x\) on the plane, the metric per unit volume is \(\int
+        \text{Cov} (u_s (0), u'_s (x)) \mathrm{d} x\), when the integral
+        converges.</i>
+      </p>
+    </div>
+    <p>
+      The last equality in <class style="font-style: normal">(<a href="#ts:eq:metric">4.1</a>)</class> is
+      It&ocirc;'s isometry, by Lemma <a href="#ts:lem:caloric">2.2</a>. For each \(U\), \(g_s
+      (U, U)\) increases in \(s\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">4.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Scale decomposition of the
+        Fisher&ndash;Rao metric) </strong></class><a id="ts:prop:fisher"></a>At finite cutoff,
+        let \(V_T^{\theta} = V_T + \theta W\) with \(W\) bounded, let
+        \(\nu^{\theta}\) be the law of \(\Phi_T\) and \(U\) the tangent
+        observable at \(\theta = 0\). Then</i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i><center>
+          \(\displaystyle \left. \frac{\mathrm{d}^2}{\mathrm{d} \theta^2}
+          \mathbb{H}(\nu^{\theta} \mid
+\nu^0) \right|_{\theta = 0} =
+          \text{Var}_{\nu^0}  (W) = g_T (U, U) =\mathbb{E}
+\int_0^T \|
+          \Sigma_r \mathrm{D} U_r (\Phi_r)\|^2 \mathrm{d} r.\)
+        </center></i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(\nu^{\theta} = e^{- \theta W} \nu^0 /
+      Z_{\theta}\), so \(\mathbb{H} (\nu^{\theta} \mid \nu^0) = - \theta
+      \mathbb{E}_{\nu^{\theta}} [W]
+- \log Z_{\theta}\), whose second
+      derivative at \(0\) is \(\text{Var}_{\nu^0} (W)\). Since \(U_T = W\) and
+      \(U\) is a martingale, \(\text{Var} (W) = \text{Var} (U_T (\Phi_T)) =
+      g_T (U, U)\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      So the Fisher&ndash;Rao metric is the square function of the tangent
+      observable, integrated over all scales, as the Sobolev norms \(H^s =
+      B^s_{2, 2}\) of a function are square functions of its caloric extension
+      (<a href="sine-gordon-regularity.html#rg:sec:filtering">[REG, Section 3]</a>). As \(T \to \infty\) it has a finite
+      limit exactly for the tangent observables that are closed in \(L^2\).
+      For the others the metric of theory space is the whole family \((g_s)_{s
+      < \infty}\), and its growth in \(s\) measures the regularity of the
+      tangent vector.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">4.3</class>.
+        </strong><i><class style="font-style: normal"><strong>(The metric of the cosine at the
+        free field) </strong></class><a id="ts:prop:cos-metric"></a>On the plane, at unit mass,
+        let \(U\) be the tangent observable <class style="font-style: normal">(<a href="#ts:eq:free-tangent">3.3</a>)</class>
+        with \(f \equiv 1\), and \(x_{\beta} = \beta^2 / 4 \pi\). Its metric
+        per unit volume at resolution \(s\) is</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="ts:eq:cos-metric"></a>\(\displaystyle g_s (U, U) = g^2 
+          \int_{\mathbb{R}^2} (\cosh (\beta^2 Q_s (z)) - 1) \mathrm{d}
+z <
+          \infty, \)</td>
+          <td align="right">(4.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>and as \(s \to \infty\) it converges if \(x_{\beta} < 1\), grows
+        like \(\log s\) if \(x_{\beta} = 1\), and is comparable to
+        \(s^{x_{\beta} - 1}\) if \(x_{\beta} > 1\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>With \(u_s (x) = - ga_s \cos (\beta X_s
+      (x))\) and the Gaussian identities \(\mathbb{E} \cos (\beta X (0)) \cos
+      (\beta X (z)) = \frac{1}{2} e^{- \beta^2
+Q_s (0)}  (e^{\beta^2 Q_s (z)}
+      + e^{- \beta^2 Q_s (z)})\) and \(\mathbb{E} \cos (\beta X (0)) = e^{-
+      \beta^2 Q_s (0) / 2}\), and with \(a_s^2 e^{- \beta^2 Q_s (0)} = 1\),
+      \(\text{Cov} (u_s (0), u_s (z)) = g^2  (\cosh (\beta^2 Q_s (z)) - 1)
+      \geqslant 0\). At unit mass the heat kernel gives
+    </p>
+    <center>
+      \(\displaystyle Q_s (z) = \frac{1}{4 \pi}  \int_0^s r^{- 1} e^{- 1 / r -
+      r |z|^2 / 4}
+\mathrm{d} r,\)
+    </center>
+    <p>
+      so \(Q_s (z) \leqslant C (z) \leqslant ce^{- |z|}\) for \(|z| \geqslant
+      1\), where \(\cosh (x) - 1 \leqslant Cx^2\) for bounded \(x\), an
+      integrable bound, and \(Q_s (z) = \frac{1}{4 \pi} \log \min (s, |z|^{-
+      2}) + O (1)\) for \(|z| \leqslant 1\), uniformly in \(s \geqslant 1\).
+      Hence, on the unit ball, \(\cosh (\beta^2 Q_s) - 1\) is comparable to
+      \(\min (s, |z|^{- 2})^{x_{\beta}}\) up to an additive constant, and
+    </p>
+    <center>
+      \(\displaystyle \int_{|z| \leqslant 1} \min (s, |z|^{- 2})^{x_{\beta}}
+      \mathrm{d} z = \pi
+s^{x_{\beta} - 1} + 2 \pi \int_{s^{- 1 / 2}}^1 r^{1 -
+      2 x_{\beta}} \mathrm{d}
+r,\)
+    </center>
+    <p style="margin-bottom: 1em">
+      which gives the three cases.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The exponent is the scaling dimension: in units of length \(s^{- 1 /
+      2}\), the growth \(s^{x_{\beta} - 1}\) is \(\ell^{d - 2 x_{\beta}}\)
+      with \(d = 2\), the short-distance divergence of the integrated
+      two-point function of an operator of dimension \(x_{\beta}\). The
+      threshold \(\beta^2 = 4 \pi\) is the one at which the relative entropy
+      of the sine&ndash;Gordon measure on a torus with respect to the free
+      field is expected to become infinite (<a href="sine-gordon-regularity.html#rg:sec:scale">[REG, Section 13]</a>):
+      the Fisher&ndash;Rao length of the coupling path starts to diverge where
+      its tangent stops being closed.
+    </p>
+    <h2 id="auto-6"><a id="ts:sec:interacting"></a>5<span style="margin-left: 1em"></span>Tangent observables of the
+    interacting measures<span style="margin-left: 1em"></span></h2>
+    <p>
+      At an interacting measure \(\nu\) on the plane the tangent observable of
+      the cosine coupling has no terminal value above \(4 \pi\), and is
+      defined by a germ. The natural germ is the coupling derivative of the
+      reference potential of <a href="sine-gordon-regularity.html#rg:sec:germs">[REG, Section 6]</a>, the coherent germ
+      of the force, which solves the scale equation up to a defect of positive
+      order. To localize, we perturb the coupling in a compact region:
+      \(\lambda \to \lambda + \theta f\), \(f\) smooth and compactly
+      supported, and write \(U^{\lambda + \theta f}_t\) for the reference
+      potential \(U^{N, \infty}_t\) of <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section 17]</a> built
+      with the position-dependent coupling, the factor \(g^j\) of the \(j\)-th
+      Legendre coefficient replaced by \(\prod_{i \leqslant j} g (\lambda +
+      \theta f (z_i))\). For \(f \equiv 1\) this is the reference at coupling
+      \((\lambda + \theta) g\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">5.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(Local coupling) </strong></class><a
+        id="ts:hyp:local"></a>For complex \(\theta\) with \(| \theta | \leqslant 1\), on the
+        scales \(t \geqslant t_g\) of <a href="sine-gordon-regularity.html#rg:eq:tg">[REG, (14.1)]</a> computed for
+        the coupling \((| \lambda | +\|f\|_{\infty})  |g|\), the reference
+        with coupling \(\lambda + \theta f\) is defined by the reconstruction
+        of <a href="sine-gordon-full-space.html#un:eq:tail">[SG, Section 17]</a>, depends analytically on \(\theta\),
+        and satisfies, with constants depending on \(f\) only through
+        \(\|f\|_{C^2}\) and the size of its support:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              a localized form of <a href="sine-gordon-regularity.html#rg:eq:scalar-defect">[REG, (14.2)]</a>: there are
+              deterministic \(c_t (\theta)\) with \(|\mathcal{D}^{\lambda +
+              \theta f}_t (\varphi) -\mathcal{D}^{\lambda}_t
+(\varphi) - c_t
+              (\theta) | \leqslant C_f  (|g|t^{- \delta})^L\) for every field
+              \(\varphi\);
+            </p>
+          </li>
+          <li>
+            <p>
+              the linear bound of <a href="sine-gordon-regularity.html#rg:lem:fixed">[REG, Lemma 6.7]</a>, item 3, for
+              \(\mathrm{D} \partial_{\theta} U^{\lambda + \theta f}_t\),
+              localized: for \(k\) supported in a ball of radius \(t^{- 1 /
+              2}\) centred at \(x\), the bound carries a factor decaying
+              faster than any power of \(t^{1 / 2}  \text{dist} (x,
+              \text{supp} f)\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p>
+      The hypothesis is the statement that the estimates of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG,
+      Sections 16&ndash;18]</a> do not use translation invariance of the
+      coupling. They are local bounds on coefficient kernels with a bounded
+      vertex factor, and the coupling enters them only through its supremum;
+      we have not checked the proofs line by line. The constants \(c_t
+      (\theta)\) are the vacuum energy of the perturbation; above \(4 \pi\)
+      their \(\theta\)-derivative need not be integrable in \(t\), because of
+      the neutral pairs, and it is removed below as an identity counterterm.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">5.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(The cosine tangent at an
+        interacting measure, conditional) </strong></class><a id="ts:prop:interacting"></a>Assume
+        Hypothesis <a href="#ts:hyp:local">5.1</a>, fix the depth \(N\) with \(L \delta >
+        1\), and let \(\nu\) be a translation-invariant measure at coupling
+        \(\lambda g\), satisfying <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis 2.1]</a>, whose
+        scale filtering lies in the ultraviolet selected class of <a href="sine-gordon-regularity.html#rg:sec:large">[REG,
+        Section 14]</a>, at any coupling. Assume moreover the local moment
+        bound \(\sup_x \mathbb{E} \|w_{t, x} \Phi_t \|^2_{H^{\upsilon}_t}
+        \leqslant Ct^{- 1 +
+2 \kappa}\), \(t \geqslant t_g\), for some
+        \(\kappa < L \delta - 1\), with the weights of <a href="sine-gordon-regularity.html#rg:sec:reference">[REG, Section
+        6.1]</a>; for the Gaussian part of \(\Phi_t\) it holds with a
+        logarithm in place of \(t^{2 \kappa}\). Then the germ</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \mathcal{U}^f_t (\varphi) =  \partial_{\theta}
+          U^{\lambda + \theta f}_t
+(\varphi) |_{\theta = 0}, \qquad t
+          \geqslant t_g,\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>corrected by the deterministic identity counterterm \(-
+        \int_{t_g}^t \partial_{\theta} c_r (0) \mathrm{d} r\), is coherent
+        along the filtering of \(\nu\), and defines a local observable \(U^f\)
+        of \(\nu\), unique up to an additive constant, with \(\|U^f_t
+        -\mathcal{U}^f_t (\Phi_t) + \int_{t_g}^t \partial_{\theta} c_r
+        (0)
+\mathrm{d} r\|_{L^1} \leqslant C_f t^{1 + \kappa - L \delta}\). At
+        \(\lambda = 0\) it is, up to an additive constant, the observable of
+        Proposition <a href="#ts:prop:free">3.2</a>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Along the filtering, \(\mathrm{d} \Phi_t
+      = \Gamma_t  (- \mathrm{D} U_t (\Phi_t) + R_t) \mathrm{d} t +
+\Sigma_t
+      \mathrm{d} B_t\) with the remainder \(R\) of <a href="sine-gordon-regularity.html#rg:eq:R">[REG, (7.1)]</a>.
+      Differentiating the definition of the defect, \(\mathcal{D}_t =
+      \partial_t U_t + \frac{1}{2} \text{Tr} (\Gamma_t \mathrm{D}^2
+U_t) -
+      \frac{1}{2} \langle \mathrm{D} U_t, \Gamma_t \mathrm{D} U_t \rangle\),
+      in \(\theta\) and applying It&ocirc;'s formula, the drift of
+      \(\mathcal{U}^f_t (\Phi_t)\) is
+    </p>
+    <center>
+      \(\displaystyle b_t = \partial_{\theta} \mathcal{D}^{\lambda + \theta
+      f}_t (\Phi_t) + \langle
+\mathrm{D} \mathcal{U}^f_t (\Phi_t), \Gamma_t
+      R_t \rangle .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      By item 1 of Hypothesis <a href="#ts:hyp:local">5.1</a>, the analyticity and Cauchy's
+      estimate on the unit disc, \(\partial_{\theta} \mathcal{D}^{\lambda +
+      \theta f}_t = \partial_{\theta} c_t
+(0) + d_t\) with \(|d_t (\varphi) |
+      \leqslant C_f  (|g|t^{- \delta})^L\) for every field; the deterministic
+      part is removed by the counterterm. For the second term, cover
+      \(\text{supp} f\), up to the tails of item 2, by \(O (t)\) balls of
+      radius \(t^{- 1 / 2}\) with the partition of unity of <a href="sine-gordon-regularity.html#rg:sec:notation">[REG,
+      Section 2]</a> rescaled. On each ball, the linear bound with constant
+      \(Cte_N (t)\), \(\|w^{- 1}_{t, x} \chi k\|_{H^{\upsilon}_t} \leqslant
+      Ct^{- 1 / 2} 
+\|k\|_{\mathcal{C}^1_t}\), the bound \(\| \Gamma_t R_t
+      \|_{\mathcal{C}^2_t} \leqslant Ct^{- 1 - L \delta}\) in the ultraviolet
+      selected class (<a href="sine-gordon-regularity.html#rg:eq:Rsel">[REG, (7.3)]</a> and <a href="sine-gordon-full-space.html#un:eq:R">[SG, (18.1)]</a>)
+      and the local moment bound give a contribution \(Ce_N (t) t^{- 1 +
+      \kappa - L \delta}\) to \(\mathbb{E} |b_t |\); summing over the balls,
+      \(\mathbb{E} |b_t - \partial_{\theta} c_t (0) | \leqslant C_f t^{\kappa
+      - L
+\delta}\) for \(t \geqslant t_g\), which is integrable since
+      \(\kappa < L \delta - 1\). The same bounds make the martingale part
+      square integrable. Lemma <a href="#ts:lem:coherent">2.4</a>, on \([t_g, \infty)\) and
+      extended below \(t_g\) by conditional expectation, gives the observable
+      and the bound. At \(\lambda = 0\) the first-order part of the reference
+      in \(\theta\) is the bare cosine \(- ga_t  \int f \cos (\beta \varphi)\)
+      up to an additive constant (<a href="sine-gordon-regularity.html#rg:lem:bare">[REG, Lemma 6.6]</a>), which is
+      exactly caloric, and \(R = 0\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The vertex observables \(e^{i \gamma \varphi}\) of the working draft on
+      infinite-volume sine&ndash;Gordon measures in the <a href="https://github.com/mgubi/ai-stochfields">ai-stochfields</a>
+      repository are constructed by the same mechanism, with explicit marked
+      germs and a clipped reference, for \(| \gamma | \beta < 4 \pi\) and
+      further conditions. The cosine \(\gamma = \beta\) is excluded there
+      above \(4 \pi\), since it mixes with the identity; in the germ
+      \(\mathcal{U}^f\) this mixing is the neutral-pair term of the Legendre
+      coefficients, with its vacuum subtraction.
+    </p>
+    <h2 id="auto-7"><a id="ts:sec:curve"></a>6<span style="margin-left: 1em"></span>Curves of theories<span style="margin-left: 1em"></span></h2>
+    <p>
+      <div style="display: inline">
+        <a id="auto-8"></a>
+      </div>
+      <h5>The vector field.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        On the plane the tangent observable of the coupling itself, \(f \equiv
+        1\), is extensive, and its action on a local observable of the past is
+        the limit of the localized ones. For a translation-invariant \(\nu\)
+        for which the observables \(U^f\) of Proposition <a href="#ts:prop:interacting">5.2</a>
+        exist, and a bounded cylinder functional \(G\) of \((\Phi_r)_{r
+        \leqslant s}\), put
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ts:eq:field"></a>\(\displaystyle X_{\lambda} (\nu) (G) = -
+        \lim_{R \to \infty} \text{Cov}_{\nu} (G, U^{f_R}_s),
+\qquad f_R = f
+        (\cdot / R), \quad f (0) = 1, \)</td>
+        <td align="right">(6.1)</td>
+      </tr>
+    </table>
+    <p>
+      when the limit exists and does not depend on \(f\). The field depends on
+      \(\lambda\) through the germ of Proposition <a href="#ts:prop:interacting">5.2</a>. By the
+      martingale property it does not depend on \(s\). The limit exists when
+      the response of \(G\) to the coupling far from its support decays: it is
+      a condition of decay of correlations at large distances, at fixed
+      resolution.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">6.1</class>. </strong><i><a
+        id="ts:def:curve"></a>A family \((\nu (\lambda))_{\lambda \in I}\) of
+        translation-invariant measures is a <em>weak integral curve</em> of
+        the cosine coupling if \(X_{\lambda} (\nu (\lambda))\) is defined for
+        every \(\lambda \in I\) and, for every bounded cylinder functional
+        \(G\) of the filtering at finite resolution, \(\lambda \mapsto
+        \mathbb{E}_{\nu (\lambda)} [G]\) is differentiable with derivative
+        \(X_{\lambda} (\nu (\lambda)) (G)\).</i>
+      </p>
+    </div>
+    <p>
+      At finite cutoff on a torus, with \(f \equiv 1\), the coupling family of
+      finite-terminal Gibbs measures is a weak integral curve by Proposition
+      <a href="#ts:prop:tangent">3.1</a>, item 3, with the vector field built from the exact
+      tangent <class style="font-style: normal">(<a href="#ts:eq:tangent">3.1</a>)</class> instead of the germ of
+      Proposition <a href="#ts:prop:interacting">5.2</a>; no limit in \(R\) is needed.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">6.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(The vector field at the free field)
+        </strong></class><a id="ts:prop:field-free"></a>On the plane, \(X_0 (\mu_C)\) is defined
+        on bounded cylinder functionals with bounded first derivatives, \(G =
+        G (\langle \Phi_{s_1}, e_1 \rangle, \ldots, \langle \Phi_{s_n},
+        e_n
+\rangle)\) with \(s_i \leqslant s\) and Schwartz \(e_i\), and</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle X_0 (\mu_C) (G) = ga_s  \int \text{Cov}_{\mu_C} (G,
+          \cos (\beta X_s (x)))
+\mathrm{d} x,\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>the integral converging absolutely.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Proposition <a href="#ts:prop:free">3.2</a>, \(-
+      \text{Cov} (G, U^{f_R}_s) = ga_s  \int f_R (x)  \text{Cov} (G, \cos
+      (\beta
+X_s (x))) \mathrm{d} x\). By Gaussian interpolation, for jointly
+      Gaussian \(Y = (\langle X_{s_i}, e_i \rangle)_i\) and \(Z = X_s (x)\),
+      \(| \text{Cov} (G (Y), \cos (\beta Z)) | \leqslant \beta \| \nabla
+      G\|_{\infty} 
+\sum_i | \text{Cov} (Y_i, Z) |\), and \(\text{Cov} (Y_i,
+      Z) = (Q_{s_i} e_i) (x)\) decays faster than any power of \(|x|\), since
+      \(e_i\) is Schwartz and the kernel of \(Q_{s_i}\) decays exponentially
+      at unit mass. Dominated convergence gives the limit, independent of
+      \(f\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-9"></a>
+      </div>
+      <h5>What is missing for a curve.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        By <a href="sine-gordon-regularity.html#rg:thm:large">[REG, Theorem 14.3]</a>, which is proved (for a depth with
+        \(L \delta > 2\)), the accumulation points \(\nu (\lambda)\) of the
+        cutoff measures lie in the ultraviolet selected class for every
+        \(\lambda \in [0, 1]\), and under Hypothesis <a href="#ts:hyp:local">5.1</a>
+        Proposition <a href="#ts:prop:interacting">5.2</a> gives their tangent observables. Two
+        conditions of Definition <a href="#ts:def:curve">6.1</a> remain. (i) An ultraviolet
+        identification: at finite cutoff the derivative of \(\mathbb{E} [G]\)
+        is given by the exact tangent <class style="font-style: normal">(<a href="#ts:eq:tangent">3.1</a>)</class>,
+        and passing to the limit requires that it converge to the germ-defined
+        \(U^f\), the analogue for tangents of the matching of <a href="sine-gordon-regularity.html#rg:sec:matching">[REG,
+        Section 8]</a>. (ii) Decay of correlations at large distances, uniform
+        along the path, for the limit <class style="font-style: normal">(<a href="#ts:eq:field">6.1</a>)</class>
+        and for the differentiability in \(\lambda\); since \(\lambda \mapsto
+        \nu (\lambda)\) is a selection of accumulation points,
+        differentiability is meaningful only where the solution is unique (<a
+        href="sine-gordon-regularity.html#rg:rem:path">[REG, Remark 14.4]</a>). For \(\lambda |g|\) small both are
+        expected from the uniqueness theorem; at large coupling they are open.
+      </div>
+    </p>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Remark <class style="font-style: normal">6.3</class>. </strong><class style="font-style: normal"><strong>(The
+      exponential map) </strong></class><a id="ts:rem:exp"></a>A step along a tangent
+      vector is the passage from \(\nu\) to its tilt. In [<a href="#bib-CQFT">CQFT</a>],
+      Lecture 5, Proposition 9.10 (stated there as formal), this step is
+      written as a variational problem relative to the solution \(\Phi\) of
+      the forward&ndash;backward system of \(\nu\): the perturbed field is
+      \(\Phi + I (w)\), and the cost involves only the perturbation, the
+      Taylor remainder of the interaction and the energy of \(w\), all
+      intensive. At finite cutoff, where \(V_T\) is linear in \(\lambda\), the
+      tilt is exact and this is its variational form. It needs a terminal
+      functional \(f (\Phi_T + I_T (w))\); for tangent observables that are
+      not closed in \(L^1\) no terminal functional exists, and a germ version
+      of the variational principle is not available.
+    </p>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Remark <class style="font-style: normal">6.4</class>. </strong><class style="font-style: normal"><strong>(Points
+      from the Polchinski equation) </strong></class><a id="ts:rem:points"></a>(Sketch.) At
+      finite cutoff the effective potential solves the Polchinski equation, a
+      backward viscous Hamilton&ndash;Jacobi equation, whose solution can be
+      constructed by continuation in \(\lambda\) from \(\lambda = 0\) by
+      parabolic methods. By the Cole&ndash;Hopf transform it is the Gibbs
+      density, so this changes the method of proof, not the object. The
+      comparison principle for the equation of \(U^{\text{eff}} - U\), with
+      the defect bound of <a href="sine-gordon-regularity.html#rg:lem:scalar-defect">[REG, Lemma 14.2]</a>, gives an extensive
+      bound on \(U^{\text{eff}} - U\) up to constants; It&ocirc;'s formula,
+      stationarity and the division by the volume of the proof of <a href="sine-gordon-regularity.html#rg:thm:large">[REG,
+      Theorem 14.3]</a> then give the Fisher tail. The coarse-scale energy
+      follows from the subsolution property of the effective potential and the
+      sign of the neutral-pair term of the reference at the scale \(t_g\),
+      which is nonnegative after its vacuum subtraction; the sign of the
+      higher neutral clusters has not been checked. Limits of the cutoff
+      measures then lie in the ultraviolet selected class.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-10"></a>
+      </div>
+      <h5>The selection condition as transversality.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        (Heuristic.) In the regularity account the force of a measure is
+        compared with the coherent germ, and the difference splits as \(R =
+        R^{\text{sel}} + \Lambda\) (<a href="sine-gordon-regularity.html#rg:sec:reduction">[REG, Section 7]</a>). The
+        homogeneous part \(\Lambda\) is transported by the linearized flow <a
+        href="sine-gordon-regularity.html#rg:eq:homogeneous">[REG, (7.4)]</a>, the equation satisfied, up to the difference
+        between the exact and the reference curvature, by the gradients
+        \(\mathrm{D} U_t\) of tangent observables. In this reading \(\Lambda\)
+        is a component of the force along tangent directions that are not
+        generated by the coupling at fine scales, the condition \(\Lambda
+        \equiv 0\) says that the measure lies on the curve at fine scales, and
+        the Liouville property (<a href="sine-gordon-regularity.html#rg:thm:qds">[REG, Theorem 8.2]</a>) says that
+        these directions do not decay and cannot be removed by a limit. We
+        have not made this precise.
+      </div>
+    </p>
+    <h2 id="auto-11"><a id="ts:sec:forces"></a>7<span style="margin-left: 1em"></span>Forces instead of potentials<span
+    style="margin-left: 1em"></span></h2>
+    <p>
+      Sections <a href="#ts:sec:tangent">3</a>&ndash;<a href="#ts:sec:curve">6</a> write the tangent vectors
+      at the level of the potential, \(U_t = \partial_{\theta} V_t\). At
+      finite cutoff and on a torus this is the natural choice, and it is the
+      one of [<a href="#bib-CQFT">CQFT</a>], Lecture 5, Section 9.1. On the plane it is
+      not. A potential is extensive: for a uniform change of coupling, \(U_t =
+      \int u_t (x) \mathrm{d} x\) is a sum of stationary terms over the whole
+      plane and is not a random variable, even at finite resolution. To obtain
+      observables in the sense of Definition <a href="#ts:def:obs">2.1</a> we localized the
+      perturbation, \(\lambda \to \lambda + \theta f\), and this choice had
+      three costs:
+    </p>
+    <ol>
+      <li>
+        <p>
+          the estimates of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG, Sections 16&ndash;18]</a> had to be
+          assumed for a position-dependent coupling (Hypothesis <a href="#ts:hyp:local">5.1</a>);
+        </p>
+      </li>
+      <li>
+        <p>
+          the potential carries an additive vacuum term, whose derivative in
+          the coupling need not be integrable over the scales above \(4 \pi\),
+          and which had to be removed by an identity counterterm (Proposition
+          <a href="#ts:prop:interacting">5.2</a>);
+        </p>
+      </li>
+      <li>
+        <p>
+          the vector field <class style="font-style: normal">(<a href="#ts:eq:field">6.1</a>)</class> of the
+          uniform coupling required a limit over growing supports, and the
+          condition at large distances was placed on the perturbation.
+        </p>
+      </li>
+    </ol>
+    <p>
+      None of them is intrinsic. They come from describing a local field
+      theory through an extensive object.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-12"></a>
+      </div>
+      <h5>The setting of Wilson&ndash;It&ocirc; diffusions.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        In the setting of [<a href="#bib-BCG26">BCG26</a>] (Wilson&ndash;It&ocirc;
+        diffusions, WIDE) a field theory is described by a diffusion along the
+        scales, \(\mathrm{d} \Phi_t = \Gamma_t F_t (\Phi_t) \mathrm{d} t +
+        \Sigma_t \mathrm{d}
+B_t\), whose force \(F_t\) is a family of maps
+        from fields to distributions, with local germs. The force is the
+        primary object; the measure is the law of the terminal value, and for
+        every measure the scale filtering of <a href="sine-gordon-regularity.html#rg:sec:filtering">[REG, Section 3]</a> is
+        such a diffusion, with the intrinsic force of <a href="sine-gordon-regularity.html#rg:sec:forward">[REG, Section
+        4]</a>. Everything in this description is intensive: the force at a
+        point depends on the field near that point, at the resolution of the
+        observation, and the force equation [<a href="#bib-CQFT">CQFT</a>] (Lecture 4,
+        (8.1))
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ts:eq:burgers"></a>\(\displaystyle \partial_t F_t = -
+        \mathrm{D} F_t [\Gamma_t F_t] - \frac{1}{2} \text{Tr}
+(\Gamma_t
+        \mathrm{D}^2 F_t) \)</td>
+        <td align="right">(7.1)</td>
+      </tr>
+    </table>
+    <p>
+      involves no volume and no constant. This is the natural framework for
+      local field theories on the plane: the potential, the free energy and
+      the relative entropy are extensive and have no infinite-volume limit,
+      while the force, its flow and its fluctuations do ([<a href="#bib-CQFT">CQFT</a>],
+      Lecture 5, Section 9.5).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-13"></a>
+      </div>
+      <h5>The force is a gradient.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The scale filtering of a measure always produces a force with a
+        symmetric Jacobian. Write \(\mathfrak{C}_t = Q_t (1 - J_t)\) for the
+        bridge covariance, as in <a href="sine-gordon-regularity.html#rg:sec:notation">[REG, Section 2]</a>.
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">7.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(Symmetric Jacobian) </strong></class><a id="ts:lem:symmetric"></a>Let
+        \(\nu\) be a measure on a torus with <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis
+        2.1]</a>, and \(F_t\) the force of its scale filtering. Then \(F_t =
+        \mathrm{D} \log \rho_t\), with \(\rho_t\) the density of the law of
+        \(\Phi_t\) relative to \(\mu_{Q_t}\), and</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="ts:eq:jacobian"></a>\(\displaystyle \mathrm{D} F_t (\xi) =
+          C_t^{- 1}  \text{Cov} (\varphi \mid \Phi_t = \xi)
+C_t^{- 1} - C_t^{-
+          1}, \)</td>
+          <td align="right">(7.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>a symmetric operator. On the plane the right side of <class style="font-style: normal">(<a
+        href="#ts:eq:jacobian">7.2</a>)</class>, tested against local test functions \(h, k\),
+        is a symmetric bilinear form defined for every translation-invariant
+        \(\nu\) with <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis 2.1]</a>; we take it as the
+        Jacobian of the force.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>The first statement is <a href="sine-gordon-regularity.html#rg:lem:tweedie">[REG,
+      Lemma 4.4]</a> and <a href="sine-gordon-regularity.html#rg:thm:torus">[REG, Theorem 12.1]</a>. Given \(\Phi_t =
+      \xi\), the posterior of \(\varphi\) is proportional to \(\exp (\langle
+      J_t \mathfrak{C}_t^{- 1} \xi, \varphi \rangle - \frac{1}{2}
+\langle J_t
+      \varphi, \mathfrak{C}_t^{- 1} J_t \varphi \rangle) \nu
+      (\mathrm{d}
+\varphi)\), an exponential family with natural parameter \(j
+      = J_t \mathfrak{C}_t^{- 1} \xi\), so the forecast \(\psi_t =\mathbb{E}
+      [\varphi \mid \Phi_t = \xi]\) satisfies \(\mathrm{D}_{\xi} \psi_t =
+      \text{Cov} (\varphi \mid \Phi_t = \xi) J_t
+\mathfrak{C}_t^{- 1}\). All
+      multipliers commute, and \(J_t \mathfrak{C}_t^{- 1} = J_t / (Q_t (1 -
+      J_t)) = K / (1 - J_t) = C_t^{- 1}\), since \(J_t = Q_t K\). With \(F_t =
+      C_t^{- 1}  (\psi_t - \xi)\) (<a href="sine-gordon-regularity.html#rg:eq:force">[REG, (4.1)]</a>) this is <class
+      style="font-style: normal">(<a href="#ts:eq:jacobian">7.2</a>)</class>. On the plane the conditional
+      covariance of \(\langle \varphi, C_t^{- 1} h \rangle\) and \(\langle
+      \varphi, C_t^{- 1} k \rangle\) given \(\mathcal{F}_t\) is defined by
+      Hypothesis 2.1 and is symmetric in \((h, k)\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      So the force is always a gradient in the sense of a symmetric Jacobian,
+      \(F_t = \mathrm{D} \log \rho_t = - \mathrm{D} V_t\), its graph is
+      Lagrangian ([<a href="#bib-CQFT">CQFT</a>], Lecture 4, Section 8.5), and formally
+      it is the derivative of a potential. On the plane the potential \(V_t =
+      - \log \rho_t\) does not exist: it would be the logarithm of a density
+      between mutually singular measures. Only its gradient, and its
+      differences between configurations that agree outside a compact set,
+      survive. The symmetry of the Jacobian is the integrability condition
+      that distinguishes the filterings of measures among general
+      Wilson&ndash;It&ocirc; diffusions, whose forces need not be gradients
+      and whose flows for different covariances need not commute ([<a href="#bib-CQFT">CQFT</a>],
+      Lecture 4, Section 8.1).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-14"></a>
+      </div>
+      <h5>Tangent vectors as force variations.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The tangent vector of a coupling is then the variation of the force,
+      </div>
+    </p>
+    <center>
+      \(\displaystyle \delta F_t = \partial_{\theta} F_t = - \mathrm{D} U_t,\)
+    </center>
+    <p>
+      a stationary local random field at every resolution, with no
+      localization and no additive constant: the vacuum term of the potential
+      is killed by the gradient. Its Jacobian is symmetric, as the derivative
+      of a symmetric one.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">7.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(Force variations at finite cutoff)
+        </strong></class><a id="ts:prop:force-tangent"></a>At finite cutoff, let \(\delta F_t = -
+        \mathrm{D} U_t\) with \(U\) the tangent observable of Proposition <a
+        href="#ts:prop:tangent">3.1</a>, and let \(P_{u, t}\) solve \(\partial_u P_{u, t} = -
+        \Gamma_u \mathrm{D}^2 V_u (\Phi_u) P_{u, t}\), \(P_{t, t} = I\).
+        Then:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\delta F\) solves the linearization of <class style="font-style: normal">(<a href="#ts:eq:burgers">7.1</a>)</class>,
+              \(\partial_t \delta F = - \mathrm{D} \delta F [\Gamma_t F_t] -
+              \mathrm{D} F_t
+[\Gamma_t \delta F] - \frac{1}{2} \text{Tr}
+              (\Gamma_t \mathrm{D}^2 \delta F)\);
+            </p>
+          </li>
+          <li>
+            <p>
+              for every test function \(k\), \(\langle \delta F_u (\Phi_u),
+              P_{u, t} k \rangle\), \(u \geqslant t\), is a martingale: force
+              variations are not observables, but are transported by the
+              curvature of the effective potential;
+            </p>
+          </li>
+          <li>
+            <p>
+              for \(G\) as in Proposition <a href="#ts:prop:tangent">3.1</a>,
+              \(\partial_{\theta} \mathbb{E} [G] =\mathbb{E} \int_0^s \langle
+              Z_r, \Sigma_r
+\delta F_r (\Phi_r) \rangle \mathrm{d} r\), and
+              the metric of Definition <a href="#ts:def:metric">4.1</a> is \(g_s (U, U)
+              =\mathbb{E} \int_0^s \| \Sigma_r \delta F_r (\Phi_r)\|^2
+              \mathrm{d}
+r\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>(1) Differentiate <class style="font-style: normal">(<a href="#ts:eq:burgers">7.1</a>)</class>
+      in \(\theta\). (2) By It&ocirc;'s formula and item 1, the drift of
+      \(\delta F_u (\Phi_u)\) along \(\mathrm{d} \Phi_u = \Gamma_u F_u
+      \mathrm{d} u + \Sigma_u \mathrm{d} W_u\) is \(- \mathrm{D} F_u [\Gamma_u
+      \delta F_u] = \mathrm{D}^2 V_u \Gamma_u \delta F_u\). Since
+      \(\mathrm{D}^2 V_u\) and \(\Gamma_u\) are symmetric, \(\langle
+      \mathrm{D}^2 V_u \Gamma_u \delta F_u, P_{u, t} k \rangle =
+      \langle
+\delta F_u, \Gamma_u \mathrm{D}^2 V_u P_{u, t} k \rangle\),
+      which cancels against \(\langle \delta F_u, \partial_u P_{u, t} k
+      \rangle\). The symmetry of the Jacobian is used exactly here. (3) These
+      are the last expressions in <class style="font-style: normal">(<a href="#ts:eq:response">3.2</a>)</class> and
+      <class style="font-style: normal">(<a href="#ts:eq:metric">4.1</a>)</class>, with \(\delta F = - \mathrm{D}
+      U\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      Item 2 is the structure of the remainder in the regularity account,
+      whose homogeneous part satisfies the same transport with the reference
+      curvature in place of the exact one (<a href="sine-gordon-regularity.html#rg:eq:homogeneous">[REG, (7.4)]</a>): in
+      force form the connection along the scales is not an additional choice,
+      it is the curvature of the effective potential.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-15"></a>
+      </div>
+      <h5>What changes.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        In force form the three costs listed above disappear or move.
+      </div>
+    </p>
+    <p>
+      <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
+        <tbody><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; border-top: 1px solid; border-bottom: 1px solid"></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; border-top: 1px solid; border-bottom: 1px solid">Potential, localized (Sections <a href="#ts:sec:tangent">3</a>&ndash;<a
+          href="#ts:sec:curve">6</a>)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; border-top: 1px solid; border-bottom: 1px solid">Force (this section)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">tangent vector</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">\(U^f_t = \partial_{\theta} V^{\lambda + \theta f}_t\), a
+          random variable</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">\(\delta F_t = - \mathrm{D} \partial_{\lambda} V_t\), a
+          stationary local random field</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">dynamics along the scales</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">martingale (observable)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">transported by the curvature \(P_{u, t}\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">perturbation</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">localized, \(\lambda + \theta f\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">uniform, \(\lambda + \theta\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">constants</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">vacuum term, identity counterterm</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">none</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">interacting germ</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">scalar defect, localized <a href="sine-gordon-regularity.html#rg:eq:scalar-defect">[REG, (14.2)]</a>-type
+          bound (Hypothesis <a href="#ts:hyp:local">5.1</a>)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">gradient of the defect, <a href="sine-gordon-regularity.html#rg:eq:coherence">[REG, (6.2)]</a>, with
+          the propagator bounds of <a href="sine-gordon-regularity.html#rg:cor:propagator">[REG, Corollary 6.4]</a></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">hypothesis on the reference</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">position-dependent coupling</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">the bounds of <a href="sine-gordon-full-space.html">[SG]</a> for complex coupling of
+          the same modulus</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">large distances</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">decay of the response to a distant perturbation, limit in
+          \(R\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">localization of the martingale representation \(Z^G\) of
+          a local observable \(G\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; border-bottom: 1px solid; vertical-align: top">metric</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; border-bottom: 1px solid; vertical-align: top">\(\text{Cov} (U_s, U_s)\), per unit volume after a
+          limit</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; border-bottom: 1px solid; vertical-align: top">\(\int_0^s \mathbb{E} | \Sigma_r \delta F_r (0) |^2
+          \mathrm{d} r\), intensive</td>
+        </tr></tbody>
+      </table></font>
+    </p>
+    <p>
+      In particular, at an interacting measure the germ of the force variation
+      is \(- \mathrm{D} \partial_{\lambda} U^{\lambda}_t\), the coupling
+      derivative of the coherent germ of the force. Its coherence, in the
+      transported sense of item 2, follows the pattern of <a href="sine-gordon-regularity.html#rg:prop:reduction">[REG,
+      Proposition 7.1]</a>: the source is \(\mathrm{D} \partial_{\lambda}
+      \mathcal{D}_t\), bounded as in <a href="sine-gordon-regularity.html#rg:eq:coherence">[REG, (6.2)]</a> by the
+      analyticity of the reference in the coupling, and the coupling to the
+      remainder is \(\mathrm{D}^2 \partial_{\lambda} U_t \Gamma_t R_t\),
+      controlled by the curvature bounds of <a href="sine-gordon-regularity.html#rg:sec:reference">[REG, Section 6.1]</a>.
+      We have not written this argument; it would replace Proposition <a href="#ts:prop:interacting">5.2</a>
+      and Hypothesis <a href="#ts:hyp:local">5.1</a>, and the vector field of Section <a
+      href="#ts:sec:curve">6</a> would be defined directly by item 3 of Proposition <a href="#ts:prop:force-tangent">7.2</a>,
+      without a limit over supports.
+    </p>
+    <h2 id="auto-16"><a id="ts:sec:open"></a>8<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <ol>
+      <li>
+        <p>
+          <strong>Local coupling.</strong> Hypothesis <a href="#ts:hyp:local">5.1</a> should
+          be checked in the proofs of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG, Sections 16&ndash;18]</a>.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Ultraviolet identification of the tangent.</strong> The
+          convergence of the exact tangents of the cutoff measures to the
+          germ-defined \(U^f\).
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Large distances.</strong> The existence of the vector field
+          <class style="font-style: normal">(<a href="#ts:eq:field">6.1</a>)</class> and the differentiability
+          of \(\lambda \mapsto \nu (\lambda)\) at large coupling require decay
+          of correlations along the path, and uniqueness. For the massive
+          model one expects a unique infinite-volume state at every coupling,
+          but no proof is available.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Connection.</strong> Comparing tangent observables at
+          different couplings needs a map between their germs. The coherent
+          germ, polynomial in the coupling, provides one at fine scales;
+          whether it is the contact-term connection of [<a href="#bib-Kut89">Kut89</a>] is
+          not examined.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Metric at large coupling.</strong> The growth of \(g_s (U,
+          U)\) at an interacting measure should have the same exponent
+          \(x_{\beta} - 1\) as at the free field, since the coherent germ has
+          the bare germ as its leading term; this is not proved.
+        </p>
+      </li>
+    </ol>
+    <h2 id="auto-17">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[BCG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG26"></a> I. Bailleul, I. Chevyrev and M. Gubinelli,
+            <em>Stochastic observables and Wilson&ndash;It&ocirc;
+            diffusions</em>, in preparation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BHM15]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BHM15"></a> V. Balasubramanian, J. J. Heckman and A. Maloney,
+            <em>Relative entropy and proximity of quantum field theories</em>,
+            J. High Energy Phys. 05 (2015), 104. <a href="https://arxiv.org/abs/1410.6809"><tt>https://arxiv.org/abs/1410.6809</tt></a>
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[CQFT]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-CQFT"></a> M. Gubinelli, <em>A constructive introduction to
+            quantum field theory</em>, SISSA lecture notes, 2026, Lectures 4
+            and 5.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[JSW]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-JSW"></a> J. Junnila, E. Saksman and C. Webb, <em>Imaginary
+            multiplicative chaos: moments, regularity and connections to the
+            Ising model</em>, Ann. Appl. Probab. 30 (2020), 2099&ndash;2164.
+            <a href="https://arxiv.org/abs/1806.02118"><tt>https://arxiv.org/abs/1806.02118</tt></a>
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Kut89]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Kut89"></a> D. Kutasov, <em>Geometry on the space of conformal
+            field theories and contact terms</em>, Phys. Lett. B 220 (1989),
+            153&ndash;158.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[REG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-REG"></a> <a href="sine-gordon-regularity.html"><em>A regularity theory for Euclidean
+            fields</em></a>, an account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[SG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-SG"></a> <a href="sine-gordon-full-space.html"><em>The massive sine&ndash;Gordon field in
+            full space</em></a>, an account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Zam86]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Zam86"></a> A. B. Zamolodchikov, <em>&ldquo;Irreversibility&rdquo;
+            of the flux of the renormalization group in a 2D field
+            theory</em>, JETP Lett. 43 (1986), 730&ndash;732.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>
