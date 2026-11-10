@@ -50,7 +50,12 @@
     the Polchinski and the Wetterich equations. Two measures whose forces are
     a common effective force, monotone in mean, coincide, by the same
     coupling at finite scales and without any integrability; on the plane
-    such an effective force is not constructed here.
+    such an effective force is not constructed here. On the torus the germ
+    multiplicatively renormalized by the Wick factor computes the force and
+    the forecast with an error bounded pathwise, uniformly in the ultraviolet
+    cutoff, in the whole subcritical range, and the Wick-normalized effective
+    action increases along the Wetterich flow to the classical exponential
+    action.
   </abstract>>
 
   <\table-of-contents|toc>
@@ -116,17 +121,25 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-15>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>A
-    scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Multiplicative
+    renormalization and ultraviolet stability>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-16><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>What
+    <with|par-left|2tab|What is uniform <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>A
+    scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-18><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>What
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17><vspace|0.2fn>
+    <no-break><pageref|auto-19><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18><vspace|0.2fn>
+    <no-break><pageref|auto-20><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|xp:sec:results>
@@ -201,6 +214,15 @@
     (Section<nbsp><reference|xp:sec:legendre>). If two measures have a common
     effective force, monotone in mean, the coupling closes at finite scales
     (Section<nbsp><reference|xp:sec:finite>).
+
+    <item><strong|Ultraviolet stability.> The germ multiplicatively
+    renormalized by the Wick factor, evaluated at the forecast, is an
+    approximate force in the forecast coordinate in the sense of the
+    lectures<nbsp><cite|L4|L5>. Its force defect is local, the Wick flow
+    cancels exactly, and on the torus the germ computes the force and the
+    forecast uniformly in the cutoff, for every
+    <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>
+    (Section<nbsp><reference|xp:sec:uvs>).
   </enumerate>
 
   <\key-result>
@@ -259,12 +281,33 @@
         <math|-\<mathD\>\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>=-\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\><rsub|t>|)>>,
         and the two functionals solve the Polchinski and the Wetterich
         equations (Proposition<nbsp><reference|xp:prop:effective>,
-        Theorem<nbsp><reference|xp:thm:legendre>). Independently of the
-        model, two measures whose forces are, at a sequence of scales, a
-        common effective force monotone in mean coincide
+        Theorem<nbsp><reference|xp:thm:legendre>). Uniformly in the
+        regularization, both functionals are convex and the forecast map is
+        firmly nonexpansive (Theorem<nbsp><reference|xp:thm:legendre>, item
+        4), the force lies between the bare germ and zero, and, where the
+        Wetterich equation holds for the regularized interaction, its speed
+        per unit volume is at most <math|\<pi\>/48> in the limit of large
+        volume (Proposition<nbsp><reference|xp:prop:bounds>). Independently
+        of the model, two measures whose forces are, at a sequence of scales,
+        a common effective force monotone in mean coincide
         (Theorem<nbsp><reference|xp:thm:finite>); on the plane such an
         effective force for the exponential interaction is not constructed
         here.
+
+        <item><strong|Ultraviolet stability.> On a torus, for
+        <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, uniformly in the
+        cutoff (for <math|t\<leqslant\>n<rsup|2>>) and for
+        <math|t\<geqslant\>t<rsub|0>>: the force is the germ
+        <math|\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>
+        times a rooted posterior weight in
+        <math|<around|[|1-\<varepsilon\><rsub|t>,1|]>>; the error of the
+        approximate forecast defined by the germ is bounded pathwise and, for
+        the renormalized interaction, tends to zero at a power rate after a
+        random resolution; and, for continuous <math|\<psi\>>,
+        <math|\<cal-A\><rsub|t>/a<rsub|t>> increases to
+        <math|\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>>
+        (Theorems<nbsp><reference|xp:thm:sandwich>,<nbsp><reference|xp:thm:wick>,<nbsp><reference|xp:thm:uvs>
+        and Lemma<nbsp><reference|xp:lem:pathwise>).
       </enumerate>
     </theorem>
   </key-result>
@@ -1645,11 +1688,21 @@
 
       the derivative in <math|t> taken at fixed <math|\<psi\>>.
 
-      <item>If <math|V> is convex, <math|\<cal-V\><rsub|t>> is convex; this
-      holds for the regularized and for the renormalized exponential
-      interaction, and then the force is a monotone function of the
-      observation. For <math|V=V<rsub|n>>, <math|\<cal-A\><rsub|t>> is convex
-      as well, and the force is a monotone function of the forecast.
+      <item>If <math|V> is convex, or <math|V> is the renormalized
+      exponential interaction, as a limit of the convex <math|V<rsub|n>>,
+      then <math|\<cal-V\><rsub|t>> and <math|\<cal-A\><rsub|t>> are convex,
+      the forecast map <math|\<Phi\>\<mapsto\>m<rsub|t><around|(|\<Phi\>|)>>
+      is firmly nonexpansive for the norm
+      <math|<around|\<\|\|\>|x|\<\|\|\>><rsub|t>=<around|\<langle\>|x,C<rsub|t><rsup|-1>*x|\<rangle\>><rsup|1/2>>,
+
+      <\equation*>
+        <around|\<\|\|\>|m<rsub|t><around|(|\<Phi\><rsub|1>|)>-m<rsub|t><around|(|\<Phi\><rsub|2>|)>|\<\|\|\>><rsub|t><rsup|2>\<leqslant\><around|\<langle\>|C<rsub|t><rsup|-1>*<around|(|\<Phi\><rsub|1>-\<Phi\><rsub|2>|)>,m<rsub|t><around|(|\<Phi\><rsub|1>|)>-m<rsub|t><around|(|\<Phi\><rsub|2>|)>|\<rangle\>>,
+      </equation*>
+
+      and <math|-F<rsub|t>\<in\>\<partial\>\<cal-A\><rsub|t><around|(|\<psi\><rsub|t>|)>>.
+      These statements hold uniformly in <math|n>: <math|-F<rsub|t>> is a
+      monotone function of the observation, and a subgradient of a convex
+      function of the forecast.
     </enumerate>
   </theorem>
 
@@ -1727,17 +1780,165 @@
     renormalized interaction, <math|\<cal-V\><rsup|n><rsub|t>\<to\>\<cal-V\><rsub|t>>
     pointwise by bounded convergence and the equivalence of
     <math|N<around|(|\<Phi\>,C<rsub|t>|)>> and <math|\<mu\><rsub|C>>, and
-    convexity passes to pointwise limits. For <math|\<cal-A\><rsub|t>>, by
-    item 1 <math|\<cal-A\><rsub|t>+\<frak-q\><rsub|t>> is the convex
-    conjugate of the logarithmic Laplace transform of
-    <math|e<rsup|-V>*\<mu\><rsub|C<rsub|t>>>, whose Hessian is the covariance
-    of <math|\<kappa\><rsub|t,\<Phi\>>>; so <math|\<cal-A\><rsub|t>> is
-    convex as soon as that covariance is at most <math|C<rsub|t>>. For convex
-    <math|V> this is the Brascamp\ULieb inequality<nbsp><cite|BL76> for the
-    measure <math|\<kappa\><rsub|t,\<Phi\>>\<propto\>e<rsup|-V>*N<around|(|\<Phi\>,C<rsub|t>|)>>,
-    applied to finite-dimensional approximations, which gives the claim for
-    <math|V=V<rsub|n>>.
+    convexity passes to pointwise limits. For <math|\<Phi\>\<in\>H<rsup|1>>,
+    the Cameron\UMartin space of <math|C<rsub|t>>, the formula of item 1 for
+    <math|\<frak-L\><rsub|t>> still holds and is the continuous extension of
+    its values on smooth fields, since the Cameron\UMartin densities depend
+    continuously on <math|\<Phi\>> in <math|L<rsup|1>>; so
+    <math|\<cal-V\><rsub|t>=\<frak-q\><rsub|t>-\<frak-L\><rsub|t>> is given
+    by<nbsp><eqref|xp:eq:effective> and is convex on all of <math|H<rsup|1>>.
+    Now <math|\<frak-L\><rsub|t>> is convex and continuous on the Hilbert
+    space <math|<around|(|H<rsup|1>,<around|\<langle\>|C<rsub|t><rsup|-1>*\<cdot\>,\<cdot\>|\<rangle\>>|)>>,
+    and <math|\<frak-q\><rsub|t>> is half the square of its norm. Its
+    directional derivative is continuous in the direction and equals
+    <math|<around|\<langle\>|C<rsub|t><rsup|-1>*h,m<rsub|t><around|(|\<Phi\>|)>|\<rangle\>>>
+    on smooth <math|h> (item 2), so <math|\<frak-L\><rsub|t>> is Gâteaux
+    differentiable with gradient <math|m<rsub|t>>; once
+    <math|\<frak-q\><rsub|t>-\<frak-L\><rsub|t>> is convex,
+    <math|0\<leqslant\>\<frak-L\><rsub|t><around|(|\<Phi\>+h|)>-\<frak-L\><rsub|t><around|(|\<Phi\>|)>-<around|\<langle\>|C<rsub|t><rsup|-1>*h,m<rsub|t><around|(|\<Phi\>|)>|\<rangle\>>\<leqslant\>\<frak-q\><rsub|t><around|(|h|)>>,
+    so it is Fréchet differentiable with a 1-Lipschitz gradient. By the
+    theorem of Baillon and Haddad in the form of<nbsp><cite|BC17>,
+    Chapter<nbsp>18, for such a function the following are equivalent:
+    <math|\<frak-q\><rsub|t>-\<frak-L\><rsub|t>> is convex; the gradient of
+    <math|\<frak-L\><rsub|t>>, which is <math|m<rsub|t>> by item 2, is firmly
+    nonexpansive; the conjugate minus <math|\<frak-q\><rsub|t>> is convex.
+    The first is the convexity of <math|\<cal-V\><rsub|t>> and the last that
+    of <math|\<cal-A\><rsub|t>>, since <math|\<cal-A\><rsub|t>+\<frak-q\><rsub|t>>
+    is that conjugate. The subdifferential sum rule in item 2 then gives
+    <math|-F<rsub|t>\<in\>\<partial\>\<cal-A\><rsub|t><around|(|\<psi\><rsub|t>|)>>.
+    For <math|V=V<rsub|n>> the convexity of <math|\<cal-A\><rsub|t>> is also
+    the Brascamp\ULieb inequality<nbsp><cite|BL76>
+    <math|<math-up|Cov><rsub|\<kappa\>>\<leqslant\>C<rsub|t>>, the Hessian of
+    <math|\<cal-A\><rsub|t>+\<frak-q\><rsub|t>> being the inverse of the
+    covariance of <math|\<kappa\><rsub|t,\<Phi\>>>.
   </proof>
+
+  <\proposition>
+    <dueto|Two-sided bounds, uniform in the
+    regularization><label|xp:prop:bounds>In the setting of
+    Proposition<nbsp><reference|xp:prop:effective>, let <math|V=V<rsub|n>> or
+    the renormalized exponential interaction, and put
+    <math|a<rsup|n><rsub|t>=e<rsup|-\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*Q<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>>,
+    <math|\<Pi\><rsup|n><rsub|t><around|(|\<Phi\>|)>=-\<lambda\>*\<alpha\>*a<rsup|n><rsub|t>*\<rho\><rsub|n>\<ast\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Phi\>>>
+    for <math|V<rsub|n>> and <math|\<Pi\><rsub|t>> for the renormalized
+    interaction; <math|\<Pi\><rsup|n><rsub|t>\<to\>\<Pi\><rsub|t>> locally
+    uniformly on smooth fields. For every <math|t\<gtr\>0>:
+
+    <\enumerate>
+      <item><math|0\<leqslant\>\<cal-V\><rsub|t><around|(|\<Phi\>|)>\<leqslant\>\<lambda\>*a<rsup|n><rsub|t>*<big|int>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Phi\>>*\<mathd\>x>,
+      respectively <math|\<leqslant\>\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*\<Phi\>>*\<mathd\>x>,
+      and <math|\<cal-A\><rsub|t><around|(|\<psi\>|)>\<geqslant\>\<cal-V\><rsub|t><around|(|\<psi\>|)>\<geqslant\>0>
+      for <math|\<psi\>\<in\>H<rsup|1>>;
+
+      <item>the force lies between the bare germ and zero:
+      <math|\<Pi\><rsup|n><rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>F<rsub|t>\<leqslant\>0>,
+      respectively <math|\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>F<rsub|t>\<leqslant\>0>;
+
+      <item>the forecast lies between two explicit fields:
+      <math|\<Phi\><rsub|t>+C<rsub|t>*\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>\<psi\><rsub|t>\<leqslant\>\<Phi\><rsub|t>>,
+      with <math|\<Pi\><rsup|n><rsub|t>> for <math|V<rsub|n>>;
+
+      <item>for <math|V=V<rsub|n>>, under the assumptions of
+      Theorem<nbsp><reference|xp:thm:legendre>, item 3, the Wetterich flow
+      has bounded speed:
+
+      <\equation>
+        -<tfrac|1|2><math-up|Tr><around|(|\<Gamma\><rsub|t>*C<rsub|t><rsup|-1>|)>\<leqslant\>\<partial\><rsub|t>*\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\>0,<label|xp:eq:speed>
+      </equation>
+
+      and <math|<tfrac|1|2>\<ell\><rsup|-2>*<math-up|Tr><around|(|\<Gamma\><rsub|t>*C<rsub|t><rsup|-1>|)>\<to\><around|(|8*\<pi\>|)><rsup|-1>*<big|int><rsub|m<rsup|2>/t><rsup|\<infty\>>u*<around|(|e<rsup|u>-1|)><rsup|-1>*\<mathd\>u\<leqslant\>\<pi\>/48>
+      as <math|\<ell\>\<to\>\<infty\>>.
+    </enumerate>
+
+    The bounds of items 1\U3 have the same form for every <math|n> and pass
+    to the limit <math|n\<to\>\<infty\>>; that of item 4 does not depend on
+    <math|n>, <math|\<lambda\>>, <math|\<alpha\>> or the field.
+  </proposition>
+
+  <\proof>
+    <em|Item 1.> <math|V\<geqslant\>0> gives
+    <math|\<cal-V\><rsub|t>\<geqslant\>0>, and Jensen's inequality gives
+    <math|\<cal-V\><rsub|t><around|(|\<Phi\>|)>\<leqslant\><big|int>V<around|(|\<Phi\>+\<zeta\>|)>*\<mu\><rsub|C<rsub|t>><around|(|\<mathd\>\<zeta\>|)>>;
+    for <math|V<rsub|n>> this is <math|\<lambda\>*e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*e<rsup|\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>*<big|int>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Phi\>>>,
+    and <math|c<rsub|n>-<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>=<around|(|\<rho\><rsub|n>*Q<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>>.
+    For the renormalized interaction, <math|\<cal-V\><rsub|t><around|(|\<Phi\>|)>=lim<rsub|n>\<cal-V\><rsup|n><rsub|t><around|(|\<Phi\>|)>\<leqslant\>lim<rsub|n>\<lambda\>*a<rsup|n><rsub|t>*<big|int>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Phi\>>=\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*\<Phi\>>>.
+    Taking <math|\<psi\>=\<Phi\>> in<nbsp><eqref|xp:eq:moreau> gives
+    <math|\<cal-V\><rsub|t><around|(|\<Phi\>|)>\<leqslant\>\<cal-A\><rsub|t><around|(|\<Phi\>|)>>.
+
+    <em|Item 2.> By Proposition<nbsp><reference|xp:prop:effective>, it
+    suffices to prove <math|\<Pi\><rsup|n><rsub|t><around|(|\<Phi\>|)>\<leqslant\>-\<mathD\>\<cal-V\><rsup|n><rsub|t><around|(|\<Phi\>|)>\<leqslant\>0>
+    for every smooth <math|\<Phi\>>, and its limit for the renormalized
+    interaction, then evaluate at <math|\<Phi\>=\<Phi\><rsub|t>> on a
+    countable family of tests. Here <math|-\<mathD\>\<cal-V\><rsup|n><rsub|t><around|(|\<Phi\>|)>=-<big|int>\<mathD\>V<rsub|n><around|(|x|)>*\<kappa\><rsub|t,\<Phi\>><around|(|\<mathd\>x|)>>,
+    with <math|\<mathD\>V<rsub|n><around|(|x|)>=\<lambda\>*\<alpha\>*e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*\<rho\><rsub|n>\<ast\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>x>\<geqslant\>0>,
+    which gives the upper bound. At each point,
+    <math|x\<mapsto\>\<mathD\>V<rsub|n><around|(|x|)><around|(|y|)>> is
+    increasing in the field and <math|e<rsup|-V<rsub|n><around|(|x|)>>> is
+    decreasing, since <math|\<rho\><rsub|n>\<geqslant\>0>. The Gaussian
+    measure <math|N<around|(|\<Phi\>,C<rsub|t>|)>> has a covariance with
+    positive kernel, so it is associated<nbsp><cite|Pit82>. Precisely,
+    replace the integrals defining <math|V<rsub|n>> and
+    <math|\<mathD\>V<rsub|n><around|(|x|)><around|(|y|)>> by Riemann sums in
+    the values <math|<around|(|\<rho\><rsub|n>\<ast\>x|)><around|(|z<rsub|i>|)>>,
+    which form a Gaussian vector with covariance
+    <math|<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|z<rsub|i>-z<rsub|j>|)>\<geqslant\>0>,
+    the kernel of <math|C<rsub|t>=<big|int><rsub|0><rsup|1/t>e<rsup|-s*K>*\<mathd\>s>
+    being positive and <math|\<rho\><rsub|n>\<geqslant\>0>; both functions
+    are monotone in these coordinates, Pitt's theorem applies (to bounded
+    truncations, then by monotone convergence), and dominated convergence,
+    with Gaussian exponential moments, removes the Riemann sums. The
+    covariance of an increasing and a decreasing function is nonpositive:
+
+    <\equation*>
+      <big|int>\<mathD\>V<rsub|n><around|(|x|)>*\<kappa\><rsub|t,\<Phi\>><around|(|\<mathd\>x|)>=<frac|\<bbb-E\><rsub|N><around|[|\<mathD\>V<rsub|n>*e<rsup|-V<rsub|n>>|]>|\<bbb-E\><rsub|N><around|[|e<rsup|-V<rsub|n>>|]>>\<leqslant\>\<bbb-E\><rsub|N><around|[|\<mathD\>V<rsub|n>|]>=-\<Pi\><rsup|n><rsub|t><around|(|\<Phi\>|)>,
+    </equation*>
+
+    the last expectation computed as in item 1. For the renormalized
+    interaction, <math|e<rsup|-V<rsub|n>>\<to\>e<rsup|-V>> in every
+    <math|L<rsup|p><around|(|N<around|(|\<Phi\>,C<rsub|t>|)>|)>>, being
+    bounded by one and convergent in probability by the equivalence with
+    <math|\<mu\><rsub|C>>; with the square-integrable factor
+    <math|<around|\<langle\>|C<rsub|t><rsup|-1>*h,x-\<Phi\>|\<rangle\>>> and
+    <math|\<cal-V\><rsup|n><rsub|t><around|(|\<Phi\>|)>\<to\>\<cal-V\><rsub|t><around|(|\<Phi\>|)>>,
+    the formula of Proposition<nbsp><reference|xp:prop:effective>, item 2,
+    gives <math|\<mathD\><rsub|h>*\<cal-V\><rsup|n><rsub|t><around|(|\<Phi\>|)>\<to\>\<mathD\><rsub|h>*\<cal-V\><rsub|t><around|(|\<Phi\>|)>>
+    for smooth <math|h>, while <math|\<Pi\><rsup|n><rsub|t><around|(|\<Phi\>|)>\<to\>\<Pi\><rsub|t><around|(|\<Phi\>|)>>,
+    and the inequalities pass to the limit against nonnegative <math|h>.
+
+    <em|Item 3.> <math|\<psi\><rsub|t>=\<Phi\><rsub|t>+C<rsub|t>*F<rsub|t>>,
+    and the kernel of <math|C<rsub|t>> is positive.
+
+    <em|Item 4.> By Theorem<nbsp><reference|xp:thm:legendre>, item 4,
+    <math|H=\<mathD\><rsup|2>\<cal-A\><rsub|t>\<geqslant\>0>, so
+    <math|0\<leqslant\>H*<around|(|I+C<rsub|t>*H|)><rsup|-1>\<leqslant\>C<rsub|t><rsup|-1>>
+    as forms, and<nbsp><eqref|xp:eq:wetterich>
+    gives<nbsp><eqref|xp:eq:speed>. The trace is the sum over the dual
+    lattice of the multiplier <math|t<rsup|-2>*K*e<rsup|-K/t>*<around|(|1-e<rsup|-K/t>|)><rsup|-1>>,
+    <math|K=m<rsup|2>+<around|\||k|\|><rsup|2>>; per unit volume it tends to
+    <math|<around|(|2*\<pi\>|)><rsup|-2>> times its integral, and with
+    <math|u=K/t>, <math|\<mathd\>k=\<pi\>*t*\<mathd\>u>, this is
+    <math|<around|(|4*\<pi\>|)><rsup|-1>*<big|int><rsub|m<rsup|2>/t><rsup|\<infty\>>u*<around|(|e<rsup|u>-1|)><rsup|-1>*\<mathd\>u\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*\<pi\><rsup|2>/6>.
+  </proof>
+
+  The bounds are those a limit of the torus effective forces as
+  <math|\<ell\>\<to\>\<infty\>> would need: the force is bounded by the bare
+  germ, the forecast map is firmly nonexpansive, and the Wetterich flow moves
+  at a bounded speed per unit volume in the large-volume limit, all uniformly
+  in the regularization; the multiplier of
+  <math|\<Gamma\><rsub|t>*C<rsub|t><rsup|-1>> is radially decreasing, so the
+  lattice sum per unit volume exceeds its limit only by
+  <math|O<around|(|\<ell\><rsup|-2>*t<rsup|-1>|)>>. The lower bound of item 2
+  is the torus counterpart of the bound <math|F<rsub|t>\<geqslant\>-\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<cal-W\><rsub|t>>>
+  that the observable equation gives on the plane (proof of
+  Lemma<nbsp><reference|xp:lem:L2>); for a process with
+  <math|\<Phi\><rsub|t>\<leqslant\>\<cal-W\><rsub|t>>, as in
+  Theorem<nbsp><reference|xp:thm:comparison>, the bound by the bare germ of
+  the observation is the stronger form. They do not control the limit
+  <math|t\<to\>\<infty\>>: the speed bound is not integrable at large
+  <math|t>, and for fixed <math|n> the limit of
+  <math|\<cal-A\><rsup|n><rsub|t>> is expected to be <math|V<rsub|n>>, which
+  tends to zero on smooth fields as <math|n\<to\>\<infty\>>, since
+  <math|c<rsub|n>\<to\>\<infty\>>.
 
   The Legendre coordinate of the reference potential of the sine\UGordon
   account, <math|\<varphi\>=y+C<rsub|t>*\<mathD\>\<cal-A\><around|(|y|)>> in
@@ -1756,8 +1957,10 @@
   terminal condition of the Wetterich flow and the observable
   equation<nbsp><eqref|xp:eq:obs> its integrated form along the filtering; we
   do not prove this. Convexity is what the exponential interaction adds: by
-  item<nbsp>4 the description in the observation is monotone, and for the
-  regularized interaction so is the one in the forecast.
+  Theorem<nbsp><reference|xp:thm:legendre>, item<nbsp>4, both descriptions
+  are monotone, uniformly in the regularization, and
+  Proposition<nbsp><reference|xp:prop:bounds> gives two-sided bounds on the
+  force, the forecast and the speed of the Wetterich flow.
 
   <section|Monotone uniqueness at finite scales><label|xp:sec:finite>
 
@@ -1886,6 +2089,789 @@
   bounded through its terminal value and the corresponding energy is the
   Coulomb energy of the chaos; it does not appear at finite scales.
 
+  <section|Multiplicative renormalization and ultraviolet
+  stability><label|xp:sec:uvs>
+
+  This section computes the effective action on the torus, uniformly in the
+  cutoff <math|n> and with constants independent of the volume, in the whole
+  subcritical range. We use the language of stochastic observables of the
+  lectures<nbsp><cite|L4|L5>. In their notation the covariance of the
+  unresolved scales <math|S<rsub|t>> is our <math|C<rsub|t>>, their
+  <math|<wide|Q|\<dot\>><rsub|t>> is our <math|\<Gamma\><rsub|t>>, their
+  effective action <math|\<Gamma\><rsub|t>> is our <math|\<cal-A\><rsub|t>>,
+  and their force in the forecast coordinate is
+  <math|\<mathD\>\<cal-A\><rsub|t>>; the posterior
+  <math|\<mu\><rsup|x><rsub|t>> of<nbsp><cite|L4> is our
+  <math|\<kappa\><rsub|t,x>>, and their resolution <math|t<rsup|2>> is our
+  <math|t>; note that their <math|\<Gamma\><rsub|t>> is our
+  <math|\<cal-A\><rsub|t>> while our <math|\<Gamma\><rsub|t>> is their
+  <math|<wide|Q|\<dot\>><rsub|t>>. We also use the <em|regulator rate>
+  <math|<wide|\<cal-R\>|\<dot\>><rsub|t>=C<rsub|t><rsup|-1>*\<Gamma\><rsub|t>*C<rsub|t><rsup|-1>>,
+  the <em|response> <math|\<frak-H\><rsub|t><around|(|\<psi\>|)>>, the
+  covariance of the posterior at the observation
+  <math|x=\<psi\>+C<rsub|t>*\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>>,
+  which at fixed cutoff equals <math|<around|(|C<rsub|t><rsup|-1>+\<mathD\><rsup|2>\<cal-A\><rsub|t><around|(|\<psi\>|)>|)><rsup|-1>>,
+  and the quadratic variation of the forecast
+  <math|\<frak-H\><rsub|t>*<wide|\<cal-R\>|\<dot\>><rsub|t>*\<frak-H\><rsub|t>>.
+
+  The approximate force in the forecast coordinate is the multiplicatively
+  renormalized germ: the Wick-ordered potential at resolution <math|t> of
+  Section<nbsp><reference|xp:sec:notation>, evaluated at the forecast,
+
+  <\equation>
+    <wide|\<cal-A\>|\<bar\>><rsub|t><around|(|\<psi\>|)>=V<rsub|t><around|(|\<psi\>|)>=\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*\<psi\>>*\<mathd\>x,<space|2em>\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|\<psi\>|)>=-\<Pi\><rsub|t><around|(|\<psi\>|)>=\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<psi\>>,<label|xp:eq:mgerm>
+  </equation>
+
+  at cutoff <math|n> replaced by <math|<wide|\<cal-A\>|\<bar\>><rsup|n><rsub|t><around|(|\<psi\>|)>=\<lambda\>*a<rsup|n><rsub|t>*<big|int>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<psi\>>>,
+  with gradient <math|-\<Pi\><rsup|n><rsub|t>> of
+  Proposition<nbsp><reference|xp:prop:bounds>. The Wick factor
+  <math|a<rsub|t>> carries the whole ultraviolet divergence, and the question
+  is how well the germ computes the force and the forecast. Two explicit
+  fields measure this: for a continuous field <math|y> and
+  <math|\<theta\>\<in\><around|(|0,1|)>>,
+
+  <\equation>
+    \<delta\><rsub|t><around|(|y|)>=\<alpha\>*<around|\<\|\|\>|C<rsub|t>*\<Pi\><rsub|t><around|(|y|)>|\<\|\|\>><rsub|\<infty\>>,<space|2em>\<frak-M\><rsub|t><around|(|y|)><around|(|z|)>=sup<rsub|w>e<rsup|\<alpha\>*y<around|(|w|)>-t*d<around|(|w,z|)><rsup|2>/64>,<space|2em>\<varepsilon\><rsub|t><around|(|y|)>=K<rsub|\<theta\>>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|y|)>|)><rsup|\<theta\>>,<label|xp:eq:smallness>
+  </equation>
+
+  with <math|d> the distance on the torus and <math|K<rsub|\<theta\>>> of
+  Lemma<nbsp><reference|xp:lem:rooted-moment>; at cutoff <math|n>,
+  <math|\<rho\><rsub|n>\<ast\>y> replaces <math|y>. Since the kernel of
+  <math|C<rsub|t>> has mass at most <math|t<rsup|-1>>,
+  <math|\<delta\><rsub|t><around|(|y|)>\<leqslant\>\<lambda\>*\<alpha\><rsup|2>*a<rsub|t>*t<rsup|-1>*e<rsup|\<alpha\>*sup
+  y>>, and <math|a<rsub|t>\<leqslant\>C*<around|(|m<rsup|2>/t|)><rsup|\<alpha\><rsup|2>/8*\<pi\>>>.
+  The lower bounds below need <math|t\<geqslant\>t<rsub|0>=max
+  <around|(|m<rsup|2>,c<rsub|1>*\<ell\><rsup|-2>|)>>, with a universal
+  <math|c<rsub|1>>, and at cutoff <math|n> they need
+  <math|t\<leqslant\>n<rsup|2>>: beyond the cutoff the mollifier has range
+  <math|R/n\<gg\>t<rsup|-1/2>> and the local quantity
+  <math|\<frak-M\><rsub|t>> has to be taken at the scale <math|n<rsup|2>>.
+  All constants are then independent of <math|\<ell\>> and <math|n>. Every
+  estimate is an estimate along the resolution: Gaussian integration by
+  parts, conditioning on the observation at an intermediate resolution, and
+  the maximum of the free scale process. No regularity theory of the chaos is
+  used.
+
+  <\lemma>
+    <dueto|Kernels at resolution <math|t>><label|xp:lem:kernels>Let
+    <math|t\<geqslant\>t<rsub|0>>, <math|u\<in\>\<bbb-T\><rsup|2><rsub|\<ell\>>>
+    and <math|d=d<around|(|u,0|)>>. Then:
+
+    <\enumerate>
+      <item><math|C<rsub|t><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+      <around|(|1+4/<around|(|t*d<rsup|2>|)>|)>+c>, and
+      <math|C<rsub|t><around|(|u|)>\<leqslant\>c*e<rsup|-t*d<rsup|2>/4>> for
+      <math|t*d<rsup|2>\<geqslant\>1>;
+
+      <item><math|\<Gamma\><rsub|t><around|(|0|)>=<around|(|4*\<pi\>*t|)><rsup|-1>*<around|(|1+O<around|(|m<rsup|2>/t|)>+O<around|(|e<rsup|-t*\<ell\><rsup|2>/c>|)>|)>>;
+
+      <item>for <math|s\<geqslant\>t>, <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<geqslant\><around|(|4*\<pi\>|)><rsup|-1>*<around|(|log
+      <around|(|s/t|)>-m<rsup|2>/t|)>>;
+
+      <item>a Gaussian field <math|X> with covariance
+      <math|Q<rsub|s>-Q<rsub|t>> satisfies
+      <math|<math-up|Var><around|(|X<rsub|w>-X<rsub|z>|)>\<leqslant\>c*s*<around|\||w-z|\|><rsup|2>>.
+    </enumerate>
+
+    With the mollifier and <math|t\<leqslant\>n<rsup|2>>, the same holds for
+    <math|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>>, with <math|d> replaced
+    by <math|d\<vee\>n<rsup|-1>> in item 1 and the Gaussian bound replaced by
+    <math|c<rsub|\<rho\>>*e<rsup|-t*d<rsup|2>/16>> for
+    <math|d\<geqslant\>L*t<rsup|-1/2>>, <math|L=max <around|(|1,4*R|)>>,
+    <math|<math-up|supp> \<rho\>\<subset\>B<rsub|R>>; and for
+    <math|\<rho\><rsub|n>*<around|(|Q<rsub|s>-Q<rsub|t>|)>*\<rho\><rsub|n>>
+    when <math|s\<leqslant\>n<rsup|2>>, with <math|R<rsup|2>> subtracted in
+    item 3. The constants depend on <math|\<rho\>> only.
+  </lemma>
+
+  <\proof>
+    On the plane <math|C<rsub|t>=<big|int><rsub|0><rsup|1/t>e<rsup|-\<tau\>*K>*\<mathd\>\<tau\>>
+    has kernel at most <math|<around|(|4*\<pi\>|)><rsup|-1>*E<rsub|1><around|(|t*d<rsup|2>/4|)>>,
+    and <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>*log
+    <around|(|1+1/x|)>>, <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>/x>;
+    on the torus the periodic images add <math|O<around|(|e<rsup|-t*\<ell\><rsup|2>/c>|)>>.
+    Item 2 is the explicit kernel <math|\<Gamma\><rsub|v><around|(|u|)>=<around|(|4*\<pi\>*v|)><rsup|-1>*e<rsup|-m<rsup|2>/v>*e<rsup|-v*<around|\||u|\|><rsup|2>/4>>
+    plus images. Item 3 is <math|<big|int><rsub|t><rsup|s>\<Gamma\><rsub|v><around|(|0|)>*\<mathd\>v>
+    with <math|<big|int><rsub|t><rsup|\<infty\>><around|(|1-e<rsup|-m<rsup|2>/v>|)>*\<mathd\>v/v\<leqslant\>m<rsup|2>/t>.
+    For item 4, in Fourier the variance is at most
+    <math|<around|\||w-z|\|><rsup|2>> times
+    <math|\<ell\><rsup|-2>*<big|sum><rsub|k><around|\||k|\|><rsup|2>*<big|int><rsub|0><rsup|s>v<rsup|-2>*e<rsup|-<around|\||k|\|><rsup|2>/v>*\<mathd\>v\<leqslant\>c*s>.
+    The mollifier shifts arguments by <math|O<around|(|n<rsup|-1>|)>>, and
+    its Fourier transform is bounded by one.
+  </proof>
+
+  <\proposition>
+    <dueto|Constrained free energy><label|xp:prop:variational>Let
+    <math|V=V<rsub|n>> or the renormalized interaction, <math|t\<gtr\>0> and
+    <math|\<psi\>\<in\>H<rsup|1>>.
+
+    <\enumerate>
+      <item>The forecast map <math|m<rsub|t>> is a bijection of
+      <math|H<rsup|1>>; so every forecast is attained by a unique observation
+      <math|x<rsub|t><around|(|\<psi\>|)>=\<psi\>+C<rsub|t>*\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>>,
+      and <math|\<cal-A\><rsub|t>+\<frak-q\><rsub|t>> is Gâteaux
+      differentiable on <math|H<rsup|1>>.
+
+      <item>The effective action is the free energy of the unresolved scales
+      constrained to the forecast,<nbsp><cite|L4>, (8.16):
+
+      <\equation*>
+        \<cal-A\><rsub|t><around|(|\<psi\>|)>=min
+        <around*|{|<big|int>V*\<mathd\>\<pi\>+<math-up|Ent><around|(|\<pi\>\<mid\>N<around|(|\<psi\>,C<rsub|t>|)>|)>:<big|int>\<varphi\>*\<pi\><around|(|\<mathd\>\<varphi\>|)>=\<psi\>|}>,
+      </equation*>
+
+      attained only at the posterior <math|\<kappa\><rsub|t,x<rsub|t><around|(|\<psi\>|)>>>.
+
+      <item><math|\<kappa\><rsub|t,\<psi\>><around|[|V|]>\<leqslant\>\<cal-V\><rsub|t><around|(|\<psi\>|)>\<leqslant\>\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|\<psi\>|)>>,
+      and <math|<around|\<langle\>|\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>,1|\<rangle\>>=\<alpha\>*\<kappa\><rsub|t,x<rsub|t><around|(|\<psi\>|)>><around|[|V|]>\<leqslant\>\<alpha\>*\<cal-A\><rsub|t><around|(|\<psi\>|)>>.
+    </enumerate>
+
+    At cutoff <math|n>, <math|V<rsup|n><rsub|t>> replaces
+    <math|<wide|\<cal-A\>|\<bar\>><rsub|t>>; all statements are uniform in
+    <math|n>.
+  </proposition>
+
+  <\proof>
+    For <math|\<pi\>> of mean <math|\<psi\>> and finite entropy,
+    <math|<math-up|Ent><around|(|\<pi\>\<mid\>\<mu\><rsub|C<rsub|t>>|)>=<math-up|Ent><around|(|\<pi\>\<mid\>N<around|(|\<psi\>,C<rsub|t>|)>|)>+\<frak-q\><rsub|t><around|(|\<psi\>|)>>,
+    and Gibbs' inequality with <math|G=<around|\<langle\>|C<rsub|t><rsup|-1>*x,\<cdot\>|\<rangle\>>-V>
+    gives <math|<around|\<langle\>|C<rsub|t><rsup|-1>*x,\<psi\>|\<rangle\>>-\<frak-L\><rsub|t><around|(|x|)>\<leqslant\><big|int>V*\<mathd\>\<pi\>+<math-up|Ent><around|(|\<pi\>\<mid\>\<mu\><rsub|C<rsub|t>>|)>>;
+    the supremum over <math|x> is <math|\<cal-A\><rsub|t><around|(|\<psi\>|)>+\<frak-q\><rsub|t><around|(|\<psi\>|)>>
+    by<nbsp><eqref|xp:eq:action>. For <math|\<pi\>=\<kappa\><rsub|t,x>> the
+    density <math|e<rsup|\<cal-V\><rsub|t><around|(|x|)>-V+<around|\<langle\>|C<rsub|t><rsup|-1>*x,\<cdot\>|\<rangle\>>-\<frak-q\><rsub|t><around|(|x|)>>>
+    relative to <math|\<mu\><rsub|C<rsub|t>>> and the equality case of the
+    Fenchel\UYoung inequality give equality at
+    <math|\<psi\>=m<rsub|t><around|(|x|)>>; the minimizer is unique by strict
+    convexity of the entropy. The Gaussian trial
+    <math|\<pi\>=N<around|(|\<psi\>,C<rsub|t>|)>> gives
+    <math|\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\><big|int>V<around|(|\<psi\>+\<zeta\>|)>*\<mu\><rsub|C<rsub|t>><around|(|\<mathd\>\<zeta\>|)>=<wide|\<cal-A\>|\<bar\>><rsub|t><around|(|\<psi\>|)>>,
+    finite on <math|H<rsup|1>> by the Moser\UTrudinger
+    inequality<nbsp><cite|Mos71>. So <math|\<cal-A\><rsub|t>+\<frak-q\><rsub|t>>
+    is finite, convex and lower semicontinuous on the Hilbert space
+    <math|H<rsup|1>>, hence continuous and subdifferentiable everywhere, and
+    <math|x> is a subgradient at <math|\<psi\>> exactly when
+    <math|\<psi\>=m<rsub|t><around|(|x|)>>: <math|m<rsub|t>> is onto. It is
+    one-to-one because <math|\<frak-L\><rsub|t>> is strictly convex along
+    lines, being the logarithmic Laplace transform of a nondegenerate
+    variable under a measure equivalent to a Gaussian; a convex continuous
+    function with singleton subdifferentials is Gâteaux differentiable. In
+    item 3 the first inequality is Gibbs' identity
+    <math|\<cal-V\><rsub|t><around|(|\<psi\>|)>=\<kappa\><rsub|t,\<psi\>><around|[|V|]>+<math-up|Ent><around|(|\<kappa\><rsub|t,\<psi\>>\<mid\>N<around|(|\<psi\>,C<rsub|t>|)>|)>>,
+    the second is Proposition<nbsp><reference|xp:prop:bounds>, item 1, and
+    the third is the Gaussian trial. For the mass identity,
+    <math|\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>=\<mathD\>\<cal-V\><rsub|t><around|(|x|)>=\<kappa\><rsub|t,x><around|[|\<mathD\>V|]>>
+    at <math|x=x<rsub|t><around|(|\<psi\>|)>>, and
+    <math|<around|\<langle\>|\<mathD\>V<around|(|\<varphi\>|)>,1|\<rangle\>>=\<alpha\>*V<around|(|\<varphi\>|)>>
+    since <math|V<around|(|\<varphi\>+c|)>=e<rsup|\<alpha\>*c>*V<around|(|\<varphi\>|)>>;
+    finally <math|\<cal-A\><rsub|t><around|(|\<psi\>|)>\<geqslant\>\<kappa\><rsub|t,x><around|[|V|]>>
+    by item 2.
+  </proof>
+
+  The upper bound <math|\<cal-A\><rsub|t>\<leqslant\><wide|\<cal-A\>|\<bar\>><rsub|t>>
+  holds at every resolution, for every cutoff and every volume: the
+  multiplicative renormalization is exactly the value of the constrained free
+  energy at the Gaussian trial, its first-order value (the tree level
+  of<nbsp><cite|L4> together with the tadpoles of the unresolved scales), and
+  the entropy of the posterior relative to that trial is the only correction.
+  Since <math|\<cal-A\><rsub|t>> is convex
+  (Theorem<nbsp><reference|xp:thm:legendre>, item 4) and
+  <math|0\<leqslant\>\<cal-A\><rsub|t>\<leqslant\><wide|\<cal-A\>|\<bar\>><rsub|t>>,
+  <math|<around|\<langle\>|\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>,h|\<rangle\>>\<leqslant\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|\<psi\>+h|)>>,
+  which gives the <em|a priori bound>
+
+  <\equation>
+    <around|\<\|\|\>|x<rsub|t><around|(|\<psi\>|)>-\<psi\>|\<\|\|\>><rsub|t>\<leqslant\>sup<rsub|<around|\<\|\|\>|h|\<\|\|\>><rsub|t>\<leqslant\>1><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|\<psi\>+h|)>,<space|2em><around|\<\|\|\>|h|\<\|\|\>><rsub|t>=<around|\<langle\>|h,C<rsub|t><rsup|-1>*h|\<rangle\>><rsup|1/2>,<label|xp:eq:apriori>
+  </equation>
+
+  for every <math|\<psi\>\<in\>H<rsup|1>>, finite by the Moser\UTrudinger
+  inequality, uniformly in the cutoff.
+
+  <\lemma>
+    <dueto|The force is the germ times a rooted posterior
+    weight><label|xp:lem:rooting>At cutoff <math|n>, for a continuous
+    observation <math|x\<in\>H<rsup|1>>,
+
+    <\equation>
+      \<mathD\>\<cal-V\><rsup|n><rsub|t><around|(|x|)>=\<rho\><rsub|n>\<ast\><around|[|\<lambda\>*\<alpha\>*a<rsup|n><rsub|t>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>x>*r<rsup|n><rsub|t><around|(|x|)>|]>,<space|2em>r<rsup|n><rsub|t><around|(|x|)><around|(|z|)>=\<kappa\><rsub|t,x><around|[|e<rsup|-\<Delta\><rsub|z>>|]>\<in\><around|(|0,1|]>,<label|xp:eq:rooting>
+    </equation>
+
+    where <math|\<Delta\><rsub|z><around|(|\<varphi\>|)>=V<rsub|n><around|(|\<varphi\>+\<alpha\>*C<rsub|t>*\<rho\><rsub|n><around|(|\<cdot\>-z|)>|)>-V<rsub|n><around|(|\<varphi\>|)>=\<lambda\>*e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*<big|int><around|(|e<rsup|\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|w-z|)>>-1|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\><around|(|w|)>>*\<mathd\>w\<geqslant\>0>.
+    In particular <math|\<mathD\>\<cal-V\><rsup|n><rsub|t>\<leqslant\>-\<Pi\><rsup|n><rsub|t>>,
+    and for the renormalized interaction <math|\<mathD\>\<cal-V\><rsub|t><around|(|x|)>>
+    has density <math|-\<Pi\><rsub|t><around|(|x|)>*r<rsub|t><around|(|x|)>>
+    with <math|0\<leqslant\>r<rsub|t>\<leqslant\>1>.
+  </lemma>
+
+  <\proof>
+    <math|\<mathD\>\<cal-V\><rsup|n><rsub|t><around|(|x|)>=\<kappa\><rsub|t,x><around|[|\<mathD\>V<rsub|n>|]>>
+    by Proposition<nbsp><reference|xp:prop:effective>, and
+    <math|\<mathD\>V<rsub|n><around|(|\<varphi\>|)>=\<rho\><rsub|n>\<ast\><around|(|\<lambda\>*\<alpha\>*e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\>>|)>>.
+    Under <math|\<varphi\>=x+\<zeta\>>, <math|\<zeta\>\<sim\>\<mu\><rsub|C<rsub|t>>>,
+    the Cameron\UMartin formula gives <math|\<bbb-E\><around|[|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<zeta\><around|(|z|)>>*G<around|(|\<zeta\>|)>|]>=e<rsup|\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>*\<bbb-E\><around|[|G<around|(|\<zeta\>+\<alpha\>*C<rsub|t>*\<rho\><rsub|n><around|(|\<cdot\>-z|)>|)>|]>>,
+    and <math|e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2+\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>=a<rsup|n><rsub|t>>.
+    With <math|G=e<rsup|-V<rsub|n><around|(|x+\<zeta\>|)>>> and
+    <math|e<rsup|-V<rsub|n><around|(|\<cdot\>+\<alpha\>*C<rsub|t>*\<rho\><rsub|n><around|(|\<cdot\>-z|)>|)>>=e<rsup|-V<rsub|n>>*e<rsup|-\<Delta\><rsub|z>>>,
+    dividing by <math|\<bbb-E\>*e<rsup|-V<rsub|n><around|(|x+\<zeta\>|)>>>
+    gives<nbsp><eqref|xp:eq:rooting>; <math|\<Delta\><rsub|z>\<geqslant\>0>
+    because the kernel of <math|C<rsub|t>> is positive. The renormalized
+    statements follow as in the proof of Proposition<nbsp><reference|xp:prop:bounds>.
+  </proof>
+
+  The force at <math|z> is the germ at <math|z> times the posterior average
+  of <math|e<rsup|-\<Delta\><rsub|z>>>, the cost of shifting the field by the
+  fine-scale Green function <math|\<alpha\>*C<rsub|t><around|(|\<cdot\>,z|)>>:
+  the interaction rooted at <math|z>. This gives the upper half of the bound
+  of Proposition<nbsp><reference|xp:prop:bounds>, item 2, without the
+  correlation inequality, and it is local: the weight
+  <math|C<rsub|t><around|(|\<cdot\>,z|)>> decays like a Gaussian at the
+  length <math|t<rsup|-1/2>>.
+
+  <\lemma>
+    <dueto|Rooted fractional moment><label|xp:lem:rooted-moment>Let
+    <math|\<theta\>\<in\><around|(|0,1|)>> with
+    <math|\<alpha\><rsup|2>\<less\>8*\<pi\>/<around|(|1+\<theta\>|)>>, and
+    <math|p\<in\><around|(|1,1/\<theta\>|)>> with
+    <math|\<beta\>=1-\<alpha\><rsup|2>*<around|(|1+p*\<theta\>|)>/8*\<pi\>\<gtr\>0>.
+    Let <math|\<zeta\>\<sim\>\<mu\><rsub|C<rsub|t>>> and
+    <math|\<bbb-M\><rsub|t><around|(|\<mathd\>w|)>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<zeta\><around|(|w|)>-\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>*\<mathd\>w>,
+    the Wick exponential of the unresolved scales. For
+    <math|t\<geqslant\>t<rsub|0>>, every <math|n> with
+    <math|n<rsup|2>\<geqslant\>t>, every <math|z> and every continuous
+    <math|x>,
+
+    <\equation*>
+      \<bbb-E\><around*|[|<around*|(|\<lambda\>*a<rsup|n><rsub|t>*<big|int><around|(|e<rsup|\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|w-z|)>>-1|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>x<around|(|w|)>>*\<bbb-M\><rsub|t><around|(|\<mathd\>w|)>|)><rsup|\<theta\>>|]>\<leqslant\>K<rsub|\<theta\>>*<around|(|\<lambda\>*a<rsup|n><rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|\<rho\><rsub|n>\<ast\>x|)><around|(|z|)>|)><rsup|\<theta\>>,
+    </equation*>
+
+    with <math|K<rsub|\<theta\>>=C/<around|(|1-4<rsup|-\<theta\>*\<beta\>>|)>>,
+    <math|C> depending on <math|\<alpha\>,\<theta\>,p,\<rho\>> only.
+  </lemma>
+
+  <\proof>
+    <em|One ball.> Let <math|r\<leqslant\>L*t<rsup|-1/2>>, <math|L=max
+    <around|(|1,4*R|)>> with <math|<math-up|supp>
+    \<rho\>\<subset\>B<rsub|R>>, and <math|s<rsub|\<ast\>>=min
+    <around|(|r<rsup|-2>,n<rsup|2>|)>>. If <math|s<rsub|\<ast\>>\<less\>t>,
+    Jensen's inequality gives <math|\<bbb-E\>*\<bbb-M\><rsub|t><around|(|B<rsub|r>|)><rsup|\<theta\>>\<leqslant\><around|(|\<pi\>*r<rsup|2>|)><rsup|\<theta\>>>,
+    and the bound below holds trivially; let
+    <math|s<rsub|\<ast\>>\<geqslant\>t>. Observe the unresolved field at the
+    intermediate resolution <math|s<rsub|\<ast\>>>:
+    <math|\<zeta\>=\<zeta\><rsub|\<leqslant\>>+\<zeta\><rsub|\<gtr\>>>,
+    independent, with covariances <math|Q<rsub|s<rsub|\<ast\>>>-Q<rsub|t>>
+    and <math|C<rsub|s<rsub|\<ast\>>>>. With
+    <math|X=\<rho\><rsub|n>\<ast\>\<zeta\><rsub|\<leqslant\>>> and
+    <math|\<sigma\><rsup|2>=<math-up|Var>*X<rsub|z>>,
+    <math|\<bbb-M\><rsub|t><around|(|\<mathd\>w|)>=e<rsup|\<alpha\>*X<rsub|w>-\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>*\<bbb-M\><rsub|s<rsub|\<ast\>>><around|(|\<mathd\>w|)>>,
+    with <math|\<bbb-M\><rsub|s<rsub|\<ast\>>>> independent of <math|X>, so
+    <math|\<bbb-M\><rsub|t><around|(|B<rsub|r><around|(|z|)>|)>\<leqslant\>e<rsup|\<alpha\>*X<rsub|z>-\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>*e<rsup|\<alpha\>*Y>*\<bbb-M\><rsub|s<rsub|\<ast\>>><around|(|B<rsub|r>|)>>
+    with <math|Y=sup<rsub|B<rsub|r><around|(|z|)>><around|\||X<rsub|w>-X<rsub|z>|\|>>.
+    By Lemma<nbsp><reference|xp:lem:kernels>, item 4, the canonical metric of
+    <math|X> on <math|B<rsub|r>> is at most
+    <math|c*<sqrt|s<rsub|\<ast\>>>*<around|\||w-w<rprime|'>|\|>> and
+    <math|<sqrt|s<rsub|\<ast\>>>*r\<leqslant\>L>, so Dudley's entropy bound
+    and the Borell\UTIS inequality<nbsp><cite|AT07> give
+    <math|\<bbb-E\>*e<rsup|q*Y>\<leqslant\>C<around|(|q|)>> uniformly. By
+    independence, Jensen's inequality for
+    <math|\<bbb-M\><rsub|s<rsub|\<ast\>>>> and Hölder's inequality with
+    exponents <math|p,p<rprime|'>>,
+
+    <\equation*>
+      \<bbb-E\>*\<bbb-M\><rsub|t><around|(|B<rsub|r>|)><rsup|\<theta\>>\<leqslant\><around|(|\<pi\>*r<rsup|2>|)><rsup|\<theta\>>*e<rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>*C\<leqslant\>C*<around|(|\<pi\>*r<rsup|2>|)><rsup|\<theta\>>*<around|(|t/s<rsub|\<ast\>>|)><rsup|\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>/8*\<pi\>>,
+    </equation*>
+
+    by Lemma<nbsp><reference|xp:lem:kernels>, item 3. The gain over Jensen's
+    inequality is the factor <math|e<rsup|-\<theta\>*<around|(|1-\<theta\>|)>*\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>>,
+    produced by the free exponential martingale between the resolutions
+    <math|t> and <math|s<rsub|\<ast\>>>.
+
+    <em|Annuli and cells.> Split the integral over the annuli
+    <math|A<rsub|k>=<around|{|r<rsub|k+1>\<leqslant\>d<around|(|w,z|)>\<less\>r<rsub|k>|}>>,
+    <math|r<rsub|k>=2<rsup|-k>*L*t<rsup|-1/2>>, and cells of side
+    <math|t<rsup|-1/2>> outside <math|B<rsub|r<rsub|0>><around|(|z|)>>, use
+    the subadditivity of <math|u\<mapsto\>u<rsup|\<theta\>>>, and on each
+    piece take out the supremum of the deterministic weight. On
+    <math|A<rsub|k>>, Lemma<nbsp><reference|xp:lem:kernels>, item 1, bounds
+    the weight by <math|c*<around|(|s<rsub|k>/t|)><rsup|\<alpha\><rsup|2>/4*\<pi\>>>,
+    <math|s<rsub|k>=min <around|(|4<rsup|k>*t/L<rsup|2>,n<rsup|2>|)>>, and
+    the product with the ball moment is at most
+    <math|C*t<rsup|-\<theta\>>*4<rsup|-k*\<theta\>>*<around|(|s<rsub|k>/t|)><rsup|\<theta\>*\<alpha\><rsup|2>*<around|(|1+p*\<theta\>|)>/8*\<pi\>>\<leqslant\>C*t<rsup|-\<theta\>>*4<rsup|-k*\<theta\>*\<beta\>>>,
+    summable in <math|k>. On the cells the weight is at most
+    <math|c*e<rsup|-t*d<rsup|2>/16>> and the moment at most
+    <math|t<rsup|-\<theta\>>>, and <math|sup<rsub|Q<rsub|j>>e<rsup|\<theta\>*\<alpha\>*\<rho\><rsub|n>\<ast\>x>*e<rsup|-\<theta\>*t*d<rsub|j><rsup|2>/16>\<leqslant\>e<rsup|\<theta\>/8>*\<frak-M\><rsup|\<theta\>>*e<rsup|-\<theta\>*t*d<rsub|j><rsup|2>/32>>
+    is summable over the cells with a bound independent of <math|\<ell\>>.
+    For <math|n<rsup|2>\<less\>t> the kernel
+    <math|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>> is bounded, but its
+    range <math|R/n> exceeds <math|t<rsup|-1/2>>, and the same argument holds
+    with <math|\<frak-M\>> taken at the scale <math|n<rsup|2>/L<rsup|2>> in
+    place of <math|t>.
+  </proof>
+
+  The bookkeeping is the multifractal one: the annulus at distance <math|r>
+  contributes the power <math|\<xi\><around|(|\<theta\>|)>-2*\<theta\>*\<alpha\><rsup|2>/4*\<pi\>>
+  of <math|r>, with <math|\<xi\><around|(|\<theta\>|)>=<around|(|2+\<alpha\><rsup|2>/4*\<pi\>|)>*\<theta\>-\<alpha\><rsup|2>*\<theta\><rsup|2>/4*\<pi\>>,
+  summable if and only if <math|\<alpha\><rsup|2>\<less\>8*\<pi\>/<around|(|1+\<theta\>|)>>.
+  With <math|\<theta\>=1>, which is the first moment, the condition is
+  <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>: this is where the threshold of
+  Lemma<nbsp><reference|xp:lem:L2> comes from, and a fractional moment
+  removes it.
+
+  <\theorem>
+    <dueto|The force in the observation coordinate><label|xp:thm:sandwich>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<theta\>> as in
+    Lemma<nbsp><reference|xp:lem:rooted-moment>,
+    <math|t\<geqslant\>t<rsub|0>>, and <math|x\<in\>H<rsup|1>> continuous.
+    Then <math|1-\<varepsilon\><rsub|t><around|(|x|)>\<leqslant\>r<rsub|t><around|(|x|)>\<leqslant\>1>,
+    so that
+
+    <\equation>
+      <around|(|1-\<varepsilon\><rsub|t><around|(|x|)>|)>*<around|\||\<Pi\><rsub|t><around|(|x|)>|\|>\<leqslant\>\<mathD\>\<cal-V\><rsub|t><around|(|x|)>\<leqslant\><around|\||\<Pi\><rsub|t><around|(|x|)>|\|>,<space|2em><around|(|1-\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>|)>*<around|\||\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\|>\<leqslant\>-F<rsub|t>\<leqslant\><around|\||\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\|>,<label|xp:eq:sandwich>
+    </equation>
+
+    uniformly in the cutoff for <math|t\<leqslant\>n<rsup|2>> (with
+    <math|\<rho\><rsub|n>> inserted as in
+    Lemma<nbsp><reference|xp:lem:rooting>), for the renormalized interaction,
+    and uniformly in <math|\<ell\>>. If <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>,
+    also <math|r<rsub|t><around|(|x|)>\<geqslant\>exp
+    <around|(|-C<rsub|\<alpha\>>*\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|x|)>|)>>.
+  </theorem>
+
+  <\proof>
+    <math|r=\<kappa\><rsub|t,x><around|[|e<rsup|-\<Delta\><rsub|z>>|]>\<geqslant\>1-\<kappa\><rsub|t,x><around|[|\<Delta\><rsub|z><rsup|\<theta\>>|]>>,
+    since <math|1-e<rsup|-u>\<leqslant\>min
+    <around|(|1,u|)>\<leqslant\>u<rsup|\<theta\>>>. The function
+    <math|\<Delta\><rsub|z><rsup|\<theta\>>> is increasing in the field and
+    <math|e<rsup|-V<rsub|n>>> decreasing, and
+    <math|N<around|(|x,C<rsub|t>|)>> has a positive covariance kernel; on
+    Riemann-sum discretizations of the integrals, Gaussian vectors with
+    nonnegative covariances, Pitt's theorem<nbsp><cite|Pit82> gives
+    <math|\<kappa\><rsub|t,x><around|[|\<Delta\><rsub|z><rsup|\<theta\>>|]>\<leqslant\>\<bbb-E\>*\<Delta\><rsub|z><around|(|x+\<zeta\>|)><rsup|\<theta\>>>,
+    and the discretization is removed by continuity. Since
+    <math|e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\><around|(|x+\<zeta\>|)>>=a<rsup|n><rsub|t>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>x>*\<bbb-M\><rsub|t>>,
+    Lemma<nbsp><reference|xp:lem:rooted-moment> bounds the right side by
+    <math|\<varepsilon\><rsub|t><around|(|x|)><around|(|z|)>>. For
+    <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>, Jensen's inequality
+    <math|\<kappa\><around|[|e<rsup|-\<Delta\>>|]>\<geqslant\>e<rsup|-\<kappa\><around|[|\<Delta\>|]>>>
+    and the bound <math|\<kappa\><rsub|t,x><around|[|e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\>>|]>\<leqslant\>a<rsup|n><rsub|t>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>x>>,
+    which follows from the proof of Lemma<nbsp><reference|xp:lem:rooting>
+    with <math|G=e<rsup|-V<rsub|n>>> and <math|e<rsup|-\<Delta\><rsub|z>>\<leqslant\>1>,
+    suffice, the integral of <math|e<rsup|\<alpha\><rsup|2>*C<rsub|t>>-1>
+    being finite. The bounds are uniform in <math|n>, and pass to the
+    renormalized interaction against nonnegative tests. The statement on
+    <math|F<rsub|t>> is the case <math|x=\<Phi\><rsub|t>> of
+    Proposition<nbsp><reference|xp:prop:effective>.
+  </proof>
+
+  <\theorem>
+    <dueto|The force in the forecast coordinate><label|xp:thm:forecast>Let
+    <math|\<psi\>\<in\>H<rsup|1>> be continuous with
+    <math|e*\<delta\><rsub|t><around|(|\<psi\>|)>\<less\>1>. Then
+    <math|0\<leqslant\>x<rsub|t><around|(|\<psi\>|)>-\<psi\>\<leqslant\>e*C<rsub|t><around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>\<leqslant\>1/\<alpha\>>,
+
+    <\equation*>
+      <around|(|1-e<rsup|\<theta\>>*\<varepsilon\><rsub|t><around|(|\<psi\>|)>|)>*<around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>\<leqslant\>\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\>e<rsup|\<alpha\>*e*C<rsub|t><around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>>*<around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>,
+    </equation*>
+
+    the lower bound for <math|t\<geqslant\>t<rsub|0>>, uniformly in the
+    cutoff and in <math|\<ell\>>. Writing
+    <math|\<mathD\>\<cal-A\><rsub|t>=\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>\<cdot\><wide|Z|~><rsub|t>>,
+    the multiplicative correction <math|<wide|Z|~><rsub|t>> tends to one at
+    the rates <math|t<rsup|-\<theta\>*<around|(|1+\<alpha\><rsup|2>/8*\<pi\>|)>>>
+    from below and <math|t<rsup|-1-\<alpha\><rsup|2>/8*\<pi\>>> from above,
+    for fixed bounded <math|\<psi\>>.
+  </theorem>
+
+  <\proof>
+    <math|\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>=\<mathD\>\<cal-V\><rsub|t><around|(|x|)>>
+    at <math|x=\<psi\>+u>, <math|u=C<rsub|t>*\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>\<geqslant\>0>.
+    By Lemma<nbsp><reference|xp:lem:rooting>,
+    <math|\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\><around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>*e<rsup|\<alpha\>*u>>,
+    so <math|U=<around|\<\|\|\>|u|\<\|\|\>><rsub|\<infty\>>> satisfies
+    <math|U\<leqslant\>\<eta\>*e<rsup|\<alpha\>*U>> with
+    <math|\<eta\>=<around|\<\|\|\>|C<rsub|t>*\<Pi\><rsub|t><around|(|\<psi\>|)>|\<\|\|\>><rsub|\<infty\>>>.
+    When <math|\<alpha\>*e*\<eta\>\<less\>1> this inequality defines two
+    branches, <math|U\<leqslant\>U<rsub|->\<leqslant\>e*\<eta\>> or
+    <math|U\<geqslant\>U<rsub|+>\<gtr\>1/\<alpha\>>. The upper branch is
+    excluded by continuity along <math|\<psi\><rsub|c>=\<psi\>-c>,
+    <math|c\<geqslant\>0>, at fixed cutoff: the hypothesis holds a fortiori;
+    <math|U<around|(|c|)>\<to\>0> as <math|c\<to\>\<infty\>>, because
+    <math|\<mathD\>\<cal-A\><rsub|t>=\<rho\><rsub|n>\<ast\>\<mu\><rsub|c>>
+    with a nonnegative measure <math|\<mu\><rsub|c>> whose mass is at most
+    <math|\<alpha\>*<wide|\<cal-A\>|\<bar\>><rsup|n><rsub|t><around|(|\<psi\>-c|)>=e<rsup|-\<alpha\>*c>*\<alpha\>*<wide|\<cal-A\>|\<bar\>><rsup|n><rsub|t><around|(|\<psi\>|)>>
+    (mass identity of Proposition<nbsp><reference|xp:prop:variational>), so
+    <math|U<around|(|c|)>\<leqslant\><around|\<\|\|\>|C<rsub|t>*\<rho\><rsub|n>|\<\|\|\>><rsub|\<infty\>>*e<rsup|-\<alpha\>*c>*\<alpha\>*<wide|\<cal-A\>|\<bar\>><rsup|n><rsub|t><around|(|\<psi\>|)>>;
+    and <math|c\<mapsto\>U<around|(|c|)>> is continuous, since the
+    Cramér\URao inequality makes <math|m<rsub|t>> strongly monotone on the
+    <math|H<rsup|1>>-ball given by<nbsp><eqref|xp:eq:apriori>, so
+    <math|c\<mapsto\>x<rsub|t><around|(|\<psi\><rsub|c>|)>> is continuous in
+    <math|H<rsup|1>>, and <math|\<mathD\>\<cal-V\><rsup|n><rsub|t>> is
+    continuous from <math|H<rsup|1>> to <math|L<rsup|\<infty\>>> at fixed
+    <math|n>. The lower bound is Theorem<nbsp><reference|xp:thm:sandwich> at
+    <math|x\<geqslant\>\<psi\>>, with <math|\<frak-M\><rsub|t><around|(|x|)>\<leqslant\>e*\<frak-M\><rsub|t><around|(|\<psi\>|)>>
+    since <math|\<alpha\>*U\<leqslant\>1>. The bounds are uniform in <math|n>
+    for <math|t\<leqslant\>n<rsup|2>> and pass to the renormalized
+    interaction by the convergence of the posteriors shown in the proof of
+    Theorem<nbsp><reference|xp:thm:wetterich-int>, which uses only the a
+    priori bound<nbsp><eqref|xp:eq:apriori>.
+  </proof>
+
+  The hypothesis <math|e*\<delta\><rsub|t><around|(|\<psi\>|)>\<less\>1> is a
+  supremum over the torus, while the conclusions are local; we do not know
+  how to localize the exclusion of the upper branch. In the observation
+  coordinate the question does not arise, and the ultraviolet stability of
+  Theorem<nbsp><reference|xp:thm:uvs> below is unconditional.
+
+  <\proposition>
+    <dueto|The response><label|xp:prop:response>At cutoff <math|n>, for
+    <math|\<psi\>\<in\>H<rsup|1>> and <math|x=x<rsub|t><around|(|\<psi\>|)>>,
+    as quadratic forms on smooth functions,
+
+    <\equation*>
+      <around|(|C<rsub|t><rsup|-1>+\<kappa\><rsub|t,x><around|[|\<mathD\><rsup|2>V|]>|)><rsup|-1>\<leqslant\>\<frak-H\><rsub|t><around|(|\<psi\>|)>\<leqslant\>C<rsub|t>,<space|2em>0\<leqslant\>\<mathD\><rsup|2>\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\>\<kappa\><rsub|t,x><around|[|\<mathD\><rsup|2>V|]>=\<alpha\>*\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>,
+    </equation*>
+
+    the last term being multiplication by the measure
+    <math|\<alpha\>*\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>>. The germ
+    saturates the upper bound: <math|\<mathD\><rsup|2><wide|\<cal-A\>|\<bar\>><rsub|t>=\<alpha\>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>>.
+    For the renormalized interaction, <math|<around|(|C<rsub|t><rsup|-1>+\<alpha\>*\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>|)><rsup|-1>\<leqslant\>\<frak-H\><rsub|t><around|(|\<psi\>|)>\<leqslant\>C<rsub|t>>
+    as forms on smooth functions, by the convergence of the posterior
+    covariances in the proof of Theorem<nbsp><reference|xp:thm:wetterich-int>.
+  </proposition>
+
+  <\proof>
+    The upper bound on the response is the Brascamp\ULieb
+    inequality<nbsp><cite|BL76> for the log-concave posterior. The lower
+    bound is the Cramér\URao inequality, in the form of<nbsp><cite|L4>,
+    Section<nbsp>8.4: for smooth <math|k>, Gaussian integration by parts
+    gives the score <math|\<sigma\><rsub|k>=<around|\<langle\>|C<rsub|t><rsup|-1>*k,\<varphi\>-x|\<rangle\>>+\<mathD\><rsub|k>*V<around|(|\<varphi\>|)>>
+    with <math|\<kappa\><around|[|\<mathD\><rsub|k>*G|]>=\<kappa\><around|[|G*\<sigma\><rsub|k>|]>>;
+    with <math|G=<around|\<langle\>|h,\<varphi\>|\<rangle\>>> and the
+    Cauchy\USchwarz inequality, <math|<around|\<langle\>|h,k|\<rangle\>><rsup|2>\<leqslant\><math-up|Var><around|\<langle\>|h,\<varphi\>|\<rangle\>>\<cdot\>\<kappa\><around|[|\<sigma\><rsub|k><rsup|2>|]>>,
+    and <math|\<kappa\><around|[|\<sigma\><rsub|k><rsup|2>|]>=<around|\<langle\>|k,C<rsub|t><rsup|-1>*k|\<rangle\>>+\<kappa\><around|[|\<mathD\><rsup|2>V<around|[|k,k|]>|]>>;
+    optimize over <math|k>. Then <math|\<mathD\><rsup|2>\<cal-A\><rsub|t>=\<frak-H\><rsub|t><rsup|-1>-C<rsub|t><rsup|-1>>
+    and the inverse is operator monotone. Finally
+    <math|\<mathD\><rsup|2>V<around|(|\<varphi\>|)><around|[|h,h|]>=\<alpha\>*<big|int>h<rsup|2>*\<mathd\>\<mathD\>V<around|(|\<varphi\>|)>>
+    and <math|\<kappa\><rsub|t,x><around|[|\<mathD\>V|]>=\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>>.
+  </proof>
+
+  So the response lies between <math|C<rsub|t>> and the explicit propagator
+  <math|<around|(|C<rsub|t><rsup|-1>+\<alpha\>*\<mathD\>\<cal-A\><rsub|t>|)><rsup|-1>>.
+  The reverse comparison, <math|\<mathD\><rsup|2>\<cal-A\><rsub|t>\<geqslant\><around|(|1-o<around|(|1|)>|)>*\<alpha\>*\<mathD\>\<cal-A\><rsub|t>>,
+  a lower bound on the Hessian, is not obtained here; only its integral over
+  the resolution is (Theorem<nbsp><reference|xp:thm:wick>).
+
+  <\lemma>
+    <dueto|Smoothness at fixed cutoff><label|xp:lem:smooth>At cutoff
+    <math|n>, <math|<around|(|t,\<psi\>|)>\<mapsto\>\<cal-A\><rsub|t><around|(|\<psi\>|)>>
+    is continuously differentiable in <math|t\<gtr\>0> and twice continuously
+    differentiable in <math|\<psi\>\<in\>H<rsup|1>>; so the assumptions of
+    Theorem<nbsp><reference|xp:thm:legendre>, item 3, hold, and the Wetterich
+    equation<nbsp><eqref|xp:eq:wetterich> holds for all <math|t\<gtr\>0> and
+    <math|\<psi\>\<in\>H<rsup|1>>.
+  </lemma>
+
+  <\proof>
+    <math|e<rsup|-\<cal-V\><rsub|t>>> is the Gaussian convolution of
+    <math|e<rsup|-V<rsub|n>>>, a smooth function of
+    <math|\<rho\><rsub|n>\<ast\>\<varphi\>>, with the covariance
+    <math|C<rsub|t>>, which depends smoothly on <math|t>; so
+    <math|\<frak-L\><rsub|t>=\<frak-q\><rsub|t>-\<cal-V\><rsub|t>> is smooth
+    in <math|<around|(|t,x|)>>, with <math|\<mathD\><rsup|2>\<frak-L\><rsub|t>=C<rsub|t><rsup|-1>*<math-up|Cov><around|(|\<kappa\><rsub|t,x>|)>*C<rsub|t><rsup|-1>>.
+    By the Cramér\URao inequality (Proposition<nbsp><reference|xp:prop:response>),
+    <math|<math-up|Cov><around|(|\<kappa\><rsub|t,x>|)>\<geqslant\><around|(|C<rsub|t><rsup|-1>+\<kappa\><rsub|t,x><around|[|\<mathD\><rsup|2>V<rsub|n>|]>|)><rsup|-1>>,
+    and <math|\<kappa\><rsub|t,x><around|[|\<mathD\><rsup|2>V<rsub|n>|]><around|[|h,h|]>\<leqslant\>\<alpha\>*<big|int><around|(|\<rho\><rsub|n>\<ast\>h|)><rsup|2>*<around|\||\<Pi\><rsup|n><rsub|t><around|(|x|)>|\|>\<leqslant\>C*<around|\<\|\|\>|h|\<\|\|\>><rsub|H<rsup|1>><rsup|2>*<around|(|<big|int>e<rsup|2*\<alpha\>*\<rho\><rsub|n>\<ast\>x>|)><rsup|1/2>>
+    by Hölder's inequality, the Sobolev embedding and
+    Proposition<nbsp><reference|xp:prop:bounds>, item 2; by the
+    Moser\UTrudinger inequality the last factor is bounded on
+    <math|H<rsup|1>>-balls. So <math|\<mathD\><rsup|2>\<frak-L\><rsub|t>> is
+    boundedly invertible on <math|H<rsup|1>>-balls, the inverse function
+    theorem makes <math|\<psi\>\<mapsto\>x<rsub|t><around|(|\<psi\>|)>> and
+    <math|t\<mapsto\>x<rsub|t><around|(|\<psi\>|)>> continuously
+    differentiable, and <math|\<cal-A\><rsub|t><around|(|\<psi\>|)>=\<cal-V\><rsub|t><around|(|x|)>-\<frak-q\><rsub|t><around|(|x-\<psi\>|)>>
+    at <math|x=x<rsub|t><around|(|\<psi\>|)>> inherits the regularity, with
+    <math|\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>=\<mathD\>\<cal-V\><rsub|t><around|(|x<rsub|t><around|(|\<psi\>|)>|)>>
+    continuously differentiable in <math|\<psi\>>.
+  </proof>
+
+  <\theorem>
+    <dueto|The Wetterich equation for the renormalized
+    interaction><label|xp:thm:wetterich-int>For every
+    <math|\<psi\>\<in\>H<rsup|1>> and <math|0\<less\>t\<less\>T\<leqslant\>\<infty\>>,
+
+    <\equation*>
+      \<cal-A\><rsub|t><around|(|\<psi\>|)>-\<cal-A\><rsub|T><around|(|\<psi\>|)>=<frac|1|2>*<big|int><rsub|t><rsup|T><math-up|Tr><around|[|<wide|\<cal-R\>|\<dot\>><rsub|s>*<around|(|C<rsub|s>-\<frak-H\><rsub|s><around|(|\<psi\>|)>|)>|]>*\<mathd\>s,<space|2em>\<cal-A\><rsub|\<infty\>><around|(|\<psi\>|)>=lim<rsub|T\<to\>\<infty\>>\<cal-A\><rsub|T><around|(|\<psi\>|)>=0,
+    </equation*>
+
+    with <math|\<frak-H\><rsub|s><around|(|\<psi\>|)>> the covariance of the
+    posterior at <math|x<rsub|s><around|(|\<psi\>|)>>. The integrand lies
+    between <math|0> and <math|\<alpha\><rsup|2>*\<Gamma\><rsub|s><around|(|0|)>*\<cal-A\><rsub|s><around|(|\<psi\>|)>\<leqslant\>-2*<around|(|\<partial\><rsub|s>*a<rsub|s>|)>*\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>>,
+    an integrable bound that depends on the field. At cutoff <math|n> the
+    differential form<nbsp><eqref|xp:eq:wetterich> holds
+    (Lemma<nbsp><reference|xp:lem:smooth>).
+  </theorem>
+
+  <\proof>
+    At cutoff <math|n>, integrate the differential form in <math|s>
+    (Lemma<nbsp><reference|xp:lem:smooth>). As <math|n\<to\>\<infty\>> at
+    fixed <math|t>: <math|\<cal-V\><rsup|n><rsub|t>\<to\>\<cal-V\><rsub|t>>
+    uniformly on <math|H<rsup|1>>-balls, by Hölder's inequality with the
+    Cameron\UMartin density and the lower bound
+    <math|e<rsup|-\<cal-V\><rsub|t>>\<geqslant\>e<rsup|-<wide|\<cal-A\>|\<bar\>><rsub|t>>>;
+    the Cramér\URao inequality and the Moser\UTrudinger inequality make
+    <math|\<frak-L\><rsup|n><rsub|t>> uniformly strongly convex on balls, so
+    the observations <math|x<rsup|n><rsub|t><around|(|\<psi\>|)>>, bounded in
+    <math|H<rsup|1>> uniformly in <math|n> by the a priori
+    bound<nbsp><eqref|xp:eq:apriori>, converge, and so do
+    <math|\<cal-A\><rsup|n><rsub|t><around|(|\<psi\>|)>> and the posterior
+    covariances. Dominated convergence applies: the integrand equals
+    <math|<math-up|Tr><around|[|\<Gamma\><rsub|s>*\<mathD\><rsup|2>\<cal-V\><rsup|n><rsub|s>|]>\<leqslant\><math-up|Tr><around|[|\<Gamma\><rsub|s>*\<kappa\><around|[|\<mathD\><rsup|2>V<rsub|n>|]>|]>=\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*\<Gamma\><rsub|s>*\<rho\><rsub|n>|)><around|(|0|)>*\<kappa\><around|[|V<rsub|n>|]>>,
+    by Proposition<nbsp><reference|xp:prop:response>, and
+    <math|\<kappa\><around|[|V<rsub|n>|]>\<leqslant\><wide|\<cal-A\>|\<bar\>><rsup|n><rsub|s><around|(|\<psi\>|)>>
+    by Proposition<nbsp><reference|xp:prop:variational>, while
+    <math|\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*\<Gamma\><rsub|s>*\<rho\><rsub|n>|)><around|(|0|)>*a<rsup|n><rsub|s>=-2*\<partial\><rsub|s>*a<rsup|n><rsub|s>>.
+    Finally <math|0\<leqslant\>\<cal-A\><rsub|T>\<leqslant\>\<lambda\>*a<rsub|T>*<big|int>e<rsup|\<alpha\>*\<psi\>>\<to\>0>.
+  </proof>
+
+  <\theorem>
+    <dueto|Wick normalization of the Wetterich flow><label|xp:thm:wick>For
+    <math|\<psi\>\<in\>H<rsup|1>> and <math|x=x<rsub|t><around|(|\<psi\>|)>>:
+
+    <\enumerate>
+      <item><math|t\<mapsto\>\<cal-A\><rsub|t><around|(|\<psi\>|)>/a<rsub|t>>
+      is nondecreasing and bounded by <math|\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>>;
+
+      <item>at cutoff <math|n> (Lemma<nbsp><reference|xp:lem:smooth>), the
+      Wick flow cancels exactly, and
+
+      <\equation*>
+        \<partial\><rsub|t><around*|(|<frac|\<cal-A\><rsub|t>|a<rsub|t>>|)>=<frac|1|2*a<rsub|t>>*<around*|{|\<alpha\><rsup|2>*\<Gamma\><rsub|t><around|(|0|)>*<math-up|Ent><around|(|\<kappa\><rsub|t,x>\<mid\>N<around|(|\<psi\>,C<rsub|t>|)>|)>+<math-up|Tr><around|[|\<Gamma\><rsub|t>*<around|(|\<kappa\><rsub|t,x><around|[|\<mathD\><rsup|2>V|]>-\<mathD\><rsup|2>\<cal-A\><rsub|t>|)>|]>+<math-up|Tr><around|[|\<Gamma\><rsub|t>*\<mathD\><rsup|2>\<cal-A\><rsub|t>*C<rsub|t>*\<mathD\><rsup|2>\<cal-A\><rsub|t>*<around|(|1+C<rsub|t>*\<mathD\><rsup|2>\<cal-A\><rsub|t>|)><rsup|-1>|]>|}>,
+      </equation*>
+
+      three nonnegative terms: the entropy of the posterior relative to the
+      Gaussian trial, the Cramér\URao gap of the response, and the resummed
+      one-loop correction of the response (with <math|a<rsup|n><rsub|t>>,
+      <math|\<rho\><rsub|n>*\<Gamma\><rsub|t>*\<rho\><rsub|n>>);
+
+      <item>if <math|\<psi\>> is continuous and
+      <math|t\<geqslant\>t<rsub|0>>,
+
+      <\equation*>
+        0\<leqslant\>\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>-<frac|\<cal-A\><rsub|t><around|(|\<psi\>|)>|a<rsub|t>>\<leqslant\>\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>*\<varepsilon\><rsub|t><around|(|\<psi\>|)>.
+      </equation*>
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    Write the Wetterich equation as <math|\<partial\><rsub|t>*\<cal-A\><rsub|t>=-<frac|1|2><math-up|Tr><around|[|\<Gamma\><rsub|t>*H*<around|(|1+C<rsub|t>*H|)><rsup|-1>|]>>,
+    <math|H=\<mathD\><rsup|2>\<cal-A\><rsub|t>>, and use
+    <math|H*<around|(|1+C<rsub|t>*H|)><rsup|-1>=H-H*C<rsub|t>*H*<around|(|1+C<rsub|t>*H|)><rsup|-1>>,
+    <math|\<partial\><rsub|t>*log a<rsub|t>=-<frac|1|2>*\<alpha\><rsup|2>*\<Gamma\><rsub|t><around|(|0|)>>,
+    <math|<math-up|Tr><around|[|\<Gamma\><rsub|t>*\<kappa\><around|[|\<mathD\><rsup|2>V|]>|]>=\<alpha\><rsup|2>*\<Gamma\><rsub|t><around|(|0|)>*\<kappa\><around|[|V|]>>
+    and <math|\<cal-A\><rsub|t>=\<kappa\><around|[|V|]>+<math-up|Ent>>
+    (Proposition<nbsp><reference|xp:prop:variational>, item 2): this is item
+    2, and the middle term is nonnegative by
+    Proposition<nbsp><reference|xp:prop:response>. Item 1 follows, at cutoff
+    and then in the limit by Theorem<nbsp><reference|xp:thm:wetterich-int>.
+    For item 3, <math|\<cal-A\><rsub|t><around|(|\<psi\>|)>\<geqslant\>\<cal-V\><rsub|t><around|(|\<psi\>|)>\<geqslant\>\<kappa\><rsub|t,\<psi\>><around|[|V|]>=\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*\<psi\>>*r<rsub|t><around|(|\<psi\>|)>>
+    by Proposition<nbsp><reference|xp:prop:variational> and
+    Lemma<nbsp><reference|xp:lem:rooting> integrated, and
+    Theorem<nbsp><reference|xp:thm:sandwich> bounds <math|r<rsub|t>>.
+  </proof>
+
+  The Wick-normalized effective action therefore increases with the
+  resolution to the classical exponential action, at a rate controlled by
+  <math|\<varepsilon\><rsub|t>>, with no smallness condition. This is the
+  precise form of the heuristic <math|\<cal-A\><rsub|t>\<to\>V> after
+  Theorem<nbsp><reference|xp:thm:legendre>: the bare action is reached after
+  dividing by the Wick factor, and the integral over
+  <math|<around|[|t,\<infty\>|)>> of the right side of item 2, the sum of the
+  three remainders divided by <math|2*a<rsub|s>>, is at most
+  <math|\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>*\<varepsilon\><rsub|t><around|(|\<psi\>|)>>
+  in the limit of the cutoff. It also replaces the speed bound of
+  Proposition<nbsp><reference|xp:prop:bounds>, item 4, which is not
+  integrable in <math|t>, by the integrable bound of
+  Theorem<nbsp><reference|xp:thm:wetterich-int>.
+
+  <\proposition>
+    <dueto|The force defect of the germ><label|xp:prop:defect>In the sense
+    of<nbsp><cite|L5>, (10.14), with the quadratic variation of the forecast
+    <math|<wide|\<cal-C\>|\<bar\>><rsub|t>=<wide|\<frak-H\>|\<bar\>><rsub|t>*<wide|\<cal-R\>|\<dot\>><rsub|t>*<wide|\<frak-H\>|\<bar\>><rsub|t>>,
+    <math|<wide|\<frak-H\>|\<bar\>><rsub|t>=<around|(|C<rsub|t><rsup|-1>+\<alpha\>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>|)><rsup|-1>>,
+    the force defect of the germ is
+
+    <\equation*>
+      \<cal-D\><rsub|t><around|(|y|)><around|(|z|)>=\<partial\><rsub|t>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>+<frac|1|2><math-up|Tr><around|(|<wide|\<cal-C\>|\<bar\>><rsub|t>*\<mathD\><rsup|3><wide|\<cal-A\>|\<bar\>><rsub|t>|)>=<frac|1|2>*\<alpha\><rsup|2>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|y|)><around|(|z|)>*<around|(|<wide|\<cal-C\>|\<bar\>><rsub|t><around|(|z,z|)>-\<Gamma\><rsub|t><around|(|z,z|)>|)>:
+    </equation*>
+
+    the Wick flow cancels exactly against the free part
+    <math|C<rsub|t>*<wide|\<cal-R\>|\<dot\>><rsub|t>*C<rsub|t>=\<Gamma\><rsub|t>>
+    of the quadratic variation. It is the gradient of the Wetterich defect of
+    the germ, <math|<wide|w|\<bar\>><rsub|t>=\<partial\><rsub|t>*<wide|\<cal-A\>|\<bar\>><rsub|t>-<frac|1|2><math-up|Tr><around|[|<wide|\<cal-R\>|\<dot\>><rsub|t>*<around|(|<wide|\<frak-H\>|\<bar\>><rsub|t>-C<rsub|t>|)>|]>=-<frac|1|2><math-up|Tr><around|[|\<Gamma\><rsub|t>*M*C<rsub|t>*M*<around|(|1+C<rsub|t>*M|)><rsup|-1>|]>\<leqslant\>0>,
+    <math|M=\<alpha\>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|y|)>>,
+    and <math|<around|\<langle\>|\<cal-D\><rsub|t><around|(|y|)>,1|\<rangle\>>\<leqslant\>0>.
+    If <math|\<delta\>=\<delta\><rsub|t><around|(|y|)>\<less\>1/4>, then
+    pointwise
+
+    <\equation*>
+      -2*<around|(|C<rsub|t>*M*\<Gamma\><rsub|t>|)><around|(|z,z|)>-c*\<delta\><rsup|3>*\<Gamma\><rsub|t><around|(|0|)>\<leqslant\><wide|\<cal-C\>|\<bar\>><rsub|t><around|(|z,z|)>-\<Gamma\><rsub|t><around|(|z,z|)>\<leqslant\>-2*<around|(|C<rsub|t>*M*\<Gamma\><rsub|t>|)><around|(|z,z|)>+c*\<delta\><rsup|2>*\<Gamma\><rsub|t><around|(|0|)>,
+    </equation*>
+
+    so the leading term of the defect is local and negative, of size
+    <math|t<rsup|-2>*<around|(|\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>|)><rsup|2>>.
+  </proposition>
+
+  <\proof>
+    <math|\<mathD\><rsup|2><wide|\<cal-A\>|\<bar\>><rsub|t>> and
+    <math|\<mathD\><rsup|3><wide|\<cal-A\>|\<bar\>><rsub|t>> are diagonal,
+    with the factors <math|\<alpha\>> and <math|\<alpha\><rsup|2>>, and
+    <math|\<partial\><rsub|t>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>=-<frac|1|2>*\<alpha\><rsup|2>*\<Gamma\><rsub|t><around|(|0|)>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>>.
+    For <math|<wide|w|\<bar\>><rsub|t>>, <math|-<math-up|Tr><around|[|<wide|\<cal-R\>|\<dot\>><around|(|<wide|\<frak-H\>|\<bar\>>-C|)>|]>=<math-up|Tr><around|[|\<Gamma\>*M*<around|(|1+C*M|)><rsup|-1>|]>>
+    and <math|<math-up|Tr><around|[|\<Gamma\>*M|]>=\<alpha\><rsup|2>*\<Gamma\><around|(|0|)>*<wide|\<cal-A\>|\<bar\>>>;
+    with <math|B=M<rsup|1/2>*C*M<rsup|1/2>\<geqslant\>0>,
+    <math|M*C*M*<around|(|1+C*M|)><rsup|-1>=M<rsup|1/2>*B*<around|(|1+B|)><rsup|-1>*M<rsup|1/2>\<geqslant\>0>,
+    and <math|<math-up|Tr><around|[|M*<around|(|<wide|\<cal-C\>|\<bar\>>-\<Gamma\>|)>|]>=<math-up|Tr><around|[|<around|(|1+B|)><rsup|-1>*M<rsup|1/2>*\<Gamma\>*M<rsup|1/2>*<around|(|1+B|)><rsup|-1>|]>-<math-up|Tr><around|[|M<rsup|1/2>*\<Gamma\>*M<rsup|1/2>|]>\<leqslant\>0>.
+    For the pointwise bound, <math|<wide|\<frak-H\>|\<bar\>>*C<rsup|-1>=<around|(|1+C*M|)><rsup|-1>=<big|sum><rsub|j><around|(|-C*M|)><rsup|j>>
+    converges in <math|L<rsup|\<infty\>>>, and
+    <math|<wide|\<cal-C\>|\<bar\>>=<big|sum><rsub|j,k><around|(|-1|)><rsup|j+k>*<around|(|C*M|)><rsup|j>*\<Gamma\>*<around|(|M*C|)><rsup|k>>
+    with nonnegative kernels whose diagonal is at most
+    <math|\<delta\><rsup|j+k>*\<Gamma\><around|(|0|)>>; keep the first order
+    and bound the higher orders.
+  </proof>
+
+  The pointwise sign <math|\<cal-D\><rsub|t>\<leqslant\>0> is not proved: it
+  does not follow from <math|<wide|\<frak-H\>|\<bar\>><rsub|t>\<leqslant\>C<rsub|t>>,
+  since <math|C<rsub|t><rsup|-1>=K*<around|(|1-e<rsup|-K/t>|)><rsup|-1>> does
+  not generate a Markov semigroup and there is no comparison of kernels, and
+  a single killed site does not exclude a positive diagonal when the cutoff
+  is comparable to the resolution; lattice computations found no violation.
+  The sign holds at leading order and after integration.
+
+  <\theorem>
+    <dueto|Ultraviolet stability><label|xp:thm:uvs>Define the <em|approximate
+    forecast> <math|Y<rsub|t>> by <math|\<Phi\><rsub|t>=Y<rsub|t>+C<rsub|t>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|Y<rsub|t>|)>>,
+    as in<nbsp><cite|L5>, Section<nbsp>10.5, with the germ as approximate
+    force, and the error <math|\<frak-e\><rsub|t>=\<psi\><rsub|t>-Y<rsub|t>>.
+    Then
+
+    <\equation>
+      \<frak-e\><rsub|t>=C<rsub|t>*<around|[|\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|Y<rsub|t>|)>-\<mathD\>\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>|]>.<label|xp:eq:error>
+    </equation>
+
+    For <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>> and
+    <math|t\<geqslant\>t<rsub|0>>, pathwise and for every cutoff,
+
+    <\equation*>
+      <around|\||\<frak-e\><rsub|t>|\|>\<leqslant\>C<rsub|t>*<around*|[|<around|\||\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\|>*<around|(|\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>+\<alpha\>*C<rsub|t><around|\||\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\|>|)>|]>\<leqslant\>\<alpha\><rsup|-1>*<wide|\<delta\>|^><rsub|t>*<around|(|<around|\<\|\|\>|\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|\<infty\>>+<wide|\<delta\>|^><rsub|t>|)>,<space|2em><wide|\<delta\>|^><rsub|t>=\<delta\><rsub|t><around|(|\<Phi\><rsub|t>|)>,
+    </equation*>
+
+    and <math|0\<leqslant\>\<Phi\><rsub|t>-Y<rsub|t>,\<Phi\><rsub|t>-\<psi\><rsub|t>\<leqslant\><wide|\<delta\>|^><rsub|t>/\<alpha\>>.
+    No smallness condition is needed.
+  </theorem>
+
+  <\proof>
+    The map <math|y\<mapsto\>C<rsub|t><rsup|-1>*y+\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|y|)>>
+    is the gradient of a strictly convex coercive functional, so
+    <math|Y<rsub|t>> is well defined. Subtracting
+    <math|\<Phi\><rsub|t>=\<psi\><rsub|t>+C<rsub|t>*\<mathD\>\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>>
+    from its definition gives<nbsp><eqref|xp:eq:error>. By
+    Lemma<nbsp><reference|xp:lem:rooting> and
+    <math|\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|Y|)>=<around|\||\<Pi\><rsub|t><around|(|\<Phi\>|)>|\|>*e<rsup|-\<alpha\>*<around|(|\<Phi\>-Y|)>>>,
+    <math|\<frak-e\><rsub|t>=C<rsub|t>*<around|[|<around|\||\<Pi\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\|>*<around|(|e<rsup|-\<alpha\>*<around|(|\<Phi\><rsub|t>-Y<rsub|t>|)>>-r<rsub|t><around|(|\<Phi\><rsub|t>|)>|)>|]>>.
+    Both terms in the bracket lie in <math|<around|[|0,1|]>>,
+    <math|1-r<rsub|t>\<leqslant\>\<varepsilon\><rsub|t>> by
+    Theorem<nbsp><reference|xp:thm:sandwich>, and
+    <math|1-e<rsup|-\<alpha\>*<around|(|\<Phi\>-Y|)>>\<leqslant\>\<alpha\>*<around|(|\<Phi\>-Y|)>=\<alpha\>*C<rsub|t>*\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t><around|(|Y|)>\<leqslant\>\<alpha\>*C<rsub|t><around|\||\<Pi\><rsub|t><around|(|\<Phi\>|)>|\|>>,
+    since <math|Y\<leqslant\>\<Phi\>>; the kernel of <math|C<rsub|t>> is
+    positive. Finally <math|\<Phi\>-\<psi\>=C<rsub|t>*\<mathD\>\<cal-V\><rsub|t><around|(|\<Phi\>|)>\<leqslant\>C<rsub|t><around|\||\<Pi\><rsub|t><around|(|\<Phi\>|)>|\|>>.
+  </proof>
+
+  <\lemma>
+    <dueto|Pathwise smallness><label|xp:lem:pathwise>On the torus,
+    <math|\<psi\><rsub|t>,Y<rsub|t>\<leqslant\>\<Phi\><rsub|t>\<leqslant\>\<cal-W\><rsub|t>>.
+    For the renormalized interaction and every
+    <math|\<kappa\>\<less\><around|(|1-\<alpha\>/<sqrt|8*\<pi\>>|)><rsup|2>>
+    there is an almost surely finite random resolution
+    <math|t<rsub|\<ast\>>>, a functional of the innovation free field whose
+    law depends only on <math|\<alpha\>,\<kappa\>,\<lambda\>,m,\<ell\>>, such
+    that <math|<wide|\<delta\>|^><rsub|t>\<leqslant\>t<rsup|-\<kappa\>>>,
+    <math|<around|\<\|\|\>|\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<theta\>*\<kappa\>>>
+    and <math|<around|\<\|\|\>|\<frak-e\><rsub|t>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C*t<rsup|-\<kappa\>*<around|(|1+\<theta\>|)>>>
+    for <math|t\<geqslant\>t<rsub|\<ast\>>>. At cutoff <math|n> the same
+    holds, with the same <math|t<rsub|\<ast\>>>, for
+    <math|t<rsub|\<ast\>>\<leqslant\>t\<leqslant\>n<rsup|2>>, where
+    <math|a<rsup|n><rsub|t>\<leqslant\>C*a<rsub|t>>; beyond the cutoff the
+    Wick factor <math|a<rsup|n><rsub|t>> no longer decays, and a bound
+    uniform in <math|n> needs a maximal estimate for
+    <math|\<rho\><rsub|n>\<ast\>\<cal-W\><rsub|t>>, which is not done here.
+  </lemma>
+
+  <\proof>
+    <math|\<Phi\><rsub|t>=\<cal-W\><rsub|t>+<big|int><rsub|0><rsup|t>\<Gamma\><rsub|s>*F<rsub|s>*\<mathd\>s>
+    with <math|F<rsub|s>\<leqslant\>0> (Lemma<nbsp><reference|xp:lem:rooting>)
+    and <math|\<Gamma\><rsub|s>> positive, as in
+    Theorem<nbsp><reference|xp:thm:comparison>;
+    <math|\<psi\><rsub|t>=\<Phi\><rsub|t>+C<rsub|t>*F<rsub|t>\<leqslant\>\<Phi\><rsub|t>>
+    and <math|Y<rsub|t>\<leqslant\>\<Phi\><rsub|t>>. The innovation free
+    field <math|\<cal-W\>> is the Gaussian scale process, independent of the
+    interaction. On the block <math|t\<in\><around|[|2<rsup|k>,2<rsup|k+1>|]>>
+    a net of <math|O<around|(|k<rsup|3>*2<rsup|k>*\<ell\><rsup|2>|)>> points
+    in space and resolution, with the oscillation bounds of
+    Lemma<nbsp><reference|xp:lem:kernels>, item 4, in space and
+    <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<leqslant\><big|int><rsub|t><rsup|s>\<Gamma\><rsub|v><around|(|0|)>*\<mathd\>v\<leqslant\>c*log
+    <around|(|s/t|)>> (item 2) in the resolution, and Dudley's bound give
+    <math|\<bbb-E\>*sup \<cal-W\>\<leqslant\><sqrt|2*Q<rsub|2<rsup|k+1>><around|(|0|)>*log
+    N<rsub|k>>+O<around|(|1|)>>, and the Borell\UTIS
+    inequality<nbsp><cite|AT07> with a relative deviation <math|\<epsilon\>>
+    is summable in <math|k>. Hence almost surely, eventually,
+    <math|sup<rsub|\<bbb-T\>>\<cal-W\><rsub|t>\<leqslant\><around|(|1+\<epsilon\>|)>*<sqrt|2*Q<rsub|t><around|(|0|)>*log
+    <around|(|t*\<ell\><rsup|2>|)>>+C>, and with
+    <math|Q<rsub|t><around|(|0|)>=<around|(|4*\<pi\>|)><rsup|-1>*log
+    t+O<around|(|1|)>>, <math|log <around|(|a<rsub|t>*t<rsup|-1>*e<rsup|\<alpha\>*sup
+    \<cal-W\><rsub|t>>|)>\<leqslant\>-<around|(|1-\<alpha\>/<sqrt|8*\<pi\>>|)><rsup|2>*log
+    t+O<around|(|\<epsilon\>*log t|)>>; the constants of
+    <math|\<delta\><rsub|t>> and <math|\<varepsilon\><rsub|t>> are absorbed
+    by lowering <math|\<kappa\>>, and Theorem<nbsp><reference|xp:thm:uvs>
+    gives the bound on <math|\<frak-e\><rsub|t>>.
+  </proof>
+
+  The explicit germ thus computes the forecast,
+  <math|\<psi\><rsub|t>=Y<rsub|t>+\<frak-e\><rsub|t>>, with an error that is
+  bounded pathwise at every resolution, uniformly in the cutoff and with
+  local constants, and that vanishes at a power rate after a random
+  resolution whose law does not depend on the cutoff, for every
+  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>. The exponent
+  <math|<around|(|1-\<alpha\>/<sqrt|8*\<pi\>>|)><rsup|2>> is subcriticality
+  read off the maximum of the free scale process. The dynamic route
+  of<nbsp><cite|L5>, Theorem<nbsp>10.6, integrating the force defect along
+  the resolution, identifies the defect as the only source of
+  <math|\<frak-e\><rsub|t>>, but estimating the defect in <math|L<rsup|2>>
+  reaches, heuristically, only <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>, and
+  the feedback term, the random propagator and the higher-order defect are
+  not controlled here; the full range comes from the exact posterior, through
+  the rooting identity and the fractional moment.
+
+  <paragraph|What is uniform>The upper bounds
+  (Propositions<nbsp><reference|xp:prop:variational>
+  and<nbsp><reference|xp:prop:response>, the upper half of
+  Theorem<nbsp><reference|xp:thm:sandwich>) hold for every <math|t\<gtr\>0>,
+  uniformly in the cutoff and the volume. The lower bounds
+  (Theorems<nbsp><reference|xp:thm:sandwich>,<nbsp><reference|xp:thm:forecast>
+  and<nbsp><reference|xp:thm:wick>, item 3) and the bound on the error
+  (Theorem<nbsp><reference|xp:thm:uvs>) hold for
+  <math|t\<geqslant\>t<rsub|0>>, at cutoff <math|n> for
+  <math|t\<leqslant\>n<rsup|2>> and for the renormalized interaction, with
+  constants independent of the cutoff and of the volume, but
+  Theorem<nbsp><reference|xp:thm:forecast> needs a global smallness, and the
+  random resolution of Lemma<nbsp><reference|xp:lem:pathwise> is constructed
+  for the renormalized interaction, with a law that depends on <math|\<ell\>>
+  through the maximum of the free field over the torus. The lower bounds lose
+  a power <math|\<theta\>\<less\>8*\<pi\>/\<alpha\><rsup|2>-1>, which
+  degenerates as <math|\<alpha\><rsup|2>\<to\>8*\<pi\>>. On the plane, the
+  local limit of the posteriors, a local form of
+  Theorem<nbsp><reference|xp:thm:forecast> and a weighted maximum in
+  Lemma<nbsp><reference|xp:lem:pathwise> are missing; they are the inputs of
+  a common effective force for Theorem<nbsp><reference|xp:thm:finite>
+  (Section<nbsp><reference|xp:sec:open>).
+
   <section|A scale of regularity><label|xp:sec:scale>
 
   The hypotheses of the theory can be read as positions in the scale of
@@ -1934,6 +2920,16 @@
     for every <math|\<alpha\>> (Theorem<nbsp><reference|xp:thm:finite>); for
     the exponential interaction such a force is constructed on the torus
     only>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|multiplicative germ<nbsp><eqref|xp:eq:mgerm>>
+  </cell>|<\cell>
+    <with|par-mode|left|the Wick factor carries the whole ultraviolet
+    divergence: on the torus the germ computes the force up to a relative
+    error <math|\<varepsilon\><rsub|t>> and the forecast up to an error that
+    vanishes after a random resolution, uniformly in the cutoff (for
+    <math|t\<leqslant\>n<rsup|2>>) and for every
+    <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>
+    (Section<nbsp><reference|xp:sec:uvs>)>
   </cell>>>>>>
 
   Relative to the sine\UGordon theory the scale is shorter. There the force
@@ -1993,6 +2989,16 @@
     <math|t<rsup|-1/2>>, so this is a question about a strongly massive
     model.
 
+    <item><strong|Ultraviolet stability on the plane.> The bounds of
+    Section<nbsp><reference|xp:sec:uvs> are local with constants independent
+    of the volume, except for the global smallness in
+    Theorem<nbsp><reference|xp:thm:forecast> and the maximum over the torus
+    in Lemma<nbsp><reference|xp:lem:pathwise>. A local version of both, the
+    local limit of the posteriors as <math|\<ell\>\<to\>\<infty\>>, the
+    pointwise sign of the force defect, a lower bound on the Hessian of the
+    effective action, and the dynamic estimate of the error along the
+    resolution beyond <math|4*\<pi\>> remain open.
+
     <item><strong|Beyond translation invariance.> The coupling uses joint
     stationarity to reduce the terminal pairing to a density per unit volume.
     A version for measures that are not translation invariant, in the spirit
@@ -2008,18 +3014,25 @@
     exponential type in two-dimensional space-time>, J. Funct. Anal. 16
     (1974), 39\U82.
 
+    <bibitem*|AT07><label|bib-AT07> R. J. Adler and J. E. Taylor, <em|Random
+    fields and geometry>, Springer Monographs in Mathematics, Springer, 2007.
+
+    <bibitem*|BC17><label|bib-BC17> H. H. Bauschke and P. L. Combettes,
+    <em|Convex analysis and monotone operator theory in Hilbert spaces>, 2nd
+    ed., CMS Books in Mathematics, Springer, 2017.
+
     <bibitem*|BCG26><label|bib-BCG26> I. Bailleul, I. Chevyrev and M.
     Gubinelli, <em|Stochastic observables and Wilson\UItô diffusions>, in
     preparation.
+
+    <bibitem*|Ber17><label|bib-Ber17> N. Berestycki, <em|An elementary
+    approach to Gaussian multiplicative chaos>, Electron. Commun. Probab. 22
+    (2017), paper no. 27. <slink|https://arxiv.org/abs/1506.09113>
 
     <bibitem*|BL76><label|bib-BL76> H. J. Brascamp and E. H. Lieb, <em|On
     extensions of the Brunn\UMinkowski and Prékopa\ULeindler theorems,
     including inequalities for log concave functions, and with an application
     to the diffusion equation>, J. Funct. Anal. 22 (1976), 366\U389.
-
-    <bibitem*|Ber17><label|bib-Ber17> N. Berestycki, <em|An elementary
-    approach to Gaussian multiplicative chaos>, Electron. Commun. Probab. 22
-    (2017), paper no. 27. <slink|https://arxiv.org/abs/1506.09113>
 
     <bibitem*|DPD03><label|bib-DPD03> G. Da Prato and A. Debussche,
     <em|Strong solutions to the stochastic quantization equations>, Ann.
@@ -2035,9 +3048,26 @@
     forward-backward stochastic differential equations>, Probab. Theory
     Related Fields 103 (1995), 273\U283.
 
+    <bibitem*|L4><label|bib-L4> M. Gubinelli, <em|A constructive introduction
+    to quantum field theory. Lecture<nbsp>4: Forward\Ubackward equations>,
+    SISSA lecture notes, November 2026, <hlink|cqft_lecture4|https://github.com/mgubi/ai-stochfields/blob/main/field-equations/lectures-L4-L6/cqft_lecture4.tm>.
+
+    <bibitem*|L5><label|bib-L5> M. Gubinelli, <em|A constructive introduction
+    to quantum field theory. Lecture<nbsp>5: <math|\<Phi\><rsup|4><rsub|3>>
+    on the torus I. The FBSDE in force coordinates, two renormalisations and
+    the large-field problem>, SISSA lecture notes, November 2026,
+    <hlink|cqft_lecture5|https://github.com/mgubi/ai-stochfields/blob/main/field-equations/lectures-L4-L6/cqft_lecture5.tm>.
+
+    <bibitem*|Mos71><label|bib-Mos71> J. Moser, <em|A sharp form of an
+    inequality by N. Trudinger>, Indiana Univ. Math. J. 20 (1971),
+    1077\U1092.
+
     <bibitem*|PW99><label|bib-PW99> S. Peng and Z. Wu, <em|Fully coupled
     forward-backward stochastic differential equations and applications to
     optimal control>, SIAM J. Control Optim. 37 (1999), 825\U843.
+
+    <bibitem*|Pit82><label|bib-Pit82> L. D. Pitt, <em|Positively correlated
+    normal variables are associated>, Ann. Probab. 10 (1982), 496\U499.
 
     <bibitem*|Pre73><label|bib-Pre73> A. Prékopa, <em|On logarithmic concave
     measures and functions>, Acta Sci. Math. (Szeged) 34 (1973), 335\U343.
@@ -2074,101 +3104,131 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|2>>
-    <associate|auto-10|<tuple|7|11>>
-    <associate|auto-11|<tuple|1|14>>
-    <associate|auto-12|<tuple|8|14>>
-    <associate|auto-13|<tuple|2|14>>
-    <associate|auto-14|<tuple|9|17>>
-    <associate|auto-15|<tuple|3|18>>
-    <associate|auto-16|<tuple|10|18>>
-    <associate|auto-17|<tuple|11|19>>
-    <associate|auto-18|<tuple|4|19>>
-    <associate|auto-2|<tuple|1|3>>
-    <associate|auto-3|<tuple|2|3>>
-    <associate|auto-4|<tuple|2|3>>
-    <associate|auto-5|<tuple|3|4>>
-    <associate|auto-6|<tuple|4|5>>
-    <associate|auto-7|<tuple|5|7>>
-    <associate|auto-8|<tuple|6|9>>
-    <associate|auto-9|<tuple|6.1|10>>
-    <associate|bib-AHK74|<tuple|AHK74|19>>
-    <associate|bib-BCG26|<tuple|BCG26|19>>
-    <associate|bib-BL76|<tuple|BL76|19>>
-    <associate|bib-Ber17|<tuple|Ber17|19>>
-    <associate|bib-DPD03|<tuple|DPD03|19>>
-    <associate|bib-HKK21|<tuple|HKK21|19>>
-    <associate|bib-HP95|<tuple|HP95|20>>
-    <associate|bib-PW99|<tuple|PW99|20>>
-    <associate|bib-Pre73|<tuple|Pre73|20>>
-    <associate|bib-REG|<tuple|REG|20>>
-    <associate|bib-RV14|<tuple|RV14|20>>
-    <associate|bib-SG|<tuple|SG|20>>
-    <associate|xp:cor:unique|<tuple|7.6|13>>
-    <associate|xp:def:filtering|<tuple|3.1|4>>
-    <associate|xp:def:force|<tuple|4.1|5>>
-    <associate|xp:def:monotone|<tuple|9.1|17>>
-    <associate|xp:def:obs|<tuple|6.2|9>>
-    <associate|xp:eq:DS|<tuple|5.1|7>>
-    <associate|xp:eq:Xi|<tuple|4.4|6>>
-    <associate|xp:eq:action|<tuple|8.3|15>>
-    <associate|xp:eq:backward|<tuple|4.3|6>>
-    <associate|xp:eq:chaos-forecast|<tuple|4.6|7>>
-    <associate|xp:eq:coupling|<tuple|7.1|11>>
-    <associate|xp:eq:effective|<tuple|8.1|14>>
-    <associate|xp:eq:ell-nu|<tuple|5.2|7>>
-    <associate|xp:eq:fbsde|<tuple|6.5|10>>
-    <associate|xp:eq:filtering|<tuple|3.1|4>>
-    <associate|xp:eq:force|<tuple|4.1|5>>
-    <associate|xp:eq:forward|<tuple|4.2|5>>
-    <associate|xp:eq:germ|<tuple|6.2|9>>
-    <associate|xp:eq:germ-limit|<tuple|6.3|9>>
+    <associate|auto-10|<tuple|7|12>>
+    <associate|auto-11|<tuple|1|15>>
+    <associate|auto-12|<tuple|8|15>>
+    <associate|auto-13|<tuple|2|15>>
+    <associate|auto-14|<tuple|9|19>>
+    <associate|auto-15|<tuple|3|20>>
+    <associate|auto-16|<tuple|10|20>>
+    <associate|auto-17|<tuple|4|27>>
+    <associate|auto-18|<tuple|11|27>>
+    <associate|auto-19|<tuple|12|28>>
+    <associate|auto-2|<tuple|1|4>>
+    <associate|auto-20|<tuple|5|29>>
+    <associate|auto-3|<tuple|2|4>>
+    <associate|auto-4|<tuple|2|4>>
+    <associate|auto-5|<tuple|3|5>>
+    <associate|auto-6|<tuple|4|6>>
+    <associate|auto-7|<tuple|5|8>>
+    <associate|auto-8|<tuple|6|10>>
+    <associate|auto-9|<tuple|6.1|11>>
+    <associate|bib-AHK74|<tuple|AHK74|29>>
+    <associate|bib-AT07|<tuple|AT07|29>>
+    <associate|bib-BC17|<tuple|BC17|29>>
+    <associate|bib-BCG26|<tuple|BCG26|29>>
+    <associate|bib-BL76|<tuple|BL76|29>>
+    <associate|bib-Ber17|<tuple|Ber17|29>>
+    <associate|bib-DPD03|<tuple|DPD03|29>>
+    <associate|bib-HKK21|<tuple|HKK21|29>>
+    <associate|bib-HP95|<tuple|HP95|29>>
+    <associate|bib-L4|<tuple|L4|29>>
+    <associate|bib-L5|<tuple|L5|29>>
+    <associate|bib-Mos71|<tuple|Mos71|30>>
+    <associate|bib-PW99|<tuple|PW99|30>>
+    <associate|bib-Pit82|<tuple|Pit82|30>>
+    <associate|bib-Pre73|<tuple|Pre73|30>>
+    <associate|bib-REG|<tuple|REG|30>>
+    <associate|bib-RV14|<tuple|RV14|30>>
+    <associate|bib-SG|<tuple|SG|30>>
+    <associate|xp:cor:unique|<tuple|7.6|14>>
+    <associate|xp:def:filtering|<tuple|3.1|5>>
+    <associate|xp:def:force|<tuple|4.1|6>>
+    <associate|xp:def:monotone|<tuple|9.1|19>>
+    <associate|xp:def:obs|<tuple|6.2|10>>
+    <associate|xp:eq:DS|<tuple|5.1|8>>
+    <associate|xp:eq:Xi|<tuple|4.4|7>>
+    <associate|xp:eq:action|<tuple|8.3|16>>
+    <associate|xp:eq:apriori|<tuple|10.3|22>>
+    <associate|xp:eq:backward|<tuple|4.3|7>>
+    <associate|xp:eq:chaos-forecast|<tuple|4.6|8>>
+    <associate|xp:eq:coupling|<tuple|7.1|12>>
+    <associate|xp:eq:effective|<tuple|8.1|15>>
+    <associate|xp:eq:ell-nu|<tuple|5.2|8>>
+    <associate|xp:eq:error|<tuple|10.6|26>>
+    <associate|xp:eq:fbsde|<tuple|6.5|11>>
+    <associate|xp:eq:filtering|<tuple|3.1|5>>
+    <associate|xp:eq:force|<tuple|4.1|6>>
+    <associate|xp:eq:forward|<tuple|4.2|6>>
+    <associate|xp:eq:germ|<tuple|6.2|10>>
+    <associate|xp:eq:germ-limit|<tuple|6.3|10>>
     <associate|xp:eq:identities|<tuple|2.1|4>>
-    <associate|xp:eq:legendre|<tuple|8.5|15>>
-    <associate|xp:eq:legendre-coupling|<tuple|9.1|18>>
-    <associate|xp:eq:monotone|<tuple|6.1|9>>
-    <associate|xp:eq:moreau|<tuple|8.4|15>>
-    <associate|xp:eq:obs|<tuple|6.4|9>>
-    <associate|xp:eq:polchinski|<tuple|8.2|15>>
-    <associate|xp:eq:split|<tuple|4.5|6>>
-    <associate|xp:eq:terminal-DS|<tuple|5.4|8>>
+    <associate|xp:eq:legendre|<tuple|8.5|16>>
+    <associate|xp:eq:legendre-coupling|<tuple|9.1|20>>
+    <associate|xp:eq:mgerm|<tuple|10.1|21>>
+    <associate|xp:eq:monotone|<tuple|6.1|10>>
+    <associate|xp:eq:moreau|<tuple|8.4|16>>
+    <associate|xp:eq:obs|<tuple|6.4|10>>
+    <associate|xp:eq:polchinski|<tuple|8.2|16>>
+    <associate|xp:eq:rooting|<tuple|10.4|22>>
+    <associate|xp:eq:sandwich|<tuple|10.5|23>>
+    <associate|xp:eq:smallness|<tuple|10.2|21>>
+    <associate|xp:eq:speed|<tuple|8.7|18>>
+    <associate|xp:eq:split|<tuple|4.5|7>>
+    <associate|xp:eq:terminal-DS|<tuple|5.4|9>>
     <associate|xp:eq:terminal-any|<tuple|5.3|8>>
-    <associate|xp:eq:wetterich|<tuple|8.6|15>>
-    <associate|xp:fact:gmc|<tuple|2.1|4>>
-    <associate|xp:hyp:DS|<tuple|5.1|7>>
-    <associate|xp:hyp:I|<tuple|7.2|12>>
-    <associate|xp:hyp:M|<tuple|2.2|4>>
-    <associate|xp:hyp:P|<tuple|9.2|17>>
-    <associate|xp:hyp:R|<tuple|6.4|10>>
-    <associate|xp:lem:I|<tuple|7.4|13>>
-    <associate|xp:lem:L2|<tuple|7.3|12>>
-    <associate|xp:lem:chaos|<tuple|4.5|7>>
+    <associate|xp:eq:wetterich|<tuple|8.6|16>>
+    <associate|xp:fact:gmc|<tuple|2.1|5>>
+    <associate|xp:hyp:DS|<tuple|5.1|8>>
+    <associate|xp:hyp:I|<tuple|7.2|13>>
+    <associate|xp:hyp:M|<tuple|2.2|5>>
+    <associate|xp:hyp:P|<tuple|9.2|19>>
+    <associate|xp:hyp:R|<tuple|6.4|11>>
+    <associate|xp:lem:I|<tuple|7.4|14>>
+    <associate|xp:lem:L2|<tuple|7.3|13>>
+    <associate|xp:lem:chaos|<tuple|4.5|8>>
     <associate|xp:lem:conditional|<tuple|3.2|5>>
-    <associate|xp:lem:germ|<tuple|6.1|9>>
-    <associate|xp:prop:coupling|<tuple|7.1|11>>
-    <associate|xp:prop:effective|<tuple|8.1|14>>
-    <associate|xp:prop:forward|<tuple|4.2|5>>
-    <associate|xp:prop:innovation|<tuple|4.4|6>>
-    <associate|xp:prop:martingale|<tuple|4.3|6>>
-    <associate|xp:sec:dpd|<tuple|6.1|10>>
-    <associate|xp:sec:filtering|<tuple|3|4>>
-    <associate|xp:sec:finite|<tuple|9|17>>
-    <associate|xp:sec:forward|<tuple|4|5>>
-    <associate|xp:sec:legendre|<tuple|8|14>>
-    <associate|xp:sec:matching|<tuple|6|9>>
-    <associate|xp:sec:notation|<tuple|2|3>>
-    <associate|xp:sec:open|<tuple|11|19>>
+    <associate|xp:lem:germ|<tuple|6.1|10>>
+    <associate|xp:lem:kernels|<tuple|10.1|21>>
+    <associate|xp:lem:pathwise|<tuple|10.13|27>>
+    <associate|xp:lem:rooted-moment|<tuple|10.4|23>>
+    <associate|xp:lem:rooting|<tuple|10.3|22>>
+    <associate|xp:lem:smooth|<tuple|10.8|25>>
+    <associate|xp:prop:bounds|<tuple|8.3|18>>
+    <associate|xp:prop:coupling|<tuple|7.1|12>>
+    <associate|xp:prop:defect|<tuple|10.11|26>>
+    <associate|xp:prop:effective|<tuple|8.1|15>>
+    <associate|xp:prop:forward|<tuple|4.2|6>>
+    <associate|xp:prop:innovation|<tuple|4.4|7>>
+    <associate|xp:prop:martingale|<tuple|4.3|7>>
+    <associate|xp:prop:response|<tuple|10.7|24>>
+    <associate|xp:prop:variational|<tuple|10.2|21>>
+    <associate|xp:sec:dpd|<tuple|6.1|11>>
+    <associate|xp:sec:filtering|<tuple|3|5>>
+    <associate|xp:sec:finite|<tuple|9|19>>
+    <associate|xp:sec:forward|<tuple|4|6>>
+    <associate|xp:sec:legendre|<tuple|8|15>>
+    <associate|xp:sec:matching|<tuple|6|10>>
+    <associate|xp:sec:notation|<tuple|2|4>>
+    <associate|xp:sec:open|<tuple|12|28>>
     <associate|xp:sec:results|<tuple|1|2>>
-    <associate|xp:sec:scale|<tuple|10|18>>
-    <associate|xp:sec:terminal|<tuple|5|7>>
-    <associate|xp:sec:uniqueness|<tuple|7|11>>
-    <associate|xp:thm:comparison|<tuple|5.3|8>>
-    <associate|xp:thm:dpd|<tuple|6.5|11>>
-    <associate|xp:thm:finite|<tuple|9.3|17>>
-    <associate|xp:thm:legendre|<tuple|8.2|15>>
+    <associate|xp:sec:scale|<tuple|11|27>>
+    <associate|xp:sec:terminal|<tuple|5|8>>
+    <associate|xp:sec:uniqueness|<tuple|7|12>>
+    <associate|xp:sec:uvs|<tuple|10|20>>
+    <associate|xp:thm:comparison|<tuple|5.3|9>>
+    <associate|xp:thm:dpd|<tuple|6.5|12>>
+    <associate|xp:thm:finite|<tuple|9.3|19>>
+    <associate|xp:thm:forecast|<tuple|10.6|24>>
+    <associate|xp:thm:legendre|<tuple|8.2|16>>
     <associate|xp:thm:main|<tuple|1.1|3>>
-    <associate|xp:thm:matching|<tuple|6.3|10>>
+    <associate|xp:thm:matching|<tuple|6.3|11>>
+    <associate|xp:thm:sandwich|<tuple|10.5|23>>
     <associate|xp:thm:terminal|<tuple|5.2|8>>
-    <associate|xp:thm:unique|<tuple|7.5|13>>
+    <associate|xp:thm:unique|<tuple|7.5|14>>
+    <associate|xp:thm:uvs|<tuple|10.12|26>>
+    <associate|xp:thm:wetterich-int|<tuple|10.9|25>>
+    <associate|xp:thm:wick|<tuple|10.10|25>>
   </collection>
 </references>
 
@@ -2184,6 +3244,10 @@
       HP95
 
       PW99
+
+      L4
+
+      L5
 
       Ber17
 
@@ -2209,7 +3273,39 @@
 
       Pre73
 
+      BC17
+
       BL76
+
+      Pit82
+
+      L4
+
+      L5
+
+      L4
+
+      L4
+
+      Mos71
+
+      L4
+
+      AT07
+
+      Pit82
+
+      BL76
+
+      L4
+
+      L5
+
+      L5
+
+      AT07
+
+      L5
 
       AHK74
     </associate>
@@ -2277,17 +3373,26 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>A
-      scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Multiplicative
+      renormalization and ultraviolet stability>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>What
+      <with|par-left|<quote|2tab>|What is uniform
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-17>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>A
+      scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-18><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>What
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.2fn>
+      <no-break><pageref|auto-19><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.2fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

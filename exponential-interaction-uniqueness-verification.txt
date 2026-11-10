@@ -38,3 +38,32 @@ Addendum (9 November 2026, after audit A2): Sections 8-9.
 SHA256:
   exponential-interaction-uniqueness.tm  a7668d5814fd11fba61be69eed63b1e4024c6881a5d77f3c417c460c5eec4edf
   exponential-interaction-uniqueness.pdf d7f9a256c58c62f879ca0e7451f13bf0d25086f83f566c1f552f9029f73bb4ff
+
+Addendum (10 November 2026, after audit A3): uniform bounds in Section 8.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; nbsp.py: 0
+  missing; three typesetting passes, last two identical, no ?? or [?];
+  22 pages.
+- HTML: formulas render (mathjax-check, no errors); no dead links.
+- References added: Bauschke-Combettes (CMS Books, Springer, 2nd ed. 2017),
+  Pitt (Ann. Probab. 10 (1982) 496-499).
+
+SHA256:
+  exponential-interaction-uniqueness.tm  3c35ead9b3ab527333ce973ebcc9977aa758642218a7df9d42fddde9084dfba4
+  exponential-interaction-uniqueness.pdf 912a21d3b3b3d2032f386ad73a6bf9539e1e56d875ae2455d8cfc0f205db297a
+
+Addendum (10 November 2026, after audit A4): Section 10.
+- New blocks written in TeXmacs markup (UTF-8, re-encoded to Cork with
+  tmpatch, round trip and structure checked); references resolve.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; around_pairs.py:
+  only admissible pairs; nbsp.py: 0 missing; three typesetting passes,
+  last two identical, no ?? or [?]; 30 pages; new lemma rendered and
+  inspected.
+- HTML: 1665 formulas render (mathjax-check, no errors); no empty
+  formulas; no dead links.
+- References added: Adler-Taylor (Random Fields and Geometry, Springer
+  2007), Moser (Indiana Univ. Math. J. 20 (1971) 1077-1092), Gubinelli,
+  SISSA lectures 4 and 5 (November 2026).
+
+SHA256:
+  exponential-interaction-uniqueness.tm  35f17fa8ef069c94f85701b6c1e43a398f26bcdfa787ad0b163bffbce0dbffca
+  exponential-interaction-uniqueness.pdf dff46526b45c59fdbddca4cb62de9c53e3c99ed5815fe8e4ee1aa07b8748cd8d

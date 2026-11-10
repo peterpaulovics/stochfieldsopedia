@@ -112,3 +112,90 @@ applied:
 - Convexity of V_t via Prekopa (added [Pre73]); A_t convexity for V_n only.
 - Plane limit of torus forces and the terminal Wetterich condition marked
   heuristic; torus version of Def 9.1 (chi = 1 admissible).
+
+Addendum A3 (10 November 2026): Legendre transform and Wetterich equation
+uniformly in the regularization, at the user's request.
+New: Theorem 8.2 item 4 now holds for the renormalized interaction:
+convexity of the effective potential and of the effective action, firm
+nonexpansiveness of the forecast map in the C_t^{-1} norm, and
+-F_t in the subdifferential of A_t at the forecast, via the Baillon-Haddad
+equivalence in (H^1, <C_t^{-1}.,.>) (convexity of V_t <=> 1-Lipschitz
+gradient of L_t <=> convexity of A_t), so Prekopa alone suffices.
+Proposition 8.3 (two-sided bounds): 0 <= V_t <= Jensen bound and
+A_t >= V_t >= 0; bare germ <= F_t <= 0 by association of Gaussian measures
+with nonnegative covariance kernel (Pitt 1982); the forecast between
+Phi_t + C_t Pi_t(Phi_t) and Phi_t; speed of the Wetterich flow
+-1/2 Tr(Gamma_t C_t^{-1}) <= d_t A_t <= 0, per unit volume at least
+-pi/48 in the large-volume limit.
+Audit by one independent referee agent: no mathematical error; the
+Baillon-Haddad normalization (beta = 1) and the constants pi/24, pi/48
+checked. Findings, all applied: Theorem 1.1 item 5 cited the wrong result
+and dropped the differentiability assumption of the speed bound; Gateaux
+then Frechet differentiability of L_t made explicit (sandwich argument),
+citation to [BC17, Chapter 18]; volume uniformity stated as a large-volume
+limit with an O(l^{-2} t^{-1}) remark; the comparison "sharper" restated
+for a common setting; "monotone function of the forecast" replaced by a
+subgradient relation; hypothesis for the renormalized interaction stated
+as a limit of convex V_n; identification of the H^1 extension of L_t with
+its formula; Riemann-sum reduction for Pitt's theorem and truncation; the
+passage n -> infinity written for the deterministic maps at fixed Phi;
+renormalized Jensen bound via the limit; "uniform in n" wording; the
+reference "item 4" disambiguated; the limit of A_t^n as t -> infinity
+marked as expected.
+
+Addendum A4 (10 November 2026): Section 10, multiplicative renormalization
+and ultraviolet stability on the torus, at the user's request, in the
+language of the SISSA lectures L4 and L5 (posterior, forecast map,
+response, regulator rate, effective action, constrained free energy,
+force defect, approximate forecast).
+New: kernels of the scale decomposition (Lemma 10.1); constrained free
+energy, with the Wick-renormalized germ as its Gaussian-trial value
+(Proposition 10.2) and the a priori bound (10.4); rooting identity
+(Lemma 10.3); rooted fractional moment by a scale decomposition at an
+intermediate resolution, reaching every alpha^2 < 8 pi (Lemma 10.4);
+force sandwich (Theorem 10.5); forecast coordinate (Theorem 10.6);
+response (Proposition 10.7); smoothness at fixed cutoff (Lemma 10.8);
+integrated Wetterich equation for the renormalized interaction
+(Theorem 10.9); Wick normalization (Theorem 10.10); force defect of the
+germ (Proposition 10.11); ultraviolet stability of the approximate
+forecast (Theorem 10.12); pathwise smallness after a random resolution
+(Lemma 10.13).
+Audit by one independent referee agent: rooting identity, fractional
+moment, sandwich, error identity, Wick-normalized flow and defect formula
+confirmed. Findings, all applied:
+ 1. "every cutoff" and a cutoff-independent law of t_* were wrong for
+    t >> n^2 (the Wick factor a^n_t stops decaying): Lemma 10.13 and
+    Theorem 10.12 now stated for the renormalized interaction, and at
+    cutoff n for t <= n^2; the maximal estimate needed beyond the cutoff
+    is named as not done.
+ 2. Lemma 10.4: "if n^2 < t, Jensen suffices" was wrong (mollifier range
+    R/n >> t^{-1/2}); local statements restricted to n^2 >= t.
+ 3. Theorems 10.9 and 10.10(1) used the differential Wetterich equation at
+    fixed cutoff without the smoothness it needs: new Lemma 10.8
+    (Cramer-Rao and Moser-Trudinger give invertibility of D^2 L_t on
+    H^1-balls; inverse function theorem).
+ 4. Overclaim after Proposition 10.11 ("a single killed site shows it can
+    fail") replaced by "does not exclude; lattice computations found no
+    violation".
+ 5. Response stated at cutoff; for the renormalized interaction
+    (C_t^{-1}+alpha DA_t)^{-1} <= H_t <= C_t, H_t defined as the posterior
+    covariance.
+ 6. 0 < r_t replaced by 0 <= r_t.
+ 7. "tree level of [L4]" replaced by the first-order (Gaussian-trial)
+    value of the constrained free energy.
+ 8. Lemma 10.1: image term restored; mollified far bound with explicit L.
+ 9. Lemma 10.4: the case s_* < t (Jensen) restored.
+10. Theorem 10.6: U(c) -> 0 proved by the mass identity and
+    ||C_t rho_n||_inf; continuity of DV^n_t from H^1 to L^inf at fixed n.
+11. A priori bound stated once as (10.4) and cited.
+12. Lemma 10.13 proof: resolution increment (Q_s-Q_t)(0) <= c log(s/t)
+    cited; constants absorbed by lowering kappa.
+13. Theorem 1.1 item 6 and the scale table: forecast error small after a
+    random resolution; psi continuous; t >= t_0; cutoff caveat.
+14. 4 pi limit of the L^2 route marked as heuristic.
+15. Remark after Theorem 10.10: integrated sum of the remainders.
+16. Notation: germ at cutoff renamed; w-bar defined; spatial point z in
+    Proposition 10.11; proof of Theorem 10.5 cites the proof of
+    Lemma 10.3; dictionary with L4 (t^2 vs t, Gamma_t clash).
+Open (stated in the account): pointwise sign of the defect at cutoff
+comparable to the resolution; Hessian lower bound; the plane limit.
