@@ -1,0 +1,87 @@
+Audit record: The sine-Gordon curve in force coordinates
+(sine-gordon-force-curve.tm)
+
+History. This account is the sine-Gordon part of the account "Theory space
+in force coordinates" (theory-space-forces.tm, 10 November 2026, audited
+A1 below), which at the user's request was split on 10 November 2026 into
+- a general note, written in the notation of the WIDE paper, now in the
+  WIDE repository as ../wide/theory-space/theory-space-forces.tm (cited
+  here as [TSF]); and
+- this application to the sine-Gordon model on the plane.
+
+Audit A1 (pre-split account) (10 November 2026), one independent referee agent, on the
+Markdown rendering and the sources (WIDE Sections 2-3, 5.2, 6.4, 8; REG;
+TS; SG Theorems 13.1, 14.1; CQFT L5; the ai-stochfields sine-Gordon
+working draft). Verified by hand: Propositions 3.2, 4.1 (Girsanov, path
+versus terminal entropy, coupling identity), 4.2, 5.1 (curvature formula
+(5.1), psi_ijk = -kappa_3), 6.1 (F = lambda S exactly), Definition 5.2
+(transport equation and sign), the triple-coupling triangle inequality,
+the Section 7 attributions. Verdict: publishable as a programme note after
+revisions. Findings applied:
+- 1-3 (gaps) labels: corrections need not vanish at fine scales (the sine
+  above 4 pi needs a dipole correction, as in the draft); Definition 5.2
+  allows specified counterterms as part of the choice of connection; the
+  force instance restricted to beta^2 < 4 pi; a third instance (the sine
+  observable of the draft at every coupling) added; Problem 7.1 item 2 is
+  the selected-class condition, and the identification with a labelled
+  sine is a separate consistency question.
+- 4 the synchronous distance is an extended pseudometric on measures whose
+  filterings are strong (innovation-measurable); infinite between SG and
+  GFF above 4 pi.
+- 5 WIDE Theorem 36 quoted with its hypotheses: same expectations,
+  observables related by the horizontal transport (8.7).
+- 6 small coupling: item 2 holds through Gibbs measures, not in forces.
+- 7 item 1 cites the draft's sine observable.
+- 8 Definition 3.3: linear forward equation for delta Phi given the
+  vertical variation; martingale property a consequence.
+- 9-16 minor: cumulant sign; force (not velocity) parallel to the sine;
+  infinite length expected; table (half the energy, Hessian for linear
+  families); mutual singularity for ergodic measures; uniqueness of the
+  transport; "corrections of this type"; citation and notation fixes
+  (finite terminal C_{t,T}).
+Not verified: the inputs of TS Hypothesis 7.3 and the draft's results,
+used as cited.
+
+Audit A2 (10 November 2026, the split), one independent referee agent, on
+both new documents, the pre-split account and the sources (WIDE v56; REG,
+SG, TS current PDFs). Verified by hand: TSF Prop 2.1 against WIDE Props
+12-13; Lemma 2.3 (chain rule, finite Laplace transform); Prop 3.2; Prop 4.1
+(Girsanov, bridge phi_a = J_a Phi + S_a N_a, J_a = Q_T^{-1} Q_a), (4.2),
+(4.3); closedness criterion for g_s; (8.1), (8.2), commutator, Theorem 36,
+(8.7), (8.8); Prop 5.1 (Christoffel symbols, curvature, psi_ijk =
+-kappa_3); Definition 5.2 and its sign; Prop 6.1 (f = theta s^theta,
+exact caloric free germ, velocity formula, interacting base point); all
+REG/SG/TS numbers cited. Verdict: accept after revisions. Findings applied:
+- 1 (error) coefficients of the linearized force equation (8.2) involve F
+  and DF, not DF and D^2F.
+- 2-3 "infinite volume" vs continuum: ultraviolet statements (closedness,
+  terminal functionals, counterterms, germ reading of (6.1)) now say
+  "without an ultraviolet cutoff"/"in the continuum"; Section 7 renamed
+  "Integral curves in the continuum"; Example 2.2 states which free
+  observables are not closed (points in d>=2; smeared vertices above a
+  charge threshold).
+- 4, 20 synchronous coupling: immersion property stated; REG Prop 11.6
+  cited (proved on the plane for measures with a local moment bound).
+- 5 Prop 6.1: U bounded smooth with bounded derivatives.
+- 6 WIDE Theorem 22 cited correctly ((6.6) with eta_a = Q_T^{-1} phi_a -
+  theta J_a s^theta_a).
+- 7 force equation: WIDE Subsection 4.4 and (7.3) in Subsection 7.2.
+- 8 application: Jacobian at finite cutoff by TSF Lemma 2.3, on a torus by
+  TS Lemma 7.1.
+- 9-11 notation: score observable written frak-s (S_a is the residual
+  covariance); log-Laplace transform Lambda; scaling dimension Delta_O;
+  the overload of g flagged in the application.
+- 12 dictionary: reference covariance, noise coefficient, J rows added.
+- 13 scaling exponents a^{2Delta-d} vs s^{(2Delta-d)/2}; per-unit-volume
+  closedness caveat (exact for nonnegative correlations).
+- 14 Lemma 2.3 for 0<a<T; channel blows up as a -> T with Sigma = Q_T.
+- 15 Theorem 36: true-martingale assumptions; bounded DF one sufficient
+  uniqueness class.
+- 16 "minus the gradient"; H local when the interaction is.
+- 17 small at fine scales: super-renormalizable or asymptotically free.
+- 18 section pointers (parallel curve of Section 6 as an integral curve in
+  the sense of Section 7); referent of the potential-level description.
+- 19 application: proof pointer to TS Prop 3.2 on the torus; item 2 named
+  "A priori bounds in forces"; test function h.
+Nothing of substance from the pre-split account was lost (checked by the
+referee item by item).

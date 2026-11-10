@@ -39,7 +39,8 @@
     description, at the level of potentials and with a localized
     perturbation, with the intensive one by force variations, natural in the
     setting of Wilson\UItô diffusions, where the force of a filtered measure
-    always has a symmetric Jacobian.
+    has a symmetric Jacobian (on the plane, as a conditional-covariance
+    form).
   </abstract>>
 
   <\table-of-contents|toc>
@@ -741,8 +742,10 @@
     <math|t<rsub|g>> by conditional expectation, gives the observable and the
     bound. At <math|\<lambda\>=0> the first-order part of the reference in
     <math|\<theta\>> is the bare cosine <math|-g*a<rsub|t>*<big|int>f*cos
-    <around|(|\<beta\>*\<varphi\>|)>> up to an additive constant
-    (<hlink|[REG, Lemma<nbsp>6.6]|sine-gordon-regularity.tm#rg:lem:bare>),
+    <around|(|\<beta\>*\<varphi\>|)>> up to an additive constant, by the
+    envelope identity of the Legendre transformation, with
+    <math|y=\<varphi\>> at <math|\<theta\>=0>, and <hlink|[SG,
+    (15.2)]|sine-gordon-full-space.tm#un:eq:coeff> with <math|K<rsub|1>=1>,
     which is exactly caloric, and <math|R=0>.
   </proof>
 
@@ -954,8 +957,8 @@
   involves no volume and no constant. This is the natural framework for local
   field theories on the plane: the potential, the free energy and the
   relative entropy are extensive and have no infinite-volume limit, while the
-  force, its flow and its fluctuations do (<cite|CQFT>, Lecture<nbsp>5,
-  Section<nbsp>9.5).
+  force, its flow and its fluctuations are expected to (<cite|CQFT>,
+  Lecture<nbsp>5, Section<nbsp>9.5).
 
   <paragraph|The force is a gradient>The scale filtering of a measure always
   produces a force with a symmetric Jacobian. Write
@@ -978,8 +981,9 @@
     of<nbsp><eqref|ts:eq:jacobian>, tested against local test functions
     <math|h,k>, is a symmetric bilinear form defined for every
     translation-invariant <math|\<nu\>> with <hlink|[REG,
-    Hypothesis<nbsp>2.1]|sine-gordon-regularity.tm#rg:hyp:M>; we take it as
-    the Jacobian of the force.
+    Hypothesis<nbsp>2.1]|sine-gordon-regularity.tm#rg:hyp:M>, almost surely
+    for each pair <math|<around|(|h,k|)>>; we take it as the Jacobian of the
+    force. No operator-valued version is asserted.
   </lemma>
 
   <\proof>
@@ -998,8 +1002,9 @@
     is<nbsp><eqref|ts:eq:jacobian>. On the plane the conditional covariance
     of <math|<around|\<langle\>|\<varphi\>,C<rsub|t><rsup|-1>*h|\<rangle\>>>
     and <math|<around|\<langle\>|\<varphi\>,C<rsub|t><rsup|-1>*k|\<rangle\>>>
-    given <math|\<cal-F\><rsub|t>> is defined by Hypothesis<nbsp>2.1 and is
-    symmetric in <math|<around|(|h,k|)>>.
+    given <math|\<cal-F\><rsub|t>> is defined by <hlink|[REG,
+    Hypothesis<nbsp>2.1]|sine-gordon-regularity.tm#rg:hyp:M> and is symmetric
+    in <math|<around|(|h,k|)>>.
   </proof>
 
   So the force is always a gradient in the sense of a symmetric Jacobian,
@@ -1007,13 +1012,19 @@
   graph is Lagrangian (<cite|CQFT>, Lecture<nbsp>4, Section<nbsp>8.5), and
   formally it is the derivative of a potential. On the plane the potential
   <math|V<rsub|t>=-log \<rho\><rsub|t>> does not exist: it would be the
-  logarithm of a density between mutually singular measures. Only its
-  gradient, and its differences between configurations that agree outside a
-  compact set, survive. The symmetry of the Jacobian is the integrability
-  condition that distinguishes the filterings of measures among general
-  Wilson\UItô diffusions, whose forces need not be gradients and whose flows
-  for different covariances need not commute (<cite|CQFT>, Lecture<nbsp>4,
-  Section<nbsp>8.1).
+  logarithm of a density of the law of <math|\<Phi\><rsub|t>> relative to
+  <math|\<mu\><rsub|Q<rsub|t>>>, which is not absolutely continuous (mutually
+  singular for ergodic <math|\<nu\>\<neq\>\<mu\><rsub|C>>). Only its gradient
+  survives, and its increments along the Cameron\UMartin directions
+  <math|\<xi\>\<mapsto\>\<xi\>+\<frak-C\><rsub|t>*h> of the bridge noise,
+  <math|h> compactly supported, under which the law of <math|\<Phi\><rsub|t>>
+  is quasi-invariant. Among Wilson\UItô diffusions with a martingale force,
+  on a torus, the symmetry of the Jacobian is the integrability condition
+  that makes the force the gradient of a solution of the Polchinski equation,
+  so that the diffusion is a Doob transform and the filtering of a measure;
+  general Wilson\UItô diffusions have forces that need not be gradients, and
+  flows for different covariances that need not commute (<cite|CQFT>,
+  Lecture<nbsp>4, Section<nbsp>8.1).
 
   <paragraph|Tangent vectors as force variations>The tangent vector of a
   coupling is then the variation of the force,
@@ -1086,107 +1097,142 @@
   identity counterterm>|<cell|none>>|<row|<cell|interacting
   germ>|<cell|scalar defect, localized<nbsp><hlink|[REG,
   (14.2)]|sine-gordon-regularity.tm#rg:eq:scalar-defect>-type bound
-  (Hypothesis<nbsp><reference|ts:hyp:local>)>|<cell|gradient of the defect,
-  <hlink|[REG, (6.2)]|sine-gordon-regularity.tm#rg:eq:coherence>, with the
-  propagator bounds of <hlink|[REG, Corollary<nbsp>6.4]|sine-gordon-regularity.tm#rg:cor:propagator>>>|<row|<cell|hypothesis
-  on the reference>|<cell|position-dependent coupling>|<cell|the bounds of
-  <hlink|[SG]|sine-gordon-full-space.tm> for complex coupling of the same
-  modulus>>|<row|<cell|large distances>|<cell|decay of the response to a
-  distant perturbation, limit in <math|R>>|<cell|localization of the
-  martingale representation <math|Z<rsup|G>> of a local observable
-  <math|G>>>|<row|<cell|metric>|<cell|<math|<math-up|Cov><around|(|U<rsub|s>,U<rsub|s>|)>>,
+  (Hypothesis<nbsp><reference|ts:hyp:local>)>|<cell|coupling derivative of
+  the gradient of the defect, with the propagator bounds of <hlink|[REG,
+  Corollary<nbsp>6.4]|sine-gordon-regularity.tm#rg:cor:propagator> and
+  <hlink|[REG, Proposition<nbsp>14.1]|sine-gordon-regularity.tm#rg:prop:large-uv>>>|<row|<cell|hypothesis
+  on the reference>|<cell|position-dependent coupling>|<cell|bounds on the
+  coupling derivatives of the uniform reference, linear in a local norm of
+  the field (Hypothesis<nbsp><reference|ts:hyp:complex>)>>|<row|<cell|large
+  distances>|<cell|decay of the response to a distant perturbation, limit in
+  <math|R>>|<cell|localization of the martingale representation
+  <math|Z<rsup|G>> of a local observable <math|G>, control of the exact
+  transport at coarse scales, and uniqueness>>|<row|<cell|metric>|<cell|<math|<math-up|Cov><around|(|U<rsub|s>,U<rsub|s>|)>>,
   per unit volume after a limit>|<cell|<math|<big|int><rsub|0><rsup|s>\<bbb-E\><around|\||\<Sigma\><rsub|r>*\<delta\>F<rsub|r><around|(|0|)>|\|><rsup|2>*\<mathd\>r>,
-  intensive>>>>>>
+  intensive, once the force variation is identified>>>>>>
 
   <paragraph|Force variations of the interacting measures>At an interacting
   measure the germ of the force variation is
   <math|\<cal-V\><rsub|t>=-\<mathD\>\<partial\><rsub|\<lambda\>>U<rsup|\<lambda\>><rsub|t>>,
   the coupling derivative of the coherent germ of the force, with the
   reference <math|U<rsup|\<lambda\>>=U<rsup|N,\<infty\>>> at the uniform
-  coupling <math|\<lambda\>*g>. No localization is needed. In place of
-  Hypothesis<nbsp><reference|ts:hyp:local> we use the following.
+  coupling <math|\<lambda\>*g>. No localization is needed. Above
+  <math|4*\<pi\>> the reference force is not bounded uniformly in the field
+  (<hlink|[REG, Lemma<nbsp>6.7]|sine-gordon-regularity.tm#rg:lem:fixed>), and
+  its coupling derivatives inherit a factor linear in a local norm of the
+  field. We measure it on cells of size <math|r<rsup|-1/2>>: with the
+  partition of unity <math|<around|(|\<chi\><rsub|x>|)>> of <hlink|[REG,
+  Section<nbsp>2]|sine-gordon-regularity.tm#rg:sec:notation>, put
+  <math|\<chi\><rsup|r><rsub|x>=\<chi\><rsub|x><around|(|r<rsup|1/2>*\<cdot\>|)>>,
+  <math|N<rsub|r,x><around|(|\<varphi\>|)>=r<rsup|1/2>*<around|\<\|\|\>|w<rsub|r,r<rsup|-1/2>*x>*\<varphi\>|\<\|\|\>><rsub|H<rsup|\<upsilon\>><rsub|r>>>
+  with the weights of <hlink|[REG, Section<nbsp>6.1]|sine-gordon-regularity.tm#rg:sec:reference>,
+  and <math|<around|\<\|\|\>|h|\<\|\|\>><rsub|r,\<varphi\>>=<big|sum><rsub|x\<in\>\<bbb-Z\><rsup|2>><around|(|1+N<rsub|r,x><around|(|\<varphi\>|)>|)>*<around|\<\|\|\>|\<chi\><rsup|r><rsub|x>*h|\<\|\|\>><rsub|\<cal-A\><rsub|r>>>.
 
   <\hypothesis>
-    <dueto|Complex coupling><label|ts:hyp:complex>Fix
-    <math|\<lambda\>\<in\>\<bbb-R\>>. For complex <math|\<lambda\><rprime|'>>
-    with <math|<around|\||\<lambda\><rprime|'>-\<lambda\>|\|>\<leqslant\>1>,
-    the reconstruction of <hlink|[SG, Section<nbsp>17]|sine-gordon-full-space.tm#un:eq:tail>
-    at coupling <math|\<lambda\><rprime|'>*g> is defined on the scales
-    <math|t\<geqslant\>t<rsub|g>> computed for the coupling
-    <math|<around|(|<around|\||\<lambda\>|\|>+1|)>*<around|\||g|\|>>, is
-    analytic in <math|\<lambda\><rprime|'>>, and satisfies the defect bound
-    <hlink|[REG, (6.2)]|sine-gordon-regularity.tm#rg:eq:coherence> and the
-    curvature bound <math|<around|\<\|\|\>|\<Gamma\><rsub|u>*\<mathD\><rsup|2>U<rsub|u><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<cal-A\><rsub|u>\<to\>\<cal-A\><rsub|u>>\<leqslant\>C*e<rsub|N><around|(|u|)>/u>
-    of <hlink|[SG, Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R>, with
-    <math|<around|\||\<lambda\><rprime|'>*g|\|>> in place of
-    <math|<around|\||g|\|>>, for every field.
+    <dueto|Coupling derivatives of the reference><label|ts:hyp:complex>Fix
+    <math|\<lambda\>\<in\>\<bbb-R\>> and let <math|t<rsub|g>> be computed for
+    the coupling <math|<around|(|<around|\||\<lambda\>|\|>+1|)>*<around|\||g|\|>>.
+    For <math|r\<geqslant\>t<rsub|g>>, every field <math|\<varphi\>> and
+    every test <math|h>,
+
+    <\equation*>
+      <around|\||\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\><rsub|r><around|(|\<varphi\>|)><around|[|h|]>|\|>\<leqslant\>C*r<rsup|-L*\<delta\>>*<around|\<\|\|\>|h|\<\|\|\>><rsub|r,\<varphi\>>,<space|2em><around|\<\|\|\>|\<Gamma\><rsub|r>*\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r><around|(|\<varphi\>|)>*h|\<\|\|\>><rsub|\<cal-A\><rsub|r>>\<leqslant\>C*<frac|e<rsub|N><around|(|r|)>|r>*<around|\<\|\|\>|h|\<\|\|\>><rsub|r,\<varphi\>>,
+    </equation*>
+
+    and the weighted bound of <hlink|[REG,
+    Lemma<nbsp>6.2]|sine-gordon-regularity.tm#rg:lem:inverse> holds for
+    <math|\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r>> with the
+    same factor linear in the local field norm.
   </hypothesis>
 
-  The coupling enters the proofs of <hlink|[SG,
-  Sections<nbsp>16\U18]|sine-gordon-full-space.tm#un:lem:gaussian> through
-  the coefficients <math|\<cal-A\><rsub|j>\<propto\>g<rsup|j>>, which are
-  polynomials in it, and the bounds use only their moduli; the hypothesis
-  asks that this remain true for complex coupling. It does not involve a
-  position-dependent coupling.
+  The motivation is the envelope identity of the Legendre transformation,
+  <math|\<partial\><rsub|\<lambda\>>U<rsub|r><around|(|\<varphi\>|)>=<around|(|\<partial\><rsub|\<lambda\>>\<cal-A\>|)><around|(|\<chi\><around|(|\<varphi\>|)>|)>>,
+  together with the homogeneity of degree <math|j> of
+  <math|\<cal-A\><rsub|j>> in the coupling. The derivatives in the hypothesis
+  are combinations of derivatives of the coefficients at
+  <math|y=\<chi\><around|(|\<varphi\>|)>> and of
+  <math|\<partial\><rsub|\<lambda\>>y=-J<rsup|-1>*C<rsub|r>*\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-A\><around|(|y|)>>,
+  which is linear in the local field norm above <math|4*\<pi\>> (<hlink|[REG,
+  Lemma<nbsp>6.7]|sine-gordon-regularity.tm#rg:lem:fixed>); the hypothesis
+  asks that the bounds of <hlink|[SG, Sections<nbsp>16\U17]|sine-gordon-full-space.tm#un:lem:gaussian>
+  and <hlink|[REG, Lemma<nbsp>6.2]|sine-gordon-regularity.tm#rg:lem:inverse>
+  control these combinations. We have not written this. A shortcut by
+  Cauchy's estimate in a complex coupling does not work: the Legendre
+  coordinate becomes complex, and the phases of the coefficients lose modulus
+  one.
 
   <\lemma>
     <dueto|Transported coherent germs><label|ts:lem:transported>Let
-    <math|P<rsub|u,t>> be the propagator of the reference, <hlink|[REG,
-    (7.2)]|sine-gordon-regularity.tm#rg:eq:selection-defect>, and let
-    <math|\<cal-V\>> be a family of maps from fields to distributions with
-    <math|<around|\<langle\>|\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>,k|\<rangle\>>\<in\>L<rsup|1>>
-    for the tests <math|k> of <hlink|[REG,
-    Proposition<nbsp>7.1]|sine-gordon-regularity.tm#rg:prop:reduction>.
-    Suppose that for <math|t<rsub|g>\<leqslant\>t\<leqslant\>u> the process
-    <math|<around|\<langle\>|\<cal-V\><rsub|u><around|(|\<Phi\><rsub|u>|)>,P<rsub|u,t>*k|\<rangle\>>-<big|int><rsub|t><rsup|u>b<rsub|r><around|(|t,k|)>*\<mathd\>r>
-    is a martingale in <math|u>, with <math|<big|int><rsub|t><rsup|\<infty\>>\<bbb-E\><around|\||b<rsub|r><around|(|t,k|)>|\|>*\<mathd\>r\<less\>\<infty\>>.
-    Then
+    <math|P<rsub|u,t>> be the propagator of the reference (<hlink|[SG,
+    Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R> and the proof of
+    <hlink|[REG, Proposition<nbsp>7.1]|sine-gordon-regularity.tm#rg:prop:reduction>),
+    and let <math|\<cal-V\>> be a family of maps from fields to
+    distributions. Fix <math|t\<geqslant\>t<rsub|g>>, and let <math|k> range
+    over the <math|\<cal-F\><rsub|t>>-measurable random tests with
+    <math|<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-C\><rsup|2><rsub|t,\<varpi\>>>\<leqslant\>\<kappa\><rsub|0>>
+    almost surely, for a weight <math|\<varpi\>> as in <hlink|[REG,
+    Section<nbsp>6.1]|sine-gordon-regularity.tm#rg:sec:reference>. Suppose
+    that <math|<around|\<langle\>|\<cal-V\><rsub|u><around|(|\<Phi\><rsub|u>|)>,P<rsub|u,t>*k|\<rangle\>>\<in\>L<rsup|1>>
+    for <math|u\<geqslant\>t>, that <math|<around|\<langle\>|\<cal-V\><rsub|u><around|(|\<Phi\><rsub|u>|)>,P<rsub|u,t>*k|\<rangle\>>-<big|int><rsub|t><rsup|u>b<rsub|r><around|(|t,k|)>*\<mathd\>r>
+    is a martingale in <math|u\<geqslant\>t>, and that
+    <math|<big|int><rsub|t><rsup|\<infty\>>\<bbb-E\><around|\||b<rsub|r><around|(|t,k|)>|\|>*\<mathd\>r\<leqslant\>\<varepsilon\><around|(|t|)>*\<kappa\><rsub|0>>
+    with <math|\<varepsilon\>> independent of <math|k>. Then
 
     <\equation*>
       W<rsub|t><around|(|k|)>=lim<rsub|T\<to\>\<infty\>>\<bbb-E\><around|[|<around|\<langle\>|\<cal-V\><rsub|T><around|(|\<Phi\><rsub|T>|)>,P<rsub|T,t>*k|\<rangle\>>\<mid\>\<cal-F\><rsub|t>|]>=<around|\<langle\>|\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>,k|\<rangle\>>+\<bbb-E\><around*|[|<big|int><rsub|t><rsup|\<infty\>>b<rsub|r><around|(|t,k|)>*\<mathd\>r\<mid\>\<cal-F\><rsub|t>|]>
     </equation*>
 
-    exists in <math|L<rsup|1>>, and <math|W<rsub|s><around|(|k|)>=\<bbb-E\><around|[|W<rsub|t><around|(|P<rsub|t,s>*k|)>\<mid\>\<cal-F\><rsub|s>|]>>
-    for <math|t<rsub|g>\<leqslant\>s\<leqslant\>t>: <math|W> is transported
-    by the curvature of the reference, as the homogeneous part of
-    <hlink|[REG, (7.4)]|sine-gordon-regularity.tm#rg:eq:homogeneous>.
+    exists in <math|L<rsup|1>>, and for <math|t<rsub|g>\<leqslant\>s\<leqslant\>t>
+    and <math|\<cal-F\><rsub|s>>-measurable tests <math|k>,
+    <math|W<rsub|s><around|(|k|)>=\<bbb-E\><around|[|W<rsub|t><around|(|P<rsub|t,s>*k|)>\<mid\>\<cal-F\><rsub|s>|]>>:
+    <math|W> is transported by the curvature of the reference, as the
+    homogeneous part of <hlink|[REG, (7.4)]|sine-gordon-regularity.tm#rg:eq:homogeneous>.
   </lemma>
 
   <\proof>
     The limit and the formula are those of
     Lemma<nbsp><reference|ts:lem:coherent>, applied for fixed <math|t> and
-    <math|k> to the process in <math|u>. For the transport,
-    <math|P<rsub|T,t>*P<rsub|t,s>=P<rsub|T,s>>, so
-    <math|\<bbb-E\><around|[|\<bbb-E\><around|[|<around|\<langle\>|\<cal-V\><rsub|T>,P<rsub|T,t>*P<rsub|t,s>*k|\<rangle\>>\<mid\>\<cal-F\><rsub|t>|]>\<mid\>\<cal-F\><rsub|s>|]>=\<bbb-E\><around|[|<around|\<langle\>|\<cal-V\><rsub|T>,P<rsub|T,s>*k|\<rangle\>>\<mid\>\<cal-F\><rsub|s>|]>>,
-    with the <math|\<cal-F\><rsub|t>>-measurable test <math|P<rsub|t,s>*k>
-    handled by linearity after pulling out indicators, as in the proof of
-    <hlink|[REG, (7.4)]|sine-gordon-regularity.tm#rg:eq:homogeneous>; let
-    <math|T\<to\>\<infty\>>.
+    <math|k> to the process in <math|u>. For <math|s\<leqslant\>t>, the test
+    <math|P<rsub|t,s>*k> is <math|\<cal-F\><rsub|t>>-measurable with
+    <math|<around|\<\|\|\>|P<rsub|t,s>*k|\<\|\|\>><rsub|\<cal-C\><rsup|2><rsub|t,\<varpi\>>>\<leqslant\>\<frak-G\>*\<kappa\><rsub|0>>
+    by <hlink|[REG, Corollary<nbsp>6.4]|sine-gordon-regularity.tm#rg:cor:propagator>,
+    so <math|W<rsub|t><around|(|P<rsub|t,s>*k|)>> is defined, and since
+    <math|P<rsub|T,t>*P<rsub|t,s>=P<rsub|T,s>>, the tower property gives
+    <math|\<bbb-E\><around|[|\<bbb-E\><around|[|<around|\<langle\>|\<cal-V\><rsub|T>,P<rsub|T,t>*P<rsub|t,s>*k|\<rangle\>>\<mid\>\<cal-F\><rsub|t>|]>\<mid\>\<cal-F\><rsub|s>|]>=\<bbb-E\><around|[|<around|\<langle\>|\<cal-V\><rsub|T>,P<rsub|T,s>*k|\<rangle\>>\<mid\>\<cal-F\><rsub|s>|]>>;
+    let <math|T\<to\>\<infty\>>.
   </proof>
 
   <\proposition>
-    <dueto|The force variation at an interacting
+    <dueto|The germ-defined force variation at an interacting
     measure><label|ts:prop:force-interacting>Assume
     Hypothesis<nbsp><reference|ts:hyp:complex>, fix the depth <math|N> with
     <math|L*\<delta\>\<gtr\>1>, and let <math|\<nu\>> be a
     translation-invariant measure at coupling <math|\<lambda\>*g>, with
     <hlink|[REG, Hypothesis<nbsp>2.1]|sine-gordon-regularity.tm#rg:hyp:M>,
-    whose scale filtering lies in the ultraviolet selected class. Then
+    whose scale filtering lies in the ultraviolet selected class on
+    <math|<around|[|t<rsub|g>,\<infty\>|)>>, and with the local moment bound
+    <math|sup<rsub|x>\<bbb-E\>*N<rsub|r,x><around|(|\<Phi\><rsub|r>|)><rsup|2>\<leqslant\>C*r<rsup|2*\<kappa\>>>,
+    <math|r\<geqslant\>t<rsub|g>>, for some
+    <math|\<kappa\>\<less\>L*\<delta\>-1>. Then
     <math|\<cal-V\><rsub|t>=-\<mathD\>\<partial\><rsub|\<lambda\>>U<rsup|\<lambda\>><rsub|t>>
     satisfies the hypothesis of Lemma<nbsp><reference|ts:lem:transported>
     with
 
     <\equation*>
-      b<rsub|r><around|(|t,k|)>=-\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\><rsub|r><around|(|\<Phi\><rsub|r>|)><around|[|P<rsub|r,t>*k|]>-\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r><around|(|\<Phi\><rsub|r>|)><around|[|\<Gamma\><rsub|r>*R<rsub|r>,P<rsub|r,t>*k|]>,
+      b<rsub|r><around|(|t,k|)>=-\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\><rsub|r><around|(|\<Phi\><rsub|r>|)><around|[|P<rsub|r,t>*k|]>-\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r><around|(|\<Phi\><rsub|r>|)><around|[|\<Gamma\><rsub|r>*R<rsub|r>,P<rsub|r,t>*k|]>
     </equation*>
 
-    and, pathwise, <math|<big|int><rsub|t><rsup|\<infty\>><around|\||b<rsub|r><around|(|t,k|)>|\|>*\<mathd\>r\<leqslant\>C*t<rsup|1-L*\<delta\>>*<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-A\><rsub|t>>>,
+    and <math|\<varepsilon\><around|(|t|)>=C*t<rsup|1+\<kappa\>-L*\<delta\>>>,
     with <math|C> depending on <math|<around|(|<around|\||\<lambda\>|\|>+1|)>*<around|\||g|\|>>,
-    <math|\<beta\>> and <math|N>. The resulting <math|W> is the force
-    variation of <math|\<nu\>> along the coupling on the scales
-    <math|t\<geqslant\>t<rsub|g>>. At <math|\<lambda\>=0> it is the bare
-    force <math|F<rsup|<math-up|bare>><rsub|t><around|(|\<Phi\><rsub|t>|)>>
-    of Proposition<nbsp><reference|ts:prop:free>, with <math|P=I> and
+    <math|\<beta\>>, <math|N> and <math|\<varpi\>>. We call the resulting
+    <math|W> the <em|germ-defined force variation> of <math|\<nu\>> on the
+    scales <math|t\<geqslant\>t<rsub|g>>; its identification with
+    <math|\<partial\><rsub|\<lambda\>>F<rsup|\<nu\><around|(|\<lambda\>|)>>>
+    is the ultraviolet identification of Section<nbsp><reference|ts:sec:curve>,
+    and would require control of the Jacobian of <math|R>. At
+    <math|\<lambda\>=0>, <math|W<rsub|t>=-g*\<beta\>*a<rsub|t>*sin
+    <around|(|\<beta\>*\<Phi\><rsub|t>|)>>, the force variation of
+    Proposition<nbsp><reference|ts:prop:free>, with <math|P=I> and
     <math|b=0>.
   </proposition>
 
@@ -1201,67 +1247,85 @@
     </equation*>
 
     By Itô's formula the drift of <math|<around|\<langle\>|\<cal-V\><rsub|u><around|(|\<Phi\><rsub|u>|)>,P<rsub|u,t>*k|\<rangle\>>>
-    is therefore <math|<around|\<langle\>|-\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\><rsub|u>+\<mathD\><rsup|2>U<rsub|u>*\<Gamma\><rsub|u>*\<cal-V\><rsub|u>+\<mathD\>\<cal-V\><rsub|u><around|[|\<Gamma\><rsub|u>*R<rsub|u>|]>,P<rsub|u,t>*k|\<rangle\>>+<around|\<langle\>|\<cal-V\><rsub|u>,\<partial\><rsub|u>*P<rsub|u,t>*k|\<rangle\>>>.
-    Since <math|\<partial\><rsub|u>*P<rsub|u,t>=-\<Gamma\><rsub|u>*\<mathD\><rsup|2>U<rsub|u>*P<rsub|u,t>>
+    is <math|<around|\<langle\>|-\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\><rsub|u>+\<mathD\><rsup|2>U<rsub|u>*\<Gamma\><rsub|u>*\<cal-V\><rsub|u>+\<mathD\>\<cal-V\><rsub|u><around|[|\<Gamma\><rsub|u>*R<rsub|u>|]>,P<rsub|u,t>*k|\<rangle\>>+<around|\<langle\>|\<cal-V\><rsub|u>,\<partial\><rsub|u>*P<rsub|u,t>*k|\<rangle\>>>;
+    <math|P> has finite variation, so there is no covariation term. Since
+    <math|\<partial\><rsub|u>*P<rsub|u,t>=-\<Gamma\><rsub|u>*\<mathD\><rsup|2>U<rsub|u>*P<rsub|u,t>>
     and <math|\<mathD\><rsup|2>U<rsub|u>>, <math|\<Gamma\><rsub|u>> are
     symmetric, the curvature terms cancel, as in
     Proposition<nbsp><reference|ts:prop:force-tangent>, and with
     <math|\<mathD\>\<cal-V\>=-\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U>
     the drift is <math|b<rsub|u><around|(|t,k|)>>. The martingale part is
-    square integrable by the weighted curvature bounds of <hlink|[REG,
-    Lemma<nbsp>6.2]|sine-gordon-regularity.tm#rg:lem:inverse>, summed over a
-    lattice of centres, as in the proof of <hlink|[REG,
-    Proposition<nbsp>7.1]|sine-gordon-regularity.tm#rg:prop:reduction>, and
-    <math|<around|\<langle\>|\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>,k|\<rangle\>>>
-    is integrable by <hlink|[REG, Lemmas<nbsp>6.7\U6.8]|sine-gordon-regularity.tm#rg:lem:fixed>,
-    applied to <math|\<partial\><rsub|\<lambda\>>U> through Cauchy's
-    estimate.
+    square integrable by the weighted curvature bound of
+    Hypothesis<nbsp><reference|ts:hyp:complex>, summed over a lattice of
+    centres as in the proof of <hlink|[REG,
+    Proposition<nbsp>7.1]|sine-gordon-regularity.tm#rg:prop:reduction>, with
+    the local moment bound.
 
-    <em|Bounds.> By Hypothesis<nbsp><reference|ts:hyp:complex> and Cauchy's
-    estimate on the disc <math|<around|\||\<lambda\><rprime|'>-\<lambda\>|\|>\<leqslant\>1>,
-    <math|<around|\||\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\><rsub|r><around|(|\<varphi\>|)><around|[|h|]>|\|>\<leqslant\>C*r<rsup|-L*\<delta\>>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<cal-A\><rsub|r>>>
-    and <math|<around|\<\|\|\>|\<Gamma\><rsub|r>*\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r><around|(|\<varphi\>|)>|\<\|\|\>><rsub|\<cal-A\><rsub|r>\<to\>\<cal-A\><rsub|r>>\<leqslant\>C*e<rsub|N><around|(|r|)>/r>
-    for every field. The propagator bound
-    <math|<around|\<\|\|\>|P<rsub|r,t>*k|\<\|\|\>><rsub|\<cal-A\><rsub|r>>\<leqslant\>\<frak-G\><rsub|N>*<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-A\><rsub|t>>>
-    of <hlink|[SG, Section<nbsp>18]|sine-gordon-full-space.tm#un:eq:R> holds
-    on <math|<around|[|t<rsub|g>,\<infty\>|)>> with a bounded constant
-    (<hlink|[REG, Proposition<nbsp>14.1]|sine-gordon-regularity.tm#rg:prop:large-uv>).
-    In the ultraviolet selected class <math|R=R<rsup|<math-up|sel>>>, and
-    <hlink|[REG, (7.3)]|sine-gordon-regularity.tm#rg:eq:Rsel> gives
+    <em|Bounds.> By <hlink|[REG, Corollary<nbsp>6.4]|sine-gordon-regularity.tm#rg:cor:propagator>
+    on <math|<around|[|t<rsub|g>,\<infty\>|)>> (<hlink|[REG,
+    Proposition<nbsp>14.1]|sine-gordon-regularity.tm#rg:prop:large-uv>),
+    <math|<around|\<\|\|\>|P<rsub|r,t>*k|\<\|\|\>><rsub|\<cal-C\><rsup|2><rsub|r,\<varpi\>>>\<leqslant\>\<frak-G\>*\<kappa\><rsub|0>>
+    pathwise, so <math|<around|\<\|\|\>|\<chi\><rsup|r><rsub|x>*P<rsub|r,t>*k|\<\|\|\>><rsub|\<cal-A\><rsub|r>>\<leqslant\>C*r<rsup|-1>*\<varpi\><around|(|r<rsup|-1/2>*x|)>*\<kappa\><rsub|0>>,
+    and the local moment bound gives <math|\<bbb-E\><around|\<\|\|\>|P<rsub|r,t>*k|\<\|\|\>><rsub|r,\<Phi\><rsub|r>>\<leqslant\>C*r<rsup|\<kappa\>>*\<kappa\><rsub|0>>,
+    the sum over the <math|O<around|(|r|)>> cells per unit area compensating
+    the factor <math|r<rsup|-1>>. In the ultraviolet selected class
+    <math|R=R<rsup|<math-up|sel>>>, and <hlink|[REG,
+    (7.3)]|sine-gordon-regularity.tm#rg:eq:Rsel> gives
     <math|<around|\<\|\|\>|R<rsub|r>|\<\|\|\>><rsub|\<cal-A\><rsup|\<ast\>><rsub|r>>\<leqslant\>C*r<rsup|1-L*\<delta\>>>
-    pathwise. By symmetry, <math|<around|\||\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r><around|[|\<Gamma\><rsub|r>*R<rsub|r>,P<rsub|r,t>*k|]>|\|>=<around|\||<around|\<langle\>|R<rsub|r>,\<Gamma\><rsub|r>*\<mathD\><rsup|2>\<partial\><rsub|\<lambda\>>U<rsub|r>*P<rsub|r,t>*k|\<rangle\>>|\|>\<leqslant\>C*e<rsub|N><around|(|r|)>*r<rsup|-L*\<delta\>>*<around|\<\|\|\>|k|\<\|\|\>><rsub|\<cal-A\><rsub|t>>>.
-    Both terms are <math|O<around|(|r<rsup|-L*\<delta\>>|)>>, integrable
-    since <math|L*\<delta\>\<gtr\>1>.
+    pathwise. By symmetry and Hypothesis<nbsp><reference|ts:hyp:complex>,
+
+    <\equation*>
+      \<bbb-E\><around|\||b<rsub|r><around|(|t,k|)>|\|>\<leqslant\>C*r<rsup|-L*\<delta\>>*\<bbb-E\><around|\<\|\|\>|P<rsub|r,t>*k|\<\|\|\>><rsub|r,\<Phi\><rsub|r>>+C*r<rsup|1-L*\<delta\>>*<frac|e<rsub|N><around|(|r|)>|r>*\<bbb-E\><around|\<\|\|\>|P<rsub|r,t>*k|\<\|\|\>><rsub|r,\<Phi\><rsub|r>>\<leqslant\>C*r<rsup|\<kappa\>-L*\<delta\>>*\<kappa\><rsub|0>,
+    </equation*>
+
+    which is integrable on <math|<around|[|t,\<infty\>|)>> with integral
+    <math|C*t<rsup|1+\<kappa\>-L*\<delta\>>*\<kappa\><rsub|0>>, since
+    <math|\<kappa\>\<less\>L*\<delta\>-1>.
 
     <em|At <math|\<lambda\>=0>.> The reference vanishes, so
-    <math|\<mathD\><rsup|2>U=0>, <math|P=I> and <math|R=0>; at first order in
-    <math|\<lambda\>> it is the Wick cosine up to a constant, which is
-    exactly caloric, so <math|\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\>=0>,
-    and <math|\<cal-V\><rsub|t>=-g*\<beta\>*a<rsub|t>*sin
+    <math|\<mathD\><rsup|2>U=0> and <math|P=I>; in the selected class
+    <math|R=R<rsup|<math-up|sel>>=-\<bbb-E\>*<big|int>\<mathD\>\<cal-D\>=0>,
+    since the field-dependent defect has degree at least
+    <math|L\<geqslant\>2> in the coupling (<hlink|[SG,
+    (17.1)]|sine-gordon-full-space.tm#un:eq:tail>). By the envelope identity,
+    with <math|y=\<varphi\>> at <math|\<lambda\>=0>,
+    <math|\<partial\><rsub|\<lambda\>>U<rsub|t>> is the first coefficient
+    <math|\<cal-A\><rsub|1>=-g*a<rsub|t>*<big|int>cos
+    <around|(|\<beta\>*\<varphi\>|)>> up to a constant (<hlink|[SG,
+    (15.2)]|sine-gordon-full-space.tm#un:eq:coeff> with <math|K<rsub|1>=1>),
+    valid for every <math|\<beta\><rsup|2>\<less\>8*\<pi\>>; and
+    <math|\<mathD\>\<partial\><rsub|\<lambda\>>\<cal-D\>=0> at
+    <math|\<lambda\>=0> by the same degree count. Hence <math|b=0> and
+    <math|W<rsub|t>=\<cal-V\><rsub|t>=-g*\<beta\>*a<rsub|t>*sin
     <around|(|\<beta\>*\<Phi\><rsub|t>|)>>.
   </proof>
 
   Compared with Proposition<nbsp><reference|ts:prop:interacting>, there is no
-  localization, no counterterm, and no moment assumption: in the ultraviolet
-  selected class the drift is bounded deterministically, because the force
-  variation is paired with the remainder only through the curvature, which
-  the reference controls uniformly in the field.
+  localization and no counterterm. The local moment bound and the factor
+  linear in the field remain: above <math|4*\<pi\>> the reference is not
+  controlled uniformly in the field, in either description.
 
-  <paragraph|The coarse scales>The force variation of
+  <paragraph|The coarse scales>The germ-defined force variation of
   Proposition<nbsp><reference|ts:prop:force-interacting> is defined for
-  <math|t\<geqslant\>t<rsub|g>>. The response formula of
-  Proposition<nbsp><reference|ts:prop:force-tangent>, item 3, integrates it
-  over all resolutions <math|r\<leqslant\>s>. Below <math|t<rsub|g>> there is
-  no reference, and the force variation must be continued by the exact
-  transport, <math|\<partial\><rsub|u>*P<rsup|\<nu\>><rsub|u,r>=\<Gamma\><rsub|u>*\<mathD\>F<rsub|u>*P<rsup|\<nu\>><rsub|u,r>>,
-  with the Jacobian of Lemma<nbsp><reference|ts:lem:symmetric>. This is where
-  the coarse scales enter the curve: the transport is controlled when the
-  conditional covariance in<nbsp><eqref|ts:eq:jacobian> is, which is a
-  statement of decay of correlations at the resolution <math|r>. The vector
-  field of Section<nbsp><reference|ts:sec:curve> is then defined without a
-  limit over supports, under this control of the coarse transport and the
-  localization of the martingale representation of <math|G>; neither is
-  proved at large coupling.
+  <math|t\<geqslant\>t<rsub|g>>, transported by the curvature of the
+  reference. The response formula of Proposition<nbsp><reference|ts:prop:force-tangent>,
+  item 3, would integrate it over all resolutions <math|r\<leqslant\>s>, once
+  identified with the force variation of <math|\<nu\>>. Below
+  <math|t<rsub|g>> there is no reference, and the force variation would have
+  to be continued by the exact transport,
+  <math|\<partial\><rsub|u>*P<rsup|\<nu\>><rsub|u,r>=\<Gamma\><rsub|u>*\<mathD\>F<rsub|u>*P<rsup|\<nu\>><rsub|u,r>>,
+  with the Jacobian of Lemma<nbsp><reference|ts:lem:symmetric>: a hybrid, the
+  reference transport above <math|t<rsub|g>> and the exact one below. On the
+  plane the Jacobian is only a bilinear form defined almost surely for each
+  pair of tests, and the exact transport needs an operator-valued version; it
+  is controlled when the conditional covariance
+  in<nbsp><eqref|ts:eq:jacobian> is, a statement of decay of correlations at
+  the resolution <math|r>. With this control, the identification of the force
+  variation, and the localization of the martingale representation of
+  <math|G>, a force-form analogue of the vector
+  field<nbsp><eqref|ts:eq:field> is defined without a limit over supports;
+  its agreement with<nbsp><eqref|ts:eq:field> is not shown, and none of these
+  conditions is proved at large coupling.
 
   <section|What remains open><label|ts:sec:open>
 
@@ -1270,10 +1334,15 @@
     Hypotheses<nbsp><reference|ts:hyp:local>
     and<nbsp><reference|ts:hyp:complex> should be checked in the proofs of
     <hlink|[SG, Sections<nbsp>16\U18]|sine-gordon-full-space.tm#un:lem:gaussian>.
+    The second concerns the coupling derivatives of the Legendre coordinate,
+    which above <math|4*\<pi\>> are controlled only linearly in the field.
 
     <item><strong|Ultraviolet identification of the tangent.> The convergence
     of the exact tangents of the cutoff measures to the germ-defined
-    <math|U<rsup|f>>.
+    <math|U<rsup|f>>, and the identification of the germ-defined force
+    variation of Proposition<nbsp><reference|ts:prop:force-interacting> with
+    the force variation of the measure, which needs control of the Jacobian
+    of the remainder.
 
     <item><strong|Large distances.> The existence of the vector
     field<nbsp><eqref|ts:eq:field> and the differentiability of
@@ -1358,9 +1427,9 @@
     <associate|auto-14|<tuple|7|10>>
     <associate|auto-15|<tuple|8|11>>
     <associate|auto-16|<tuple|9|11>>
-    <associate|auto-17|<tuple|10|12>>
+    <associate|auto-17|<tuple|10|13>>
     <associate|auto-18|<tuple|8|13>>
-    <associate|auto-19|<tuple|5|13>>
+    <associate|auto-19|<tuple|5|14>>
     <associate|auto-2|<tuple|2|2>>
     <associate|auto-3|<tuple|1|2>>
     <associate|auto-4|<tuple|3|4>>
@@ -1369,14 +1438,14 @@
     <associate|auto-7|<tuple|6|8>>
     <associate|auto-8|<tuple|2|8>>
     <associate|auto-9|<tuple|3|8>>
-    <associate|bib-BCG26|<tuple|BCG26|13>>
-    <associate|bib-BHM15|<tuple|BHM15|13>>
-    <associate|bib-CQFT|<tuple|CQFT|13>>
-    <associate|bib-JSW|<tuple|JSW|13>>
-    <associate|bib-Kut89|<tuple|Kut89|13>>
-    <associate|bib-REG|<tuple|REG|13>>
-    <associate|bib-SG|<tuple|SG|13>>
-    <associate|bib-Zam86|<tuple|Zam86|13>>
+    <associate|bib-BCG26|<tuple|BCG26|14>>
+    <associate|bib-BHM15|<tuple|BHM15|14>>
+    <associate|bib-CQFT|<tuple|CQFT|14>>
+    <associate|bib-JSW|<tuple|JSW|14>>
+    <associate|bib-Kut89|<tuple|Kut89|14>>
+    <associate|bib-REG|<tuple|REG|14>>
+    <associate|bib-SG|<tuple|SG|14>>
+    <associate|bib-Zam86|<tuple|Zam86|14>>
     <associate|ts:def:curve|<tuple|6.1|8>>
     <associate|ts:def:metric|<tuple|4.1|5>>
     <associate|ts:def:obs|<tuple|2.1|3>>
@@ -1398,7 +1467,7 @@
     <associate|ts:lem:caloric|<tuple|2.2|3>>
     <associate|ts:lem:coherent|<tuple|2.4|4>>
     <associate|ts:lem:symmetric|<tuple|7.1|10>>
-    <associate|ts:lem:transported|<tuple|7.4|11>>
+    <associate|ts:lem:transported|<tuple|7.4|12>>
     <associate|ts:prop:cos-metric|<tuple|4.3|6>>
     <associate|ts:prop:field-free|<tuple|6.2|8>>
     <associate|ts:prop:fisher|<tuple|4.2|5>>

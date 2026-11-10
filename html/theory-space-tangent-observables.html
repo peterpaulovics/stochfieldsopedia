@@ -100,7 +100,8 @@
         at the level of potentials and with a localized perturbation, with the
         intensive one by force variations, natural in the setting of
         Wilson&ndash;It&ocirc; diffusions, where the force of a filtered
-        measure always has a symmetric Jacobian.</font>
+        measure has a symmetric Jacobian (on the plane, as a
+        conditional-covariance form).</font>
       </p>
     </div>
     <div class="max-toc">
@@ -161,12 +162,19 @@
       <p>
         What changes <span style="margin-left: 5mm"></span> <a href="#auto-15">11</a>
       </p>
-      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>What remains open</font></b>
-        <span style="margin-left: 5mm"></span> <a href="#auto-16">11</a>
+      <p>
+        Force variations of the interacting measures <span style="margin-left: 5mm"></span> <a
+        href="#auto-16">11</a>
+      </p>
+      <p>
+        The coarse scales <span style="margin-left: 5mm"></span> <a href="#auto-17">13</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">12</a>
+        <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-18">13</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-19">14</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="ts:sec:intro"></a>1<span style="margin-left: 1em"></span>Introduction<span style="margin-left: 1em"></span></h2>
@@ -940,8 +948,10 @@ U_t) -
       extended below \(t_g\) by conditional expectation, gives the observable
       and the bound. At \(\lambda = 0\) the first-order part of the reference
       in \(\theta\) is the bare cosine \(- ga_t  \int f \cos (\beta \varphi)\)
-      up to an additive constant (<a href="sine-gordon-regularity.html#rg:lem:bare">[REG, Lemma 6.6]</a>), which is
-      exactly caloric, and \(R = 0\).<span style="margin-left: 1em"></span>\(\Box\)
+      up to an additive constant, by the envelope identity of the Legendre
+      transformation, with \(y = \varphi\) at \(\theta = 0\), and <a href="sine-gordon-full-space.html#un:eq:coeff">[SG,
+      (15.2)]</a> with \(K_1 = 1\), which is exactly caloric, and \(R =
+      0\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
       The vertex observables \(e^{i \gamma \varphi}\) of the working draft on
@@ -1194,8 +1204,8 @@ B_t\), whose force \(F_t\) is a family of maps
       involves no volume and no constant. This is the natural framework for
       local field theories on the plane: the potential, the free energy and
       the relative entropy are extensive and have no infinite-volume limit,
-      while the force, its flow and its fluctuations do ([<a href="#bib-CQFT">CQFT</a>],
-      Lecture 5, Section 9.5).
+      while the force, its flow and its fluctuations are expected to ([<a
+      href="#bib-CQFT">CQFT</a>], Lecture 5, Section 9.5).
     </p>
     <p>
       <div style="display: inline">
@@ -1230,8 +1240,9 @@ C_t^{- 1} - C_t^{-
         <i>a symmetric operator. On the plane the right side of <class style="font-style: normal">(<a
         href="#ts:eq:jacobian">7.2</a>)</class>, tested against local test functions \(h, k\),
         is a symmetric bilinear form defined for every translation-invariant
-        \(\nu\) with <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis 2.1]</a>; we take it as the
-        Jacobian of the force.</i>
+        \(\nu\) with <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis 2.1]</a>, almost surely for
+        each pair \((h, k)\); we take it as the Jacobian of the force. No
+        operator-valued version is asserted.</i>
       </p>
     </div>
     <p style="margin-top: 1em; margin-bottom: 1em">
@@ -1252,8 +1263,9 @@ C_t^{- 1} - C_t^{-
       C_t^{- 1}  (\psi_t - \xi)\) (<a href="sine-gordon-regularity.html#rg:eq:force">[REG, (4.1)]</a>) this is <class
       style="font-style: normal">(<a href="#ts:eq:jacobian">7.2</a>)</class>. On the plane the conditional
       covariance of \(\langle \varphi, C_t^{- 1} h \rangle\) and \(\langle
-      \varphi, C_t^{- 1} k \rangle\) given \(\mathcal{F}_t\) is defined by
-      Hypothesis 2.1 and is symmetric in \((h, k)\).<span style="margin-left: 1em"></span>\(\Box\)
+      \varphi, C_t^{- 1} k \rangle\) given \(\mathcal{F}_t\) is defined by <a
+      href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis 2.1]</a> and is symmetric in \((h, k)\).<span
+      style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
       So the force is always a gradient in the sense of a symmetric Jacobian,
@@ -1261,12 +1273,18 @@ C_t^{- 1} - C_t^{-
       Lagrangian ([<a href="#bib-CQFT">CQFT</a>], Lecture 4, Section 8.5), and formally
       it is the derivative of a potential. On the plane the potential \(V_t =
       - \log \rho_t\) does not exist: it would be the logarithm of a density
-      between mutually singular measures. Only its gradient, and its
-      differences between configurations that agree outside a compact set,
-      survive. The symmetry of the Jacobian is the integrability condition
-      that distinguishes the filterings of measures among general
-      Wilson&ndash;It&ocirc; diffusions, whose forces need not be gradients
-      and whose flows for different covariances need not commute ([<a href="#bib-CQFT">CQFT</a>],
+      of the law of \(\Phi_t\) relative to \(\mu_{Q_t}\), which is not
+      absolutely continuous (mutually singular for ergodic \(\nu \neq
+      \mu_C\)). Only its gradient survives, and its increments along the
+      Cameron&ndash;Martin directions \(\xi \mapsto \xi +\mathfrak{C}_t h\) of
+      the bridge noise, \(h\) compactly supported, under which the law of
+      \(\Phi_t\) is quasi-invariant. Among Wilson&ndash;It&ocirc; diffusions
+      with a martingale force, on a torus, the symmetry of the Jacobian is the
+      integrability condition that makes the force the gradient of a solution
+      of the Polchinski equation, so that the diffusion is a Doob transform
+      and the filtering of a measure; general Wilson&ndash;It&ocirc;
+      diffusions have forces that need not be gradients, and flows for
+      different covariances that need not commute ([<a href="#bib-CQFT">CQFT</a>],
       Lecture 4, Section 8.1).
     </p>
     <p>
@@ -1392,56 +1410,317 @@ r\).
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">interacting germ</td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">scalar defect, localized <a href="sine-gordon-regularity.html#rg:eq:scalar-defect">[REG, (14.2)]</a>-type
           bound (Hypothesis <a href="#ts:hyp:local">5.1</a>)</td>
-          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">gradient of the defect, <a href="sine-gordon-regularity.html#rg:eq:coherence">[REG, (6.2)]</a>, with
-          the propagator bounds of <a href="sine-gordon-regularity.html#rg:cor:propagator">[REG, Corollary 6.4]</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">coupling derivative of the gradient of the defect, with
+          the propagator bounds of <a href="sine-gordon-regularity.html#rg:cor:propagator">[REG, Corollary 6.4]</a> and <a
+          href="sine-gordon-regularity.html#rg:prop:large-uv">[REG, Proposition 14.1]</a></td>
         </tr><tr>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">hypothesis on the reference</td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">position-dependent coupling</td>
-          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">the bounds of <a href="sine-gordon-full-space.html">[SG]</a> for complex coupling of
-          the same modulus</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">bounds on the coupling derivatives of the uniform
+          reference, linear in a local norm of the field (Hypothesis <a href="#ts:hyp:complex">7.3</a>)</td>
         </tr><tr>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; vertical-align: top">large distances</td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">decay of the response to a distant perturbation, limit in
           \(R\)</td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; vertical-align: top">localization of the martingale representation \(Z^G\) of
-          a local observable \(G\)</td>
+          a local observable \(G\), control of the exact transport at coarse
+          scales, and uniqueness</td>
         </tr><tr>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 20%; border-bottom: 1px solid; vertical-align: top">metric</td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; border-bottom: 1px solid; vertical-align: top">\(\text{Cov} (U_s, U_s)\), per unit volume after a
           limit</td>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 37%; border-bottom: 1px solid; vertical-align: top">\(\int_0^s \mathbb{E} | \Sigma_r \delta F_r (0) |^2
-          \mathrm{d} r\), intensive</td>
+          \mathrm{d} r\), intensive, once the force variation is
+          identified</td>
         </tr></tbody>
       </table></font>
     </p>
     <p>
-      In particular, at an interacting measure the germ of the force variation
-      is \(- \mathrm{D} \partial_{\lambda} U^{\lambda}_t\), the coupling
-      derivative of the coherent germ of the force. Its coherence, in the
-      transported sense of item 2, follows the pattern of <a href="sine-gordon-regularity.html#rg:prop:reduction">[REG,
-      Proposition 7.1]</a>: the source is \(\mathrm{D} \partial_{\lambda}
-      \mathcal{D}_t\), bounded as in <a href="sine-gordon-regularity.html#rg:eq:coherence">[REG, (6.2)]</a> by the
-      analyticity of the reference in the coupling, and the coupling to the
-      remainder is \(\mathrm{D}^2 \partial_{\lambda} U_t \Gamma_t R_t\),
-      controlled by the curvature bounds of <a href="sine-gordon-regularity.html#rg:sec:reference">[REG, Section 6.1]</a>.
-      We have not written this argument; it would replace Proposition <a href="#ts:prop:interacting">5.2</a>
-      and Hypothesis <a href="#ts:hyp:local">5.1</a>, and the vector field of Section <a
-      href="#ts:sec:curve">6</a> would be defined directly by item 3 of Proposition <a href="#ts:prop:force-tangent">7.2</a>,
-      without a limit over supports.
+      <div style="display: inline">
+        <a id="auto-16"></a>
+      </div>
+      <h5>Force variations of the interacting measures.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        At an interacting measure the germ of the force variation is
+        \(\mathcal{V}_t = - \mathrm{D} \partial_{\lambda} U^{\lambda}_t\), the
+        coupling derivative of the coherent germ of the force, with the
+        reference \(U^{\lambda} = U^{N, \infty}\) at the uniform coupling
+        \(\lambda g\). No localization is needed. Above \(4 \pi\) the
+        reference force is not bounded uniformly in the field (<a href="sine-gordon-regularity.html#rg:lem:fixed">[REG,
+        Lemma 6.7]</a>), and its coupling derivatives inherit a factor linear
+        in a local norm of the field. We measure it on cells of size \(r^{- 1
+        / 2}\): with the partition of unity \((\chi_x)\) of <a href="sine-gordon-regularity.html#rg:sec:notation">[REG,
+        Section 2]</a>, put \(\chi^r_x = \chi_x (r^{1 / 2} \cdot)\), \(N_{r,
+        x} (\varphi) = r^{1 / 2}  \|w_{r, r^{- 1 / 2} x}
+        \varphi
+\|_{H^{\upsilon}_r}\) with the weights of <a href="sine-gordon-regularity.html#rg:sec:reference">[REG,
+        Section 6.1]</a>, and \(\|h\|_{r, \varphi} = \sum_{x \in \mathbb{Z}^2}
+        (1 + N_{r, x} (\varphi))  \|
+\chi^r_x h\|_{\mathcal{A}_r}\).
+      </div>
     </p>
-    <h2 id="auto-16"><a id="ts:sec:open"></a>8<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Hypothesis <class style="font-style: normal">7.3</class>.
+        </strong><i><class style="font-style: normal"><strong>(Coupling derivatives of the
+        reference) </strong></class><a id="ts:hyp:complex"></a>Fix \(\lambda \in \mathbb{R}\)
+        and let \(t_g\) be computed for the coupling \((| \lambda | + 1) 
+        |g|\). For \(r \geqslant t_g\), every field \(\varphi\) and every test
+        \(h\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle | \mathrm{D} \partial_{\lambda} \mathcal{D}_r
+          (\varphi) [h] | \leqslant Cr^{-
+L \delta}  \|h\|_{r, \varphi},
+          \qquad \| \Gamma_r \mathrm{D}^2
+\partial_{\lambda} U_r (\varphi)
+          h\|_{\mathcal{A}_r} \leqslant C \frac{e_N
+(r)}{r}  \|h\|_{r,
+          \varphi},\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>and the weighted bound of <a href="sine-gordon-regularity.html#rg:lem:inverse">[REG, Lemma 6.2]</a> holds for
+        \(\mathrm{D}^2 \partial_{\lambda} U_r\) with the same factor linear in
+        the local field norm.</i>
+      </p>
+    </div>
+    <p>
+      The motivation is the envelope identity of the Legendre transformation,
+      \(\partial_{\lambda} U_r (\varphi) = (\partial_{\lambda} \mathcal{A})
+      (\chi
+(\varphi))\), together with the homogeneity of degree \(j\) of
+      \(\mathcal{A}_j\) in the coupling. The derivatives in the hypothesis are
+      combinations of derivatives of the coefficients at \(y = \chi
+      (\varphi)\) and of \(\partial_{\lambda} y = - J^{- 1} C_r \mathrm{D}
+      \partial_{\lambda} \mathcal{A}
+(y)\), which is linear in the local field
+      norm above \(4 \pi\) (<a href="sine-gordon-regularity.html#rg:lem:fixed">[REG, Lemma 6.7]</a>); the hypothesis
+      asks that the bounds of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG, Sections 16&ndash;17]</a> and <a
+      href="sine-gordon-regularity.html#rg:lem:inverse">[REG, Lemma 6.2]</a> control these combinations. We have not
+      written this. A shortcut by Cauchy's estimate in a complex coupling does
+      not work: the Legendre coordinate becomes complex, and the phases of the
+      coefficients lose modulus one.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">7.4</class>. </strong><i><class
+        style="font-style: normal"><strong>(Transported coherent germs) </strong></class><a id="ts:lem:transported"></a>Let
+        \(P_{u, t}\) be the propagator of the reference (<a href="sine-gordon-full-space.html#un:eq:R">[SG, Section
+        18]</a> and the proof of <a href="sine-gordon-regularity.html#rg:prop:reduction">[REG, Proposition 7.1]</a>), and let
+        \(\mathcal{V}\) be a family of maps from fields to distributions. Fix
+        \(t \geqslant t_g\), and let \(k\) range over the
+        \(\mathcal{F}_t\)-measurable random tests with
+        \(\|k\|_{\mathcal{C}^2_{t, \varpi}} \leqslant \kappa_0\) almost
+        surely, for a weight \(\varpi\) as in <a href="sine-gordon-regularity.html#rg:sec:reference">[REG, Section 6.1]</a>.
+        Suppose that \(\langle \mathcal{V}_u (\Phi_u), P_{u, t} k \rangle \in
+        L^1\) for \(u \geqslant t\), that \(\langle \mathcal{V}_u (\Phi_u),
+        P_{u, t} k \rangle - \int_t^u b_r (t, k)
+\mathrm{d} r\) is a
+        martingale in \(u \geqslant t\), and that \(\int_t^{\infty} \mathbb{E}
+        |b_r (t, k) | \mathrm{d} r \leqslant \varepsilon
+(t) \kappa_0\) with
+        \(\varepsilon\) independent of \(k\). Then</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle W_t (k) = \lim_{T \to \infty} \mathbb{E} [\langle
+          \mathcal{V}_T (\Phi_T),
+P_{T, t} k \rangle \mid \mathcal{F}_t] =
+          \langle \mathcal{V}_t (\Phi_t), k
+\rangle +\mathbb{E} \left[
+          \int_t^{\infty} b_r (t, k) \mathrm{d} r \mid
+\mathcal{F}_t \right]\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>exists in \(L^1\), and for \(t_g \leqslant s \leqslant t\) and
+        \(\mathcal{F}_s\)-measurable tests \(k\), \(W_s (k) =\mathbb{E} [W_t
+        (P_{t, s} k) \mid \mathcal{F}_s]\): \(W\) is transported by the
+        curvature of the reference, as the homogeneous part of <a href="sine-gordon-regularity.html#rg:eq:homogeneous">[REG,
+        (7.4)]</a>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>The limit and the formula are those of
+      Lemma <a href="#ts:lem:coherent">2.4</a>, applied for fixed \(t\) and \(k\) to the process
+      in \(u\). For \(s \leqslant t\), the test \(P_{t, s} k\) is
+      \(\mathcal{F}_t\)-measurable with \(\|P_{t, s} k\|_{\mathcal{C}^2_{t,
+      \varpi}} \leqslant \mathfrak{G} \kappa_0\) by <a href="sine-gordon-regularity.html#rg:cor:propagator">[REG, Corollary
+      6.4]</a>, so \(W_t (P_{t, s} k)\) is defined, and since \(P_{T, t} P_{t,
+      s} = P_{T, s}\), the tower property gives \(\mathbb{E}
+      [\mathbb{E}[\langle \mathcal{V}_T, P_{T, t} P_{t, s} k \rangle
+      \mid
+\mathcal{F}_t] \mid \mathcal{F}_s] =\mathbb{E} [\langle
+      \mathcal{V}_T, P_{T,
+s} k \rangle \mid \mathcal{F}_s]\); let \(T \to
+      \infty\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">7.5</class>.
+        </strong><i><class style="font-style: normal"><strong>(The germ-defined force variation at
+        an interacting measure) </strong></class><a id="ts:prop:force-interacting"></a>Assume Hypothesis
+        <a href="#ts:hyp:complex">7.3</a>, fix the depth \(N\) with \(L \delta > 1\), and let
+        \(\nu\) be a translation-invariant measure at coupling \(\lambda g\),
+        with <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis 2.1]</a>, whose scale filtering lies in
+        the ultraviolet selected class on \([t_g, \infty)\), and with the
+        local moment bound \(\sup_x \mathbb{E}N_{r, x} (\Phi_r)^2 \leqslant
+        Cr^{2 \kappa}\), \(r \geqslant t_g\), for some \(\kappa < L \delta -
+        1\). Then \(\mathcal{V}_t = - \mathrm{D} \partial_{\lambda}
+        U^{\lambda}_t\) satisfies the hypothesis of Lemma <a href="#ts:lem:transported">7.4</a>
+        with</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle b_r (t, k) = - \mathrm{D} \partial_{\lambda}
+          \mathcal{D}_r (\Phi_r) [P_{r, t}
+k] - \mathrm{D}^2
+          \partial_{\lambda} U_r (\Phi_r) [\Gamma_r R_r, P_{r, t} k]\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>and \(\varepsilon (t) = Ct^{1 + \kappa - L \delta}\), with \(C\)
+        depending on \((| \lambda | + 1)  |g|\), \(\beta\), \(N\) and
+        \(\varpi\). We call the resulting \(W\) the <em>germ-defined force
+        variation</em> of \(\nu\) on the scales \(t \geqslant t_g\); its
+        identification with \(\partial_{\lambda} F^{\nu (\lambda)}\) is the
+        ultraviolet identification of Section <a href="#ts:sec:curve">6</a>, and would
+        require control of the Jacobian of \(R\). At \(\lambda = 0\), \(W_t =
+        - g \beta a_t \sin (\beta \Phi_t)\), the force variation of
+        Proposition <a href="#ts:prop:free">3.2</a>, with \(P = I\) and \(b = 0\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Drift.</em> Along \(\mathrm{d} \Phi_u
+      = \Gamma_u  (- \mathrm{D} U_u (\Phi_u) + R_u) \mathrm{d} u +
+\Sigma_u
+      \mathrm{d} B_u\) (<a href="sine-gordon-regularity.html#rg:eq:R">[REG, (7.1)]</a>), differentiate the defect
+      \(\mathcal{D}= \partial_u U + \frac{1}{2} \text{Tr} (\Gamma \mathrm{D}^2
+      U) -
+\frac{1}{2} \langle \mathrm{D} U, \Gamma \mathrm{D} U \rangle\) in
+      \(\lambda\) and in the field:
+    </p>
+    <center>
+      \(\displaystyle \left( \partial_u + \tfrac{1}{2} \text{Tr} (\Gamma_u
+      \mathrm{D}^2) \right)
+\mathcal{V}_u - \mathrm{D} \mathcal{V}_u [\Gamma_u
+      \mathrm{D} U_u] = -
+\mathrm{D} \partial_{\lambda} \mathcal{D}_u +
+      \mathrm{D}^2 U_u \Gamma_u
+\mathcal{V}_u .\)
+    </center>
+    <p>
+      By It&ocirc;'s formula the drift of \(\langle \mathcal{V}_u (\Phi_u),
+      P_{u, t} k \rangle\) is \(\langle - \mathrm{D} \partial_{\lambda}
+      \mathcal{D}_u + \mathrm{D}^2 U_u
+\Gamma_u \mathcal{V}_u + \mathrm{D}
+      \mathcal{V}_u [\Gamma_u R_u], P_{u, t} k
+\rangle + \langle
+      \mathcal{V}_u, \partial_u P_{u, t} k \rangle\); \(P\) has finite
+      variation, so there is no covariation term. Since \(\partial_u P_{u, t}
+      = - \Gamma_u \mathrm{D}^2 U_u P_{u, t}\) and \(\mathrm{D}^2 U_u\),
+      \(\Gamma_u\) are symmetric, the curvature terms cancel, as in
+      Proposition <a href="#ts:prop:force-tangent">7.2</a>, and with \(\mathrm{D} \mathcal{V}= -
+      \mathrm{D}^2 \partial_{\lambda} U\) the drift is \(b_u (t, k)\). The
+      martingale part is square integrable by the weighted curvature bound of
+      Hypothesis <a href="#ts:hyp:complex">7.3</a>, summed over a lattice of centres as in the
+      proof of <a href="sine-gordon-regularity.html#rg:prop:reduction">[REG, Proposition 7.1]</a>, with the local moment
+      bound.
+    </p>
+    <p>
+      <em>Bounds.</em> By <a href="sine-gordon-regularity.html#rg:cor:propagator">[REG, Corollary 6.4]</a> on \([t_g,
+      \infty)\) (<a href="sine-gordon-regularity.html#rg:prop:large-uv">[REG, Proposition 14.1]</a>), \(\|P_{r, t}
+      k\|_{\mathcal{C}^2_{r, \varpi}} \leqslant \mathfrak{G} \kappa_0\)
+      pathwise, so \(\| \chi^r_x P_{r, t} k\|_{\mathcal{A}_r} \leqslant Cr^{-
+      1} \varpi (r^{- 1 /
+2} x) \kappa_0\), and the local moment bound gives
+      \(\mathbb{E} \|P_{r, t} k\|_{r, \Phi_r} \leqslant Cr^{\kappa}
+      \kappa_0\), the sum over the \(O (r)\) cells per unit area compensating
+      the factor \(r^{- 1}\). In the ultraviolet selected class \(R =
+      R^{\text{sel}}\), and <a href="sine-gordon-regularity.html#rg:eq:Rsel">[REG, (7.3)]</a> gives \(\|R_r
+      \|_{\mathcal{A}^{\ast}_r} \leqslant Cr^{1 - L \delta}\) pathwise. By
+      symmetry and Hypothesis <a href="#ts:hyp:complex">7.3</a>,
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} |b_r (t, k) | \leqslant Cr^{- L \delta}
+      \mathbb{E} \|P_{r, t}
+k\|_{r, \Phi_r} + Cr^{1 - L \delta}  \frac{e_N
+      (r)}{r} \mathbb{E} \|P_{r, t}
+k\|_{r, \Phi_r} \leqslant Cr^{\kappa - L
+      \delta} \kappa_0,\)
+    </center>
+    <p>
+      which is integrable on \([t, \infty)\) with integral \(Ct^{1 + \kappa -
+      L \delta} \kappa_0\), since \(\kappa < L \delta - 1\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>At \(\lambda = 0\).</em> The reference vanishes, so \(\mathrm{D}^2 U
+      = 0\) and \(P = I\); in the selected class \(R = R^{\text{sel}} =
+      -\mathbb{E} \int \mathrm{D} \mathcal{D}= 0\), since the field-dependent
+      defect has degree at least \(L \geqslant 2\) in the coupling (<a href="sine-gordon-full-space.html#un:eq:tail">[SG,
+      (17.1)]</a>). By the envelope identity, with \(y = \varphi\) at
+      \(\lambda = 0\), \(\partial_{\lambda} U_t\) is the first coefficient
+      \(\mathcal{A}_1 = - ga_t  \int \cos (\beta \varphi)\) up to a constant
+      (<a href="sine-gordon-full-space.html#un:eq:coeff">[SG, (15.2)]</a> with \(K_1 = 1\)), valid for every \(\beta^2
+      < 8 \pi\); and \(\mathrm{D} \partial_{\lambda} \mathcal{D}= 0\) at
+      \(\lambda = 0\) by the same degree count. Hence \(b = 0\) and \(W_t
+      =\mathcal{V}_t = - g \beta a_t \sin (\beta \Phi_t)\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      Compared with Proposition <a href="#ts:prop:interacting">5.2</a>, there is no localization and
+      no counterterm. The local moment bound and the factor linear in the
+      field remain: above \(4 \pi\) the reference is not controlled uniformly
+      in the field, in either description.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-17"></a>
+      </div>
+      <h5>The coarse scales.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The germ-defined force variation of Proposition <a href="#ts:prop:force-interacting">7.5</a> is
+        defined for \(t \geqslant t_g\), transported by the curvature of the
+        reference. The response formula of Proposition <a href="#ts:prop:force-tangent">7.2</a>, item
+        3, would integrate it over all resolutions \(r \leqslant s\), once
+        identified with the force variation of \(\nu\). Below \(t_g\) there is
+        no reference, and the force variation would have to be continued by
+        the exact transport, \(\partial_u P^{\nu}_{u, r} = \Gamma_u \mathrm{D}
+        F_u P^{\nu}_{u, r}\), with the Jacobian of Lemma <a href="#ts:lem:symmetric">7.1</a>: a
+        hybrid, the reference transport above \(t_g\) and the exact one below.
+        On the plane the Jacobian is only a bilinear form defined almost
+        surely for each pair of tests, and the exact transport needs an
+        operator-valued version; it is controlled when the conditional
+        covariance in <class style="font-style: normal">(<a href="#ts:eq:jacobian">7.2</a>)</class> is, a statement
+        of decay of correlations at the resolution \(r\). With this control,
+        the identification of the force variation, and the localization of the
+        martingale representation of \(G\), a force-form analogue of the
+        vector field <class style="font-style: normal">(<a href="#ts:eq:field">6.1</a>)</class> is defined
+        without a limit over supports; its agreement with <class style="font-style: normal">(<a
+        href="#ts:eq:field">6.1</a>)</class> is not shown, and none of these conditions is
+        proved at large coupling.
+      </div>
+    </p>
+    <h2 id="auto-18"><a id="ts:sec:open"></a>8<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
     <ol>
       <li>
         <p>
-          <strong>Local coupling.</strong> Hypothesis <a href="#ts:hyp:local">5.1</a> should
-          be checked in the proofs of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG, Sections 16&ndash;18]</a>.
+          <strong>Hypotheses on the reference.</strong> Hypotheses <a href="#ts:hyp:local">5.1</a>
+          and <a href="#ts:hyp:complex">7.3</a> should be checked in the proofs of <a href="sine-gordon-full-space.html#un:lem:gaussian">[SG,
+          Sections 16&ndash;18]</a>. The second concerns the coupling
+          derivatives of the Legendre coordinate, which above \(4 \pi\) are
+          controlled only linearly in the field.
         </p>
       </li>
       <li>
         <p>
           <strong>Ultraviolet identification of the tangent.</strong> The
           convergence of the exact tangents of the cutoff measures to the
-          germ-defined \(U^f\).
+          germ-defined \(U^f\), and the identification of the germ-defined
+          force variation of Proposition <a href="#ts:prop:force-interacting">7.5</a> with the force
+          variation of the measure, which needs control of the Jacobian of the
+          remainder.
         </p>
       </li>
       <li>
@@ -1472,7 +1751,7 @@ r\).
         </p>
       </li>
     </ol>
-    <h2 id="auto-17">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-19">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>

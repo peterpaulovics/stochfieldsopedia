@@ -67,3 +67,28 @@ Addendum (10 November 2026, after audit A4): Section 10.
 SHA256:
   exponential-interaction-uniqueness.tm  35f17fa8ef069c94f85701b6c1e43a398f26bcdfa787ad0b163bffbce0dbffca
   exponential-interaction-uniqueness.pdf dff46526b45c59fdbddca4cb62de9c53e3c99ed5815fe8e4ee1aa07b8748cd8d
+
+Addendum (10 November 2026, after audit A5): Section 11.
+- New blocks written in TeXmacs markup (UTF-8, re-encoded to Cork with
+  tmpatch, round trip and structure checked); references resolve.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; around_pairs.py:
+  only admissible pairs; nbsp.py: 0 missing; three typesetting passes,
+  last two identical, no ?? or [?]; 38 pages; Section 11 pages rendered
+  and inspected.
+- HTML: 2185 formulas render (mathjax-check, no errors); no empty
+  formulas; no dead links.
+- Identities of Lemma 11.11 checked numerically by the subagent on a
+  random 40-site periodic example (round-off level).
+
+SHA256:
+  exponential-interaction-uniqueness.tm  0b13cc7bb618e36bfe62e761a4bab374e6f8e71d6e9c46cfdbe32cf4286069fe
+  exponential-interaction-uniqueness.pdf c0fe403bf35917a0412116f26f467efe63bebb884fb260a80f4fc8e1cb4f86cf
+
+Addendum (10 November 2026, after A6).
+- Checks: scan.py, around_pairs.py, nbsp.py clean; three passes, last two
+  identical, no ?? or [?]; 38 pages. HTML: 2190 formulas render, no dead
+  links.
+
+SHA256:
+  exponential-interaction-uniqueness.tm  fd655817c641bb573b41c3cfa4110332ee9f34d4ed081723788514c346ef332d
+  exponential-interaction-uniqueness.pdf 4de1cfcfccfbad8d63ac7ea38624781ac08c89eb3d1aa41ff160e156e455b1cc

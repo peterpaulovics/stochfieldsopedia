@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>The sine&ndash;Gordon curve in force coordinates</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="favicon-32x32.png" rel="icon"></link>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-back">
+      <a href="index.html">Stochfieldsopedia</a>
+    </div>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+    </div>
+    <table class="title-block" style="margin-bottom: 2em">
+      <tr>
+        <td><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 168.2%"><strong>The sine&ndash;Gordon curve in force
+            coordinates</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 129.7%"><strong>Tangent of the cosine, labels and the
+            integral-curve problem on the plane</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><i>10 November 2026</i></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+    <div style="margin-top: 2em; margin-bottom: 0.5em; margin-left: 60px; margin-right: 60px">
+      <p style="margin-bottom: 0.5em">
+        <font style="font-size: 84.1%"><strong>Abstract</strong></font>
+      </p>
+    </div>
+    <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
+      <p>
+        <font style="font-size: 84.1%">The companion note [<a href="#bib-TSF">TSF</a>] to the paper [<a
+        href="#bib-BCG26">BCG26</a>] describes the space of Euclidean field theories in
+        force coordinates: a theory is filtered along the scales, its force is
+        a stochastic observable, curves of theories are coupled by a common
+        innovation, and the tangent space, the Fisher and coupling metrics,
+        the exponential connection, its labelling of local observables and its
+        curvature are all written in forces. This account applies that
+        geometry to the massive sine&ndash;Gordon model on the plane. At the
+        free field the tangent of the cosine is the sine observable, which is
+        not closed above \(\beta^2 = 4 \pi\), and its scale-indexed metric is
+        computed exactly. The labels of the sine&ndash;Gordon observables by
+        those of the free field are proved in instances from the regularity
+        account and the infinite-volume draft, with counterterms above \(4
+        \pi\). At finite cutoff the sine&ndash;Gordon family is the curve
+        leaving the free field whose force is the coupling times the
+        transported sine observable, which is the Dyson&ndash;Schwinger
+        equation. On the plane we state what is needed to construct this curve
+        as an integral curve without potentials, and compare each ingredient
+        with the available results: the obstacles at large coupling are at
+        coarse scales.</font>
+      </p>
+    </div>
+    <div class="max-toc">
+      <div class="max-toc-title">
+        Contents
+      </div>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">1<span style="margin-left: 1em"></span>Introduction</font></b> <span
+        style="margin-left: 5mm"></span> <a href="#auto-1">1</a>
+      </p>
+      <p>
+        What is proved <span style="margin-left: 5mm"></span> <a href="#auto-2">2</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Setting</font></b> <span style="margin-left: 5mm"></span>
+        <a href="#auto-3">2</a>
+      </p>
+      <p>
+        Notation <span style="margin-left: 5mm"></span> <a href="#auto-4">2</a>
+      </p>
+      <p>
+        The filtering <span style="margin-left: 5mm"></span> <a href="#auto-5">3</a>
+      </p>
+      <p>
+        Observables <span style="margin-left: 5mm"></span> <a href="#auto-6">3</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>The tangent of the
+        cosine</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">3</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>Labels of sine&ndash;Gordon
+        observables</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">4</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The sine&ndash;Gordon
+        curve</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-9">5</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>Existence of the curve on the
+        plane</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-10">5</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">7<span style="margin-left: 1em"></span>Potentials</font></b> <span
+        style="margin-left: 5mm"></span> <a href="#auto-11">7</a>
+      </p>
+      <p>
+        Finite volume <span style="margin-left: 5mm"></span> <a href="#auto-12">7</a>
+      </p>
+      <p>
+        Infinite volume <span style="margin-left: 5mm"></span> <a href="#auto-13">7</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-14">7</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-15">7</a>
+      </p>
+    </div>
+    <h2 id="auto-1"><a id="sgc:sec:intro"></a>1<span style="margin-left: 1em"></span>Introduction<span style="margin-left: 1em"></span></h2>
+    <p>
+      The accounts of this collection on the Dyson&ndash;Schwinger equation
+      (<a href="sine-gordon-ds-fbsde.html">[DS]</a> and the regularity account <a href="sine-gordon-regularity.html">[REG]</a>)
+      analyse the sine&ndash;Gordon measure by a Gaussian filtering: the
+      measure is observed along the heat scales through Gaussian bridges, as a
+      function is observed through its caloric extension, and the observation
+      solves a forward equation whose drift, the force, is a martingale. The
+      companion note [<a href="#bib-TSF">TSF</a>] to the paper [<a href="#bib-BCG26">BCG26</a>]
+      organizes this structure, for a general field theory, as a geometry on
+      the space of theories in which the force is the coordinate:
+    </p>
+    <ul>
+      <li>
+        <p>
+          a theory is a measure, and its coordinate is its force, a stochastic
+          observable with a symmetric Jacobian ([<a href="#bib-TSF">TSF</a>], Section
+          2);
+        </p>
+      </li>
+      <li>
+        <p>
+          a curve of theories is coupled by a common innovation; its
+          derivative is a pair formed by a martingale force variation and the
+          integral of the force variation, and the tangent space consists of
+          local observables, the gradients of scalar tangent observables ([<a
+          href="#bib-TSF">TSF</a>], Section 3);
+        </p>
+      </li>
+      <li>
+        <p>
+          the Fisher metric and the coupling metric are energies of force
+          variations, with scale-indexed versions for tangents that are not
+          closed ([<a href="#bib-TSF">TSF</a>], Section 4);
+        </p>
+      </li>
+      <li>
+        <p>
+          the scale direction is flat; along the couplings the exponential
+          connection labels the local observables of every theory by those of
+          the free field, through a transport of germs with counterterms, and
+          its curvature is quadratic in three-point cumulants ([<a href="#bib-TSF">TSF</a>],
+          Section 5);
+        </p>
+      </li>
+      <li>
+        <p>
+          a Gibbs family is the curve whose force is the coupling times the
+          transported score observable, and this identity is the
+          Dyson&ndash;Schwinger equation ([<a href="#bib-TSF">TSF</a>], Section 6);
+        </p>
+      </li>
+      <li>
+        <p>
+          in infinite volume the construction of such a curve without
+          potentials is a problem with five ingredients ([<a href="#bib-TSF">TSF</a>],
+          Section 7), and potentials are the finite-volume and formal shadows
+          of the forces ([<a href="#bib-TSF">TSF</a>], Section 8).
+        </p>
+      </li>
+    </ul>
+    <p>
+      This account applies that geometry to the massive sine&ndash;Gordon
+      model on the plane. Section <a href="#sgc:sec:setting">2</a> recalls the filtering in the
+      notation of <a href="sine-gordon-regularity.html">[REG]</a> and introduces the sine observable of the
+      free field. Section <a href="#sgc:sec:cosine">3</a> computes the tangent of the cosine at
+      the free field and its metric. Section <a href="#sgc:sec:labels">4</a> gives the labels
+      of the sine&ndash;Gordon observables that are available. Section <a
+      href="#sgc:sec:sg">5</a> identifies the sine&ndash;Gordon family as the parallel
+      curve to the sine observable. Section <a href="#sgc:sec:existence">6</a> states the problem
+      of constructing it on the plane and compares each ingredient with the
+      available results. Section <a href="#sgc:sec:potentials">7</a> describes the potentials of
+      the model.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-2"></a>
+      </div>
+      <h5>What is proved.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The statements at finite cutoff (a Fourier truncation of a torus,
+        finite terminal resolution) are those of [<a href="#bib-TSF">TSF</a>],
+        specialized. At the free field on the plane the tangent of the cosine
+        and its metric are computed exactly (Proposition <a href="#sgc:prop:cos">3.1</a>).
+        The labelled observables of the interacting measures on the plane are
+        proved in the instances of Section <a href="#sgc:sec:labels">4</a> and are otherwise
+        conditional; the integral-curve statements on the plane are formulated
+        as a problem.
+      </div>
+    </p>
+    <h2 id="auto-3"><a id="sgc:sec:setting"></a>2<span style="margin-left: 1em"></span>Setting<span style="margin-left: 1em"></span></h2>
+    <p>
+      <div style="display: inline">
+        <a id="auto-4"></a>
+      </div>
+      <h5>Notation.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        We use the operators of <a href="sine-gordon-regularity.html#rg:sec:notation">[REG, Section 2]</a>: at mass \(m >
+        0\), \(K = m^2 - \Delta\), \(C = K^{- 1}\), \(Q_t = K^{- 1} e^{- K /
+        t}\), \(\Sigma_t = t^{- 1} e^{- K / (2 t)}\), \(\Gamma_t = \Sigma_t^2
+        = \partial_t Q_t\), \(C_t = C - Q_t\), \(J_t = e^{- K / t}\),
+        \(\mathfrak{C}_t = Q_t  (1 - J_t)\), and the Wick factor \(a_t =
+        e^{\beta^2 Q_t (0) / 2}\). The heat time is \(1 / t\): fine scales are
+        \(t \to \infty\). At a finite terminal resolution \(T\), \(C_t\) is
+        replaced by \(C_{t, T} = Q_T - Q_t\). The letter \(g\) denotes the
+        coupling constant of the cosine, and with a superscript or subscript a
+        metric. The note [<a href="#bib-TSF">TSF</a>] uses the notation of [<a href="#bib-BCG26">BCG26</a>];
+        the correspondence is the following. The residual covariance \(S_a\)
+        of [<a href="#bib-TSF">TSF</a>] is unrelated to the sine observable \(S\) below,
+        and the score observable of [<a href="#bib-TSF">TSF</a>] is written
+        \(\mathfrak{s}\) there.
+      </div>
+    </p>
+    <p>
+      <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
+        <tbody><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-top: 1px solid; border-bottom: 1px solid"></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-top: 1px solid; border-bottom: 1px solid">here and in <a href="sine-gordon-regularity.html">[REG]</a></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-top: 1px solid; border-bottom: 1px solid">in [<a href="#bib-TSF">TSF</a>] and [<a href="#bib-BCG26">BCG26</a>]</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">resolution</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(t\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(a\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">reference covariance</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(C\) (\(Q_T\) at finite \(T\))</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(\Sigma\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">noise coefficient</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(\Sigma_t\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(C_a^{1 / 2}\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">covariance profile, rate</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(Q_t\), \(\Gamma_t = \Sigma_t^2\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(Q_a\), \(C_a\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">residual covariance</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(C_t\) or \(C_{t, T}\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(S_a\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(J_t = e^{- K / t}\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(J_t = C^{- 1} Q_t\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(J_a = \Sigma^{- 1} Q_a\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">terminal field, field coordinate</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(\varphi\), \(\Phi_t\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(\Phi\), \(\varphi_a\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">force, innovation</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(F_t\), \(B\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(f_a = F_a (\varphi_a)\), \(W\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">coupling, tangent observable</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(\lambda\), \(U\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left">\(\theta\), \(H\)</td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-bottom: 1px solid">Gaussian measure</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-bottom: 1px solid">\(\mu_Q\)</td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; border-bottom: 1px solid">\(\mu^Q\)</td>
+        </tr></tbody>
+      </table></font>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-5"></a>
+      </div>
+      <h5>The filtering.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Let \(\nu\) be a translation-invariant measure on \(\mathcal{S}'
+        (\mathbb{R}^2)\) with the moment bound <a href="sine-gordon-regularity.html#rg:hyp:M">[REG, Hypothesis
+        2.1]</a>, \(\varphi \sim \nu\), and \(Z\) an independent Gaussian
+        bridge of the scale process. The scale filtering of \(\nu\) is
+        \(\Phi_t = J_t \varphi + Z_t\), the mixture over \(\nu\) of the
+        Gaussian bridges ending at \(\varphi\) (<a href="sine-gordon-regularity.html#rg:sec:filtering">[REG, Definition
+        3.1]</a>), with its own filtration \((\mathcal{F}_t)\). It is a Markov
+        process (<a href="sine-gordon-regularity.html#rg:lem:conditional">[REG, Lemma 3.2]</a>), \(\Phi_0 = 0\) and
+        \(\Phi_{\infty} = \varphi\).
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">2.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(The forward&ndash;backward system
+        on the plane) </strong></class><a id="sgc:prop:fbsde"></a>Let \(\psi_t =\mathbb{E}
+        [\varphi \mid \mathcal{F}_t]\) and</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle F_t = C_t^{- 1}  (\psi_t - \Phi_t) .\)
+        </center></i>
+      </p>
+      <p>
+        <i>There is an \((\mathcal{F}_t)\)-Brownian motion \(B\), the
+        innovation, such that</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="sgc:eq:forward"></a>\(\displaystyle \mathrm{d} \Phi_t =
+          \Gamma_t F_t \mathrm{d} t + \Sigma_t \mathrm{d} B_t,
+\qquad \Phi_0 =
+          0, \)</td>
+          <td align="right">(2.1)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>the force \(F\) is a martingale, and it is the score of the law of
+        \(\Phi_t\) relative to \(\mu_{Q_t}\) in the sense of integration by
+        parts against local tests. Since the filtering is Markov, \(F_t = F_t
+        (\Phi_t)\) for a measurable map \(F_t (\cdot)\), the decoupling
+        field.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>These are <a href="sine-gordon-regularity.html#rg:prop:forward">[REG, Propositions
+      4.2&ndash;4.3 and Lemma 4.4]</a>, and <a href="sine-gordon-regularity.html#rg:lem:conditional">[REG, Lemma 3.2]</a> for
+      the last statement. At finite cutoff it is [<a href="#bib-TSF">TSF</a>],
+      Proposition 2.1.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The equation of the theory, here the Dyson&ndash;Schwinger equation of
+      the sine&ndash;Gordon model, enters only through the averaged terminal
+      value of the martingale \(F\) (<a href="sine-gordon-regularity.html#rg:thm:terminal">[REG, Theorem 5.2]</a>). At
+      finite cutoff by [<a href="#bib-TSF">TSF</a>], Lemma 2.3, and on a torus by <a
+      href="theory-space-tangent-observables.html#ts:lem:symmetric">[TS, Lemma 7.1]</a>, the Jacobian of the force is the symmetric
+      operator
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="sgc:eq:jacobian"></a>\(\displaystyle \mathrm{D} F_t (\xi) =
+        C_t^{- 1}  \text{Cov} (\varphi \mid \Phi_t = \xi)
+C_t^{- 1} - C_t^{-
+        1}, \)</td>
+        <td align="right">(2.2)</td>
+      </tr>
+    </table>
+    <p>
+      and on the plane the right side, tested against local tests, is a
+      symmetric bilinear form, defined almost surely for each pair of tests.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-6"></a>
+      </div>
+      <h5>Observables.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Observables, germs and local observables are those of [<a href="#bib-BCG26">BCG26</a>]
+        (Definitions 1 and 6), recalled in [<a href="#bib-TSF">TSF</a>], Section 2. The
+        free field has exactly caloric germs ([<a href="#bib-TSF">TSF</a>], Example
+        2.2), among which the one we need.
+      </div>
+    </p>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Example <class style="font-style: normal">2.2</class>. </strong><class style="font-style: normal"><strong>(The
+      sine observable) </strong></class><a id="sgc:ex:sine"></a>For \(\nu = \mu_C\), \(F =
+      0\) and \(\Phi_t = X_t = \int_0^t \Sigma_r \mathrm{d} B_r\). The vertex
+      \(a^{(\gamma)}_t e^{i \gamma X_t (x)}\), \(a^{(\gamma)}_t = e^{\gamma^2
+      Q_t (0) / 2}\), is exactly caloric. The <em>sine observable</em> of the
+      free field at coupling \(g\) is
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="sgc:eq:sine0"></a>\(\displaystyle S^0_t (x) = - g \beta a_t
+        \sin (\beta X_t (x)) . \)</td>
+        <td align="right">(2.3)</td>
+      </tr>
+    </table>
+    <p style="margin-bottom: 1em">
+      Smeared against a test function \(h \neq 0\), it is closed in \(L^2\) if
+      and only if \(\beta^2 < 4 \pi\) (as in <a href="theory-space-tangent-observables.html#ts:ex:not-closed">[TS, Example 2.3]</a>,
+      with the sine in place of the exponential; <a href="theory-space-tangent-observables.html#ts:prop:free">[TS, Proposition
+      3.2]</a>); above \(4 \pi\) it is a local observable without a terminal
+      value in \(L^2\).
+    </p>
+    <h2 id="auto-7"><a id="sgc:sec:cosine"></a>3<span style="margin-left: 1em"></span>The tangent of the cosine<span
+    style="margin-left: 1em"></span></h2>
+    <p>
+      By [<a href="#bib-TSF">TSF</a>], Proposition 3.2, at finite cutoff the tangent of
+      a curve \(\nu (\lambda) \propto e^{- V^{\lambda}_T} \mu_{Q_T}\) under a
+      common noise is the vertical force variation \(\delta^v F = - \mathrm{D}
+      U\), the gradient of the tangent observable \(U_t (\Phi_t) =\mathbb{E}
+      [\partial_{\lambda} V^{\lambda}_T (\Phi_T) \mid
+\mathcal{F}_t]\), and
+      the Fisher metric is its energy ([<a href="#bib-TSF">TSF</a>], Proposition 4.1).
+      On the plane both are taken per unit volume, and when the tangent is not
+      closed the geometry is the family of metrics truncated at resolution
+      \(s\), \(g_s (\delta, \delta) =\mathbb{E} \int_0^s | \Sigma_t \delta^v
+      F_t (0) |^2
+\mathrm{d} t\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">3.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(The cosine at the free field)
+        </strong></class><a id="sgc:prop:cos"></a>On the plane at unit mass, the tangent of
+        the cosine coupling at the free field has vertical variation
+        \(\delta^v F = S^0\), the sine observable <class style="font-style: normal">(<a href="#sgc:eq:sine0">2.3</a>)</class>,
+        and per unit volume</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle g_s (S^0, S^0) = g^2  \int_{\mathbb{R}^2} (\cosh
+          (\beta^2 Q_s (z)) - 1)
+\mathrm{d} z.\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>As \(s \to \infty\) this converges for \(\beta^2 < 4 \pi\), grows
+        like \(\log s\) at \(4 \pi\), and like \(s^{\beta^2 / 4 \pi - 1}\)
+        above.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>At the free field the tangent observable
+      of the coupling \(- \lambda ga_T  \int \cos (\beta \varphi)\) is \(U_t =
+      - ga_t  \int \cos (\beta \varphi)\), independent of \(T\), and \(-
+      \mathrm{D} U_t = S^0_t\); the metric is the variance per unit volume of
+      \(U_s\), computed in <a href="theory-space-tangent-observables.html#ts:prop:cos-metric">[TS, Propositions 3.2 and 4.3]</a>.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The growth exponent is the scaling dimension: in units of length \(s^{-
+      1 / 2}\) it is \(\ell^{2 - 2 \Delta_O}\) with \(\Delta_O = \beta^2 / 4
+      \pi\), as in the general scaling statement of [<a href="#bib-TSF">TSF</a>],
+      Section 4. Above \(4 \pi\) the tangent at the free field has infinite
+      norm in both metrics, and the curve is expected to have infinite length,
+      and finite length up to each resolution \(s\).
+    </p>
+    <p>
+      The same happens to the distance of the synchronous coupling ([<a href="#bib-TSF">TSF</a>],
+      (4.3)). For two measures coupled synchronously (<a href="sine-gordon-regularity.html#rg:prop:coupling">[REG,
+      Proposition 11.6]</a>, which also proves that the forces remain
+      martingales of the joint filtration), the coupling identity <a href="sine-gordon-regularity.html#rg:eq:coupling">[REG,
+      (11.1)]</a> reads \(\mathbb{E} \int_0^T | \Sigma_t (F^1 - F^2)_t (0) |^2
+      \mathrm{d} t = e_T\) per unit volume. With \(T = \infty\) the left side
+      defines an extended pseudometric on the measures whose filterings are
+      strong; the strong property is not established on the plane in general,
+      and the distance between the sine&ndash;Gordon measure and the free
+      field is infinite above \(4 \pi\).
+    </p>
+    <h2 id="auto-8"><a id="sgc:sec:labels"></a>4<span style="margin-left: 1em"></span>Labels of sine&ndash;Gordon
+    observables<span style="margin-left: 1em"></span></h2>
+    <p>
+      The exponential connection labels the local observables of a theory by
+      those of the free field: a free germ \(O^0\) is transported to a theory
+      \(\nu\) by a correction \(\mathcal{K}\) which solves the backward
+      equation of \(\nu\) with source the response of the free germ to the
+      force, in the present notation
+    </p>
+    <center>
+      \(\displaystyle \left( \partial_t + \tfrac{1}{2} \text{Tr} (\Gamma_t
+      \mathrm{D}^2) + \langle
+\Gamma_t F_t, \mathrm{D} \rangle \right)
+      \mathcal{K}_t = - \langle \Gamma_t
+F_t, \mathrm{D} O^0_t \rangle,\)
+    </center>
+    <p>
+      up to an integrable defect, with \(\mathcal{K}\) vanishing at infinite
+      resolution when the source is integrable at fine scales and otherwise
+      equal to a specified counterterm ([<a href="#bib-TSF">TSF</a>], Definition 5.2).
+      The labelled observable is written \(\iota_{\nu} (O^0)\). At fine scales
+      the effective coupling of the sine&ndash;Gordon model is small at every
+      coupling (<a href="sine-gordon-regularity.html#rg:sec:large">[REG, Section 14]</a>), which makes the transport a
+      perturbative problem there. Two instances are proved, and a third is
+      available in a specified form.
+    </p>
+    <ol>
+      <li>
+        <p>
+          <em>The force below \(4 \pi\).</em> For \(\beta^2 < 4 \pi\), in the
+          selected class of <a href="sine-gordon-regularity.html#rg:sec:reduction">[REG, Section 7]</a>, the force of the
+          sine&ndash;Gordon measure is \(\lambda\) times the transport of the
+          bare sine with vanishing correction: by <a href="sine-gordon-regularity.html#rg:lem:bare">[REG, Lemma
+          6.6]</a> and the remainder bound <a href="sine-gordon-regularity.html#rg:eq:Rsel">[REG, (7.3)]</a>, the
+          force minus \(\lambda S^0 (\Phi)\) vanishes at fine scales. Above
+          \(4 \pi\) the Legendre corrections of order \(j \geqslant 2\) do not
+          vanish at fine scales, and the force is the observable of the
+          reference germ \(- \mathrm{D} U_t\), a different labelling.
+        </p>
+      </li>
+      <li>
+        <p>
+          <em>The vertex observables.</em> The working draft on
+          infinite-volume sine&ndash;Gordon measures in the <a href="https://github.com/mgubi/ai-stochfields">ai-stochfields</a>
+          repository constructs the vertex observables \(e^{i \gamma
+          \varphi}\) of the limiting measures from the free germ
+          \(a^{(\gamma)}_t e^{i \gamma \Phi_t}\) with explicit corrections of
+          this type, of first and second order in the coupling and clipped,
+          for \(| \gamma | \beta < 4 \pi\) and further conditions.
+        </p>
+      </li>
+      <li>
+        <p>
+          <em>The sine at every coupling.</em> The same draft constructs, for
+          every coupling and all \(\beta^2 < 8 \pi\) (with further inputs
+          above \(6 \pi\)), the sine observable of the limiting measures, as
+          \((\lambda \beta)^{- 1}\) times their force observable, with the
+          force of its clipped ansatz as germ. Above \(4 \pi\) the Wick sine
+          alone is not a germ: a dipole correction, which does not vanish at
+          fine scales, is part of it.
+        </p>
+      </li>
+    </ol>
+    <p>
+      The labelling is not canonical. When the correction is not integrable at
+      fine scales, a free germ of lower dimension, or a specified counterterm,
+      must be added: the cosine mixes with the identity above \(4 \pi\), and
+      needs a vacuum subtraction; the sine needs the dipole correction above
+      \(4 \pi\); and the vertex of charge \(\gamma\) mixes with the charge
+      \(\gamma \mp \beta\) when \(| \gamma | \beta \geqslant 4 \pi\). The
+      choice of these subtractions is a choice of connection, the analogue of
+      the contact terms of [<a href="#bib-Kut89">Kut89</a>].
+    </p>
+    <h2 id="auto-9"><a id="sgc:sec:sg"></a>5<span style="margin-left: 1em"></span>The sine&ndash;Gordon curve<span
+    style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">5.1</class>.
+        </strong><i><class style="font-style: normal"><strong>(The parallel curve to the sine
+        observable) </strong></class><a id="sgc:prop:parallel"></a>At finite cutoff, on a torus
+        at terminal resolution \(T\), let \(\nu (\lambda) \propto e^{\lambda
+        ga_T  \int \cos (\beta \varphi)} \mu_{Q_T}\) and \(S^{\lambda} =
+        \iota_{\nu (\lambda)} (S^0)\) the transported sine observable,
+        \(S^{\lambda}_t =\mathbb{E}^{\lambda} [- g \beta a_T \sin (\beta
+        \Phi_T) \mid
+\mathcal{F}_t]\). Then</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="sgc:eq:parallel"></a>\(\displaystyle F^{\lambda} = \lambda
+          S^{\lambda}, \)</td>
+          <td align="right">(5.1)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>and the curve is the geodesic of the exponential connection leaving
+        \(\mu_{Q_T}\) with initial velocity the cosine, whose vertical force
+        variation is the sine observable \(S^0\). The identity <class style="font-style: normal">(<a
+        href="#sgc:eq:parallel">5.1</a>)</class>, tested against observables of the past, is the
+        Dyson&ndash;Schwinger equation of \(\nu (\lambda)\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>This is [<a href="#bib-TSF">TSF</a>], Proposition
+      6.1, with the interaction \(- ga_T  \int \cos (\beta \varphi)\), whose
+      negative gradient is \(- g \beta a_T \sin (\beta \varphi)\), the
+      terminal value of \(S^0\) at \(t = T\); at \(\lambda = 0\) the tangent
+      observable is \(U_t = - ga_t  \int \cos (\beta \varphi)\) and \(-
+      \mathrm{D} U_t = S^0_t\) (<a href="theory-space-tangent-observables.html#ts:prop:free">[TS, Proposition 3.2]</a>, on the
+      torus), as on the plane in Proposition <a href="#sgc:prop:cos">3.1</a>. The
+      Dyson&ndash;Schwinger equation in this form is also <a href="sine-gordon-regularity.html#rg:thm:terminal">[REG,
+      Theorem 5.2]</a> at finite cutoff.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      As in [<a href="#bib-TSF">TSF</a>], Section 6, what is parallel to the sine is the
+      force, not the velocity: the vertical velocity at \(\lambda\) is minus
+      the gradient of the transported cosine, which differs from
+      \(S^{\lambda}\) by \(\lambda\) times a conditional covariance. So the
+      sine&ndash;Gordon family is determined by two requirements: its force is
+      the coupling times the transported sine observable, and it starts at the
+      free field.
+    </p>
+    <p>
+      On the plane the transported sine observable has no terminal value above
+      \(4 \pi\), and <class style="font-style: normal">(<a href="#sgc:eq:parallel">5.1</a>)</class> must be read
+      through germs, with a labelling fixed by a choice of counterterms. With
+      the labelling by the germ of the force, as in the third instance of
+      Section <a href="#sgc:sec:labels">4</a>, it holds by construction; with the bare
+      labelling it holds below \(4 \pi\) (first instance). Whether, for a
+      given labelling, the coherent germ of the regularity account is
+      \(\lambda\) times a labelled sine above \(4 \pi\) is a consistency
+      question which we do not address. What is proved is the matching of the
+      regularity account: by <a href="sine-gordon-regularity.html#rg:thm:matching">[REG, Theorem 8.4]</a>, for a solution
+      of the Dyson&ndash;Schwinger equation, the force equals the coherent
+      germ up to a remainder of positive order exactly when the regularized
+      force matches it, and the coherent germ is, at first order, \(\lambda\)
+      times the transported sine.
+    </p>
+    <h2 id="auto-10"><a id="sgc:sec:existence"></a>6<span style="margin-left: 1em"></span>Existence of the curve on the
+    plane<span style="margin-left: 1em"></span></h2>
+    <p>
+      The general problem is [<a href="#bib-TSF">TSF</a>], Problem 7.1. For the
+      sine&ndash;Gordon model it reads as follows.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Problem <class style="font-style: normal">6.1</class>. </strong><i><a id="sgc:prob:curve"></a>Construct,
+        for \(\lambda \in [0, \lambda_{\ast}]\), a coupled curve of
+        translation-invariant measures on the plane with filterings
+        \((\Phi^{\lambda}, F^{\lambda})\), such that</i>
+      </p>
+      <i><ol>
+        <li>
+          <p>
+            \(\nu (0) = \mu_C\);
+          </p>
+        </li>
+        <li>
+          <p>
+            for each \(\lambda\), the record of the filtering lies in the
+            ultraviolet selected class of <a href="sine-gordon-regularity.html#rg:sec:large">[REG, Section 14]</a>: the
+            force is the coherent germ of the reference up to a remainder of
+            positive order;
+          </p>
+        </li>
+        <li>
+          <p>
+            \(\lambda \mapsto (\Phi^{\lambda}, F^{\lambda})\) is
+            differentiable in \(L^2\) per unit volume on every finite scale
+            interval, and its derivative solves the linearized
+            forward&ndash;backward system of [<a href="#bib-TSF">TSF</a>], Definition
+            3.3, with vertical variation minus the gradient of the labelled
+            cosine.
+          </p>
+        </li>
+      </ol></i>
+      <p style="margin-bottom: 1em">
+        <i>No potential, density or free energy is to be used.</i>
+      </p>
+    </div>
+    <p>
+      Whether the coherent germ in item 2 is \(\lambda\) times a labelled
+      sine, for a given labelling, is the separate consistency question of
+      Section <a href="#sgc:sec:sg">5</a>. We list the five ingredients of [<a href="#bib-TSF">TSF</a>],
+      Section 7, with what is available for this model.
+    </p>
+    <ol>
+      <li>
+        <p>
+          <strong>Labelled observables at fine scales.</strong> For every
+          \(\nu\) in the ultraviolet selected class, the labelled sine and
+          cosine exist as coherent germs on \([t_g, \infty)\). Available: the
+          force itself (<a href="sine-gordon-regularity.html#rg:prop:large-uv">[REG, Proposition 14.1]</a>), and the
+          germ-defined force variation of <a href="theory-space-tangent-observables.html#ts:prop:force-interacting">[TS, Proposition 7.5]</a>,
+          under bounds on the coupling derivatives of the reference which are
+          linear in a local norm of the field (<a href="theory-space-tangent-observables.html#ts:hyp:complex">[TS, Hypothesis
+          7.3]</a>) and a local moment bound; and the sine observable of the
+          limiting measures of the ai-stochfields draft, at every coupling,
+          with a specified germ (Section <a href="#sgc:sec:labels">4</a>, third instance),
+          which also covers the vertex observables. Missing: the proof of the
+          bounds of <a href="theory-space-tangent-observables.html#ts:hyp:complex">[TS, Hypothesis 7.3]</a> from the estimates of <a
+          href="sine-gordon-full-space.html#un:lem:gaussian">[SG, Sections 16&ndash;17]</a>.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>A priori bounds in forces.</strong> For each \(\lambda\), a
+          measure whose record is in the ultraviolet selected class.
+          Available: the accumulation points of <a href="sine-gordon-full-space.html#ex:thm:plane">[SG, Theorem
+          13.1]</a>, at every coupling, have this property by <a href="sine-gordon-regularity.html#rg:thm:large">[REG,
+          Theorem 14.3]</a>; but that proof uses the Gibbs density at finite
+          volume. A proof in forces needs a priori bounds on solutions of the
+          forward&ndash;backward system, uniform in the cutoffs and in
+          \(\lambda\): at fine scales they follow from the selection
+          condition, which bounds the remainder deterministically (<a href="sine-gordon-regularity.html#rg:eq:Rsel">[REG,
+          (7.3)]</a>); for the noise of the field equation at every
+          resolution, Nelson's noise observable is dominated in the convex
+          order by a Gaussian, uniformly in the interaction ([<a href="#bib-BCG26">BCG26</a>],
+          Proposition 26; [<a href="#bib-CQFT">CQFT</a>], Lecture 5, Proposition 9.6); at
+          coarse scales a coercivity estimate of the force is missing, and the
+          energy identity of the synchronous coupling with the free field (<a
+          href="sine-gordon-regularity.html#rg:eq:coupling">[REG, (11.1)]</a>) closes only at small coupling.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Ultraviolet identification of the tangent.</strong> Along a
+          curve obtained as a limit of cutoff curves, the derivative is given
+          at finite cutoff by the exact tangent, and its limit must be
+          identified with the labelled cosine of item 1. This is a matching
+          statement for tangents, the analogue of <a href="sine-gordon-regularity.html#rg:sec:matching">[REG, Section
+          8]</a>; it needs control of the Jacobian of the remainder \(R\).
+          Missing.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>The linearized system at coarse scales.</strong> Solvability
+          of the linearized forward&ndash;backward system below \(t_g\), with
+          coefficient the Jacobian <class style="font-style: normal">(<a href="#sgc:eq:jacobian">2.2</a>)</class>,
+          on the plane, with weighted estimates. This needs an operator
+          version of the conditional covariance with decay in space at each
+          resolution: a statement of decay of correlations of the filtered
+          measure. Missing at large coupling.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Uniqueness.</strong> The curve is defined as a selection of
+          solutions, and its differentiability is meaningful where the
+          solution is unique. Available: uniqueness in the selected class for
+          \(| \lambda g| < g_{\ast}\) (<a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>).
+          Missing at large coupling, where it is a statement at coarse scales
+          only.
+        </p>
+      </li>
+    </ol>
+    <p>
+      At small coupling item 5 holds, and item 2 holds through Gibbs measures,
+      not in forces (<a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorems 13.1 and 14.1]</a>); the curve
+      exists pointwise, \(\lambda \mapsto \nu_{\text{SG}} (\lambda)\); its
+      continuity would follow from the closedness of the selected class under
+      limits in \(\lambda\), and its differentiability, items 3 and 4, is not
+      proved. The obstacles at large coupling are items 2, 4 and 5, all at
+      coarse scales; items 1 and 3 are ultraviolet and perturbative in \(|g|
+      t^{- \delta}\). In a proof by continuation in \(\lambda\), item 4 is the
+      non-degeneracy of the linearization and item 2 the a priori bound.
+    </p>
+    <h2 id="auto-11"><a id="sgc:sec:potentials"></a>7<span style="margin-left: 1em"></span>Potentials<span style="margin-left: 1em"></span></h2>
+    <p>
+      <div style="display: inline">
+        <a id="auto-12"></a>
+      </div>
+      <h5>Finite volume.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        On a torus the law of \(\Phi_t\) has a density \(\rho_t\) relative to
+        \(\mu_{Q_t}\) (<a href="sine-gordon-regularity.html#rg:thm:torus">[REG, Theorem 12.1]</a>), and the potential
+        \(V_t = - \log \rho_t\) is defined; the force is \(F_t = - \mathrm{D}
+        V_t\), and every object of this account has the potential form listed
+        in [<a href="#bib-TSF">TSF</a>], Table 8.1: the vertical variation is \(-
+        \mathrm{D} U\) with \(U = \partial_{\lambda} V_t\), the relative
+        entropy \(\mathbb{H} (\nu \mid \mu_C)\) is half the energy of the
+        force (<a href="sine-gordon-regularity.html#rg:eq:follmer">[REG, (4.4)]</a>), and the parallel curve to the sine
+        observable is the Gibbs family \(e^{\lambda ga_T  \int \cos (\beta
+        \varphi)} \mu_{Q_T} / Z (\lambda)\). In this form the companion note
+        <a href="theory-space-tangent-observables.html">[TS]</a> describes the tangent vectors as the tangent
+        observables \(U = \partial_{\lambda} V\), at the level of the
+        potential, and on the plane localizes the perturbation to make them
+        random variables. That description is exact at finite volume and is
+        the shadow of the present one.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-13"></a>
+      </div>
+      <h5>Infinite volume.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        On the plane the law of \(\Phi_t\) is, for ergodic \(\nu \neq \mu_C\),
+        mutually singular with \(\mu_{Q_t}\), and \(V_t\), the partition
+        function, the free energy and the relative entropy are extensive and
+        have no limit: they are formal objects, and only their gradients and
+        specific quantities per unit volume survive ([<a href="#bib-TSF">TSF</a>],
+        Section 8). The specific relative entropy and the pressure of the
+        sine&ndash;Gordon measures are expected to obey the same identities
+        per unit volume, and the Gibbs family to be the parallel curve of
+        Section <a href="#sgc:sec:sg">5</a>, as an integral curve in the sense of Section
+        <a href="#sgc:sec:existence">6</a>; a proof through them would need the variational
+        principle for these measures, which, as far as we know, has not been
+        established above \(4 \pi\).
+      </div>
+    </p>
+    <h2 id="auto-14"><a id="sgc:sec:open"></a>8<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <ol>
+      <li>
+        <p>
+          The items of Section <a href="#sgc:sec:existence">6</a>: the bounds on the coupling
+          derivatives of the reference, a priori bounds in forces at coarse
+          scales, the ultraviolet identification of the tangent, the
+          linearized system at coarse scales, and uniqueness at large
+          coupling.
+        </p>
+      </li>
+      <li>
+        <p>
+          A canonical choice of the labelling connection for the
+          sine&ndash;Gordon observables on the plane, including the mixing of
+          the cosine with the identity and of vertex observables of different
+          charges, and its relation to the contact terms of conformal
+          perturbation theory [<a href="#bib-Kut89">Kut89</a>].
+        </p>
+      </li>
+      <li>
+        <p>
+          The curvature of [<a href="#bib-TSF">TSF</a>], Proposition 5.1, on the plane,
+          per unit volume and at finite resolution, for the two-parameter
+          families of the sine&ndash;Gordon model (the coupling and \(\beta\),
+          or the coupling and the mass), and its behaviour as the resolution
+          increases.
+        </p>
+      </li>
+      <li>
+        <p>
+          The relation between the coupling metric and the Fisher metric along
+          the sine&ndash;Gordon curve, where the Jacobian <class style="font-style: normal">(<a
+          href="#sgc:eq:jacobian">2.2</a>)</class> separates them.
+        </p>
+      </li>
+    </ol>
+    <h2 id="auto-15">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[BCG26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG26"></a> I. Bailleul, I. Chevyrev and M. Gubinelli,
+            <em>Stochastic observables and Wilson&ndash;It&ocirc;
+            diffusions</em>, in preparation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[CQFT]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-CQFT"></a> M. Gubinelli, <em>A constructive introduction to
+            quantum field theory</em>, SISSA lecture notes, 2026, Lectures 4
+            and 5.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DS]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DS"></a> <a href="sine-gordon-ds-fbsde.html"><em>Sine-Gordon: from the
+            Dyson&ndash;Schwinger equation to the FBSDE</em></a>, an account
+            of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Kut89]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Kut89"></a> D. Kutasov, <em>Geometry on the space of conformal
+            field theories and contact terms</em>, Phys. Lett. B 220 (1989),
+            153&ndash;158.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[REG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-REG"></a> <a href="sine-gordon-regularity.html"><em>A regularity theory for Euclidean
+            fields</em></a>, an account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[SG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-SG"></a> <a href="sine-gordon-full-space.html"><em>The massive sine&ndash;Gordon field in
+            full space</em></a>, an account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[TS]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-TS"></a> <a href="theory-space-tangent-observables.html"><em>Theory space and tangent
+            observables</em></a>, a note of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[TSF]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-TSF"></a> <em>Theory space in force coordinates: filtering,
+            tangent observables, metrics and connection</em>, companion note
+            to [<a href="#bib-BCG26">BCG26</a>], in preparation.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>

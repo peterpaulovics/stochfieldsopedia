@@ -108,6 +108,14 @@
     theory space as tangent observables; the metric as a scale-indexed
     quadratic variation whose growth is the scaling dimension; the coupling
     as a curve, conditionally>
+  </cell>>|<row|<cell|<hlink|The sine\UGordon curve in force
+  coordinates|sine-gordon-force-curve.tm>>|<cell|account; sine-Gordon on the
+  plane>|<\cell>
+    <with|par-mode|left|Application of the force-coordinate geometry of
+    theory space (a companion note to the WIDE paper): the tangent of the
+    cosine and its metric, labels of sine-Gordon observables, the sine-Gordon
+    curve as the parallel curve to the sine observable, and what is needed on
+    the plane without potentials>
   </cell>>|<row|<cell|<hlink|Exponential interaction:
   uniqueness|exponential-interaction-uniqueness.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, any
@@ -116,6 +124,14 @@
     observables: comparison principle, matching with the bare germ, the field
     as terminal value of a monotone FBSDE, and uniqueness by a monotone
     coupling, without smallness>
+  </cell>>|<row|<cell|<hlink|The massive exponential field in full
+  space|exponential-full-space.tm>>|<cell|<math|d=2>,
+  <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, any
+  <math|\<lambda\>\<gtr\>0>, <math|m\<gtr\>0>>|<\cell>
+    <with|par-mode|left|Consolidated account on the plane in the FBSDE
+    language and the notation of the full-space accounts: observables,
+    comparison principle, observable equation, monotone uniqueness, the force
+    as the bare germ up to a damped force error, finite scales>
   </cell>>|<row|<cell|<hlink|Scalar Wilson\UFisher
   field|scalar-wilson-fisher.tm>>|<cell|<math|d=3>,
   <math|\<beta\>=<around|(|3+\<varepsilon\>|)>/2>, small
@@ -246,6 +262,28 @@
   diffusions, where the force of a filtered measure always has a symmetric
   Jacobian.
 
+  <subsection*|The sine\UGordon curve in force coordinates>
+
+  The geometry of theory space with the force as coordinate is developed, for
+  a general Euclidean field theory, in a companion note to the paper of
+  Bailleul, Chevyrev and Gubinelli on stochastic observables and Wilson\UItô
+  diffusions. The Gaussian filtering of a measure, its caloric extension,
+  gives a filtration and a forward\Ubackward system whose force is a
+  stochastic observable with a symmetric Jacobian. Curves of theories coupled
+  by a common noise give curves of forces, and their derivatives give the
+  tangent space of local observables, a Fisher metric and a coupling metric,
+  a connection which labels local observables by those of the free field, and
+  a curvature given by three-point cumulants. <hlink|The
+  account|sine-gordon-force-curve.tm> applies it to the sine-Gordon model on
+  the plane: the tangent of the cosine at the free field and its metric, the
+  labels of the sine-Gordon observables, and the sine-Gordon family as the
+  curve leaving the free field parallel to the sine observable, its force
+  being the coupling times the transported sine
+  (<hlink|Proposition<nbsp>5.1|sine-gordon-force-curve.tm#sgc:prop:parallel>).
+  On the plane the account states what is needed to construct this curve
+  without potentials, which appear only as finite-volume or formal objects,
+  and compares each ingredient with the available results.
+
   <subsection*|Uniqueness for the exponential interaction>
 
   <hlink|The account|exponential-interaction-uniqueness.tm> develops, from
@@ -260,6 +298,21 @@
   by a monotone coupling of two solutions driven by the same innovation,
   under an integrability condition of the scale potential against the chaos
   (<hlink|Theorem<nbsp>1.1|exponential-interaction-uniqueness.tm#xp:thm:main>).
+
+  <subsection*|The massive exponential field in full space>
+
+  <hlink|The account|exponential-full-space.tm> consolidates the results on
+  the plane in the forward\Ubackward language and in the notation of the
+  sine\UGordon and fractional quartic full-space accounts, with the bare germ
+  as reference force. Besides the comparison principle, the observable
+  equation and monotone uniqueness, it shows that the force error, the germ
+  of the observation minus the force, is a conditional expectation of a
+  nonnegative defect damped by the force seen at a rooted point; a fractional
+  moment of the damping gives, for every solution of the observable equation
+  and every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, the force as the bare
+  germ up to a relative error that decays after a local random resolution
+  (<hlink|Theorem<nbsp>1.1|exponential-full-space.tm#ef:thm:main>). Existence
+  on the plane is not shown.
 
   <subsection*|The scalar Wilson\UFisher field at small epsilon>
 
@@ -288,6 +341,31 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    massive exponential field in full space|exponential-full-space.tm>>
+
+    A consolidated account of the exponential interaction on the plane, in
+    the FBSDE language of the full-space accounts: the force is the bare germ
+    of the observation up to a damped force error, for every solution of the
+    observable equation and every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|10 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    sine\UGordon curve in force coordinates|sine-gordon-force-curve.tm>>
+
+    The filtering material organized as a geometry on the space of Euclidean
+    theories with the force as coordinate, applied to the sine-Gordon model:
+    the tangent of the cosine, labels of observables, the sine-Gordon family
+    as the curve parallel to the sine observable, and the problem of
+    constructing it on the plane without potentials. The general geometry
+    (curves under a common noise, tangent observables, metrics, connection
+    and curvature) is a companion note to the WIDE paper.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|10 November 2026> \<cdot\>
@@ -527,17 +605,19 @@
     <associate|auto-12|<tuple|?|4>>
     <associate|auto-13|<tuple|?|5>>
     <associate|auto-14|<tuple|?|5>>
-    <associate|auto-15|<tuple|?|7>>
+    <associate|auto-15|<tuple|?|5>>
+    <associate|auto-16|<tuple|?|5>>
+    <associate|auto-17|<tuple|?|8>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
-    <associate|auto-4|<tuple|?|2>>
+    <associate|auto-4|<tuple|?|3>>
     <associate|auto-5|<tuple|?|3>>
     <associate|auto-6|<tuple|?|3>>
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|4>>
-    <associate|bib-BCG26|<tuple|BCG26|7>>
-    <associate|bib-Gub26|<tuple|Gub26|7>>
+    <associate|bib-BCG26|<tuple|BCG26|8>>
+    <associate|bib-Gub26|<tuple|Gub26|8>>
   </collection>
 </references>
 
@@ -589,25 +669,33 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
-      <with|par-left|<quote|1tab>|Uniqueness for the exponential interaction
+      <with|par-left|<quote|1tab>|The sine\UGordon curve in force coordinates
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
-      epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|Uniqueness for the exponential interaction
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|<quote|1tab>|Long-range symplectic fermions
+      <with|par-left|<quote|1tab>|The massive exponential field in full space
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
+      <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
+      epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-14>>
+
+      <with|par-left|<quote|1tab>|Long-range symplectic fermions
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14><vspace|0.2fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15><vspace|0.2fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

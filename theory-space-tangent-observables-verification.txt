@@ -35,3 +35,13 @@ SHA256:
   e09daeb61302bfb6157374abbf13306be0ef75c13ff3e96fae9452527c24528f  theory-space-tangent-observables.tm
   e4858c4b3c1046b8fb4b6adfe07dd7c441a8d39b624f8e7679a4bb58b7a53af9  theory-space-tangent-observables.pdf
   bbc31cdd6c8ec804739787d4810b0fde41b4fabb0f344d2914c1bd95df9ebe0b  index.tm
+
+Addendum (10 November 2026, after audit A2): Section 7 revised.
+- Edits on the decoded text, re-encoded to Cork (round trip and structure
+  checked); scan.py and nbsp.py clean; three passes, last two identical,
+  no ?? or [?]; 14 pages; pages 11-14 rendered and inspected.
+  HTML: mathjax-check without errors, no empty formulas, no dead links.
+
+SHA256:
+  e32fd2bf16a3f163af35afa967302853ac3242a0551d6341baf337fc831c1aea  theory-space-tangent-observables.tm
+  0a07a36e6114ba857b7dd21dfdf85132226e3aff00f05830ab34fa7f73e7bf43  theory-space-tangent-observables.pdf

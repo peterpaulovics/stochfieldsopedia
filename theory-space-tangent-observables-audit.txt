@@ -49,3 +49,40 @@ Citations (Zamolodchikov 1986, Kutasov 1989, Balasubramanian-Heckman-Maloney
 2015, Junnila-Saksman-Webb 2020) checked against the publishers or arXiv.
 Not verified: Hypothesis 5.1 itself (the [SG] estimates with a
 position-dependent coupling), stated as a hypothesis.
+
+Audit A2 (10 November 2026): Section 7, forces instead of potentials.
+One independent referee agent, on the Markdown rendering of the note and
+the sources (REG, SG Part V, CQFT Lectures 4-5). Verified: Lemma 7.1 on the
+torus (posterior exponential family, J_t frak-C_t^{-1} = C_t^{-1}, agreement
+with CQFT Proposition 8.3), Proposition 7.2 (linearized Burgers, transport
+by the curvature, response and metric), the drift formula of Proposition
+7.5 and its case lambda = 0. Findings applied:
+- 1 (gap, likely error) Hypothesis 7.3 (complex coupling) is probably false
+  above 4 pi: the Legendre coordinate becomes complex and the phases lose
+  modulus one; the coupling derivative of chi is linear in the field. The
+  hypothesis is replaced by real field-linear bounds on the coupling
+  derivatives of the reference, motivated by the envelope identity, and a
+  local moment bound (kappa < L delta - 1) is assumed; the bound is now
+  E int |b| <= C t^{1+kappa-L delta}, not pathwise, and "no moment
+  assumption" is withdrawn.
+- 2 the weighted curvature bound for the martingale part is part of the
+  hypothesis.
+- 3 (overclaim) W is the germ-defined force variation, transported by the
+  reference curvature; its identification with the force variation of the
+  measure needs control of the Jacobian of R (Section 8, item 2); the
+  coarse-scale paragraph says the transport is hybrid and the response
+  formula "would" integrate it.
+- 4 Lemma 7.4 stated for F_t-measurable random tests bounded in weighted
+  C^2, with the transport by the tower property.
+- 5 the potential's increments are along Cameron-Martin directions of the
+  bridge noise, not configurations agreeing outside a compact set (the
+  observation is real-analytic); "not absolutely continuous (mutually
+  singular for ergodic nu)".
+- 6 plane Jacobian a.s. for each pair, no operator version; the gradient
+  condition characterizes filterings among Wilson-Ito diffusions with a
+  martingale force on a torus; abstract wording.
+- 8 lambda = 0 by the envelope identity and SG (15.2) (all beta), not REG
+  Lemma 6.6 (below 4 pi); also corrected in Proposition 5.2; R = 0 shown.
+- 9 table: hypothesis, propagator citations, large-distance conditions,
+  metric hedged; "expected to" for the infinite-volume objects.
+Not verified: Hypotheses 5.1 and 7.3 themselves.

@@ -18,6 +18,8 @@ the project, the common notation and the status of each account.
 | Massive sine-Gordon field in full space | `sine-gordon-full-space.tm` | `sine-gordon-audit.txt`, `sine-gordon-verification.txt` |
 | Fractional quartic field: uniqueness from the Dyson–Schwinger equation | `fractional-phi4-ds-uniqueness.tm` | `fractional-phi4-ds-uniqueness-audit.txt`, `fractional-phi4-ds-uniqueness-verification.txt` |
 | Sine-Gordon: from the Dyson–Schwinger equation to the FBSDE | `sine-gordon-ds-fbsde.tm` | `sine-gordon-ds-fbsde-audit.txt`, `sine-gordon-ds-fbsde-verification.txt` |
+| Exponential interaction: uniqueness | `exponential-interaction-uniqueness.tm` | `exponential-interaction-uniqueness-audit.txt`, `exponential-interaction-uniqueness-verification.txt` |
+| The massive exponential field in full space | `exponential-full-space.tm` | `exponential-full-space-audit.txt`, `exponential-full-space-verification.txt` |
 | Scalar Wilson–Fisher field at small ε | `scalar-wilson-fisher.tm` | `scalar-wilson-fisher-audit.txt`, `scalar-wilson-fisher-verification.txt` |
 | Long-range symplectic fermions | `long-range-symplectic-fermions.tm` | `long-range-symplectic-fermions-audit.txt`, `long-range-symplectic-fermions-verification.txt` |
 

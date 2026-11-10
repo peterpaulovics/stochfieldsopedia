@@ -1,0 +1,20 @@
+Verification record: The massive exponential field in full space
+(exponential-full-space.tm)
+
+10 November 2026.
+- Written as UTF-8 TeXmacs markup and encoded to Cork with tmpatch (round
+  trip and structure checked); labels with prefix ef:; no undefined
+  references, no duplicated labels.
+- Checks: no <leq>/<geq>; scan.py: no bare delimiters; around_pairs.py:
+  only admissible pairs; nbsp.py: 0 missing; three typesetting passes,
+  last two identical, no ?? or [?]; 38 pages; all pages rendered and
+  inspected.
+- HTML: 2079 formulas render (mathjax-check, no errors); no empty
+  formulas; no dead internal links; links to other pages of the edition
+  resolve to existing anchors.
+- Links into exponential-interaction-uniqueness.tm (21 labels) and to the
+  sine-Gordon and fractional quartic accounts checked by the referee.
+
+SHA256:
+  exponential-full-space.tm  b8f1f094b0bf3179fb33197a6ee233bd81ea513d2486cfba916cafaeda794692
+  exponential-full-space.pdf edb84750c53d632c98530bfc46ff39961bb6cf83ab88a629d8ee5b206d9ce81b

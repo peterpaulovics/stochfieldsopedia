@@ -150,7 +150,7 @@ response, regulator rate, effective action, constrained free energy,
 force defect, approximate forecast).
 New: kernels of the scale decomposition (Lemma 10.1); constrained free
 energy, with the Wick-renormalized germ as its Gaussian-trial value
-(Proposition 10.2) and the a priori bound (10.4); rooting identity
+(Proposition 10.2) and the a priori bound (10.3); rooting identity
 (Lemma 10.3); rooted fractional moment by a scale decomposition at an
 intermediate resolution, reaching every alpha^2 < 8 pi (Lemma 10.4);
 force sandwich (Theorem 10.5); forecast coordinate (Theorem 10.6);
@@ -187,7 +187,7 @@ confirmed. Findings, all applied:
  9. Lemma 10.4: the case s_* < t (Jensen) restored.
 10. Theorem 10.6: U(c) -> 0 proved by the mass identity and
     ||C_t rho_n||_inf; continuity of DV^n_t from H^1 to L^inf at fixed n.
-11. A priori bound stated once as (10.4) and cited.
+11. A priori bound stated once as (10.3) and cited.
 12. Lemma 10.13 proof: resolution increment (Q_s-Q_t)(0) <= c log(s/t)
     cited; constants absorbed by lowering kappa.
 13. Theorem 1.1 item 6 and the scale table: forecast error small after a
@@ -199,3 +199,75 @@ confirmed. Findings, all applied:
     Lemma 10.3; dictionary with L4 (t^2 vs t, Gamma_t clash).
 Open (stated in the account): pointwise sign of the defect at cutoff
 comparable to the resolution; Hessian lower bound; the plane limit.
+
+Addendum A5 (10 November 2026): Section 11, the dynamic route (backward
+representations and the force on the plane), at the user's request
+("use the Wetterich form and Legendre coordinates to use the FBSDE").
+New: kernel facts and the scale decomposition (11.1) (Lemma 11.1);
+observation potential, a conditional expectation of a nonnegative defect
+along the flow, with exact cancellation of the Wick drift (Prop 11.2);
+Feynman-Kac form of the rooted weight under the Girsanov-rooted measure,
+with killing rate the force seen at the root (Thm 11.3, Cor 11.4);
+Gaussian majorant of the damping, replacing Pitt's inequality by the
+pathwise comparison Phi_s <= Phi_t + W_s - W_t (Prop 11.5); the undamped
+estimate stops exactly at 4 pi (Prop 11.6); fractional moment of the
+damping along the resolution (Lemmas 11.7, 11.8) and dynamic UV stability
+for every alpha^2 < 8 pi (Thm 11.9); rooted tail (Lemma 11.10); forecast
+dynamics and Gamma - C = Gamma M C + C M Gamma - C M Gamma M C
+(Lemma 11.11); forecast-coordinate representation at cutoff, with the
+sign of the proposed formula corrected (germ at the forecast minus |F|)
+and the coordinate-change identity (Thm 11.12); the forecast error as
+the integrated observation defect, and the bound by firm
+nonexpansiveness (Prop 11.13); force sandwich on the plane for every
+measure of the uniqueness class (Thm 11.14); local random resolution
+(Lemma 11.15); Conjecture 11.16 (the damping makes Hypothesis 7.2
+automatic), heuristic.
+The mathematics was developed by a subagent (working note), written into
+the account, and audited by one independent referee agent: verdict sound
+with fixes; all core computations re-derived. Findings, all applied:
+ 1. Prop 11.6 proof: kernel near the diagonal missing -(4 pi)^{-1} log t;
+    corrected, growth at alpha^2 = 4 pi stated (logarithmic).
+ 2. Prop 11.2 / Cor 11.4, renormalized case: E_t R_T -> 0 written out
+    (Thm 10.5 at T, Lemma 11.10 for t >= t_0, supermartingale reduction
+    for t < t_0); "almost every z" for the renormalized densities.
+ 3. Lemma 11.10 restricted to the renormalized interaction or T <= n^2.
+ 4. Forecast representation for the renormalized interaction: claim
+    withdrawn (Ito formula for the renormalized forecast not established),
+    listed as open.
+ 5. "the posterior is not associated" -> "not known to be associated".
+ 6. Remark after Thm 11.12: the defect sign of Prop 10.11 stays open;
+    the representation needs neither sign.
+ 7. Prop 11.2: defect named as that of g approximating DV_t in the
+    gradient of the Polchinski equation; L5 sign convention stated.
+ 8. Intro, abstract, Section 11 intro and the plane paragraph: the plane
+    argument also uses the observable equation (bound |F| <= g(Phi),
+    matching of Thm 6.3).
+ 9. "reproduces / localizes Theorem 10.5" -> the force sandwich (10.5)
+    at the observation.
+10. Unsupported threshold 8 pi/(2+theta) before Conjecture 11.16 removed;
+    replaced by the Palm-rooted undamped bound closing exactly below 4 pi
+    (Lemma 7.3).
+11. Thm 11.14: finiteness of M_t on the plane proved; upper bound noted
+    as the last statement of Thm 6.3, valid for all t > 0.
+12. Local consequences: constants C K_theta alpha^{-2 theta} and
+    C K_theta alpha^{-1-2 theta}; cutoff dependence of C stated.
+13. Lemma 11.11: M <= alpha|F| as quadratic forms; step
+    (H^{-1}+C)^{-1} <= H added.
+14. Lemma 11.15 proof: variance of alpha W.
+15. Abstract and intro: "small relative error" made precise (power decay
+    after a local random resolution; t >= m^2).
+16. Cor 11.4: rooted submartingale, rate weighted by r_s.
+17. Lemma 11.8 proof: Gaussian constant /64.
+Open (stated in the account): the forecast representation for the
+renormalized interaction; locality of the force itself (local limit of
+the posteriors); a common effective force on the plane; the rate above
+4 pi; Conjecture 11.16 and the Harnack-type input it needs.
+
+Addendum A6 (10 November 2026): three imprecisions found by the audit of
+the consolidated account exponential-full-space.tm, fixed here as well:
+Theorem 10.12 "for every cutoff" -> at cutoff n for t <= n^2 and for the
+renormalized interaction; Section 9, the convexity remark: the pairing
+with D V_t is nonnegative, so that with the force is nonpositive;
+Proposition 11.6: infinite for the renormalized interaction when
+alpha^2 >= 4 pi. Also: the a priori bound is (10.3) (two mentions in
+addenda A4 corrected).

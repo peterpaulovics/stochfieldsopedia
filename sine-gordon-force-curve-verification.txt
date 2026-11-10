@@ -1,0 +1,22 @@
+Verification record: sine-gordon-force-curve.tm
+
+10 November 2026 (split of theory-space-forces.tm, after audit A2).
+- Written as TeXmacs markup, encoded to Cork with tmpatch (structure
+  checked); the user's display of the force in Proposition 2.1 kept.
+- Checks: no <leq>/<geq>; scan.py and around_pairs.py clean; nbsp.py: 0
+  missing; three typesetting passes in separate processes, last two
+  identical, no ?? or [?]; 7 pages; all pages rendered and inspected.
+- Citations of the general note [TSF] checked against its typeset PDF
+  (../wide/theory-space/theory-space-forces.pdf): Propositions 2.1, 3.2,
+  4.1, 5.1, 6.1, Lemma 2.3, Example 2.2, Definitions 3.3, 5.2, Problem
+  7.1, Table 8.1, (4.3).
+- index.tm: recap row, entry and news item replaced (the pre-split account
+  was never committed); three passes, no unresolved references.
+- HTML (build-html.sh) for the account and index.html: mathjax-check
+  without errors, no empty formulas, no dead links; the old page
+  html/theory-space-forces.html removed.
+
+SHA256:
+  edbb4e39857636054a2b09ce460a57a90c9ee0bb8d906da290e76580fa0b4770  sine-gordon-force-curve.tm
+  5028e11b8791fc3a078707a1c1f2d285978a6245d355ad312680db1351ad7b45  sine-gordon-force-curve.pdf
+  bb1d0a9b95cfca59cb2217ee078a6596cdcc8ac7fd4c3b8aabfec3f3cb8137e5  index.tm

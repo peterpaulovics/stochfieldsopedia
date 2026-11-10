@@ -1,0 +1,70 @@
+Audit record: The massive exponential field in full space
+(exponential-full-space.tm)
+
+History. A consolidated account, written on 10 November 2026 at the
+user's request ("a consolidated note on the exp model in the plane with
+mass using the FBSDE, with notations comparable to the other
+distillations"). It restates, in the common language of the full-space
+accounts (sine-gordon-full-space.tm, Section 2: Q_t, C_t, Sigma_t,
+Qdot_t = Sigma_t^2, regulator R_t, reference force f_t, force error
+e_t = F_t - f_t, control v_t = Sigma_t e_t, reference forecast Y_t,
+Z_t = C_t e_t), the results of the audited account
+exponential-interaction-uniqueness.tm ([EXP], audits A1-A5), with the
+plane results first and the FBSDE throughout. No new mathematical claim.
+Drafted by a subagent from [EXP]; a provenance table mapping every
+numbered result to its source was kept with the draft. Notation changes
+with respect to [EXP]: Gamma_t -> Qdot_t; torus side l -> L; the constant
+L = max(1,4R) of [EXP] Lemma 10.1 -> L_rho; the bare germ as reference
+force f_t = Pi_t = -g_t, so that the force error e_t is the observation
+potential R_t of [EXP] Section 11 and Y_t its explicit forecast; the
+implicit approximate forecast of [EXP] Theorem 10.12 -> Y^natural_t with
+error Z^natural_t; the exponent beta of [EXP] Lemma 10.4 -> varpi.
+
+Audit A1 (10 November 2026), one independent referee agent, on the
+Markdown rendering, the PDF, [EXP] and its audit records, and the
+sine-Gordon full-space account (Section 2). Verdict: sound with fixes; no
+mathematical error in the main line and no statement stronger than its
+source. Verified: Section 3 (Polchinski equation, Girsanov drift,
+backward martingale, forecast identity; signs and direction of
+conditioning against sine-Gordon Section 3); the notation translation
+(Rdot = C^{-1} Qdot C^{-1}, J_t = R_t C_t, d_t log a_t = -alpha^2
+Qdot_t(0)/2, signs of F, f, e, Y, Z); the promoted results Lemma 9.2,
+Proposition 9.4, Corollaries 11.2, 11.4 and the plane Lemmas 10.1-10.3;
+fidelity to [EXP] (all caveats kept: t <= n^2 at cutoff, t >= t_0 on the
+torus and t >= m^2 on the plane, a.e. z, observable equation on the
+plane, non-emptiness not shown, Conjecture 11.5 heuristic); all 21 links
+into [EXP] and the links to the other accounts; bibliography.
+Findings, all applied:
+ 1. Lemma 9.2 restated for the renormalized torus interaction, where it
+    is used (Prop 9.3, Thm 9.5, Cor 9.6).
+ 2. The difference of two forces renamed deltaF (Sections 8, 13), so f
+    is only the reference force.
+ 3. Local letter clashes removed (sample point vs exponent; cylindrical
+    observables and functions; kappa; energy J_T; Y; noise eta).
+ 4. Setting (P) named the observable class, defined once; the uniqueness
+    class (adding Hypothesis 8.2) is contained in it.
+ 5. Abstract: consolidates [EXP]; t >= m^2 in the force-error sentence;
+    "finite-scale and finite-volume results"; Theorem 1.1 retitled
+    "Uniqueness and structure of the massive exponential field on the
+    plane" (no construction is claimed).
+ 6. Sentence after Theorem 1.1: t >= t_0 and t <= n^2 at cutoff.
+ 7. Theorem 14.10: at cutoff n for t_0 <= t <= n^2, and for the
+    renormalized interaction (inherited from [EXP] Theorem 10.12; fixed
+    there too).
+ 8. Section 10 opening: range t_0 <= t <= n^2 on the torus.
+ 9. Theorem 1.1 item 4: the terminal force is Wick ordered relative to
+    the innovation free field (Definition 7.2).
+10. After Theorem 13.3: sign of the pairing stated for D V_t and for the
+    force (inherited; fixed in [EXP] too).
+11. Open problem 6: rate written with epsilon_t on the plane.
+12. Cross-references: Theorem 14.7; Sections 9-11 in the table; pointers
+    for Delta_z and M_t at first use.
+13. Corollary 11.4: t >= max(m^2, t_*(z)) explicit.
+14. Wording: lower bound by the reference force; "infinite ... when
+    alpha^2 >= 4 pi" (inherited; fixed in [EXP] too); "Lectures 4 and 5".
+Open (stated in the account): non-emptiness of the class (no
+construction on the plane); removing the regularity hypothesis; the
+range 4 pi <= alpha^2 < 8 pi (Conjecture 11.5); a common effective force
+on the plane; locality of the force; the rate above 4 pi; the forecast
+representation for the renormalized interaction; beyond translation
+invariance.
