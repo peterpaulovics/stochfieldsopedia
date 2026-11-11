@@ -16,7 +16,18 @@ Verification record: sine-gordon-force-curve.tm
   without errors, no empty formulas, no dead links; the old page
   html/theory-space-forces.html removed.
 
+11 November 2026 (after audit A3).
+- Findings 1-16 applied with tmpatch --check (29 blocks), and t_g written t_{lambda g} in item 4.
+- Checks: no <leq>/<geq>; scan.py and around_pairs.py clean; nbsp.py: 0
+  missing; three typesetting passes in separate processes, last two
+  identical, no ?? or [?]; 8 pages; pages 2-8 rendered and inspected.
+- Cited REG items rechecked: Lemma 6.6, Thms 8.4, 9.3, 14.3, Cor 9.4,
+  Prop 14.1, (7.1), (14.1); labels rg:eq:tg, rg:eq:R, rg:thm:below,
+  rg:sec:uniqueness exist.
+- HTML rebuilt (build-html.sh): mathjax-check without errors, no empty
+  formulas, no dead links. index.tm unchanged (numbers of the cited
+  Proposition 5.1 unchanged).
+
 SHA256:
-  edbb4e39857636054a2b09ce460a57a90c9ee0bb8d906da290e76580fa0b4770  sine-gordon-force-curve.tm
-  5028e11b8791fc3a078707a1c1f2d285978a6245d355ad312680db1351ad7b45  sine-gordon-force-curve.pdf
-  bb1d0a9b95cfca59cb2217ee078a6596cdcc8ac7fd4c3b8aabfec3f3cb8137e5  index.tm
+  b91b952da1b98cccecb20d5fdfd5f9f426264a3889b449e7501c60a1f68a58b3  sine-gordon-force-curve.tm
+  4dd8570ffe8ea1ec018be7bb54deab0a73870c25a1a984f15f73c63dd3cf4a36  sine-gordon-force-curve.pdf

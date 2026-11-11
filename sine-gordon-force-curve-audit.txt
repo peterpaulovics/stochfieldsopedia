@@ -85,3 +85,63 @@ REG/SG/TS numbers cited. Verdict: accept after revisions. Findings applied:
   "A priori bounds in forces"; test function h.
 Nothing of substance from the pre-split account was lost (checked by the
 referee item by item).
+
+Audit A3 (11 November 2026), one independent referee agent, on the
+Markdown rendering of the account and of TSF, REG, TS, SG, DS, and on the
+WIDE text. Verified by hand: notation table and Proposition 2.1 (REG
+Props 4.2-4.3, Lemmas 3.2, 4.4); Jacobian (2.2) (TSF Lemma 2.3, TS Lemma
+7.1); Example 2.2 (exact caloricity; the smeared sine is closed iff
+beta^2 < 4 pi, kernel sinh(beta^2 Q_t)); Proposition 3.1 (U_t, -DU_t =
+S^0_t, covariance g^2 (cosh(beta^2 Q_s) - 1), asymptotics, scaling
+exponent); REG Prop 11.6 and (11.1); the transport equation and its sign;
+instance 1 algebra; mixing thresholds; Proposition 5.1 (signs, F = lambda
+S exactly, velocity formula; TSF Prop 6.1, WIDE Thm 22); Section 6
+citations (REG Prop 14.1, Thm 14.3, Remark 14.4; SG Thms 13.1, 14.1; TS
+Hyp 7.3, Prop 7.5; WIDE Prop 26, Defs 1, 6); Section 7 (REG Thm 12.1,
+(4.4); mutual singularity on the plane); all TSF items cited. Verdict:
+accept after minor revisions; no error in the main computations. Findings
+applied:
+- 1 (error) the synchronous distance is the square root of the energy.
+- 2 the infinite distance between SG and the free field for beta^2 >=
+  4 pi is expected (true at first order by Prop 3.1), not proved.
+- 3 instance 1 stated in the ultraviolet selected class, with Lemma 6.6
+  and (7.3) for t >= t_{lambda g} by REG Prop 14.1; REG Thm 9.3 and Cor
+  9.4 cited for |lambda g| < g_0.
+- 4 the Legendre terms of order j >= 2 are "not shown to vanish" for
+  beta^2 >= 4 pi (bound |lambda g|^j t^{1-j delta}); no lower bound known.
+- 5 REG Thm 8.4 quoted with |lambda g| < g_0(beta); the vacuous "at first
+  order lambda times the transported sine" replaced by: the first-order
+  term is lambda S^0, the higher terms are candidates for
+  lambda(S^lambda - S^0).
+- 6 instance 3: normalization lambda^{-1} F (the draft's coupling is the
+  full coefficient); conditional on external inputs for beta^2 >= 6 pi;
+  instances 2 and 3 marked as given by a working draft not checked here
+  (abstract, Section 4, "What is proved").
+- 7 Problem 6.1 item 1: the local moment bound of TS Prop 7.5 for
+  interacting measures added to "Missing" and to Section 8; the draft's
+  limiting measures not identified with the selected class.
+- 8 item 2: the selection itself in forces is missing (no circularity);
+  depth L delta > 2 for REG Thm 14.3; the synchronous energy identity is
+  used between two solutions with the reference subtracted (REG Section
+  11). The CQFT citation (Lecture 5, Proposition 9.6) was questioned by the
+  referee, who read another copy; checked against
+  lectures-sissa/cqft_lecture_5.pdf: Proposition 9.6 "Sub-Gaussian noise"
+  is correct, unchanged.
+- 9 item 4 missing at every coupling (expected at small coupling from SG
+  Section 18).
+- 10 Section 8 item 3: TSF Prop 5.1 applies to families linear in the
+  couplings; (lambda, beta) needs the general formula.
+- 11 Prop 5.1: Fourier truncation stated; REG Thm 5.2 cited in its torus
+  form via REG Thm 12.1.
+- 12 "minus the gradient"; U extensive and formal on the plane; E^lambda.
+- 13 thresholds written beta^2 >= 4 pi; log divergence at 4 pi noted.
+- 14 notation: delta, t_{lambda g} (REG (14.1)), the reference potential
+  U^ref (U_t in REG), R (REG (7.1)), the ultraviolet selected class, the
+  multiplier lambda of g, V overloaded; |lambda g| t^{-delta};
+  gamma - sgn(gamma) beta.
+- 15 variational principle: not established (in particular for beta^2 >=
+  4 pi).
+- 16 abstract: obstacles specific to large coupling are at coarse scales;
+  ultraviolet items open at every coupling.
+Not verified: the SG estimates behind REG Lemma 6.6, Prop 14.1, Thm
+14.3; the working draft and its external inputs.
