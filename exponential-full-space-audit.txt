@@ -136,3 +136,160 @@ only proved inputs). Findings, all applied:
  8. notation: one normalization of P; sample point removed; N_t, B_s,
     cells, sigma_rho, tau_i renamed;
  9. cosmetic.
+
+Addendum A3 (11 November 2026): restructure after a whole-document
+review, and the torus input proved in the account.
+Review (one independent reviewer agent, reading as a journal referee):
+the mathematics reads as sound, but the account read as the earlier one
+with material appended. The user chose a full restructure and a proof of
+the torus input in the account. Applied: Theorems 1.1 (main: existence,
+uniqueness, convergence; the only boxed result), 1.2 (structure), 1.3 (the
+force on the plane), Remark 1.4; a new Section 2 "The proof in six steps";
+the class defined once (Definition 8.3, Lemma 8.4); kernel and Gaussian
+estimates collected in Section 9 (plane and torus kernel lemmas merged);
+parts reordered (I statement, II filtering, III Dyson-Schwinger and FBSDE,
+IV uniqueness, V existence, VI the force along the resolution, VII finite
+volume and finite scales, VIII open problems); superseded material demoted
+(old Theorem 8.5 -> Remark 10.10, old Proposition 17.5 -> Remark 15.5,
+old Conjecture 11.5 -> open question in Section 23); repeated scope
+statements cut; bibliography alphabetical with an [EXP] entry; typography.
+Not applied, with reasons: Nelson's noise kept as Proposition 6.6 (it has
+a proof); the constant varsigma_rho kept.
+Torus input. A complete, mollifier-free proof of the torus input (T3)
+(force error of the renormalized torus measure, uniformly in the volume:
+Theorem 12.1, Lemmas 12.2-12.10, Proposition 12.5 for the sign, the germ
+bound and the mass identity), developed by a subagent and audited by an
+independent referee (sound, with minor fixes: a false aside on the
+constants as alpha -> 0, continuity bound, a convergence-in-probability
+sentence, a self-contained tail argument, the kernel item for Q_s, the
+"replaced" list reworded, notation), all applied. The constant K_theta is
+independent of lambda, m, L, t, the cutoff and the mollifier. The
+existence proof no longer quotes [EXP]; it rests on Gaussian
+multiplicative chaos, Cameron-Martin, Pitt, Dudley/Borell-TIS and Doob.
+Final audit of the restructured text by one independent referee: sound,
+with fixes; no new mathematics, no statement stronger, no circularity;
+Section 12 re-derived. Findings, all applied: stale citations of the
+dissolved Proposition 18.2 (Lemma 15.6, Theorem 16.2) and of Nelson's
+noise; Remark 15.5 citation; the role of p in Part V; mollifier
+dependence of the Palm lemma in "What is uniform"; torus threshold
+t_0 = max(m^2, 32 L^-2) for the renormalized interaction (Lemma 12.2),
+t_0' for the cutoff statements of Part VII; Corollary 7.4 cited in
+setting (P); Corollary 17.5 from Lemma 12.10; the compact embedding by
+weighted Rellich. Also index.tm: the equivalence is with the
+Dyson-Schwinger equation together with the observable equation.
+Old -> new numbering (earlier addenda A1 and A2 use the old numbers):
+  `ef:sec:results`                                  1 -> 1
+  `ef:thm:main`                                   1.1 -> 1.1
+  `ef:thm:structure`                            (new) -> 1.2
+  `ef:thm:force`                                (new) -> 1.3
+  `ef:rem:finite`                               (new) -> 1.4
+  `ef:sec:roadmap`                              (new) -> 2
+  `ef:sec:language`                                 2 -> 3
+  `ef:hyp:M`                                      2.2 -> 3.2
+  `ef:sec:exact`                                    3 -> 4
+  `ef:sec:filtering`                                4 -> 5
+  `ef:def:filtering`                              4.1 -> 5.1
+  `ef:lem:conditional`                            4.2 -> 5.2
+  `ef:sec:forward`                                  5 -> 6
+  `ef:def:force`                                  5.1 -> 6.1
+  `ef:prop:forward`                               5.2 -> 6.2
+  `ef:prop:martingale`                            5.3 -> 6.3
+  `ef:prop:innovation`                            5.4 -> 6.4
+  `ef:lem:chaos`                                  5.5 -> 6.5
+  `ef:prop:nelson`                               15.5 -> 6.6
+  `ef:sec:terminal`                                 6 -> 7
+  `ef:hyp:DS`                                     6.1 -> 7.1
+  `ef:thm:terminal`                               6.2 -> 7.2
+  `ef:thm:comparison`                             6.3 -> 7.3
+  `ef:cor:sign`                                 (new) -> 7.4
+  `ef:sec:matching`                                 7 -> 8
+  `ef:lem:germ`                                   7.1 -> 8.1
+  `ef:def:obs`                                    7.2 -> 8.2
+  `ef:def:Ow`                                    18.1 -> 8.3
+  `ef:lem:class`                                (new) -> 8.4
+  `ef:thm:matching`                               7.3 -> 8.5
+  `ef:sec:dpd`                                    7.1 -> 8.1
+  `ef:hyp:R`                                      7.4 -> 8.6
+  `ef:thm:dpd`                                    7.5 -> 8.7
+  `ef:sec:damping`                                 10 -> 9
+  `ef:lem:kernel-facts`                           9.1 -> 9.1
+  `ef:lem:kernels`                               10.1 -> 9.2
+  `ef:lem:kernels-torus`                         14.1 -> 9.2
+  `ef:lem:ball`                                  10.2 -> 9.3
+  `ef:lem:damping`                               10.3 -> 9.4
+  `ef:sec:uniqueness`                               8 -> 10
+  `ef:sec:no-integrability`                       8.1 -> 10
+  `ef:prop:coupling`                              8.1 -> 10.1
+  `ef:lem:noint-inputs`                           8.7 -> 10.2
+  `ef:lem:noint-elem`                             8.8 -> 10.3
+  `ef:lem:noint-endpoint`                         8.9 -> 10.4
+  `ef:thm:unique-noint`                          8.10 -> 10.5
+  `ef:cor:unique-noint`                          8.11 -> 10.6
+  `ef:cor:unique`                                 8.6 -> 10.6
+  `ef:sec:integrability`                        (new) -> 10.1
+  `ef:hyp:I`                                      8.2 -> 10.7
+  `ef:lem:L2`                                     8.3 -> 10.8
+  `ef:lem:I`                                      8.4 -> 10.9
+  `ef:thm:unique`                                 8.5 -> 10.10
+  `ef:sec:ex-torus`                                15 -> 11
+  `ef:sec:torus-input`                          (new) -> 12
+  `ef:sec:ex-bounds`                            (new) -> 13
+  `ef:lem:ex-lift`                               16.1 -> 13.1
+  `ef:lem:coulomb`                               15.1 -> 13.2
+  `ef:lem:ex-moments`                            15.2 -> 13.3
+  `ef:lem:ex-tail`                               15.3 -> 13.4
+  `ef:prop:ex-error`                             15.4 -> 13.5
+  `ef:sec:ex-compact`                              16 -> 14
+  `ef:lem:ex-tight`                              16.2 -> 14.1
+  `ef:lem:ex-joint`                              16.3 -> 14.2
+  `ef:prop:ex-pass`                              16.4 -> 14.3
+  `ef:sec:ex-limit`                                17 -> 15
+  `ef:thm:ex-sign`                               17.1 -> 15.1
+  `ef:thm:ex-obs`                                17.2 -> 15.2
+  `ef:prop:ex-ds`                                17.3 -> 15.3
+  `ef:lem:ex-upper`                              17.4 -> 15.4
+  `ef:prop:ex-below`                             17.5 -> 15.5
+  `ef:lem:ex-palm`                               17.6 -> 15.6
+  `ef:prop:ex-above`                             17.7 -> 15.7
+  `ef:sec:ex-class`                                18 -> 16
+  `ef:prop:Ow`                                   18.2 -> 16.1
+  `ef:thm:existence`                             18.3 -> 16.2
+  `ef:thm:convergence`                           18.4 -> 16.3
+  `ef:sec:error`                                    9 -> 17
+  `ef:lem:germ-flow`                              9.2 -> 17.1
+  `ef:prop:obs-potential`                         9.3 -> 17.2
+  `ef:prop:plane-error`                           9.4 -> 17.3
+  `ef:thm:fk`                                     9.5 -> 17.4
+  `ef:cor:flow`                                   9.6 -> 17.5
+  `ef:prop:tree`                                  9.7 -> 17.6
+  `ef:prop:undamped`                              9.8 -> 17.7
+  `ef:sec:sandwich`                                11 -> 18
+  `ef:thm:plane-sandwich`                        11.1 -> 18.1
+  `ef:cor:plane-forecast`                        11.2 -> 18.2
+  `ef:lem:local-resolution`                      11.3 -> 18.3
+  `ef:cor:local`                                 11.4 -> 18.4
+  `ef:cor:unique-force`                         (new) -> 18.5
+  `ef:sec:legendre`                                12 -> 19
+  `ef:prop:effective`                            12.1 -> 19.1
+  `ef:thm:legendre`                              12.2 -> 19.2
+  `ef:prop:bounds`                               12.3 -> 19.3
+  `ef:sec:finite`                                  13 -> 20
+  `ef:def:monotone`                              13.1 -> 20.1
+  `ef:hyp:P`                                     13.2 -> 20.2
+  `ef:thm:finite`                                13.3 -> 20.3
+  `ef:sec:uvs`                                     14 -> 21
+  `ef:prop:variational`                          14.2 -> 21.1
+  `ef:lem:rooting`                               14.3 -> 21.2
+  `ef:thm:sandwich`                              14.4 -> 21.3
+  `ef:thm:dynamic`                               14.5 -> 21.4
+  `ef:lem:tail`                                  14.6 -> 21.5
+  `ef:thm:forecast`                              14.7 -> 21.6
+  `ef:thm:wetterich-int`                         14.8 -> 21.7
+  `ef:thm:wick`                                  14.9 -> 21.8
+  `ef:thm:uvs`                                  14.10 -> 21.9
+  `ef:lem:pathwise`                             14.11 -> 21.10
+  `ef:thm:forecast-rep`                         14.12 -> 21.11
+  `ef:prop:error-defect`                        14.13 -> 21.12
+  `ef:sec:scale`                                   19 -> 22
+  `ef:sec:open`                                    20 -> 23
+  `ef:conj:damping`                              11.5 -> 2

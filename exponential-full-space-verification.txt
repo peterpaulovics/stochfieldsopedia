@@ -29,3 +29,15 @@ Addendum (11 November 2026, after audit A2).
 SHA256:
   exponential-full-space.tm  c37f413cad6c0f2370338509f536ef52b6a7faad105a3904a46d54bbb194ec23
   exponential-full-space.pdf cf93061e98baa0f75557461b38ff6ade25dde81193ad54f43d2d4c26b96757ca
+
+Addendum (11 November 2026, after audit A3).
+- Checks: no <leq>/<geq>; scan.py, around_pairs.py, nbsp.py clean; three
+  typesetting passes, last two identical, no ?? or [?]; 58 pages; all
+  changed pages inspected.
+- HTML: 3516 formulas render (mathjax-check, no errors); no dead links in
+  this page, index.html or exponential-interaction-uniqueness.html.
+- Labels: none removed; ef:thm:main is Theorem 1.1 (main result).
+
+SHA256:
+  exponential-full-space.tm  640755fcf030e170334295db716cfadc72ce67c5cbc6629f61b445472d6b1bf8
+  exponential-full-space.pdf d05174aa352f89a7420a85e4b503345d660c7add1ccaadc9ab868bc552363efb

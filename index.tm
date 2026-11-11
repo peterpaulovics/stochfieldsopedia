@@ -316,8 +316,9 @@
   <math|\<alpha\><rsup|2>\<less\>8*\<pi\>> the periodic torus measures
   converge, without subsequences, to the unique translation-invariant measure
   with a nonpositive force that satisfies the observable equation,
-  equivalently the Dyson\USchwinger equation for every mollifier; the
-  integrability condition of the earlier uniqueness theorem is not needed
+  equivalently with the Dyson\USchwinger equation (for any mollifier)
+  together with the observable equation; the integrability condition of the
+  earlier uniqueness theorem is not needed
   (<hlink|Theorem<nbsp>1.1|exponential-full-space.tm#ef:thm:main>).
   Identification with the measure of Albeverio and Høegh-Krohn is open.
 

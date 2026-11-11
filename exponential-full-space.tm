@@ -14,54 +14,40 @@
   the FBSDE, existence and uniqueness>>
 
   <abstract-data|<\abstract>
-    We consolidate the results of the account <hlink|Uniqueness for the
-    exponential interaction in the plane|exponential-interaction-uniqueness.tm>
-    of this collection on the massive exponential (Høegh-Krohn) interaction
+    For every mass <math|m\<gtr\>0>, coupling <math|\<lambda\>\<gtr\>0> and
+    charge <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, the
+    renormalized Gibbs measures of the exponential interaction
     <math|\<lambda\>*<big|int>:e<rsup|\<alpha\>*\<varphi\>>:*\<mathd\>x> on
-    the plane, for every mass <math|m\<gtr\>0>, every coupling
-    <math|\<lambda\>\<gtr\>0> and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
-    and add two results that are not in that account, an existence theory and
-    a uniqueness proof without integrability hypothesis. The language is that
-    of the field-equation accounts of this collection: revealed field, force
-    and forecast, a reference force with its force error, its control and its
-    contribution to the forecast, and a forward\Ubackward stochastic
-    differential equation along the heat scales. A translation-invariant
-    measure is studied through the stochastic observables of its scale
-    filtering. Under the Dyson\USchwinger equation the force is a nonpositive
-    measure at every scale and the field lies below its innovation free
-    field. The observable form of the equation, equivalent to the matching of
-    the force with the bare germ <math|-\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>,
-    makes the field the terminal value of an FBSDE whose reference force is
-    that germ. For every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, convexity
-    and the damping of the terminal force give uniqueness, by a monotone
-    coupling, among the translation-invariant measures with second moments, a
-    nonpositive force and the observable equation, with no integrability of
-    the scale potential against the chaos. The periodic lifts of the
-    renormalized torus Gibbs measures converge, without subsequences, to the
-    unique such measure, which also satisfies the Dyson\USchwinger equation
-    with every mollifier; the existence proof uses torus inputs from the
-    uniqueness account. Its identification with the infinite-volume measure
-    of Albeverio and Høegh-Krohn is open. For every solution of the
-    observable equation, every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>> and
-    every resolution <math|t\<geqslant\>m<rsup|2>> the force error is
-    nonnegative and at most a relative error <math|\<varepsilon\><rsub|t>> of
-    the germ, which decays like a power of the resolution after a local
-    random resolution: the force seen at a rooted point damps the germ along
-    the resolution, and a fractional moment of the damping reaches the whole
-    subcritical range. The finite-scale and finite-volume results (monotone
-    uniqueness at finite scales, which is model independent, and, on the
-    torus, the effective potential and effective action, the Polchinski and
-    Wetterich equations and ultraviolet stability) are recalled with their
-    caveats.
+    tori converge, without passing to subsequences, to a
+    translation-invariant measure on the plane. It is the only
+    translation-invariant measure with weighted local second moments, a
+    nonpositive force at every heat scale and the observable form of the
+    Dyson\USchwinger equation, and it satisfies the Dyson\USchwinger equation
+    with every mollifier. The measure is studied through the stochastic
+    observables of its scale filtering, as the terminal value of a
+    forward\Ubackward stochastic differential equation. The proofs rest on a
+    comparison principle, a monotone coupling of two solutions driven by the
+    same innovation, in which the bound <math|x*e<rsup|\<alpha\>*x>\<geqslant\>-1/<around|(|e*\<alpha\>|)>>
+    and Fatou's lemma replace any integrability against the chaos, a Coulomb
+    domination of the scale potential, and rooted fractional moments; on the
+    torus, a force sandwich for the renormalized measures, uniform in the
+    volume. Apart from the theory of Gaussian multiplicative chaos and
+    standard Gaussian inequalities, the proofs of existence and uniqueness
+    are self-contained. On the plane the force is the bare germ of the
+    observation up to a relative error that decays like a power of the
+    resolution. The identification with the measure of Albeverio and
+    Høegh-Krohn is open.
   </abstract>>
+
+  <new-page*>
 
   <\table-of-contents|toc>
     <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|I<space|2spc>Statement
     and strategy> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-1><vspace|0.4fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>Results
-    and scope> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>Results>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-2><vspace|0.2fn>
 
     <with|par-left|2tab|What uniqueness means
@@ -78,12 +64,12 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-6>>
 
-    <with|par-left|2tab|Organization <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-7>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>The
+    proof in six steps> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>A
-    common language for the field-equation corpus>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>A
+    common language> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-8><vspace|0.2fn>
 
     <with|par-left|2tab|The germ and the Wick factor
@@ -97,8 +83,8 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-11>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Why
-    the exact scale equation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
+    exact scale equation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-12><vspace|0.2fn>
 
     <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|II<space|2spc>Filtering
@@ -106,182 +92,226 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-13><vspace|0.4fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>The
     filtering> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-14><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Stochastic
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Stochastic
     observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-15><vspace|0.2fn>
+
+    <with|par-left|2tab|Nelson's noise <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-16>>
 
     <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|III<space|2spc>The
     Dyson\USchwinger equation and the FBSDE>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16><vspace|0.4fn>
+    <no-break><pageref|auto-17><vspace|0.4fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>The
     Dyson\USchwinger equation and the comparison principle>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17><vspace|0.2fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Germs,
-    matching and the observable equation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-18><vspace|0.2fn>
 
-    <with|par-left|2tab|The FBSDE in the common language
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Germs,
+    matching and the observable equation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19>>
+    <no-break><pageref|auto-19><vspace|0.2fn>
 
-    <with|par-left|1tab|7.1<space|2spc>The Da Prato\UDebussche regime
+    <with|par-left|2tab|The FBSDE in the common language
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-20>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|IV<space|2spc>Monotone
-    uniqueness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.4fn>
+    <with|par-left|1tab|8.1<space|2spc>The Da Prato\UDebussche regime
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>The
-    monotone FBSDE and uniqueness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Kernel
+    and Gaussian estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-22><vspace|0.2fn>
 
-    <with|par-left|2tab|The monotonicity argument in scale form
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23>>
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|IV<space|2spc>Monotone
+    uniqueness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-23><vspace|0.4fn>
 
-    <with|par-left|1tab|8.1<space|2spc>Uniqueness without the integrability
-    hypothesis <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>The
+    monotone FBSDE and uniqueness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-24><vspace|0.2fn>
 
-    <with|par-left|2tab|What replaced the integrability
+    <with|par-left|2tab|Why no integrability is needed
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-25>>
 
-    <with|par-left|2tab|Hypothesis <no-break><specific|screen|<resize|<move|<with|color|#A0A0FF|->|-0.3em|>|0em||0em|>><reference|ef:hyp:I>
-    itself <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|The monotonicity argument in scale form
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-26>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|V<space|2spc>The
-    force on the plane along the resolution>
+    <with|par-left|1tab|10.1<space|2spc>Integrability against the chaos
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-27><vspace|0.4fn>
+    <no-break><pageref|auto-27>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>The
-    force error along the resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-28><vspace|0.2fn>
-
-    <with|par-left|2tab|Rooting along the flow
+    <with|par-left|2tab|The Coulomb domination
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29>>
+    <no-break><pageref|auto-28>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>A
-    fractional moment of the damping on the plane>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-30><vspace|0.2fn>
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|V<space|2spc>Existence
+    on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29><vspace|0.4fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>The
-    force sandwich on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-31><vspace|0.2fn>
+    torus measures> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-30><vspace|0.2fn>
 
-    <with|par-left|2tab|What is local <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-32>>
+    <with|par-left|2tab|Torus inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-31>>
 
-    <with|par-left|2tab|Heuristic <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>The
+    torus input> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-32><vspace|0.2fn>
+
+    <with|par-left|2tab|The route <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-33>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VI<space|2spc>Finite
-    volume and finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-34><vspace|0.4fn>
+    <with|par-left|2tab|Inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-34>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Effective
-    potential and effective action on the torus>
+    <with|par-left|1tab|12.1<space|2spc>Torus kernels
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-35><vspace|0.2fn>
+    <no-break><pageref|auto-35>>
 
-    <with|par-left|2tab|The torus <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|1tab|12.2<space|2spc>The free fluctuation on the torus
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-36>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Monotone
-    uniqueness at finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-37><vspace|0.2fn>
+    <with|par-left|1tab|12.3<space|2spc>The sign, the germ bound and the mass
+    identity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-37>>
 
-    <with|par-left|2tab|The Legendre form
+    <with|par-left|2tab|The shift property
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-38>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Ultraviolet
-    stability on the torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-39><vspace|0.2fn>
+    <with|par-left|1tab|12.4<space|2spc>Rooting along the flow on a finite
+    horizon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-39>>
 
-    <with|par-left|2tab|The forecast coordinate
+    <with|par-left|1tab|12.5<space|2spc>Proof of Theorem
+    <no-break><specific|screen|<resize|<move|<with|color|#A0A0FF|->|-0.3em|>|0em||0em|>><reference|ef:thm:torus-input>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-40>>
 
-    <with|par-left|2tab|Further results on the torus
+    <with|par-left|2tab|Dependence of the constants
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-41>>
 
-    <with|par-left|2tab|What is uniform <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Where a mollifier enters
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-42>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VII<space|2spc>Existence
-    on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-43><vspace|0.4fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>The
-    torus measures and bounds uniform in the volume>
+    <with|par-left|2tab|What is not needed
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-44><vspace|0.2fn>
+    <no-break><pageref|auto-43>>
 
-    <with|par-left|2tab|Torus inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-45>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Bounds
+    uniform in the volume> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-44><vspace|0.2fn>
 
     <with|par-left|2tab|The Coulomb potential
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-46>>
+    <no-break><pageref|auto-45>>
 
-    <with|par-left|2tab|Nelson's noise <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-47>>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Compactness
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Compactness
     and the filtering of the limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-48><vspace|0.2fn>
+    <no-break><pageref|auto-46><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>The
     limit points> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-47><vspace|0.2fn>
+
+    <with|par-left|2tab|Remarks <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-48>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Existence
+    and convergence> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-49><vspace|0.2fn>
 
-    <with|par-left|2tab|Remarks <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Remark <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-50>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>The
-    class <with|mode|math|\<cal-O\><rsub|w>>, existence and convergence>
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VI<space|2spc>The
+    force along the resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-51><vspace|0.4fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>The
+    force error along the resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-52><vspace|0.2fn>
+
+    <with|par-left|2tab|Rooting along the flow
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-51><vspace|0.2fn>
+    <no-break><pageref|auto-53>>
 
-    <with|par-left|2tab|Remarks <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-52>>
-
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VIII<space|2spc>Scale
-    of regularity and open problems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-53><vspace|0.4fn>
-
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>A
-    scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>The
+    force sandwich on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-54><vspace|0.2fn>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>What
+    <with|par-left|2tab|What is local <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-55>>
+
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VII<space|2spc>Finite
+    volume and finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-56><vspace|0.4fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Effective
+    potential and effective action on the torus>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-57><vspace|0.2fn>
+
+    <with|par-left|2tab|The torus <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-58>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>Monotone
+    uniqueness at finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-59><vspace|0.2fn>
+
+    <with|par-left|2tab|The Legendre form
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-60>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|21<space|2spc>Ultraviolet
+    stability on the torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-61><vspace|0.2fn>
+
+    <with|par-left|2tab|The forecast coordinate
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-62>>
+
+    <with|par-left|2tab|Further results on the torus
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-63>>
+
+    <with|par-left|2tab|What is uniform <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-64>>
+
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|font-size|1.19|color|#8c1c13|VIII<space|2spc>Open
+    problems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-65><vspace|0.4fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|22<space|2spc>A
+    scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-66><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|23<space|2spc>What
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-55><vspace|0.2fn>
+    <no-break><pageref|auto-67><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-56><vspace|0.2fn>
+    <no-break><pageref|auto-68><vspace|0.2fn>
   </table-of-contents>
 
   <part|Statement and strategy><label|part:statement>
 
-  <section|Results and scope><label|ef:sec:results>
+  <section|Results><label|ef:sec:results>
 
   The exponential interaction of Høegh-Krohn<nbsp><cite|AHK74> is the
   Euclidean field on the plane formally given by
@@ -302,173 +332,192 @@
   with <math|\<eta\>> a white noise, integrated by parts against the field: a
   monotone nonlinear equation, since the interaction is convex. By the
   symmetry <math|\<varphi\>\<mapsto\>-\<varphi\>> we take
-  <math|\<alpha\>\<gtr\>0>; the coupling <math|\<alpha\>> plays the role of
+  <math|\<alpha\>\<gtr\>0>; the charge <math|\<alpha\>>, the exponent of the
+  interaction (the coupling being <math|\<lambda\>>), plays the role of
   <math|\<beta\>> in the <hlink|sine\UGordon full-space
   account|sine-gordon-full-space.tm>, and the subcritical range is the same,
   <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>.
 
-  This note consolidates the uniqueness theory of the model on the whole
-  plane, at every <math|\<lambda\>\<gtr\>0> and <math|m\<gtr\>0>, developed
-  in the account <hlink|Uniqueness for the exponential interaction in the
-  plane|exponential-interaction-uniqueness.tm> of this collection, below
-  [<hlink|EXP|exponential-interaction-uniqueness.tm>], and writes it in the
-  language of stochastic observables<nbsp><cite|BCG26> and of
-  forward\Ubackward equations shared by the full-space accounts
-  (Section<nbsp><reference|ef:sec:language>). The plane comes first.
-  Subsection<nbsp><reference|ef:sec:no-integrability> (uniqueness without the
-  integrability hypothesis) and Part<nbsp><reference|part:existence>
-  (existence and convergence of the torus measures) are new to this account
-  and are not in [<hlink|EXP|exponential-interaction-uniqueness.tm>].
-  Everything stated on the plane is proved here, except that the existence
-  theory of Part<nbsp><reference|part:existence> uses the torus inputs
-  (T1)\U(T3) of Section<nbsp><reference|ef:sec:ex-torus>, taken from
-  Part<nbsp><reference|part:finite> and from
-  [<hlink|EXP|exponential-interaction-uniqueness.tm>], which
-  Part<nbsp><reference|part:finite> summarizes. The finite-volume results of
-  [<hlink|EXP|exponential-interaction-uniqueness.tm>] are recalled in
-  Part<nbsp><reference|part:finite>, with their proofs summarized and
-  pointers to the complete ones.
+  This note develops the theory of the model on the whole plane, at every
+  <math|\<lambda\>\<gtr\>0> and <math|m\<gtr\>0>, in the language of
+  stochastic observables<nbsp><cite|BCG26> and of forward\Ubackward equations
+  shared by the full-space accounts of this collection
+  (Section<nbsp><reference|ef:sec:language>). The central object is the
+  <em|observable class>: the translation-invariant probability measures on
+  <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> with the moment
+  Hypothesis<nbsp><reference|ef:hyp:M>, whose intrinsic force is nonpositive
+  at every heat scale and which satisfy the observable form of the
+  Dyson\USchwinger equation (Definition<nbsp><reference|ef:def:Ow>). Its
+  members have a scale potential <math|\<Xi\>=\<varphi\>-\<cal-W\>>, the
+  difference between the field and its innovation free field, which is
+  nonpositive.
 
   <\key-result>
     <\theorem>
       <dueto|Existence and uniqueness in the observable
       class><label|ef:thm:main>Let <math|m\<gtr\>0>,
       <math|\<lambda\>\<gtr\>0>, <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>
-      and <math|\<alpha\>\<gtr\>0>. Let <math|\<nu\>> be a
-      translation-invariant probability measure on
-      <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying the
-      moment Hypothesis<nbsp><reference|ef:hyp:M>, let <math|\<Phi\>> be its
-      scale filtering (Definition<nbsp><reference|ef:def:filtering>),
-      <math|B> its innovation, <math|\<cal-W\>> its innovation free field and
-      <math|\<Xi\>=\<varphi\>-\<cal-W\>> its scale potential.
+      and <math|\<alpha\>\<gtr\>0>.
 
       <\enumerate>
-        <item><strong|Filtering and observables.> <math|\<Phi\>> solves the
-        forward equation <math|\<mathd\>\<Phi\><rsub|t>=<wide|Q|\<dot\>><rsub|t>*F<rsub|t>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>>
-        with a cylindrical Brownian motion of its own filtration, the force
-        <math|F<rsub|t>> is a martingale, <math|\<cal-W\>> has law
-        <math|\<mu\><rsup|C>>, and <math|\<varphi\>=\<cal-W\>+\<Xi\>>
-        (Propositions<nbsp><reference|ef:prop:forward>,<nbsp><reference|ef:prop:martingale>
-        and<nbsp><reference|ef:prop:innovation>).
-
-        <item><strong|Comparison principle.> If <math|\<nu\>> satisfies the
-        Dyson\USchwinger Hypothesis<nbsp><reference|ef:hyp:DS>, then
-        <math|-F<rsub|t>> is a nonnegative measure for every <math|t>,
-        <math|\<Xi\>> has an upper semicontinuous version with values in
-        <math|<around|[|-\<infty\>,0|]>>, and
-        <math|\<varphi\>\<leqslant\>\<cal-W\>>
-        (Theorem<nbsp><reference|ef:thm:comparison>).
-
-        <item><strong|Observable equation and matching.> Under
-        Hypothesis<nbsp><reference|ef:hyp:DS>, the observable
-        equation<nbsp><eqref|ef:eq:obs> holds if and only if the regularized
-        force matches the bare germ <math|f<rsub|T><around|(|\<Phi\><rsub|T>|)>=-\<lambda\>*\<alpha\>*a<rsub|T>*e<rsup|\<alpha\>*\<Phi\><rsub|T>>>
-        against observables of fixed scales; then the force error
-        <math|\<frak-e\><rsub|T>=F<rsub|T>-f<rsub|T><around|(|\<Phi\><rsub|T>|)>>
-        is a nonnegative measure whose mean vanishes as
-        <math|T\<to\>\<infty\>> (Theorem<nbsp><reference|ef:thm:matching>).
-        The observable equation holds if <math|\<Xi\>> is continuous
-        (Hypothesis<nbsp><reference|ef:hyp:R>), and then the Dyson\USchwinger
-        equation holds for every mollifier
-        (Theorem<nbsp><reference|ef:thm:dpd>).
-
-        <item><strong|The FBSDE.> Under the observable equation the record
-        <math|<around|(|\<Phi\>,F,B|)>> solves the forward\Ubackward
-        system<nbsp><eqref|ef:eq:fbsde>, with reference force the bare germ
-        and terminal force <math|-\<lambda\>*\<alpha\>*:e<rsup|\<alpha\>*\<Phi\><rsub|\<infty\>>>:>
-        (Wick ordered relative to the innovation free field,
-        Definition<nbsp><reference|ef:def:obs>): the field is the terminal
-        value <math|\<Phi\><rsub|\<infty\>>> of this system.
-
-        <item><strong|Monotone uniqueness.> There is at most one such
-        <math|\<nu\>> with a nonpositive force and the observable equation;
-        in particular at most one that satisfies
-        Hypothesis<nbsp><reference|ef:hyp:DS> (with any mollifier) and the
-        observable equation, and at most one that satisfies
-        Hypotheses<nbsp><reference|ef:hyp:DS> and<nbsp><reference|ef:hyp:R>.
-        The integrability Hypothesis<nbsp><reference|ef:hyp:I> is not needed
-        (Theorem<nbsp><reference|ef:thm:unique-noint>,
-        Corollary<nbsp><reference|ef:cor:unique-noint>); below
-        <math|4*\<pi\>> it holds (Lemma<nbsp><reference|ef:lem:L2>).
-
-        <item><strong|The force on the plane.> If <math|\<nu\>> satisfies
-        Hypothesis<nbsp><reference|ef:hyp:DS> and the observable equation,
-        then for every <math|t\<geqslant\>m<rsup|2>>, almost surely,
-        <math|-F<rsub|t>> has a density between
-        <math|<around|(|1-\<varepsilon\><rsub|t>|)>*\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>
-        and <math|\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>,
-        with <math|\<varepsilon\><rsub|t>> of<nbsp><eqref|ef:eq:smallness>;
-        so <math|0\<leqslant\>\<frak-e\><rsub|t>\<leqslant\>\<varepsilon\><rsub|t>*g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
-        and the reference forecast misses the forecast by
-        <math|0\<leqslant\>Z<rsub|t>\<leqslant\>C<rsub|t>*<around|[|g<rsub|t><around|(|\<Phi\><rsub|t>|)>*min
-        <around|(|1,\<varepsilon\><rsub|t>|)>|]>>; after a local random
-        resolution <math|\<varepsilon\><rsub|t>> decays like a power of
-        <math|t> (Theorem<nbsp><reference|ef:thm:plane-sandwich>,
-        Corollary<nbsp><reference|ef:cor:plane-forecast>,
-        Lemma<nbsp><reference|ef:lem:local-resolution>,
-        Corollary<nbsp><reference|ef:cor:local>).
-
-        <item><strong|Finite scales.> Independently of the model, two
-        measures satisfying Hypothesis<nbsp><reference|ef:hyp:M> whose forces
-        are, at an unbounded set of scales, a common effective force monotone
-        in mean coincide (Theorem<nbsp><reference|ef:thm:finite>). On a torus
-        the Gibbs measure of the exponential interaction has such a force,
-        <math|-\<mathD\>\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>> with
-        <math|\<cal-V\><rsub|t>> convex, in the whole subcritical range
-        (Proposition<nbsp><reference|ef:prop:effective>,
-        Theorem<nbsp><reference|ef:thm:legendre>); on the plane such an
-        effective force is not constructed here.
-
-        <item><strong|Existence.> The periodic lifts of the torus Gibbs
-        measures are tight on <math|\<cal-H\><rsup|-s><rsub|q>>, and every
-        limit point lies in the class <math|\<cal-O\><rsub|w>> of measures
-        with Hypothesis<nbsp><reference|ef:hyp:M>, a nonpositive force and
-        the observable equation, with <math|<around|\||\<Xi\>|\|>\<leqslant\>P>,
-        the Coulomb potential<nbsp><eqref|ef:eq:coulomb> of the innovation
-        free field, <math|sup<rsub|x>\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>\<less\>\<infty\>>
-        and mean in <math|<around|[|-\<lambda\>*\<alpha\>/m<rsup|2>,0|)>>; by
-        item 5 it is unique, so the whole torus family converges to it
-        without subsequences, and it satisfies
-        Hypothesis<nbsp><reference|ef:hyp:DS> for every mollifier:
-        <math|\<cal-O\><rsub|w>> equals the observable class and is a single
-        point <math|<around|{|\<nu\>|}>>, for every
-        <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>
-        (Theorems<nbsp><reference|ef:thm:existence>
+        <item>There is exactly one translation-invariant probability measure
+        <math|\<nu\>> on <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>>
+        in the observable class <math|<with|mode|text|font|cal*|O>>:
+        Hypothesis<nbsp><reference|ef:hyp:M>, <math|F<rsub|t>\<leqslant\>0>
+        for every <math|t\<gtr\>0>, and the observable
+        equation<nbsp><eqref|ef:eq:obs>. It satisfies the Dyson\USchwinger
+        Hypothesis<nbsp><reference|ef:hyp:DS> for every mollifier, and
+        <math|<with|mode|text|font|cal*|O>> equals the class defined by
+        Hypotheses<nbsp><reference|ef:hyp:M>,<nbsp><reference|ef:hyp:DS>
+        and<nbsp><eqref|ef:eq:obs> (Theorems<nbsp><reference|ef:thm:unique-noint>
         and<nbsp><reference|ef:thm:convergence>,
         Proposition<nbsp><reference|ef:prop:Ow>).
+
+        <item>The periodic lifts <math|<wide|\<nu\>|~><rsub|L>> of the
+        renormalized Gibbs measures on the tori
+        <math|\<bbb-T\><rsup|2><rsub|L>> converge to <math|\<nu\>> weakly on
+        <math|\<cal-H\><rsup|-s><rsub|q>> for every <math|s\<gtr\>0> and
+        <math|q\<gtr\>1>, as <math|L\<to\>\<infty\>>, without passing to
+        subsequences; so do the joint laws of the filtered observations and
+        the tested forces (Theorem<nbsp><reference|ef:thm:convergence>).
+
+        <item>The scale potential of <math|\<nu\>> satisfies
+        <math|<around|\||\<Xi\>|\|>\<leqslant\>P>, with <math|P> the Coulomb
+        potential<nbsp><eqref|ef:eq:coulomb> of the innovation free field,
+        <math|sup<rsub|x>\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>\<less\>\<infty\>>,
+        and the mean of the field satisfies
+        <math|-\<lambda\>*\<alpha\>/m<rsup|2>\<leqslant\><wide|\<varphi\>|\<bar\>>\<less\>0>;
+        in particular <math|\<nu\>\<neq\>\<mu\><rsup|C>>
+        (Theorem<nbsp><reference|ef:thm:existence>).
       </enumerate>
     </theorem>
   </key-result>
 
-  On a torus, in addition, the germ multiplicatively renormalized by the Wick
-  factor computes the force and the forecast with an error bounded pathwise,
-  for resolutions <math|t\<geqslant\>t<rsub|0>>, uniformly in the ultraviolet
-  cutoff (for <math|t<rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> at cutoff
-  <math|n>) and in the volume, for every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>
-  (Section<nbsp><reference|ef:sec:uvs>).
+  The structure behind Theorem<nbsp><reference|ef:thm:main> holds for general
+  measures.
+
+  <\theorem>
+    <dueto|Observables, comparison and the FBSDE><label|ef:thm:structure>Let
+    <math|\<nu\>> be a translation-invariant probability measure on
+    <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
+    Hypothesis<nbsp><reference|ef:hyp:M>, <math|\<Phi\>> its scale filtering
+    (Definition<nbsp><reference|ef:def:filtering>), <math|B> its innovation,
+    <math|\<cal-W\>> its innovation free field and
+    <math|\<Xi\>=\<varphi\>-\<cal-W\>> its scale potential.
+
+    <\enumerate>
+      <item><strong|Filtering and observables.> <math|\<Phi\>> solves the
+      forward equation <math|\<mathd\>\<Phi\><rsub|t>=<wide|Q|\<dot\>><rsub|t>*F<rsub|t>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>>
+      with a cylindrical Brownian motion of its own filtration, the force
+      <math|F<rsub|t>> is a martingale, <math|\<cal-W\>> has law
+      <math|\<mu\><rsup|C>>, and <math|\<varphi\>=\<cal-W\>+\<Xi\>>
+      (Propositions<nbsp><reference|ef:prop:forward>,<nbsp><reference|ef:prop:martingale>
+      and<nbsp><reference|ef:prop:innovation>).
+
+      <item><strong|Comparison principle.> If <math|\<nu\>> satisfies the
+      Dyson\USchwinger Hypothesis<nbsp><reference|ef:hyp:DS>, then
+      <math|F<rsub|t>\<leqslant\>0> for every <math|t>. If
+      <math|F<rsub|t>\<leqslant\>0> for every <math|t>, then <math|\<Xi\>>
+      has an upper semicontinuous version with values in
+      <math|<around|[|-\<infty\>,0|]>> and
+      <math|\<varphi\>\<leqslant\>\<cal-W\>>
+      (Theorem<nbsp><reference|ef:thm:comparison>,
+      Corollary<nbsp><reference|ef:cor:sign>).
+
+      <item><strong|Observable equation and matching.> If
+      <math|F<rsub|t>\<leqslant\>0> for every <math|t>, the observable
+      equation<nbsp><eqref|ef:eq:obs> holds if and only if the force matches
+      the bare germ <math|f<rsub|T><around|(|\<Phi\><rsub|T>|)>=-\<lambda\>*\<alpha\>*a<rsub|T>*e<rsup|\<alpha\>*\<Phi\><rsub|T>>>
+      against observables of fixed scales; then the force error
+      <math|\<frak-e\><rsub|T>=F<rsub|T>-f<rsub|T><around|(|\<Phi\><rsub|T>|)>>
+      is a nonnegative measure whose mean vanishes as <math|T\<to\>\<infty\>>
+      (Theorem<nbsp><reference|ef:thm:matching>). Under
+      Hypothesis<nbsp><reference|ef:hyp:DS>, the observable equation holds if
+      <math|\<Xi\>> is continuous (Hypothesis<nbsp><reference|ef:hyp:R>), and
+      then the Dyson\USchwinger equation holds for every mollifier
+      (Theorem<nbsp><reference|ef:thm:dpd>).
+
+      <item><strong|The FBSDE.> Under the observable equation the record
+      <math|<around|(|\<Phi\>,F,B|)>> solves the forward\Ubackward
+      system<nbsp><eqref|ef:eq:fbsde>, with reference force the bare germ and
+      terminal force <math|-\<lambda\>*\<alpha\>*:e<rsup|\<alpha\>*\<Phi\><rsub|\<infty\>>>:>,
+      Wick ordered relative to the innovation free field
+      (Definition<nbsp><reference|ef:def:obs>): the field is the terminal
+      value <math|\<Phi\><rsub|\<infty\>>> of this system.
+
+      <item><strong|Uniqueness.> There is at most one such <math|\<nu\>> in
+      the observable class; in particular at most one that satisfies
+      Hypothesis<nbsp><reference|ef:hyp:DS> (with any mollifier) and the
+      observable equation, and at most one that satisfies
+      Hypotheses<nbsp><reference|ef:hyp:DS> and<nbsp><reference|ef:hyp:R>. No
+      integrability of <math|\<Xi\>> against the chaos is assumed
+      (Theorem<nbsp><reference|ef:thm:unique-noint>,
+      Corollary<nbsp><reference|ef:cor:unique-noint>).
+    </enumerate>
+  </theorem>
+
+  <\theorem>
+    <dueto|The force on the plane><label|ef:thm:force>Let <math|\<nu\>> be in
+    the observable class, for instance the measure of
+    Theorem<nbsp><reference|ef:thm:main>, and
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>. For every
+    <math|t\<geqslant\>m<rsup|2>>, almost surely, <math|-F<rsub|t>> has a
+    density between <math|<around|(|1-\<varepsilon\><rsub|t>|)>*\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>
+    and <math|\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>,
+    with <math|\<varepsilon\><rsub|t>> of<nbsp><eqref|ef:eq:smallness>; so
+    <math|0\<leqslant\>\<frak-e\><rsub|t>\<leqslant\>\<varepsilon\><rsub|t>*g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
+    and the reference forecast misses the forecast by
+    <math|0\<leqslant\>Z<rsub|t>\<leqslant\>C<rsub|t>*<around|[|g<rsub|t><around|(|\<Phi\><rsub|t>|)>*min
+    <around|(|1,\<varepsilon\><rsub|t>|)>|]>>. After a local random
+    resolution <math|\<varepsilon\><rsub|t>> decays like a power of <math|t>
+    (Theorem<nbsp><reference|ef:thm:plane-sandwich>,
+    Corollaries<nbsp><reference|ef:cor:plane-forecast>
+    and<nbsp><reference|ef:cor:local>, Lemma<nbsp><reference|ef:lem:local-resolution>).
+  </theorem>
+
+  <\remark>
+    <label|ef:rem:finite>Two further results are recalled in
+    Part<nbsp><reference|part:finite>. Independently of the model, two
+    measures satisfying Hypothesis<nbsp><reference|ef:hyp:M> whose forces
+    are, at an unbounded set of scales, a common effective force monotone in
+    mean coincide (Theorem<nbsp><reference|ef:thm:finite>); on a torus the
+    Gibbs measure of the exponential interaction has such a force,
+    <math|-\<mathD\>\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>> with
+    <math|\<cal-V\><rsub|t>> convex, in the whole subcritical range
+    (Proposition<nbsp><reference|ef:prop:effective>,
+    Theorem<nbsp><reference|ef:thm:legendre>), while on the plane such an
+    effective force is not constructed. On a torus, moreover, the germ
+    multiplicatively renormalized by the Wick factor computes the force and
+    the forecast with an error bounded pathwise, for resolutions
+    <math|t\<geqslant\>t<rprime|'><rsub|0>>, uniformly in the ultraviolet
+    cutoff (for <math|t<rprime|'><rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>>
+    at cutoff <math|n>) and in the volume, for every
+    <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>
+    (Section<nbsp><reference|ef:sec:uvs>).
+  </remark>
 
   <paragraph|What uniqueness means>Theorem<nbsp><reference|ef:thm:main> is a
-  uniqueness statement within a class: translation-invariant measures with
-  the moment Hypothesis<nbsp><reference|ef:hyp:M>, a nonpositive force and
-  the observable form<nbsp><eqref|ef:eq:obs> of the Dyson\USchwinger
-  equation, which is the terminal condition of the FBSDE; equivalently, the
-  moments, the Dyson\USchwinger equation with a mollified Wick exponential
-  and<nbsp><eqref|ef:eq:obs>. No integrability of the scale potential against
-  the chaos is assumed. The class is not empty: it consists of the limit of
-  the torus Gibbs measures (Part<nbsp><reference|part:existence>), for every
-  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>. Whether the infinite-volume
-  measure of Albeverio and Høegh-Krohn<nbsp><cite|AHK74> coincides with it is
-  open (Section<nbsp><reference|ef:sec:open>). No uniqueness of every
-  Dobrushin\ULanford\URuelle state is claimed. The integrability
-  Hypothesis<nbsp><reference|ef:hyp:I>, used by the first uniqueness proof
-  (Theorem<nbsp><reference|ef:thm:unique>), is proved below <math|4*\<pi\>>;
-  above it is an open regularity property of the measure
-  (Conjecture<nbsp><reference|ef:conj:damping>), no longer needed for
-  uniqueness.
+  uniqueness statement within the observable class: translation-invariant
+  measures with the moment Hypothesis<nbsp><reference|ef:hyp:M>, a
+  nonpositive force and the observable form<nbsp><eqref|ef:eq:obs> of the
+  Dyson\USchwinger equation, which is the terminal condition of the FBSDE;
+  equivalently, the moments, the Dyson\USchwinger equation with a mollified
+  Wick exponential and<nbsp><eqref|ef:eq:obs>. No integrability of the scale
+  potential against the chaos is assumed; that integrability
+  (Hypothesis<nbsp><reference|ef:hyp:I>) is proved below <math|4*\<pi\>>, and
+  above <math|4*\<pi\>> it is an open regularity property of the measure.
+  Whether the infinite-volume measure of Albeverio and
+  Høegh-Krohn<nbsp><cite|AHK74> coincides with <math|\<nu\>> is open, and no
+  statement is made about Dobrushin\ULanford\URuelle states outside the class
+  (Section<nbsp><reference|ef:sec:open>).
 
-  <paragraph|What is uniform>The uniqueness theorem and the force sandwich on
+  <paragraph|What is uniform>Existence, uniqueness and the force sandwich on
   the plane need no smallness: every <math|m\<gtr\>0>,
   <math|\<lambda\>\<gtr\>0> and <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>. The
+  bounds of the existence proof are uniform in the volume
+  <math|L\<geqslant\>L<rsub|0>>; their constants depend on
+  <math|\<alpha\>,\<theta\>,\<lambda\>,m> only; the torus input involves no
+  cutoff and no mollifier (Theorem<nbsp><reference|ef:thm:torus-input>). The
   sandwich holds for <math|t\<geqslant\>m<rsup|2>>, with a relative error
   <math|\<varepsilon\><rsub|t>> that loses a power
   <math|\<theta\>\<less\>8*\<pi\>/\<alpha\><rsup|2>-1>, which degenerates as
@@ -476,27 +525,41 @@
   resolution depends on <math|\<alpha\>,\<kappa\>,\<lambda\>,m> only. On the
   torus the upper bounds hold for every <math|t\<gtr\>0>, uniformly in the
   cutoff and the volume; the lower bounds hold for
-  <math|t\<geqslant\>t<rsub|0>>, and at cutoff <math|n> only for
-  <math|t\<leqslant\>n<rsup|2>> (Section<nbsp><reference|ef:sec:uvs>).
+  <math|t\<geqslant\>t<rsub|0><around|(|L|)>>, for the renormalized
+  interaction with a constant independent of the volume and of any mollifier
+  (Theorem<nbsp><reference|ef:thm:torus-input>), and at cutoff <math|n> for
+  <math|t<rprime|'><rsub|0><around|(|L|)>\<leqslant\>t\<leqslant\>n<rsup|2>>
+  (Section<nbsp><reference|ef:sec:uvs>). The exponent <math|p> is fixed once
+  in terms of <math|\<alpha\>> and <math|\<theta\>>. The Palm fractional
+  moment of Lemma<nbsp><reference|ef:lem:ex-palm>, used only for the
+  Dyson\USchwinger equation with a given mollifier <math|\<rho\>>, has
+  constants that depend on that mollifier, through <math|R> and
+  <math|<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>.
 
-  <paragraph|Provenance>Parts<nbsp><reference|part:observables>\U<reference|part:finite>,
-  except Subsection<nbsp><reference|ef:sec:no-integrability>, are the
-  mathematics of [<hlink|EXP|exponential-interaction-uniqueness.tm>], whose
-  statements and proofs are reused with the notation of
-  Section<nbsp><reference|ef:sec:language>, with the corrections recorded in
-  its audit. Subsection<nbsp><reference|ef:sec:no-integrability> and
-  Part<nbsp><reference|part:existence> are new to this account; the existence
-  theory depends on the torus inputs (T1)\U(T3), taken from
-  Part<nbsp><reference|part:finite> and [<hlink|EXP|exponential-interaction-uniqueness.tm>].
-  Everything is proved here except the existence, universality and moments of
-  Gaussian multiplicative chaos, quoted in Fact<nbsp><reference|ef:fact:gmc>
-  from<nbsp><cite|Ber17|RV14>, and the finite-volume results recalled in
-  Part<nbsp><reference|part:finite>, whose proofs are summarized there with
-  pointers to [<hlink|EXP|exponential-interaction-uniqueness.tm>]; the torus
-  statements of Part<nbsp><reference|part:plane> and the existence theory of
-  Part<nbsp><reference|part:existence> rely on them. The structure
-  (filtering, forward equation, martingale force, terminal identification,
-  coupling identity) is the one of the sine\UGordon accounts (<hlink|full
+  <paragraph|Provenance>Parts<nbsp><reference|part:observables>
+  and<nbsp><reference|part:fbsde>, Part<nbsp><reference|part:plane> and
+  Part<nbsp><reference|part:finite> develop the mathematics of the account
+  <hlink|Uniqueness for the exponential interaction in the
+  plane|exponential-interaction-uniqueness.tm> of this
+  collection<nbsp><cite|EXP>, whose statements and proofs are reused with the
+  notation of Section<nbsp><reference|ef:sec:language>, with the corrections
+  recorded in its audit. The uniqueness proof of
+  Part<nbsp><reference|part:uniqueness>, without integrability against the
+  chaos, and the existence theory of Part<nbsp><reference|part:existence> are
+  not in<nbsp><cite|EXP>. Everything stated on the plane is proved here. The
+  existence proof is self-contained apart from the theory of Gaussian
+  multiplicative chaos, quoted in Fact<nbsp><reference|ef:fact:gmc>
+  from<nbsp><cite|Ber17|RV14>, and standard Gaussian tools: the
+  Cameron\UMartin formula, Pitt's theorem<nbsp><cite|Pit82>, Dudley's bound
+  and the Borell\UTIS inequality<nbsp><cite|AT07>, and Doob's inequality. Its
+  torus inputs (T2) and (T3) are proved in
+  Section<nbsp><reference|ef:sec:torus-input> for the renormalized torus
+  measure; from Part<nbsp><reference|part:finite> it uses only the setting of
+  the torus measure and the posterior of Proposition<nbsp><reference|ef:prop:effective>,
+  item 1, which is proved there, and none of the results recalled
+  from<nbsp><cite|EXP> with summarized proofs. The structure (filtering,
+  forward equation, martingale force, terminal identification, coupling
+  identity) is the one of the sine\UGordon accounts (<hlink|full
   space|sine-gordon-full-space.tm>, <hlink|Dyson\USchwinger and
   FBSDE|sine-gordon-ds-fbsde.tm>, <hlink|regularity|sine-gordon-regularity.tm>),
   reproved here without reference to them. The infinite-volume measure was
@@ -511,30 +574,70 @@
   has a sign and the interaction is convex, and three consequences replace
   both. From the sign of the force: the force of the measure is a nonpositive
   measure (a maximum principle), and the forecasts of the bare germ converge
-  monotonically, so the bare germ serves as reference force and no coherent
-  germ beyond it is needed. From convexity: the terminal pairing of two
-  coupled solutions has a sign (a monotone operator). The coupling and the
-  mass are arbitrary. No integrability of the scale potential against the
-  chaos is needed in the end: the boundedness of
-  <math|x\<mapsto\>x*e<rsup|\<alpha\>*x>> on
-  <math|<around|(|-\<infty\>,0|]>>, the damping of the terminal force,
-  replaces it (Theorem<nbsp><reference|ef:thm:unique-noint>).
+  monotonically, so the bare germ serves as reference force. From convexity:
+  the terminal pairing of two coupled solutions has a sign (a monotone
+  operator). From the damping of the terminal force: the boundedness of
+  <math|x\<mapsto\>x*e<rsup|\<alpha\>*x>> on <math|<around|(|-\<infty\>,0|]>>
+  controls the terminal pairing without any integrability. The coupling and
+  the mass are arbitrary.
 
-  <paragraph|Organization>Part<nbsp><reference|part:observables> filters a
-  measure along the heat scales and derives its observables;
-  Part<nbsp><reference|part:fbsde> brings in the Dyson\USchwinger equation,
-  the comparison principle and the FBSDE;
-  Part<nbsp><reference|part:uniqueness> proves monotone uniqueness;
-  Part<nbsp><reference|part:plane> follows the force error along the
-  resolution and proves the force sandwich on the plane;
-  Part<nbsp><reference|part:finite> recalls the finite-volume and
-  finite-scale results; Part<nbsp><reference|part:existence> constructs limit
-  points of the torus measures, places them in the class
-  <math|\<cal-O\><rsub|w>> and proves the convergence of the whole family;
+  <section|The proof in six steps><label|ef:sec:roadmap>
+
+  <\enumerate>
+    <item><strong|Filtering.> A translation-invariant measure with
+    Hypothesis<nbsp><reference|ef:hyp:M> is filtered along the heat scales;
+    the observation solves a forward equation driven by its innovation, the
+    force is a martingale, and the field splits as
+    <math|\<varphi\>=\<cal-W\>+\<Xi\>> (Part<nbsp><reference|part:observables>).
+
+    <item><strong|Sign and terminal condition.> If the force is nonpositive,
+    the smooth scale potentials <math|\<Xi\><rsub|t>> decrease to
+    <math|\<Xi\>\<leqslant\>0>, and the terminal force
+    <math|\<frak-F\>=-\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<Xi\>>*\<cal-M\>>
+    satisfies <math|<around|\||\<frak-F\>|\|>\<leqslant\>\<lambda\>*\<alpha\>*\<cal-M\>>
+    (Theorem<nbsp><reference|ef:thm:comparison>,
+    Corollary<nbsp><reference|ef:cor:sign>). The observable
+    equation<nbsp><eqref|ef:eq:obs> is the terminal condition of the FBSDE
+    and is equivalent to the matching of the force with the bare germ
+    (Theorem<nbsp><reference|ef:thm:matching>); it defines the observable
+    class (Definition<nbsp><reference|ef:def:Ow>).
+
+    <item><strong|Uniqueness.> Two members of the class are coupled with a
+    common innovation (Proposition<nbsp><reference|ef:prop:coupling>); their
+    energy <math|\<cal-J\><rsub|T>> is the terminal pairing at the resolution
+    <math|T>, whose four terms are finite by a Coulomb bound restricted to
+    the scales <math|r\<leqslant\>T> (Lemma<nbsp><reference|ef:lem:noint-endpoint>);
+    its integrand is bounded below by <math|-1/<around|(|e*\<alpha\>|)>>
+    (Lemma<nbsp><reference|ef:lem:noint-elem>), and Fatou's lemma gives
+    <math|\<cal-J\>\<equiv\>0> (Theorem<nbsp><reference|ef:thm:unique-noint>).
+
+    <item><strong|Existence.> On the torus,
+    <math|<around|\||\<Xi\><rsup|L>|\|>\<leqslant\>P<rsup|L>> gives moments
+    uniform in the volume and tightness; the filtering of the limit is the
+    limit of the filterings, and the sign passes to the limit. The torus
+    force sandwich, proved for the renormalized torus measure with constants
+    independent of the volume (Theorem<nbsp><reference|ef:thm:torus-input>),
+    <math|\<Phi\>\<leqslant\>\<cal-W\>> and a rooting at the origin give
+    <math|\<bbb-E\>*\<frak-e\><rsup|L><rsub|T>\<leqslant\>C*T<rsup|-\<theta\>*\<varpi\><rsub|0>>>
+    uniformly in <math|L>; this passes to the limit, and the matching gives
+    the observable equation (Part<nbsp><reference|part:existence>).
+
+    <item><strong|The Dyson\USchwinger equation for every mollifier.> The
+    upper half is monotone; the lower half is a Palm fractional moment of the
+    damping at a point of the mollified chaos
+    (Lemma<nbsp><reference|ef:lem:ex-palm>,
+    Proposition<nbsp><reference|ef:prop:ex-above>).
+
+    <item><strong|Convergence.> Tightness and uniqueness give the convergence
+    of the whole family (Theorem<nbsp><reference|ef:thm:convergence>).
+  </enumerate>
+
+  Part<nbsp><reference|part:plane> follows the force of a member of the class
+  along the resolution and proves Theorem<nbsp><reference|ef:thm:force>;
+  Part<nbsp><reference|part:finite> recalls the finite-volume theory;
   Part<nbsp><reference|part:open> collects what remains open.
 
-  <section|A common language for the field-equation
-  corpus><label|ef:sec:language>
+  <section|A common language><label|ef:sec:language>
 
   The companion <hlink|sine\UGordon|sine-gordon-full-space.tm> and
   <hlink|fractional quartic|fractional-phi4-full-space.tm> full-space
@@ -619,10 +722,9 @@
   nonpositive and bounded below by the reference force
   <math|f<rsub|t><around|(|\<Phi\><rsub|t>|)>>,
   <math|0\<leqslant\><around|\||F<rsub|t>|\|>=-F<rsub|t>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>,
-  on the observable class of the plane (Section<nbsp><reference|ef:sec:error>)
-  (Theorem<nbsp><reference|ef:thm:matching>) and on the torus
-  (Proposition<nbsp><reference|ef:prop:bounds>); so the force error
-  <math|\<frak-e\><rsub|t>=g<rsub|t><around|(|\<Phi\><rsub|t>|)>-<around|\||F<rsub|t>|\|>>
+  on the observable class of the plane (Proposition<nbsp><reference|ef:prop:plane-error>,
+  item 1) and on the torus (Proposition<nbsp><reference|ef:prop:bounds>); so
+  the force error <math|\<frak-e\><rsub|t>=g<rsub|t><around|(|\<Phi\><rsub|t>|)>-<around|\||F<rsub|t>|\|>>
   is nonnegative, and so are <math|Z<rsub|t>=C<rsub|t>*\<frak-e\><rsub|t>>
   and <math|\<Phi\><rsub|t>-\<psi\><rsub|t>=C<rsub|t><around|\||F<rsub|t>|\|>>,
   the kernel of <math|C<rsub|t>> being positive. The force error is the
@@ -643,11 +745,10 @@
   <math|<wide|\<bbb-P\>|~><rsup|<around|(|z|)>>>. A torus is
   <math|\<bbb-T\><rsup|2><rsub|L>=<around|(|\<bbb-R\>/L*\<bbb-Z\>|)><rsup|2>>.
   Derivatives <math|\<mathD\>> are derivatives with respect to the field. The
-  table below translates [<hlink|EXP|exponential-interaction-uniqueness.tm>]
-  into this notation; the other symbols are those of
-  [<hlink|EXP|exponential-interaction-uniqueness.tm>].
+  table below translates<nbsp><cite|EXP> into this notation; the other
+  symbols are those of<nbsp><cite|EXP>.
 
-  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|1|-1|1|1|cell-width|0.38par>|<cwith|1|-1|1|1|cell-hyphen|t>|<cwith|1|-1|2|2|cell-width|0.5par>|<cwith|1|-1|2|2|cell-hyphen|t>|<table|<row|<cell|[<hlink|EXP|exponential-interaction-uniqueness.tm>]>|<cell|this
+  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|1|-1|1|1|cell-width|0.38par>|<cwith|1|-1|1|1|cell-hyphen|t>|<cwith|1|-1|2|2|cell-width|0.5par>|<cwith|1|-1|2|2|cell-hyphen|t>|<table|<row|<cell|<cite|EXP>>|<cell|this
   note>>|<row|<cell|<math|\<Gamma\><rsub|t>=\<partial\><rsub|t>*Q<rsub|t>>>|<cell|<math|<wide|Q|\<dot\>><rsub|t>>>>|<row|<cell|<math|\<mu\><rsub|C>>,
   partition function <math|Z>>|<cell|<math|\<mu\><rsup|C>>,
   <math|\<cal-Z\>>>>|<row|<cell|torus side <math|\<ell\>>, constant
@@ -673,9 +774,8 @@
   their force in the forecast coordinate is
   <math|\<mathD\>\<cal-A\><rsub|t>>, and their posterior
   <math|\<mu\><rsup|x><rsub|t>> is our <math|\<kappa\><rsub|t,x>>. With
-  <math|<wide|Q|\<dot\>><rsub|t>> in place of the <math|\<Gamma\><rsub|t>> of
-  [<hlink|EXP|exponential-interaction-uniqueness.tm>], the letter
-  <math|\<Gamma\>> no longer has two meanings.
+  <math|<wide|Q|\<dot\>><rsub|t>> in place of the <math|\<Gamma\><rsub|t>>
+  of<nbsp><cite|EXP>, the letter <math|\<Gamma\>> has a single meaning.
 
   Cylindrical functions are smooth bounded functions, with bounded
   derivatives, of finitely many pairings with Schwartz functions;
@@ -740,70 +840,38 @@
   <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> and satisfy
   Hypothesis<nbsp><reference|ef:hyp:M>.
 
-  <section|Why the exact scale equation><label|ef:sec:exact>
+  <section|The exact scale equation><label|ef:sec:exact>
 
-  This short derivation fixes the signs and the direction of conditioning in
-  finite volume, at a cutoff. Let <math|\<rho\><rsub|n>> and <math|c<rsub|n>>
-  be as in Fact<nbsp><reference|ef:fact:gmc>, and on a torus
-  <math|\<bbb-T\><rsup|2><rsub|L>> let
-
-  <\equation*>
-    V<rsub|n><around|(|\<varphi\>|)>=\<lambda\>*e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*<big|int>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\>>*\<mathd\>x,<space|2em>\<nu\><rsub|n>=\<cal-Z\><rsub|n><rsup|-1>*e<rsup|-V<rsub|n>>*\<mu\><rsup|C>,<space|2em>\<cal-V\><rsub|t><around|(|\<Phi\>|)>=-log
-    <big|int>e<rsup|-V<rsub|n><around|(|\<Phi\>+\<zeta\>|)>>*\<mu\><rsup|C<rsub|t>><around|(|\<mathd\>\<zeta\>|)>.
-  </equation*>
-
-  The interaction <math|V<rsub|n>> is smooth, convex and nonnegative, and all
-  derivatives are legitimate at this cutoff. Since
-  <math|\<partial\><rsub|t>*C<rsub|t>=-<wide|Q|\<dot\>><rsub|t>>,
-  differentiating the Gaussian integral gives the Polchinski equation
-
-  <\equation*>
-    \<partial\><rsub|t>*\<cal-V\><rsub|t>+<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|t>*\<mathD\><rsup|2>\<cal-V\><rsub|t>|)>-<tfrac|1|2><around|\<langle\>|\<mathD\>\<cal-V\><rsub|t>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>\<cal-V\><rsub|t>|\<rangle\>>=0.
-  </equation*>
-
-  The Gaussian reference process <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>
-  converges to <math|\<cal-W\><rsub|\<infty\>>> of law <math|\<mu\><rsup|C>>,
-  and <math|\<cal-W\><rsub|\<infty\>>-\<cal-W\><rsub|t>> is independent of
-  the past with covariance <math|C<rsub|t>>. Tilt the whole path by
-  <math|e<rsup|-V<rsub|n><around|(|\<cal-W\><rsub|\<infty\>>|)>>/\<cal-Z\><rsub|n>>.
-  The conditional density given the past at resolution <math|t> is
-  <math|e<rsup|-\<cal-V\><rsub|t><around|(|\<cal-W\><rsub|t>|)>>/\<cal-Z\><rsub|n>>,
-  equal to one at <math|t=0>. Itô's formula and the Polchinski equation
-  identify its stochastic logarithm as <math|<around|\<langle\>|\<Sigma\><rsub|t>*F<rsub|t><around|(|\<cal-W\><rsub|t>|)>,\<mathd\>B<rsub|t>|\<rangle\>>>,
-  with <math|F<rsub|t>=-\<mathD\>\<cal-V\><rsub|t>>. Girsanov's formula
-  therefore gives, under the tilted law and with a new cylindrical Brownian
-  motion <math|B>,
-
-  <\equation*>
-    \<mathd\>\<Phi\><rsub|t>=<wide|Q|\<dot\>><rsub|t>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>,<space|2em>\<Phi\><rsub|0>=0,
-  </equation*>
-
-  and the terminal law of <math|\<Phi\><rsub|\<infty\>>> is
-  <math|\<nu\><rsub|n>>. Differentiating the Polchinski equation gives
-  <math|\<partial\><rsub|t>*F<rsub|t>+<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|t>*\<mathD\><rsup|2>F<rsub|t>|)>+\<mathD\>F<rsub|t><around|[|<wide|Q|\<dot\>><rsub|t>*F<rsub|t>|]>=0>,
-  and Itô's formula shows that <math|F<rsub|t><around|(|\<Phi\><rsub|t>|)>>
-  is a martingale: this is the exact backward equation. Conditionally on the
-  past, the field has law <math|e<rsup|\<cal-V\><rsub|t><around|(|\<Phi\><rsub|t>|)>-V<rsub|n>>*N<around|(|\<Phi\><rsub|t>,C<rsub|t>|)>>,
-  and Gaussian integration by parts gives
-  <math|\<bbb-E\><around|[|\<varphi\>\<mid\>\<cal-F\><rsub|t>|]>=\<Phi\><rsub|t>+C<rsub|t>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>>,
-  the forecast identity (Proposition<nbsp><reference|ef:prop:effective>).
-  Since <math|V<rsub|n>> is increasing in the field, <math|F<rsub|t>> is
-  nonpositive and the forecast lies below the observation.
-
-  On the plane no such construction is assumed.
-  Part<nbsp><reference|part:observables> starts from a measure <math|\<nu\>>,
-  defines the observation, the innovation, the force and the forecast through
-  its filtering, and proves the forward equation and the martingale property;
-  the Dyson\USchwinger equation then supplies the terminal condition
-  (Part<nbsp><reference|part:fbsde>). The reference force is the bare germ
-  <math|f<rsub|t>=\<Pi\><rsub|t>=-\<mathD\>U<rsub|t>>. The Wick-ordered
-  potential solves the free scale equation
+  At finite volume and cutoff the exact scale equation is a theorem, which
+  fixes the signs and the direction of conditioning. On a torus
+  <math|\<bbb-T\><rsup|2><rsub|L>>, with <math|V<rsub|n><around|(|\<varphi\>|)>=\<lambda\>*e<rsup|-\<alpha\><rsup|2>*c<rsub|n>/2>*<big|int>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\>>*\<mathd\>x>
+  and <math|\<rho\><rsub|n>,c<rsub|n>> as in
+  Fact<nbsp><reference|ef:fact:gmc>, the effective potential
+  <math|\<cal-V\><rsub|t><around|(|\<Phi\>|)>=-log
+  <big|int>e<rsup|-V<rsub|n><around|(|\<Phi\>+\<zeta\>|)>>*\<mu\><rsup|C<rsub|t>><around|(|\<mathd\>\<zeta\>|)>>
+  solves the Polchinski equation, since <math|\<partial\><rsub|t>*C<rsub|t>=-<wide|Q|\<dot\>><rsub|t>>.
+  Tilting the Gaussian scale process <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>
+  by <math|e<rsup|-V<rsub|n><around|(|\<cal-W\><rsub|\<infty\>>|)>>> and
+  applying Girsanov's formula to the density
+  <math|e<rsup|-\<cal-V\><rsub|t><around|(|\<cal-W\><rsub|t>|)>>> gives the
+  forward equation <math|\<mathd\>\<Phi\><rsub|t>=<wide|Q|\<dot\>><rsub|t>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>t+\<Sigma\><rsub|t>*\<mathd\>B<rsub|t>>
+  with <math|F<rsub|t>=-\<mathD\>\<cal-V\><rsub|t>\<leqslant\>0>; the
+  gradient of the Polchinski equation makes
+  <math|F<rsub|t><around|(|\<Phi\><rsub|t>|)>> a martingale, and Gaussian
+  integration by parts gives the forecast identity
+  <math|\<bbb-E\><around|[|\<varphi\>\<mid\>\<cal-F\><rsub|t>|]>=\<Phi\><rsub|t>+C<rsub|t>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>>
+  (Proposition<nbsp><reference|ef:prop:effective>). On the plane no such
+  construction is assumed: Part<nbsp><reference|part:observables> starts from
+  a measure and defines the observation, the innovation, the force and the
+  forecast through its filtering, and the Dyson\USchwinger equation supplies
+  the terminal condition (Part<nbsp><reference|part:fbsde>). The reference
+  force is the bare germ <math|f<rsub|t>=\<Pi\><rsub|t>=-\<mathD\>U<rsub|t>>;
+  the Wick-ordered potential solves the free scale equation
   <math|\<partial\><rsub|t>*U<rsub|t>+<tfrac|1|2><math-up|Tr><around|(|<wide|Q|\<dot\>><rsub|t>*\<mathD\><rsup|2>U<rsub|t>|)>=0>
   exactly, so its defect in the Polchinski equation is the quadratic term
-  <math|-<tfrac|1|2><around|\<langle\>|\<mathD\>U<rsub|t>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t>|\<rangle\>>\<leqslant\>0>
-  alone; its gradient is the local defect
-  <math|-\<alpha\>*g<rsub|t>*<wide|Q|\<dot\>><rsub|t>*g<rsub|t>> that drives
-  the force error in Part<nbsp><reference|part:plane>.
+  <math|-<tfrac|1|2><around|\<langle\>|\<mathD\>U<rsub|t>,<wide|Q|\<dot\>><rsub|t>*\<mathD\>U<rsub|t>|\<rangle\>>\<leqslant\>0>,
+  whose gradient <math|-\<alpha\>*g<rsub|t>*<wide|Q|\<dot\>><rsub|t>*g<rsub|t>>
+  drives the force error in Part<nbsp><reference|part:plane>.
 
   <part|Filtering and stochastic observables on the
   plane><label|part:observables>
@@ -1138,6 +1206,84 @@
     <math|\<cal-F\><rsub|\<infty\>>>-measurable and integrable.
   </proof>
 
+  <paragraph|Nelson's noise>The following proposition holds for every measure
+  with Hypothesis<nbsp><reference|ef:hyp:M>, on the plane or on a torus, and
+  does not involve the interaction. It is not used in the proofs of the main
+  results; it gives an alternative route to moments and tightness at a fixed
+  resolution. Put
+
+  <\equation*>
+    \<omega\><rsub|t>=K*\<Phi\><rsub|t>-J<rsub|t>*F<rsub|t>,<space|2em>\<frak-N\><rsub|t>=J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>*\<frak-b\><rsub|t>,<space|2em><around|\<langle\>|h,\<frak-N\><rsub|t>|\<rangle\>>=<around|\<langle\>|K*<around|(|1-J<rsub|t>|)><rsup|-1>*h,\<frak-b\><rsub|t>|\<rangle\>>,
+  </equation*>
+
+  with the bridge <math|\<frak-b\><rsub|t>> of covariance
+  <math|\<frak-C\><rsub|t>=Q<rsub|t>*<around|(|1-J<rsub|t>|)>>
+  (Section<nbsp><reference|ef:sec:filtering>).
+
+  <\proposition>
+    <dueto|Nelson's noise is sub-Gaussian at every
+    resolution><label|ef:prop:nelson>Assume
+    Hypothesis<nbsp><reference|ef:hyp:M>. <math|\<frak-N\><rsub|t>> is a
+    Gaussian field with covariance <math|\<cal-R\><rsub|t>=J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>*J<rsub|t>=K/<around|(|e<rsup|K/t>-1|)>>,
+    a functional of the bridge independent of <math|\<varphi\>>, and:
+
+    <\enumerate>
+      <item><math|\<omega\><rsub|t>=\<bbb-E\><around|[|\<frak-N\><rsub|t>\<mid\>\<cal-F\><rsub|t>|]>>.
+      Hence <math|\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|t>|)>\<leqslant\>\<bbb-E\>*\<Psi\><around|(|\<frak-N\><rsub|t>|)>>
+      for every convex <math|\<Psi\>> of finitely many pairings or of a
+      Hilbert norm; in particular <math|\<bbb-E\>*e<rsup|<around|\<langle\>|h,\<omega\><rsub|t>|\<rangle\>>>\<leqslant\>e<rsup|<around|\<langle\>|h,\<cal-R\><rsub|t>*h|\<rangle\>>/2>>,
+      and <math|\<omega\><rsub|t>> is smooth with sub-Gaussian local norms,
+      uniformly in <math|L> at fixed <math|t>.
+
+      <item><math|\<omega\><rsub|t>=K*\<psi\><rsub|t>-F<rsub|t>=\<bbb-E\><around|[|K*\<varphi\>\<mid\>\<cal-F\><rsub|t>|]>-F<rsub|t>>.
+      So, under Hypothesis<nbsp><reference|ef:hyp:M> and
+      <math|F<rsub|t>\<leqslant\>0> for all <math|t>, the observable
+      equation<nbsp><eqref|ef:eq:obs> of Definition<nbsp><reference|ef:def:obs>
+      is equivalent to the field equation at every resolution,
+      <math|\<omega\><rsub|t>=\<bbb-E\><around|[|K*\<varphi\>-\<frak-F\>\<mid\>\<cal-F\><rsub|t>|]>>,
+      <math|t\<gtr\>0>.
+
+      <item>If <math|F<rsub|t>\<leqslant\>0>, then
+      <math|\<Phi\><rsub|t>=K<rsup|-1>*\<omega\><rsub|t>-K<rsup|-1>*J<rsub|t><around|\||F<rsub|t>|\|>\<leqslant\>K<rsup|-1>*\<omega\><rsub|t>>;
+      if moreover <math|<around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<cal-W\><rsub|t>|)>>,
+      the last term has all moments, uniformly in <math|L>.
+    </enumerate>
+  </proposition>
+
+  <\proof>
+    By Lemma<nbsp><reference|ef:lem:conditional>,
+    <math|\<Phi\><rsub|t>=J<rsub|t>*\<varphi\>+\<frak-b\><rsub|t>> with
+    <math|\<frak-b\><rsub|t>> independent of <math|\<varphi\>>, so
+    <math|\<bbb-E\><around|[|\<frak-N\><rsub|t>\<mid\>\<cal-F\><rsub|t>|]>=J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>*<around|(|\<Phi\><rsub|t>-J<rsub|t>*\<psi\><rsub|t>|)>>
+    against Schwartz tests. Substitute <math|\<psi\><rsub|t>=\<Phi\><rsub|t>+C<rsub|t>*F<rsub|t>>,
+    <math|J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>=K*<around|(|1-J<rsub|t>|)><rsup|-1>>
+    and <math|C<rsub|t>=K<rsup|-1>*<around|(|1-J<rsub|t>|)>>: this gives
+    <math|K*\<Phi\><rsub|t>-J<rsub|t>*F<rsub|t>>. The covariance of
+    <math|\<frak-N\><rsub|t>> is <math|K*J<rsub|t>*<around|(|1-J<rsub|t>|)><rsup|-1>=\<cal-R\><rsub|t>\<leqslant\>t*e<rsup|-K/2*t>>,
+    a smoothing multiplier, and the domination is conditional Jensen. For
+    item 2, <math|K*\<psi\><rsub|t>-F<rsub|t>=K*\<Phi\><rsub|t>+<around|(|K*C<rsub|t>-1|)>*F<rsub|t>=K*\<Phi\><rsub|t>-J<rsub|t>*F<rsub|t>>,
+    and<nbsp><eqref|ef:eq:obs> reads <math|F<rsub|t>=\<bbb-E\><around|[|\<frak-F\>\<mid\>\<cal-F\><rsub|t>|]>>.
+    For item 3, <math|K<rsup|-1>*J<rsub|t>> has a positive kernel.
+  </proof>
+
+  The identity and its convex domination hold intrinsically, for every
+  measure with Hypothesis<nbsp><reference|ef:hyp:M>; they need no passage to
+  the limit. The field equation of item 2 is a restatement of the observable
+  equation, not a new constraint, and does not identify the force by itself:
+  below, the force is identified by Proposition<nbsp><reference|ef:prop:ex-error>.
+  Combined with item 3 and the domination of the force by the free germ, the
+  noise gives a second proof of the moments of
+  Lemma<nbsp><reference|ef:lem:ex-moments> at a fixed resolution and of the
+  tightness of <math|\<Phi\><rsub|t>>. A variance bound
+  <math|\<bbb-E\>*<around|\<langle\>|e,\<varphi\>-\<psi\><rsub|t>|\<rangle\>><rsup|2>\<leqslant\><around|\<langle\>|e,C<rsub|t>*e|\<rangle\>>>,
+  by the Brascamp\ULieb inequality<nbsp><cite|BL76> for the convex posterior
+  of Proposition<nbsp><reference|ef:prop:effective> through
+  finite-dimensional approximations, would complete this to the terminal
+  field; we only outline it and do not use it. A sub-Gaussian bound on the
+  posterior fluctuation by Hargé's inequality for log-concave perturbations
+  of a Gaussian is plausible, but its infinite-dimensional version is not
+  checked and is not used.
+
   <part|The Dyson\USchwinger equation and the FBSDE><label|part:fbsde>
 
   <section|The Dyson\USchwinger equation and the comparison
@@ -1323,6 +1469,22 @@
   measure, so its products with functions of <math|\<Xi\>> depend on the
   version.
 
+  <\corollary>
+    <dueto|Comparison under the sign condition><label|ef:cor:sign>Let
+    <math|\<nu\>> satisfy Hypothesis<nbsp><reference|ef:hyp:M> and the
+    <em|sign condition> <math|F<rsub|t>\<leqslant\>0> for every
+    <math|t\<gtr\>0>. Then items 2 and 3 of
+    Theorem<nbsp><reference|ef:thm:comparison> hold.
+  </corollary>
+
+  <\proof>
+    The proof of items 2 and 3 uses only item 1 and
+    Proposition<nbsp><reference|ef:prop:innovation>.
+  </proof>
+
+  In the rest of the note Theorem<nbsp><reference|ef:thm:comparison>, items 2
+  and 3, is used under the sign condition through this corollary.
+
   <section|Germs, matching and the observable
   equation><label|ef:sec:matching>
 
@@ -1346,8 +1508,8 @@
 
   <\lemma>
     <dueto|The bare germ><label|ef:lem:germ>Assume
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS>. For
-    every <math|T\<gtr\>0>, as random measures,
+    Hypothesis<nbsp><reference|ef:hyp:M> and the sign condition. For every
+    <math|T\<gtr\>0>, as random measures,
 
     <\equation>
       \<Pi\><rsub|T><around|(|\<Phi\><rsub|T>|)>=-\<lambda\>*\<alpha\>*\<bbb-E\><around|[|e<rsup|\<alpha\>*\<Xi\><rsub|T>>*\<cal-M\>\<mid\>\<cal-F\><rsub|T>|]>.<label|ef:eq:germ>
@@ -1392,8 +1554,8 @@
 
   <\definition>
     <label|ef:def:obs>A measure <math|\<nu\>> with
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS>
-    satisfies the <em|observable Dyson\USchwinger equation> if
+    Hypothesis<nbsp><reference|ef:hyp:M> and the sign condition satisfies the
+    <em|observable Dyson\USchwinger equation> if
 
     <\equation>
       F<rsub|t>=\<bbb-E\><around|[|\<frak-F\>\<mid\>\<cal-F\><rsub|t>|]>,<space|2em>\<frak-F\>=-\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<Xi\>>*\<cal-M\><around|(|\<cal-W\>|)>,<label|ef:eq:obs>
@@ -1412,17 +1574,16 @@
   <math|\<Xi\>>; under Hypothesis<nbsp><reference|ef:hyp:R> below it
   coincides with the limit of the mollified Wick exponentials, for every
   mollifier (Theorem<nbsp><reference|ef:thm:dpd>), and without it this is a
-  choice: in the class the averaged identification holds for every mollifier
-  (Proposition<nbsp><reference|ef:prop:ex-above>), while the pathwise
-  convergence of the mollified forces to <math|\<frak-F\>> is open
+  choice: in the observable class the averaged identification holds for every
+  mollifier (Proposition<nbsp><reference|ef:prop:ex-above>), while the
+  pathwise convergence of the mollified forces to <math|\<frak-F\>> is open
   (Section<nbsp><reference|ef:sec:open>, item 1). In all cases
   <math|<around|\||\<frak-F\>|\|>\<leqslant\>\<lambda\>*\<alpha\>*\<cal-M\>>.
   The definition is not circular: <math|\<Xi\>> is defined from the force
   by<nbsp><eqref|ef:eq:Xi>, and<nbsp><eqref|ef:eq:obs> is a self-consistency
-  condition on the force. Hypothesis<nbsp><reference|ef:hyp:DS> enters only
-  through Theorem<nbsp><reference|ef:thm:comparison>, the sign and the
-  version of <math|\<Xi\>>, and its mollifier plays no role afterwards. With
-  Propositions<nbsp><reference|ef:prop:forward>
+  condition on the force. The definition uses only the sign condition,
+  through Corollary<nbsp><reference|ef:cor:sign> and the version of
+  <math|\<Xi\>>. With Propositions<nbsp><reference|ef:prop:forward>
   and<nbsp><reference|ef:prop:martingale>, the observable equation says that
   the record <math|<around|(|\<Phi\>,F,B|)>> solves the forward\Ubackward
   system
@@ -1435,10 +1596,37 @@
   <math|\<Phi\><rsub|\<infty\>>=\<varphi\>>. The Euclidean field is the
   terminal value of a solution of this system.
 
+  <\definition>
+    <label|ef:def:Ow>The <em|observable class>
+    <math|<with|mode|text|font|cal*|O>> consists of the translation-invariant
+    probability measures <math|\<nu\>> on
+    <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
+    Hypothesis<nbsp><reference|ef:hyp:M>, the sign condition, and the
+    observable equation<nbsp><eqref|ef:eq:obs>.
+  </definition>
+
+  <\lemma>
+    <label|ef:lem:class>A translation-invariant measure satisfying
+    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS> and
+    the observable equation<nbsp><eqref|ef:eq:obs> lies in
+    <math|<with|mode|text|font|cal*|O>>.
+  </lemma>
+
+  <\proof>
+    Hypothesis<nbsp><reference|ef:hyp:DS> gives the sign condition
+    (Theorem<nbsp><reference|ef:thm:comparison>, item 1).
+  </proof>
+
+  The converse inclusion holds as well: every member of
+  <math|<with|mode|text|font|cal*|O>> satisfies
+  Hypothesis<nbsp><reference|ef:hyp:DS> for every mollifier
+  (Proposition<nbsp><reference|ef:prop:Ow>).
+
   <\theorem>
     <dueto|Matching and the observable equation><label|ef:thm:matching>Assume
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS>. The
-    following are equivalent:
+    Hypothesis<nbsp><reference|ef:hyp:M> and the sign condition. Items 1 and
+    2 below are equivalent, and under Hypothesis<nbsp><reference|ef:hyp:DS>
+    they are equivalent to item 3:
 
     <\enumerate>
       <item><math|\<nu\>> satisfies the observable Dyson\USchwinger
@@ -1609,15 +1797,265 @@
     because <math|\<Xi\>\<leqslant\>0>.
   </proof>
 
+  <section|Kernel and Gaussian estimates><label|ef:sec:damping>
+
+  This section collects the estimates on the kernels of the scale
+  decomposition and on the free Gaussian fluctuation that are used in
+  Parts<nbsp><reference|part:existence> and<nbsp><reference|part:plane>.
+
+  <\lemma>
+    <label|ef:lem:kernel-facts>For every <math|s\<gtr\>0>, as quadratic
+    forms, <math|0\<leqslant\><wide|\<cal-R\>|\<dot\>><rsub|s>\<leqslant\>1>,
+    <math|0\<leqslant\><wide|Q|\<dot\>><rsub|s>\<leqslant\>s<rsup|-1>*C<rsub|s>>
+    and <math|<around|\<\|\|\>|C<rsub|s>|\<\|\|\>>\<leqslant\>s<rsup|-1>>.
+    For <math|s\<geqslant\>t>, pointwise,
+    <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>\<leqslant\>min
+    <around|{|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>,C<rsub|t><around|(|u|)>|}>>,
+    and
+
+    <\equation>
+      <big|int><rsub|t><rsup|\<infty\>>\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>*\<mathd\>s=e<rsup|\<alpha\><rsup|2>*C<rsub|t><around|(|u|)>>-1.<label|ef:eq:scale-decomposition>
+    </equation>
+  </lemma>
+
+  <\proof>
+    With <math|v=K/s>, <math|<wide|\<cal-R\>|\<dot\>><rsub|s>=<around|(|<around|(|v/2|)>/sinh
+    <around|(|v/2|)>|)><rsup|2>\<leqslant\>1>,
+    <math|<wide|Q|\<dot\>><rsub|s>/C<rsub|s>=s<rsup|-1>*v/<around|(|e<rsup|v>-1|)>\<leqslant\>s<rsup|-1>>
+    and <math|C<rsub|s>=K<rsup|-1>*<around|(|1-e<rsup|-K/s>|)>\<leqslant\>s<rsup|-1>>.
+    The kernel of <math|Q<rsub|s>-Q<rsub|t>=<big|int><rsub|t><rsup|s><wide|Q|\<dot\>><rsub|v>*\<mathd\>v>
+    is positive and positive definite, which gives the comparisons with
+    <math|C<rsub|t><around|(|u|)>=<big|int><rsub|t><rsup|\<infty\>><wide|Q|\<dot\>><rsub|v><around|(|u|)>*\<mathd\>v>
+    and with the value at <math|0>; and <math|\<partial\><rsub|s>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>>.
+  </proof>
+
+  Identity<nbsp><eqref|ef:eq:scale-decomposition> is the decomposition along
+  the resolution of the weight <math|e<rsup|\<alpha\><rsup|2>*C<rsub|t>>-1>
+  of the static cost <math|\<Delta\><rsub|z>> of
+  Lemma<nbsp><reference|ef:lem:rooting>.
+
+  <\lemma>
+    <dueto|Kernels at resolution <math|t>><label|ef:lem:kernels><label|ef:lem:kernels-torus>Let
+    <math|t\<geqslant\>m<rsup|2>>, <math|u\<in\>\<bbb-R\><rsup|2>> and
+    <math|d=<around|\||u|\|>>. Then:
+
+    <\enumerate>
+      <item><math|C<rsub|t><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+      <around|(|1+4/<around|(|t*d<rsup|2>|)>|)>+c>, and
+      <math|C<rsub|t><around|(|u|)>\<leqslant\>c*e<rsup|-t*d<rsup|2>/4>> for
+      <math|t*d<rsup|2>\<geqslant\>1>;
+
+      <item><math|<wide|Q|\<dot\>><rsub|t><around|(|0|)>=<around|(|4*\<pi\>*t|)><rsup|-1>*e<rsup|-m<rsup|2>/t>=<around|(|4*\<pi\>*t|)><rsup|-1>*<around|(|1+O<around|(|m<rsup|2>/t|)>|)>>;
+
+      <item>for <math|s\<geqslant\>t>, <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<geqslant\><around|(|4*\<pi\>|)><rsup|-1>*<around|(|log
+      <around|(|s/t|)>-m<rsup|2>/t|)>>;
+
+      <item>a Gaussian field <math|X> with covariance
+      <math|Q<rsub|s>-Q<rsub|t>> satisfies
+      <math|<math-up|Var><around|(|X<rsub|w>-X<rsub|z>|)>\<leqslant\>c*s*<around|\||w-z|\|><rsup|2>>.
+    </enumerate>
+
+    The constants are universal. On a torus <math|\<bbb-T\><rsup|2><rsub|L>>,
+    for the renormalized interaction, the corresponding statements are those
+    of Lemma<nbsp><reference|ef:lem:torus-kernels>, for
+    <math|t\<geqslant\>t<rsub|0><around|(|L|)>=max
+    <around|(|m<rsup|2>,c<rsub|1>*L<rsup|-2>|)>>, <math|c<rsub|1>=32>, with
+    the Gaussian tail <math|e<rsup|-t*d<rsup|2>/8>>. The statements at cutoff
+    <math|n>, used only in Part<nbsp><reference|part:finite>, are the
+    following: for <math|t\<geqslant\>t<rprime|'><rsub|0><around|(|L|)>=max
+    <around|(|m<rsup|2>,c<rprime|'><rsub|1>*L<rsup|-2>|)>> with a universal
+    <math|c<rprime|'><rsub|1>>, <math|u\<in\>\<bbb-T\><rsup|2><rsub|L>> and
+    <math|d=d<around|(|u,0|)>> the distance of the torus, items 1, 3 and 4
+    hold with constants independent of <math|L>, and item 2 holds in the form
+    <math|<wide|Q|\<dot\>><rsub|t><around|(|0|)>=<around|(|4*\<pi\>*t|)><rsup|-1>*<around|(|1+O<around|(|m<rsup|2>/t|)>+O<around|(|e<rsup|-t*L<rsup|2>/c>|)>|)>>.
+    With a mollifier <math|\<rho\>>, <math|<math-up|supp>
+    \<rho\>\<subset\>B<rsub|R>>, and <math|t\<leqslant\>n<rsup|2>>, the same
+    holds for <math|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>>, with <math|d>
+    replaced by <math|d\<vee\>n<rsup|-1>> in item 1 and the Gaussian bound
+    replaced by <math|c<rsub|\<rho\>>*e<rsup|-t*d<rsup|2>/16>> for
+    <math|d\<geqslant\>L<rsub|\<rho\>>*t<rsup|-1/2>>,
+    <math|L<rsub|\<rho\>>=max <around|(|1,4*R|)>>; and for
+    <math|\<rho\><rsub|n>*<around|(|Q<rsub|s>-Q<rsub|t>|)>*\<rho\><rsub|n>>
+    when <math|s\<leqslant\>n<rsup|2>>, with <math|R<rsup|2>> subtracted in
+    item 3; these constants depend on <math|\<rho\>> only.
+  </lemma>
+
+  <\proof>
+    The kernel of <math|C<rsub|t>=<big|int><rsub|0><rsup|1/t>e<rsup|-\<tau\>*K>*\<mathd\>\<tau\>>
+    is at most <math|<around|(|4*\<pi\>|)><rsup|-1>*E<rsub|1><around|(|t*d<rsup|2>/4|)>>,
+    and <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>*log
+    <around|(|1+1/x|)>>, <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>/x>.
+    Item 2 is the explicit kernel <math|<wide|Q|\<dot\>><rsub|v><around|(|u|)>=<around|(|4*\<pi\>*v|)><rsup|-1>*e<rsup|-m<rsup|2>/v>*e<rsup|-v*<around|\||u|\|><rsup|2>/4>>.
+    Item 3 is <math|<big|int><rsub|t><rsup|s><wide|Q|\<dot\>><rsub|v><around|(|0|)>*\<mathd\>v>
+    with <math|<big|int><rsub|t><rsup|\<infty\>><around|(|1-e<rsup|-m<rsup|2>/v>|)>*\<mathd\>v/v\<leqslant\>m<rsup|2>/t>.
+    For item 4, in Fourier the variance is at most
+    <math|<around|\||w-z|\|><rsup|2>> times
+    <math|<big|int><around|\||k|\|><rsup|2>*<big|int><rsub|0><rsup|s>v<rsup|-2>*e<rsup|-<around|\||k|\|><rsup|2>/v>*\<mathd\>v*\<mathd\>k/<around|(|2*\<pi\>|)><rsup|2>\<leqslant\>c*s>.
+    On the torus the periodic images add <math|O<around|(|e<rsup|-t*L<rsup|2>/c>|)>>,
+    and the mollifier shifts arguments by <math|O<around|(|n<rsup|-1>|)>>,
+    its Fourier transform being bounded by one
+    ([<hlink|EXP|exponential-interaction-uniqueness.tm>,
+    Lemma<nbsp><hlink|10.1|exponential-interaction-uniqueness.tm#xp:lem:kernels>]).
+  </proof>
+
+  For a continuous field <math|y> on the plane, <math|t\<gtr\>0> and
+  <math|\<theta\>\<in\><around|(|0,1|)>> put
+
+  <\equation>
+    \<frak-M\><rsub|t><around|(|y|)><around|(|z|)>=sup<rsub|w>e<rsup|\<alpha\>*y<around|(|w|)>-t*<around|\||w-z|\|><rsup|2>/64>,<space|2em>\<varepsilon\><rsub|t><around|(|y|)>=K<rsub|\<theta\>>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|y|)>|)><rsup|\<theta\>>,<label|ef:eq:smallness>
+  </equation>
+
+  where <math|K<rsub|\<theta\>>=C<around|(|\<alpha\>,\<theta\>,p|)>*<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)><rsup|-2>>
+  is the larger of the constants given by the proofs of
+  Lemma<nbsp><reference|ef:lem:damping> below, on the plane, and of
+  Lemma<nbsp><reference|ef:lem:torus-damping>, on the torus. On a torus the
+  same definitions are used with the distance of the torus in place of
+  <math|<around|\||w-z|\|>>; for the renormalized interaction the constant is
+  the same <math|K<rsub|\<theta\>>> (Section<nbsp><reference|ef:sec:torus-input>),
+  while at cutoff <math|n>, in Part<nbsp><reference|part:finite>,
+  <math|\<rho\><rsub|n>\<ast\>y> replaces <math|y> and the constant is the
+  one of [<hlink|EXP|exponential-interaction-uniqueness.tm>,
+  Lemmas<nbsp><hlink|10.4|exponential-interaction-uniqueness.tm#xp:lem:rooted-moment>
+  and<nbsp><hlink|11.8|exponential-interaction-uniqueness.tm#xp:lem:damping>],
+  which also depends on <math|\<rho\>>. The exponents are chosen once and for
+  all: <math|\<theta\>\<in\><around|(|0,1|)>> with
+  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>/<around|(|1+\<theta\>|)>>,
+  <math|p\<in\><around|(|1,1/\<theta\>|)>> with
+
+  <\equation*>
+    \<varpi\>=1-<frac|\<alpha\><rsup|2>*<around|(|1+p*\<theta\>|)>|8*\<pi\>>\<gtr\>0,<space|2em>\<gamma\>=<frac|\<alpha\><rsup|2>|4*\<pi\>>.
+  </equation*>
+
+  Such <math|\<theta\>> and <math|p> exist for every
+  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, and
+  <math|\<theta\>\<less\>8*\<pi\>/\<alpha\><rsup|2>-1>.
+
+  <\lemma>
+    <dueto|Ball lemma along the resolution><label|ef:lem:ball>Let
+    <math|t\<geqslant\>m<rsup|2>>, <math|S<rsub|j>=<around|[|2<rsup|j>*t,2<rsup|j+1>*t|)>>,
+    <math|0\<less\>r\<leqslant\>t<rsup|-1/2>>, let <math|<wide|X|~>> be a
+    centred Gaussian process on the plane with covariance
+    <math|Q<rsub|s\<wedge\>s<rprime|'>>-Q<rsub|t>>,
+    <math|s,s<rprime|'>\<geqslant\>t>, and
+    <math|\<bbb-M\><rsub|t,s>=e<rsup|\<alpha\>*<wide|X|~><rsub|s>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>/2>>.
+    Then, uniformly in <math|z>,
+
+    <\equation*>
+      \<bbb-E\><around*|[|<around*|(|<big|int><rsub|B<rsub|r><around|(|z|)>>sup<rsub|s\<in\>S<rsub|j>>\<bbb-M\><rsub|t,s><around|(|w|)>*\<mathd\>w|)><rsup|\<theta\>>|]>\<leqslant\>C*<around|(|\<pi\>*r<rsup|2>|)><rsup|\<theta\>>*min
+      <around|(|2<rsup|j>,<around|(|t*r<rsup|2>|)><rsup|-1>|)><rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<gamma\>/2>,
+    </equation*>
+
+    with <math|C> depending on <math|\<alpha\>,\<theta\>,p> only.
+  </lemma>
+
+  <\proof>
+    Let <math|\<sigma\><rsub|\<ast\>>=min
+    <around|(|2<rsup|j>*t,r<rsup|-2>|)>\<geqslant\>t>. Within a block,
+    <math|\<bbb-M\><rsub|t,s>=\<bbb-M\><rsub|t,2<rsup|j>*t>*\<bbb-M\><rsub|2<rsup|j>*t,s>>
+    with independent factors, and Doob's inequality bounds the moments of
+    order at most <math|2> of <math|sup<rsub|S<rsub|j>>\<bbb-M\><rsub|2<rsup|j>*t,s>>,
+    since the variance over a block is at most
+    <math|<around|(|4*\<pi\>|)><rsup|-1>*log 2>. Factor
+    <math|\<bbb-M\><rsub|t,s>=\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>>*\<bbb-M\><rsub|\<sigma\><rsub|\<ast\>>,s>>.
+    On <math|B<rsub|r>>, <math|\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|w|)>\<leqslant\>\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)>*e<rsup|\<alpha\>*\<frak-O\>>>,
+    with <math|\<frak-O\>> the oscillation of the free fluctuation at
+    resolution <math|\<sigma\><rsub|\<ast\>>> over the ball, whose canonical
+    metric has bounded diameter (Lemma<nbsp><reference|ef:lem:kernels>, item
+    4, since <math|\<sigma\><rsub|\<ast\>>*r<rsup|2>\<leqslant\>1>, and item
+    2 in the resolution); Dudley's bound and the Borell\UTIS
+    inequality<nbsp><cite|AT07> give <math|\<bbb-E\>*e<rsup|q*\<frak-O\>>\<leqslant\>C<around|(|q|)>>.
+    The factor <math|<big|int><rsub|B<rsub|r>>sup<rsub|S<rsub|j>>\<bbb-M\><rsub|\<sigma\><rsub|\<ast\>>,s>>
+    is independent of the rest, and its <math|\<theta\>>-moment is at most
+    <math|<around|(|C*\<pi\>*r<rsup|2>|)><rsup|\<theta\>>> by Jensen's
+    inequality. Hölder's inequality with exponents <math|p,p<rprime|'>> gives
+    the factor <math|<around|(|\<bbb-E\>*\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)><rsup|p*\<theta\>>|)><rsup|1/p>=e<rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>>,
+    <math|\<sigma\><rsup|2>=<around|(|Q<rsub|\<sigma\><rsub|\<ast\>>>-Q<rsub|t>|)><around|(|0|)>\<geqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+    <around|(|\<sigma\><rsub|\<ast\>>/t|)>-c> by
+    Lemma<nbsp><reference|ef:lem:kernels>, item 3. The gain over Jensen's
+    inequality is produced by the free exponential martingale between the
+    resolutions <math|t> and <math|\<sigma\><rsub|\<ast\>>>.
+  </proof>
+
+  <\lemma>
+    <dueto|Rooted fractional moment of the damping><label|ef:lem:damping>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
+    <math|\<theta\>,p,\<varpi\>> as above, <math|t\<geqslant\>m<rsup|2>>,
+    <math|y> a continuous field, and let <math|<wide|X|~>> be as in
+    Lemma<nbsp><reference|ef:lem:ball>, <math|\<bbb-M\><rsub|t,s>=e<rsup|\<alpha\>*<wide|X|~><rsub|s>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>/2>>,
+    and <math|\<frak-D\><rsub|t><around|(|z|)>=\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*y<around|(|w|)>>*<big|int><rsub|t><rsup|\<infty\>>\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|w-z|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|w-z|)>>*\<bbb-M\><rsub|t,s><around|(|w|)>*\<mathd\>s*\<mathd\>w>.
+    Then, for every <math|z>,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<frak-D\><rsub|t><around|(|z|)><rsup|\<theta\>>|]>\<leqslant\>\<varepsilon\><rsub|t><around|(|y|)><around|(|z|)>,
+    </equation*>
+
+    with <math|K<rsub|\<theta\>>> as in<nbsp><eqref|ef:eq:smallness>; the
+    proof gives the bound with <math|C/<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)>>
+    in place of <math|K<rsub|\<theta\>>>, <math|C> depending on
+    <math|\<alpha\>,\<theta\>,p> only. If <math|y> is measurable for a
+    <math|\<sigma\>>-algebra <math|\<cal-G\>> of which <math|<wide|X|~>> is
+    independent, then <math|\<bbb-E\><around|[|\<frak-D\><rsub|t><around|(|z|)><rsup|\<theta\>>\<mid\>\<cal-G\>|]>\<leqslant\>\<varepsilon\><rsub|t><around|(|y|)><around|(|z|)>>.
+  </lemma>
+
+  <\proof>
+    Decompose space into the annuli <math|A<rsub|k>=<around|{|r<rsub|k+1>\<leqslant\><around|\||w-z|\|>\<less\>r<rsub|k>|}>>,
+    <math|r<rsub|k>=2<rsup|-k>*t<rsup|-1/2>>, <math|k\<geqslant\>0>, and
+    cells of side <math|t<rsup|-1/2>> outside
+    <math|B<rsub|r<rsub|0>><around|(|z|)>>; the resolution into the blocks
+    <math|S<rsub|j>>. Bound <math|<big|int><rsub|S<rsub|j>>k<rsub|s>*\<bbb-M\><rsub|t,s>\<leqslant\><around|(|<big|int><rsub|S<rsub|j>>k<rsub|s>|)>*sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s>>,
+    with <math|k<rsub|s>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)>>>,
+    and use the subadditivity of <math|x\<mapsto\>x<rsup|\<theta\>>>. By
+    Lemmas<nbsp><reference|ef:lem:kernels>
+    and<nbsp><reference|ef:lem:kernel-facts>, on <math|A<rsub|k>>,
+    <math|<big|int><rsub|S<rsub|j>>k<rsub|s>\<leqslant\>C*\<alpha\><rsup|2>*min
+    <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*4<rsup|-k>/64>>,
+    and <math|e<rsup|\<alpha\>*y>\<leqslant\>e<rsup|1/64>*\<frak-M\><rsub|t><around|(|y|)><around|(|z|)>>
+    on <math|B<rsub|r<rsub|0>><around|(|z|)>>. By
+    Lemma<nbsp><reference|ef:lem:ball> the contribution of
+    <math|<around|(|k,j|)>> is at most
+
+    <\equation*>
+      C*<around|(|\<lambda\>*a<rsub|t>*\<frak-M\><rsub|t>|)><rsup|\<theta\>>*<around|(|\<pi\>*r<rsub|k><rsup|2>|)><rsup|\<theta\>>*min
+      <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>*e<rsup|-\<theta\>*2<rsup|j>*4<rsup|-k>/64>.
+    </equation*>
+
+    The sum over <math|j> is at most <math|C*4<rsup|k*\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>>,
+    and with <math|<around|(|\<pi\>*r<rsub|k><rsup|2>|)><rsup|\<theta\>>=<around|(|\<pi\>/t|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>>>
+    the annulus <math|k> contributes <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t>|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>*\<varpi\>>>,
+    summable in <math|k>. On the outer cells
+    <math|<big|int><rsub|S<rsub|j>>k<rsub|s>\<leqslant\>c*e<rsup|-2<rsup|j>*t*d<rsup|2>/4>>,
+    Jensen's inequality bounds the moments of the cell integrals by
+    <math|<around|(|C*t<rsup|-1>|)><rsup|\<theta\>>>, and
+    <math|e<rsup|\<alpha\>*y>\<leqslant\>\<frak-M\><rsub|t>*e<rsup|t*<around|(|d+<sqrt|2>*t<rsup|-1/2>|)><rsup|2>/64>>
+    on a cell at distance <math|d>; the sum over the cells is bounded. The
+    conditional form follows by freezing <math|y>.
+  </proof>
+
+  The bookkeeping is the multifractal one: the annulus at distance <math|r>
+  contributes the power <math|\<xi\><around|(|\<theta\>|)>-2*\<theta\>*\<alpha\><rsup|2>/4*\<pi\>>
+  of <math|r>, with <math|\<xi\><around|(|\<theta\>|)>=<around|(|2+\<alpha\><rsup|2>/4*\<pi\>|)>*\<theta\>-\<alpha\><rsup|2>*\<theta\><rsup|2>/4*\<pi\>>,
+  summable if and only if <math|\<alpha\><rsup|2>\<less\>8*\<pi\>/<around|(|1+\<theta\>|)>>.
+  The adapted damping at the annulus <math|k> is dominated by the resolutions
+  <math|s\<sim\>4<rsup|k>*t>, where the weight
+  <math|<around|(|s/t|)><rsup|\<gamma\>>> of the root meets the gain
+  <math|<around|(|s/t|)><rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<gamma\>/2>>
+  of the free exponential martingale; with <math|\<theta\>=1>, which is the
+  first moment, the gain disappears and the condition becomes
+  <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>: this is where the threshold of
+  Lemma<nbsp><reference|ef:lem:L2> and of
+  Proposition<nbsp><reference|ef:prop:undamped> comes from: it belongs to the
+  undamped integral, and a fractional moment removes it.
+
   <part|Monotone uniqueness><label|part:uniqueness>
 
-  <section|The monotone FBSDE and uniqueness><label|ef:sec:uniqueness>
+  <section|The monotone FBSDE and uniqueness><label|ef:sec:uniqueness><label|ef:sec:no-integrability>
 
   Two solutions are compared by driving them with the same innovation, as in
   the coupling of the sine\UGordon account, but the curvature term that
   required a reference potential and a small coupling there is replaced by
   the monotonicity<nbsp><eqref|ef:eq:monotone> of the interaction. The
-  following identity holds for every pair of measures with second moments.
+  following identity holds for every pair of measures with
+  Hypothesis<nbsp><reference|ef:hyp:M>.
 
   <\proposition>
     <dueto|Coupling identity><label|ef:prop:coupling>Let
@@ -1726,233 +2164,30 @@
   chaos <math|\<cal-M\>>, and <math|d<rsub|T>=\<Xi\><rsup|1><rsub|T>-\<Xi\><rsup|2><rsub|T>>
   is the difference of the scale potentials.
 
-  <\hypothesis>
-    <dueto|Integrability against the chaos><label|ef:hyp:I>Under
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS>,
-    <math|\<bbb-E\><big|int><rsub|B<around|(|0,1|)>><around|\||\<Xi\><around|(|x|)>|\|>*\<cal-M\><around|(|\<mathd\>x|)>\<less\>\<infty\>>,
-    with <math|\<cal-M\>=\<cal-M\><around|(|\<cal-W\>|)>> the chaos of the
-    innovation free field and <math|\<Xi\>> the heat-scale version of the
-    scale potential.
-  </hypothesis>
-
-  By joint stationarity the same holds for every bounded set, and
-  <math|\<Xi\>> is finite <math|\<cal-M\>>-almost everywhere. Below
-  <math|4*\<pi\>> the hypothesis is a consequence of the observable equation.
-
-  <\lemma>
-    <dueto|The <math|L<rsup|2>> regime><label|ef:lem:L2>Let
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>4*\<pi\>> and let <math|\<nu\>>
-    satisfy Hypotheses<nbsp><reference|ef:hyp:M>
-    and<nbsp><reference|ef:hyp:DS> and the observable
-    equation<nbsp><eqref|ef:eq:obs>. Then, for every bounded Borel set
-    <math|A>,
-
-    <\equation*>
-      \<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*\<mathd\>\<cal-M\>\<leqslant\>\<lambda\>*\<alpha\>*<around|\||A|\|>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r\<less\>\<infty\>,
-    </equation*>
-
-    so Hypothesis<nbsp><reference|ef:hyp:I> holds.
-  </lemma>
-
-  <\proof>
-    By<nbsp><eqref|ef:eq:obs>, <math|\<frak-F\>\<geqslant\>-\<lambda\>*\<alpha\>*\<cal-M\>>,
-    and by<nbsp><eqref|ef:eq:chaos-forecast>,
-    <math|F<rsub|r>\<geqslant\>-\<lambda\>*\<alpha\>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r>>*\<mathd\>x>
-    as measures, almost surely, for almost every <math|r>: the inequality
-    between the conditional expectations of the nonnegative random measures
-    <math|\<lambda\>*\<alpha\>*\<cal-M\>+\<frak-F\>> and <math|0> holds on
-    continuous compactly supported tests, hence, by monotone classes, against
-    every nonnegative Borel function. Testing it against the positive kernel
-    <math|<wide|Q|\<dot\>><rsub|r><around|(|x-\<cdot\>|)>> and
-    integrating<nbsp><eqref|ef:eq:Xi> gives, at every point,
-
-    <\equation*>
-      0\<leqslant\>-\<Xi\><around|(|x|)>\<leqslant\>P<around|(|x|)>,<space|2em>P<around|(|x|)>=\<lambda\>*\<alpha\>*<big|int><rsub|0><rsup|\<infty\>><big|int><wide|Q|\<dot\>><rsub|r><around|(|x-y|)>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*\<mathd\>y*\<mathd\>r,
-    </equation*>
-
-    a functional of the free field alone. For <math|s\<geqslant\>r>,
-    <math|\<bbb-E\>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|x|)>>=e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|x-y|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>>,
-    since <math|\<cal-W\><rsub|r>> and <math|\<cal-W\><rsub|s>> have
-    covariance <math|Q<rsub|r>>. By Lemma<nbsp><reference|ef:lem:chaos> and
-    Fatou's lemma along an almost surely convergent subsequence in <math|s>,
-    <math|\<bbb-E\>*<around|[|a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*\<cal-M\><around|(|\<mathd\>x|)>|]>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>x>.
-    By Tonelli and <math|<big|int><wide|Q|\<dot\>><rsub|r>=r<rsup|-2>*e<rsup|-m<rsup|2>/r>>,
-    <math|\<bbb-E\><big|int><rsub|A>P*\<mathd\>\<cal-M\>> is bounded by the
-    displayed integral. Finally <math|<wide|Q|\<dot\>><rsub|s><around|(|0|)>=e<rsup|-m<rsup|2>/s>/<around|(|4*\<pi\>*s|)>>,
-    so <math|Q<rsub|r><around|(|0|)>=<around|(|4*\<pi\>|)><rsup|-1>*<big|int><rsub|0><rsup|r>e<rsup|-m<rsup|2>/s>*s<rsup|-1>*\<mathd\>s=<around|(|4*\<pi\>|)><rsup|-1>*log
-    <around|(|r/m<rsup|2>|)>+O<around|(|1|)>> as <math|r\<to\>\<infty\>>, and
-    the integrand is <math|O<around|(|r<rsup|\<alpha\><rsup|2>/4*\<pi\>-2>|)>>,
-    integrable exactly when <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>; near
-    <math|r=0> the factor <math|e<rsup|-m<rsup|2>/r>> makes it integrable.
-  </proof>
-
-  The bound diverges for <math|\<alpha\><rsup|2>\<geqslant\>4*\<pi\>>: it is
-  then the expected Coulomb energy of the chaos, which is infinite. This is
-  the role of the <math|L<rsup|2>> threshold here.
-
-  <\lemma>
-    <dueto|A sufficient condition><label|ef:lem:I>Under
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS>, if
-    <math|\<bbb-E\>*sup<rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|><rsup|r>\<less\>\<infty\>>
-    for some <math|r\<gtr\>8*\<pi\>/<around|(|8*\<pi\>-\<alpha\><rsup|2>|)>>,
-    then Hypothesis<nbsp><reference|ef:hyp:I> holds.
-  </lemma>
-
-  <\proof>
-    With <math|p=r/<around|(|r-1|)>\<less\>8*\<pi\>/\<alpha\><rsup|2>>,
-    Hölder's inequality gives <math|\<bbb-E\><big|int><rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|>*\<mathd\>\<cal-M\>\<leqslant\><around|(|\<bbb-E\>*sup<rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|><rsup|r>|)><rsup|1/r>*<around|(|\<bbb-E\>*\<cal-M\><around|(|B<around|(|0,1|)>|)><rsup|p>|)><rsup|1/p>>,
-    finite by Fact<nbsp><reference|ef:fact:gmc>.
-  </proof>
-
-  <\theorem>
-    <dueto|Monotone uniqueness><label|ef:thm:unique>Let <math|m\<gtr\>0>,
-    <math|\<lambda\>\<gtr\>0> and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-    Let <math|\<nu\><rsup|1>,\<nu\><rsup|2>> be translation invariant and
-    satisfy Hypotheses<nbsp><reference|ef:hyp:M>,<nbsp><reference|ef:hyp:DS>
-    and<nbsp><reference|ef:hyp:I> and the observable
-    equation<nbsp><eqref|ef:eq:obs>, possibly with different mollifiers. Then
-    <math|\<nu\><rsup|1>=\<nu\><rsup|2>>. If
-    <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>,
-    Hypothesis<nbsp><reference|ef:hyp:I> may be omitted
-    (Lemma<nbsp><reference|ef:lem:L2>).
-  </theorem>
-
-  <\proof>
-    Take the joint construction of Proposition<nbsp><reference|ef:prop:coupling>.
-    Each pair <math|<around|(|\<Phi\><rsup|i>,B|)>> has its original law, so
-    Theorem<nbsp><reference|ef:thm:comparison>,
-    Lemma<nbsp><reference|ef:lem:chaos> and<nbsp><eqref|ef:eq:obs> hold for
-    each <math|i> with the same <math|\<cal-W\>> and <math|\<cal-M\>>; write
-    <math|\<frak-F\><rsup|i>=-\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<Xi\><rsup|i>>*\<cal-M\>>.
-    Since <math|\<frak-F\><rsup|i>> is <math|\<cal-F\><rsup|i><rsub|\<infty\>>>-measurable,
-    the proof of Proposition<nbsp><reference|ef:prop:coupling> gives
-    <math|\<bbb-E\><around|[|\<frak-F\><rsup|i>\<mid\>\<cal-H\><rsub|T>|]>=\<bbb-E\><around|[|\<frak-F\><rsup|i>\<mid\>\<cal-F\><rsup|i><rsub|T>|]>=F<rsup|i><rsub|T>>.
-
-    <em|The endpoint pairing.> Let <math|\<chi\>\<geqslant\>0> be smooth and
-    compactly supported. For <math|i,j\<in\><around|{|1,2|}>> the field
-    <math|k=-\<chi\>*\<Xi\><rsup|i><rsub|T>> is nonnegative, continuous,
-    compactly supported and <math|\<cal-H\><rsub|T>>-measurable, and
-    <math|-\<frak-F\><rsup|j>> is a nonnegative random measure. Hence
-
-    <\equation*>
-      \<bbb-E\><around|\<langle\>|k,-F<rsup|j><rsub|T>|\<rangle\>>=\<bbb-E\><around|\<langle\>|k,-\<frak-F\><rsup|j>|\<rangle\>>\<leqslant\>\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*<around|\||\<Xi\><rsup|i>|\|>*\<mathd\>\<cal-M\>\<less\>\<infty\>,
-    </equation*>
-
-    where the equality holds in <math|<around|[|0,\<infty\>|]>> as follows.
-    The nonnegative random measures <math|-F<rsup|j><rsub|T>> and
-    <math|\<bbb-E\><around|[|-\<frak-F\><rsup|j>\<mid\>\<cal-H\><rsub|T>|]>>
-    have locally finite intensity and agree on smooth compactly supported
-    tests, hence, by monotone classes, <math|\<bbb-E\><around|[|\<zeta\>*F<rsup|j><rsub|T><around|(|Q|)>|]>=\<bbb-E\><around|[|\<zeta\>*\<frak-F\><rsup|j><around|(|Q|)>|]>>
-    for bounded Borel <math|Q> and bounded
-    <math|\<cal-H\><rsub|T>>-measurable <math|\<zeta\>\<geqslant\>0>.
-    Approximate <math|k> from below by the increasing sequence
-    <math|k<rsub|N>=<big|sum><rsub|Q><around|(|N\<wedge\>min<rsub|<wide|Q|\<bar\>>>k|)>*1<rsub|Q>>
-    over half-open dyadic squares of side <math|2<rsup|-N>>, which converges
-    to <math|k> at every point by continuity, and use monotone convergence on
-    both sides; the bound uses <math|<around|\||\<Xi\><rsup|i><rsub|T>|\|>\<leqslant\><around|\||\<Xi\><rsup|i>|\|>>
-    and Hypothesis<nbsp><reference|ef:hyp:I>. Summing the four terms,
-
-    <\equation*>
-      \<cal-J\><rsub|T>*<big|int>\<chi\>=\<bbb-E\><around|\<langle\>|\<chi\>*d<rsub|T>,\<delta\>F<rsub|T>|\<rangle\>>=\<bbb-E\><around|\<langle\>|\<chi\>*<around|(|\<Xi\><rsup|1><rsub|T>-\<Xi\><rsup|2><rsub|T>|)>,\<frak-F\><rsup|1>-\<frak-F\><rsup|2>|\<rangle\>>.
-    </equation*>
-
-    <em|The limit.> As <math|T\<to\>\<infty\>>,
-    <math|-\<chi\>*\<Xi\><rsup|i><rsub|T>> increases to
-    <math|-\<chi\>*\<Xi\><rsup|i>>, so by monotone convergence each of the
-    four terms converges to the corresponding term with
-    <math|\<Xi\><rsup|i>>, which is finite by
-    Hypothesis<nbsp><reference|ef:hyp:I>. Hence
-
-    <\equation*>
-      lim<rsub|T\<to\>\<infty\>>\<cal-J\><rsub|T>*<big|int>\<chi\>=-\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*<around|(|\<Xi\><rsup|1>-\<Xi\><rsup|2>|)>*<around|(|e<rsup|\<alpha\>*\<Xi\><rsup|1>>-e<rsup|\<alpha\>*\<Xi\><rsup|2>>|)>*\<mathd\>\<cal-M\>\<leqslant\>0,
-    </equation*>
-
-    the integrand being nonnegative at every point where both
-    <math|\<Xi\><rsup|i>> are finite, which is <math|\<cal-M\>>-almost every
-    point. By the remark after Proposition<nbsp><reference|ef:prop:coupling>,
-    <math|\<nu\><rsup|1>=\<nu\><rsup|2>>.
-  </proof>
-
-  <\corollary>
-    <dueto|Uniqueness from the Dyson\USchwinger
-    equation><label|ef:cor:unique>Let <math|m\<gtr\>0>,
-    <math|\<lambda\>\<gtr\>0> and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-    There is at most one translation-invariant probability measure on
-    <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
-    Hypotheses<nbsp><reference|ef:hyp:M>,<nbsp><reference|ef:hyp:DS>,<nbsp><reference|ef:hyp:R>
-    and<nbsp><reference|ef:hyp:I>. By Lemma<nbsp><reference|ef:lem:I>,
-    Hypothesis<nbsp><reference|ef:hyp:I> may be replaced by the moment bound
-    <math|\<bbb-E\>*sup<rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|><rsup|r>\<less\>\<infty\>>
-    for some <math|r\<gtr\>8*\<pi\>/<around|(|8*\<pi\>-\<alpha\><rsup|2>|)>>,
-    and if <math|\<alpha\><rsup|2>\<less\>4*\<pi\>> it may be omitted: there
-    is at most one translation-invariant measure satisfying
-    Hypotheses<nbsp><reference|ef:hyp:M>,<nbsp><reference|ef:hyp:DS>
-    and<nbsp><reference|ef:hyp:R>.
-  </corollary>
-
-  <\proof>
-    By Theorem<nbsp><reference|ef:thm:dpd> such a measure satisfies the
-    observable equation, and Theorem<nbsp><reference|ef:thm:unique> applies,
-    with Lemma<nbsp><reference|ef:lem:L2> below <math|4*\<pi\>>. The
-    mollifier of Hypothesis<nbsp><reference|ef:hyp:DS> may differ between the
-    two measures.
-  </proof>
-
-  <paragraph|The monotonicity argument in scale form>For the elliptic
-  equation <math|K*\<varphi\>+\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<varphi\>>=\<eta\>>
-  with a regular source, two solutions satisfy
-  <math|<around|\<langle\>|\<varphi\><rsub|1>-\<varphi\><rsub|2>,K*<around|(|\<varphi\><rsub|1>-\<varphi\><rsub|2>|)>|\<rangle\>>=-\<lambda\>*\<alpha\>*<around|\<langle\>|\<varphi\><rsub|1>-\<varphi\><rsub|2>,e<rsup|\<alpha\>*\<varphi\><rsub|1>>-e<rsup|\<alpha\>*\<varphi\><rsub|2>>|\<rangle\>>\<leqslant\>0>,
-  so they coincide; this is the uniqueness part of the theory of monotone
-  operators, and the same monotonicity condition gives uniqueness for coupled
-  forward\Ubackward stochastic differential equations<nbsp><cite|HP95|PW99>.
-  In the proof above the energy <math|\<cal-J\><rsub|T>> of the coupled
-  difference of the controls plays the role of the left side, and the
-  terminal pairing that of the right side; the common innovation plays the
-  role of the common source. The chaos makes the right side meaningful,
-  because the difference of the two fields is the difference of their scale
-  potentials, a function, and the chaos is a positive measure. Two points
-  distinguish the scale form: the energy is nondecreasing in the scale, so it
-  suffices to control the terminal pairing, and the identification of the
-  force with the Wick exponential is needed only in the observable, averaged
-  form<nbsp><eqref|ef:eq:obs>.
-
-  <subsection|Uniqueness without the integrability
-  hypothesis><label|ef:sec:no-integrability>
-
-  The proof of Theorem<nbsp><reference|ef:thm:unique> passes to the limit
-  <math|T\<to\>\<infty\>> term by term in the terminal pairing, by monotone
-  convergence, and needs each of the four terms
-  <math|\<bbb-E\><big|int>\<chi\>*\<Xi\><rsup|i>*e<rsup|\<alpha\>*\<Xi\><rsup|j>>*\<mathd\>\<cal-M\>>
-  to be finite; the cross terms <math|i\<neq\>j> are not damped by their own
-  exponential, and this is what Hypothesis<nbsp><reference|ef:hyp:I> is used
-  for. The pairing need not be split: its integrand is bounded below,
-  uniformly in <math|T>, because its negative part is controlled by the
-  damped quantity <math|<around|\||\<Xi\><rsup|i>|\|>*e<rsup|\<alpha\>*\<Xi\><rsup|i>>>
-  of the larger of the two potentials. Fatou's lemma then replaces monotone
-  convergence. At a finite resolution <math|T> the four terms are finite for
-  every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, by the Coulomb bound of
-  Lemma<nbsp><reference|ef:lem:L2> restricted to the scales
-  <math|r\<leqslant\>T>.
-
-  Throughout this subsection the measures are translation invariant and
-  satisfy (H) Hypothesis<nbsp><reference|ef:hyp:M>, (S)
-  <math|F<rsub|t>\<leqslant\>0> for every <math|t\<gtr\>0>, and (O) the
-  observable equation<nbsp><eqref|ef:eq:obs>: they form the class
-  <math|\<cal-O\><rsub|w>> of Definition<nbsp><reference|ef:def:Ow>, which
-  contains the observable class (Theorem<nbsp><reference|ef:thm:comparison>,
-  item 1) and, by Proposition<nbsp><reference|ef:prop:Ow>, equals it. Under
-  (S) alone, Theorem<nbsp><reference|ef:thm:comparison>, items 2 and 3, hold,
-  their proof using only item 1, and Lemma<nbsp><reference|ef:lem:chaos>
-  needs Hypothesis<nbsp><reference|ef:hyp:M> only: almost surely, at every
-  point, <math|\<Xi\><rsub|t>\<leqslant\>0> decreases to the heat-scale
-  version <math|\<Xi\>\<in\><around|[|-\<infty\>,0|]>>, with
-  <math|e<rsup|-\<infty\>>=0> in <math|\<frak-F\>>.
+  The terminal pairing of two coupled solutions is not split into its four
+  terms <math|\<bbb-E\><big|int>\<chi\>*\<Xi\><rsup|i>*e<rsup|\<alpha\>*\<Xi\><rsup|j>>*\<mathd\>\<cal-M\>>,
+  whose cross terms <math|i\<neq\>j> are not damped by their own exponential.
+  Its integrand is bounded below, uniformly in the resolution, because its
+  negative part is controlled by the damped quantity
+  <math|<around|\||\<Xi\><rsup|i>|\|>*e<rsup|\<alpha\>*\<Xi\><rsup|i>>> of
+  the larger of the two potentials, and Fatou's lemma passes it to the limit.
+  At a finite resolution <math|T> the four terms are finite for every
+  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, by a Coulomb bound restricted to
+  the scales <math|r\<leqslant\>T>. Throughout this section the measures
+  belong to the observable class <math|<with|mode|text|font|cal*|O>> of
+  Definition<nbsp><reference|ef:def:Ow>; by
+  Corollary<nbsp><reference|ef:cor:sign>, almost surely, at every point,
+  <math|\<Xi\><rsub|t>\<leqslant\>0> decreases to the heat-scale version
+  <math|\<Xi\>\<in\><around|[|-\<infty\>,0|]>>, with
+  <math|e<rsup|-\<infty\>>=0> in <math|\<frak-F\>>, and
+  Lemma<nbsp><reference|ef:lem:chaos> needs
+  Hypothesis<nbsp><reference|ef:hyp:M> only.
 
   <\lemma>
     <dueto|Two inputs of the coupling><label|ef:lem:noint-inputs>Let
-    <math|\<nu\><rsup|1>,\<nu\><rsup|2>\<in\>\<cal-O\><rsub|w>>, in the joint
-    construction of Proposition<nbsp><reference|ef:prop:coupling>, with
-    <math|\<cal-H\><rsub|T>=\<cal-F\><rsup|1><rsub|T>\<vee\>\<cal-F\><rsup|2><rsub|T>>
+    <math|\<nu\><rsup|1>,\<nu\><rsup|2>\<in\><with|mode|text|font|cal*|O>>,
+    in the joint construction of Proposition<nbsp><reference|ef:prop:coupling>,
+    with <math|\<cal-H\><rsub|T>=\<cal-F\><rsup|1><rsub|T>\<vee\>\<cal-F\><rsup|2><rsub|T>>
     and <math|\<frak-F\><rsup|j>=-\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<Xi\><rsup|j>>*\<cal-M\>>.
 
     <\enumerate>
@@ -1977,17 +2212,17 @@
     the proof of Proposition<nbsp><reference|ef:prop:coupling>. With
     <math|X=\<frak-F\><rsup|j>> tested against tests,
     <math|\<bbb-E\><around|[|\<frak-F\><rsup|j>\<mid\>\<cal-H\><rsub|T>|]>=\<bbb-E\><around|[|\<frak-F\><rsup|j>\<mid\>\<cal-F\><rsup|j><rsub|T>|]>=F<rsup|j><rsub|T>>
-    by (O). The nonnegative random measures
+    by the observable equation. The nonnegative random measures
     <math|<around|\||F<rsup|j><rsub|T>|\|>> and
     <math|\<bbb-E\><around|[|<around|\||\<frak-F\><rsup|j>|\|>\<mid\>\<cal-H\><rsub|T>|]>>
     have locally finite intensity and agree on smooth compactly supported
     tests, hence, by monotone classes, against bounded nonnegative
     <math|\<cal-H\><rsub|T>>-measurable multiples of indicators of bounded
     Borel sets; <math|k> is approximated from below by dyadic step functions
-    and monotone convergence is applied on both sides, as in the proof of
-    Theorem<nbsp><reference|ef:thm:unique>. No finiteness is used.
+    and monotone convergence is applied on both sides. No finiteness is used.
 
-    <em|Item 2.> By (O) and <math|0\<leqslant\><around|\||\<frak-F\><rsup|i>|\|>\<leqslant\>\<lambda\>*\<alpha\>*\<cal-M\>>,
+    <em|Item 2.> By the observable equation and
+    <math|0\<leqslant\><around|\||\<frak-F\><rsup|i>|\|>\<leqslant\>\<lambda\>*\<alpha\>*\<cal-M\>>,
     <math|<around|\||F<rsup|i><rsub|r>|\|>=\<bbb-E\><around|[|<around|\||\<frak-F\><rsup|i>|\|>\<mid\>\<cal-F\><rsup|i><rsub|r>|]>\<leqslant\>\<lambda\>*\<alpha\>*\<bbb-E\><around|[|\<cal-M\>\<mid\>\<cal-F\><rsup|i><rsub|r>|]>=\<lambda\>*\<alpha\>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r>>*\<mathd\>x>,
     by the exact conditional expectation<nbsp><eqref|ef:eq:chaos-forecast> of
     Lemma<nbsp><reference|ef:lem:chaos>; the inequality between the
@@ -2047,22 +2282,20 @@
     <dueto|The endpoint identity at a finite
     resolution><label|ef:lem:noint-endpoint>Let
     <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
-    <math|\<nu\><rsup|1>,\<nu\><rsup|2>\<in\>\<cal-O\><rsub|w>> in the joint
-    construction of Proposition<nbsp><reference|ef:prop:coupling>,
+    <math|\<nu\><rsup|1>,\<nu\><rsup|2>\<in\><with|mode|text|font|cal*|O>> in
+    the joint construction of Proposition<nbsp><reference|ef:prop:coupling>,
     <math|T\<less\>\<infty\>> and
 
     <\equation*>
       I<rsub|T>=<big|int><rsub|0><rsup|T>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r\<less\>\<infty\>.
     </equation*>
 
-    For <math|i,j\<in\><around|{|1,2|}>> and continuous compactly supported
-    <math|\<chi\>\<geqslant\>0>,
+    <em|(1)> For <math|i,j\<in\><around|{|1,2|}>> and continuous compactly
+    supported <math|\<chi\>\<geqslant\>0>,
 
     <\equation*>
-      \<bbb-E\><big|int>\<chi\>*<around|\||\<Xi\><rsup|i><rsub|T>|\|>*\<mathd\><around|\||\<frak-F\><rsup|j>|\|>\<leqslant\>\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*<around|\||\<Xi\><rsup|i><rsub|T>|\|>*\<mathd\>\<cal-M\>\<leqslant\><around|(|\<lambda\>*\<alpha\>|)><rsup|2>*I<rsub|T>*<big|int>\<chi\>,
-    </equation*>
-
-    If <math|\<chi\>> is moreover smooth, then
+      \<bbb-E\><big|int>\<chi\>*<around|\||\<Xi\><rsup|i><rsub|T>|\|>*\<mathd\><around|\||\<frak-F\><rsup|j>|\|>\<leqslant\>\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*<around|\||\<Xi\><rsup|i><rsub|T>|\|>*\<mathd\>\<cal-M\>\<leqslant\><around|(|\<lambda\>*\<alpha\>|)><rsup|2>*I<rsub|T>*<big|int>\<chi\>.
+    </equation*> <em|(2)> If <math|\<chi\>> is moreover smooth, then
 
     <\equation>
       \<cal-J\><rsub|T>*<big|int>\<chi\>=\<bbb-E\>*<around|\<langle\>|\<chi\>*<around|(|\<Xi\><rsup|1><rsub|T>-\<Xi\><rsup|2><rsub|T>|)>,\<frak-F\><rsup|1>-\<frak-F\><rsup|2>|\<rangle\>>=-\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*G<rsub|T>*\<mathd\>\<cal-M\>,<space|2em>G<rsub|T>=<around|(|\<Xi\><rsup|1><rsub|T>-\<Xi\><rsup|2><rsub|T>|)>*<around|(|e<rsup|\<alpha\>*\<Xi\><rsup|1>>-e<rsup|\<alpha\>*\<Xi\><rsup|2>>|)>,<label|ef:eq:noint-endpoint>
@@ -2106,10 +2339,10 @@
     and the four finite terms recombine into<nbsp><eqref|ef:eq:noint-endpoint>.
   </proof>
 
-  This is Lemma<nbsp><reference|ef:lem:L2> restricted to the scales
-  <math|r\<leqslant\>T>: it holds for every <math|\<alpha\>>, the threshold
-  <math|4*\<pi\>> being the convergence of <math|I<rsub|\<infty\>>>, which is
-  not needed.
+  The bound uses only the scales <math|r\<leqslant\>T> and holds for every
+  <math|\<alpha\>>; the threshold <math|4*\<pi\>> of
+  Lemma<nbsp><reference|ef:lem:L2> below is the convergence of
+  <math|I<rsub|\<infty\>>>, which is not needed.
 
   <\theorem>
     <dueto|Monotone uniqueness without the integrability
@@ -2119,14 +2352,15 @@
     <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
     Hypothesis<nbsp><reference|ef:hyp:M>, <math|F<rsub|t>\<leqslant\>0> for
     every <math|t\<gtr\>0>, and the observable
-    equation<nbsp><eqref|ef:eq:obs>: the class <math|\<cal-O\><rsub|w>> has
-    at most one element. Hypothesis<nbsp><reference|ef:hyp:I> is not assumed.
+    equation<nbsp><eqref|ef:eq:obs>: the class
+    <math|<with|mode|text|font|cal*|O>> has at most one element.
+    Hypothesis<nbsp><reference|ef:hyp:I> is not assumed.
   </theorem>
 
   <\proof>
-    Take <math|\<nu\><rsup|1>,\<nu\><rsup|2>\<in\>\<cal-O\><rsub|w>> in the
-    joint construction of Proposition<nbsp><reference|ef:prop:coupling> and a
-    smooth compactly supported <math|\<chi\>\<geqslant\>0> with
+    Take <math|\<nu\><rsup|1>,\<nu\><rsup|2>\<in\><with|mode|text|font|cal*|O>>
+    in the joint construction of Proposition<nbsp><reference|ef:prop:coupling>
+    and a smooth compactly supported <math|\<chi\>\<geqslant\>0> with
     <math|<big|int>\<chi\>\<gtr\>0>. By<nbsp><eqref|ef:eq:noint-endpoint>,
     <math|0\<leqslant\>\<cal-J\><rsub|T>*<big|int>\<chi\>=-\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*G<rsub|T>*\<mathd\>\<cal-M\>>
     for every <math|T>. Almost surely, at every <math|x>,
@@ -2142,7 +2376,11 @@
     On <math|\<Omega\>\<times\>\<bbb-R\><rsup|2>> with the measure
     <math|\<bbb-P\>\<otimes\>\<cal-M\>>, under which a function integrates as
     <math|\<bbb-E\><big|int>\<cdot\>*\<mathd\>\<cal-M\>>, the function
-    <math|\<chi\>*G<rsub|T>> is measurable, and
+    <math|\<chi\>*G<rsub|T>> is measurable, since
+    <math|\<Xi\><rsup|i><rsub|T>> is continuous and adapted, the heat-scale
+    version <math|\<Xi\><rsup|i>> is its pointwise limit and hence jointly
+    measurable, and <math|\<cal-M\>=\<cal-M\><around|(|\<cal-W\>|)>> is
+    <math|\<cal-F\><rsub|\<infty\>>>-measurable; and
     <math|\<chi\>/<around|(|e*\<alpha\>|)>> is integrable, since
     <math|\<bbb-E\><big|int>\<chi\>*\<mathd\>\<cal-M\>=<big|int>\<chi\>>
     (Fact<nbsp><reference|ef:fact:gmc>). Along any sequence
@@ -2155,9 +2393,8 @@
   </proof>
 
   <\corollary>
-    <dueto|Theorem<nbsp><reference|ef:thm:unique> and
-    Corollary<nbsp><reference|ef:cor:unique> without
-    Hypothesis<nbsp><reference|ef:hyp:I>><label|ef:cor:unique-noint>Let
+    <dueto|Uniqueness from the Dyson\USchwinger
+    equation><label|ef:cor:unique-noint><label|ef:cor:unique>Let
     <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>. There is at most one
     translation-invariant probability measure satisfying
     Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS>
@@ -2175,19 +2412,14 @@
     Theorem<nbsp><reference|ef:thm:unique-noint>.
   </proof>
 
-  <paragraph|What replaced the integrability>In
-  Theorem<nbsp><reference|ef:thm:unique>,
-  Hypothesis<nbsp><reference|ef:hyp:I> was used for the finiteness of the
-  four endpoint terms, now Lemma<nbsp><reference|ef:lem:noint-endpoint>,
-  valid for every <math|\<alpha\>> since only scales <math|r\<leqslant\>T>
-  enter, and for the monotone convergence of each term, now replaced by
-  Fatou's lemma for the sum. Three facts enter:
+  <paragraph|Why no integrability is needed>Three facts enter the proof of
+  Theorem<nbsp><reference|ef:thm:unique-noint>:
   <math|\<Xi\><rsup|i><rsub|T>\<leqslant\>0> decreasing to
   <math|\<Xi\><rsup|i>>, the monotonicity of
   <math|x\<mapsto\>e<rsup|\<alpha\>*x>>, and the boundedness of
   <math|x\<mapsto\>x*e<rsup|\<alpha\>*x>> on
   <math|<around|(|-\<infty\>,0|]>>. The last is the damping: for
-  <math|\<nu\>\<in\>\<cal-O\><rsub|w>> and bounded Borel <math|A>,
+  <math|\<nu\>\<in\><with|mode|text|font|cal*|O>> and bounded Borel <math|A>,
   <math|\<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*\<mathd\><around|\||\<frak-F\>|\|>=\<lambda\>*\<alpha\>*\<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*e<rsup|\<alpha\>*\<Xi\>>*\<mathd\>\<cal-M\>\<leqslant\>\<lambda\>*<around|\||A|\|>/e>:
   the scale potential is always integrable against the terminal force. No
   regularity of <math|\<Xi\>> is used, and no rate is needed, since
@@ -2195,12 +2427,115 @@
   these three facts is available, which is why a small coupling is needed
   there.
 
-  <paragraph|Hypothesis<nbsp><reference|ef:hyp:I> itself>For
-  <math|4*\<pi\>\<leqslant\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, whether
-  <math|\<bbb-E\><big|int><rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|>*\<mathd\>\<cal-M\>\<less\>\<infty\>>
-  is not decided; it is now a regularity question about the unique measure,
-  not needed for uniqueness. The Coulomb domination
-  <math|<around|\||\<Xi\>|\|>\<leqslant\>P> by the
+  <paragraph|The monotonicity argument in scale form>For the elliptic
+  equation <math|K*\<varphi\>+\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<varphi\>>=\<eta\>>
+  with a regular source, two solutions satisfy
+  <math|<around|\<langle\>|\<varphi\><rsub|1>-\<varphi\><rsub|2>,K*<around|(|\<varphi\><rsub|1>-\<varphi\><rsub|2>|)>|\<rangle\>>=-\<lambda\>*\<alpha\>*<around|\<langle\>|\<varphi\><rsub|1>-\<varphi\><rsub|2>,e<rsup|\<alpha\>*\<varphi\><rsub|1>>-e<rsup|\<alpha\>*\<varphi\><rsub|2>>|\<rangle\>>\<leqslant\>0>,
+  so they coincide; this is the uniqueness part of the theory of monotone
+  operators, and the same monotonicity condition gives uniqueness for coupled
+  forward\Ubackward stochastic differential equations<nbsp><cite|HP95|PW99>.
+  In the proof above the energy <math|\<cal-J\><rsub|T>> of the coupled
+  difference of the controls plays the role of the left side, and the
+  terminal pairing that of the right side; the common innovation plays the
+  role of the common source. The chaos makes the right side meaningful,
+  because the difference of the two fields is the difference of their scale
+  potentials, a function, and the chaos is a positive measure. Two points
+  distinguish the scale form: the energy is nondecreasing in the scale, so it
+  suffices to control the terminal pairing, and the identification of the
+  force with the Wick exponential is needed only in the observable, averaged
+  form<nbsp><eqref|ef:eq:obs>.
+
+  <subsection|Integrability against the chaos><label|ef:sec:integrability>
+
+  Under the integrability of the scale potential against the chaos the
+  terminal pairing can also be passed to the limit term by term. This
+  integrability holds below <math|4*\<pi\>>; it is not used elsewhere.
+
+  <\hypothesis>
+    <dueto|Integrability against the chaos><label|ef:hyp:I>For a measure of
+    the observable class, <math|\<bbb-E\><big|int><rsub|B<around|(|0,1|)>><around|\||\<Xi\><around|(|x|)>|\|>*\<cal-M\><around|(|\<mathd\>x|)>\<less\>\<infty\>>,
+    with <math|\<cal-M\>=\<cal-M\><around|(|\<cal-W\>|)>> the chaos of the
+    innovation free field and <math|\<Xi\>> the heat-scale version of the
+    scale potential.
+  </hypothesis>
+
+  By joint stationarity the same holds for every bounded set, and
+  <math|\<Xi\>> is finite <math|\<cal-M\>>-almost everywhere. Below
+  <math|4*\<pi\>> the hypothesis is a consequence of the observable equation.
+
+  <\lemma>
+    <dueto|The <math|L<rsup|2>> regime><label|ef:lem:L2>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>4*\<pi\>> and let <math|\<nu\>>
+    be in the observable class. Then, for every bounded Borel set <math|A>,
+
+    <\equation*>
+      \<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*\<mathd\>\<cal-M\>\<leqslant\>\<lambda\>*\<alpha\>*<around|\||A|\|>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r\<less\>\<infty\>,
+    </equation*>
+
+    so Hypothesis<nbsp><reference|ef:hyp:I> holds.
+  </lemma>
+
+  <\proof>
+    By<nbsp><eqref|ef:eq:obs>, <math|\<frak-F\>\<geqslant\>-\<lambda\>*\<alpha\>*\<cal-M\>>,
+    and by<nbsp><eqref|ef:eq:chaos-forecast>,
+    <math|F<rsub|r>\<geqslant\>-\<lambda\>*\<alpha\>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r>>*\<mathd\>x>
+    as measures, almost surely, for almost every <math|r>: the inequality
+    between the conditional expectations of the nonnegative random measures
+    <math|\<lambda\>*\<alpha\>*\<cal-M\>+\<frak-F\>> and <math|0> holds on
+    continuous compactly supported tests, hence, by monotone classes, against
+    every nonnegative Borel function. Testing it against the positive kernel
+    <math|<wide|Q|\<dot\>><rsub|r><around|(|x-\<cdot\>|)>> and
+    integrating<nbsp><eqref|ef:eq:Xi> gives, at every point,
+
+    <\equation*>
+      0\<leqslant\>-\<Xi\><around|(|x|)>\<leqslant\>P<around|(|x|)>,<space|2em>P<around|(|x|)>=\<lambda\>*\<alpha\>*<big|int><rsub|0><rsup|\<infty\>><big|int><wide|Q|\<dot\>><rsub|r><around|(|x-y|)>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*\<mathd\>y*\<mathd\>r,
+    </equation*>
+
+    a functional of the free field alone. For <math|s\<geqslant\>r>,
+    <math|\<bbb-E\>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|x|)>>=e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|x-y|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>>,
+    since <math|\<cal-W\><rsub|r>> and <math|\<cal-W\><rsub|s>> have
+    covariance <math|Q<rsub|r>>. By Lemma<nbsp><reference|ef:lem:chaos> and
+    Fatou's lemma along an almost surely convergent subsequence in <math|s>,
+    <math|\<bbb-E\>*<around|[|a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*\<cal-M\><around|(|\<mathd\>x|)>|]>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>x>.
+    By Tonelli and <math|<big|int><wide|Q|\<dot\>><rsub|r>=r<rsup|-2>*e<rsup|-m<rsup|2>/r>>,
+    <math|\<bbb-E\><big|int><rsub|A>P*\<mathd\>\<cal-M\>> is bounded by the
+    displayed integral. Finally <math|<wide|Q|\<dot\>><rsub|s><around|(|0|)>=e<rsup|-m<rsup|2>/s>/<around|(|4*\<pi\>*s|)>>,
+    so <math|Q<rsub|r><around|(|0|)>=<around|(|4*\<pi\>|)><rsup|-1>*<big|int><rsub|0><rsup|r>e<rsup|-m<rsup|2>/s>*s<rsup|-1>*\<mathd\>s=<around|(|4*\<pi\>|)><rsup|-1>*log
+    <around|(|r/m<rsup|2>|)>+O<around|(|1|)>> as <math|r\<to\>\<infty\>>, and
+    the integrand is <math|O<around|(|r<rsup|\<alpha\><rsup|2>/4*\<pi\>-2>|)>>,
+    integrable exactly when <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>; near
+    <math|r=0> the factor <math|e<rsup|-m<rsup|2>/r>> makes it integrable.
+  </proof>
+
+  The bound diverges for <math|\<alpha\><rsup|2>\<geqslant\>4*\<pi\>>: it is
+  then the expected Coulomb energy of the chaos, which is infinite. This is
+  the role of the <math|L<rsup|2>> threshold here.
+
+  <\lemma>
+    <dueto|A sufficient condition><label|ef:lem:I>For a measure of the
+    observable class, if <math|\<bbb-E\>*sup<rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|><rsup|r>\<less\>\<infty\>>
+    for some <math|r\<gtr\>8*\<pi\>/<around|(|8*\<pi\>-\<alpha\><rsup|2>|)>>,
+    then Hypothesis<nbsp><reference|ef:hyp:I> holds.
+  </lemma>
+
+  <\proof>
+    With <math|p=r/<around|(|r-1|)>\<less\>8*\<pi\>/\<alpha\><rsup|2>>,
+    Hölder's inequality gives <math|\<bbb-E\><big|int><rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|>*\<mathd\>\<cal-M\>\<leqslant\><around|(|\<bbb-E\>*sup<rsub|B<around|(|0,1|)>><around|\||\<Xi\>|\|><rsup|r>|)><rsup|1/r>*<around|(|\<bbb-E\>*\<cal-M\><around|(|B<around|(|0,1|)>|)><rsup|p>|)><rsup|1/p>>,
+    finite by Fact<nbsp><reference|ef:fact:gmc>.
+  </proof>
+
+  <\remark>
+    <label|ef:thm:unique>Under Hypothesis<nbsp><reference|ef:hyp:I> for both
+    measures, the four terms of<nbsp><eqref|ef:eq:noint-endpoint> converge
+    separately as <math|T\<to\>\<infty\>>, by monotone convergence, and the
+    limit of <math|\<cal-J\><rsub|T>*<big|int>\<chi\>> is
+    <math|-\<lambda\>*\<alpha\>*\<bbb-E\><big|int>\<chi\>*<around|(|\<Xi\><rsup|1>-\<Xi\><rsup|2>|)>*<around|(|e<rsup|\<alpha\>*\<Xi\><rsup|1>>-e<rsup|\<alpha\>*\<Xi\><rsup|2>>|)>*\<mathd\>\<cal-M\>\<leqslant\>0>;
+    this is the argument of<nbsp><cite|EXP>, Theorem<nbsp>7.5, a special case
+    of Theorem<nbsp><reference|ef:thm:unique-noint>.
+  </remark>
+
+  <paragraph|The Coulomb domination>For <math|4*\<pi\>\<leqslant\>\<alpha\><rsup|2>\<less\>8*\<pi\>>
+  the Coulomb domination <math|<around|\||\<Xi\>|\|>\<leqslant\>P> by the
   potential<nbsp><eqref|ef:eq:coulomb> cannot give it:
   <math|\<bbb-E\><big|int><rsub|A>P*\<mathd\>\<cal-M\>=\<lambda\>*\<alpha\>*<around|\||A|\|>*<big|int><rsub|0><rsup|\<infty\>><big|int><wide|Q|\<dot\>><rsub|r><around|(|z|)>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|z|)>>*\<mathd\>z*\<mathd\>r>,
   and <math|Q<rsub|r><around|(|0|)>-Q<rsub|r><around|(|z|)>=<big|int><rsub|0><rsup|r>e<rsup|-m<rsup|2>/u>*<around|(|4*\<pi\>*u|)><rsup|-1>*<around|(|1-e<rsup|-u*<around|\||z|\|><rsup|2>/4>|)>*\<mathd\>u\<leqslant\>r*<around|\||z|\|><rsup|2>/<around|(|16*\<pi\>|)>\<leqslant\>1/<around|(|16*\<pi\>|)>>
@@ -2210,14 +2545,1875 @@
   <math|r>-integrand is at least <math|c*r<rsup|-2>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>\<geqslant\>c<rprime|'>*r<rsup|\<alpha\><rsup|2>/4*\<pi\>-2>>
   for large <math|r>, not integrable for <math|\<alpha\><rsup|2>\<geqslant\>4*\<pi\>>.
 
-  <part|The force on the plane along the resolution><label|part:plane>
+  <part|Existence on the plane><label|part:existence>
+
+  <section|The torus measures><label|ef:sec:ex-torus>
+
+  This part constructs limit points of the torus Gibbs measures and places
+  them in the observable class, to which the uniqueness theorem of
+  Part<nbsp><reference|part:uniqueness> applies. Fix <math|m\<gtr\>0>,
+  <math|\<lambda\>\<gtr\>0>, <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
+  <math|\<alpha\>\<gtr\>0>, and let
+
+  <\equation*>
+    \<nu\><rsub|L>=\<cal-Z\><rsub|L><rsup|-1>*e<rsup|-\<lambda\>*\<cal-M\><rsub|L><around|(|\<bbb-T\><rsup|2><rsub|L>|)>>*\<mu\><rsup|C<rsub|L>>
+  </equation*>
+
+  be the renormalized Gibbs measure of Section<nbsp><reference|ef:sec:legendre>
+  on <math|\<bbb-T\><rsup|2><rsub|L>>, with
+  <math|C<rsub|L>=<around|(|m<rsup|2>-\<Delta\>|)><rsup|-1>> on the torus and
+  <math|\<cal-M\><rsub|L>> the chaos of the field Wick ordered with respect
+  to <math|C<rsub|L>>. Let <math|<wide|\<nu\>|~><rsub|L>> be its periodic
+  lift to <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>>. The torus
+  measure is defined directly through the chaos on the torus
+  (Fact<nbsp><reference|ef:fact:gmc>, applied on
+  <math|\<bbb-T\><rsup|2><rsub|L>>; Section<nbsp><reference|ef:sec:torus-input>,
+  input (I1)), and no cutoff is used in this part. On the torus we write
+  <math|Q<rsup|L><rsub|t>>, <math|a<rsup|L><rsub|t>=e<rsup|-\<alpha\><rsup|2>*Q<rsup|L><rsub|t><around|(|0|)>/2>>,
+  <math|g<rsup|L><rsub|t>> and so on, and
+  <math|\<cal-P\><rsub|L>*h=<big|sum><rsub|n\<in\>\<bbb-Z\><rsup|2>>h<around|(|\<cdot\>+n*L|)>>
+  for the periodization. For a Fourier multiplier <math|f<around|(|K|)>> with
+  smooth symbol and integrable plane kernel the torus kernel is the
+  periodization of the plane kernel (Poisson summation),
+  <math|f<around|(|K<rsub|L>|)>*\<cal-P\><rsub|L>*h=\<cal-P\><rsub|L>*f<around|(|K|)>*h>;
+  we use this for <math|J<rsub|t>,Q<rsub|t>,C<rsub|t>,C<rsub|t><rsup|-1>,<wide|Q|\<dot\>><rsub|t>>,
+  <math|t\<gtr\>0>. Since <math|Q<rsub|r><around|(|u|)>\<leqslant\>C<around|(|u|)>\<leqslant\>c*<around|(|1+<around|\||log
+  <around|\||u|\|>|\|>|)>*e<rsup|-m*<around|\||u|\|>>> and
+  <math|<big|sum><rsub|n\<neq\>0>C<around|(|n*L|)>\<leqslant\>c<rsub|m>> for
+  <math|L\<geqslant\>1>,
+
+  <\equation>
+    0\<leqslant\>Q<rsup|L><rsub|r><around|(|u|)>\<leqslant\>Q<rsup|L><rsub|r><around|(|0|)>=<big|sum><rsub|n>Q<rsub|r><around|(|n*L|)>\<leqslant\>Q<rsub|r><around|(|0|)>+c<rsub|m>,<space|2em>a<rsub|t>*e<rsup|-\<alpha\><rsup|2>*c<rsub|m>/2>\<leqslant\>a<rsup|L><rsub|t>\<leqslant\>a<rsub|t>,<label|ef:eq:ex-kernel>
+  </equation>
+
+  and <math|a<rsup|L><rsub|t>\<to\>a<rsub|t>> as <math|L\<to\>\<infty\>> at
+  fixed <math|t>. On the plane <math|Q<rsub|t><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+  <around|(|1+t/m<rsup|2>|)>+c<rsub|0>>, and
+  <math|<big|int><wide|Q|\<dot\>><rsub|r>=r<rsup|-2>*e<rsup|-m<rsup|2>/r>> on
+  the plane and on every torus.
+
+  <paragraph|Torus inputs>The existence proof uses three inputs on the torus:
+  (T1) is the filtering structure of Part<nbsp><reference|part:observables>
+  on the torus, and (T2) and (T3) are proved in
+  Section<nbsp><reference|ef:sec:torus-input>. Let <math|\<Phi\><rsup|L>> be
+  the torus scale filtering of <math|\<nu\><rsub|L>>,
+  <math|F<rsup|L><rsub|t>> its force, <math|B<rsup|L>> its innovation,
+  <math|\<cal-W\><rsup|L><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsup|L><rsub|s>>
+  and <math|\<Xi\><rsup|L><rsub|t>=\<Phi\><rsup|L><rsub|t>-\<cal-W\><rsup|L><rsub|t>>.
+
+  <\description>
+    <item*|(T1)>The forward equation, the martingale property of the force,
+    the innovation free field and the split
+    <math|\<varphi\>=\<cal-W\><rsup|L><rsub|\<infty\>>+\<Xi\><rsup|L>>,
+    <math|\<Xi\><rsup|L><rsub|t>=<big|int><rsub|0><rsup|t><wide|Q|\<dot\>><rsub|r>*F<rsup|L><rsub|r>*\<mathd\>r>:
+    Lemma<nbsp><reference|ef:lem:conditional>,
+    Propositions<nbsp><reference|ef:prop:forward>\U<reference|ef:prop:innovation>
+    and Lemma<nbsp><reference|ef:lem:chaos> hold on the torus with the same
+    proofs, which use only Fourier multipliers
+    (Section<nbsp><reference|ef:sec:legendre>;
+    Proposition<nbsp><reference|ef:prop:innovation> and
+    Lemma<nbsp><reference|ef:lem:chaos> are not listed there, but their
+    proofs apply verbatim).
+
+    <item*|(T2)><math|-g<rsup|L><rsub|t><around|(|\<Phi\><rsup|L><rsub|t>|)>\<leqslant\>F<rsup|L><rsub|t>\<leqslant\>0>
+    for every <math|t\<gtr\>0> (Proposition<nbsp><reference|ef:prop:torus-T2>,
+    item 2); hence <math|\<Xi\><rsup|L><rsub|t>> is nonpositive and
+    nonincreasing and <math|\<Phi\><rsup|L><rsub|t>\<leqslant\>\<cal-W\><rsup|L><rsub|t>>
+    (Corollary<nbsp><reference|ef:cor:torus-comparison>).
+  </description>
+
+  We fix <math|\<theta\>\<in\><around|(|0,1|)>> with
+  <math|<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>\<less\>8*\<pi\>> and put
+  <math|\<varpi\><rsub|0>=1-<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>/8*\<pi\>\<gtr\>0>,
+  the value of <math|\<varpi\>> of<nbsp><eqref|ef:eq:smallness> at
+  <math|p=1>: the rates of this part come from a Gaussian average of
+  <math|\<frak-M\>> (Lemma<nbsp><reference|ef:lem:ex-tail>), which uses no
+  ball lemma; <math|\<varpi\>> with <math|p\<gtr\>1> enters the rates only
+  through Lemma<nbsp><reference|ef:lem:ex-palm>, item 2, and the constants
+  through <math|K<rsub|\<theta\>>> (Lemma<nbsp><reference|ef:lem:torus-damping>).
+  We put <math|L<rsub|0>=max <around|(|1,<sqrt|c<rsub|1>>/m|)>>, with
+  <math|c<rsub|1>=32> of Theorem<nbsp><reference|ef:thm:torus-input>, so that
+  <math|t<rsub|0><around|(|L|)>=m<rsup|2>> for <math|L\<geqslant\>L<rsub|0>>,
+  and consider only <math|L\<geqslant\>L<rsub|0>>. For a periodic continuous
+  <math|y> with lift <math|<wide|y|~>>, <math|\<frak-M\><rsup|L><rsub|t><around|(|y|)>=\<frak-M\><rsub|t><around|(|<wide|y|~>|)>>,
+  since the torus distance is <math|min<rsub|n><around|\||w+n*L-z|\|>>: the
+  torus and plane functionals agree on lifts.
+
+  <section|The torus input><label|ef:sec:torus-input>
+
+  The existence proof uses one quantitative input on the torus, uniform in
+  the volume: the force sandwich (T3) for the renormalized torus interaction.
+  This section states and proves it, together with the sign and the germ
+  bound (T2). In this section <math|L\<gtr\>0> is fixed and the superscript
+  <math|L> is dropped: <math|Q<rsub|t>>, <math|C<rsub|t>>,
+  <math|<wide|Q|\<dot\>><rsub|t>> are the torus kernels,
+  <math|a<rsub|t>=e<rsup|-\<alpha\><rsup|2>*Q<rsub|t><around|(|0|)>/2>>,
+  <math|g<rsub|t><around|(|y|)>=\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*y>>,
+  <math|V=\<lambda\>*\<cal-M\><around|(|\<bbb-T\><rsup|2><rsub|L>|)>>, and
+  <math|\<Phi\>,F,B,\<cal-W\>,\<Xi\>> are the scale filtering of
+  <math|\<nu\><rsub|L>>, its force, innovation, innovation field and scale
+  potential, with force error <math|\<frak-e\><rsub|t>=g<rsub|t><around|(|\<Phi\><rsub|t>|)>-<around|\||F<rsub|t>|\|>>.
+  There is no cutoff anywhere in this section. With <math|d> the distance of
+  the torus, <math|\<frak-M\><rsub|t>> and <math|\<varepsilon\><rsub|t>> are
+  the functionals<nbsp><eqref|ef:eq:smallness>, with the constant
+  <math|K<rsub|\<theta\>>> defined there.
+
+  <\theorem>
+    <dueto|The torus input (T3)><label|ef:thm:torus-input>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<theta\>,p> as
+    in<nbsp><eqref|ef:eq:smallness>, <math|L\<gtr\>0> and
+    <math|t\<geqslant\>t<rsub|0><around|(|L|)>=max
+    <around|(|m<rsup|2>,c<rsub|1>*L<rsup|-2>|)>> with <math|c<rsub|1>=32>.
+    Almost surely <math|-F<rsub|t>> is a measure with a density, and for
+    almost every <math|z\<in\>\<bbb-T\><rsup|2><rsub|L>>
+
+    <\equation*>
+      0\<leqslant\>\<frak-e\><rsub|t><around|(|z|)>=g<rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|z|)>-<around|\||F<rsub|t>|\|><around|(|z|)>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|z|)>*min
+      <around|(|1,\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|z|)>|)>.
+    </equation*>
+
+    The constant <math|K<rsub|\<theta\>>> does not depend on
+    <math|\<lambda\>,m,L,t,z>, on a cutoff or on a mollifier. For
+    <math|L\<geqslant\>L<rsub|0>=max <around|(|1,<sqrt|c<rsub|1>>/m|)>>,
+    <math|t<rsub|0><around|(|L|)>=m<rsup|2>>.
+  </theorem>
+
+  <paragraph|The route>The proof is the dynamic route of
+  Part<nbsp><reference|part:plane>, run directly for the renormalized measure
+  on a finite horizon <math|<around|[|t,T|]>>. The forward equation and
+  <math|F\<leqslant\>0> give the germ along the flow pathwise, by
+  exponentiation (Lemma<nbsp><reference|ef:lem:torus-germ>); the martingale
+  property of the force gives a rooted identity
+  (Proposition<nbsp><reference|ef:prop:torus-rooting>); the comparison
+  <math|\<Phi\><rsub|s>\<leqslant\>\<Phi\><rsub|t>+\<cal-W\><rsub|s>-\<cal-W\><rsub|t>>
+  bounds the damping by a functional of the free fluctuation, whose
+  fractional moment is bounded with periodized kernels
+  (Lemma<nbsp><reference|ef:lem:torus-damping>); and the tail term vanishes
+  because <math|\<bbb-E\>*<around|\<langle\>|1,\<frak-e\><rsub|T>|\<rangle\>>\<to\>0>
+  (Lemma<nbsp><reference|ef:lem:torus-tail>), by the mass identity and the
+  martingale convergence of the free germ to the chaos.
+
+  <paragraph|Inputs>The following facts about <math|\<nu\><rsub|L>> are used.
+
+  <\description>
+    <item*|(I1)>Chaos on the torus: Fact<nbsp><reference|ef:fact:gmc> applies
+    on <math|\<bbb-T\><rsup|2><rsub|L>>, where
+    <math|C<around|(|x,y|)>=<around|(|2*\<pi\>|)><rsup|-1>*log
+    <around|(|1/d<around|(|x,y|)>|)>> plus a continuous function. With
+    <math|\<cal-M\><rsub|n>> the mollified chaos of <math|\<varphi\>>, the
+    pairings with continuous functions converge in
+    <math|L<rsup|1><around|(|\<mu\><rsup|C>|)>> to those of <math|\<cal-M\>>,
+    which does not depend on the mollifier, and
+    <math|sup<rsub|n>\<bbb-E\>*\<cal-M\><rsub|n><around|(|\<bbb-T\><rsup|2><rsub|L>|)><rsup|p<rsub|0>>\<less\>\<infty\>>
+    for <math|1\<leqslant\>p<rsub|0>\<less\>8*\<pi\>/\<alpha\><rsup|2>>.
+    Hence <math|0\<leqslant\>V\<less\>\<infty\>> almost surely,
+    <math|\<bbb-E\><rsub|\<mu\><rsup|C>>*V=\<lambda\>*L<rsup|2>>, and
+    <math|\<nu\><rsub|L>> is well defined.
+
+    <item*|(I2)>The filtering structure (T1) of
+    Section<nbsp><reference|ef:sec:ex-torus>: the forecast
+    <math|\<psi\><rsub|t>> and the force <math|F<rsub|t>=C<rsub|t><rsup|-1>*<around|(|\<psi\><rsub|t>-\<Phi\><rsub|t>|)>>;
+    the innovation <math|B>, a cylindrical Brownian motion;
+    <math|\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsub|s>>,
+    with covariance <math|Q<rsub|s\<wedge\>t>> and increments after <math|t>
+    independent of <math|\<cal-F\><rsub|t>>;
+    <math|\<Xi\><rsub|t>=\<Phi\><rsub|t>-\<cal-W\><rsub|t>=<big|int><rsub|0><rsup|t><wide|Q|\<dot\>><rsub|r>*F<rsub|r>*\<mathd\>r>;
+    and <math|\<bbb-E\><around|[|<around|\<langle\>|h,F<rsub|T>|\<rangle\>>\<mid\>\<cal-F\><rsub|t>|]>=<around|\<langle\>|h,F<rsub|t>|\<rangle\>>>
+    for smooth <math|h>.
+
+    <item*|(I3)>The posterior (Proposition<nbsp><reference|ef:prop:effective>,
+    item 1, and its proof): the joint law of
+    <math|<around|(|\<Phi\>,\<varphi\>|)>> under <math|\<nu\><rsub|L>> is the
+    one under <math|\<mu\><rsup|C>> reweighted by
+    <math|\<cal-Z\><rsub|L><rsup|-1>*e<rsup|-V<around|(|\<varphi\>|)>>>;
+    under <math|\<mu\><rsup|C>>, <math|\<Phi\><rsub|t>\<sim\>\<mu\><rsup|Q<rsub|t>>>
+    is independent of <math|\<zeta\>=\<varphi\>-\<Phi\><rsub|t>\<sim\>\<mu\><rsup|C<rsub|t>>>;
+    and conditionally on <math|\<cal-F\><rsub|t>> the law of <math|\<zeta\>>
+    under <math|\<nu\><rsub|L>> is proportional to
+    <math|e<rsup|-V<around|(|\<Phi\><rsub|t>+\<zeta\>|)>>*\<mu\><rsup|C<rsub|t>><around|(|\<mathd\>\<zeta\>|)>>.
+
+    <item*|(I4)>Gaussian tools: the Cameron\UMartin formula; Pitt's
+    theorem<nbsp><cite|Pit82>, by which a Gaussian vector with nonnegative
+    covariances is associated; Dudley's entropy bound and the Borell\UTIS
+    inequality<nbsp><cite|AT07>; Doob's <math|L<rsup|2>> inequality; and
+    <math|E<rsub|1><around|(|x|)>=<big|int><rsub|x><rsup|\<infty\>>e<rsup|-\<sigma\>>*\<sigma\><rsup|-1>*\<mathd\>\<sigma\>\<leqslant\>e<rsup|-x>*log
+    <around|(|1+1/x|)>>, <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>/x>.
+  </description>
+
+  <subsection|Torus kernels>
+
+  The torus kernel of each of the multipliers
+  <math|C,Q<rsub|t>,C<rsub|t>,<wide|Q|\<dot\>><rsub|t>> is the periodization
+  of its plane kernel (Section<nbsp><reference|ef:sec:ex-torus>). Constants
+  <math|c,C> are universal unless their dependence is shown.
+
+  <\lemma>
+    <dueto|Kernels on the torus><label|ef:lem:torus-kernels>Let
+    <math|t\<geqslant\>m<rsup|2>> and <math|t*L<rsup|2>\<geqslant\>32>, let
+    <math|u\<in\>\<bbb-T\><rsup|2><rsub|L>>, <math|d=d<around|(|u,0|)>> and
+    <math|s\<geqslant\>t>. Then:
+
+    <\enumerate>
+      <item><math|C<rsub|t><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+      <around|(|1+4/<around|(|t*d<rsup|2>|)>|)>+c>, and
+      <math|C<rsub|t><around|(|u|)>\<leqslant\>c*e<rsup|-t*d<rsup|2>/8>> if
+      <math|t*d<rsup|2>\<geqslant\>1>;
+
+      <item><math|<wide|Q|\<dot\>><rsub|s><around|(|u|)>\<leqslant\>c*s<rsup|-1>*e<rsup|-s*d<rsup|2>/8>>;
+
+      <item><math|<around|(|4*\<pi\>|)><rsup|-1>*log
+      <around|(|s/t|)>-<around|(|4*\<pi\>|)><rsup|-1>\<leqslant\><around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+      <around|(|s/t|)>+c<rsub|0>>;
+
+      <item><math|0\<leqslant\><around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>\<leqslant\>min
+      <around|(|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>,C<rsub|t><around|(|u|)>|)>>;
+
+      <item>a centred Gaussian field <math|X> on
+      <math|\<bbb-T\><rsup|2><rsub|L>> with covariance
+      <math|Q<rsub|s>-Q<rsub|t>>, or with covariance <math|Q<rsub|s>>,
+      satisfies <math|<math-up|Var><around|(|X<rsub|w>-X<rsub|z>|)>\<leqslant\>s*d<around|(|w,z|)><rsup|2>>;
+      for the covariance <math|Q<rsub|s>> only
+      <math|s*L<rsup|2>\<geqslant\>32> is needed.
+    </enumerate>
+
+    The constants <math|c,c<rsub|0>> are universal; they do not depend on
+    <math|L> or <math|m>.
+  </lemma>
+
+  <\proof>
+    Let <math|v\<in\><around|[|-L/2,L/2|]><rsup|2>> represent <math|u>; the
+    square is the Voronoi cell of <math|L*\<bbb-Z\><rsup|2>>, so
+    <math|<around|\||v|\|>=d>. For <math|n\<neq\>0> some coordinate has
+    <math|n<rsub|i>\<neq\>0>, and <math|<around|\||v<rsub|i>+n<rsub|i>*L|\|>\<geqslant\><around|\||n<rsub|i>|\|>*L/2>;
+    with <math|<around|\||v+n*L|\|>\<geqslant\>d> this gives
+
+    <\equation>
+      <around|\||v+n*L|\|><rsup|2>\<geqslant\><frac|d<rsup|2>|2>+<frac|<around|\||n|\|><rsub|\<infty\>><rsup|2>*L<rsup|2>|8>,<space|2em>n\<neq\>0.<label|ef:eq:torus-images>
+    </equation>
+
+    <em|Item 1.> On the plane <math|C<rsub|t><around|(|v|)>=<big|int><rsub|0><rsup|1/t><around|(|4*\<pi\>*\<tau\>|)><rsup|-1>*e<rsup|-m<rsup|2>*\<tau\>-<around|\||v|\|><rsup|2>/4*\<tau\>>*\<mathd\>\<tau\>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*E<rsub|1><around|(|t*<around|\||v|\|><rsup|2>/4|)>>.
+    The term <math|n=0> is at most <math|<around|(|4*\<pi\>|)><rsup|-1>*log
+    <around|(|1+4/<around|(|t*d<rsup|2>|)>|)>>, and at most
+    <math|\<pi\><rsup|-1>*e<rsup|-t*d<rsup|2>/4>> if
+    <math|t*d<rsup|2>\<geqslant\>1>. For <math|n\<neq\>0>,
+    inequality<nbsp><eqref|ef:eq:torus-images> and
+    <math|t*L<rsup|2>\<geqslant\>32> give
+    <math|x<rsub|n>=t*<around|\||v+n*L|\|><rsup|2>/4\<geqslant\>t*d<rsup|2>/8+<around|\||n|\|><rsub|\<infty\>><rsup|2>\<geqslant\>1>,
+    so <math|<big|sum><rsub|n\<neq\>0>E<rsub|1><around|(|x<rsub|n>|)>\<leqslant\><big|sum><rsub|n\<neq\>0>e<rsup|-x<rsub|n>>\<leqslant\>c*e<rsup|-t*d<rsup|2>/8>>.
+
+    <em|Item 2.> On the plane <math|<wide|Q|\<dot\>><rsub|s><around|(|v|)>=<around|(|4*\<pi\>*s|)><rsup|-1>*e<rsup|-m<rsup|2>/s>*e<rsup|-s*<around|\||v|\|><rsup|2>/4>>;
+    by<nbsp><eqref|ef:eq:torus-images> and <math|s*L<rsup|2>\<geqslant\>32>,
+    the images contribute at most <math|<around|(|4*\<pi\>*s|)><rsup|-1>*e<rsup|-s*d<rsup|2>/8>*<big|sum><rsub|n\<neq\>0>e<rsup|-<around|\||n|\|><rsub|\<infty\>><rsup|2>>>.
+
+    <em|Item 3.> <math|<wide|Q|\<dot\>><rsub|v><around|(|0|)>=<around|(|4*\<pi\>*v|)><rsup|-1>*e<rsup|-m<rsup|2>/v>*<big|sum><rsub|n>e<rsup|-v*L<rsup|2>*<around|\||n|\|><rsup|2>/4>>.
+    For the lower bound keep <math|n=0> and use
+    <math|<big|int><rsub|t><rsup|\<infty\>><around|(|1-e<rsup|-m<rsup|2>/v>|)>*\<mathd\>v/v\<leqslant\>m<rsup|2>/t\<leqslant\>1>.
+    For the upper bound use <math|e<rsup|-m<rsup|2>/v>\<leqslant\>1> and
+    <math|<big|sum><rsub|n\<neq\>0><big|int><rsub|t><rsup|\<infty\>><around|(|4*\<pi\>*v|)><rsup|-1>*e<rsup|-v*L<rsup|2>*<around|\||n|\|><rsub|\<infty\>><rsup|2>/4>*\<mathd\>v\<leqslant\><big|sum><rsub|n\<neq\>0>E<rsub|1><around|(|8*<around|\||n|\|><rsub|\<infty\>><rsup|2>|)>/4*\<pi\>\<leqslant\><big|sum><rsub|n\<neq\>0>e<rsup|-8*<around|\||n|\|><rsub|\<infty\>><rsup|2>>/32*\<pi\>=:c<rsub|0>>.
+
+    <em|Item 4.> <math|Q<rsub|s>-Q<rsub|t>=<big|int><rsub|t><rsup|s><wide|Q|\<dot\>><rsub|v>*\<mathd\>v>
+    has a positive and positive definite kernel, maximal at <math|0>, and
+    <math|C<rsub|t>-<around|(|Q<rsub|s>-Q<rsub|t>|)>=C<rsub|s>> has a
+    positive kernel.
+
+    <em|Item 5.> With <math|\<Lambda\><rsub|k>=m<rsup|2>+<around|\||k|\|><rsup|2>>,
+    <math|k\<in\><around|(|2*\<pi\>/L|)>*\<bbb-Z\><rsup|2>>, and <math|u> the
+    minimal representative of <math|w-z>, for the covariance
+    <math|Q<rsub|s>-Q<rsub|t>>
+
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<math-up|Var><around|(|X<rsub|w>-X<rsub|z>|)>>|<cell|=<frac|2|L<rsup|2>>*<big|sum><rsub|k><around|(|1-cos
+      k\<cdot\>u|)>*<frac|e<rsup|-\<Lambda\><rsub|k>/s>-e<rsup|-\<Lambda\><rsub|k>/t>|\<Lambda\><rsub|k>>\<leqslant\><frac|1|L<rsup|2>>*<big|sum><rsub|k><around|\||k|\|><rsup|2>*<around|\||u|\|><rsup|2>*<frac|e<rsup|-<around|\||k|\|><rsup|2>/s>|\<Lambda\><rsub|k>>>>|<row|<cell|>|<cell|\<leqslant\><around|\||u|\|><rsup|2>*<around*|(|<frac|1|L>*<big|sum><rsub|j\<in\>\<bbb-Z\>>e<rsup|-4*\<pi\><rsup|2>*j<rsup|2>/<around|(|L<rsup|2>*s|)>>|)><rsup|2>,>>>>>
+    </equation*>
+
+    and for the covariance <math|Q<rsub|s>> the same bound holds without the
+    term <math|e<rsup|-\<Lambda\><rsub|k>/t>>. Finally
+    <math|L<rsup|-1>*<big|sum><rsub|j>e<rsup|-b*j<rsup|2>>\<leqslant\>L<rsup|-1>*<around|(|1+<sqrt|\<pi\>/b>|)>=L<rsup|-1>+<frac|<sqrt|s>|2*<sqrt|\<pi\>>>\<leqslant\><sqrt|s>>,
+    since <math|L<rsup|-1>\<leqslant\><sqrt|s/32>>.
+  </proof>
+
+  By items 1 and 4, <math|e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>\<leqslant\>C*min
+  <around|(|<around|(|s/t|)><rsup|\<gamma\>>,<around|(|1+4/<around|(|t*d<rsup|2>|)>|)><rsup|\<gamma\>>|)>>
+  with <math|C=e<rsup|\<alpha\><rsup|2>*max <around|(|c,c<rsub|0>|)>>>, and
+  it is at most <math|e<rsup|\<alpha\><rsup|2>*c>> if
+  <math|t*d<rsup|2>\<geqslant\>1>. The plane statement
+  (Lemma<nbsp><reference|ef:lem:kernels>) is the case without images; the
+  only changes are <math|e<rsup|-t*d<rsup|2>/8>> in place of
+  <math|e<rsup|-t*d<rsup|2>/4>> and the constant <math|c<rsub|0>>. In
+  particular the kernel <math|k<rsub|s><around|(|u|)>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>>
+  satisfies, for <math|S<rsub|j>=<around|[|2<rsup|j>*t,2<rsup|j+1>*t|)>>, by
+  item 2 and <math|<big|int><rsub|S<rsub|j>>s<rsup|-1>*\<mathd\>s=log 2>,
+
+  <\equation>
+    <big|int><rsub|S<rsub|j>>k<rsub|s><around|(|u|)>*\<mathd\>s\<leqslant\>C*\<alpha\><rsup|2>*min
+    <around|(|2<rsup|j>,1+4/<around|(|t*d<rsup|2>|)>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*t*d<rsup|2>/8>.<label|ef:eq:torus-k>
+  </equation>
+
+  <subsection|The free fluctuation on the torus>
+
+  Let <math|t\<geqslant\>t<rsub|0><around|(|L|)>>. The <em|free fluctuation>
+  <math|X=<around|(|X<rsub|s>|)><rsub|s\<geqslant\>t>> is the centred
+  Gaussian process on <math|\<bbb-T\><rsup|2><rsub|L>> with covariance
+  <math|\<bbb-E\>*X<rsub|s><around|(|w|)>*X<rsub|s<rprime|'>><around|(|w<rprime|'>|)>=<around|(|Q<rsub|s\<wedge\>s<rprime|'>>-Q<rsub|t>|)><around|(|w-w<rprime|'>|)>>,
+  realized as <math|X<rsub|s>=<big|int><rsub|t><rsup|s>\<Sigma\><rsub|r>*\<mathd\>B<rprime|'><rsub|r>>
+  for a cylindrical Brownian motion <math|B<rprime|'>>. It is continuous in
+  <math|<around|(|s,w|)>> by Kolmogorov's criterion: in space by
+  Lemma<nbsp><reference|ef:lem:torus-kernels>, item 5, and in resolution
+  because item 2 at <math|u=0> gives <math|<wide|Q|\<dot\>><rsub|v><around|(|0|)>\<leqslant\>c/v>,
+  hence <math|<around|(|Q<rsub|s<rprime|'>>-Q<rsub|s>|)><around|(|0|)>\<leqslant\>c*<around|(|s<rprime|'>-s|)>/s>
+  for <math|t\<leqslant\>s\<leqslant\>s<rprime|'>>. It has independent
+  increments in <math|s>, and <math|s\<mapsto\>X<rsub|s><around|(|w|)>> is a
+  continuous martingale. Put
+
+  <\equation*>
+    \<bbb-M\><rsub|t,s><around|(|w|)>=e<rsup|\<alpha\>*X<rsub|s><around|(|w|)>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>/2>,<space|2em>\<bbb-M\><rsub|\<sigma\>,s>=\<bbb-M\><rsub|t,s>/\<bbb-M\><rsub|t,\<sigma\>>,<space|1em>t\<leqslant\>\<sigma\>\<leqslant\>s;
+  </equation*>
+
+  <math|\<bbb-M\><rsub|\<sigma\>,s>> is independent of
+  <math|<around|(|X<rsub|r>|)><rsub|r\<leqslant\>\<sigma\>>> and has mean
+  one.
+
+  <\lemma>
+    <dueto|Ball lemma on the torus><label|ef:lem:torus-ball>Let
+    <math|t\<geqslant\>t<rsub|0><around|(|L|)>>, <math|j\<geqslant\>0> and
+    <math|0\<less\>r\<leqslant\>t<rsup|-1/2>>. Then, uniformly in <math|z>
+    and <math|L>,
+
+    <\equation*>
+      \<bbb-E\><around*|[|<around*|(|<big|int><rsub|B<rsub|r><around|(|z|)>>sup<rsub|s\<in\>S<rsub|j>>\<bbb-M\><rsub|t,s><around|(|w|)>*\<mathd\>w|)><rsup|\<theta\>>|]>\<leqslant\>C*<around|(|\<pi\>*r<rsup|2>|)><rsup|\<theta\>>*min
+      <around|(|2<rsup|j>,<around|(|t*r<rsup|2>|)><rsup|-1>|)><rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<gamma\>/2>,
+    </equation*>
+
+    with <math|C=C<around|(|\<alpha\>,\<theta\>,p|)>>.
+  </lemma>
+
+  <\proof>
+    Since <math|r\<leqslant\>t<rsup|-1/2>\<leqslant\>L/<sqrt|32>>, the ball
+    <math|B<rsub|r><around|(|z|)>> is isometric to a Euclidean disc. Let
+    <math|\<sigma\><rsub|\<ast\>>=min <around|(|2<rsup|j>*t,r<rsup|-2>|)>\<in\><around|[|t,2<rsup|j>*t|]>>.
+    For <math|s\<in\>S<rsub|j>>, <math|\<bbb-M\><rsub|t,s>=\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>>*\<bbb-M\><rsub|\<sigma\><rsub|\<ast\>>,2<rsup|j>*t>*\<bbb-M\><rsub|2<rsup|j>*t,s>>.
+    Put <math|N<around|(|w|)>=\<bbb-M\><rsub|\<sigma\><rsub|\<ast\>>,2<rsup|j>*t><around|(|w|)>*sup<rsub|s\<in\>S<rsub|j>>\<bbb-M\><rsub|2<rsup|j>*t,s><around|(|w|)>>,
+    which is independent of <math|X<rsub|\<sigma\><rsub|\<ast\>>>>. By
+    independence, Doob's <math|L<rsup|2>> inequality for
+    <math|s\<mapsto\>\<bbb-M\><rsub|2<rsup|j>*t,s><around|(|w|)>> and
+    Lemma<nbsp><reference|ef:lem:torus-kernels>, item 3,
+    <math|\<bbb-E\>*N<around|(|w|)>\<leqslant\>2*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|2<rsup|j+1>*t>-Q<rsub|2<rsup|j>*t>|)><around|(|0|)>/2>\<leqslant\>2*e<rsup|\<alpha\><rsup|2>*<around|(|<around|(|4*\<pi\>|)><rsup|-1>*log
+    2+c<rsub|0>|)>/2>=:C>.
+
+    Next, <math|\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|w|)>=e<rsup|\<alpha\>*X<rsub|\<sigma\><rsub|\<ast\>>><around|(|w|)>-\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>>
+    with <math|\<sigma\><rsup|2>=<around|(|Q<rsub|\<sigma\><rsub|\<ast\>>>-Q<rsub|t>|)><around|(|0|)>>.
+    With <math|\<frak-O\>=sup<rsub|w\<in\>B<rsub|r><around|(|z|)>><around|(|X<rsub|\<sigma\><rsub|\<ast\>>><around|(|w|)>-X<rsub|\<sigma\><rsub|\<ast\>>><around|(|z|)>|)>\<geqslant\>0>,
+
+    <\equation*>
+      <big|int><rsub|B<rsub|r><around|(|z|)>>sup<rsub|s\<in\>S<rsub|j>>\<bbb-M\><rsub|t,s>\<leqslant\>\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)>*e<rsup|\<alpha\>*\<frak-O\>>*<big|int><rsub|B<rsub|r><around|(|z|)>>N<around|(|w|)>*\<mathd\>w,
+    </equation*>
+
+    and the two factors are independent. By Jensen's inequality,
+    <math|\<bbb-E\>*<around|(|<big|int><rsub|B<rsub|r>>N|)><rsup|\<theta\>>\<leqslant\><around|(|C*\<pi\>*r<rsup|2>|)><rsup|\<theta\>>>.
+    By Lemma<nbsp><reference|ef:lem:torus-kernels>, item 5, the canonical
+    metric of <math|X<rsub|\<sigma\><rsub|\<ast\>>>> on
+    <math|B<rsub|r><around|(|z|)>> is at most
+    <math|<sqrt|\<sigma\><rsub|\<ast\>>>*<around|\||w-w<rprime|'>|\|>\<leqslant\><around|\||w-w<rprime|'>|\|>/r>,
+    so the ball has canonical diameter at most <math|2> and covering numbers
+    <math|\<cal-N\><around|(|\<epsilon\>|)>\<leqslant\>C*<around|(|1+1/\<epsilon\>|)><rsup|2>>.
+    Dudley's bound gives <math|\<bbb-E\>*\<frak-O\>\<leqslant\>C>, and the
+    Borell\UTIS inequality, with <math|sup<rsub|w><math-up|Var><around|(|X<rsub|\<sigma\><rsub|\<ast\>>><around|(|w|)>-X<rsub|\<sigma\><rsub|\<ast\>>><around|(|z|)>|)>\<leqslant\>1>,
+    gives <math|\<bbb-E\>*e<rsup|q*\<frak-O\>>\<leqslant\>C<around|(|q|)>>.
+    Hölder's inequality with exponents <math|p,p<rprime|'>> gives
+
+    <\equation*>
+      \<bbb-E\><around|[|\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)><rsup|\<theta\>>*e<rsup|\<theta\>*\<alpha\>*\<frak-O\>>|]>\<leqslant\><around|(|\<bbb-E\>*\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)><rsup|p*\<theta\>>|)><rsup|1/p>*C<around|(|p<rprime|'>*\<theta\>*\<alpha\>|)><rsup|1/p<rprime|'>>=C*e<rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>.
+    </equation*>
+
+    By Lemma<nbsp><reference|ef:lem:torus-kernels>, item 3 (lower bound; here
+    <math|t\<geqslant\>m<rsup|2>> is used),
+    <math|e<rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>\<leqslant\>C*<around|(|\<sigma\><rsub|\<ast\>>/t|)><rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<gamma\>/2>>,
+    and <math|\<sigma\><rsub|\<ast\>>/t=min
+    <around|(|2<rsup|j>,<around|(|t*r<rsup|2>|)><rsup|-1>|)>>.
+  </proof>
+
+  For a continuous field <math|y> on <math|\<bbb-T\><rsup|2><rsub|L>> and
+  <math|z\<in\>\<bbb-T\><rsup|2><rsub|L>> put
+
+  <\equation*>
+    \<frak-D\><rsub|t><around|(|y|)><around|(|z|)>=\<lambda\>*a<rsub|t>*<big|int><rsub|\<bbb-T\><rsup|2><rsub|L>>e<rsup|\<alpha\>*y<around|(|w|)>>*<big|int><rsub|t><rsup|\<infty\>>k<rsub|s><around|(|w-z|)>*\<bbb-M\><rsub|t,s><around|(|w|)>*\<mathd\>s*\<mathd\>w.
+  </equation*>
+
+  Its mean is <math|\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*y>*<around|(|e<rsup|\<alpha\><rsup|2>*C<rsub|t><around|(|\<cdot\>-z|)>>-1|)>>,
+  by<nbsp><eqref|ef:eq:scale-decomposition>, which holds on the torus with
+  the same proof; it is finite only for <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>.
+
+  <\lemma>
+    <dueto|Damping lemma on the torus><label|ef:lem:torus-damping>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
+    <math|\<theta\>,p,\<varpi\>> as in<nbsp><eqref|ef:eq:smallness> and
+    <math|t\<geqslant\>t<rsub|0><around|(|L|)>>. For every continuous
+    <math|y> on <math|\<bbb-T\><rsup|2><rsub|L>> and every <math|z>,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<frak-D\><rsub|t><around|(|y|)><around|(|z|)><rsup|\<theta\>>|]>\<leqslant\>\<varepsilon\><rsub|t><around|(|y|)><around|(|z|)>,
+    </equation*>
+
+    with the constant <math|K<rsub|\<theta\>>>
+    of<nbsp><eqref|ef:eq:smallness>.
+  </lemma>
+
+  <\proof>
+    Write <math|\<frak-M\>=\<frak-M\><rsub|t><around|(|y|)><around|(|z|)>>,
+    so that <math|e<rsup|\<alpha\>*y<around|(|w|)>>\<leqslant\>\<frak-M\>*e<rsup|t*d<around|(|w,z|)><rsup|2>/64>>.
+    Let <math|r<rsub|k>=2<rsup|-k>*t<rsup|-1/2>> and
+    <math|A<rsub|k>=<around|{|r<rsub|k+1>\<leqslant\>d<around|(|w,z|)>\<less\>r<rsub|k>|}>>,
+    <math|k\<geqslant\>0>, annuli in a Euclidean disc since
+    <math|r<rsub|0>\<leqslant\>L/<sqrt|32>>. Tile
+    <math|\<bbb-T\><rsup|2><rsub|L>> by squares <math|\<cal-Q\>> of side
+    <math|\<ell\>=L/<around|\<lceil\>|L*<sqrt|t>|\<rceil\>>\<in\><around|[|t<rsup|-1/2>/2,t<rsup|-1/2>|]>>
+    and put <math|\<cal-Q\><rprime|'>=\<cal-Q\>\<setminus\>B<rsub|r<rsub|0>><around|(|z|)>>,
+    so that <math|\<bbb-T\><rsup|2><rsub|L>> is the union of
+    <math|<around|{|z|}>>, the annuli and the sets
+    <math|\<cal-Q\><rprime|'>>. Split <math|<around|[|t,\<infty\>|)>=<big|cup><rsub|j\<geqslant\>0>S<rsub|j>>,
+    use <math|<big|int><rsub|S<rsub|j>>k<rsub|s>*\<bbb-M\><rsub|t,s>\<leqslant\><around|(|<big|int><rsub|S<rsub|j>>k<rsub|s>|)>*sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s>>
+    and the subadditivity of <math|x\<mapsto\>x<rsup|\<theta\>>>.
+
+    <em|Annuli.> On <math|A<rsub|k>>, <math|t*d<rsup|2>\<in\><around|[|4<rsup|-k-1>,4<rsup|-k>|)>>,
+    so <math|1+4/<around|(|t*d<rsup|2>|)>\<leqslant\>17\<cdot\>4<rsup|k>>,
+    <math|e<rsup|-2<rsup|j>*t*d<rsup|2>/8>\<leqslant\>e<rsup|-2<rsup|j>*4<rsup|-k>/32>>
+    and <math|e<rsup|\<alpha\>*y>\<leqslant\>e<rsup|1/64>*\<frak-M\>>.
+    By<nbsp><eqref|ef:eq:torus-k> and Lemma<nbsp><reference|ef:lem:torus-ball>
+    with <math|r=r<rsub|k>>, so that <math|<around|(|t*r<rsub|k><rsup|2>|)><rsup|-1>=4<rsup|k>>,
+    the piece <math|<around|(|k,j|)>> contributes to the <math|\<theta\>>-th
+    moment at most
+
+    <\equation*>
+      C*<around|(|\<lambda\>*a<rsub|t>*\<frak-M\>|)><rsup|\<theta\>>*<around|(|\<pi\>/t|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>>*min
+      <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>*e<rsup|-\<theta\>*2<rsup|j>*4<rsup|-k>/32>.
+    </equation*>
+
+    The sum over <math|j\<leqslant\>2*k> is at most
+    <math|<around|(|2*k+1|)>*4<rsup|k*\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>>,
+    and the sum over <math|j\<gtr\>2*k> at most
+    <math|4<rsup|k*\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>*<big|sum><rsub|i\<geqslant\>1>e<rsup|-\<theta\>*2<rsup|i>/32>>.
+    Since <math|1-\<gamma\>*<around|(|1+p*\<theta\>|)>/2=\<varpi\>>, the
+    annulus <math|k> contributes <math|C*<around|(|2*k+2|)>*4<rsup|-k*\<theta\>*\<varpi\>>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>,
+    and the sum over <math|k> is at most <math|C*<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)><rsup|-2>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>.
+
+    <em|Cells.> For <math|w\<in\>\<cal-Q\><rprime|'>>,
+    <math|d<around|(|w,z|)>\<geqslant\>max
+    <around|(|r<rsub|0>,d<rsub|\<cal-Q\>>|)>> with
+    <math|d<rsub|\<cal-Q\>>=inf<rsub|\<cal-Q\>>d<around|(|\<cdot\>,z|)>>.
+    Then <math|t*d<around|(|w,z|)><rsup|2>\<geqslant\>1>, so
+    <math|e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*c>>
+    (Lemma<nbsp><reference|ef:lem:torus-kernels>, items 1 and 4), and by item
+    2 <math|<big|int><rsub|S<rsub|j>>k<rsub|s><around|(|w-z|)>*\<mathd\>s\<leqslant\>C*\<alpha\><rsup|2>*e<rsup|-2<rsup|j>*t*d<around|(|w,z|)><rsup|2>/8>>.
+    Since <math|2<rsup|j>/8-1/64\<geqslant\>2<rsup|j>/16> and
+    <math|a*b/16\<geqslant\><around|(|a+b|)>/32> for <math|a,b\<geqslant\>1>,
+
+    <\equation*>
+      sup<rsub|w\<in\>\<cal-Q\><rprime|'>>e<rsup|\<alpha\>*y<around|(|w|)>>*e<rsup|-2<rsup|j>*t*d<around|(|w,z|)><rsup|2>/8>\<leqslant\>\<frak-M\>*e<rsup|-2<rsup|j>*t*max
+      <around|(|r<rsub|0>,d<rsub|\<cal-Q\>>|)><rsup|2>/16>\<leqslant\>\<frak-M\>*e<rsup|-2<rsup|j>/32>*e<rsup|-t*d<rsub|\<cal-Q\>><rsup|2>/32>,
+    </equation*>
+
+    and by Jensen's inequality and <math|\<bbb-E\>*sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s><around|(|w|)>=\<bbb-E\>*\<bbb-M\><rsub|t,2<rsup|j>*t><around|(|w|)>*\<bbb-E\>*sup<rsub|S<rsub|j>>\<bbb-M\><rsub|2<rsup|j>*t,s><around|(|w|)>\<leqslant\>C>,
+    <math|\<bbb-E\>*<around|(|<big|int><rsub|\<cal-Q\><rprime|'>>sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s>|)><rsup|\<theta\>>\<leqslant\><around|(|C*t<rsup|-1>|)><rsup|\<theta\>>>.
+    So the piece <math|<around|(|\<cal-Q\>,j|)>> contributes
+    <math|C*\<alpha\><rsup|2*\<theta\>>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>*e<rsup|-\<theta\>*2<rsup|j>/32>*e<rsup|-\<theta\>*t*d<rsub|\<cal-Q\>><rsup|2>/32>>.
+    The cells with <math|<sqrt|t>*d<rsub|\<cal-Q\>>\<in\><around|[|D,D+1|)>>
+    lie in the torus ball of radius <math|<around|(|D+3|)>*t<rsup|-1/2>>, of
+    area at most <math|\<pi\>*<around|(|D+3|)><rsup|2>/t>, so there are at
+    most <math|4*\<pi\>*<around|(|D+3|)><rsup|2>> of them, whatever <math|L>.
+    The sum over <math|j>, <math|D> and the cells is bounded by
+    <math|C<around|(|\<alpha\>,\<theta\>|)>>.
+
+    Collecting, <math|\<bbb-E\>*\<frak-D\><rsub|t><around|(|y|)><around|(|z|)><rsup|\<theta\>>\<leqslant\>C<around|(|\<alpha\>,\<theta\>,p|)>*<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)><rsup|-2>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>,
+    which is at most <math|\<varepsilon\><rsub|t><around|(|y|)><around|(|z|)>>
+    by the choice of <math|K<rsub|\<theta\>>>
+    in<nbsp><eqref|ef:eq:smallness>.
+  </proof>
+
+  The constant is uniform in <math|L> because every image term is controlled
+  by <math|t*L<rsup|2>\<geqslant\>32> (Lemma<nbsp><reference|ef:lem:torus-kernels>)
+  and the number of cells at a given rescaled distance does not depend on
+  <math|L>; it does not depend on <math|m>, which enters only through
+  <math|t\<geqslant\>m<rsup|2>> in Lemma<nbsp><reference|ef:lem:torus-kernels>,
+  item 3.
+
+  <subsection|The sign, the germ bound and the mass identity>
+
+  The chaos is first split at resolution <math|t>. Under
+  <math|\<mu\><rsup|C>>, <math|\<varphi\>=\<Phi\><rsub|t>+\<zeta\>> with
+  <math|\<Phi\><rsub|t>\<sim\>\<mu\><rsup|Q<rsub|t>>> smooth and
+  <math|\<zeta\>\<sim\>\<mu\><rsup|C<rsub|t>>> independent (I3). With a
+  mollifier <math|\<rho\>> as in Fact<nbsp><reference|ef:fact:gmc>, put
+  <math|\<cal-M\><rsup|<around|(|t|)>><rsub|n><around|(|\<zeta\>|)><around|(|\<mathd\>w|)>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<zeta\><around|(|w|)>-\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>*\<mathd\>w>,
+  so that, since <math|c<rsub|n>=<around|(|\<rho\><rsub|n>*Q<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>+<around|(|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>>,
+
+  <\equation>
+    \<cal-M\><rsub|n><around|(|\<varphi\>|)><around|(|\<mathd\>w|)>=P<rsub|n><around|(|w|)>*\<cal-M\><rsup|<around|(|t|)>><rsub|n><around|(|\<zeta\>|)><around|(|\<mathd\>w|)>,<space|2em>P<rsub|n>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Phi\><rsub|t>-\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>*Q<rsub|t>*\<rho\><rsub|n>|)><around|(|0|)>/2>.<label|ef:eq:torus-split>
+  </equation>
+
+  The prefactor <math|P<rsub|n>> converges uniformly to
+  <math|P=a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>>, which is bounded
+  below. By (I1), <math|\<cal-M\><rsub|n>\<to\>\<cal-M\>> weakly in
+  probability: the pairings with continuous functions converge in
+  probability, <math|C<around|(|\<bbb-T\><rsup|2><rsub|L>|)>> is separable
+  and the masses are bounded in <math|L<rsup|1>>. Hence
+  <math|<around|\<langle\>|f,\<cal-M\><rsup|<around|(|t|)>><rsub|n>|\<rangle\>>=<around|\<langle\>|f/P<rsub|n>,\<cal-M\><rsub|n>|\<rangle\>>\<to\><around|\<langle\>|f/P,\<cal-M\>|\<rangle\>>>
+  in probability for continuous <math|f>, and the limit is the pairing with a
+  random measure <math|\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)>>.
+  Since <math|\<bbb-E\><around|[|\<cal-M\><rsub|n><around|(|\<varphi\>|)><around|(|\<bbb-T\><rsup|2><rsub|L>|)>\<mid\>\<zeta\>|]>=\<cal-M\><rsup|<around|(|t|)>><rsub|n><around|(|\<zeta\>|)><around|(|\<bbb-T\><rsup|2><rsub|L>|)>>,
+  Jensen's inequality gives <math|sup<rsub|n>\<bbb-E\>*\<cal-M\><rsup|<around|(|t|)>><rsub|n><around|(|\<bbb-T\><rsup|2><rsub|L>|)><rsup|p<rsub|0>>\<less\>\<infty\>>,
+  so the convergence holds in <math|L<rsup|1>>, and
+  <math|\<bbb-E\>*<around|\<langle\>|f,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>=<big|int>f>.
+  We fix a measurable version of <math|\<zeta\>\<mapsto\>\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)>>,
+  an almost sure limit along a fixed subsequence. Then,
+  <math|\<mu\><rsup|Q<rsub|t>>\<otimes\>\<mu\><rsup|C<rsub|t>>>-almost
+  surely,
+
+  <\equation>
+    \<cal-M\><around|(|\<Phi\><rsub|t>+\<zeta\>|)>=a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t>>*\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)>,<space|2em>V<around|(|\<Phi\><rsub|t>+\<zeta\>|)>=\<lambda\>*a<rsub|t>*<around|\<langle\>|e<rsup|\<alpha\>*\<Phi\><rsub|t>>,\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)>|\<rangle\>>.<label|ef:eq:torus-chaos>
+  </equation>
+
+  By (I3) the law of <math|\<Phi\><rsub|t>> under <math|\<nu\><rsub|L>> is
+  absolutely continuous with respect to <math|\<mu\><rsup|Q<rsub|t>>>, so the
+  identity<nbsp><eqref|ef:eq:torus-chaos> may be used at
+  <math|x=\<Phi\><rsub|t>> in the posterior. For continuous <math|x> put
+  <math|G<rsub|x><around|(|\<zeta\>|)>=exp
+  <around|(|-\<lambda\>*a<rsub|t>*<around|\<langle\>|e<rsup|\<alpha\>*x>,\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)>|\<rangle\>>|)>\<in\><around|(|0,1|]>>.
+
+  <paragraph|The shift property>Let <math|h> be smooth. Then
+  <math|\<cal-M\><rsup|<around|(|t|)>><rsub|n><around|(|\<zeta\>+\<epsilon\>*h|)>=e<rsup|\<alpha\>*\<epsilon\>*\<rho\><rsub|n>\<ast\>h>*\<cal-M\><rsup|<around|(|t|)>><rsub|n><around|(|\<zeta\>|)>>
+  exactly. The law of <math|\<zeta\>+\<epsilon\>*h> is equivalent to that of
+  <math|\<zeta\>>, since <math|h> lies in the Cameron\UMartin space of
+  <math|C<rsub|t>>, and convergence in probability is preserved under an
+  equivalent change of measure. Hence
+
+  <\equation>
+    \<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>+\<epsilon\>*h|)>=e<rsup|\<alpha\>*\<epsilon\>*h>*\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)><space|1em><text|almost
+    surely.><label|ef:eq:torus-shift>
+  </equation>
+
+  <\proposition>
+    <dueto|Sign, germ bound and mass identity><label|ef:prop:torus-T2>For
+    every <math|t\<gtr\>0>, almost surely:
+
+    <\enumerate>
+      <item>for smooth <math|h>,
+
+      <\equation*>
+        <around|\<langle\>|h,F<rsub|t>|\<rangle\>>=-\<lambda\>*\<alpha\>*a<rsub|t>*<frac|\<bbb-E\><around|[|G<rsub|x><around|(|\<zeta\>|)>*<around|\<langle\>|h*e<rsup|\<alpha\>*x>,\<cal-M\><rsup|<around|(|t|)>><around|(|\<zeta\>|)>|\<rangle\>>|]>|\<bbb-E\><around|[|G<rsub|x><around|(|\<zeta\>|)>|]>><space|1em><text|at
+        ><math|x=\<Phi\><rsub|t>>;
+      </equation*>
+
+      <item><math|-g<rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>F<rsub|t>\<leqslant\>0>
+      as measures; hence <math|<around|\||F<rsub|t>|\|>=-F<rsub|t>> has a
+      density and <math|0\<leqslant\><around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
+      almost everywhere;
+
+      <item><math|<around|\<langle\>|1,<around|\||F<rsub|t>|\|>|\<rangle\>>=\<alpha\>*\<kappa\><rsub|t,\<Phi\><rsub|t>><around|[|V|]>>,
+      with <math|\<kappa\><rsub|t,\<Phi\><rsub|t>>> the conditional law of
+      <math|\<varphi\>> given <math|\<cal-F\><rsub|t>>; hence
+      <math|\<bbb-E\>*<around|\<langle\>|1,<around|\||F<rsub|t>|\|>|\<rangle\>>=\<alpha\>*\<bbb-E\><rsub|\<nu\><rsub|L>>*V>.
+    </enumerate>
+  </proposition>
+
+  <\proof>
+    <em|Item 1.> <math|C<rsub|t><rsup|-1>*h> is smooth and <math|\<varphi\>>
+    is <math|\<nu\><rsub|L>>-integrable against it
+    (<math|\<nu\><rsub|L>\<leqslant\>\<cal-Z\><rsub|L><rsup|-1>*\<mu\><rsup|C>>).
+    So <math|<around|\<langle\>|h,F<rsub|t>|\<rangle\>>=\<bbb-E\><around|[|<around|\<langle\>|C<rsub|t><rsup|-1>*h,\<varphi\>-\<Phi\><rsub|t>|\<rangle\>>\<mid\>\<cal-F\><rsub|t>|]>>,
+    which by (I3) and<nbsp><eqref|ef:eq:torus-chaos> equals
+    <math|\<bbb-E\><around|[|<around|\<langle\>|C<rsub|t><rsup|-1>*h,\<zeta\>|\<rangle\>>*G<rsub|x><around|(|\<zeta\>|)>|]>/\<bbb-E\><around|[|G<rsub|x><around|(|\<zeta\>|)>|]>>
+    at <math|x=\<Phi\><rsub|t>>. By the Cameron\UMartin formula,
+
+    <\equation*>
+      \<bbb-E\><around|[|G<rsub|x><around|(|\<zeta\>+\<epsilon\>*h|)>|]>=\<bbb-E\><around|[|G<rsub|x><around|(|\<zeta\>|)>*e<rsup|\<epsilon\>*<around|\<langle\>|C<rsub|t><rsup|-1>*h,\<zeta\>|\<rangle\>>-\<epsilon\><rsup|2>*<around|\<langle\>|h,C<rsub|t><rsup|-1>*h|\<rangle\>>/2>|]>.
+    </equation*>
+
+    Differentiating at <math|\<epsilon\>=0>, which is dominated since
+    <math|G\<leqslant\>1> and <math|<around|\<langle\>|C<rsub|t><rsup|-1>*h,\<zeta\>|\<rangle\>>>
+    has exponential moments, gives <math|\<bbb-E\><around|[|<around|\<langle\>|C<rsub|t><rsup|-1>*h,\<zeta\>|\<rangle\>>*G<rsub|x>|]>>.
+    On the other hand, by<nbsp><eqref|ef:eq:torus-shift>,
+    <math|G<rsub|x><around|(|\<zeta\>+\<epsilon\>*h|)>=exp
+    <around|(|-\<lambda\>*a<rsub|t>*<around|\<langle\>|e<rsup|\<alpha\>*<around|(|x+\<epsilon\>*h|)>>,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>|)>>,
+    whose derivative at <math|0> is <math|-\<lambda\>*\<alpha\>*a<rsub|t>*G<rsub|x>*<around|\<langle\>|h*e<rsup|\<alpha\>*x>,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>>,
+    dominated by <math|\<lambda\>*\<alpha\>*a<rsub|t>*<around|\<langle\>|<around|\||h|\|>*e<rsup|\<alpha\>*x+\<alpha\>*<around|\||h|\|>>,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>\<in\>L<rsup|1>>.
+
+    <em|Item 2.> The upper bound <math|F<rsub|t>\<leqslant\>0> is item 1 with
+    <math|h\<geqslant\>0>. For the lower bound let <math|f\<geqslant\>0> be
+    continuous; we claim <math|\<bbb-E\><around|[|G<rsub|x>*<around|\<langle\>|f,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>|]>\<leqslant\>\<bbb-E\><around|[|G<rsub|x>|]>*<big|int>f>.
+    Let <math|Y=\<rho\><rsub|n>\<ast\>\<zeta\>>, a continuous Gaussian field
+    with covariance <math|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>\<geqslant\>0>
+    pointwise. Replace the integrals in <math|G<rsup|<around|(|n|)>><rsub|x>=exp
+    <around|(|-\<lambda\>*a<rsub|t>*<around|\<langle\>|e<rsup|\<alpha\>*x>,\<cal-M\><rsup|<around|(|t|)>><rsub|n>|\<rangle\>>|)>>
+    and <math|H<rsup|<around|(|n|)>>=<around|\<langle\>|f,\<cal-M\><rsup|<around|(|t|)>><rsub|n>|\<rangle\>>>
+    by Riemann sums on a grid of mesh <math|\<delta\>>. They become a
+    nonincreasing and a nondecreasing function of the Gaussian vector
+    <math|<around|(|Y<around|(|w<rsub|i>|)>|)><rsub|i>>, which has
+    nonnegative covariances, so Pitt's theorem<nbsp><cite|Pit82> gives
+    <math|\<bbb-E\><around|[|G<rsup|<around|(|n|)>><rsub|x,\<delta\>>*H<rsup|<around|(|n|)>><rsub|\<delta\>>|]>\<leqslant\>\<bbb-E\>*G<rsup|<around|(|n|)>><rsub|x,\<delta\>>*\<bbb-E\>*H<rsup|<around|(|n|)>><rsub|\<delta\>>>.
+    As <math|\<delta\>\<to\>0> the Riemann sums converge almost surely by
+    continuity of <math|Y>, dominated by <math|<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>*L<rsup|2>*e<rsup|\<alpha\>*sup
+    Y>\<in\>L<rsup|1>> (Fernique). As <math|n\<to\>\<infty\>>,
+    <math|H<rsup|<around|(|n|)>>\<to\>H=<around|\<langle\>|f,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>>
+    in <math|L<rsup|1>> and <math|G<rsup|<around|(|n|)>><rsub|x>\<to\>G<rsub|x>>
+    in probability with <math|<around|\||G<rsup|<around|(|n|)>><rsub|x>|\|>\<leqslant\>1>;
+    since <math|<around|\||G<rsup|<around|(|n|)>>*H<rsup|<around|(|n|)>>-G*H|\|>\<leqslant\><around|\||H<rsup|<around|(|n|)>>-H|\|>+H*<around|\||G<rsup|<around|(|n|)>>-G|\|>>,
+    the products converge in <math|L<rsup|1>>. With
+    <math|f=h*e<rsup|\<alpha\>*x>>, item 1 gives
+    <math|<around|\<langle\>|h,<around|\||F<rsub|t>|\|>|\<rangle\>>\<leqslant\>\<lambda\>*\<alpha\>*a<rsub|t>*<big|int>h*e<rsup|\<alpha\>*\<Phi\><rsub|t>>=<around|\<langle\>|h,g<rsub|t><around|(|\<Phi\><rsub|t>|)>|\<rangle\>>>.
+    A distribution between <math|0> and a continuous function is a measure
+    with a density.
+
+    <em|Item 3.> Take <math|h=1> in item 1:
+    <math|\<lambda\>*a<rsub|t>*<around|\<langle\>|e<rsup|\<alpha\>*x>,\<cal-M\><rsup|<around|(|t|)>>|\<rangle\>>=V<around|(|x+\<zeta\>|)>>
+    by<nbsp><eqref|ef:eq:torus-chaos>. The second statement is the tower
+    property.
+  </proof>
+
+  Proposition<nbsp><reference|ef:prop:torus-T2> gives, for the renormalized
+  interaction and without a cutoff, the two-sided bound of
+  Proposition<nbsp><reference|ef:prop:bounds>, item 2, the germ bound of
+  Lemma<nbsp><reference|ef:lem:rooting> and the mass identity of
+  Proposition<nbsp><reference|ef:prop:variational>, item 3. The mollifier and
+  Pitt's theorem enter only qualitatively: the inequalities have constant
+  <math|1> and pass to the limit. Pitt's theorem is used only here.
+
+  <\corollary>
+    <dueto|Comparison on the torus><label|ef:cor:torus-comparison>Almost
+    surely, for all <math|0\<leqslant\>t\<leqslant\>s\<less\>\<infty\>> and
+    all <math|w>, <math|\<Phi\><rsub|s><around|(|w|)>\<leqslant\>\<Phi\><rsub|t><around|(|w|)>+\<cal-W\><rsub|s><around|(|w|)>-\<cal-W\><rsub|t><around|(|w|)>>
+    and <math|\<Phi\><rsub|s>\<leqslant\>\<cal-W\><rsub|s>>; the scale
+    potential <math|\<Xi\><rsub|s>> is nonpositive and nonincreasing in
+    <math|s>.
+  </corollary>
+
+  <\proof>
+    <math|\<Phi\><rsub|s>-\<Phi\><rsub|t>-<around|(|\<cal-W\><rsub|s>-\<cal-W\><rsub|t>|)>=\<Xi\><rsub|s>-\<Xi\><rsub|t>=-<big|int><rsub|t><rsup|s><wide|Q|\<dot\>><rsub|r>*<around|\||F<rsub|r>|\|>*\<mathd\>r>
+    by (I2). The integrand is pointwise nonnegative: the kernel of
+    <math|<wide|Q|\<dot\>><rsub|r>> is positive, and
+    <math|<around|\||F<rsub|r>|\|>\<geqslant\>0> for almost every <math|r>,
+    almost surely, by Proposition<nbsp><reference|ef:prop:torus-T2> for each
+    <math|r> and Fubini's theorem (the joint measurability of
+    <math|<around|(|r,\<omega\>|)>\<mapsto\><around|\<langle\>|h,F<rsub|r>|\<rangle\>>>
+    is part of the meaning of the integral in (I2); for instance, take càdlàg
+    versions of the tested martingales on a countable family of tests). Both
+    sides are continuous in <math|w>.
+  </proof>
+
+  <subsection|Rooting along the flow on a finite horizon>
+
+  Fix <math|t\<geqslant\>t<rsub|0><around|(|L|)>>, <math|T\<gtr\>t> and
+  <math|z\<in\>\<bbb-T\><rsup|2><rsub|L>>. Put
+  <math|h<rsub|s><around|(|z|)>=g<rsub|s><around|(|\<Phi\><rsub|s>|)><around|(|z|)>>
+  and
+
+  <\equation*>
+    I<rsub|t,T><around|(|z|)>=<big|int><rsub|t><rsup|T><around|(|<wide|Q|\<dot\>><rsub|s>*<around|\||F<rsub|s>|\|>|)><around|(|z|)>*\<mathd\>s,<space|2em>\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>=exp
+    <around|(|\<alpha\>*<around|(|\<cal-W\><rsub|T>-\<cal-W\><rsub|t>|)><around|(|z|)>-\<alpha\><rsup|2>*<around|(|Q<rsub|T>-Q<rsub|t>|)><around|(|0|)>/2|)>.
+  </equation*>
+
+  <\lemma>
+    <dueto|Germ along the flow><label|ef:lem:torus-germ>Almost surely
+    <math|I<rsub|t,T><around|(|z|)>> is finite and continuous in <math|z>,
+    and for every <math|z>
+
+    <\equation>
+      h<rsub|T><around|(|z|)>=h<rsub|t><around|(|z|)>*\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>*e<rsup|-\<alpha\>*I<rsub|t,T><around|(|z|)>>.<label|ef:eq:torus-germ>
+    </equation>
+  </lemma>
+
+  <\proof>
+    By Proposition<nbsp><reference|ef:prop:torus-T2> and
+    Corollary<nbsp><reference|ef:cor:torus-comparison>,
+    <math|<around|(|<wide|Q|\<dot\>><rsub|s>*<around|\||F<rsub|s>|\|>|)><around|(|z|)>\<leqslant\><around|(|<wide|Q|\<dot\>><rsub|s>*g<rsub|s><around|(|\<cal-W\><rsub|s>|)>|)><around|(|z|)>\<leqslant\>\<lambda\>*\<alpha\>*a<rsub|s>*e<rsup|\<alpha\>*sup<rsub|w>\<cal-W\><rsub|s><around|(|w|)>>*s<rsup|-2>>,
+    using <math|<big|int><wide|Q|\<dot\>><rsub|s>=s<rsup|-2>*e<rsup|-m<rsup|2>/s>>;
+    <math|\<cal-W\>> is continuous on <math|<around|[|t,T|]>\<times\>\<bbb-T\><rsup|2><rsub|L>>,
+    so <math|I<rsub|t,T>> is finite, and continuous in <math|z> by dominated
+    convergence. The identity <math|\<Phi\><rsub|T>-\<Phi\><rsub|t>=-I<rsub|t,T>+\<cal-W\><rsub|T>-\<cal-W\><rsub|t>>
+    holds tested against smooth functions by (I2), and both sides are
+    continuous, so it holds at every <math|z>. Exponentiate and use
+    <math|a<rsub|T>=a<rsub|t>*e<rsup|-\<alpha\><rsup|2>*<around|(|Q<rsub|T>-Q<rsub|t>|)><around|(|0|)>/2>>.
+  </proof>
+
+  <\lemma>
+    <dueto|Rooted measure and free fluctuation><label|ef:lem:torus-rooted>Put
+    <math|<wide|X|~><rsub|s>=\<cal-W\><rsub|s>-\<cal-W\><rsub|t>-\<alpha\>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|\<cdot\>-z|)>>,
+    <math|s\<in\><around|[|t,T|]>>. Let <math|\<Psi\>\<geqslant\>0> be
+    measurable on continuous fields times continuous paths on
+    <math|<around|[|t,T|]>\<times\>\<bbb-T\><rsup|2><rsub|L>>, and
+    <math|\<xi\>\<geqslant\>0> bounded and
+    <math|\<cal-F\><rsub|t>>-measurable. Then
+
+    <\equation*>
+      \<bbb-E\><around|[|\<xi\>*\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>*\<Psi\><around|(|\<Phi\><rsub|t>,<wide|X|~>|)>|]>=\<bbb-E\><around|[|\<xi\>*<wide|\<Psi\>|\<bar\>><around|(|\<Phi\><rsub|t>|)>|]>,<space|2em><wide|\<Psi\>|\<bar\>><around|(|y|)>=\<bbb-E\>*\<Psi\><around|(|y,X|)>,
+    </equation*>
+
+    with <math|X> the free fluctuation, restricted to
+    <math|<around|[|t,T|]>>.
+  </lemma>
+
+  <\proof>
+    By (I2), <math|Y<rsub|s>=\<cal-W\><rsub|s>-\<cal-W\><rsub|t>>,
+    <math|s\<in\><around|[|t,T|]>>, is a centred Gaussian process with
+    covariance <math|Q<rsub|s\<wedge\>s<rprime|'>>-Q<rsub|t>>, independent of
+    <math|\<cal-F\><rsub|t>>, and <math|\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>=e<rsup|\<alpha\>*Y<rsub|T><around|(|z|)>-\<alpha\><rsup|2>*<math-up|Var>
+    Y<rsub|T><around|(|z|)>/2>>. Under the tilted law the process <math|Y>
+    has the law of <math|Y+\<alpha\>*<math-up|Cov><around|(|Y<rsub|\<cdot\>>,Y<rsub|T><around|(|z|)>|)>=Y+\<alpha\>*<around|(|Q<rsub|\<cdot\>>-Q<rsub|t>|)><around|(|\<cdot\>-z|)>>
+    (Cameron\UMartin, checked on finite-dimensional Laplace transforms), so
+    <math|<wide|X|~>> has the law of <math|X> on <math|<around|[|t,T|]>>.
+    Independence from <math|\<cal-F\><rsub|t>> and freezing
+    <math|\<Phi\><rsub|t>> conclude.
+  </proof>
+
+  By Corollary<nbsp><reference|ef:cor:torus-comparison> and
+  <math|a<rsub|s>=a<rsub|t>*e<rsup|-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>/2>>,
+  for <math|s\<in\><around|[|t,T|]>> and all <math|w>, pathwise,
+
+  <\equation>
+    g<rsub|s><around|(|\<Phi\><rsub|s>|)><around|(|w|)>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|w|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|w-z|)>>*<wide|\<bbb-M\>|~><rsub|t,s><around|(|w|)>,<space|2em><wide|\<bbb-M\>|~><rsub|t,s>=e<rsup|\<alpha\>*<wide|X|~><rsub|s>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>/2>,<label|ef:eq:torus-majorant>
+  </equation>
+
+  and with <math|<around|\||F<rsub|s>|\|>\<leqslant\>g<rsub|s><around|(|\<Phi\><rsub|s>|)>>
+  (Proposition<nbsp><reference|ef:prop:torus-T2>)
+
+  <\equation>
+    \<alpha\>*I<rsub|t,T><around|(|z|)>\<leqslant\>\<frak-D\><rsub|t,T><around|(|z|)>=\<lambda\>*a<rsub|t>*<big|int>e<rsup|\<alpha\>*\<Phi\><rsub|t><around|(|w|)>>*<big|int><rsub|t><rsup|T>k<rsub|s><around|(|w-z|)>*<wide|\<bbb-M\>|~><rsub|t,s><around|(|w|)>*\<mathd\>s*\<mathd\>w,<label|ef:eq:torus-D>
+  </equation>
+
+  the torus counterpart, on a finite horizon, of
+  Proposition<nbsp><reference|ef:prop:tree>.
+
+  <\proposition>
+    <dueto|Rooted representation on a finite
+    horizon><label|ef:prop:torus-rooting>For continuous
+    <math|\<phi\>\<geqslant\>0> on <math|\<bbb-T\><rsup|2><rsub|L>> and
+    bounded <math|\<cal-F\><rsub|t>>-measurable <math|\<xi\>\<geqslant\>0>,
+
+    <\equation>
+      \<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,\<frak-e\><rsub|t>|\<rangle\>>|]>=<big|int>\<phi\><around|(|z|)>*\<bbb-E\><around|[|\<xi\>*h<rsub|t><around|(|z|)>*\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>*<around|(|1-e<rsup|-\<alpha\>*I<rsub|t,T><around|(|z|)>>|)>|]>*\<mathd\>z+\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,\<frak-e\><rsub|T>|\<rangle\>>|]>,<label|ef:eq:torus-rooting>
+    </equation>
+
+    all terms being finite and nonnegative.
+  </proposition>
+
+  <\proof>
+    <em|Integrability.> <math|\<bbb-E\>*<around|\<langle\>|1,g<rsub|s><around|(|\<Phi\><rsub|s>|)>|\<rangle\>>\<leqslant\>\<bbb-E\>*<around|\<langle\>|1,g<rsub|s><around|(|\<cal-W\><rsub|s>|)>|\<rangle\>>=\<lambda\>*\<alpha\>*L<rsup|2>>
+    by Corollary<nbsp><reference|ef:cor:torus-comparison>, since
+    <math|a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|z|)>>> has
+    mean one.
+
+    <em|The martingale step.> By (I2), <math|\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,<around|\||F<rsub|t>|\|>|\<rangle\>>|]>=\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,<around|\||F<rsub|T>|\|>|\<rangle\>>|]>>
+    for smooth <math|\<phi\>>, and for continuous <math|\<phi\>> by uniform
+    approximation, with the domination <math|<around|\||F|\|>\<leqslant\>g<around|(|\<Phi\>|)>>
+    and the integrability above.
+
+    <em|The rooting.> Let <math|r<rsub|T>=<around|\||F<rsub|T>|\|>/h<rsub|T>\<in\><around|[|0,1|]>>,
+    with a jointly measurable version of the density in
+    <math|<around|(|\<omega\>,z|)>> (Lebesgue derivatives along a fixed
+    sequence of radii). By<nbsp><eqref|ef:eq:torus-germ> and Tonelli's
+    theorem,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,<around|\||F<rsub|T>|\|>|\<rangle\>>|]>=<big|int>\<phi\><around|(|z|)>*\<bbb-E\><around|[|\<xi\>*h<rsub|t><around|(|z|)>*\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>*e<rsup|-\<alpha\>*I<rsub|t,T><around|(|z|)>>*r<rsub|T><around|(|z|)>|]>*\<mathd\>z.
+    </equation*>
+
+    Also <math|\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,h<rsub|t>|\<rangle\>>|]>=<big|int>\<phi\>*\<bbb-E\><around|[|\<xi\>*h<rsub|t>*\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>|]>>,
+    since <math|\<bbb-E\><around|[|\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>\<mid\>\<cal-F\><rsub|t>|]>=1>.
+    Subtracting, <math|\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,\<frak-e\><rsub|t>|\<rangle\>>|]>>
+    is the first term of<nbsp><eqref|ef:eq:torus-rooting> plus
+    <math|<big|int>\<phi\>*\<bbb-E\><around|[|\<xi\>*h<rsub|t>*\<cal-E\>*e<rsup|-\<alpha\>*I>*<around|(|1-r<rsub|T>|)>|]>>,
+    and by<nbsp><eqref|ef:eq:torus-germ> the latter is
+    <math|\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,h<rsub|T>*<around|(|1-r<rsub|T>|)>|\<rangle\>>|]>=\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,\<frak-e\><rsub|T>|\<rangle\>>|]>>.
+  </proof>
+
+  This is the torus counterpart of Proposition<nbsp><reference|ef:prop:plane-error>.
+  It uses only the forward equation, the martingale property,
+  <math|F\<leqslant\>0>, <math|<around|\||F|\|>\<leqslant\>g<around|(|\<Phi\>|)>>
+  and the free innovation; there is no infinite horizon.
+
+  <\lemma>
+    <dueto|The tail vanishes in mean><label|ef:lem:torus-tail><math|\<bbb-E\>*<around|\<langle\>|1,\<frak-e\><rsub|T>|\<rangle\>>\<to\>0>
+    as <math|T\<to\>\<infty\>>.
+  </lemma>
+
+  <\proof>
+    By Proposition<nbsp><reference|ef:prop:torus-T2>, item 3,
+    <math|\<bbb-E\>*<around|\<langle\>|1,<around|\||F<rsub|T>|\|>|\<rangle\>>=\<alpha\>*\<bbb-E\><rsub|\<nu\><rsub|L>>*V>
+    for every <math|T>. By (I3), <math|\<bbb-E\>*<around|\<langle\>|1,g<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>=\<cal-Z\><rsub|L><rsup|-1>*\<bbb-E\><rsub|\<mu\><rsup|C>><around|[|e<rsup|-V>*\<lambda\>*\<alpha\>*a<rsub|T>*<around|\<langle\>|1,e<rsup|\<alpha\>*\<Phi\><rsub|T>>|\<rangle\>>|]>>,
+    where under <math|\<mu\><rsup|C>> the filtering is the Gaussian scale
+    process with <math|\<Phi\><rsub|\<infty\>>=\<varphi\>>.
+    By<nbsp><eqref|ef:eq:torus-chaos> at resolution <math|T>,
+    <math|\<cal-M\><around|(|\<bbb-T\><rsup|2><rsub|L>|)>=a<rsub|T>*<around|\<langle\>|e<rsup|\<alpha\>*\<Phi\><rsub|T>>,\<cal-M\><rsup|<around|(|T|)>><around|(|\<zeta\>|)>|\<rangle\>>>
+    with <math|\<zeta\>> independent of <math|\<cal-F\><rsub|T>> and
+    <math|\<bbb-E\>*<around|\<langle\>|f,\<cal-M\><rsup|<around|(|T|)>>|\<rangle\>>=<big|int>f>,
+    so under <math|\<mu\><rsup|C>>
+
+    <\equation*>
+      a<rsub|T>*<around|\<langle\>|1,e<rsup|\<alpha\>*\<Phi\><rsub|T>>|\<rangle\>>=\<bbb-E\><rsub|\<mu\><rsup|C>><around|[|\<cal-M\><around|(|\<bbb-T\><rsup|2><rsub|L>|)>\<mid\>\<cal-F\><rsub|T>|]>,
+    </equation*>
+
+    a uniformly integrable martingale, which converges in
+    <math|L<rsup|1><around|(|\<mu\><rsup|C>|)>> to
+    <math|\<cal-M\><around|(|\<bbb-T\><rsup|2><rsub|L>|)>>, a function of
+    <math|\<varphi\>=\<Phi\><rsub|\<infty\>>>. The density
+    <math|\<cal-Z\><rsub|L><rsup|-1>*e<rsup|-V>\<leqslant\>\<cal-Z\><rsub|L><rsup|-1>>
+    is bounded, so <math|\<bbb-E\>*<around|\<langle\>|1,g<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>\<to\>\<cal-Z\><rsub|L><rsup|-1>*\<bbb-E\><rsub|\<mu\><rsup|C>><around|[|e<rsup|-V>*\<lambda\>*\<alpha\>*\<cal-M\><around|(|\<bbb-T\><rsup|2><rsub|L>|)>|]>=\<alpha\>*\<bbb-E\><rsub|\<nu\><rsub|L>>*V>.
+  </proof>
+
+  <subsection|Proof of Theorem<nbsp><reference|ef:thm:torus-input>>
+
+  <\proof>
+    Let <math|t\<geqslant\>t<rsub|0><around|(|L|)>>, so that
+    <math|t\<geqslant\>m<rsup|2>> and <math|t*L<rsup|2>\<geqslant\>32>. The
+    bounds <math|0\<leqslant\>\<frak-e\><rsub|t>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
+    are Proposition<nbsp><reference|ef:prop:torus-T2>, item 2. For the other
+    bound fix continuous <math|\<phi\>\<geqslant\>0>, bounded
+    <math|\<cal-F\><rsub|t>>-measurable <math|\<xi\>\<geqslant\>0> and
+    <math|T\<gtr\>t>. Since <math|1-e<rsup|-x>\<leqslant\>min
+    <around|(|1,x|)>\<leqslant\>min <around|(|1,x<rsup|\<theta\>>|)>> for
+    <math|x\<geqslant\>0>, by<nbsp><eqref|ef:eq:torus-D>
+    <math|1-e<rsup|-\<alpha\>*I<rsub|t,T><around|(|z|)>>\<leqslant\>min
+    <around|(|1,\<frak-D\><rsub|t,T><around|(|z|)><rsup|\<theta\>>|)>>, and
+    <math|\<frak-D\><rsub|t,T><around|(|z|)>=\<Psi\><around|(|\<Phi\><rsub|t>,<wide|X|~>|)>>
+    for a measurable <math|\<Psi\>\<geqslant\>0>. By
+    Lemma<nbsp><reference|ef:lem:torus-rooted>,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<xi\>*h<rsub|t><around|(|z|)>*\<cal-E\><rsup|<around|(|z|)>><rsub|t,T>*min
+      <around|(|1,\<frak-D\><rsub|t,T><around|(|z|)><rsup|\<theta\>>|)>|]>=\<bbb-E\><around|[|\<xi\>*h<rsub|t><around|(|z|)>*<wide|\<Psi\>|\<bar\>><around|(|\<Phi\><rsub|t>|)>|]>,<space|2em><wide|\<Psi\>|\<bar\>><around|(|y|)>=\<bbb-E\>*min
+      <around|(|1,\<frak-D\><rsup|<around|[|t,T|]>><rsub|t><around|(|y|)><around|(|z|)><rsup|\<theta\>>|)>,
+    </equation*>
+
+    where <math|\<frak-D\><rsup|<around|[|t,T|]>><rsub|t>\<leqslant\>\<frak-D\><rsub|t>>
+    is the free functional with the <math|s>-integral restricted to
+    <math|<around|[|t,T|]>>. By Lemma<nbsp><reference|ef:lem:torus-damping>,
+    <math|<wide|\<Psi\>|\<bar\>><around|(|y|)>\<leqslant\>min
+    <around|(|1,\<varepsilon\><rsub|t><around|(|y|)><around|(|z|)>|)>>. By
+    Proposition<nbsp><reference|ef:prop:torus-rooting>,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,\<frak-e\><rsub|t>|\<rangle\>>|]>\<leqslant\>\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|\<phi\>,g<rsub|t><around|(|\<Phi\><rsub|t>|)>*min
+      <around|(|1,\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>|)>|\<rangle\>>|]>+<around|\<\|\|\>|\<xi\>|\<\|\|\>><rsub|\<infty\>>*<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>*\<bbb-E\>*<around|\<langle\>|1,\<frak-e\><rsub|T>|\<rangle\>>.
+    </equation*>
+
+    Let <math|T\<to\>\<infty\>>; by Lemma<nbsp><reference|ef:lem:torus-tail>
+    the last term vanishes. Both pairings are
+    <math|\<cal-F\><rsub|t>>-measurable and integrable and <math|\<xi\>> is
+    arbitrary, so almost surely <math|<around|\<langle\>|\<phi\>,\<frak-e\><rsub|t>|\<rangle\>>\<leqslant\><around|\<langle\>|\<phi\>,g<rsub|t><around|(|\<Phi\><rsub|t>|)>*min
+    <around|(|1,\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>|)>|\<rangle\>>>.
+    The right-hand density is continuous in <math|z>, since
+    <math|\<Phi\><rsub|t>> is smooth and <math|\<frak-M\><rsub|t><around|(|y|)><around|(|z|)>>
+    is continuous in <math|z>; a countable dense set of <math|\<phi\>> gives
+    the bound for almost every <math|z>, almost surely.
+  </proof>
+
+  <paragraph|Dependence of the constants>The constant of
+  Lemma<nbsp><reference|ef:lem:torus-damping> is
+  <math|C<around|(|\<alpha\>,\<theta\>,p|)>*<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)><rsup|-2>>;
+  <math|C> collects the universal kernel constants <math|c,c<rsub|0>> of
+  Lemma<nbsp><reference|ef:lem:torus-kernels>,
+  <math|e<rsup|\<alpha\><rsup|2>*c>>, <math|17<rsup|\<gamma\>>>,
+  <math|2<rsup|\<gamma\>>>, the Dudley and Borell\UTIS constants at canonical
+  diameter at most <math|2>, the Doob constant,
+  <math|<big|sum><rsub|i>e<rsup|-\<theta\>*2<rsup|i>/32>>,
+  <math|<big|sum><rsub|D><around|(|D+3|)><rsup|2>*e<rsup|-\<theta\>*D<rsup|2>/32>>
+  and <math|\<alpha\><rsup|2*\<theta\>>>. It does not depend on
+  <math|\<lambda\>>, which appears only explicitly in
+  <math|\<varepsilon\><rsub|t>>, on <math|m>, used only through
+  <math|t\<geqslant\>m<rsup|2>>, on <math|L>, used only through
+  <math|t*L<rsup|2>\<geqslant\>32>, on <math|t> or <math|z>; there is no
+  cutoff and no mollifier. As <math|\<alpha\><rsup|2>\<to\>8*\<pi\>>,
+  <math|\<theta\>\<to\>0> and the constant blows up through
+  <math|1-4<rsup|-\<theta\>*\<varpi\>>>. Below <math|m<rsup|2>> the lower
+  bound of Lemma<nbsp><reference|ef:lem:torus-kernels>, item 3, would give an
+  extra factor <math|e<rsup|\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>*m<rsup|2>/<around|(|8*\<pi\>*t|)>>>,
+  which is not needed: the existence proof uses only
+  <math|L\<geqslant\>L<rsub|0>> and <math|t\<geqslant\>m<rsup|2>>.
+
+  <paragraph|Where a mollifier enters>A mollifier enters in three places,
+  each qualitatively: the construction of <math|\<cal-M\>> and of
+  <math|\<cal-M\><rsup|<around|(|t|)>>>, whose limits do not depend on it
+  (Fact<nbsp><reference|ef:fact:gmc>, item 1); the shift
+  property<nbsp><eqref|ef:eq:torus-shift>, an exact identity for every
+  <math|n> transferred by equivalence of measures; and Pitt's theorem in
+  Proposition<nbsp><reference|ef:prop:torus-T2>, item 2, an inequality with
+  constant <math|1>. None of them produces a constant. The estimates of
+  Part<nbsp><reference|part:finite> depend on a mollifier because they are
+  proved at cutoff <math|n>, with the kernels
+  <math|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>> and
+  <math|\<rho\><rsub|n>*<wide|Q|\<dot\>><rsub|s>*\<rho\><rsub|n>>, and passed
+  to the renormalized interaction against nonnegative tests; here the
+  estimate is proved for the renormalized measure itself, and the rooted
+  fluctuation is the free process with unmollified kernels.
+
+  <paragraph|What is not needed>The torus results recalled in
+  Part<nbsp><reference|part:finite> are not needed for (T2), (T3) and the
+  existence part. They remain in use in Part<nbsp><reference|part:finite>
+  itself: the static sandwich (Theorem<nbsp><reference|ef:thm:sandwich>, at
+  an arbitrary continuous observation, through Pitt's theorem) and
+  Lemma<nbsp><reference|ef:lem:rooting> by the forecast-coordinate theorems
+  and the statements at cutoff, and the dynamic bound
+  (Theorem<nbsp><reference|ef:thm:dynamic>) by
+  Proposition<nbsp><reference|ef:prop:error-defect>. The ultraviolet
+  stability of Theorem<nbsp><reference|ef:thm:uvs> is pathwise for every
+  <math|z>, while Theorem<nbsp><reference|ef:thm:torus-input> gives the bound
+  for almost every <math|z>; it is not used in this part.
+
+  <section|Bounds uniform in the volume><label|ef:sec:ex-bounds>
+
+  <\lemma>
+    <dueto|The lifted filtering><label|ef:lem:ex-lift>Let
+    <math|<wide|\<Phi\>|~><rsup|L>> and <math|<wide|\<varphi\>|~><rsub|L>> be
+    the periodic lifts of the torus filtering and field. Then
+    <math|<wide|\<Phi\>|~><rsup|L><rsub|t>=J<rsub|t>*<wide|\<varphi\>|~><rsub|L>+<wide|\<frak-b\>|~><rsup|L><rsub|t>>
+    with the plane operator <math|J<rsub|t>>, where
+    <math|<wide|\<frak-b\>|~><rsup|L>> is a centred Gaussian process,
+    independent of <math|<wide|\<varphi\>|~><rsub|L>>, whose covariance
+    kernels are the periodizations <math|<big|sum><rsub|n>\<frak-c\><rsub|s,t><around|(|\<cdot\>+n*L|)>>
+    of the plane kernels <math|\<frak-c\><rsub|s,t>> of
+    <math|Q<rsub|s>*<around|(|1-J<rsub|t>|)>>, <math|s\<leqslant\>t>. The
+    filtrations of <math|\<Phi\><rsup|L>> and of
+    <math|<wide|\<Phi\>|~><rsup|L>> coincide, and for Schwartz <math|h> and
+    bounded <math|\<cal-F\><rsup|L><rsub|t>>-measurable <math|\<xi\>>,
+
+    <\equation>
+      \<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>|]>=\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|C<rsub|t><rsup|-1>*h,<wide|\<varphi\>|~><rsub|L>-<wide|\<Phi\>|~><rsup|L><rsub|t>|\<rangle\>>|]>=\<bbb-E\><rsub|L><around|[|\<xi\>*<around|(|<around|\<langle\>|K*h,<wide|\<varphi\>|~><rsub|L>|\<rangle\>>-<around|\<langle\>|C<rsub|t><rsup|-1>*h,<wide|\<frak-b\>|~><rsup|L><rsub|t>|\<rangle\>>|)>|]>.<label|ef:eq:ex-lift>
+    </equation>
+  </lemma>
+
+  <\proof>
+    The torus filtering is <math|J<rsub|t>*\<varphi\>+\<frak-b\><rsup|L><rsub|t>>,
+    by<nbsp><eqref|ef:eq:filtering> on the torus; on periodic distributions
+    the plane heat semigroup acts as the torus one, and the lifted bridge has
+    the periodized covariance, by Poisson summation. The first identity is
+    <math|C<rsub|t><rsup|-1>*\<cal-P\><rsub|L>=\<cal-P\><rsub|L>*C<rsub|t><rsup|-1>>
+    and <math|\<psi\><rsub|t>=\<bbb-E\><around|[|\<varphi\>\<mid\>\<cal-F\><rsub|t>|]>>;
+    the second is <math|C<rsub|t><rsup|-1>*<around|(|1-J<rsub|t>|)>=K>.
+  </proof>
+
+  <paragraph|The Coulomb potential>For a field <math|\<cal-W\>> with the law
+  of the Gaussian scale process on <math|\<bbb-R\><rsup|2>> or on
+  <math|\<bbb-T\><rsup|2><rsub|L>> put
+
+  <\equation>
+    P<around|(|x|)>=<big|int><rsub|0><rsup|\<infty\>><around|(|<wide|Q|\<dot\>><rsub|r>*g<rsub|r><around|(|\<cal-W\><rsub|r>|)>|)><around|(|x|)>*\<mathd\>r=\<lambda\>*\<alpha\>*<big|int><rsub|0><rsup|\<infty\>><big|int><wide|Q|\<dot\>><rsub|r><around|(|x-y|)>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*\<mathd\>y*\<mathd\>r\<in\><around|[|0,\<infty\>|]>,<label|ef:eq:coulomb>
+  </equation>
+
+  with torus kernels and <math|a<rsup|L><rsub|r>> on the torus, and its tail
+  <math|P<rsub|T>> with <math|r\<geqslant\>T>. Let
+
+  <\equation*>
+    \<cal-K\>=2*\<lambda\><rsup|2>*\<alpha\><rsup|2>*e<rsup|\<alpha\><rsup|2>*c<rsub|m>>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-3>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r,
+  </equation*>
+
+  and <math|\<cal-K\><rsub|T>> the same with <math|r\<geqslant\>T>; on the
+  plane the factor <math|e<rsup|\<alpha\><rsup|2>*c<rsub|m>>> is not needed.
+
+  <\lemma>
+    <dueto|Coulomb domination><label|ef:lem:coulomb>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>> and
+    <math|L\<geqslant\>1>.
+
+    <\enumerate>
+      <item><math|\<bbb-E\>*P<around|(|x|)>=\<lambda\>*\<alpha\>/m<rsup|2>>
+      and <math|sup<rsub|x>\<bbb-E\>*P<around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>\<less\>\<infty\>>,
+      on <math|\<bbb-T\><rsup|2><rsub|L>> and on <math|\<bbb-R\><rsup|2>>;
+      <math|\<bbb-E\>*P<rsub|T><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\><rsub|T>\<to\>0>
+      as <math|T\<to\>\<infty\>>.
+
+      <item>Under <math|\<nu\><rsub|L>>, almost surely and for every
+      <math|x>, <math|0\<leqslant\>-\<Xi\><rsup|L><rsub|t><around|(|x|)>\<leqslant\>-\<Xi\><rsup|L><around|(|x|)>\<leqslant\>P<rsup|L><around|(|x|)>>
+      and <math|0\<leqslant\>\<Xi\><rsup|L><rsub|T><around|(|x|)>-\<Xi\><rsup|L><around|(|x|)>\<leqslant\>P<rsup|L><rsub|T><around|(|x|)>>,
+      with <math|P<rsup|L>> built on <math|\<cal-W\><rsup|L>>. In particular
+      <math|sup<rsub|L\<geqslant\>1>sup<rsub|x>\<bbb-E\><rsub|\<nu\><rsub|L>>*\<Xi\><rsup|L><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>>.
+    </enumerate>
+  </lemma>
+
+  <\proof>
+    <em|Item 1.> For <math|r\<leqslant\>s>,
+    <math|\<bbb-E\><around|[|a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|y<rprime|'>|)>>|]>=e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|y-y<rprime|'>|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>>,
+    since each Wick factor normalizes its own variance; on the torus
+    use<nbsp><eqref|ef:eq:ex-kernel>. By Tonelli's theorem and
+    <math|<big|int><wide|Q|\<dot\>><rsub|r>=r<rsup|-2>*e<rsup|-m<rsup|2>/r>>,
+
+    <\equation*>
+      \<bbb-E\>*P<around|(|x|)><rsup|2>\<leqslant\>2*\<lambda\><rsup|2>*\<alpha\><rsup|2>*e<rsup|\<alpha\><rsup|2>*c<rsub|m>>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*<big|int><rsub|r><rsup|\<infty\>>s<rsup|-2>*\<mathd\>s*\<mathd\>r=\<cal-K\>.
+    </equation*>
+
+    As <math|r\<to\>\<infty\>>, <math|e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>\<leqslant\>C*<around|(|r/m<rsup|2>|)><rsup|\<alpha\><rsup|2>/4*\<pi\>>>,
+    so the integrand is <math|O<around|(|r<rsup|\<alpha\><rsup|2>/4*\<pi\>-3>|)>>,
+    integrable exactly when <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>; near
+    <math|r=0> the factor <math|e<rsup|-m<rsup|2>/r>> makes it integrable.
+    The tail is the same computation with <math|r\<geqslant\>T>, and the mean
+    is <math|\<lambda\>*\<alpha\>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*\<mathd\>r=\<lambda\>*\<alpha\>/m<rsup|2>>.
+
+    <em|Item 2.> By (T1), <math|\<Xi\><rsup|L><rsub|t>=-<big|int><rsub|0><rsup|t><wide|Q|\<dot\>><rsub|r><around|\||F<rsup|L><rsub|r>|\|>*\<mathd\>r>,
+    and by (T2) <math|<around|\||F<rsup|L><rsub|r>|\|>\<leqslant\>g<rsup|L><rsub|r><around|(|\<Phi\><rsup|L><rsub|r>|)>\<leqslant\>g<rsup|L><rsub|r><around|(|\<cal-W\><rsup|L><rsub|r>|)>>
+    as measures; the kernel of <math|<wide|Q|\<dot\>><rsub|r>> is positive.
+    So <math|0\<leqslant\>-\<Xi\><rsup|L><rsub|t>\<leqslant\>P<rsup|L>>, and
+    <math|-\<Xi\><rsup|L><rsub|t>> increases to a limit at most
+    <math|P<rsup|L>>; since <math|\<bbb-E\>*P<rsup|L>\<less\>\<infty\>>,
+    monotone convergence identifies it with the distribution
+    <math|\<varphi\>-\<cal-W\><rsup|L><rsub|\<infty\>>>, as in the proof of
+    Theorem<nbsp><reference|ef:thm:comparison>. The tail is the same argument
+    on <math|<around|[|T,\<infty\>|)>>.
+  </proof>
+
+  The bound is finite in the whole subcritical range: it is a second moment
+  of a potential integrated against Lebesgue measure. The quantity that
+  diverges at <math|4*\<pi\>> is the integral against the chaos
+  (Lemma<nbsp><reference|ef:lem:L2>).
+
+  <\lemma>
+    <dueto|Moments uniform in the volume><label|ef:lem:ex-moments>For
+    <math|s\<gtr\>0>, <math|q\<gtr\>1> and <math|L\<geqslant\>1>,
+
+    <\equation*>
+      \<bbb-E\><rsub|<wide|\<nu\>|~><rsub|L>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>\<leqslant\>2*C<rsub|s,q,m>+2*C<rsub|q>*\<cal-K\>.
+    </equation*>
+
+    Moreover <math|\<bbb-E\><rsub|\<nu\><rsub|L>>*\<varphi\>=<wide|\<varphi\>|\<bar\>><rsub|L>\<in\><around|[|-\<lambda\>*\<alpha\>/m<rsup|2>,0|]>>,
+    and <math|\<bbb-E\>*<around|\<langle\>|e,\<varphi\>|\<rangle\>><rsup|2>\<leqslant\>2*<around|\<langle\>|<around|\||e|\|>,C<rsub|per>*<around|\||e|\|>|\<rangle\>>+2*\<cal-K\>*<around|\<\|\|\>|e|\<\|\|\>><rsub|1><rsup|2>>
+    for Schwartz <math|e>, with <math|C<rsub|per>=<big|sum><rsub|n>C<around|(|\<cdot\>+n*L|)>\<geqslant\>C>,
+    which converges to <math|C> as <math|L\<to\>\<infty\>>.
+  </lemma>
+
+  <\proof>
+    Write <math|\<varphi\>=\<cal-W\><rsup|L><rsub|\<infty\>>+\<Xi\><rsup|L>>.
+    The lift of <math|\<cal-W\><rsup|L><rsub|\<infty\>>> is a stationary
+    Gaussian field with covariance <math|C<rsub|per>>. With
+    <math|\<cal-B\><rsub|s>> the positive, integrable, exponentially decaying
+    kernel of <math|<around|(|1-\<Delta\>|)><rsup|-s>> and
+    <math|<around|\<langle\>|x|\<rangle\>><rsup|-q>*<around|\<langle\>|y|\<rangle\>><rsup|-q>\<leqslant\><frac|1|2>*<around|(|<around|\<langle\>|x|\<rangle\>><rsup|-2*q>+<around|\<langle\>|y|\<rangle\>><rsup|-2*q>|)>>,
+    <math|\<bbb-E\><around|\<\|\|\>|<around|\<langle\>|x|\<rangle\>><rsup|-q>*\<cal-W\>|\<\|\|\>><rsub|H<rsup|-s>><rsup|2>\<leqslant\><big|int><around|\<langle\>|x|\<rangle\>><rsup|-2*q>*\<mathd\>x*<big|int>\<cal-B\><rsub|s><around|(|u|)>*C<rsub|per><around|(|u|)>*\<mathd\>u\<leqslant\>C<rsub|s,q,m>>,
+    uniformly in <math|L\<geqslant\>1>. For the remainder,
+    <math|\<bbb-E\><around|\<\|\|\>|<around|\<langle\>|x|\<rangle\>><rsup|-q>*\<Xi\>|\<\|\|\>><rsub|L<rsup|2>><rsup|2>\<leqslant\><big|int><around|\<langle\>|x|\<rangle\>><rsup|-2*q>*\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>*\<mathd\>x\<leqslant\>C<rsub|q>*\<cal-K\>>
+    by Lemma<nbsp><reference|ef:lem:coulomb>, and
+    <math|L<rsup|2>\<hookrightarrow\>H<rsup|-s>>. The same splitting gives
+    the bound on <math|<around|\<langle\>|e,\<varphi\>|\<rangle\>>>. For the
+    mean,<nbsp><eqref|ef:eq:ex-lift> with <math|\<xi\>=1>, the bridge having
+    mean zero, gives <math|\<bbb-E\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>=\<bbb-E\>*<around|\<langle\>|K*h,<wide|\<varphi\>|~><rsub|L>|\<rangle\>>=m<rsup|2>*<wide|\<varphi\>|\<bar\>><rsub|L>*<big|int>h>,
+    and <math|<around|\||F<rsup|L><rsub|t>|\|>\<leqslant\>g<rsup|L><rsub|t><around|(|\<cal-W\><rsup|L><rsub|t>|)>>
+    gives <math|m<rsup|2>*<around|\||<wide|\<varphi\>|\<bar\>><rsub|L>|\|>\<leqslant\>\<bbb-E\>*g<rsup|L><rsub|t><around|(|\<cal-W\><rsup|L><rsub|t>|)><around|(|0|)>=\<lambda\>*\<alpha\>>.
+  </proof>
+
+  <\lemma>
+    <dueto|Rooted tail of the free germ><label|ef:lem:ex-tail>Let
+    <math|T\<geqslant\>m<rsup|2>> and <math|L\<geqslant\>L<rsub|0>>. Then,
+    for every <math|z>,
+
+    <\equation*>
+      \<bbb-E\><around*|[|g<rsup|L><rsub|T><around|(|\<cal-W\><rsup|L><rsub|T>|)><around|(|z|)>*min
+      <around|(|1,\<varepsilon\><rsup|L><rsub|T><around|(|\<cal-W\><rsup|L><rsub|T>|)><around|(|z|)>|)>|]>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>,
+    </equation*>
+
+    with <math|C<rsub|1>> depending on <math|\<alpha\>,\<theta\>,\<lambda\>,m>
+    only. The same holds on the plane.
+  </lemma>
+
+  <\proof>
+    Use <math|min <around|(|1,\<varepsilon\>|)>\<leqslant\>\<varepsilon\>>.
+    <em|Rooting.> The density <math|a<rsup|L><rsub|T>*e<rsup|\<alpha\>*\<cal-W\><rsub|T><around|(|z|)>>>
+    has mean one, and by the Cameron\UMartin formula, under it
+    <math|\<cal-W\><rsub|T>> has the law of
+    <math|\<cal-W\><rsub|T>+\<alpha\>*Q<rsup|L><rsub|T><around|(|\<cdot\>-z|)>>,
+    with <math|Q<rsup|L><rsub|T><around|(|\<cdot\>-z|)>\<leqslant\>Q<rsub|T><around|(|0|)>+c<rsub|m>>
+    by<nbsp><eqref|ef:eq:ex-kernel>. Since <math|\<frak-M\><rsub|T>> is
+    monotone and <math|\<frak-M\><rsub|T><around|(|y+c|)>=e<rsup|\<alpha\>*c>*\<frak-M\><rsub|T><around|(|y|)>>,
+    and <math|a<rsup|L><rsub|T>\<leqslant\>a<rsub|T>>, the left side is at
+    most <math|\<lambda\>*\<alpha\>*K<rsub|\<theta\>>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|T><around|(|0|)>+c<rsub|m>|)>>|)><rsup|\<theta\>>*\<bbb-E\><around|[|\<frak-M\><rsub|T><around|(|\<cal-W\><rsub|T>|)><around|(|z|)><rsup|\<theta\>>|]>>.
+
+    <em|Cells.> Cover the plane by cells <math|c> of side <math|T<rsup|-1/2>>
+    at distance <math|d<rsub|c>> from <math|z>. By subadditivity of
+    <math|x\<mapsto\>x<rsup|\<theta\>>>, <math|\<frak-M\><rsub|T><rsup|\<theta\>>\<leqslant\><big|sum><rsub|c>e<rsup|-\<theta\>*T*d<rsub|c><rsup|2>/64>*e<rsup|\<theta\>*\<alpha\>*sup<rsub|c>\<cal-W\><rsub|T>>>.
+    On a cell the canonical metric has bounded diameter
+    (Lemma<nbsp><reference|ef:lem:kernels>, item 4, on the plane;
+    Lemma<nbsp><reference|ef:lem:torus-kernels>, item 5, with covariance
+    <math|Q<rsup|L><rsub|T>> on the torus, since
+    <math|T*L<rsup|2>\<geqslant\>m<rsup|2>*L<rsub|0><rsup|2>\<geqslant\>32>),
+    so Dudley's bound gives <math|\<bbb-E\>*sup<rsub|c>\<cal-W\><rsub|T>\<leqslant\>C<rsub|0>>,
+    and Gaussian concentration<nbsp><cite|AT07> with maximal variance
+    <math|Q<rsup|L><rsub|T><around|(|0|)>> gives
+    <math|\<bbb-E\>*e<rsup|\<theta\>*\<alpha\>*sup<rsub|c>\<cal-W\><rsub|T>>\<leqslant\>e<rsup|\<theta\>*\<alpha\>*C<rsub|0>+\<theta\><rsup|2>*\<alpha\><rsup|2>*<around|(|Q<rsub|T><around|(|0|)>+c<rsub|m>|)>/2>>.
+    The sum over the cells is at most <math|C<rsub|\<theta\>>>.
+
+    <em|Collecting.> With <math|a<rsub|T>*e<rsup|\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>>=e<rsup|\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>>,
+    the left side is at most <math|C*T<rsup|-\<theta\>>*e<rsup|\<theta\>*<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>>*<around|(|T/m<rsup|2>|)><rsup|\<theta\>*<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>/8*\<pi\>>>
+    for <math|T\<geqslant\>m<rsup|2>>.
+  </proof>
+
+  The same computation with <math|\<theta\>=1> and without the minimum gives
+  <math|T<rsup|-1+\<alpha\><rsup|2>/4*\<pi\>>>, which decays only below
+  <math|4*\<pi\>>; the fractional power reaches the whole range, as in
+  Lemma<nbsp><reference|ef:lem:tail>, here rooted at the origin of the
+  resolution.
+
+  <\proposition>
+    <dueto|The force error, uniformly in the
+    volume><label|ef:prop:ex-error>For <math|L\<geqslant\>L<rsub|0>>,
+    <math|T\<geqslant\>m<rsup|2>> and continuous compactly supported
+    <math|h\<geqslant\>0>,
+
+    <\equation*>
+      0\<leqslant\>\<bbb-E\><rsub|\<nu\><rsub|L>>*<around|\<langle\>|\<cal-P\><rsub|L>*h,\<frak-e\><rsup|L><rsub|T>|\<rangle\>>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>*<big|int>h.
+    </equation*>
+  </proposition>
+
+  <\proof>
+    By (T2) and (T3) (Theorem<nbsp><reference|ef:thm:torus-input>),
+    <math|0\<leqslant\>\<frak-e\><rsup|L><rsub|T>\<leqslant\>g<rsup|L><rsub|T><around|(|\<Phi\><rsub|T>|)>*min
+    <around|(|1,\<varepsilon\><rsup|L><rsub|T><around|(|\<Phi\><rsub|T>|)>|)>>
+    pointwise, since <math|t<rsub|0><around|(|L|)>=m<rsup|2>\<leqslant\>T>.
+    The map <math|y\<mapsto\>g<rsup|L><rsub|T><around|(|y|)><around|(|z|)>*min
+    <around|(|1,\<varepsilon\><rsup|L><rsub|T><around|(|y|)><around|(|z|)>|)>>
+    is nondecreasing in the field, a product of nonnegative nondecreasing
+    functionals, and <math|\<Phi\><rsup|L><rsub|T>\<leqslant\>\<cal-W\><rsup|L><rsub|T>>
+    by (T2). Take expectations, use stationarity and
+    Lemma<nbsp><reference|ef:lem:ex-tail>.
+  </proof>
+
+  <section|Compactness and the filtering of the
+  limit><label|ef:sec:ex-compact>
+
+  <\lemma>
+    <dueto|Tightness><label|ef:lem:ex-tight>For every <math|s\<gtr\>0> and
+    <math|q\<gtr\>1> the family <math|<around|{|<wide|\<nu\>|~><rsub|L>|}><rsub|L\<geqslant\>L<rsub|0>>>
+    is tight on <math|\<cal-H\><rsup|-s><rsub|q>>. Every limit point
+    <math|\<nu\>> (along a sequence <math|L<rsub|k>\<to\>\<infty\>>, by a
+    diagonal argument simultaneously for <math|s=q-1=1/j>,
+    <math|j\<in\>\<bbb-N\>>) is translation invariant, satisfies
+    <math|\<bbb-E\><rsub|\<nu\>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>\<leqslant\>liminf<rsub|k>\<bbb-E\><rsub|L<rsub|k>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>>,
+    hence Hypothesis<nbsp><reference|ef:hyp:M>, and has mean
+    <math|<wide|\<varphi\>|\<bar\>>=lim<rsub|k><wide|\<varphi\>|\<bar\>><rsub|L<rsub|k>>>.
+  </lemma>
+
+  <\proof>
+    For <math|0\<less\>s<rsub|0>\<less\>s> and
+    <math|1\<less\>q<rsub|0>\<less\>q> the embedding
+    <math|\<cal-H\><rsup|-s<rsub|0>><rsub|q<rsub|0>>\<hookrightarrow\>\<cal-H\><rsup|-s><rsub|q>>
+    is compact: <math|f\<mapsto\><around|\<langle\>|x|\<rangle\>><rsup|-q>*f>
+    is <math|<around|\<langle\>|x|\<rangle\>><rsup|q<rsub|0>-q>> times
+    <math|<around|\<langle\>|x|\<rangle\>><rsup|-q<rsub|0>>*f\<in\>H<rsup|-s<rsub|0>>>,
+    and multiplication by a smooth weight that tends to <math|0> at infinity
+    with its derivatives (here <math|q\<gtr\>q<rsub|0>>) is compact from
+    <math|H<rsup|-s<rsub|0>>> to <math|H<rsup|-s>> when
+    <math|s\<gtr\>s<rsub|0>> (weighted Rellich theorem:
+    <math|<around|\<langle\>|D|\<rangle\>><rsup|s<rsub|0>-s>*<around|\<langle\>|x|\<rangle\>><rsup|q<rsub|0>-q>>
+    is compact on <math|L<rsup|2>>, both symbols tending to <math|0> at
+    infinity); Lemma<nbsp><reference|ef:lem:ex-moments> and Markov's
+    inequality give tightness. Each <math|<wide|\<nu\>|~><rsub|L>> is
+    invariant under all translations of <math|\<bbb-R\><rsup|2>>, and
+    translations act continuously. The norm is lower semicontinuous, and the
+    means converge by uniform integrability.
+  </proof>
+
+  <\lemma>
+    <dueto|Convergence of the filtered observations><label|ef:lem:ex-joint>Let
+    <math|<wide|\<nu\>|~><rsub|L<rsub|k>>\<to\>\<nu\>> on
+    <math|\<cal-H\><rsup|-s><rsub|q>>, and let <math|\<Phi\>> be the plane
+    filtering of <math|\<nu\>> (Definition<nbsp><reference|ef:def:filtering>).
+    For <math|0\<less\>\<tau\><rsub|1>\<less\>\<cdots\>\<less\>\<tau\><rsub|j>>
+    and finitely many pairings of the lifted bridge at resolutions among the
+    <math|\<tau\><rsub|i>> with Schwartz functions
+    <math|k<rsub|1>,\<ldots\>,k<rsub|l>> (the resolutions may include any
+    fixed <math|T>), the joint law of
+
+    <\equation*>
+      <around|(|<wide|\<varphi\>|~><rsub|L<rsub|k>>,<wide|\<Phi\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|1>>,\<ldots\>,<wide|\<Phi\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|j>>,<around|\<langle\>|k<rsub|1>,<wide|\<frak-b\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|1>>|\<rangle\>>,\<ldots\>,<around|\<langle\>|k<rsub|l>,<wide|\<frak-b\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|j>>|\<rangle\>>|)>
+    </equation*>
+
+    on <math|\<cal-H\><rsup|-s><rsub|q>\<times\>C<rsup|1><rsub|loc><around|(|\<bbb-R\><rsup|2>|)><rsup|j>\<times\>\<bbb-R\><rsup|l>>
+    converges to the corresponding joint law for <math|\<nu\>> and its
+    bridge.
+  </lemma>
+
+  <\proof>
+    <math|J<rsub|s>> maps <math|\<cal-H\><rsup|-s><rsub|q>> continuously into
+    weighted <math|C<rsup|1>>, its kernel being Gaussian. The lifted bridge
+    is Gaussian, independent of the field, and its covariance kernels and
+    their derivatives converge locally uniformly to the plane kernels, the
+    image terms being <math|O<around|(|e<rsup|-c*L<rsup|2>*s>|)>>; the
+    covariances of the finitely many pairings with Schwartz tests converge by
+    Poisson summation, jointly with the kernels. By Kolmogorov's criterion,
+    uniformly in <math|L>, the law of the bridge converges in
+    <math|C<rsup|1><rsub|loc>> jointly with the pairings, the limit being
+    jointly Gaussian. Independence of field and bridge gives joint
+    convergence, and the limit is <math|J<rsub|s>*\<varphi\>+\<frak-b\><rsub|s>>
+    with <math|\<frak-b\>> independent of <math|\<varphi\>>: the plane
+    filtering of <math|\<nu\>>.
+  </proof>
+
+  So the limit of the filterings is the filtering of the limit, exactly in
+  law. All forces, forecasts and innovations of <math|\<nu\>> below are the
+  intrinsic objects of Part<nbsp><reference|part:observables> for
+  <math|\<nu\>>; they are never constructed as limits.
+
+  <\proposition>
+    <dueto|Passage of tested identities><label|ef:prop:ex-pass>Let
+    <math|\<xi\>> be a bounded continuous function of finitely many pairings
+    <math|<around|\<langle\>|\<Phi\><rsub|\<tau\><rsub|i>>,e<rsub|l>|\<rangle\>>>
+    with smooth compactly supported <math|e<rsub|l>>,
+    <math|\<tau\><rsub|i>\<leqslant\>t\<leqslant\>T>, and <math|h> smooth and
+    compactly supported. Along <math|L<rsub|k>>:
+
+    <\enumerate>
+      <item><math|\<bbb-E\><rsub|L<rsub|k>><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L<rsub|k>><rsub|T>|\<rangle\>>|]>\<to\>\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>>;
+
+      <item><math|\<bbb-E\><rsub|L<rsub|k>><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,g<rsup|L<rsub|k>><rsub|T><around|(|\<Phi\><rsup|L<rsub|k>><rsub|T>|)>|\<rangle\>>|]>\<to\>\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,g<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>|]>>.
+    </enumerate>
+
+    The tests <math|e<rsub|l>> may be taken compactly supported: such
+    pairings still generate <math|\<cal-F\><rsub|t>>, since
+    <math|r\<mapsto\>\<Phi\><rsub|r>> is continuous.
+  </proposition>
+
+  <\proof>
+    <em|Item 1.> By<nbsp><eqref|ef:eq:ex-lift> the left side is
+    <math|\<bbb-E\><around|[|\<xi\>*<around|(|<around|\<langle\>|K*h,<wide|\<varphi\>|~>|\<rangle\>>-<around|\<langle\>|C<rsub|T><rsup|-1>*h,<wide|\<frak-b\>|~><rsub|T>|\<rangle\>>|)>|]>>.
+    The pairings of <math|\<Phi\><rsub|\<tau\><rsub|i>>> with compactly
+    supported tests are continuous on <math|C<rsup|0><rsub|loc>>,
+    <math|<around|\<langle\>|K*h,\<varphi\>|\<rangle\>>> is continuous on
+    <math|\<cal-H\><rsup|-s><rsub|q>>, and the bridge pairing with the
+    Schwartz function <math|C<rsub|T><rsup|-1>*h> at resolution <math|T> is
+    one of the variables of Lemma<nbsp><reference|ef:lem:ex-joint>, applied
+    with the resolutions <math|\<tau\><rsub|i>> and <math|T>. The integrand
+    is uniformly integrable, its second moment being bounded uniformly by
+    Lemma<nbsp><reference|ef:lem:ex-moments> and the Gaussian bridge. Its
+    limit is <math|\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|C<rsub|T><rsup|-1>*h,\<varphi\>-\<Phi\><rsub|T>|\<rangle\>>|]>=\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>>,
+    by<nbsp><eqref|ef:eq:force>.
+
+    <em|Item 2.> The integrand <math|\<xi\>*\<lambda\>*\<alpha\>*a<rsup|L><rsub|T>*<big|int>h*e<rsup|\<alpha\>*<wide|\<Phi\>|~><rsub|T>>>
+    is continuous on <math|C<rsup|0><rsub|loc>>,
+    <math|a<rsup|L><rsub|T>\<to\>a<rsub|T>>, and its second moment is at most
+    <math|<around|\<\|\|\>|\<xi\>|\<\|\|\>><rsub|\<infty\>><rsup|2>*<around|(|\<lambda\>*\<alpha\>|)><rsup|2>*<around|(|<big|int><around|\||h|\|>|)><rsup|2>*sup<rsub|x>\<bbb-E\>*a<rsub|T><rsup|2>*e<rsup|2*\<alpha\>*\<cal-W\><rsup|L><rsub|T><around|(|x|)>>\<leqslant\>C<around|(|T|)>>
+    uniformly in <math|L>, because <math|\<Phi\><rsup|L><rsub|T>\<leqslant\>\<cal-W\><rsup|L><rsub|T>>
+    by (T2) and<nbsp><eqref|ef:eq:ex-kernel>.
+  </proof>
+
+  <section|The limit points><label|ef:sec:ex-limit>
+
+  <\theorem>
+    <dueto|Sign, germ bound and moments of the
+    limit><label|ef:thm:ex-sign>Let <math|\<nu\>> be a limit point of
+    <math|<around|{|<wide|\<nu\>|~><rsub|L>|}>>. Then:
+
+    <\enumerate>
+      <item>for every <math|t\<gtr\>0>, almost surely,
+      <math|F<rsub|t>\<leqslant\>0>;
+
+      <item>the conclusions of Theorem<nbsp><reference|ef:thm:comparison>,
+      items 2 and 3, hold: <math|\<Xi\><rsub|t>> is nonpositive and
+      nonincreasing, its upper semicontinuous limit <math|\<Xi\>> with values
+      in <math|<around|[|-\<infty\>,0|]>> is locally integrable and equals
+      <math|\<varphi\>-\<cal-W\>>, <math|\<varphi\>\<leqslant\>\<cal-W\>> and
+      <math|\<Phi\><rsub|t>\<leqslant\>\<cal-W\><rsub|t>>;
+
+      <item>for every <math|t\<gtr\>0>, almost surely,
+      <math|0\<leqslant\><around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
+      as measures, so <math|-F<rsub|t>> has a density and
+      <math|\<frak-e\><rsub|t>\<geqslant\>0>;
+
+      <item><math|<around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<cal-W\><rsub|t>|)>>,
+      <math|<around|\||\<Xi\><around|(|x|)>|\|>\<leqslant\>P<around|(|x|)>>
+      and <math|\<Xi\><rsub|T>-\<Xi\>\<leqslant\>P<rsub|T>> pointwise, with
+      <math|P> of<nbsp><eqref|ef:eq:coulomb> built on the innovation free
+      field of <math|\<nu\>>. Hence <math|sup<rsub|x>\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>>,
+      <math|\<Xi\>> is finite Lebesgue-almost everywhere and in
+      <math|L<rsup|2><rsub|loc>> almost surely, and
+      <math|-\<lambda\>*\<alpha\>/m<rsup|2>\<leqslant\><wide|\<varphi\>|\<bar\>>\<leqslant\>0>.
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    <em|Item 1.> Let <math|\<xi\>\<geqslant\>0> and <math|h\<geqslant\>0> be
+    as in Proposition<nbsp><reference|ef:prop:ex-pass>. By (T2),
+    <math|\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>|]>\<leqslant\>0>,
+    and by Proposition<nbsp><reference|ef:prop:ex-pass>, item 1, this passes
+    to <math|\<nu\>>. A bounded <math|\<cal-F\><rsub|t>>-measurable
+    <math|\<xi\>\<geqslant\>0> is the limit in probability of uniformly
+    bounded continuous cylindrical <math|\<xi\><rsub|k>\<geqslant\>0>, since
+    <math|\<cal-F\><rsub|t>> is countably generated by such pairings (proof
+    of Theorem<nbsp><reference|ef:thm:comparison>), and
+    <math|<around|\<langle\>|h,F<rsub|t>|\<rangle\>>> is integrable by
+    Hypothesis<nbsp><reference|ef:hyp:M>; dominated convergence along a
+    subsequence gives <math|\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>\<leqslant\>0>,
+    so <math|<around|\<langle\>|h,F<rsub|t>|\<rangle\>>\<leqslant\>0> almost
+    surely, and a countable dense family of nonnegative tests gives
+    <math|F<rsub|t>\<leqslant\>0> as a measure.
+
+    <em|Item 2.> The proof of Theorem<nbsp><reference|ef:thm:comparison>,
+    items 2 and 3, uses only <math|F<rsub|r>\<leqslant\>0> for almost every
+    <math|r>, with a jointly measurable version, and
+    Proposition<nbsp><reference|ef:prop:innovation>.
+
+    <em|Item 3.> By (T2), <math|\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>+g<rsup|L><rsub|t><around|(|\<Phi\><rsup|L><rsub|t>|)>|\<rangle\>>|]>\<geqslant\>0>,
+    and both terms pass to <math|\<nu\>> by
+    Proposition<nbsp><reference|ef:prop:ex-pass>. With <math|\<xi\>=1>, item
+    2 of that proposition gives <math|\<bbb-E\><rsub|\<nu\>>*<around|\<langle\>|h,g<rsub|t><around|(|\<Phi\><rsub|t>|)>|\<rangle\>>\<less\>\<infty\>>,
+    so the extension to bounded <math|\<cal-F\><rsub|t>>-measurable
+    <math|\<xi\>> is the same as in item 1.
+
+    <em|Item 4.> By item 2, <math|g<rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>g<rsub|t><around|(|\<cal-W\><rsub|t>|)>>;
+    then argue as in Lemma<nbsp><reference|ef:lem:coulomb>, item 2, with
+    Lemma<nbsp><reference|ef:lem:coulomb>, item 1, on the plane. The mean
+    bound is <math|m<rsup|2>*<around|\||<wide|\<varphi\>|\<bar\>>|\|>=\<bbb-E\><around|\||F<rsub|t>|\|><around|(|0|)>\<leqslant\>\<bbb-E\>*g<rsub|t><around|(|\<cal-W\><rsub|t>|)><around|(|0|)>=\<lambda\>*\<alpha\>>,
+    by Theorem<nbsp><reference|ef:thm:terminal> with <math|\<frak-o\>=1>.
+  </proof>
+
+  Hypothesis<nbsp><reference|ef:hyp:M> for the limit does not require the
+  chaos mass to have second moments: the scale potential is dominated
+  pointwise by <math|P>, which has finite second moments for every
+  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>.
+
+  <\theorem>
+    <dueto|The observable equation for the limit><label|ef:thm:ex-obs>Let
+    <math|\<nu\>> be a limit point and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
+    Then:
+
+    <\enumerate>
+      <item>for <math|T\<geqslant\>m<rsup|2>> and continuous compactly
+      supported <math|h\<geqslant\>0>, <math|0\<leqslant\>\<bbb-E\><rsub|\<nu\>>*<around|\<langle\>|h,\<frak-e\><rsub|T>|\<rangle\>>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>*<big|int>h>;
+
+      <item><math|\<nu\>> satisfies the observable
+      equation<nbsp><eqref|ef:eq:obs>.
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    <em|Item 1.> For smooth <math|h>, Proposition<nbsp><reference|ef:prop:ex-pass>
+    with <math|\<xi\>=1> and Proposition<nbsp><reference|ef:prop:ex-error>
+    give <math|\<bbb-E\><rsub|\<nu\>>*<around|\<langle\>|h,\<frak-e\><rsub|T>|\<rangle\>>=lim<rsub|k>\<bbb-E\><rsub|L<rsub|k>>*<around|\<langle\>|\<cal-P\><rsub|L>*h,\<frak-e\><rsup|L<rsub|k>><rsub|T>|\<rangle\>>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>*<big|int>h>;
+    nonnegativity is Theorem<nbsp><reference|ef:thm:ex-sign>, item 3, and
+    continuous <math|h> follow by monotone approximation,
+    <math|\<frak-e\><rsub|T>> being a nonnegative measure.
+
+    <em|Item 2.> Let <math|t\<leqslant\>T>, <math|\<xi\>> bounded and
+    <math|\<cal-F\><rsub|t>>-measurable, <math|h> smooth and compactly
+    supported, and <math|\<chi\>\<geqslant\><around|\||h|\|>> continuous and
+    compactly supported. Since <math|\<frak-e\><rsub|T>\<geqslant\>0>,
+    <math|<around|\||\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|h,\<frak-e\><rsub|T>|\<rangle\>>|]>|\|>\<leqslant\><around|\<\|\|\>|\<xi\>|\<\|\|\>><rsub|\<infty\>>*\<bbb-E\>*<around|\<langle\>|\<chi\>,\<frak-e\><rsub|T>|\<rangle\>>\<to\>0>.
+    This is the matching of Theorem<nbsp><reference|ef:thm:matching>, item 2.
+    The proof of item 2 <math|\<Rightarrow\>> item 1 there uses the
+    martingale property (Proposition<nbsp><reference|ef:prop:martingale>,
+    Hypothesis<nbsp><reference|ef:hyp:M> only) and
+    Lemma<nbsp><reference|ef:lem:germ>, whose proof uses
+    Hypothesis<nbsp><reference|ef:hyp:DS> only through
+    Theorem<nbsp><reference|ef:thm:comparison> and
+    Lemma<nbsp><reference|ef:lem:chaos>; both are available by
+    Theorem<nbsp><reference|ef:thm:ex-sign>, item 2.
+  </proof>
+
+  <paragraph|Remarks>The only dependence on <math|L> is through
+  <math|t<rsub|0><around|(|L|)>=m<rsup|2>> for <math|L\<geqslant\>L<rsub|0>>
+  and through <math|a<rsup|L><rsub|t>> and <math|Q<rsup|L><rsub|t>>,
+  controlled by<nbsp><eqref|ef:eq:ex-kernel>. No cutoff is used: (T3) is
+  proved for the renormalized torus measure
+  (Theorem<nbsp><reference|ef:thm:torus-input>), while at cutoff <math|n> the
+  corresponding bounds of Part<nbsp><reference|part:finite> hold only for
+  <math|t\<leqslant\>n<rsup|2>>. The pathwise sandwich need not pass to the
+  limit: only the mean of the force error does, and it is bounded uniformly
+  in <math|L> by the monotone free-field estimate, which needs only
+  <math|\<Phi\><rsub|T>\<leqslant\>\<cal-W\><rsub|T>> and the torus sandwich
+  at the single resolution <math|T>; rooting at the origin of the resolution
+  gives the rate <math|T<rsup|-\<theta\>*\<varpi\><rsub|0>>>. At scale
+  <math|T> the Dyson\USchwinger equation is the identity
+  <math|\<bbb-E\><around|[|\<frak-o\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>
+  of Theorem<nbsp><reference|ef:thm:terminal>, valid for every measure with
+  Hypothesis<nbsp><reference|ef:hyp:M>; the germ enters through the
+  identity<nbsp><eqref|ef:eq:germ> for its forecast, which passes to the
+  limit by Proposition<nbsp><reference|ef:prop:ex-pass>, item 2. The
+  mollified Hypothesis<nbsp><reference|ef:hyp:DS> is a different statement, a
+  limit after the average in <math|\<varphi\>> alone; it is treated next.
+
+  <\proposition>
+    <dueto|Dyson\USchwinger equation with the intrinsic Wick
+    exponential><label|ef:prop:ex-ds>Let <math|\<nu\>> satisfy
+    Hypothesis<nbsp><reference|ef:hyp:M>, <math|F<rsub|t>\<leqslant\>0> for
+    all <math|t>, and<nbsp><eqref|ef:eq:obs>. Then, for every cylindrical
+    <math|\<frak-G\>> and smooth compactly supported <math|h>,
+
+    <\equation*>
+      \<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><rsub|\<nu\>><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>-\<mathD\><rsub|h>*\<frak-G\><around|(|\<varphi\>|)>|]>=\<bbb-E\><rsub|\<nu\>><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>.
+    </equation*>
+
+    In particular this holds for every limit point.
+  </proposition>
+
+  <\proof>
+    Write <math|\<frak-G\><around|(|\<varphi\>|)>=u<around|(|<around|\<langle\>|\<varphi\>,e<rsub|1>|\<rangle\>>,\<ldots\>,<around|\<langle\>|\<varphi\>,e<rsub|k>|\<rangle\>>|)>>
+    and take the observable <math|\<frak-o\>=\<frak-G\><around|(|\<Phi\><rsub|t>|)>>.
+    By Theorem<nbsp><reference|ef:thm:terminal>,
+    <math|\<bbb-E\><around|[|\<frak-G\><around|(|\<Phi\><rsub|t>|)>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\><rsub|t>|)>>
+    with <math|\<frak-G\><rsub|t><around|(|\<varphi\>|)>=\<bbb-E\><rsub|\<frak-b\>>*u<around|(|<around|\<langle\>|\<varphi\>,J<rsub|t>*e<rsub|i>|\<rangle\>>+<around|\<langle\>|\<frak-b\><rsub|t>,e<rsub|i>|\<rangle\>>|)>>.
+    As <math|t\<to\>\<infty\>>, <math|J<rsub|t>*e<rsub|i>\<to\>e<rsub|i>> in
+    <math|\<cal-S\>>, <math|<math-up|Var><around|\<langle\>|\<frak-b\><rsub|t>,e<rsub|i>|\<rangle\>>=<around|\<langle\>|e<rsub|i>,Q<rsub|t>*<around|(|1-J<rsub|t>|)>*e<rsub|i>|\<rangle\>>\<to\>0>
+    and <math|\<mathD\><rsub|h>*\<frak-G\><rsub|t>=\<bbb-E\><rsub|\<frak-b\>><big|sum><rsub|i>\<partial\><rsub|i>*u<around|(|\<ldots\>|)>*<around|\<langle\>|J<rsub|t>*h,e<rsub|i>|\<rangle\>>>,
+    so <math|\<frak-G\><rsub|t>\<to\>\<frak-G\>> and
+    <math|\<mathD\><rsub|h>*\<frak-G\><rsub|t>\<to\>\<mathD\><rsub|h>*\<frak-G\>>
+    boundedly and pointwise, and dominated convergence with
+    <math|\<bbb-E\><around|\||<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>|\|>\<less\>\<infty\>>
+    gives <math|\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\><rsub|t>|)>\<to\>\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>.
+    On the other hand, by<nbsp><eqref|ef:eq:obs>,
+    <math|\<bbb-E\><around|[|\<frak-G\><around|(|\<Phi\><rsub|t>|)>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>=\<bbb-E\><around|[|\<frak-G\><around|(|\<Phi\><rsub|t>|)>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>>,
+    which tends to <math|\<bbb-E\><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>>,
+    since <math|\<Phi\><rsub|t>\<to\>\<varphi\>> almost surely in
+    <math|\<cal-S\><rprime|'>>, <math|u> is bounded and continuous, and
+    <math|<around|\||<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|\|>\<leqslant\>\<lambda\>*\<alpha\>*<around|\<langle\>|<around|\||h|\|>,\<cal-M\>|\<rangle\>>>
+    is integrable.
+  </proof>
+
+  This is the Dyson\USchwinger equation <math|K*\<varphi\>+\<lambda\>*\<alpha\>*:e<rsup|\<alpha\>*\<varphi\>>:=\<eta\>>
+  in averaged form, with <math|:e<rsup|\<alpha\>*\<varphi\>>:=e<rsup|\<alpha\>*\<Xi\>>*\<cal-M\><around|(|\<cal-W\>|)>>,
+  the Wick exponential relative to the innovation free field.
+  Hypothesis<nbsp><reference|ef:hyp:DS> asks in addition that this object be
+  the limit, after the average, of the mollified Wick exponentials of
+  <math|\<varphi\>>. Let <math|\<rho\>,\<rho\><rsub|n>,c<rsub|n>,F<rsub|n>>
+  be as in Fact<nbsp><reference|ef:fact:gmc> and
+  Hypothesis<nbsp><reference|ef:hyp:DS>, and
+  <math|\<cal-M\><rsub|n>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<cal-W\>-\<alpha\><rsup|2>*c<rsub|n>/2>*\<mathd\>x>
+  the mollified chaos of the innovation free field. For <math|\<nu\>> as in
+  Proposition<nbsp><reference|ef:prop:ex-ds>,
+  <math|\<Xi\>\<in\>L<rsup|1><rsub|loc>> by
+  Theorem<nbsp><reference|ef:thm:comparison>, item 2, under the sign
+  condition (Corollary<nbsp><reference|ef:cor:sign>), so
+  <math|\<rho\><rsub|n>\<ast\>\<Xi\>> is continuous, finite and nonpositive,
+  and
+
+  <\equation>
+    <around|\<langle\>|h,F<rsub|n><around|(|\<varphi\>|)>|\<rangle\>>=-\<lambda\>*\<alpha\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>,\<cal-M\><rsub|n>|\<rangle\>>,<space|2em>\<bbb-E\><rsub|\<nu\>>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\><around|(|0|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*c<rsub|n>/2>.<label|ef:eq:ex-mollified>
+  </equation>
+
+  <\lemma>
+    <dueto|Upper half><label|ef:lem:ex-upper>In this setting, for
+    <math|\<frak-G\>\<geqslant\>0> bounded measurable and
+    <math|h\<geqslant\>0> continuous and compactly supported,
+    <math|limsup<rsub|n>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>,\<cal-M\><rsub|n>|\<rangle\>>|]>\<leqslant\>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|h*e<rsup|\<alpha\>*\<Xi\>>,\<cal-M\>|\<rangle\>>|]>>,
+    for every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>.
+  </lemma>
+
+  <\proof>
+    <math|\<Xi\>\<leqslant\>\<Xi\><rsub|T>> gives
+    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>\<leqslant\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>>;
+    since <math|\<Xi\><rsub|T>> is continuous,
+    <math|<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>,\<cal-M\><rsub|n>|\<rangle\>>\<to\><around|\<langle\>|h*e<rsup|\<alpha\>*\<Xi\><rsub|T>>,\<cal-M\>|\<rangle\>>>
+    in <math|L<rsup|1>>, by the first step of the proof of
+    Theorem<nbsp><reference|ef:thm:dpd>. Then let <math|T\<to\>\<infty\>>:
+    <math|e<rsup|\<alpha\>*\<Xi\><rsub|T>>\<downarrow\>e<rsup|\<alpha\>*\<Xi\>>>,
+    with the integrable bound <math|<around|\<\|\|\>|h|\<\|\|\>><rsub|\<infty\>>*\<cal-M\><around|(|A|)>>.
+  </proof>
+
+  <\remark>
+    <dueto|Below <math|4*\<pi\>>><label|ef:prop:ex-below>Below
+    <math|4*\<pi\>> the Dyson\USchwinger equation for every mollifier has a
+    simpler proof, which explains the role of the damping in
+    Proposition<nbsp><reference|ef:prop:ex-above>. Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>4*\<pi\>> and <math|\<nu\>> as in
+    Proposition<nbsp><reference|ef:prop:ex-ds>, for instance a limit point.
+    Then <math|\<nu\>> satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for
+    every mollifier <math|\<rho\>>, with <math|\<ell\><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>.
+  </remark>
+
+  <\proof>
+    By linearity (<math|\<frak-G\>=<around|(|\<frak-G\>+c|)>-c>,
+    <math|h=<around|(|h+c*\<chi\>|)>-c*\<chi\>> with smooth
+    <math|\<chi\>\<geqslant\>0> equal to one on the support of <math|h>) it
+    suffices to treat <math|\<frak-G\>\<geqslant\>0> bounded and
+    <math|h\<geqslant\>0>; let <math|A> contain the supports of all
+    <math|\<rho\><rsub|n>\<ast\>h>. By<nbsp><eqref|ef:eq:ex-mollified> and
+    Proposition<nbsp><reference|ef:prop:ex-ds> it suffices to show
+    <math|\<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>\<to\>\<bbb-E\><around|[|\<frak-G\>*X|]>>,
+    with <math|X<rsub|n>=<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>,\<cal-M\><rsub|n>|\<rangle\>>>
+    and <math|X=<around|\<langle\>|h*e<rsup|\<alpha\>*\<Xi\>>,\<cal-M\>|\<rangle\>>>.
+    The upper half is Lemma<nbsp><reference|ef:lem:ex-upper>. For the lower
+    half,<nbsp><eqref|ef:eq:obs> and<nbsp><eqref|ef:eq:chaos-forecast> give
+    <math|<around|\||F<rsub|r>|\|>\<leqslant\>g<rsub|r><around|(|\<cal-W\><rsub|r>|)>>
+    as measures for almost every <math|r> (proof of
+    Lemma<nbsp><reference|ef:lem:L2>), hence
+    <math|\<Xi\>\<geqslant\>\<Xi\><rsub|T>-P<rsub|T>> and
+    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>\<geqslant\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>*<around|(|1-\<alpha\>*\<rho\><rsub|n>\<ast\>P<rsub|T>|)>>.
+    Since <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>\<leqslant\>1>,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>\<geqslant\>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>,\<cal-M\><rsub|n>|\<rangle\>>|]>-\<alpha\>*<around|\<\|\|\>|\<frak-G\>|\<\|\|\>><rsub|\<infty\>>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<infty\>>*<big|int><rsub|A>\<bbb-E\><around*|[|<around|(|\<rho\><rsub|n>\<ast\>P<rsub|T>|)><around|(|x|)>*<frac|\<mathd\>\<cal-M\><rsub|n>|\<mathd\>x><around|(|x|)>|]>*\<mathd\>x.
+    </equation*>
+
+    Since <math|<math-up|Cov><around|(|\<cal-W\><rsub|r><around|(|z|)>,\<rho\><rsub|n>\<ast\>\<cal-W\><around|(|x|)>|)>=<around|(|Q<rsub|r>*\<rho\><rsub|n>|)><around|(|z-x|)>\<leqslant\>Q<rsub|r><around|(|0|)>>,
+    <math|\<bbb-E\><around|[|a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|z|)>>*\<mathd\>\<cal-M\><rsub|n>/\<mathd\>x|]>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>>,
+    and by Tonelli's theorem the last expectation is at most
+    <math|\<pi\><rsub|T>=\<lambda\>*\<alpha\>*<big|int><rsub|T><rsup|\<infty\>>r<rsup|-2>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r>,
+    which is finite and tends to zero, uniformly in <math|n> and in
+    <math|\<rho\>>, exactly when <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>.
+    Let <math|n\<to\>\<infty\>>, the first term converging as in
+    Lemma<nbsp><reference|ef:lem:ex-upper>, then <math|T\<to\>\<infty\>>.
+  </proof>
+
+  In the range <math|4*\<pi\>\<leqslant\>\<alpha\><rsup|2>\<less\>8*\<pi\>>
+  the bound <math|\<pi\><rsub|T>> is the undamped Coulomb energy and
+  diverges; as in Lemma<nbsp><reference|ef:lem:damping>, a fractional moment
+  with the damping replaces it. Let <math|\<rho\>> be any mollifier as in
+  Fact<nbsp><reference|ef:fact:gmc>, with support in <math|B<rsub|R>>, and
+  <math|\<varsigma\><rsub|\<rho\>>=max <around|(|1,2*R|)>> (not to be
+  confused with <math|L<rsub|\<rho\>>=max <around|(|1,4*R|)>> of
+  Lemma<nbsp><reference|ef:lem:kernels-torus>). For a point <math|x> and
+  <math|n\<geqslant\>1> let <math|<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>>
+  have density <math|D<rsub|n><around|(|x|)>=\<mathd\>\<cal-M\><rsub|n>/\<mathd\>x<around|(|x|)>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<cal-W\><around|(|x|)>-\<alpha\><rsup|2>*c<rsub|n>/2>>
+  with respect to <math|\<bbb-P\>>: a Palm-type rooting at a point of the
+  mollified chaos, over all scales. Put <math|Y<rsup|n><rsub|T><around|(|x|)>=\<alpha\>*\<rho\><rsub|n>\<ast\><around|(|\<Xi\><rsub|T>-\<Xi\>|)><around|(|x|)>\<in\><around|[|0,\<infty\>|]>>,
+  and, for a continuous field <math|y>,
+
+  <\equation>
+    \<frak-D\><rsup|n><rsub|T><around|[|y|]><around|(|x|)>=\<lambda\>*a<rsub|T>*<big|int>e<rsup|\<alpha\>*y<around|(|w|)>>*<big|int><rsub|T><rsup|\<infty\>>\<kappa\><rsup|n><rsub|s><around|(|w-x|)>*\<bbb-M\><rsub|T,s><around|(|w|)>*\<mathd\>s*\<mathd\>w,<space|2em>\<kappa\><rsup|n><rsub|s><around|(|u|)>=\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>\<ast\><wide|Q|\<dot\>><rsub|s>|)><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|<around|(|Q<rsub|s>-Q<rsub|T>|)>\<ast\>\<rho\><rsub|n>|)><around|(|u|)>>,<label|ef:eq:ex-palm-D>
+  </equation>
+
+  with <math|\<bbb-M\><rsub|T,s>=e<rsup|\<alpha\>*<wide|X|~><rsub|s>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|T>|)><around|(|0|)>/2>>
+  built on a centred Gaussian process <math|<wide|X|~>> with covariance
+  <math|Q<rsub|s\<wedge\>s<rprime|'>>-Q<rsub|T>>,
+  <math|s,s<rprime|'>\<geqslant\>T>. We always use a version of
+  <math|<wide|X|~>> continuous in <math|<around|(|s,w|)>>, so that the
+  suprema over blocks and the frozen functional below are measurable.
+
+  <\lemma>
+    <dueto|Palm fractional moment><label|ef:lem:ex-palm>Let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<nu\>> as in
+    Proposition<nbsp><reference|ef:prop:ex-ds>, <math|T\<geqslant\>m<rsup|2>>
+    and <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>>. Then, for
+    every <math|x>:
+
+    <\enumerate>
+      <item><math|<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>>-almost surely,
+      <math|Y<rsup|n><rsub|T><around|(|x|)>\<leqslant\>\<frak-D\><rsup|n><rsub|T><around|[|\<Phi\><rsub|T>|]><around|(|x|)>>,
+      where under <math|<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>> the
+      process <math|<wide|X|~>> in<nbsp><eqref|ef:eq:ex-palm-D> is the
+      Gaussian process above, independent of <math|\<cal-F\><rsub|T>>;
+
+      <item>for every continuous <math|y>,
+      <math|\<bbb-E\><around|[|\<frak-D\><rsup|n><rsub|T><around|[|y|]><around|(|x|)><rsup|\<theta\>>|]>\<leqslant\>K<rprime|''>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>*\<frak-M\><rsub|T><around|(|y|)><around|(|x|)>|)><rsup|\<theta\>>>,
+      and hence <math|<wide|\<bbb-E\>|~><rsup|<around|(|x|)>,n><around|[|\<frak-D\><rsup|n><rsub|T><around|[|\<Phi\><rsub|T>|]><around|(|x|)><rsup|\<theta\>>\<mid\>\<cal-F\><rsub|T>|]>\<leqslant\>K<rprime|''>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>*\<frak-M\><rsub|T><around|(|\<Phi\><rsub|T>|)><around|(|x|)>|)><rsup|\<theta\>>>,
+      with <math|K<rprime|''>> depending on
+      <math|\<alpha\>,\<theta\>,R,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>
+      only, not on <math|n,x,T,\<lambda\>,m>;
+
+      <item><math|<wide|\<bbb-E\>|~><rsup|<around|(|x|)>,n><around|[|min
+      <around|(|1,Y<rsup|n><rsub|T><around|(|x|)>|)>|]>\<leqslant\>C<rsub|2>*<around|(|T/m<rsup|2>|)><rsup|-\<theta\>*\<varpi\><rsub|0>>>,
+      with <math|C<rsub|2>=C*<around|(|\<lambda\>/m<rsup|2>|)><rsup|\<theta\>>>
+      and <math|C> depending on <math|\<alpha\>,\<theta\>,R,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>;
+      equivalently a bound <math|C<rsub|2><rprime|'>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>>
+      with <math|C<rsub|2><rprime|'>=C<rsub|2>*m<rsup|2*\<theta\>*\<varpi\><rsub|0>>>.
+    </enumerate>
+  </lemma>
+
+  <\proof>
+    <em|Item 1.> By Propositions<nbsp><reference|ef:prop:forward>
+    and<nbsp><reference|ef:prop:innovation>,
+    <math|\<rho\><rsub|n>\<ast\>\<cal-W\><around|(|x|)>=<big|int><rsub|0><rsup|\<infty\>><around|\<langle\>|\<eta\><rsub|u>,\<mathd\>B<rsub|u>|\<rangle\>>>
+    with the deterministic integrand <math|\<eta\><rsub|u>=\<Sigma\><rsub|u>*\<rho\><rsub|n><around|(|\<cdot\>-x|)>>,
+    <math|<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|\<eta\><rsub|u>|\<\|\|\>><rsub|L<rsup|2>><rsup|2>*\<mathd\>u=c<rsub|n>\<less\>\<infty\>>,
+    so <math|D<rsub|n><around|(|x|)>> is the terminal value of an exponential
+    martingale bounded in <math|L<rsup|2>>. By Girsanov's theorem (on
+    finitely many coordinates, then Lévy's characterization),
+    <math|<wide|B|~><rsub|s>=B<rsub|s>-\<alpha\>*<big|int><rsub|0><rsup|s>\<eta\><rsub|u>*\<mathd\>u>
+    is a cylindrical Brownian motion of <math|<around|(|\<cal-F\><rsub|s>|)>>
+    under <math|<wide|\<bbb-P\>|~>=<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>>,
+    and <math|\<cal-W\><rsub|s>-\<cal-W\><rsub|T>=<wide|X|~><rsub|s>+\<alpha\>*<around|(|<around|(|Q<rsub|s>-Q<rsub|T>|)>\<ast\>\<rho\><rsub|n>|)><around|(|\<cdot\>-x|)>>
+    with <math|<wide|X|~><rsub|s>=<big|int><rsub|T><rsup|s>\<Sigma\><rsub|u>*\<mathd\><wide|B|~><rsub|u>>,
+    which has the stated law and is independent of <math|\<cal-F\><rsub|T>>.
+    By<nbsp><eqref|ef:eq:Xi>, the sign and
+    Corollary<nbsp><reference|ef:cor:sign> (with a jointly measurable version
+    of <math|F<rsub|r>>), monotone convergence and Tonelli's theorem give
+    <math|Y<rsup|n><rsub|T><around|(|x|)>=\<alpha\>*<big|int><rsub|T><rsup|\<infty\>><big|int><around|(|\<rho\><rsub|n>\<ast\><wide|Q|\<dot\>><rsub|s>|)><around|(|w-x|)>*<around|\||F<rsub|s>|\|><around|(|w|)>*\<mathd\>w*\<mathd\>s>.
+    By Proposition<nbsp><reference|ef:prop:plane-error>, item 1 (setting (P):
+    <math|\<nu\>\<in\><with|mode|text|font|cal*|O>> by the assumptions of
+    Proposition<nbsp><reference|ef:prop:ex-ds>),
+    <math|<around|\||F<rsub|s>|\|>\<leqslant\>g<rsub|s><around|(|\<Phi\><rsub|s>|)>>
+    almost surely for almost every <math|s>, hence also
+    <math|<wide|\<bbb-P\>|~>>-almost surely, since
+    <math|<wide|\<bbb-P\>|~>\<ll\>\<bbb-P\>>. The forward equation and
+    <math|<wide|Q|\<dot\>><rsub|u>*F<rsub|u>\<leqslant\>0> give
+    <math|\<Phi\><rsub|s>\<leqslant\>\<Phi\><rsub|T>+\<cal-W\><rsub|s>-\<cal-W\><rsub|T>>
+    for <math|s\<geqslant\>T>; with <math|a<rsub|s>=a<rsub|T>*e<rsup|-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|T>|)><around|(|0|)>/2>>
+    this is <math|<around|\||F<rsub|s>|\|><around|(|w|)>\<leqslant\>\<lambda\>*\<alpha\>*a<rsub|T>*e<rsup|\<alpha\>*\<Phi\><rsub|T><around|(|w|)>>*e<rsup|\<alpha\><rsup|2>*<around|(|<around|(|Q<rsub|s>-Q<rsub|T>|)>\<ast\>\<rho\><rsub|n>|)><around|(|w-x|)>>*\<bbb-M\><rsub|T,s><around|(|w|)>>,
+    and inserting it gives item 1.
+
+    <em|Kernel bounds.> Write <math|t=T>,
+    <math|N=n<rsup|2>/t\<geqslant\>\<varsigma\><rsub|\<rho\>><rsup|2>>,
+    <math|r<rsub|\<ast\>>=\<varsigma\><rsub|\<rho\>>/n\<leqslant\>t<rsup|-1/2>>
+    and <math|S<rsub|j>=<around|[|2<rsup|j>*t,2<rsup|j+1>*t|)>>; constants
+    <math|C> depend on <math|\<alpha\>,\<theta\>,R,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>
+    only. The kernels <math|<wide|Q|\<dot\>><rsub|s><around|(|u|)>=<around|(|4*\<pi\>*s|)><rsup|-1>*e<rsup|-m<rsup|2>/s>*e<rsup|-s*<around|\||u|\|><rsup|2>/4>>
+    and <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>> are radially
+    nonincreasing, <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+    <around|(|s/t|)>> and <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>\<leqslant\>C<rsub|t><around|(|u|)>>
+    (Lemma<nbsp><reference|ef:lem:kernel-facts>). Away from the root, for
+    <math|<around|\||u|\|>\<geqslant\>2*R/n>, in particular for
+    <math|<around|\||u|\|>\<geqslant\>r<rsub|\<ast\>>>, every <math|v> in the
+    support of <math|\<rho\><rsub|n>> has
+    <math|<around|\||u-v|\|>\<geqslant\><around|\||u|\|>/2>, so
+    <math|\<kappa\><rsup|n><rsub|s><around|(|u|)>\<leqslant\>\<kappa\><rsub|s><around|(|u/2|)>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u/2|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u/2|)>>>,
+    and Lemma<nbsp><reference|ef:lem:kernels>, item 1, gives
+
+    <\equation>
+      <big|int><rsub|S<rsub|j>>\<kappa\><rsub|s><around|(|u/2|)>*\<mathd\>s\<leqslant\>C*min
+      <around|(|2<rsup|j>,1+16/<around|(|t*<around|\||u|\|><rsup|2>|)>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*t*<around|\||u|\|><rsup|2>/16>.<label|ef:eq:ex-K1>
+    </equation>
+
+    For <math|<around|\||u|\|>\<geqslant\>t<rsup|-1/2>>, summing over
+    <math|j> with <math|<big|sum><rsub|j\<geqslant\>0>e<rsup|-2<rsup|j>*z>\<leqslant\>C*e<rsup|-z>>
+    for <math|z=t<around|\||u|\|><rsup|2>/16\<geqslant\>1/16> gives
+    <math|<big|int><rsub|t><rsup|\<infty\>>\<kappa\><rsup|n><rsub|s><around|(|u|)>*\<mathd\>s\<leqslant\>C*e<rsup|-t*<around|\||u|\|><rsup|2>/16>>.
+    Near the root, for every <math|u>, <math|<around|(|\<rho\><rsub|n>\<ast\><wide|Q|\<dot\>><rsub|s>|)><around|(|u|)>\<leqslant\>min
+    <around|(|<around|(|4*\<pi\>*s|)><rsup|-1>,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>*n<rsup|2>*s<rsup|-2>|)>>
+    and <math|<around|(|<around|(|Q<rsub|s>-Q<rsub|t>|)>\<ast\>\<rho\><rsub|n>|)><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
+    <around|(|min <around|(|s,n<rsup|2>|)>/t|)>+<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>,
+    so
+
+    <\equation>
+      <big|int><rsub|S<rsub|j>>\<kappa\><rsup|n><rsub|s><around|(|u|)>*\<mathd\>s\<leqslant\>C*min
+      <around|(|1,N*2<rsup|-j>|)>*min <around|(|2<rsup|j>,N|)><rsup|\<gamma\>>.<label|ef:eq:ex-K2>
+    </equation>
+
+    <em|Item 2.> Fix <math|x> and <math|y> with
+    <math|\<frak-M\>=\<frak-M\><rsub|t><around|(|y|)><around|(|x|)>\<less\>\<infty\>>.
+    Split the <math|w>-integral into the inner ball
+    <math|B<rsub|\<ast\>>=B<rsub|r<rsub|\<ast\>>><around|(|x|)>>, the pieces
+    <math|A<rsub|k><rprime|'>=<around|{|r<rsub|k+1>\<leqslant\><around|\||w-x|\|>\<less\>r<rsub|k>|}>\<setminus\>B<rsub|\<ast\>>>,
+    <math|r<rsub|k>=2<rsup|-k>*t<rsup|-1/2>>, and the cells of side
+    <math|t<rsup|-1/2>> outside <math|B<rsub|r<rsub|0>><around|(|x|)>>, and
+    the <math|s>-integral into the blocks <math|S<rsub|j>>; by subadditivity
+    of <math|z\<mapsto\>z<rsup|\<theta\>>> it suffices to bound the
+    <math|\<theta\>>-moment of each piece, bounding on a piece
+    <math|\<frak-U\>> the double integral by
+    <math|sup<rsub|\<frak-U\>>e<rsup|\<alpha\>*y>> times
+    <math|sup<rsub|u\<in\>\<frak-U\>-x><big|int><rsub|S<rsub|j>>\<kappa\><rsup|n><rsub|s><around|(|u|)>*\<mathd\>s>
+    times <math|<big|int><rsub|\<frak-U\>>sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s>>.
+    On balls of radius at most <math|t<rsup|-1/2>> around <math|x>,
+    <math|e<rsup|\<alpha\>*y>\<leqslant\>e<rsup|1/64>*\<frak-M\>>, and the
+    ball lemma, Lemma<nbsp><reference|ef:lem:ball>, applies verbatim, the
+    fluctuation being the unmollified one. Put
+    <math|b=\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>, so that
+    <math|\<theta\>-b=\<theta\>*\<varpi\>\<gtr\>0>. On the inner ball
+    <math|<around|(|t*r<rsub|\<ast\>><rsup|2>|)><rsup|-1>=N/\<varsigma\><rsub|\<rho\>><rsup|2>>,
+    and by<nbsp><eqref|ef:eq:ex-K2> the block <math|j> contributes at most
+    <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>*N<rsup|-\<theta\>>*min
+    <around|(|1,N*2<rsup|-j>|)><rsup|\<theta\>>*min
+    <around|(|2<rsup|j>,N|)><rsup|b>>; the sum over <math|j> is at most
+    <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>*N<rsup|-\<theta\>*\<varpi\>>\<leqslant\>C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>;
+    this piece contains all resolutions <math|s\<gtr\>n<rsup|2>> at the root.
+    On <math|A<rsub|k><rprime|'>>, <math|<around|\||u|\|>\<geqslant\>max
+    <around|(|r<rsub|k+1>,r<rsub|\<ast\>>|)>>, and<nbsp><eqref|ef:eq:ex-K1>
+    gives <math|<big|int><rsub|S<rsub|j>>\<kappa\><rsup|n><rsub|s>\<leqslant\>C*min
+    <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*4<rsup|-k>/64>>;
+    with the ball lemma on <math|B<rsub|r<rsub|k>><around|(|x|)>> the pair
+    <math|<around|(|k,j|)>> contributes <math|C*<around|(|\<lambda\>*a<rsub|t>*\<frak-M\>|)><rsup|\<theta\>>*<around|(|\<pi\>/t|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>>*min
+    <around|(|2<rsup|j>,4<rsup|k>|)><rsup|b>*e<rsup|-\<theta\>*2<rsup|j>*4<rsup|-k>/64>>,
+    and the sum over <math|j> and <math|k> is as in the proof of
+    Lemma<nbsp><reference|ef:lem:damping>, at most
+    <math|C*<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)><rsup|-1>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>.
+    On a cell <math|\<cal-Q\>> at distance <math|d<rsub|\<cal-Q\>>> Jensen's
+    inequality and <math|\<bbb-E\>*\<bbb-M\><rsub|t,s>=1> bound the moment by
+    <math|<around|(|\<lambda\>*a<rsub|t>*sup<rsub|\<cal-Q\>>e<rsup|\<alpha\>*y>*C*t<rsup|-1>*e<rsup|-t*d<rsub|\<cal-Q\>><rsup|2>/16>|)><rsup|\<theta\>>>;
+    with <math|sup<rsub|\<cal-Q\>>e<rsup|\<alpha\>*y>\<leqslant\>\<frak-M\>*e<rsup|t*<around|(|d<rsub|\<cal-Q\>>+<sqrt|2>*t<rsup|-1/2>|)><rsup|2>/64>>
+    and <math|<around|(|D+<sqrt|2>|)><rsup|2>/64-D<rsup|2>/16\<leqslant\>1/16-D<rsup|2>/32>,
+    the sum over the cells is at most <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>.
+    The conditional form follows by freezing <math|\<Phi\><rsub|T>>, which is
+    <math|\<cal-F\><rsub|T>>-measurable, while <math|<wide|X|~>> is
+    independent of <math|\<cal-F\><rsub|T>>.
+
+    <em|Item 3.> By <math|min <around|(|1,z|)>\<leqslant\>z<rsup|\<theta\>>>
+    and items 1 and 2, the left side is at most
+    <math|K<rprime|''>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>|)><rsup|\<theta\>>*<wide|\<bbb-E\>|~><around|[|\<frak-M\><rsub|T><around|(|\<Phi\><rsub|T>|)><around|(|x|)><rsup|\<theta\>>|]>>.
+    Now <math|\<Phi\><rsub|T>\<leqslant\>\<cal-W\><rsub|T>>
+    (Corollary<nbsp><reference|ef:cor:sign>), and under
+    <math|<wide|\<bbb-P\>|~>>, <math|\<cal-W\><rsub|T>=<wide|X|^><rsub|T>+\<alpha\>*<around|(|Q<rsub|T>\<ast\>\<rho\><rsub|n>|)><around|(|\<cdot\>-x|)>>
+    with <math|<wide|X|^><rsub|T>> of law <math|\<mu\><rsup|Q<rsub|T>>> and
+    <math|Q<rsub|T>\<ast\>\<rho\><rsub|n>\<leqslant\>Q<rsub|T><around|(|0|)>>,
+    so <math|\<frak-M\><rsub|T><around|(|\<Phi\><rsub|T>|)>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>>*\<frak-M\><rsub|T><around|(|<wide|X|^><rsub|T>|)>>.
+    The cell argument of the proof of Lemma<nbsp><reference|ef:lem:ex-tail>
+    gives <math|\<bbb-E\>*\<frak-M\><rsub|T><around|(|<wide|X|^><rsub|T>|)><rsup|\<theta\>>\<leqslant\>C*e<rsup|\<theta\><rsup|2>*\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>>,
+    and with <math|a<rsub|T>=e<rsup|-\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>>
+    and <math|Q<rsub|T><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*<around|(|log
+    <around|(|T/m<rsup|2>|)>+1|)>> for <math|T\<geqslant\>m<rsup|2>>, the
+    bound is <math|C*<around|(|\<lambda\>/T|)><rsup|\<theta\>>*e<rsup|\<theta\>*<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>\<leqslant\>C*<around|(|\<lambda\>/m<rsup|2>|)><rsup|\<theta\>>*<around|(|T/m<rsup|2>|)><rsup|-\<theta\>*\<varpi\><rsub|0>>>,
+    uniformly in <math|x> and <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>>.
+  </proof>
+
+  <\proposition>
+    <dueto|Hypothesis<nbsp><reference|ef:hyp:DS> in the whole
+    range><label|ef:prop:ex-above>Let <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>
+    and <math|\<nu\>> as in Proposition<nbsp><reference|ef:prop:ex-ds>. Then
+    <math|\<nu\>> satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for every
+    mollifier <math|\<rho\>>, with <math|\<ell\><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>.
+  </proposition>
+
+  <\proof>
+    Reduce to <math|\<frak-G\>\<geqslant\>0> bounded and
+    <math|h\<geqslant\>0>, as in Remark<nbsp><reference|ef:prop:ex-below>;
+    the upper half is Lemma<nbsp><reference|ef:lem:ex-upper>. For the lower
+    half write <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>*e<rsup|-Y<rsup|n><rsub|T>>\<geqslant\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>-min
+    <around|(|1,Y<rsup|n><rsub|T>|)>>, using
+    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>\<leqslant\>1>.
+    By Tonelli's theorem and Lemma<nbsp><reference|ef:lem:ex-palm>, item 3,
+    for <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>>,
+
+    <\equation*>
+      \<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>\<geqslant\>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>,\<cal-M\><rsub|n>|\<rangle\>>|]>-<around|\<\|\|\>|\<frak-G\>|\<\|\|\>><rsub|\<infty\>>*<big|int>h*\<cdot\>C<rsub|2>*<around|(|T/m<rsup|2>|)><rsup|-\<theta\>*\<varpi\><rsub|0>>.
+    </equation*>
+
+    Take <math|liminf<rsub|n>>: the first term converges as in the proof of
+    Lemma<nbsp><reference|ef:lem:ex-upper>. Then let <math|T\<to\>\<infty\>>,
+    by dominated convergence. With the upper half,
+    <math|lim<rsub|n>\<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>=\<bbb-E\><around|[|\<frak-G\>*X|]>>;
+    the exponential moments are<nbsp><eqref|ef:eq:ex-mollified>, and
+    Proposition<nbsp><reference|ef:prop:ex-ds> identifies the limit with
+    <math|\<ell\><rsup|\<nu\>>>. The restriction
+    <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>> is harmless,
+    since <math|n\<to\>\<infty\>> first at fixed <math|T>.
+  </proof>
+
+  The rooting is at a point charged by the mollified chaos, over all scales:
+  the Palm rooting that the heuristic of Section<nbsp><reference|ef:sec:open>,
+  item<nbsp><reference|ef:conj:damping>, identifies as the difficulty for
+  Hypothesis<nbsp><reference|ef:hyp:I>. Only the bounded quantity <math|min
+  <around|(|1,Y|)>> of the tail <math|\<Xi\><rsub|T>-\<Xi\>> is needed, not
+  <math|<around|\||\<Xi\>|\|>>, and the free-field fractional moment suffices
+  for it. Only the root carries the mollifier: the field and the fluctuation
+  are unmollified, so the ball lemma of the plane applies unchanged.
+
+  <section|Existence and convergence><label|ef:sec:ex-class>
+
+  <\proposition>
+    <dueto|The observable class and the Dyson\USchwinger
+    equation><label|ef:prop:Ow>Let <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
+    The observable class <math|<with|mode|text|font|cal*|O>> equals the class
+    of translation-invariant probability measures satisfying
+    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS> (for
+    every, or for some, mollifier) and the observable
+    equation<nbsp><eqref|ef:eq:obs>. Consequently the results stated under
+    Hypothesis<nbsp><reference|ef:hyp:DS>, such
+    as<nbsp><eqref|ef:eq:terminal-DS> and
+    Theorem<nbsp><reference|ef:thm:matching>, item 3, hold in
+    <math|<with|mode|text|font|cal*|O>>; Theorem<nbsp><reference|ef:thm:dpd>
+    still needs Hypothesis<nbsp><reference|ef:hyp:R>.
+  </proposition>
+
+  <\proof>
+    One inclusion is Lemma<nbsp><reference|ef:lem:class>; the other is
+    Proposition<nbsp><reference|ef:prop:ex-above>, which gives
+    Hypothesis<nbsp><reference|ef:hyp:DS> for every mollifier.
+  </proof>
+
+  <\theorem>
+    <dueto|Existence in the observable class><label|ef:thm:existence>Let
+    <math|m\<gtr\>0>, <math|\<lambda\>\<gtr\>0> and
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>. The family
+    <math|<around|{|<wide|\<nu\>|~><rsub|L>|}>> is tight on
+    <math|\<cal-H\><rsup|-s><rsub|q>> for all <math|s\<gtr\>0>,
+    <math|q\<gtr\>1>, and every limit point <math|\<nu\>> lies in
+    <math|<with|mode|text|font|cal*|O>>. Moreover:
+
+    <\enumerate>
+      <item><math|\<bbb-E\><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>\<less\>\<infty\>>,
+      <math|<around|\||\<Xi\>|\|>\<leqslant\>P>,
+      <math|sup<rsub|x>\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>>,
+      and <math|-\<lambda\>*\<alpha\>/m<rsup|2>\<leqslant\><wide|\<varphi\>|\<bar\>>\<less\>0>;
+      in particular <math|\<nu\>\<neq\>\<mu\><rsup|C>>;
+
+      <item><math|0\<leqslant\>\<bbb-E\>*\<frak-e\><rsub|T><around|(|0|)>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>>
+      for <math|T\<geqslant\>m<rsup|2>>, and the force
+      sandwich<nbsp><eqref|ef:eq:plane-sandwich> and the local decay of
+      Corollary<nbsp><reference|ef:cor:local> hold;
+
+      <item>the averaged Dyson\USchwinger equation of
+      Proposition<nbsp><reference|ef:prop:ex-ds> holds;
+
+      <item><math|\<nu\>> satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for
+      every mollifier; if <math|\<alpha\><rsup|2>\<less\>4*\<pi\>> it also
+      satisfies Hypothesis<nbsp><reference|ef:hyp:I>
+      (Lemma<nbsp><reference|ef:lem:L2>).
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    Lemma<nbsp><reference|ef:lem:ex-tight> gives tightness, translation
+    invariance and Hypothesis<nbsp><reference|ef:hyp:M>;
+    Theorem<nbsp><reference|ef:thm:ex-sign> gives the sign condition and the
+    bounds of item 1 except the strict sign;
+    Theorem<nbsp><reference|ef:thm:ex-obs> gives<nbsp><eqref|ef:eq:obs> and
+    the mean bound of item 2, so <math|\<nu\>\<in\><with|mode|text|font|cal*|O>>.
+    The sandwich and its local decay follow from
+    Theorem<nbsp><reference|ef:thm:plane-sandwich> and
+    Corollary<nbsp><reference|ef:cor:local>, since
+    <math|\<nu\>\<in\><with|mode|text|font|cal*|O>>
+    (Part<nbsp><reference|part:plane> does not use
+    Part<nbsp><reference|part:existence>). Items 3 and 4 are
+    Propositions<nbsp><reference|ef:prop:ex-ds>
+    and<nbsp><reference|ef:prop:ex-above> (and
+    Lemma<nbsp><reference|ef:lem:L2>).
+
+    <em|The strict sign,> which uses the observable equation. Suppose
+    <math|<wide|\<varphi\>|\<bar\>>=0>. Then
+    <math|\<bbb-E\>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>=m<rsup|2>*<wide|\<varphi\>|\<bar\>>*<big|int>h=0>
+    with <math|F<rsub|t>\<leqslant\>0>, so <math|F\<equiv\>0>,
+    <math|\<Xi\>\<equiv\>0> and <math|\<varphi\>=\<cal-W\>>. Then
+    <math|\<frak-F\>=-\<lambda\>*\<alpha\>*\<cal-M\>>,
+    and<nbsp><eqref|ef:eq:obs> with<nbsp><eqref|ef:eq:chaos-forecast> gives
+    <math|F<rsub|t>=-\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<cal-W\><rsub|t>>*\<mathd\>x\<neq\>0>,
+    a contradiction.
+  </proof>
+
+  <\theorem>
+    <dueto|Existence, uniqueness and convergence of the whole
+    family><label|ef:thm:convergence>Let <math|m\<gtr\>0>,
+    <math|\<lambda\>\<gtr\>0> and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
+    There is a unique translation-invariant probability measure <math|\<nu\>>
+    on <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
+    Hypothesis<nbsp><reference|ef:hyp:M>, the sign
+    <math|F<rsub|t>\<leqslant\>0> for every <math|t\<gtr\>0> and the
+    observable equation<nbsp><eqref|ef:eq:obs>; equivalently,
+    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS> (for
+    every, or for some, mollifier) and<nbsp><eqref|ef:eq:obs>:
+    <math|<with|mode|text|font|cal*|O>=<around|{|\<nu\>|}>>. Moreover:
+
+    <\enumerate>
+      <item><math|<wide|\<nu\>|~><rsub|L>\<to\>\<nu\>> weakly on
+      <math|\<cal-H\><rsup|-s><rsub|q>> as <math|L\<to\>\<infty\>>, for every
+      <math|s\<gtr\>0> and <math|q\<gtr\>1>, without passing to subsequences;
+
+      <item>the joint laws of <math|<around|(|<wide|\<varphi\>|~><rsub|L>,<wide|\<Phi\>|~><rsup|L><rsub|\<tau\><rsub|1>>,\<ldots\>,<wide|\<Phi\>|~><rsup|L><rsub|\<tau\><rsub|j>>|)>>
+      converge to those of the filtering of <math|\<nu\>>;
+
+      <item>for bounded continuous functions <math|\<xi\>> of finitely many
+      pairings of the past with compactly supported tests, and smooth
+      compactly supported <math|h>, <math|\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>|]>\<to\>\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>>,
+      and the means converge.
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    Existence: Theorem<nbsp><reference|ef:thm:existence>. Uniqueness:
+    Theorem<nbsp><reference|ef:thm:unique-noint>; the equivalence of the two
+    descriptions is Proposition<nbsp><reference|ef:prop:Ow>. Convergence:
+    every sequence <math|L<rsub|k>\<to\>\<infty\>> has a subsequence along
+    which <math|<wide|\<nu\>|~><rsub|L<rsub|k>>> converges
+    (Lemma<nbsp><reference|ef:lem:ex-tight>); the limit lies in the class, so
+    it is <math|\<nu\>>, and a tight family whose limit points coincide
+    converges. Items 2 and 3 follow from Lemma<nbsp><reference|ef:lem:ex-joint>
+    and Proposition<nbsp><reference|ef:prop:ex-pass>, along arbitrary
+    sequences.
+  </proof>
+
+  <paragraph|Remark>Convergence of higher Schwinger functions needs moments
+  of order larger than two, uniform in <math|L>; we claim only convergence in
+  law and of first moments (Section<nbsp><reference|ef:sec:open>).
+
+  <part|The force along the resolution><label|part:plane>
 
   <section|The force error along the resolution><label|ef:sec:error>
 
   The reference force of Section<nbsp><reference|ef:sec:language> is the bare
   germ, <math|f<rsub|t><around|(|\<Phi\><rsub|t>|)>=-g<rsub|t><around|(|\<Phi\><rsub|t>|)>>,
   <math|g<rsub|t><around|(|y|)>=\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*y>>.
-  This part follows the force error <math|\<frak-e\><rsub|t>=F<rsub|t>-f<rsub|t><around|(|\<Phi\><rsub|t>|)>=g<rsub|t><around|(|\<Phi\><rsub|t>|)>-<around|\||F<rsub|t>|\|>>
+  This part follows, for a member of the observable class and in particular
+  for the measure of Theorem<nbsp><reference|ef:thm:main>, the force error
+  <math|\<frak-e\><rsub|t>=F<rsub|t>-f<rsub|t><around|(|\<Phi\><rsub|t>|)>=g<rsub|t><around|(|\<Phi\><rsub|t>|)>-<around|\||F<rsub|t>|\|>>
   along the resolution, in the language of the forward\Ubackward system of
   Part<nbsp><reference|part:fbsde>. We write
   <math|<around|\||F<rsub|t>|\|>=-F<rsub|t>> for the force and for its
@@ -2226,12 +4422,8 @@
   names its own:
 
   <\description>
-    <item*|(P)>the plane, for a measure <math|\<nu\>> satisfying
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS> and
-    the observable equation<nbsp><eqref|ef:eq:obs>, which we call the
-    <em|observable class>; the uniqueness class of
-    Theorem<nbsp><reference|ef:thm:unique>, which adds
-    Hypothesis<nbsp><reference|ef:hyp:I>, is contained in it;
+    <item*|(P)>the plane, for a measure <math|\<nu\>> of the observable class
+    <math|<with|mode|text|font|cal*|O>> (Definition<nbsp><reference|ef:def:Ow>);
 
     <item*|(T)>a torus <math|\<bbb-T\><rsup|2><rsub|L>>, for the Gibbs
     measure of the regularized interaction <math|V<rsub|n>> at cutoff
@@ -2268,37 +4460,6 @@
   <math|<around|\||F|\|>\<leqslant\>g<around|(|\<Phi\>|)>> and the matching
   of Theorem<nbsp><reference|ef:thm:matching>), it applies on the plane to
   every member of the observable class (Theorem<nbsp><reference|ef:thm:plane-sandwich>).
-
-  <\lemma>
-    <label|ef:lem:kernel-facts>For every <math|s\<gtr\>0>, as quadratic
-    forms, <math|0\<leqslant\><wide|\<cal-R\>|\<dot\>><rsub|s>\<leqslant\>1>,
-    <math|0\<leqslant\><wide|Q|\<dot\>><rsub|s>\<leqslant\>s<rsup|-1>*C<rsub|s>>
-    and <math|<around|\<\|\|\>|C<rsub|s>|\<\|\|\>>\<leqslant\>s<rsup|-1>>.
-    For <math|s\<geqslant\>t>, pointwise,
-    <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>\<leqslant\>min
-    <around|{|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>,C<rsub|t><around|(|u|)>|}>>,
-    and
-
-    <\equation>
-      <big|int><rsub|t><rsup|\<infty\>>\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>*\<mathd\>s=e<rsup|\<alpha\><rsup|2>*C<rsub|t><around|(|u|)>>-1.<label|ef:eq:scale-decomposition>
-    </equation>
-  </lemma>
-
-  <\proof>
-    With <math|v=K/s>, <math|<wide|\<cal-R\>|\<dot\>><rsub|s>=<around|(|<around|(|v/2|)>/sinh
-    <around|(|v/2|)>|)><rsup|2>\<leqslant\>1>,
-    <math|<wide|Q|\<dot\>><rsub|s>/C<rsub|s>=s<rsup|-1>*v/<around|(|e<rsup|v>-1|)>\<leqslant\>s<rsup|-1>>
-    and <math|C<rsub|s>=K<rsup|-1>*<around|(|1-e<rsup|-K/s>|)>\<leqslant\>s<rsup|-1>>.
-    The kernel of <math|Q<rsub|s>-Q<rsub|t>=<big|int><rsub|t><rsup|s><wide|Q|\<dot\>><rsub|v>*\<mathd\>v>
-    is positive and positive definite, which gives the comparisons with
-    <math|C<rsub|t><around|(|u|)>=<big|int><rsub|t><rsup|\<infty\>><wide|Q|\<dot\>><rsub|v><around|(|u|)>*\<mathd\>v>
-    and with the value at <math|0>; and <math|\<partial\><rsub|s>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>>>.
-  </proof>
-
-  Identity<nbsp><eqref|ef:eq:scale-decomposition> is the decomposition along
-  the resolution of the weight <math|e<rsup|\<alpha\><rsup|2>*C<rsub|t>>-1>
-  of the static cost <math|\<Delta\><rsub|z>> of
-  Lemma<nbsp><reference|ef:lem:rooting>.
 
   <paragraph|Rooting along the flow>Fix <math|z> and <math|t>. The
   exponential martingale
@@ -2345,9 +4506,9 @@
   </lemma>
 
   <\proof>
-    The observation is smooth, and <math|F\<leqslant\>0>: on the plane by
-    Theorem<nbsp><reference|ef:thm:comparison>, on the torus by
-    Lemma<nbsp><reference|ef:lem:rooting>, which gives
+    The observation is smooth, and <math|F\<leqslant\>0>: on the plane by the
+    sign condition of the class (Corollary<nbsp><reference|ef:cor:sign>), on
+    the torus by Lemma<nbsp><reference|ef:lem:rooting>, which gives
     <math|F<rsub|s>=-g<rsub|s><around|(|\<Phi\><rsub|s>|)>*r<rsub|s>> with
     <math|0\<leqslant\>r<rsub|s>\<leqslant\>1> (smoothed by
     <math|\<rho\><rsub|n>> at cutoff), at cutoff and for the renormalized
@@ -2440,7 +4601,7 @@
   <\proof>
     <em|Item 1.> By<nbsp><eqref|ef:eq:obs>,
     <math|<around|\||F<rsub|t>|\|>=\<bbb-E\><rsub|t><around|[|\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<Xi\>>*\<cal-M\>|]>>
-    against tests. By Theorem<nbsp><reference|ef:thm:comparison>,
+    against tests. By Corollary<nbsp><reference|ef:cor:sign>,
     <math|\<Xi\>\<leqslant\>\<Xi\><rsub|t>>, and by<nbsp><eqref|ef:eq:germ>
     at <math|T=t>, <math|\<bbb-E\><rsub|t><around|[|\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<Xi\><rsub|t>>*\<cal-M\>|]>=g<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<mathd\>x>.
     So <math|0\<leqslant\><around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
@@ -2530,16 +4691,17 @@
     the renormalized interaction, the same computation on
     <math|<around|[|t,T|]>> gives<nbsp><eqref|ef:eq:obs-potential> with
     <math|\<infty\>> replaced by <math|T> and the additional term
-    <math|\<bbb-E\><rsub|t>*\<frak-e\><rsub|T>=h<rsub|t>*<wide|\<bbb-E\>|~><rsub|t,T><around|[|e<rsup|-\<alpha\>*I<rsub|t,T>>*<around|(|1-r<rsub|T>|)>|]>\<leqslant\>h<rsub|t>*<wide|\<bbb-E\>|~><rsub|t,T><around|[|min
-    <around|(|1,\<varepsilon\><rsub|T><around|(|\<Phi\><rsub|T>|)>|)>|]>>
-    (Theorem<nbsp><reference|ef:thm:sandwich> at <math|T>), which tends to
-    <math|0> by Lemma<nbsp><reference|ef:lem:tail> for
-    <math|t\<geqslant\>t<rsub|0>>. For <math|t\<less\>t<rsub|0>>,
-    <math|\<bbb-E\><rsub|t>*\<frak-e\><rsub|T>=\<bbb-E\><rsub|t>*\<bbb-E\><rsub|t<rsub|0>>*\<frak-e\><rsub|T>>,
-    with <math|\<bbb-E\><rsub|t<rsub|0>>*\<frak-e\><rsub|T>\<leqslant\>g<rsub|t<rsub|0>><around|(|\<Phi\><rsub|t<rsub|0>>|)>>
-    and <math|\<bbb-E\><rsub|t>*g<rsub|t<rsub|0>><around|(|\<Phi\><rsub|t<rsub|0>>|)>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
-    (Lemma<nbsp><reference|ef:lem:germ-flow>); dominated convergence
-    concludes.
+    <math|\<bbb-E\><rsub|t>*\<frak-e\><rsub|T>\<geqslant\>0>
+    (Proposition<nbsp><reference|ef:prop:torus-rooting>). Its mean against a
+    continuous <math|\<phi\>\<geqslant\>0> is at most
+    <math|<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<infty\>>*\<bbb-E\>*<around|\<langle\>|1,\<frak-e\><rsub|T>|\<rangle\>>>,
+    which tends to <math|0> by Lemma<nbsp><reference|ef:lem:torus-tail>
+    (Theorem<nbsp><reference|ef:thm:torus-input> bounds
+    <math|\<frak-e\><rsub|T>> by <math|g<rsub|T><around|(|\<Phi\><rsub|T>|)>*min
+    <around|(|1,\<varepsilon\><rsub|T><around|(|\<Phi\><rsub|T>|)>|)>> for
+    <math|T\<geqslant\>t<rsub|0><around|(|L|)>>); so the additional term
+    tends to <math|0> in <math|L<rsup|1>> against tests, for every
+    <math|t\<gtr\>0>, and the other terms converge monotonically.
   </proof>
 
   So the dynamic representation is the decomposition along the resolution of
@@ -2608,8 +4770,8 @@
       \<frak-e\><rsub|t><around|(|z|)>\<leqslant\>\<bbb-E\><rsub|t><big|int><rsub|t><rsup|\<infty\>>\<alpha\>*g<rsub|s><around|(|\<Phi\><rsub|s>|)><around|(|z|)>*<around|(|<wide|Q|\<dot\>><rsub|s>*g<rsub|s><around|(|\<Phi\><rsub|s>|)>|)><around|(|z|)>*\<mathd\>s\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|z|)>*\<bbb-E\><rsub|N<around|(|\<Phi\><rsub|t>,C<rsub|t>|)>><around|[|\<Delta\><rsub|z>|]>.
     </equation*>
 
-    For <math|t<rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> the right side is
-    at most <math|C*<around|(|1-\<alpha\><rsup|2>/4*\<pi\>|)><rsup|-1>*g<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|\<Phi\><rsub|t>|)>>,
+    For <math|t<rprime|'><rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> the
+    right side is at most <math|C*<around|(|1-\<alpha\><rsup|2>/4*\<pi\>|)><rsup|-1>*g<rsub|t><around|(|\<Phi\><rsub|t>|)>*\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|\<Phi\><rsub|t>|)>>,
     with <math|\<frak-M\><rsub|t>> of<nbsp><eqref|ef:eq:smallness>, if
     <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>; if
     <math|\<alpha\><rsup|2>\<gtr\>4*\<pi\>> it grows like
@@ -2645,196 +4807,6 @@
   Theorem<nbsp><reference|ef:thm:sandwich>. The damping in the feedback
   of<nbsp><eqref|ef:eq:obs-bsde> is what removes it.
 
-  <section|A fractional moment of the damping on the
-  plane><label|ef:sec:damping>
-
-  The estimates of this section use only the kernels of the plane and the
-  free fluctuation <math|<wide|X|~>>; on the torus, at cutoff and for
-  <math|t<rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>>, they hold with the
-  image terms and the mollifier of Lemma<nbsp><reference|ef:lem:kernels-torus>,
-  uniformly in the cutoff and in the volume
-  ([<hlink|EXP|exponential-interaction-uniqueness.tm>,
-  Lemmas<nbsp><hlink|11.7|exponential-interaction-uniqueness.tm#xp:lem:ball>
-  and<nbsp><hlink|11.8|exponential-interaction-uniqueness.tm#xp:lem:damping>]).
-
-  <\lemma>
-    <dueto|Kernels at resolution <math|t>><label|ef:lem:kernels>Let
-    <math|t\<geqslant\>m<rsup|2>>, <math|u\<in\>\<bbb-R\><rsup|2>> and
-    <math|d=<around|\||u|\|>>. Then:
-
-    <\enumerate>
-      <item><math|C<rsub|t><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
-      <around|(|1+4/<around|(|t*d<rsup|2>|)>|)>+c>, and
-      <math|C<rsub|t><around|(|u|)>\<leqslant\>c*e<rsup|-t*d<rsup|2>/4>> for
-      <math|t*d<rsup|2>\<geqslant\>1>;
-
-      <item><math|<wide|Q|\<dot\>><rsub|t><around|(|0|)>=<around|(|4*\<pi\>*t|)><rsup|-1>*e<rsup|-m<rsup|2>/t>=<around|(|4*\<pi\>*t|)><rsup|-1>*<around|(|1+O<around|(|m<rsup|2>/t|)>|)>>;
-
-      <item>for <math|s\<geqslant\>t>, <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<geqslant\><around|(|4*\<pi\>|)><rsup|-1>*<around|(|log
-      <around|(|s/t|)>-m<rsup|2>/t|)>>;
-
-      <item>a Gaussian field <math|X> with covariance
-      <math|Q<rsub|s>-Q<rsub|t>> satisfies
-      <math|<math-up|Var><around|(|X<rsub|w>-X<rsub|z>|)>\<leqslant\>c*s*<around|\||w-z|\|><rsup|2>>.
-    </enumerate>
-
-    The constants are universal.
-  </lemma>
-
-  <\proof>
-    The kernel of <math|C<rsub|t>=<big|int><rsub|0><rsup|1/t>e<rsup|-\<tau\>*K>*\<mathd\>\<tau\>>
-    is at most <math|<around|(|4*\<pi\>|)><rsup|-1>*E<rsub|1><around|(|t*d<rsup|2>/4|)>>,
-    and <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>*log
-    <around|(|1+1/x|)>>, <math|E<rsub|1><around|(|x|)>\<leqslant\>e<rsup|-x>/x>.
-    Item 2 is the explicit kernel <math|<wide|Q|\<dot\>><rsub|v><around|(|u|)>=<around|(|4*\<pi\>*v|)><rsup|-1>*e<rsup|-m<rsup|2>/v>*e<rsup|-v*<around|\||u|\|><rsup|2>/4>>.
-    Item 3 is <math|<big|int><rsub|t><rsup|s><wide|Q|\<dot\>><rsub|v><around|(|0|)>*\<mathd\>v>
-    with <math|<big|int><rsub|t><rsup|\<infty\>><around|(|1-e<rsup|-m<rsup|2>/v>|)>*\<mathd\>v/v\<leqslant\>m<rsup|2>/t>.
-    For item 4, in Fourier the variance is at most
-    <math|<around|\||w-z|\|><rsup|2>> times
-    <math|<big|int><around|\||k|\|><rsup|2>*<big|int><rsub|0><rsup|s>v<rsup|-2>*e<rsup|-<around|\||k|\|><rsup|2>/v>*\<mathd\>v*\<mathd\>k/<around|(|2*\<pi\>|)><rsup|2>\<leqslant\>c*s>.
-  </proof>
-
-  For a continuous field <math|y> on the plane, <math|t\<gtr\>0> and
-  <math|\<theta\>\<in\><around|(|0,1|)>> put
-
-  <\equation>
-    \<frak-M\><rsub|t><around|(|y|)><around|(|z|)>=sup<rsub|w>e<rsup|\<alpha\>*y<around|(|w|)>-t*<around|\||w-z|\|><rsup|2>/64>,<space|2em>\<varepsilon\><rsub|t><around|(|y|)>=K<rsub|\<theta\>>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t><around|(|y|)>|)><rsup|\<theta\>>,<label|ef:eq:smallness>
-  </equation>
-
-  with the constant <math|K<rsub|\<theta\>>> of
-  Lemma<nbsp><reference|ef:lem:damping>. On a torus the same definitions are
-  used with the distance of the torus in place of <math|<around|\||w-z|\|>>,
-  at cutoff <math|n> with <math|\<rho\><rsub|n>\<ast\>y> in place of
-  <math|y>, and with the constant of [<hlink|EXP|exponential-interaction-uniqueness.tm>,
-  Lemmas<nbsp><hlink|10.4|exponential-interaction-uniqueness.tm#xp:lem:rooted-moment>
-  and<nbsp><hlink|11.8|exponential-interaction-uniqueness.tm#xp:lem:damping>],
-  which also depends on <math|\<rho\>>. The exponents are chosen once and for
-  all: <math|\<theta\>\<in\><around|(|0,1|)>> with
-  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>/<around|(|1+\<theta\>|)>>,
-  <math|p\<in\><around|(|1,1/\<theta\>|)>> with
-
-  <\equation*>
-    \<varpi\>=1-<frac|\<alpha\><rsup|2>*<around|(|1+p*\<theta\>|)>|8*\<pi\>>\<gtr\>0,<space|2em>\<gamma\>=<frac|\<alpha\><rsup|2>|4*\<pi\>>.
-  </equation*>
-
-  Such <math|\<theta\>> and <math|p> exist for every
-  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, and
-  <math|\<theta\>\<less\>8*\<pi\>/\<alpha\><rsup|2>-1>.
-
-  <\lemma>
-    <dueto|Ball lemma along the resolution><label|ef:lem:ball>Let
-    <math|t\<geqslant\>m<rsup|2>>, <math|S<rsub|j>=<around|[|2<rsup|j>*t,2<rsup|j+1>*t|)>>,
-    <math|0\<less\>r\<leqslant\>t<rsup|-1/2>>, let <math|<wide|X|~>> be a
-    centred Gaussian process on the plane with covariance
-    <math|Q<rsub|s\<wedge\>s<rprime|'>>-Q<rsub|t>>,
-    <math|s,s<rprime|'>\<geqslant\>t>, and
-    <math|\<bbb-M\><rsub|t,s>=e<rsup|\<alpha\>*<wide|X|~><rsub|s>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>/2>>.
-    Then, uniformly in <math|z>,
-
-    <\equation*>
-      \<bbb-E\><around*|[|<around*|(|<big|int><rsub|B<rsub|r><around|(|z|)>>sup<rsub|s\<in\>S<rsub|j>>\<bbb-M\><rsub|t,s><around|(|w|)>*\<mathd\>w|)><rsup|\<theta\>>|]>\<leqslant\>C*<around|(|\<pi\>*r<rsup|2>|)><rsup|\<theta\>>*min
-      <around|(|2<rsup|j>,<around|(|t*r<rsup|2>|)><rsup|-1>|)><rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<gamma\>/2>,
-    </equation*>
-
-    with <math|C> depending on <math|\<alpha\>,\<theta\>,p> only.
-  </lemma>
-
-  <\proof>
-    Let <math|\<sigma\><rsub|\<ast\>>=min
-    <around|(|2<rsup|j>*t,r<rsup|-2>|)>\<geqslant\>t>. Within a block,
-    <math|\<bbb-M\><rsub|t,s>=\<bbb-M\><rsub|t,2<rsup|j>*t>*\<bbb-M\><rsub|2<rsup|j>*t,s>>
-    with independent factors, and Doob's inequality bounds the moments of
-    order at most <math|2> of <math|sup<rsub|S<rsub|j>>\<bbb-M\><rsub|2<rsup|j>*t,s>>,
-    since the variance over a block is at most
-    <math|<around|(|4*\<pi\>|)><rsup|-1>*log 2>. Factor
-    <math|\<bbb-M\><rsub|t,s>=\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>>*\<bbb-M\><rsub|\<sigma\><rsub|\<ast\>>,s>>.
-    On <math|B<rsub|r>>, <math|\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|w|)>\<leqslant\>\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)>*e<rsup|\<alpha\>*\<frak-O\>>>,
-    with <math|\<frak-O\>> the oscillation of the free fluctuation at
-    resolution <math|\<sigma\><rsub|\<ast\>>> over the ball, whose canonical
-    metric has bounded diameter (Lemma<nbsp><reference|ef:lem:kernels>, item
-    4, since <math|\<sigma\><rsub|\<ast\>>*r<rsup|2>\<leqslant\>1>, and item
-    2 in the resolution); Dudley's bound and the Borell\UTIS
-    inequality<nbsp><cite|AT07> give <math|\<bbb-E\>*e<rsup|q*\<frak-O\>>\<leqslant\>C<around|(|q|)>>.
-    The factor <math|<big|int><rsub|B<rsub|r>>sup<rsub|S<rsub|j>>\<bbb-M\><rsub|\<sigma\><rsub|\<ast\>>,s>>
-    is independent of the rest, and its <math|\<theta\>>-moment is at most
-    <math|<around|(|C*\<pi\>*r<rsup|2>|)><rsup|\<theta\>>> by Jensen's
-    inequality. Hölder's inequality with exponents <math|p,p<rprime|'>> gives
-    the factor <math|<around|(|\<bbb-E\>*\<bbb-M\><rsub|t,\<sigma\><rsub|\<ast\>>><around|(|z|)><rsup|p*\<theta\>>|)><rsup|1/p>=e<rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<alpha\><rsup|2>*\<sigma\><rsup|2>/2>>,
-    <math|\<sigma\><rsup|2>=<around|(|Q<rsub|\<sigma\><rsub|\<ast\>>>-Q<rsub|t>|)><around|(|0|)>\<geqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
-    <around|(|\<sigma\><rsub|\<ast\>>/t|)>-c> by
-    Lemma<nbsp><reference|ef:lem:kernels>, item 3. The gain over Jensen's
-    inequality is produced by the free exponential martingale between the
-    resolutions <math|t> and <math|\<sigma\><rsub|\<ast\>>>.
-  </proof>
-
-  <\lemma>
-    <dueto|Rooted fractional moment of the damping><label|ef:lem:damping>Let
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
-    <math|\<theta\>,p,\<varpi\>> as above, <math|t\<geqslant\>m<rsup|2>>,
-    <math|y> a continuous field, and let <math|\<frak-D\><rsub|t><around|(|z|)>>
-    be the functional of Proposition<nbsp><reference|ef:prop:tree> with
-    <math|\<Phi\><rsub|t>> replaced by <math|y> and <math|<wide|X|~>> as in
-    Lemma<nbsp><reference|ef:lem:ball>. Then, for every <math|z>,
-
-    <\equation*>
-      \<bbb-E\><around|[|\<frak-D\><rsub|t><around|(|z|)><rsup|\<theta\>>|]>\<leqslant\>\<varepsilon\><rsub|t><around|(|y|)><around|(|z|)>,<space|2em>K<rsub|\<theta\>>=<frac|C|1-4<rsup|-\<theta\>*\<varpi\>>>,
-    </equation*>
-
-    with <math|C> depending on <math|\<alpha\>,\<theta\>,p> only. In
-    particular <math|<wide|\<bbb-E\>|~><rsub|t>*<around|[|\<frak-D\><rsub|t><around|(|z|)><rsup|\<theta\>>|]>\<leqslant\>\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|z|)>>
-    in setting (P).
-  </lemma>
-
-  <\proof>
-    Decompose space into the annuli <math|A<rsub|k>=<around|{|r<rsub|k+1>\<leqslant\><around|\||w-z|\|>\<less\>r<rsub|k>|}>>,
-    <math|r<rsub|k>=2<rsup|-k>*t<rsup|-1/2>>, <math|k\<geqslant\>0>, and
-    cells of side <math|t<rsup|-1/2>> outside
-    <math|B<rsub|r<rsub|0>><around|(|z|)>>; the resolution into the blocks
-    <math|S<rsub|j>>. Bound <math|<big|int><rsub|S<rsub|j>>k<rsub|s>*\<bbb-M\><rsub|t,s>\<leqslant\><around|(|<big|int><rsub|S<rsub|j>>k<rsub|s>|)>*sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s>>,
-    with <math|k<rsub|s>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)>>>,
-    and use the subadditivity of <math|x\<mapsto\>x<rsup|\<theta\>>>. By
-    Lemmas<nbsp><reference|ef:lem:kernels>
-    and<nbsp><reference|ef:lem:kernel-facts>, on <math|A<rsub|k>>,
-    <math|<big|int><rsub|S<rsub|j>>k<rsub|s>\<leqslant\>C*\<alpha\><rsup|2>*min
-    <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*4<rsup|-k>/64>>,
-    and <math|e<rsup|\<alpha\>*y>\<leqslant\>e<rsup|1/64>*\<frak-M\><rsub|t><around|(|y|)><around|(|z|)>>
-    on <math|B<rsub|r<rsub|0>><around|(|z|)>>. By
-    Lemma<nbsp><reference|ef:lem:ball> the contribution of
-    <math|<around|(|k,j|)>> is at most
-
-    <\equation*>
-      C*<around|(|\<lambda\>*a<rsub|t>*\<frak-M\><rsub|t>|)><rsup|\<theta\>>*<around|(|\<pi\>*r<rsub|k><rsup|2>|)><rsup|\<theta\>>*min
-      <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>*e<rsup|-\<theta\>*2<rsup|j>*4<rsup|-k>/64>.
-    </equation*>
-
-    The sum over <math|j> is at most <math|C*4<rsup|k*\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>>,
-    and with <math|<around|(|\<pi\>*r<rsub|k><rsup|2>|)><rsup|\<theta\>>=<around|(|\<pi\>/t|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>>>
-    the annulus <math|k> contributes <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\><rsub|t>|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>*\<varpi\>>>,
-    summable in <math|k>. On the outer cells
-    <math|<big|int><rsub|S<rsub|j>>k<rsub|s>\<leqslant\>c*e<rsup|-2<rsup|j>*t*d<rsup|2>/4>>,
-    Jensen's inequality bounds the moments of the cell integrals by
-    <math|<around|(|C*t<rsup|-1>|)><rsup|\<theta\>>>, and
-    <math|e<rsup|\<alpha\>*y>\<leqslant\>\<frak-M\><rsub|t>*e<rsup|t*<around|(|d+<sqrt|2>*t<rsup|-1/2>|)><rsup|2>/64>>
-    on a cell at distance <math|d>; the sum over the cells is bounded. The
-    last statement follows since, in setting (P), <math|<wide|X|~>> is
-    independent of <math|\<cal-F\><rsub|t>> under the rooted measure.
-  </proof>
-
-  The bookkeeping is the multifractal one: the annulus at distance <math|r>
-  contributes the power <math|\<xi\><around|(|\<theta\>|)>-2*\<theta\>*\<alpha\><rsup|2>/4*\<pi\>>
-  of <math|r>, with <math|\<xi\><around|(|\<theta\>|)>=<around|(|2+\<alpha\><rsup|2>/4*\<pi\>|)>*\<theta\>-\<alpha\><rsup|2>*\<theta\><rsup|2>/4*\<pi\>>,
-  summable if and only if <math|\<alpha\><rsup|2>\<less\>8*\<pi\>/<around|(|1+\<theta\>|)>>.
-  The adapted damping at the annulus <math|k> is dominated by the resolutions
-  <math|s\<sim\>4<rsup|k>*t>, where the weight
-  <math|<around|(|s/t|)><rsup|\<gamma\>>> of the root meets the gain
-  <math|<around|(|s/t|)><rsup|-\<theta\>*<around|(|1-p*\<theta\>|)>*\<gamma\>/2>>
-  of the free exponential martingale; with <math|\<theta\>=1>, which is the
-  first moment, the gain disappears and the condition becomes
-  <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>: this is where the threshold of
-  Lemma<nbsp><reference|ef:lem:L2> and of
-  Proposition<nbsp><reference|ef:prop:undamped> comes from, and a fractional
-  moment removes it.
-
   <section|The force sandwich on the plane><label|ef:sec:sandwich>
 
   The proofs of Lemma<nbsp><reference|ef:lem:germ-flow>,
@@ -2845,16 +4817,18 @@
   and Gaussian estimates for the free innovation, with local constants; on
   the plane the observable equation gives the bound and the terminal
   matching. They therefore apply on the plane to every member of the
-  observable class, with no torus, no posterior and no effective potential.
+  observable class, with no torus, no posterior and no effective potential;
+  the estimate of Lemma<nbsp><reference|ef:lem:damping> is used in its
+  conditional form, the fluctuation of the rooted measure being independent
+  of <math|\<cal-F\><rsub|t>>.
 
   <\theorem>
     <dueto|The force sandwich on the plane><label|ef:thm:plane-sandwich>Let
-    <math|\<nu\>> satisfy Hypotheses<nbsp><reference|ef:hyp:M>
-    and<nbsp><reference|ef:hyp:DS> and the observable
-    equation<nbsp><eqref|ef:eq:obs>, let <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
-    <math|\<theta\>> as in<nbsp><eqref|ef:eq:smallness> and
-    <math|t\<geqslant\>m<rsup|2>>. Then, almost surely, <math|-F<rsub|t>> has
-    a density, and for almost every <math|z>
+    <math|\<nu\>> be in the observable class, let
+    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<theta\>> as
+    in<nbsp><eqref|ef:eq:smallness> and <math|t\<geqslant\>m<rsup|2>>. Then,
+    almost surely, <math|-F<rsub|t>> has a density, and for almost every
+    <math|z>
 
     <\equation>
       <around|(|1-\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)><around|(|z|)>|)>*\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t><around|(|z|)>>\<leqslant\><around|\||F<rsub|t>|\|><around|(|z|)>\<leqslant\>\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<Phi\><rsub|t><around|(|z|)>>,<label|ef:eq:plane-sandwich>
@@ -2869,7 +4843,7 @@
     <em|Upper bound.> This is Proposition<nbsp><reference|ef:prop:plane-error>,
     item 1, which holds for every <math|t\<gtr\>0>. Moreover
     <math|\<frak-M\><rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>\<frak-M\><rsub|t><around|(|\<cal-W\><rsub|t>|)>>
-    by Theorem<nbsp><reference|ef:thm:comparison>, and the latter is finite
+    by Corollary<nbsp><reference|ef:cor:sign>, and the latter is finite
     almost surely, since the supremum of the smooth stationary Gaussian field
     <math|\<cal-W\><rsub|t>> over <math|B<rsub|R>> grows like
     <math|<around|(|log R|)><rsup|1/2>>, which the weight
@@ -2878,7 +4852,7 @@
     <em|Lower bound.> Let <math|\<chi\>\<geqslant\>0> be continuous and
     compactly supported and <math|T\<gtr\>t>. Under the rooted measure of
     horizon <math|T> the comparison<nbsp><eqref|ef:eq:rooted-comparison>
-    holds by Theorem<nbsp><reference|ef:thm:comparison>, and
+    holds by Corollary<nbsp><reference|ef:cor:sign>, and
     Proposition<nbsp><reference|ef:prop:tree> gives
     <math|\<alpha\>*I<rsub|t,T><around|(|z|)>\<leqslant\>\<frak-D\><rsub|t><around|(|z|)>>.
     With <math|1-e<rsup|-x>\<leqslant\>min
@@ -2931,9 +4905,9 @@
   torus. It does not give a common effective force for
   Theorem<nbsp><reference|ef:thm:finite>: the rooted weight
   <math|<wide|\<bbb-E\>|~><around|[|e<rsup|-\<alpha\>*I>|]>> depends on
-  <math|\<nu\>> through its path law, and the force bound alone, without
-  Theorem<nbsp><reference|ef:thm:unique-noint>, would identify the forces of
-  two such measures only up to the relative error
+  <math|\<nu\>> through its path law, and the force bound alone, without the
+  uniqueness Theorem<nbsp><reference|ef:thm:unique-noint>, would identify the
+  forces of two such measures only up to the relative error
   <math|\<varepsilon\><rsub|t>>.
 
   <\lemma>
@@ -2997,7 +4971,7 @@
   </corollary>
 
   <\proof>
-    By Theorem<nbsp><reference|ef:thm:comparison>,
+    By Corollary<nbsp><reference|ef:cor:sign>,
     <math|\<Phi\><rsub|t>\<leqslant\>\<cal-W\><rsub|t>>, so
     <math|\<frak-M\><rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>\<frak-M\><rsub|t><around|(|\<cal-W\><rsub|t>|)>>
     and <math|\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>K<rsub|\<theta\>>*<around|(|\<alpha\><rsup|-2>*\<frak-d\><rsub|t>|)><rsup|\<theta\>>>;
@@ -3012,11 +4986,23 @@
     (Lemma<nbsp><reference|ef:lem:kernels>).
   </proof>
 
+  <\corollary>
+    <dueto|The force of the measure of Theorem<nbsp><reference|ef:thm:main>><label|ef:cor:unique-force>The
+    measure <math|\<nu\>> of Theorem<nbsp><reference|ef:thm:convergence>
+    satisfies the conclusions of Theorem<nbsp><reference|ef:thm:plane-sandwich>
+    and Corollaries<nbsp><reference|ef:cor:plane-forecast>
+    and<nbsp><reference|ef:cor:local>.
+  </corollary>
+
+  <\proof>
+    <math|\<nu\>> belongs to <math|<with|mode|text|font|cal*|O>>.
+  </proof>
+
   On the torus the same bounds hold for the rooted weight,
   <math|1-r<rsub|t><around|(|z|)>\<leqslant\>C*K<rsub|\<theta\>>*\<alpha\><rsup|-2*\<theta\>>*t<rsup|-\<theta\>*\<kappa\>>>,
   and for <math|Z<rsub|t>>, for <math|t\<geqslant\>max
-  <around|(|t<rsub|0>,t<rsub|\<ast\>><around|(|z|)>|)>>, at cutoff for
-  <math|t\<leqslant\>n<rsup|2>> or for the renormalized interaction; the
+  <around|(|t<rprime|'><rsub|0>,t<rsub|\<ast\>><around|(|z|)>|)>>, at cutoff
+  for <math|t\<leqslant\>n<rsup|2>> or for the renormalized interaction; the
   constant <math|C> is universal for the renormalized interaction, and at
   cutoff it depends on <math|\<rho\>>, through
   <math|a<rsup|n><rsub|t>\<leqslant\>C*a<rsub|t>> and the smearing over
@@ -3041,67 +5027,25 @@
   a global smallness; on the plane the reference forecast <math|Y<rsub|t>>
   replaces <math|Y<rsup|\<natural\>><rsub|t>>.
 
-  <\conjecture>
-    <label|ef:conj:damping>For <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
-    every measure satisfying Hypotheses<nbsp><reference|ef:hyp:M>
-    and<nbsp><reference|ef:hyp:DS> and the observable
-    equation<nbsp><eqref|ef:eq:obs> satisfies
-    Hypothesis<nbsp><reference|ef:hyp:I>.
-  </conjecture>
-
-  Uniqueness no longer depends on it (Theorem<nbsp><reference|ef:thm:unique-noint>):
-  the conjecture is a regularity statement about the unique measure, proved
-  below <math|4*\<pi\>> (Lemma<nbsp><reference|ef:lem:L2>).
-
-  <paragraph|Heuristic>The undamped bound
-  <math|<around|\||F|\|>\<leqslant\>g<around|(|\<cal-W\>|)>> controls the
-  scale potential against the chaos, that is under the Palm rooting at a
-  point charged by the chaos (not the Girsanov rooting at a finite resolution
-  used above), exactly for <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>
-  (Lemma<nbsp><reference|ef:lem:L2>). Heuristically, the damping changes
-  this: if <math|\<Xi\><rsub|s>> varies by a bounded amount on the scale
-  <math|s<rsup|-1/2>>, then <math|-\<partial\><rsub|s>*\<Xi\><rsub|s><around|(|x|)>=<around|(|<wide|Q|\<dot\>><rsub|s><around|\||F<rsub|s>|\|>|)><around|(|x|)>>
-  is comparable to <math|s<rsup|-2>*\<lambda\>*\<alpha\>*a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|x|)>>*e<rsup|\<alpha\>*\<Xi\><rsub|s><around|(|x|)>>>,
-  so <math|e<rsup|-\<alpha\>*\<Xi\><rsub|s>>> grows like
-  <math|1+\<alpha\>*N<rsub|s>>, with <math|N> the undamped integral, and
-  <math|<around|\||\<Xi\>|\|>\<approx\>\<alpha\><rsup|-1>*log
-  <around|(|1+\<alpha\>*N|)>> has a finite rooted mean as soon as <math|N>
-  has a fractional moment, that is for every
-  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>> by
-  Lemma<nbsp><reference|ef:lem:damping>. The missing input is this
-  Harnack-type oscillation bound for the scale potential at the scale
-  <math|s<rsup|-1/2>>; the difficulty is that
-  <math|\<Xi\><rsub|s>=-<big|int><rsub|0><rsup|s><wide|Q|\<dot\>><rsub|u><around|\||F<rsub|u>|\|>*\<mathd\>u>
-  mixes scales. None of this is proved. By
-  Lemma<nbsp><reference|ef:lem:ex-palm>, the bounded functional <math|min
-  <around|(|1,\<alpha\>*<around|(|\<Xi\><rsub|T>-\<Xi\>|)>|)>> has, under the
-  Palm rooting at a point of the mollified chaos, a fractional moment
-  <math|O<around|(|T<rsup|-\<theta\>*\<varpi\><rsub|0>>|)>>
-  (Section<nbsp><reference|ef:sec:ex-limit>); what is missing is a bound on
-  <math|<around|\||\<Xi\>|\|>> itself, where the coarse scales contribute the
-  unbounded factor <math|<around|\||\<Xi\><rsub|T>|\|>> at the chaos point.
-
   <part|Finite volume and finite scales><label|part:finite>
 
   <section|Effective potential and effective action on the
   torus><label|ef:sec:legendre>
 
   In Part<nbsp><reference|part:uniqueness> the force is compared with the
-  Wick exponential of the terminal field, and the comparison costs the
-  integrability of the scale potential against the chaos, automatic only
-  below <math|4*\<pi\>>. In finite volume the force can be written exactly at
-  every scale, as a function of the observation and as a function of the
-  forecast. The two descriptions are dual under a Legendre transformation:
-  the forecast is the Legendre transformed field, the effective potential of
-  the observation solves the Polchinski equation and the effective action of
-  the forecast solves the Wetterich equation, and for the exponential
-  interaction both are convex. This section recalls them from
-  [<hlink|EXP|exponential-interaction-uniqueness.tm>,
+  Wick exponential of the terminal field. In finite volume, in addition, the
+  force can be written exactly at every scale, as a function of the
+  observation and as a function of the forecast. The two descriptions are
+  dual under a Legendre transformation: the forecast is the Legendre
+  transformed field, the effective potential of the observation solves the
+  Polchinski equation and the effective action of the forecast solves the
+  Wetterich equation, and for the exponential interaction both are convex.
+  This section recalls them from [<hlink|EXP|exponential-interaction-uniqueness.tm>,
   Section<nbsp><hlink|8|exponential-interaction-uniqueness.tm#xp:sec:legendre>],
   with the proofs summarized; the posterior and the effective potential are
   also the objects of setting (T) in Part<nbsp><reference|part:plane>, and
-  Section<nbsp><reference|ef:sec:finite> uses them for a uniqueness argument
-  at finite scales that does not see the <math|4*\<pi\>> threshold.
+  Section<nbsp><reference|ef:sec:finite> uses them for an alternative
+  uniqueness argument at finite scales, not used for the main results.
 
   <paragraph|The torus>Fix <math|\<bbb-T\><rsup|2><rsub|L>=<around|(|\<bbb-R\>/L*\<bbb-Z\>|)><rsup|2>>.
   The operators of Section<nbsp><reference|ef:sec:language> are the same
@@ -3446,9 +5390,8 @@
 
   If the force is a common monotone function of the observation, the coupling
   of Proposition<nbsp><reference|ef:prop:coupling> closes at a single finite
-  scale, with no terminal limit and no integrability against the chaos. On
-  the plane the effective potential is not a function, so the monotonicity is
-  required per unit volume.
+  scale, with no terminal limit. On the plane the effective potential is not
+  a function, so the monotonicity is required per unit volume.
 
   <\definition>
     <label|ef:def:monotone>An <em|effective force> is a family
@@ -3504,7 +5447,7 @@
 
     Hence <math|\<cal-J\><rsub|t>=0> for <math|t\<in\>\<cal-T\>>, and since
     <math|\<cal-J\><rsub|t>> is nondecreasing and <math|\<cal-T\>> is
-    unbounded, <math|e\<equiv\>0>; the remark after
+    unbounded, <math|\<cal-J\>\<equiv\>0>; the remark after
     Proposition<nbsp><reference|ef:prop:coupling> concludes.
   </proof>
 
@@ -3567,10 +5510,9 @@
   <math|\<cal-W\>>, and the kernel of <math|C<rsub|t>> is positive with total
   mass at most <math|t<rsup|-1>>, so <math|c<rsub|t>\<leqslant\>\<lambda\><rsup|2>*\<alpha\><rsup|2>*e<rsup|\<alpha\><rsup|2>*Q<rsub|t><around|(|0|)>>/t>
   for every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>. The <math|4*\<pi\>>
-  threshold of Lemma<nbsp><reference|ef:lem:L2> belongs to the terminal
-  argument of Section<nbsp><reference|ef:sec:uniqueness>, where the force is
-  bounded through its terminal value and the corresponding energy is the
-  Coulomb energy of the chaos; it does not appear at finite scales.
+  threshold of Lemma<nbsp><reference|ef:lem:L2> belongs to the undamped
+  integral <math|I<rsub|\<infty\>>>, the Coulomb energy of the chaos; it does
+  not appear at finite scales.
 
   <section|Ultraviolet stability on the torus><label|ef:sec:uvs>
 
@@ -3608,9 +5550,9 @@
   <math|\<varepsilon\><rsub|t>> of<nbsp><eqref|ef:eq:smallness>, with the
   distance of the torus, we use <math|\<delta\><rsub|t><around|(|y|)>=\<alpha\>*<around|\<\|\|\>|C<rsub|t>*\<Pi\><rsub|t><around|(|y|)>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<lambda\>*\<alpha\><rsup|2>*a<rsub|t>*t<rsup|-1>*e<rsup|\<alpha\>*sup
   y>>, the kernel of <math|C<rsub|t>> having mass at most <math|t<rsup|-1>>.
-  The lower bounds below need <math|t\<geqslant\>t<rsub|0>=max
-  <around|(|m<rsup|2>,c<rsub|1>*L<rsup|-2>|)>>, with a universal
-  <math|c<rsub|1>>, and at cutoff <math|n> they need
+  The lower bounds below need <math|t\<geqslant\>t<rprime|'><rsub|0>=max
+  <around|(|m<rsup|2>,c<rprime|'><rsub|1>*L<rsup|-2>|)>>, with a universal
+  <math|c<rprime|'><rsub|1>>, and at cutoff <math|n> they need
   <math|t\<leqslant\>n<rsup|2>>: beyond the cutoff the mollifier has range
   <math|R/n\<gg\>t<rsup|-1/2>> and the local quantity
   <math|\<frak-M\><rsub|t>> has to be taken at the scale <math|n<rsup|2>>.
@@ -3619,47 +5561,6 @@
   conditioning on the observation at an intermediate resolution, and the
   maximum of the free scale process. No regularity theory of the chaos is
   used.
-
-  <\lemma>
-    <dueto|Kernels at resolution <math|t>><label|ef:lem:kernels-torus>Let
-    <math|t\<geqslant\>t<rsub|0>>, <math|u\<in\>\<bbb-T\><rsup|2><rsub|L>>
-    and <math|d=d<around|(|u,0|)>>. Then:
-
-    <\enumerate>
-      <item><math|C<rsub|t><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
-      <around|(|1+4/<around|(|t*d<rsup|2>|)>|)>+c>, and
-      <math|C<rsub|t><around|(|u|)>\<leqslant\>c*e<rsup|-t*d<rsup|2>/4>> for
-      <math|t*d<rsup|2>\<geqslant\>1>;
-
-      <item><math|<wide|Q|\<dot\>><rsub|t><around|(|0|)>=<around|(|4*\<pi\>*t|)><rsup|-1>*<around|(|1+O<around|(|m<rsup|2>/t|)>+O<around|(|e<rsup|-t*L<rsup|2>/c>|)>|)>>;
-
-      <item>for <math|s\<geqslant\>t>, <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<geqslant\><around|(|4*\<pi\>|)><rsup|-1>*<around|(|log
-      <around|(|s/t|)>-m<rsup|2>/t|)>>;
-
-      <item>a Gaussian field <math|X> with covariance
-      <math|Q<rsub|s>-Q<rsub|t>> satisfies
-      <math|<math-up|Var><around|(|X<rsub|w>-X<rsub|z>|)>\<leqslant\>c*s*<around|\||w-z|\|><rsup|2>>.
-    </enumerate>
-
-    With the mollifier and <math|t\<leqslant\>n<rsup|2>>, the same holds for
-    <math|\<rho\><rsub|n>*C<rsub|t>*\<rho\><rsub|n>>, with <math|d> replaced
-    by <math|d\<vee\>n<rsup|-1>> in item 1 and the Gaussian bound replaced by
-    <math|c<rsub|\<rho\>>*e<rsup|-t*d<rsup|2>/16>> for
-    <math|d\<geqslant\>L<rsub|\<rho\>>*t<rsup|-1/2>>,
-    <math|L<rsub|\<rho\>>=max <around|(|1,4*R|)>>, <math|<math-up|supp>
-    \<rho\>\<subset\>B<rsub|R>>; and for <math|\<rho\><rsub|n>*<around|(|Q<rsub|s>-Q<rsub|t>|)>*\<rho\><rsub|n>>
-    when <math|s\<leqslant\>n<rsup|2>>, with <math|R<rsup|2>> subtracted in
-    item 3. The constants depend on <math|\<rho\>> only.
-  </lemma>
-
-  <\proof>
-    On the plane this is Lemma<nbsp><reference|ef:lem:kernels>; on the torus
-    the periodic images add <math|O<around|(|e<rsup|-t*L<rsup|2>/c>|)>>, and
-    the mollifier shifts arguments by <math|O<around|(|n<rsup|-1>|)>>, its
-    Fourier transform being bounded by one
-    ([<hlink|EXP|exponential-interaction-uniqueness.tm>,
-    Lemma<nbsp><hlink|10.1|exponential-interaction-uniqueness.tm#xp:lem:kernels>]).
-  </proof>
 
   <\proposition>
     <dueto|Constrained free energy><label|ef:prop:variational>Let
@@ -3770,8 +5671,8 @@
   <\theorem>
     <dueto|The force in the observation coordinate><label|ef:thm:sandwich>Let
     <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<theta\>> as
-    in<nbsp><eqref|ef:eq:smallness>, <math|t\<geqslant\>t<rsub|0>>, and
-    <math|x\<in\>H<rsup|1>> continuous. Then
+    in<nbsp><eqref|ef:eq:smallness>, <math|t\<geqslant\>t<rprime|'><rsub|0>>,
+    and <math|x\<in\>H<rsup|1>> continuous. Then
     <math|1-\<varepsilon\><rsub|t><around|(|x|)>\<leqslant\>r<rsub|t><around|(|x|)>\<leqslant\>1>,
     so that
 
@@ -3814,7 +5715,7 @@
   <\theorem>
     <dueto|Dynamic ultraviolet stability><label|ef:thm:dynamic>Let
     <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<theta\>> as
-    in<nbsp><eqref|ef:eq:smallness> and <math|t<rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>>.
+    in<nbsp><eqref|ef:eq:smallness> and <math|t<rprime|'><rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>>.
     Then, almost surely and for every <math|z>,
 
     <\equation*>
@@ -3870,8 +5771,8 @@
       <around|(|1-e<rsup|\<theta\>>*\<varepsilon\><rsub|t><around|(|\<psi\>|)>|)>*<around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>\<leqslant\>\<mathD\>\<cal-A\><rsub|t><around|(|\<psi\>|)>\<leqslant\>e<rsup|\<alpha\>*e*C<rsub|t><around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>>*<around|\||\<Pi\><rsub|t><around|(|\<psi\>|)>|\|>,
     </equation*>
 
-    the lower bound for <math|t\<geqslant\>t<rsub|0>>, uniformly in the
-    cutoff and in <math|L>. Writing <math|\<mathD\>\<cal-A\><rsub|t>=\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>\<cdot\>\<upsilon\><rsub|t>>,
+    the lower bound for <math|t\<geqslant\>t<rprime|'><rsub|0>>, uniformly in
+    the cutoff and in <math|L>. Writing <math|\<mathD\>\<cal-A\><rsub|t>=\<mathD\><wide|\<cal-A\>|\<bar\>><rsub|t>\<cdot\>\<upsilon\><rsub|t>>,
     the multiplicative correction <math|\<upsilon\><rsub|t>> tends to one at
     the rates <math|t<rsup|-\<theta\>*<around|(|1+\<alpha\><rsup|2>/8*\<pi\>|)>>>
     from below and <math|t<rsup|-1-\<alpha\><rsup|2>/8*\<pi\>>> from above,
@@ -3958,7 +5859,7 @@
       <math|\<rho\><rsub|n>*<wide|Q|\<dot\>><rsub|t>*\<rho\><rsub|n>>);
 
       <item>if <math|\<psi\>> is continuous and
-      <math|t\<geqslant\>t<rsub|0>>,
+      <math|t\<geqslant\>t<rprime|'><rsub|0>>,
 
       <\equation*>
         0\<leqslant\>\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>-<frac|\<cal-A\><rsub|t><around|(|\<psi\>|)>|a<rsub|t>>\<leqslant\>\<lambda\>*<big|int>e<rsup|\<alpha\>*\<psi\>>*\<varepsilon\><rsub|t><around|(|\<psi\>|)>.
@@ -4011,8 +5912,8 @@
     </equation>
 
     For <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>> and
-    <math|t\<geqslant\>t<rsub|0>>, pathwise, at cutoff <math|n> for
-    <math|t<rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> and for the
+    <math|t\<geqslant\>t<rprime|'><rsub|0>>, pathwise, at cutoff <math|n> for
+    <math|t<rprime|'><rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> and for the
     renormalized interaction,
 
     <\equation*>
@@ -4145,9 +6046,9 @@
   Proposition<nbsp><hlink|10.11|exponential-interaction-uniqueness.tm#xp:prop:defect>]),
   nor that of the diagonal of <math|<wide|Q|\<dot\>><rsub|s>-\<cal-C\><rsub|s>>;
   for <math|\<alpha\><rsup|2>\<less\>4*\<pi\>> and
-  <math|t<rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> its integrand is bounded
-  by germs at resolution <math|t>, while above <math|4*\<pi\>> it has no
-  killing structure, and the full range goes through the observation
+  <math|t<rprime|'><rsub|0>\<leqslant\>t\<leqslant\>n<rsup|2>> its integrand
+  is bounded by germs at resolution <math|t>, while above <math|4*\<pi\>> it
+  has no killing structure, and the full range goes through the observation
   coordinate, which<nbsp><eqref|ef:eq:coordinate-change> transfers back
   ([<hlink|EXP|exponential-interaction-uniqueness.tm>,
   Section<nbsp><hlink|11|exponential-interaction-uniqueness.tm#xp:sec:dynamic>]).
@@ -4169,7 +6070,7 @@
 
     so that <math|0\<leqslant\>Z<rsub|t>\<leqslant\>C<rsub|t>*<around|[|g<rsub|t><around|(|\<Phi\><rsub|t>|)>*min
     <around|(|1,\<varepsilon\><rsub|t><around|(|\<Phi\><rsub|t>|)>|)>|]>> for
-    <math|t<rsub|0>\<leqslant\>t>, and at cutoff
+    <math|t<rprime|'><rsub|0>\<leqslant\>t>, and at cutoff
     <math|t\<leqslant\>n<rsup|2>>. Moreover, with
     <math|<around|\<\|\|\>|x|\<\|\|\>><rsub|t><rsup|2>=<around|\<langle\>|x,C<rsub|t><rsup|-1>*x|\<rangle\>>>,
     at cutoff <math|n>,
@@ -4225,7 +6126,7 @@
   (Theorems<nbsp><reference|ef:thm:sandwich>,<nbsp><reference|ef:thm:forecast>
   and<nbsp><reference|ef:thm:wick>, item 3) and the bound on the error
   (Theorem<nbsp><reference|ef:thm:uvs>) hold for
-  <math|t\<geqslant\>t<rsub|0>>, at cutoff <math|n> for
+  <math|t\<geqslant\>t<rprime|'><rsub|0>>, at cutoff <math|n> for
   <math|t\<leqslant\>n<rsup|2>> and for the renormalized interaction, with
   constants independent of the cutoff and of the volume, but
   Theorem<nbsp><reference|ef:thm:forecast> needs a global smallness, and the
@@ -4241,1183 +6142,7 @@
   missing, and they are the inputs of a common effective force for
   Theorem<nbsp><reference|ef:thm:finite> (Section<nbsp><reference|ef:sec:open>).
 
-  <part|Existence on the plane><label|part:existence>
-
-  <section|The torus measures and bounds uniform in the
-  volume><label|ef:sec:ex-torus>
-
-  This part constructs limit points of the torus Gibbs measures and places
-  them in a class to which the uniqueness theory of
-  Part<nbsp><reference|part:uniqueness> applies. Fix <math|m\<gtr\>0>,
-  <math|\<lambda\>\<gtr\>0>, <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>,
-  <math|\<alpha\>\<gtr\>0>, and let
-
-  <\equation*>
-    \<nu\><rsub|L>=\<cal-Z\><rsub|L><rsup|-1>*e<rsup|-\<lambda\>*\<cal-M\><rsub|L><around|(|\<bbb-T\><rsup|2><rsub|L>|)>>*\<mu\><rsup|C<rsub|L>>
-  </equation*>
-
-  be the renormalized Gibbs measure of Section<nbsp><reference|ef:sec:legendre>
-  on <math|\<bbb-T\><rsup|2><rsub|L>>, with
-  <math|C<rsub|L>=<around|(|m<rsup|2>-\<Delta\>|)><rsup|-1>> on the torus and
-  <math|\<cal-M\><rsub|L>> the chaos of the field Wick ordered with respect
-  to <math|C<rsub|L>>. Let <math|<wide|\<nu\>|~><rsub|L>> be its periodic
-  lift to <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>>. The
-  limits are taken in this order: first the cutoff <math|n\<to\>\<infty\>> at
-  fixed <math|L> (Section<nbsp><reference|ef:sec:legendre>), then
-  <math|L\<to\>\<infty\>>; the torus inputs are used only for the
-  renormalized interaction. On the torus we write <math|Q<rsup|L><rsub|t>>,
-  <math|a<rsup|L><rsub|t>=e<rsup|-\<alpha\><rsup|2>*Q<rsup|L><rsub|t><around|(|0|)>/2>>,
-  <math|g<rsup|L><rsub|t>> and so on, and
-  <math|\<cal-P\><rsub|L>*h=<big|sum><rsub|n\<in\>\<bbb-Z\><rsup|2>>h<around|(|\<cdot\>+n*L|)>>
-  for the periodization. For a Fourier multiplier <math|f<around|(|K|)>> with
-  smooth symbol and integrable plane kernel the torus kernel is the
-  periodization of the plane kernel (Poisson summation),
-  <math|f<around|(|K<rsub|L>|)>*\<cal-P\><rsub|L>*h=\<cal-P\><rsub|L>*f<around|(|K|)>*h>;
-  we use this for <math|J<rsub|t>,Q<rsub|t>,C<rsub|t>,C<rsub|t><rsup|-1>,<wide|Q|\<dot\>><rsub|t>>,
-  <math|t\<gtr\>0>. Since <math|Q<rsub|r><around|(|u|)>\<leqslant\>C<around|(|u|)>\<leqslant\>c*<around|(|1+<around|\||log
-  <around|\||u|\|>|\|>|)>*e<rsup|-m*<around|\||u|\|>>> and
-  <math|<big|sum><rsub|n\<neq\>0>C<around|(|n*L|)>\<leqslant\>c<rsub|m>> for
-  <math|L\<geqslant\>1>,
-
-  <\equation>
-    0\<leqslant\>Q<rsup|L><rsub|r><around|(|u|)>\<leqslant\>Q<rsup|L><rsub|r><around|(|0|)>=<big|sum><rsub|n>Q<rsub|r><around|(|n*L|)>\<leqslant\>Q<rsub|r><around|(|0|)>+c<rsub|m>,<space|2em>a<rsub|t>*e<rsup|-\<alpha\><rsup|2>*c<rsub|m>/2>\<leqslant\>a<rsup|L><rsub|t>\<leqslant\>a<rsub|t>,<label|ef:eq:ex-kernel>
-  </equation>
-
-  and <math|a<rsup|L><rsub|t>\<to\>a<rsub|t>> as <math|L\<to\>\<infty\>> at
-  fixed <math|t>. On the plane <math|Q<rsub|t><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
-  <around|(|1+t/m<rsup|2>|)>+c<rsub|0>>, and
-  <math|<big|int><wide|Q|\<dot\>><rsub|r>=r<rsup|-2>*e<rsup|-m<rsup|2>/r>> on
-  the plane and on every torus.
-
-  <paragraph|Torus inputs>Let <math|\<Phi\><rsup|L>> be the torus scale
-  filtering of <math|\<nu\><rsub|L>>, <math|F<rsup|L><rsub|t>> its force,
-  <math|B<rsup|L>> its innovation, <math|\<cal-W\><rsup|L><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|s>*\<mathd\>B<rsup|L><rsub|s>>
-  and <math|\<Xi\><rsup|L><rsub|t>=\<Phi\><rsup|L><rsub|t>-\<cal-W\><rsup|L><rsub|t>>.
-
-  <\description>
-    <item*|(T1)>The forward equation, the martingale property of the force,
-    the innovation free field and the split
-    <math|\<varphi\>=\<cal-W\><rsup|L><rsub|\<infty\>>+\<Xi\><rsup|L>>,
-    <math|\<Xi\><rsup|L><rsub|t>=<big|int><rsub|0><rsup|t><wide|Q|\<dot\>><rsub|r>*F<rsup|L><rsub|r>*\<mathd\>r>:
-    Lemma<nbsp><reference|ef:lem:conditional>,
-    Propositions<nbsp><reference|ef:prop:forward>\U<reference|ef:prop:innovation>
-    and Lemma<nbsp><reference|ef:lem:chaos> hold on the torus with the same
-    proofs, which use only Fourier multipliers
-    (Section<nbsp><reference|ef:sec:legendre>;
-    Proposition<nbsp><reference|ef:prop:innovation> and
-    Lemma<nbsp><reference|ef:lem:chaos> are not listed there, but their
-    proofs apply verbatim).
-
-    <item*|(T2)><math|-g<rsup|L><rsub|t><around|(|\<Phi\><rsup|L><rsub|t>|)>\<leqslant\>F<rsup|L><rsub|t>\<leqslant\>0>
-    for every <math|t\<gtr\>0> (Proposition<nbsp><reference|ef:prop:bounds>,
-    item 2, Lemma<nbsp><reference|ef:lem:rooting>); hence
-    <math|\<Xi\><rsup|L><rsub|t>> is nonpositive and nonincreasing and
-    <math|\<Phi\><rsup|L><rsub|t>\<leqslant\>\<cal-W\><rsup|L><rsub|t>>
-    (Lemma<nbsp><reference|ef:lem:pathwise>).
-
-    <item*|(T3)>There are a universal <math|c<rsub|1>> and a constant
-    <math|K<rprime|'><rsub|\<theta\>>>, depending on
-    <math|\<alpha\>,\<theta\>,p> and on the auxiliary mollifier
-    <math|\<rho\>> of [<hlink|EXP|exponential-interaction-uniqueness.tm>,
-    Lemmas<nbsp><hlink|10.4|exponential-interaction-uniqueness.tm#xp:lem:rooted-moment>
-    and<nbsp><hlink|11.8|exponential-interaction-uniqueness.tm#xp:lem:damping>],
-    fixed once, such that for <math|t\<geqslant\>t<rsub|0><around|(|L|)>=max
-    <around|(|m<rsup|2>,c<rsub|1>*L<rsup|-2>|)>> and every <math|L>,
-    <math|0\<leqslant\>\<frak-e\><rsup|L><rsub|t>\<leqslant\>\<varepsilon\><rsup|L><rsub|t><around|(|\<Phi\><rsup|L><rsub|t>|)>*g<rsup|L><rsub|t><around|(|\<Phi\><rsup|L><rsub|t>|)>>,
-    with <math|\<varepsilon\><rsup|L><rsub|t><around|(|y|)>=K<rprime|'><rsub|\<theta\>>*<around|(|\<lambda\>*a<rsup|L><rsub|t>*t<rsup|-1>*\<frak-M\><rsup|L><rsub|t><around|(|y|)>|)><rsup|\<theta\>>>
-    and <math|\<frak-M\><rsup|L><rsub|t>> the
-    functional<nbsp><eqref|ef:eq:smallness> with the torus distance
-    (Theorems<nbsp><reference|ef:thm:sandwich>
-    and<nbsp><reference|ef:thm:dynamic>).
-  </description>
-
-  We fix <math|\<theta\>\<in\><around|(|0,1|)>> with
-  <math|<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>\<less\>8*\<pi\>> and put
-  <math|\<varpi\><rsub|0>=1-<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>/8*\<pi\>\<gtr\>0>,
-  the value of <math|\<varpi\>> of<nbsp><eqref|ef:eq:smallness> at
-  <math|p=1>. We put <math|L<rsub|0>=max <around|(|1,<sqrt|c<rsub|1>>/m|)>>,
-  so that <math|t<rsub|0><around|(|L|)>=m<rsup|2>> for
-  <math|L\<geqslant\>L<rsub|0>>, and consider only
-  <math|L\<geqslant\>L<rsub|0>>. For a periodic continuous <math|y> with lift
-  <math|<wide|y|~>>, <math|\<frak-M\><rsup|L><rsub|t><around|(|y|)>=\<frak-M\><rsub|t><around|(|<wide|y|~>|)>>,
-  since the torus distance is <math|min<rsub|n><around|\||w+n*L-z|\|>>: the
-  torus and plane functionals agree on lifts.
-
-  <paragraph|The Coulomb potential>For a field <math|\<cal-W\>> with the law
-  of the Gaussian scale process on <math|\<bbb-R\><rsup|2>> or on
-  <math|\<bbb-T\><rsup|2><rsub|L>> put
-
-  <\equation>
-    P<around|(|x|)>=<big|int><rsub|0><rsup|\<infty\>><around|(|<wide|Q|\<dot\>><rsub|r>*g<rsub|r><around|(|\<cal-W\><rsub|r>|)>|)><around|(|x|)>*\<mathd\>r=\<lambda\>*\<alpha\>*<big|int><rsub|0><rsup|\<infty\>><big|int><wide|Q|\<dot\>><rsub|r><around|(|x-y|)>*a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*\<mathd\>y*\<mathd\>r\<in\><around|[|0,\<infty\>|]>,<label|ef:eq:coulomb>
-  </equation>
-
-  with torus kernels and <math|a<rsup|L><rsub|r>> on the torus, and its tail
-  <math|P<rsub|T>> with <math|r\<geqslant\>T>. Let
-
-  <\equation*>
-    \<cal-K\>=2*\<lambda\><rsup|2>*\<alpha\><rsup|2>*e<rsup|\<alpha\><rsup|2>*c<rsub|m>>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-3>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r,
-  </equation*>
-
-  and <math|\<cal-K\><rsub|T>> the same with <math|r\<geqslant\>T>; on the
-  plane the factor <math|e<rsup|\<alpha\><rsup|2>*c<rsub|m>>> is not needed.
-
-  <\lemma>
-    <dueto|Coulomb domination><label|ef:lem:coulomb>Let
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>> and
-    <math|L\<geqslant\>1>.
-
-    <\enumerate>
-      <item><math|\<bbb-E\>*P<around|(|x|)>=\<lambda\>*\<alpha\>/m<rsup|2>>
-      and <math|sup<rsub|x>\<bbb-E\>*P<around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>\<less\>\<infty\>>,
-      on <math|\<bbb-T\><rsup|2><rsub|L>> and on <math|\<bbb-R\><rsup|2>>;
-      <math|\<bbb-E\>*P<rsub|T><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\><rsub|T>\<to\>0>
-      as <math|T\<to\>\<infty\>>.
-
-      <item>Under <math|\<nu\><rsub|L>>, almost surely and for every
-      <math|x>, <math|0\<leqslant\>-\<Xi\><rsup|L><rsub|t><around|(|x|)>\<leqslant\>-\<Xi\><rsup|L><around|(|x|)>\<leqslant\>P<rsup|L><around|(|x|)>>
-      and <math|0\<leqslant\>\<Xi\><rsup|L><rsub|T><around|(|x|)>-\<Xi\><rsup|L><around|(|x|)>\<leqslant\>P<rsup|L><rsub|T><around|(|x|)>>,
-      with <math|P<rsup|L>> built on <math|\<cal-W\><rsup|L>>. In particular
-      <math|sup<rsub|L\<geqslant\>1>sup<rsub|x>\<bbb-E\><rsub|\<nu\><rsub|L>>*\<Xi\><rsup|L><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>>.
-    </enumerate>
-  </lemma>
-
-  <\proof>
-    <em|Item 1.> For <math|r\<leqslant\>s>,
-    <math|\<bbb-E\><around|[|a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|y|)>>*a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|y<rprime|'>|)>>|]>=e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|y-y<rprime|'>|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>>,
-    since each Wick factor normalizes its own variance; on the torus
-    use<nbsp><eqref|ef:eq:ex-kernel>. By Tonelli's theorem and
-    <math|<big|int><wide|Q|\<dot\>><rsub|r>=r<rsup|-2>*e<rsup|-m<rsup|2>/r>>,
-
-    <\equation*>
-      \<bbb-E\>*P<around|(|x|)><rsup|2>\<leqslant\>2*\<lambda\><rsup|2>*\<alpha\><rsup|2>*e<rsup|\<alpha\><rsup|2>*c<rsub|m>>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*<big|int><rsub|r><rsup|\<infty\>>s<rsup|-2>*\<mathd\>s*\<mathd\>r=\<cal-K\>.
-    </equation*>
-
-    As <math|r\<to\>\<infty\>>, <math|e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>\<leqslant\>C*<around|(|r/m<rsup|2>|)><rsup|\<alpha\><rsup|2>/4*\<pi\>>>,
-    so the integrand is <math|O<around|(|r<rsup|\<alpha\><rsup|2>/4*\<pi\>-3>|)>>,
-    integrable exactly when <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>; near
-    <math|r=0> the factor <math|e<rsup|-m<rsup|2>/r>> makes it integrable.
-    The tail is the same computation with <math|r\<geqslant\>T>, and the mean
-    is <math|\<lambda\>*\<alpha\>*<big|int><rsub|0><rsup|\<infty\>>r<rsup|-2>*e<rsup|-m<rsup|2>/r>*\<mathd\>r=\<lambda\>*\<alpha\>/m<rsup|2>>.
-
-    <em|Item 2.> By (T1), <math|\<Xi\><rsup|L><rsub|t>=-<big|int><rsub|0><rsup|t><wide|Q|\<dot\>><rsub|r><around|\||F<rsup|L><rsub|r>|\|>*\<mathd\>r>,
-    and by (T2) <math|<around|\||F<rsup|L><rsub|r>|\|>\<leqslant\>g<rsup|L><rsub|r><around|(|\<Phi\><rsup|L><rsub|r>|)>\<leqslant\>g<rsup|L><rsub|r><around|(|\<cal-W\><rsup|L><rsub|r>|)>>
-    as measures; the kernel of <math|<wide|Q|\<dot\>><rsub|r>> is positive.
-    So <math|0\<leqslant\>-\<Xi\><rsup|L><rsub|t>\<leqslant\>P<rsup|L>>, and
-    <math|-\<Xi\><rsup|L><rsub|t>> increases to a limit at most
-    <math|P<rsup|L>>; since <math|\<bbb-E\>*P<rsup|L>\<less\>\<infty\>>,
-    monotone convergence identifies it with the distribution
-    <math|\<varphi\>-\<cal-W\><rsup|L><rsub|\<infty\>>>, as in the proof of
-    Theorem<nbsp><reference|ef:thm:comparison>. The tail is the same argument
-    on <math|<around|[|T,\<infty\>|)>>.
-  </proof>
-
-  The bound is finite in the whole subcritical range: it is a second moment
-  of a potential integrated against Lebesgue measure. The quantity that
-  diverges at <math|4*\<pi\>> is the integral against the chaos
-  (Lemma<nbsp><reference|ef:lem:L2>).
-
-  <\lemma>
-    <dueto|Moments uniform in the volume><label|ef:lem:ex-moments>For
-    <math|s\<gtr\>0>, <math|q\<gtr\>1> and <math|L\<geqslant\>1>,
-
-    <\equation*>
-      \<bbb-E\><rsub|<wide|\<nu\>|~><rsub|L>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>\<leqslant\>2*C<rsub|s,q,m>+2*C<rsub|q>*\<cal-K\>.
-    </equation*>
-
-    Moreover <math|\<bbb-E\><rsub|\<nu\><rsub|L>>*\<varphi\>=<wide|\<varphi\>|\<bar\>><rsub|L>\<in\><around|[|-\<lambda\>*\<alpha\>/m<rsup|2>,0|]>>,
-    and <math|\<bbb-E\>*<around|\<langle\>|e,\<varphi\>|\<rangle\>><rsup|2>\<leqslant\>2*<around|\<langle\>|<around|\||e|\|>,C<rsub|per>*<around|\||e|\|>|\<rangle\>>+2*\<cal-K\>*<around|\<\|\|\>|e|\<\|\|\>><rsub|1><rsup|2>>
-    for Schwartz <math|e>, with <math|C<rsub|per>=<big|sum><rsub|n>C<around|(|\<cdot\>+n*L|)>\<geqslant\>C>,
-    which converges to <math|C> as <math|L\<to\>\<infty\>>.
-  </lemma>
-
-  <\proof>
-    Write <math|\<varphi\>=\<cal-W\><rsup|L><rsub|\<infty\>>+\<Xi\><rsup|L>>.
-    The lift of <math|\<cal-W\><rsup|L><rsub|\<infty\>>> is a stationary
-    Gaussian field with covariance <math|C<rsub|per>>. With
-    <math|\<cal-B\><rsub|s>> the positive, integrable, exponentially decaying
-    kernel of <math|<around|(|1-\<Delta\>|)><rsup|-s>> and
-    <math|<around|\<langle\>|x|\<rangle\>><rsup|-q>*<around|\<langle\>|y|\<rangle\>><rsup|-q>\<leqslant\><frac|1|2>*<around|(|<around|\<langle\>|x|\<rangle\>><rsup|-2*q>+<around|\<langle\>|y|\<rangle\>><rsup|-2*q>|)>>,
-    <math|\<bbb-E\><around|\<\|\|\>|<around|\<langle\>|x|\<rangle\>><rsup|-q>*\<cal-W\>|\<\|\|\>><rsub|H<rsup|-s>><rsup|2>\<leqslant\><big|int><around|\<langle\>|x|\<rangle\>><rsup|-2*q>*\<mathd\>x*<big|int>\<cal-B\><rsub|s><around|(|u|)>*C<rsub|per><around|(|u|)>*\<mathd\>u\<leqslant\>C<rsub|s,q,m>>,
-    uniformly in <math|L\<geqslant\>1>. For the remainder,
-    <math|\<bbb-E\><around|\<\|\|\>|<around|\<langle\>|x|\<rangle\>><rsup|-q>*\<Xi\>|\<\|\|\>><rsub|L<rsup|2>><rsup|2>\<leqslant\><big|int><around|\<langle\>|x|\<rangle\>><rsup|-2*q>*\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>*\<mathd\>x\<leqslant\>C<rsub|q>*\<cal-K\>>
-    by Lemma<nbsp><reference|ef:lem:coulomb>, and
-    <math|L<rsup|2>\<hookrightarrow\>H<rsup|-s>>. The same splitting gives
-    the bound on <math|<around|\<langle\>|e,\<varphi\>|\<rangle\>>>. For the
-    mean,<nbsp><eqref|ef:eq:ex-lift> with <math|\<xi\>=1>, the bridge having
-    mean zero, gives <math|\<bbb-E\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>=\<bbb-E\>*<around|\<langle\>|K*h,<wide|\<varphi\>|~><rsub|L>|\<rangle\>>=m<rsup|2>*<wide|\<varphi\>|\<bar\>><rsub|L>*<big|int>h>,
-    and <math|<around|\||F<rsup|L><rsub|t>|\|>\<leqslant\>g<rsup|L><rsub|t><around|(|\<cal-W\><rsup|L><rsub|t>|)>>
-    gives <math|m<rsup|2>*<around|\||<wide|\<varphi\>|\<bar\>><rsub|L>|\|>\<leqslant\>\<bbb-E\>*g<rsup|L><rsub|t><around|(|\<cal-W\><rsup|L><rsub|t>|)><around|(|0|)>=\<lambda\>*\<alpha\>>.
-  </proof>
-
-  <\lemma>
-    <dueto|Rooted tail of the free germ><label|ef:lem:ex-tail>Let
-    <math|T\<geqslant\>m<rsup|2>> and <math|L\<geqslant\>L<rsub|0>>. Then,
-    for every <math|z>,
-
-    <\equation*>
-      \<bbb-E\><around*|[|g<rsup|L><rsub|T><around|(|\<cal-W\><rsup|L><rsub|T>|)><around|(|z|)>*min
-      <around|(|1,\<varepsilon\><rsup|L><rsub|T><around|(|\<cal-W\><rsup|L><rsub|T>|)><around|(|z|)>|)>|]>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>,
-    </equation*>
-
-    with <math|C<rsub|1>> depending on <math|\<alpha\>,\<theta\>,\<lambda\>,m>
-    and on <math|\<rho\>> (through <math|K<rprime|'><rsub|\<theta\>>>). The
-    same holds on the plane, with <math|K<rsub|\<theta\>>> of
-    Lemma<nbsp><reference|ef:lem:damping> in place of
-    <math|K<rprime|'><rsub|\<theta\>>>; there <math|C<rsub|1>> does not
-    depend on <math|\<rho\>>.
-  </lemma>
-
-  <\proof>
-    Use <math|min <around|(|1,\<varepsilon\>|)>\<leqslant\>\<varepsilon\>>.
-    <em|Rooting.> The density <math|a<rsup|L><rsub|T>*e<rsup|\<alpha\>*\<cal-W\><rsub|T><around|(|z|)>>>
-    has mean one, and by the Cameron\UMartin formula, under it
-    <math|\<cal-W\><rsub|T>> has the law of
-    <math|\<cal-W\><rsub|T>+\<alpha\>*Q<rsup|L><rsub|T><around|(|\<cdot\>-z|)>>,
-    with <math|Q<rsup|L><rsub|T><around|(|\<cdot\>-z|)>\<leqslant\>Q<rsub|T><around|(|0|)>+c<rsub|m>>
-    by<nbsp><eqref|ef:eq:ex-kernel>. Since <math|\<frak-M\><rsub|T>> is
-    monotone and <math|\<frak-M\><rsub|T><around|(|y+c|)>=e<rsup|\<alpha\>*c>*\<frak-M\><rsub|T><around|(|y|)>>,
-    and <math|a<rsup|L><rsub|T>\<leqslant\>a<rsub|T>>, the left side is at
-    most <math|\<lambda\>*\<alpha\>*K<rprime|'><rsub|\<theta\>>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|T><around|(|0|)>+c<rsub|m>|)>>|)><rsup|\<theta\>>*\<bbb-E\><around|[|\<frak-M\><rsub|T><around|(|\<cal-W\><rsub|T>|)><around|(|z|)><rsup|\<theta\>>|]>>.
-
-    <em|Cells.> Cover the plane by cells <math|c> of side <math|T<rsup|-1/2>>
-    at distance <math|d<rsub|c>> from <math|z>. By subadditivity of
-    <math|x\<mapsto\>x<rsup|\<theta\>>>, <math|\<frak-M\><rsub|T><rsup|\<theta\>>\<leqslant\><big|sum><rsub|c>e<rsup|-\<theta\>*T*d<rsub|c><rsup|2>/64>*e<rsup|\<theta\>*\<alpha\>*sup<rsub|c>\<cal-W\><rsub|T>>>.
-    On a cell the canonical metric has bounded diameter
-    (Lemma<nbsp><reference|ef:lem:kernels>, item 4, uniformly on tori by
-    periodization), so Dudley's bound gives
-    <math|\<bbb-E\>*sup<rsub|c>\<cal-W\><rsub|T>\<leqslant\>C<rsub|0>>, and
-    Gaussian concentration<nbsp><cite|AT07> with maximal variance
-    <math|Q<rsup|L><rsub|T><around|(|0|)>> gives
-    <math|\<bbb-E\>*e<rsup|\<theta\>*\<alpha\>*sup<rsub|c>\<cal-W\><rsub|T>>\<leqslant\>e<rsup|\<theta\>*\<alpha\>*C<rsub|0>+\<theta\><rsup|2>*\<alpha\><rsup|2>*<around|(|Q<rsub|T><around|(|0|)>+c<rsub|m>|)>/2>>.
-    The sum over the cells is at most <math|C<rsub|\<theta\>>>.
-
-    <em|Collecting.> With <math|a<rsub|T>*e<rsup|\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>>=e<rsup|\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>>,
-    the left side is at most <math|C*T<rsup|-\<theta\>>*e<rsup|\<theta\>*<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>>*<around|(|T/m<rsup|2>|)><rsup|\<theta\>*<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>/8*\<pi\>>>
-    for <math|T\<geqslant\>m<rsup|2>>.
-  </proof>
-
-  The same computation with <math|\<theta\>=1> and without the minimum gives
-  <math|T<rsup|-1+\<alpha\><rsup|2>/4*\<pi\>>>, which decays only below
-  <math|4*\<pi\>>; the fractional power reaches the whole range, as in
-  Lemma<nbsp><reference|ef:lem:tail>, here rooted at the origin of the
-  resolution.
-
-  <\proposition>
-    <dueto|The force error, uniformly in the
-    volume><label|ef:prop:ex-error>For <math|L\<geqslant\>L<rsub|0>>,
-    <math|T\<geqslant\>m<rsup|2>> and continuous compactly supported
-    <math|h\<geqslant\>0>,
-
-    <\equation*>
-      0\<leqslant\>\<bbb-E\><rsub|\<nu\><rsub|L>>*<around|\<langle\>|\<cal-P\><rsub|L>*h,\<frak-e\><rsup|L><rsub|T>|\<rangle\>>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>*<big|int>h.
-    </equation*>
-  </proposition>
-
-  <\proof>
-    By (T2) and (T3), <math|0\<leqslant\>\<frak-e\><rsup|L><rsub|T>\<leqslant\>g<rsup|L><rsub|T><around|(|\<Phi\><rsub|T>|)>*min
-    <around|(|1,\<varepsilon\><rsup|L><rsub|T><around|(|\<Phi\><rsub|T>|)>|)>>
-    pointwise, since <math|t<rsub|0><around|(|L|)>=m<rsup|2>\<leqslant\>T>.
-    The map <math|y\<mapsto\>g<rsup|L><rsub|T><around|(|y|)><around|(|z|)>*min
-    <around|(|1,\<varepsilon\><rsup|L><rsub|T><around|(|y|)><around|(|z|)>|)>>
-    is nondecreasing in the field, a product of nonnegative nondecreasing
-    functionals, and <math|\<Phi\><rsup|L><rsub|T>\<leqslant\>\<cal-W\><rsup|L><rsub|T>>
-    by (T2). Take expectations, use stationarity and
-    Lemma<nbsp><reference|ef:lem:ex-tail>.
-  </proof>
-
-  <paragraph|Nelson's noise>The following proposition holds for every measure
-  with Hypothesis<nbsp><reference|ef:hyp:M>, on the plane or on a torus, and
-  does not involve the interaction. It was found in answer to the question
-  whether Nelson's noise has sub-Gaussian tails, and gives an alternative
-  route to moments and tightness at a fixed resolution. Put
-
-  <\equation*>
-    \<omega\><rsub|t>=K*\<Phi\><rsub|t>-J<rsub|t>*F<rsub|t>,<space|2em>\<frak-N\><rsub|t>=J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>*\<frak-b\><rsub|t>,<space|2em><around|\<langle\>|h,\<frak-N\><rsub|t>|\<rangle\>>=<around|\<langle\>|K*<around|(|1-J<rsub|t>|)><rsup|-1>*h,\<frak-b\><rsub|t>|\<rangle\>>,
-  </equation*>
-
-  with the bridge <math|\<frak-b\><rsub|t>> of covariance
-  <math|\<frak-C\><rsub|t>=Q<rsub|t>*<around|(|1-J<rsub|t>|)>>
-  (Section<nbsp><reference|ef:sec:filtering>).
-
-  <\proposition>
-    <dueto|Nelson's noise is sub-Gaussian at every
-    resolution><label|ef:prop:nelson>Assume
-    Hypothesis<nbsp><reference|ef:hyp:M>. <math|\<frak-N\><rsub|t>> is a
-    Gaussian field with covariance <math|\<cal-R\><rsub|t>=J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>*J<rsub|t>=K/<around|(|e<rsup|K/t>-1|)>>,
-    a functional of the bridge independent of <math|\<varphi\>>, and:
-
-    <\enumerate>
-      <item><math|\<omega\><rsub|t>=\<bbb-E\><around|[|\<frak-N\><rsub|t>\<mid\>\<cal-F\><rsub|t>|]>>.
-      Hence <math|\<bbb-E\>*\<Psi\><around|(|\<omega\><rsub|t>|)>\<leqslant\>\<bbb-E\>*\<Psi\><around|(|\<frak-N\><rsub|t>|)>>
-      for every convex <math|\<Psi\>> of finitely many pairings or of a
-      Hilbert norm; in particular <math|\<bbb-E\>*e<rsup|<around|\<langle\>|h,\<omega\><rsub|t>|\<rangle\>>>\<leqslant\>e<rsup|<around|\<langle\>|h,\<cal-R\><rsub|t>*h|\<rangle\>>/2>>,
-      and <math|\<omega\><rsub|t>> is smooth with sub-Gaussian local norms,
-      uniformly in <math|L> at fixed <math|t>.
-
-      <item><math|\<omega\><rsub|t>=K*\<psi\><rsub|t>-F<rsub|t>=\<bbb-E\><around|[|K*\<varphi\>\<mid\>\<cal-F\><rsub|t>|]>-F<rsub|t>>.
-      So, under Hypothesis<nbsp><reference|ef:hyp:M> and
-      <math|F<rsub|t>\<leqslant\>0> for all <math|t>, the observable
-      equation<nbsp><eqref|ef:eq:obs> is equivalent to the field equation at
-      every resolution, <math|\<omega\><rsub|t>=\<bbb-E\><around|[|K*\<varphi\>-\<frak-F\>\<mid\>\<cal-F\><rsub|t>|]>>,
-      <math|t\<gtr\>0>.
-
-      <item>If <math|F<rsub|t>\<leqslant\>0>, then
-      <math|\<Phi\><rsub|t>=K<rsup|-1>*\<omega\><rsub|t>-K<rsup|-1>*J<rsub|t><around|\||F<rsub|t>|\|>\<leqslant\>K<rsup|-1>*\<omega\><rsub|t>>;
-      if moreover <math|<around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<cal-W\><rsub|t>|)>>,
-      the last term has all moments, uniformly in <math|L>.
-    </enumerate>
-  </proposition>
-
-  <\proof>
-    By Lemma<nbsp><reference|ef:lem:conditional>,
-    <math|\<Phi\><rsub|t>=J<rsub|t>*\<varphi\>+\<frak-b\><rsub|t>> with
-    <math|\<frak-b\><rsub|t>> independent of <math|\<varphi\>>, so
-    <math|\<bbb-E\><around|[|\<frak-N\><rsub|t>\<mid\>\<cal-F\><rsub|t>|]>=J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>*<around|(|\<Phi\><rsub|t>-J<rsub|t>*\<psi\><rsub|t>|)>>
-    against Schwartz tests. Substitute <math|\<psi\><rsub|t>=\<Phi\><rsub|t>+C<rsub|t>*F<rsub|t>>,
-    <math|J<rsub|t>*\<frak-C\><rsub|t><rsup|-1>=K*<around|(|1-J<rsub|t>|)><rsup|-1>>
-    and <math|C<rsub|t>=K<rsup|-1>*<around|(|1-J<rsub|t>|)>>: this gives
-    <math|K*\<Phi\><rsub|t>-J<rsub|t>*F<rsub|t>>. The covariance of
-    <math|\<frak-N\><rsub|t>> is <math|K*J<rsub|t>*<around|(|1-J<rsub|t>|)><rsup|-1>=\<cal-R\><rsub|t>\<leqslant\>t*e<rsup|-K/2*t>>,
-    a smoothing multiplier, and the domination is conditional Jensen. For
-    item 2, <math|K*\<psi\><rsub|t>-F<rsub|t>=K*\<Phi\><rsub|t>+<around|(|K*C<rsub|t>-1|)>*F<rsub|t>=K*\<Phi\><rsub|t>-J<rsub|t>*F<rsub|t>>,
-    and<nbsp><eqref|ef:eq:obs> reads <math|F<rsub|t>=\<bbb-E\><around|[|\<frak-F\>\<mid\>\<cal-F\><rsub|t>|]>>.
-    For item 3, <math|K<rsup|-1>*J<rsub|t>> has a positive kernel.
-  </proof>
-
-  The identity and its convex domination hold intrinsically, for every
-  measure with Hypothesis<nbsp><reference|ef:hyp:M>; they need no passage to
-  the limit. The field equation of item 2 is a restatement of the observable
-  equation, not a new constraint, and does not identify the force by itself:
-  below, the force is identified by Proposition<nbsp><reference|ef:prop:ex-error>.
-  Combined with item 3 and the domination of the force by the free germ, the
-  noise gives a second proof of the moments of
-  Lemma<nbsp><reference|ef:lem:ex-moments> at a fixed resolution and of the
-  tightness of <math|\<Phi\><rsub|t>>. A variance bound
-  <math|\<bbb-E\>*<around|\<langle\>|e,\<varphi\>-\<psi\><rsub|t>|\<rangle\>><rsup|2>\<leqslant\><around|\<langle\>|e,C<rsub|t>*e|\<rangle\>>>,
-  by the Brascamp\ULieb inequality<nbsp><cite|BL76> for the convex posterior
-  of Proposition<nbsp><reference|ef:prop:effective> through
-  finite-dimensional approximations, would complete this to the terminal
-  field; we only outline it and do not use it. A sub-Gaussian bound on the
-  posterior fluctuation by Hargé's inequality for log-concave perturbations
-  of a Gaussian is plausible, but its infinite-dimensional version is not
-  checked and is not used.
-
-  <section|Compactness and the filtering of the
-  limit><label|ef:sec:ex-compact>
-
-  <\lemma>
-    <dueto|The lifted filtering><label|ef:lem:ex-lift>Let
-    <math|<wide|\<Phi\>|~><rsup|L>> and <math|<wide|\<varphi\>|~><rsub|L>> be
-    the periodic lifts of the torus filtering and field. Then
-    <math|<wide|\<Phi\>|~><rsup|L><rsub|t>=J<rsub|t>*<wide|\<varphi\>|~><rsub|L>+<wide|\<frak-b\>|~><rsup|L><rsub|t>>
-    with the plane operator <math|J<rsub|t>>, where
-    <math|<wide|\<frak-b\>|~><rsup|L>> is a centred Gaussian process,
-    independent of <math|<wide|\<varphi\>|~><rsub|L>>, whose covariance
-    kernels are the periodizations <math|<big|sum><rsub|n>\<frak-c\><rsub|s,t><around|(|\<cdot\>+n*L|)>>
-    of the plane kernels <math|\<frak-c\><rsub|s,t>> of
-    <math|Q<rsub|s>*<around|(|1-J<rsub|t>|)>>, <math|s\<leqslant\>t>. The
-    filtrations of <math|\<Phi\><rsup|L>> and of
-    <math|<wide|\<Phi\>|~><rsup|L>> coincide, and for Schwartz <math|h> and
-    bounded <math|\<cal-F\><rsup|L><rsub|t>>-measurable <math|\<xi\>>,
-
-    <\equation>
-      \<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>|]>=\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|C<rsub|t><rsup|-1>*h,<wide|\<varphi\>|~><rsub|L>-<wide|\<Phi\>|~><rsup|L><rsub|t>|\<rangle\>>|]>=\<bbb-E\><rsub|L><around|[|\<xi\>*<around|(|<around|\<langle\>|K*h,<wide|\<varphi\>|~><rsub|L>|\<rangle\>>-<around|\<langle\>|C<rsub|t><rsup|-1>*h,<wide|\<frak-b\>|~><rsup|L><rsub|t>|\<rangle\>>|)>|]>.<label|ef:eq:ex-lift>
-    </equation>
-  </lemma>
-
-  <\proof>
-    The torus filtering is <math|J<rsub|t>*\<varphi\>+\<frak-b\><rsup|L><rsub|t>>,
-    by<nbsp><eqref|ef:eq:filtering> on the torus; on periodic distributions
-    the plane heat semigroup acts as the torus one, and the lifted bridge has
-    the periodized covariance, by Poisson summation. The first identity is
-    <math|C<rsub|t><rsup|-1>*\<cal-P\><rsub|L>=\<cal-P\><rsub|L>*C<rsub|t><rsup|-1>>
-    and <math|\<psi\><rsub|t>=\<bbb-E\><around|[|\<varphi\>\<mid\>\<cal-F\><rsub|t>|]>>;
-    the second is <math|C<rsub|t><rsup|-1>*<around|(|1-J<rsub|t>|)>=K>.
-  </proof>
-
-  <\lemma>
-    <dueto|Tightness><label|ef:lem:ex-tight>For every <math|s\<gtr\>0> and
-    <math|q\<gtr\>1> the family <math|<around|{|<wide|\<nu\>|~><rsub|L>|}><rsub|L\<geqslant\>L<rsub|0>>>
-    is tight on <math|\<cal-H\><rsup|-s><rsub|q>>. Every limit point
-    <math|\<nu\>> (along a sequence <math|L<rsub|k>\<to\>\<infty\>>, by a
-    diagonal argument simultaneously for <math|s=q-1=1/j>,
-    <math|j\<in\>\<bbb-N\>>) is translation invariant, satisfies
-    <math|\<bbb-E\><rsub|\<nu\>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>\<leqslant\>liminf<rsub|k>\<bbb-E\><rsub|L<rsub|k>><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>>,
-    hence Hypothesis<nbsp><reference|ef:hyp:M>, and has mean
-    <math|<wide|\<varphi\>|\<bar\>>=lim<rsub|k><wide|\<varphi\>|\<bar\>><rsub|L<rsub|k>>>.
-  </lemma>
-
-  <\proof>
-    For <math|0\<less\>s<rsub|0>\<less\>s> and
-    <math|1\<less\>q<rsub|0>\<less\>q> the embedding
-    <math|\<cal-H\><rsup|-s<rsub|0>><rsub|q<rsub|0>>\<hookrightarrow\>\<cal-H\><rsup|-s><rsub|q>>
-    is compact, as in the <hlink|sine\UGordon full-space
-    account|sine-gordon-full-space.tm>, Section<nbsp>13.5;
-    Lemma<nbsp><reference|ef:lem:ex-moments> and Markov's inequality give
-    tightness. Each <math|<wide|\<nu\>|~><rsub|L>> is invariant under all
-    translations of <math|\<bbb-R\><rsup|2>>, and translations act
-    continuously. The norm is lower semicontinuous, and the means converge by
-    uniform integrability.
-  </proof>
-
-  <\lemma>
-    <dueto|Convergence of the filtered observations><label|ef:lem:ex-joint>Let
-    <math|<wide|\<nu\>|~><rsub|L<rsub|k>>\<to\>\<nu\>> on
-    <math|\<cal-H\><rsup|-s><rsub|q>>, and let <math|\<Phi\>> be the plane
-    filtering of <math|\<nu\>> (Definition<nbsp><reference|ef:def:filtering>).
-    For <math|0\<less\>\<tau\><rsub|1>\<less\>\<cdots\>\<less\>\<tau\><rsub|j>>
-    and finitely many pairings of the lifted bridge at resolutions among the
-    <math|\<tau\><rsub|i>> with Schwartz functions
-    <math|k<rsub|1>,\<ldots\>,k<rsub|l>> (the resolutions may include any
-    fixed <math|T>), the joint law of
-
-    <\equation*>
-      <around|(|<wide|\<varphi\>|~><rsub|L<rsub|k>>,<wide|\<Phi\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|1>>,\<ldots\>,<wide|\<Phi\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|j>>,<around|\<langle\>|k<rsub|1>,<wide|\<frak-b\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|1>>|\<rangle\>>,\<ldots\>,<around|\<langle\>|k<rsub|l>,<wide|\<frak-b\>|~><rsup|L<rsub|k>><rsub|\<tau\><rsub|j>>|\<rangle\>>|)>
-    </equation*>
-
-    on <math|\<cal-H\><rsup|-s><rsub|q>\<times\>C<rsup|1><rsub|loc><around|(|\<bbb-R\><rsup|2>|)><rsup|j>\<times\>\<bbb-R\><rsup|l>>
-    converges to the corresponding joint law for <math|\<nu\>> and its
-    bridge.
-  </lemma>
-
-  <\proof>
-    <math|J<rsub|s>> maps <math|\<cal-H\><rsup|-s><rsub|q>> continuously into
-    weighted <math|C<rsup|1>>, its kernel being Gaussian. The lifted bridge
-    is Gaussian, independent of the field, and its covariance kernels and
-    their derivatives converge locally uniformly to the plane kernels, the
-    image terms being <math|O<around|(|e<rsup|-c*L<rsup|2>*s>|)>>; the
-    covariances of the finitely many pairings with Schwartz tests converge by
-    Poisson summation, jointly with the kernels. By Kolmogorov's criterion,
-    uniformly in <math|L>, the law of the bridge converges in
-    <math|C<rsup|1><rsub|loc>> jointly with the pairings, the limit being
-    jointly Gaussian. Independence of field and bridge gives joint
-    convergence, and the limit is <math|J<rsub|s>*\<varphi\>+\<frak-b\><rsub|s>>
-    with <math|\<frak-b\>> independent of <math|\<varphi\>>: the plane
-    filtering of <math|\<nu\>>.
-  </proof>
-
-  So the limit of the filterings is the filtering of the limit, exactly in
-  law. All forces, forecasts and innovations of <math|\<nu\>> below are the
-  intrinsic objects of Part<nbsp><reference|part:observables> for
-  <math|\<nu\>>; they are never constructed as limits.
-
-  <\proposition>
-    <dueto|Passage of tested identities><label|ef:prop:ex-pass>Let
-    <math|\<xi\>> be a bounded continuous function of finitely many pairings
-    <math|<around|\<langle\>|\<Phi\><rsub|\<tau\><rsub|i>>,e<rsub|l>|\<rangle\>>>
-    with smooth compactly supported <math|e<rsub|l>>,
-    <math|\<tau\><rsub|i>\<leqslant\>t\<leqslant\>T>, and <math|h> smooth and
-    compactly supported. Along <math|L<rsub|k>>:
-
-    <\enumerate>
-      <item><math|\<bbb-E\><rsub|L<rsub|k>><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L<rsub|k>><rsub|T>|\<rangle\>>|]>\<to\>\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>>;
-
-      <item><math|\<bbb-E\><rsub|L<rsub|k>><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,g<rsup|L<rsub|k>><rsub|T><around|(|\<Phi\><rsup|L<rsub|k>><rsub|T>|)>|\<rangle\>>|]>\<to\>\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,g<rsub|T><around|(|\<Phi\><rsub|T>|)>|\<rangle\>>|]>>.
-    </enumerate>
-
-    The tests <math|e<rsub|l>> may be taken compactly supported: such
-    pairings still generate <math|\<cal-F\><rsub|t>>, since
-    <math|r\<mapsto\>\<Phi\><rsub|r>> is continuous.
-  </proposition>
-
-  <\proof>
-    <em|Item 1.> By<nbsp><eqref|ef:eq:ex-lift> the left side is
-    <math|\<bbb-E\><around|[|\<xi\>*<around|(|<around|\<langle\>|K*h,<wide|\<varphi\>|~>|\<rangle\>>-<around|\<langle\>|C<rsub|T><rsup|-1>*h,<wide|\<frak-b\>|~><rsub|T>|\<rangle\>>|)>|]>>.
-    The pairings of <math|\<Phi\><rsub|\<tau\><rsub|i>>> with compactly
-    supported tests are continuous on <math|C<rsup|0><rsub|loc>>,
-    <math|<around|\<langle\>|K*h,\<varphi\>|\<rangle\>>> is continuous on
-    <math|\<cal-H\><rsup|-s><rsub|q>>, and the bridge pairing with the
-    Schwartz function <math|C<rsub|T><rsup|-1>*h> at resolution <math|T> is
-    one of the variables of Lemma<nbsp><reference|ef:lem:ex-joint>, applied
-    with the resolutions <math|\<tau\><rsub|i>> and <math|T>. The integrand
-    is uniformly integrable, its second moment being bounded uniformly by
-    Lemma<nbsp><reference|ef:lem:ex-moments> and the Gaussian bridge. Its
-    limit is <math|\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|C<rsub|T><rsup|-1>*h,\<varphi\>-\<Phi\><rsub|T>|\<rangle\>>|]>=\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>>,
-    by<nbsp><eqref|ef:eq:force>.
-
-    <em|Item 2.> The integrand <math|\<xi\>*\<lambda\>*\<alpha\>*a<rsup|L><rsub|T>*<big|int>h*e<rsup|\<alpha\>*<wide|\<Phi\>|~><rsub|T>>>
-    is continuous on <math|C<rsup|0><rsub|loc>>,
-    <math|a<rsup|L><rsub|T>\<to\>a<rsub|T>>, and its second moment is at most
-    <math|<around|\<\|\|\>|\<xi\>|\<\|\|\>><rsub|\<infty\>><rsup|2>*<around|(|\<lambda\>*\<alpha\>|)><rsup|2>*<around|(|<big|int><around|\||h|\|>|)><rsup|2>*sup<rsub|x>\<bbb-E\>*a<rsub|T><rsup|2>*e<rsup|2*\<alpha\>*\<cal-W\><rsup|L><rsub|T><around|(|x|)>>\<leqslant\>C<around|(|T|)>>
-    uniformly in <math|L>, because <math|\<Phi\><rsup|L><rsub|T>\<leqslant\>\<cal-W\><rsup|L><rsub|T>>
-    by (T2) and<nbsp><eqref|ef:eq:ex-kernel>.
-  </proof>
-
-  <section|The limit points><label|ef:sec:ex-limit>
-
-  <\theorem>
-    <dueto|Sign, germ bound and moments of the
-    limit><label|ef:thm:ex-sign>Let <math|\<nu\>> be a limit point of
-    <math|<around|{|<wide|\<nu\>|~><rsub|L>|}>>. Then:
-
-    <\enumerate>
-      <item>for every <math|t\<gtr\>0>, almost surely,
-      <math|F<rsub|t>\<leqslant\>0>;
-
-      <item>the conclusions of Theorem<nbsp><reference|ef:thm:comparison>,
-      items 2 and 3, hold: <math|\<Xi\><rsub|t>> is nonpositive and
-      nonincreasing, its upper semicontinuous limit <math|\<Xi\>> with values
-      in <math|<around|[|-\<infty\>,0|]>> is locally integrable and equals
-      <math|\<varphi\>-\<cal-W\>>, <math|\<varphi\>\<leqslant\>\<cal-W\>> and
-      <math|\<Phi\><rsub|t>\<leqslant\>\<cal-W\><rsub|t>>;
-
-      <item>for every <math|t\<gtr\>0>, almost surely,
-      <math|0\<leqslant\><around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<Phi\><rsub|t>|)>>
-      as measures, so <math|-F<rsub|t>> has a density and
-      <math|\<frak-e\><rsub|t>\<geqslant\>0>;
-
-      <item><math|<around|\||F<rsub|t>|\|>\<leqslant\>g<rsub|t><around|(|\<cal-W\><rsub|t>|)>>,
-      <math|<around|\||\<Xi\><around|(|x|)>|\|>\<leqslant\>P<around|(|x|)>>
-      and <math|\<Xi\><rsub|T>-\<Xi\>\<leqslant\>P<rsub|T>> pointwise, with
-      <math|P> of<nbsp><eqref|ef:eq:coulomb> built on the innovation free
-      field of <math|\<nu\>>. Hence <math|sup<rsub|x>\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>>,
-      <math|\<Xi\>> is finite Lebesgue-almost everywhere and in
-      <math|L<rsup|2><rsub|loc>> almost surely, and
-      <math|-\<lambda\>*\<alpha\>/m<rsup|2>\<leqslant\><wide|\<varphi\>|\<bar\>>\<leqslant\>0>.
-    </enumerate>
-  </theorem>
-
-  <\proof>
-    <em|Item 1.> Let <math|\<xi\>\<geqslant\>0> and <math|h\<geqslant\>0> be
-    as in Proposition<nbsp><reference|ef:prop:ex-pass>. By (T2),
-    <math|\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>|]>\<leqslant\>0>,
-    and by Proposition<nbsp><reference|ef:prop:ex-pass>, item 1, this passes
-    to <math|\<nu\>>. A bounded <math|\<cal-F\><rsub|t>>-measurable
-    <math|\<xi\>\<geqslant\>0> is the limit in probability of uniformly
-    bounded continuous cylindrical <math|\<xi\><rsub|k>\<geqslant\>0>, since
-    <math|\<cal-F\><rsub|t>> is countably generated by such pairings (proof
-    of Theorem<nbsp><reference|ef:thm:comparison>), and
-    <math|<around|\<langle\>|h,F<rsub|t>|\<rangle\>>> is integrable by
-    Hypothesis<nbsp><reference|ef:hyp:M>; dominated convergence along a
-    subsequence gives <math|\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>\<leqslant\>0>,
-    so <math|<around|\<langle\>|h,F<rsub|t>|\<rangle\>>\<leqslant\>0> almost
-    surely, and a countable dense family of nonnegative tests gives
-    <math|F<rsub|t>\<leqslant\>0> as a measure.
-
-    <em|Item 2.> The proof of Theorem<nbsp><reference|ef:thm:comparison>,
-    items 2 and 3, uses only <math|F<rsub|r>\<leqslant\>0> for almost every
-    <math|r>, with a jointly measurable version, and
-    Proposition<nbsp><reference|ef:prop:innovation>.
-
-    <em|Item 3.> By (T2), <math|\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>+g<rsup|L><rsub|t><around|(|\<Phi\><rsup|L><rsub|t>|)>|\<rangle\>>|]>\<geqslant\>0>,
-    and both terms pass to <math|\<nu\>> by
-    Proposition<nbsp><reference|ef:prop:ex-pass>. With <math|\<xi\>=1>, item
-    2 of that proposition gives <math|\<bbb-E\><rsub|\<nu\>>*<around|\<langle\>|h,g<rsub|t><around|(|\<Phi\><rsub|t>|)>|\<rangle\>>\<less\>\<infty\>>,
-    so the extension to bounded <math|\<cal-F\><rsub|t>>-measurable
-    <math|\<xi\>> is the same as in item 1.
-
-    <em|Item 4.> By item 2, <math|g<rsub|t><around|(|\<Phi\><rsub|t>|)>\<leqslant\>g<rsub|t><around|(|\<cal-W\><rsub|t>|)>>;
-    then argue as in Lemma<nbsp><reference|ef:lem:coulomb>, item 2, with
-    Lemma<nbsp><reference|ef:lem:coulomb>, item 1, on the plane. The mean
-    bound is <math|m<rsup|2>*<around|\||<wide|\<varphi\>|\<bar\>>|\|>=\<bbb-E\><around|\||F<rsub|t>|\|><around|(|0|)>\<leqslant\>\<bbb-E\>*g<rsub|t><around|(|\<cal-W\><rsub|t>|)><around|(|0|)>=\<lambda\>*\<alpha\>>,
-    by Theorem<nbsp><reference|ef:thm:terminal> with <math|\<frak-o\>=1>.
-  </proof>
-
-  Hypothesis<nbsp><reference|ef:hyp:M> for the limit does not require the
-  chaos mass to have second moments: the scale potential is dominated
-  pointwise by <math|P>, which has finite second moments for every
-  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-
-  <\theorem>
-    <dueto|The observable equation for the limit><label|ef:thm:ex-obs>Let
-    <math|\<nu\>> be a limit point and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-    Then:
-
-    <\enumerate>
-      <item>for <math|T\<geqslant\>m<rsup|2>> and continuous compactly
-      supported <math|h\<geqslant\>0>, <math|0\<leqslant\>\<bbb-E\><rsub|\<nu\>>*<around|\<langle\>|h,\<frak-e\><rsub|T>|\<rangle\>>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>*<big|int>h>;
-
-      <item><math|\<nu\>> satisfies the observable
-      equation<nbsp><eqref|ef:eq:obs>.
-    </enumerate>
-  </theorem>
-
-  <\proof>
-    <em|Item 1.> For smooth <math|h>, Proposition<nbsp><reference|ef:prop:ex-pass>
-    with <math|\<xi\>=1> and Proposition<nbsp><reference|ef:prop:ex-error>
-    give <math|\<bbb-E\><rsub|\<nu\>>*<around|\<langle\>|h,\<frak-e\><rsub|T>|\<rangle\>>=lim<rsub|k>\<bbb-E\><rsub|L<rsub|k>>*<around|\<langle\>|\<cal-P\><rsub|L>*h,\<frak-e\><rsup|L<rsub|k>><rsub|T>|\<rangle\>>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>*<big|int>h>;
-    nonnegativity is Theorem<nbsp><reference|ef:thm:ex-sign>, item 3, and
-    continuous <math|h> follow by monotone approximation,
-    <math|\<frak-e\><rsub|T>> being a nonnegative measure.
-
-    <em|Item 2.> Let <math|t\<leqslant\>T>, <math|\<xi\>> bounded and
-    <math|\<cal-F\><rsub|t>>-measurable, <math|h> smooth and compactly
-    supported, and <math|\<chi\>\<geqslant\><around|\||h|\|>> continuous and
-    compactly supported. Since <math|\<frak-e\><rsub|T>\<geqslant\>0>,
-    <math|<around|\||\<bbb-E\><around|[|\<xi\>*<around|\<langle\>|h,\<frak-e\><rsub|T>|\<rangle\>>|]>|\|>\<leqslant\><around|\<\|\|\>|\<xi\>|\<\|\|\>><rsub|\<infty\>>*\<bbb-E\>*<around|\<langle\>|\<chi\>,\<frak-e\><rsub|T>|\<rangle\>>\<to\>0>.
-    This is the matching of Theorem<nbsp><reference|ef:thm:matching>, item 2.
-    The proof of item 2 <math|\<Rightarrow\>> item 1 there uses the
-    martingale property (Proposition<nbsp><reference|ef:prop:martingale>,
-    Hypothesis<nbsp><reference|ef:hyp:M> only) and
-    Lemma<nbsp><reference|ef:lem:germ>, whose proof uses
-    Hypothesis<nbsp><reference|ef:hyp:DS> only through
-    Theorem<nbsp><reference|ef:thm:comparison> and
-    Lemma<nbsp><reference|ef:lem:chaos>; both are available by
-    Theorem<nbsp><reference|ef:thm:ex-sign>, item 2.
-  </proof>
-
-  <paragraph|Remarks>The only dependence on <math|L> is through
-  <math|t<rsub|0><around|(|L|)>=m<rsup|2>> for <math|L\<geqslant\>L<rsub|0>>
-  and through <math|a<rsup|L><rsub|t>> and <math|Q<rsup|L><rsub|t>>,
-  controlled by<nbsp><eqref|ef:eq:ex-kernel>. At finite cutoff (T3) holds
-  only for <math|t\<leqslant\>n<rsup|2>>, and the decay of
-  Lemma<nbsp><reference|ef:lem:ex-tail> would need
-  <math|T\<leqslant\>n<rsup|2>>; taking <math|n\<to\>\<infty\>> first avoids
-  this. The pathwise sandwich need not pass to the limit: only the mean of
-  the force error does, and it is bounded uniformly in <math|L> by the
-  monotone free-field estimate, which needs only
-  <math|\<Phi\><rsub|T>\<leqslant\>\<cal-W\><rsub|T>> and the torus sandwich
-  at the single resolution <math|T>; rooting at the origin of the resolution
-  gives the rate <math|T<rsup|-\<theta\>*\<varpi\><rsub|0>>>. At scale
-  <math|T> the Dyson\USchwinger equation is the identity
-  <math|\<bbb-E\><around|[|\<frak-o\>*<around|\<langle\>|h,F<rsub|T>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>
-  of Theorem<nbsp><reference|ef:thm:terminal>, valid for every measure with
-  Hypothesis<nbsp><reference|ef:hyp:M>; the germ enters through the
-  identity<nbsp><eqref|ef:eq:germ> for its forecast, which passes to the
-  limit by Proposition<nbsp><reference|ef:prop:ex-pass>, item 2. The
-  mollified Hypothesis<nbsp><reference|ef:hyp:DS> is a different statement, a
-  limit after the average in <math|\<varphi\>> alone; it is treated next.
-
-  <\proposition>
-    <dueto|Dyson\USchwinger equation with the intrinsic Wick
-    exponential><label|ef:prop:ex-ds>Let <math|\<nu\>> satisfy
-    Hypothesis<nbsp><reference|ef:hyp:M>, <math|F<rsub|t>\<leqslant\>0> for
-    all <math|t>, and<nbsp><eqref|ef:eq:obs>. Then, for every cylindrical
-    <math|\<frak-G\>> and smooth compactly supported <math|h>,
-
-    <\equation*>
-      \<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><rsub|\<nu\>><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>-\<mathD\><rsub|h>*\<frak-G\><around|(|\<varphi\>|)>|]>=\<bbb-E\><rsub|\<nu\>><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>.
-    </equation*>
-
-    In particular this holds for every limit point.
-  </proposition>
-
-  <\proof>
-    Write <math|\<frak-G\><around|(|\<varphi\>|)>=u<around|(|<around|\<langle\>|\<varphi\>,e<rsub|1>|\<rangle\>>,\<ldots\>,<around|\<langle\>|\<varphi\>,e<rsub|k>|\<rangle\>>|)>>
-    and take the observable <math|\<frak-o\>=\<frak-G\><around|(|\<Phi\><rsub|t>|)>>.
-    By Theorem<nbsp><reference|ef:thm:terminal>,
-    <math|\<bbb-E\><around|[|\<frak-G\><around|(|\<Phi\><rsub|t>|)>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\><rsub|t>|)>>
-    with <math|\<frak-G\><rsub|t><around|(|\<varphi\>|)>=\<bbb-E\><rsub|\<frak-b\>>*u<around|(|<around|\<langle\>|\<varphi\>,J<rsub|t>*e<rsub|i>|\<rangle\>>+<around|\<langle\>|\<frak-b\><rsub|t>,e<rsub|i>|\<rangle\>>|)>>.
-    As <math|t\<to\>\<infty\>>, <math|J<rsub|t>*e<rsub|i>\<to\>e<rsub|i>> in
-    <math|\<cal-S\>>, <math|<math-up|Var><around|\<langle\>|\<frak-b\><rsub|t>,e<rsub|i>|\<rangle\>>=<around|\<langle\>|e<rsub|i>,Q<rsub|t>*<around|(|1-J<rsub|t>|)>*e<rsub|i>|\<rangle\>>\<to\>0>
-    and <math|\<mathD\><rsub|h>*\<frak-G\><rsub|t>=\<bbb-E\><rsub|\<frak-b\>><big|sum><rsub|i>\<partial\><rsub|i>*u<around|(|\<ldots\>|)>*<around|\<langle\>|J<rsub|t>*h,e<rsub|i>|\<rangle\>>>,
-    so <math|\<frak-G\><rsub|t>\<to\>\<frak-G\>> and
-    <math|\<mathD\><rsub|h>*\<frak-G\><rsub|t>\<to\>\<mathD\><rsub|h>*\<frak-G\>>
-    boundedly and pointwise, and dominated convergence with
-    <math|\<bbb-E\><around|\||<around|\<langle\>|h,K*\<varphi\>|\<rangle\>>|\|>\<less\>\<infty\>>
-    gives <math|\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\><rsub|t>|)>\<to\>\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>.
-    On the other hand, by<nbsp><eqref|ef:eq:obs>,
-    <math|\<bbb-E\><around|[|\<frak-G\><around|(|\<Phi\><rsub|t>|)>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>=\<bbb-E\><around|[|\<frak-G\><around|(|\<Phi\><rsub|t>|)>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>>,
-    which tends to <math|\<bbb-E\><around|[|\<frak-G\><around|(|\<varphi\>|)>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>>,
-    since <math|\<Phi\><rsub|t>\<to\>\<varphi\>> almost surely in
-    <math|\<cal-S\><rprime|'>>, <math|u> is bounded and continuous, and
-    <math|<around|\||<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|\|>\<leqslant\>\<lambda\>*\<alpha\>*<around|\<langle\>|<around|\||h|\|>,\<cal-M\>|\<rangle\>>>
-    is integrable.
-  </proof>
-
-  This is the Dyson\USchwinger equation <math|K*\<varphi\>+\<lambda\>*\<alpha\>*:e<rsup|\<alpha\>*\<varphi\>>:=\<eta\>>
-  in averaged form, with <math|:e<rsup|\<alpha\>*\<varphi\>>:=e<rsup|\<alpha\>*\<Xi\>>*\<cal-M\><around|(|\<cal-W\>|)>>,
-  the Wick exponential relative to the innovation free field.
-  Hypothesis<nbsp><reference|ef:hyp:DS> asks in addition that this object be
-  the limit, after the average, of the mollified Wick exponentials of
-  <math|\<varphi\>>. Let <math|\<rho\>,\<rho\><rsub|n>,c<rsub|n>,F<rsub|n>>
-  be as in Fact<nbsp><reference|ef:fact:gmc> and
-  Hypothesis<nbsp><reference|ef:hyp:DS>, and
-  <math|\<cal-M\><rsub|n>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<cal-W\>-\<alpha\><rsup|2>*c<rsub|n>/2>*\<mathd\>x>
-  the mollified chaos of the innovation free field. For <math|\<nu\>> as in
-  Proposition<nbsp><reference|ef:prop:ex-ds> with
-  <math|\<Xi\>\<in\>L<rsup|1><rsub|loc>>, <math|\<rho\><rsub|n>\<ast\>\<Xi\>>
-  is continuous, finite and nonpositive, and
-
-  <\equation>
-    <around|\<langle\>|h,F<rsub|n><around|(|\<varphi\>|)>|\<rangle\>>=-\<lambda\>*\<alpha\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>,\<cal-M\><rsub|n>|\<rangle\>>,<space|2em>\<bbb-E\><rsub|\<nu\>>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<varphi\><around|(|0|)>>\<leqslant\>e<rsup|\<alpha\><rsup|2>*c<rsub|n>/2>.<label|ef:eq:ex-mollified>
-  </equation>
-
-  <\lemma>
-    <dueto|Upper half><label|ef:lem:ex-upper>In this setting, for
-    <math|\<frak-G\>\<geqslant\>0> bounded measurable and
-    <math|h\<geqslant\>0> continuous and compactly supported,
-    <math|limsup<rsub|n>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>,\<cal-M\><rsub|n>|\<rangle\>>|]>\<leqslant\>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|h*e<rsup|\<alpha\>*\<Xi\>>,\<cal-M\>|\<rangle\>>|]>>,
-    for every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-  </lemma>
-
-  <\proof>
-    <math|\<Xi\>\<leqslant\>\<Xi\><rsub|T>> gives
-    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>\<leqslant\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>>;
-    since <math|\<Xi\><rsub|T>> is continuous,
-    <math|<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>,\<cal-M\><rsub|n>|\<rangle\>>\<to\><around|\<langle\>|h*e<rsup|\<alpha\>*\<Xi\><rsub|T>>,\<cal-M\>|\<rangle\>>>
-    in <math|L<rsup|1>>, by the first step of the proof of
-    Theorem<nbsp><reference|ef:thm:dpd>. Then let <math|T\<to\>\<infty\>>:
-    <math|e<rsup|\<alpha\>*\<Xi\><rsub|T>>\<downarrow\>e<rsup|\<alpha\>*\<Xi\>>>,
-    with the integrable bound <math|<around|\<\|\|\>|h|\<\|\|\>><rsub|\<infty\>>*\<cal-M\><around|(|A|)>>.
-  </proof>
-
-  <\proposition>
-    <dueto|Hypothesis<nbsp><reference|ef:hyp:DS> below
-    <math|4*\<pi\>>><label|ef:prop:ex-below>Let
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>4*\<pi\>> and <math|\<nu\>> as in
-    Proposition<nbsp><reference|ef:prop:ex-ds>, for instance a limit point.
-    Then <math|\<nu\>> satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for
-    every mollifier <math|\<rho\>>, with <math|\<ell\><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>.
-  </proposition>
-
-  <\proof>
-    By linearity (<math|\<frak-G\>=<around|(|\<frak-G\>+c|)>-c>,
-    <math|h=<around|(|h+c*\<chi\>|)>-c*\<chi\>> with smooth
-    <math|\<chi\>\<geqslant\>0> equal to one on the support of <math|h>) it
-    suffices to treat <math|\<frak-G\>\<geqslant\>0> bounded and
-    <math|h\<geqslant\>0>; let <math|A> contain the supports of all
-    <math|\<rho\><rsub|n>\<ast\>h>. By<nbsp><eqref|ef:eq:ex-mollified> and
-    Proposition<nbsp><reference|ef:prop:ex-ds> it suffices to show
-    <math|\<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>\<to\>\<bbb-E\><around|[|\<frak-G\>*X|]>>,
-    with <math|X<rsub|n>=<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>,\<cal-M\><rsub|n>|\<rangle\>>>
-    and <math|X=<around|\<langle\>|h*e<rsup|\<alpha\>*\<Xi\>>,\<cal-M\>|\<rangle\>>>.
-    The upper half is Lemma<nbsp><reference|ef:lem:ex-upper>. For the lower
-    half,<nbsp><eqref|ef:eq:obs> and<nbsp><eqref|ef:eq:chaos-forecast> give
-    <math|<around|\||F<rsub|r>|\|>\<leqslant\>g<rsub|r><around|(|\<cal-W\><rsub|r>|)>>
-    as measures for almost every <math|r> (proof of
-    Lemma<nbsp><reference|ef:lem:L2>), hence
-    <math|\<Xi\>\<geqslant\>\<Xi\><rsub|T>-P<rsub|T>> and
-    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>\<geqslant\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>*<around|(|1-\<alpha\>*\<rho\><rsub|n>\<ast\>P<rsub|T>|)>>.
-    Since <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>\<leqslant\>1>,
-
-    <\equation*>
-      \<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>\<geqslant\>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>,\<cal-M\><rsub|n>|\<rangle\>>|]>-\<alpha\>*<around|\<\|\|\>|\<frak-G\>|\<\|\|\>><rsub|\<infty\>>*<around|\<\|\|\>|h|\<\|\|\>><rsub|\<infty\>>*<big|int><rsub|A>\<bbb-E\><around*|[|<around|(|\<rho\><rsub|n>\<ast\>P<rsub|T>|)><around|(|x|)>*<frac|\<mathd\>\<cal-M\><rsub|n>|\<mathd\>x><around|(|x|)>|]>*\<mathd\>x.
-    </equation*>
-
-    Since <math|<math-up|Cov><around|(|\<cal-W\><rsub|r><around|(|z|)>,\<rho\><rsub|n>\<ast\>\<cal-W\><around|(|x|)>|)>=<around|(|Q<rsub|r>*\<rho\><rsub|n>|)><around|(|z-x|)>\<leqslant\>Q<rsub|r><around|(|0|)>>,
-    <math|\<bbb-E\><around|[|a<rsub|r>*e<rsup|\<alpha\>*\<cal-W\><rsub|r><around|(|z|)>>*\<mathd\>\<cal-M\><rsub|n>/\<mathd\>x|]>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>>,
-    and by Tonelli's theorem the last expectation is at most
-    <math|\<pi\><rsub|T>=\<lambda\>*\<alpha\>*<big|int><rsub|T><rsup|\<infty\>>r<rsup|-2>*e<rsup|\<alpha\><rsup|2>*Q<rsub|r><around|(|0|)>>*\<mathd\>r>,
-    which is finite and tends to zero, uniformly in <math|n> and in
-    <math|\<rho\>>, exactly when <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>.
-    Let <math|n\<to\>\<infty\>>, the first term converging as in
-    Lemma<nbsp><reference|ef:lem:ex-upper>, then <math|T\<to\>\<infty\>>.
-  </proof>
-
-  In the range <math|4*\<pi\>\<leqslant\>\<alpha\><rsup|2>\<less\>8*\<pi\>>
-  the bound <math|\<pi\><rsub|T>> is the undamped Coulomb energy and
-  diverges; as in Part<nbsp><reference|part:plane>, a fractional moment with
-  the damping replaces it. Let <math|\<rho\>> be any mollifier as in
-  Fact<nbsp><reference|ef:fact:gmc>, with support in <math|B<rsub|R>>, and
-  <math|\<varsigma\><rsub|\<rho\>>=max <around|(|1,2*R|)>> (not to be
-  confused with <math|L<rsub|\<rho\>>=max <around|(|1,4*R|)>> of
-  Lemma<nbsp><reference|ef:lem:kernels-torus>). For a point <math|x> and
-  <math|n\<geqslant\>1> let <math|<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>>
-  have density <math|D<rsub|n><around|(|x|)>=\<mathd\>\<cal-M\><rsub|n>/\<mathd\>x<around|(|x|)>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<cal-W\><around|(|x|)>-\<alpha\><rsup|2>*c<rsub|n>/2>>
-  with respect to <math|\<bbb-P\>>: a Palm-type rooting at a point of the
-  mollified chaos, over all scales. Put <math|Y<rsup|n><rsub|T><around|(|x|)>=\<alpha\>*\<rho\><rsub|n>\<ast\><around|(|\<Xi\><rsub|T>-\<Xi\>|)><around|(|x|)>\<in\><around|[|0,\<infty\>|]>>,
-  and, for a continuous field <math|y>,
-
-  <\equation>
-    \<frak-D\><rsup|n><rsub|T><around|[|y|]><around|(|x|)>=\<lambda\>*a<rsub|T>*<big|int>e<rsup|\<alpha\>*y<around|(|w|)>>*<big|int><rsub|T><rsup|\<infty\>>\<kappa\><rsup|n><rsub|s><around|(|w-x|)>*\<bbb-M\><rsub|T,s><around|(|w|)>*\<mathd\>s*\<mathd\>w,<space|2em>\<kappa\><rsup|n><rsub|s><around|(|u|)>=\<alpha\><rsup|2>*<around|(|\<rho\><rsub|n>\<ast\><wide|Q|\<dot\>><rsub|s>|)><around|(|u|)>*e<rsup|\<alpha\><rsup|2>*<around|(|<around|(|Q<rsub|s>-Q<rsub|T>|)>\<ast\>\<rho\><rsub|n>|)><around|(|u|)>>,<label|ef:eq:ex-palm-D>
-  </equation>
-
-  with <math|\<bbb-M\><rsub|T,s>=e<rsup|\<alpha\>*<wide|X|~><rsub|s>-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|T>|)><around|(|0|)>/2>>
-  built on a centred Gaussian process <math|<wide|X|~>> with covariance
-  <math|Q<rsub|s\<wedge\>s<rprime|'>>-Q<rsub|T>>,
-  <math|s,s<rprime|'>\<geqslant\>T>. We always use a version of
-  <math|<wide|X|~>> continuous in <math|<around|(|s,w|)>>, so that the
-  suprema over blocks and the frozen functional below are measurable.
-
-  <\lemma>
-    <dueto|Palm fractional moment><label|ef:lem:ex-palm>Let
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, <math|\<nu\>> as in
-    Proposition<nbsp><reference|ef:prop:ex-ds>, <math|T\<geqslant\>m<rsup|2>>
-    and <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>>. Then, for
-    every <math|x>:
-
-    <\enumerate>
-      <item><math|<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>>-almost surely,
-      <math|Y<rsup|n><rsub|T><around|(|x|)>\<leqslant\>\<frak-D\><rsup|n><rsub|T><around|[|\<Phi\><rsub|T>|]><around|(|x|)>>,
-      where under <math|<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>> the
-      process <math|<wide|X|~>> in<nbsp><eqref|ef:eq:ex-palm-D> is the
-      Gaussian process above, independent of <math|\<cal-F\><rsub|T>>;
-
-      <item>for every continuous <math|y>,
-      <math|\<bbb-E\><around|[|\<frak-D\><rsup|n><rsub|T><around|[|y|]><around|(|x|)><rsup|\<theta\>>|]>\<leqslant\>K<rprime|''>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>*\<frak-M\><rsub|T><around|(|y|)><around|(|x|)>|)><rsup|\<theta\>>>,
-      and hence <math|<wide|\<bbb-E\>|~><rsup|<around|(|x|)>,n><around|[|\<frak-D\><rsup|n><rsub|T><around|[|\<Phi\><rsub|T>|]><around|(|x|)><rsup|\<theta\>>\<mid\>\<cal-F\><rsub|T>|]>\<leqslant\>K<rprime|''>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>*\<frak-M\><rsub|T><around|(|\<Phi\><rsub|T>|)><around|(|x|)>|)><rsup|\<theta\>>>,
-      with <math|K<rprime|''>> depending on
-      <math|\<alpha\>,\<theta\>,R,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>
-      only, not on <math|n,x,T,\<lambda\>,m>;
-
-      <item><math|<wide|\<bbb-E\>|~><rsup|<around|(|x|)>,n><around|[|min
-      <around|(|1,Y<rsup|n><rsub|T><around|(|x|)>|)>|]>\<leqslant\>C<rsub|2>*<around|(|T/m<rsup|2>|)><rsup|-\<theta\>*\<varpi\><rsub|0>>>,
-      with <math|C<rsub|2>=C*<around|(|\<lambda\>/m<rsup|2>|)><rsup|\<theta\>>>
-      and <math|C> depending on <math|\<alpha\>,\<theta\>,R,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>;
-      equivalently a bound <math|C<rsub|2><rprime|'>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>>
-      with <math|C<rsub|2><rprime|'>=C<rsub|2>*m<rsup|2*\<theta\>*\<varpi\><rsub|0>>>.
-    </enumerate>
-  </lemma>
-
-  <\proof>
-    <em|Item 1.> By Propositions<nbsp><reference|ef:prop:forward>
-    and<nbsp><reference|ef:prop:innovation>,
-    <math|\<rho\><rsub|n>\<ast\>\<cal-W\><around|(|x|)>=<big|int><rsub|0><rsup|\<infty\>><around|\<langle\>|\<eta\><rsub|u>,\<mathd\>B<rsub|u>|\<rangle\>>>
-    with the deterministic integrand <math|\<eta\><rsub|u>=\<Sigma\><rsub|u>*\<rho\><rsub|n><around|(|\<cdot\>-x|)>>,
-    <math|<big|int><rsub|0><rsup|\<infty\>><around|\<\|\|\>|\<eta\><rsub|u>|\<\|\|\>><rsub|L<rsup|2>><rsup|2>*\<mathd\>u=c<rsub|n>\<less\>\<infty\>>,
-    so <math|D<rsub|n><around|(|x|)>> is the terminal value of an exponential
-    martingale bounded in <math|L<rsup|2>>. By Girsanov's theorem (on
-    finitely many coordinates, then Lévy's characterization),
-    <math|<wide|B|~><rsub|s>=B<rsub|s>-\<alpha\>*<big|int><rsub|0><rsup|s>\<eta\><rsub|u>*\<mathd\>u>
-    is a cylindrical Brownian motion of <math|<around|(|\<cal-F\><rsub|s>|)>>
-    under <math|<wide|\<bbb-P\>|~>=<wide|\<bbb-P\>|~><rsup|<around|(|x|)>,n>>,
-    and <math|\<cal-W\><rsub|s>-\<cal-W\><rsub|T>=<wide|X|~><rsub|s>+\<alpha\>*<around|(|<around|(|Q<rsub|s>-Q<rsub|T>|)>\<ast\>\<rho\><rsub|n>|)><around|(|\<cdot\>-x|)>>
-    with <math|<wide|X|~><rsub|s>=<big|int><rsub|T><rsup|s>\<Sigma\><rsub|u>*\<mathd\><wide|B|~><rsub|u>>,
-    which has the stated law and is independent of <math|\<cal-F\><rsub|T>>.
-    By<nbsp><eqref|ef:eq:Xi>, the sign and
-    Theorem<nbsp><reference|ef:thm:comparison> (with a jointly measurable
-    version of <math|F<rsub|r>>), monotone convergence and Tonelli's theorem
-    give <math|Y<rsup|n><rsub|T><around|(|x|)>=\<alpha\>*<big|int><rsub|T><rsup|\<infty\>><big|int><around|(|\<rho\><rsub|n>\<ast\><wide|Q|\<dot\>><rsub|s>|)><around|(|w-x|)>*<around|\||F<rsub|s>|\|><around|(|w|)>*\<mathd\>w*\<mathd\>s>.
-    By Proposition<nbsp><reference|ef:prop:plane-error>, item 1, valid under
-    the sign by Proposition<nbsp><reference|ef:prop:Ow>, item 1,
-    <math|<around|\||F<rsub|s>|\|>\<leqslant\>g<rsub|s><around|(|\<Phi\><rsub|s>|)>>
-    almost surely for almost every <math|s>, hence also
-    <math|<wide|\<bbb-P\>|~>>-almost surely, since
-    <math|<wide|\<bbb-P\>|~>\<ll\>\<bbb-P\>>. The forward equation and
-    <math|<wide|Q|\<dot\>><rsub|u>*F<rsub|u>\<leqslant\>0> give
-    <math|\<Phi\><rsub|s>\<leqslant\>\<Phi\><rsub|T>+\<cal-W\><rsub|s>-\<cal-W\><rsub|T>>
-    for <math|s\<geqslant\>T>; with <math|a<rsub|s>=a<rsub|T>*e<rsup|-\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|T>|)><around|(|0|)>/2>>
-    this is <math|<around|\||F<rsub|s>|\|><around|(|w|)>\<leqslant\>\<lambda\>*\<alpha\>*a<rsub|T>*e<rsup|\<alpha\>*\<Phi\><rsub|T><around|(|w|)>>*e<rsup|\<alpha\><rsup|2>*<around|(|<around|(|Q<rsub|s>-Q<rsub|T>|)>\<ast\>\<rho\><rsub|n>|)><around|(|w-x|)>>*\<bbb-M\><rsub|T,s><around|(|w|)>>,
-    and inserting it gives item 1.
-
-    <em|Kernel bounds.> Write <math|t=T>,
-    <math|N=n<rsup|2>/t\<geqslant\>\<varsigma\><rsub|\<rho\>><rsup|2>>,
-    <math|r<rsub|\<ast\>>=\<varsigma\><rsub|\<rho\>>/n\<leqslant\>t<rsup|-1/2>>
-    and <math|S<rsub|j>=<around|[|2<rsup|j>*t,2<rsup|j+1>*t|)>>; constants
-    <math|C> depend on <math|\<alpha\>,\<theta\>,R,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>
-    only. The kernels <math|<wide|Q|\<dot\>><rsub|s><around|(|u|)>=<around|(|4*\<pi\>*s|)><rsup|-1>*e<rsup|-m<rsup|2>/s>*e<rsup|-s*<around|\||u|\|><rsup|2>/4>>
-    and <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>> are radially
-    nonincreasing, <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
-    <around|(|s/t|)>> and <math|<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u|)>\<leqslant\>C<rsub|t><around|(|u|)>>
-    (Lemma<nbsp><reference|ef:lem:kernel-facts>). Away from the root, for
-    <math|<around|\||u|\|>\<geqslant\>2*R/n>, in particular for
-    <math|<around|\||u|\|>\<geqslant\>r<rsub|\<ast\>>>, every <math|v> in the
-    support of <math|\<rho\><rsub|n>> has
-    <math|<around|\||u-v|\|>\<geqslant\><around|\||u|\|>/2>, so
-    <math|\<kappa\><rsup|n><rsub|s><around|(|u|)>\<leqslant\>\<kappa\><rsub|s><around|(|u/2|)>=\<alpha\><rsup|2>*<wide|Q|\<dot\>><rsub|s><around|(|u/2|)>*e<rsup|\<alpha\><rsup|2>*<around|(|Q<rsub|s>-Q<rsub|t>|)><around|(|u/2|)>>>,
-    and Lemma<nbsp><reference|ef:lem:kernels>, item 1, gives
-
-    <\equation>
-      <big|int><rsub|S<rsub|j>>\<kappa\><rsub|s><around|(|u/2|)>*\<mathd\>s\<leqslant\>C*min
-      <around|(|2<rsup|j>,1+16/<around|(|t*<around|\||u|\|><rsup|2>|)>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*t*<around|\||u|\|><rsup|2>/16>.<label|ef:eq:ex-K1>
-    </equation>
-
-    For <math|<around|\||u|\|>\<geqslant\>t<rsup|-1/2>>, summing over
-    <math|j> with <math|<big|sum><rsub|j\<geqslant\>0>e<rsup|-2<rsup|j>*z>\<leqslant\>C*e<rsup|-z>>
-    for <math|z=t<around|\||u|\|><rsup|2>/16\<geqslant\>1/16> gives
-    <math|<big|int><rsub|t><rsup|\<infty\>>\<kappa\><rsup|n><rsub|s><around|(|u|)>*\<mathd\>s\<leqslant\>C*e<rsup|-t*<around|\||u|\|><rsup|2>/16>>.
-    Near the root, for every <math|u>, <math|<around|(|\<rho\><rsub|n>\<ast\><wide|Q|\<dot\>><rsub|s>|)><around|(|u|)>\<leqslant\>min
-    <around|(|<around|(|4*\<pi\>*s|)><rsup|-1>,<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>*n<rsup|2>*s<rsup|-2>|)>>
-    and <math|<around|(|<around|(|Q<rsub|s>-Q<rsub|t>|)>\<ast\>\<rho\><rsub|n>|)><around|(|u|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*log
-    <around|(|min <around|(|s,n<rsup|2>|)>/t|)>+<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|\<infty\>>>,
-    so
-
-    <\equation>
-      <big|int><rsub|S<rsub|j>>\<kappa\><rsup|n><rsub|s><around|(|u|)>*\<mathd\>s\<leqslant\>C*min
-      <around|(|1,N*2<rsup|-j>|)>*min <around|(|2<rsup|j>,N|)><rsup|\<gamma\>>.<label|ef:eq:ex-K2>
-    </equation>
-
-    <em|Item 2.> Fix <math|x> and <math|y> with
-    <math|\<frak-M\>=\<frak-M\><rsub|t><around|(|y|)><around|(|x|)>\<less\>\<infty\>>.
-    Split the <math|w>-integral into the inner ball
-    <math|B<rsub|\<ast\>>=B<rsub|r<rsub|\<ast\>>><around|(|x|)>>, the pieces
-    <math|A<rsub|k><rprime|'>=<around|{|r<rsub|k+1>\<leqslant\><around|\||w-x|\|>\<less\>r<rsub|k>|}>\<setminus\>B<rsub|\<ast\>>>,
-    <math|r<rsub|k>=2<rsup|-k>*t<rsup|-1/2>>, and the cells of side
-    <math|t<rsup|-1/2>> outside <math|B<rsub|r<rsub|0>><around|(|x|)>>, and
-    the <math|s>-integral into the blocks <math|S<rsub|j>>; by subadditivity
-    of <math|z\<mapsto\>z<rsup|\<theta\>>> it suffices to bound the
-    <math|\<theta\>>-moment of each piece, bounding on a piece
-    <math|\<frak-U\>> the double integral by
-    <math|sup<rsub|\<frak-U\>>e<rsup|\<alpha\>*y>> times
-    <math|sup<rsub|u\<in\>\<frak-U\>-x><big|int><rsub|S<rsub|j>>\<kappa\><rsup|n><rsub|s><around|(|u|)>*\<mathd\>s>
-    times <math|<big|int><rsub|\<frak-U\>>sup<rsub|S<rsub|j>>\<bbb-M\><rsub|t,s>>.
-    On balls of radius at most <math|t<rsup|-1/2>> around <math|x>,
-    <math|e<rsup|\<alpha\>*y>\<leqslant\>e<rsup|1/64>*\<frak-M\>>, and the
-    ball lemma, Lemma<nbsp><reference|ef:lem:ball>, applies verbatim, the
-    fluctuation being the unmollified one. Put
-    <math|b=\<theta\>*\<gamma\>*<around|(|1+p*\<theta\>|)>/2>, so that
-    <math|\<theta\>-b=\<theta\>*\<varpi\>\<gtr\>0>. On the inner ball
-    <math|<around|(|t*r<rsub|\<ast\>><rsup|2>|)><rsup|-1>=N/\<varsigma\><rsub|\<rho\>><rsup|2>>,
-    and by<nbsp><eqref|ef:eq:ex-K2> the block <math|j> contributes at most
-    <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>*N<rsup|-\<theta\>>*min
-    <around|(|1,N*2<rsup|-j>|)><rsup|\<theta\>>*min
-    <around|(|2<rsup|j>,N|)><rsup|b>>; the sum over <math|j> is at most
-    <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>*N<rsup|-\<theta\>*\<varpi\>>\<leqslant\>C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>;
-    this piece contains all resolutions <math|s\<gtr\>n<rsup|2>> at the root.
-    On <math|A<rsub|k><rprime|'>>, <math|<around|\||u|\|>\<geqslant\>max
-    <around|(|r<rsub|k+1>,r<rsub|\<ast\>>|)>>, and<nbsp><eqref|ef:eq:ex-K1>
-    gives <math|<big|int><rsub|S<rsub|j>>\<kappa\><rsup|n><rsub|s>\<leqslant\>C*min
-    <around|(|2<rsup|j>,4<rsup|k>|)><rsup|\<gamma\>>*e<rsup|-2<rsup|j>*4<rsup|-k>/64>>;
-    with the ball lemma on <math|B<rsub|r<rsub|k>><around|(|x|)>> the pair
-    <math|<around|(|k,j|)>> contributes <math|C*<around|(|\<lambda\>*a<rsub|t>*\<frak-M\>|)><rsup|\<theta\>>*<around|(|\<pi\>/t|)><rsup|\<theta\>>*4<rsup|-k*\<theta\>>*min
-    <around|(|2<rsup|j>,4<rsup|k>|)><rsup|b>*e<rsup|-\<theta\>*2<rsup|j>*4<rsup|-k>/64>>,
-    and the sum over <math|j> and <math|k> is as in the proof of
-    Lemma<nbsp><reference|ef:lem:damping>, at most
-    <math|C*<around|(|1-4<rsup|-\<theta\>*\<varpi\>>|)><rsup|-1>*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>.
-    On a cell <math|\<cal-Q\>> at distance <math|d<rsub|\<cal-Q\>>> Jensen's
-    inequality and <math|\<bbb-E\>*\<bbb-M\><rsub|t,s>=1> bound the moment by
-    <math|<around|(|\<lambda\>*a<rsub|t>*sup<rsub|\<cal-Q\>>e<rsup|\<alpha\>*y>*C*t<rsup|-1>*e<rsup|-t*d<rsub|\<cal-Q\>><rsup|2>/16>|)><rsup|\<theta\>>>;
-    with <math|sup<rsub|\<cal-Q\>>e<rsup|\<alpha\>*y>\<leqslant\>\<frak-M\>*e<rsup|t*<around|(|d<rsub|\<cal-Q\>>+<sqrt|2>*t<rsup|-1/2>|)><rsup|2>/64>>
-    and <math|<around|(|D+<sqrt|2>|)><rsup|2>/64-D<rsup|2>/16\<leqslant\>1/16-D<rsup|2>/32>,
-    the sum over the cells is at most <math|C*<around|(|\<lambda\>*a<rsub|t>*t<rsup|-1>*\<frak-M\>|)><rsup|\<theta\>>>.
-    The conditional form follows by freezing <math|\<Phi\><rsub|T>>, which is
-    <math|\<cal-F\><rsub|T>>-measurable, while <math|<wide|X|~>> is
-    independent of <math|\<cal-F\><rsub|T>>.
-
-    <em|Item 3.> By <math|min <around|(|1,z|)>\<leqslant\>z<rsup|\<theta\>>>
-    and items 1 and 2, the left side is at most
-    <math|K<rprime|''>*<around|(|\<lambda\>*a<rsub|T>*T<rsup|-1>|)><rsup|\<theta\>>*<wide|\<bbb-E\>|~><around|[|\<frak-M\><rsub|T><around|(|\<Phi\><rsub|T>|)><around|(|x|)><rsup|\<theta\>>|]>>.
-    Now <math|\<Phi\><rsub|T>\<leqslant\>\<cal-W\><rsub|T>>
-    (Theorem<nbsp><reference|ef:thm:comparison>), and under
-    <math|<wide|\<bbb-P\>|~>>, <math|\<cal-W\><rsub|T>=<wide|X|^><rsub|T>+\<alpha\>*<around|(|Q<rsub|T>\<ast\>\<rho\><rsub|n>|)><around|(|\<cdot\>-x|)>>
-    with <math|<wide|X|^><rsub|T>> of law <math|\<mu\><rsup|Q<rsub|T>>> and
-    <math|Q<rsub|T>\<ast\>\<rho\><rsub|n>\<leqslant\>Q<rsub|T><around|(|0|)>>,
-    so <math|\<frak-M\><rsub|T><around|(|\<Phi\><rsub|T>|)>\<leqslant\>e<rsup|\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>>*\<frak-M\><rsub|T><around|(|<wide|X|^><rsub|T>|)>>.
-    The cell argument of the proof of Lemma<nbsp><reference|ef:lem:ex-tail>
-    gives <math|\<bbb-E\>*\<frak-M\><rsub|T><around|(|<wide|X|^><rsub|T>|)><rsup|\<theta\>>\<leqslant\>C*e<rsup|\<theta\><rsup|2>*\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>>,
-    and with <math|a<rsub|T>=e<rsup|-\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>>
-    and <math|Q<rsub|T><around|(|0|)>\<leqslant\><around|(|4*\<pi\>|)><rsup|-1>*<around|(|log
-    <around|(|T/m<rsup|2>|)>+1|)>> for <math|T\<geqslant\>m<rsup|2>>, the
-    bound is <math|C*<around|(|\<lambda\>/T|)><rsup|\<theta\>>*e<rsup|\<theta\>*<around|(|1+\<theta\>|)>*\<alpha\><rsup|2>*Q<rsub|T><around|(|0|)>/2>\<leqslant\>C*<around|(|\<lambda\>/m<rsup|2>|)><rsup|\<theta\>>*<around|(|T/m<rsup|2>|)><rsup|-\<theta\>*\<varpi\><rsub|0>>>,
-    uniformly in <math|x> and <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>>.
-  </proof>
-
-  <\proposition>
-    <dueto|Hypothesis<nbsp><reference|ef:hyp:DS> in the whole
-    range><label|ef:prop:ex-above>Let <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>
-    and <math|\<nu\>> as in Proposition<nbsp><reference|ef:prop:ex-ds>. Then
-    <math|\<nu\>> satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for every
-    mollifier <math|\<rho\>>, with <math|\<ell\><rsub|h><around|(|\<frak-G\>|)>=\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|h,\<frak-F\>|\<rangle\>>|]>=\<ell\><rsup|\<nu\>><rsub|h><around|(|\<frak-G\>|)>>.
-  </proposition>
-
-  <\proof>
-    Reduce to <math|\<frak-G\>\<geqslant\>0> bounded and
-    <math|h\<geqslant\>0>, as in the proof of
-    Proposition<nbsp><reference|ef:prop:ex-below>; the upper half is
-    Lemma<nbsp><reference|ef:lem:ex-upper>. For the lower half write
-    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\>>=e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>*e<rsup|-Y<rsup|n><rsub|T>>\<geqslant\>e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>-min
-    <around|(|1,Y<rsup|n><rsub|T>|)>>, using
-    <math|e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>\<leqslant\>1>.
-    By Tonelli's theorem and Lemma<nbsp><reference|ef:lem:ex-palm>, item 3,
-    for <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>>,
-
-    <\equation*>
-      \<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>\<geqslant\>\<bbb-E\><around|[|\<frak-G\>*<around|\<langle\>|<around|(|\<rho\><rsub|n>\<ast\>h|)>*e<rsup|\<alpha\>*\<rho\><rsub|n>\<ast\>\<Xi\><rsub|T>>,\<cal-M\><rsub|n>|\<rangle\>>|]>-<around|\<\|\|\>|\<frak-G\>|\<\|\|\>><rsub|\<infty\>>*<big|int>h*\<cdot\>C<rsub|2>*<around|(|T/m<rsup|2>|)><rsup|-\<theta\>*\<varpi\><rsub|0>>.
-    </equation*>
-
-    Take <math|liminf<rsub|n>>: the first term converges as in the proof of
-    Lemma<nbsp><reference|ef:lem:ex-upper>. Then let <math|T\<to\>\<infty\>>,
-    by dominated convergence. With the upper half,
-    <math|lim<rsub|n>\<bbb-E\><around|[|\<frak-G\>*X<rsub|n>|]>=\<bbb-E\><around|[|\<frak-G\>*X|]>>;
-    the exponential moments are<nbsp><eqref|ef:eq:ex-mollified>, and
-    Proposition<nbsp><reference|ef:prop:ex-ds> identifies the limit with
-    <math|\<ell\><rsup|\<nu\>>>. The restriction
-    <math|n\<geqslant\>\<varsigma\><rsub|\<rho\>>*<sqrt|T>> is harmless,
-    since <math|n\<to\>\<infty\>> first at fixed <math|T>.
-  </proof>
-
-  The rooting is at a point charged by the mollified chaos, over all scales:
-  the Palm rooting that the heuristic after
-  Conjecture<nbsp><reference|ef:conj:damping> identifies as the difficulty
-  for Hypothesis<nbsp><reference|ef:hyp:I>. Only the bounded quantity
-  <math|min <around|(|1,Y|)>> of the tail <math|\<Xi\><rsub|T>-\<Xi\>> is
-  needed, not <math|<around|\||\<Xi\>|\|>>, and the free-field fractional
-  moment suffices for it. Only the root carries the mollifier: the field and
-  the fluctuation are unmollified, so the ball lemma of the plane applies
-  unchanged.
-
-  <section|The class <math|\<cal-O\><rsub|w>>, existence and
-  convergence><label|ef:sec:ex-class>
-
-  <\definition>
-    <label|ef:def:Ow>The class <math|\<cal-O\><rsub|w>> consists of the
-    translation-invariant probability measures <math|\<nu\>> on
-    <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
-    Hypothesis<nbsp><reference|ef:hyp:M>, the sign condition (S):
-    <math|F<rsub|t>\<leqslant\>0> for every <math|t\<gtr\>0>, and the
-    observable equation<nbsp><eqref|ef:eq:obs>.
-  </definition>
-
-  <\proposition>
-    <dueto|The uniqueness theory in <math|\<cal-O\><rsub|w>>><label|ef:prop:Ow>Let
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-
-    <\enumerate>
-      <item>Theorem<nbsp><reference|ef:thm:comparison>, items 2 and 3,
-      Lemma<nbsp><reference|ef:lem:germ>,
-      Theorem<nbsp><reference|ef:thm:matching> (the equivalence of items 1
-      and 2), Proposition<nbsp><reference|ef:prop:coupling>,
-      Lemma<nbsp><reference|ef:lem:L2>, Theorem<nbsp><reference|ef:thm:unique>,
-      Lemma<nbsp><reference|ef:lem:germ-flow>,
-      Proposition<nbsp><reference|ef:prop:plane-error>,
-      Proposition<nbsp><reference|ef:prop:tree>,
-      Lemma<nbsp><reference|ef:lem:damping>,
-      Theorem<nbsp><reference|ef:thm:plane-sandwich> and
-      Corollaries<nbsp><reference|ef:cor:plane-forecast>
-      and<nbsp><reference|ef:cor:local> hold with
-      Hypothesis<nbsp><reference|ef:hyp:DS> replaced by (S).
-
-      <item>The observable class (Hypotheses<nbsp><reference|ef:hyp:M>
-      and<nbsp><reference|ef:hyp:DS> and<nbsp><eqref|ef:eq:obs>) is contained
-      in <math|\<cal-O\><rsub|w>>.
-
-      <item><math|\<cal-O\><rsub|w>> equals the observable class, and every
-      member satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for every
-      mollifier.
-
-      <item>There is at most one <math|\<nu\>\<in\>\<cal-O\><rsub|w>>.
-    </enumerate>
-  </proposition>
-
-  <\proof>
-    <em|Item 1.> In the listed results Hypothesis<nbsp><reference|ef:hyp:DS>
-    enters only through Theorem<nbsp><reference|ef:thm:comparison>, whose
-    items 2 and 3 follow from item 1, which is (S).
-    Lemma<nbsp><reference|ef:lem:germ> uses
-    Theorem<nbsp><reference|ef:thm:comparison> and
-    Lemma<nbsp><reference|ef:lem:chaos>; the equivalence of items 1 and 2 in
-    Theorem<nbsp><reference|ef:thm:matching> uses
-    Lemma<nbsp><reference|ef:lem:germ> and
-    Proposition<nbsp><reference|ef:prop:martingale>, while its item 3
-    involves the regularized force and is not claimed;
-    Proposition<nbsp><reference|ef:prop:coupling> uses
-    Hypothesis<nbsp><reference|ef:hyp:M> only;
-    Lemma<nbsp><reference|ef:lem:L2> uses<nbsp><eqref|ef:eq:obs>,<nbsp><eqref|ef:eq:chaos-forecast>
-    and the sign; Theorem<nbsp><reference|ef:thm:unique> uses
-    Proposition<nbsp><reference|ef:prop:coupling>,
-    Theorem<nbsp><reference|ef:thm:comparison>,
-    Lemma<nbsp><reference|ef:lem:chaos>,<nbsp><eqref|ef:eq:obs> and
-    Hypothesis<nbsp><reference|ef:hyp:I>, and its mollifiers play no role;
-    the results of Part<nbsp><reference|part:plane> use the
-    sign,<nbsp><eqref|ef:eq:obs> through Proposition<nbsp><reference|ef:prop:plane-error>
-    and the forward equation. <em|Item 2> is
-    Theorem<nbsp><reference|ef:thm:comparison>, item 1. <em|Item 3> is
-    Proposition<nbsp><reference|ef:prop:ex-above> with item 2. <em|Item 4> is
-    Theorem<nbsp><reference|ef:thm:unique-noint>. Since
-    <math|\<cal-O\><rsub|w>> equals the observable class, the results that
-    use the regularized force, such as<nbsp><eqref|ef:eq:terminal-DS>,
-    Theorem<nbsp><reference|ef:thm:matching>, item 3, and
-    Corollary<nbsp><reference|ef:cor:unique>, also hold in
-    <math|\<cal-O\><rsub|w>>; Theorem<nbsp><reference|ef:thm:dpd> still needs
-    Hypothesis<nbsp><reference|ef:hyp:R>.
-  </proof>
-
-  <\theorem>
-    <dueto|Existence in <math|\<cal-O\><rsub|w>>><label|ef:thm:existence>Let
-    <math|m\<gtr\>0>, <math|\<lambda\>\<gtr\>0> and
-    <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>. The family
-    <math|<around|{|<wide|\<nu\>|~><rsub|L>|}>> is tight on
-    <math|\<cal-H\><rsup|-s><rsub|q>> for all <math|s\<gtr\>0>,
-    <math|q\<gtr\>1>, and every limit point <math|\<nu\>> lies in
-    <math|\<cal-O\><rsub|w>>. Moreover:
-
-    <\enumerate>
-      <item><math|\<bbb-E\><around|\<\|\|\>|\<varphi\>|\<\|\|\>><rsub|\<cal-H\><rsup|-s><rsub|q>><rsup|2>\<less\>\<infty\>>,
-      <math|<around|\||\<Xi\>|\|>\<leqslant\>P>,
-      <math|sup<rsub|x>\<bbb-E\>*\<Xi\><around|(|x|)><rsup|2>\<leqslant\>\<cal-K\>>,
-      and <math|-\<lambda\>*\<alpha\>/m<rsup|2>\<leqslant\><wide|\<varphi\>|\<bar\>>\<less\>0>;
-      in particular <math|\<nu\>\<neq\>\<mu\><rsup|C>>;
-
-      <item><math|0\<leqslant\>\<bbb-E\>*\<frak-e\><rsub|T><around|(|0|)>\<leqslant\>C<rsub|1>*T<rsup|-\<theta\>*\<varpi\><rsub|0>>>
-      for <math|T\<geqslant\>m<rsup|2>>, and the force
-      sandwich<nbsp><eqref|ef:eq:plane-sandwich> and the local decay of
-      Corollary<nbsp><reference|ef:cor:local> hold;
-
-      <item>the averaged Dyson\USchwinger equation of
-      Proposition<nbsp><reference|ef:prop:ex-ds> holds, and Nelson's noise is
-      convexly dominated by <math|N<around|(|0,\<cal-R\><rsub|t>|)>> and
-      satisfies the field equation at every resolution
-      (Proposition<nbsp><reference|ef:prop:nelson>);
-
-      <item><math|\<nu\>> satisfies Hypothesis<nbsp><reference|ef:hyp:DS> for
-      every mollifier, hence lies in the observable class; if
-      <math|\<alpha\><rsup|2>\<less\>4*\<pi\>> it also satisfies
-      Hypothesis<nbsp><reference|ef:hyp:I>
-      (Lemma<nbsp><reference|ef:lem:L2>).
-    </enumerate>
-  </theorem>
-
-  <\proof>
-    Lemma<nbsp><reference|ef:lem:ex-tight> gives tightness, translation
-    invariance and Hypothesis<nbsp><reference|ef:hyp:M>;
-    Theorem<nbsp><reference|ef:thm:ex-sign> gives (S) and the bounds of item
-    1 except the strict sign; Theorem<nbsp><reference|ef:thm:ex-obs>
-    gives<nbsp><eqref|ef:eq:obs> and the mean bound of item 2, so
-    <math|\<nu\>\<in\>\<cal-O\><rsub|w>>. The sandwich and its local decay
-    follow by Proposition<nbsp><reference|ef:prop:Ow>, item 1. Items 3 and 4
-    are Propositions<nbsp><reference|ef:prop:ex-ds>,<nbsp><reference|ef:prop:nelson>
-    and<nbsp><reference|ef:prop:ex-above>.
-
-    <em|The strict sign,> which uses the observable equation. Suppose
-    <math|<wide|\<varphi\>|\<bar\>>=0>. Then
-    <math|\<bbb-E\>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>=m<rsup|2>*<wide|\<varphi\>|\<bar\>>*<big|int>h=0>
-    with <math|F<rsub|t>\<leqslant\>0>, so <math|F\<equiv\>0>,
-    <math|\<Xi\>\<equiv\>0> and <math|\<varphi\>=\<cal-W\>>. Then
-    <math|\<frak-F\>=-\<lambda\>*\<alpha\>*\<cal-M\>>,
-    and<nbsp><eqref|ef:eq:obs> with<nbsp><eqref|ef:eq:chaos-forecast> gives
-    <math|F<rsub|t>=-\<lambda\>*\<alpha\>*a<rsub|t>*e<rsup|\<alpha\>*\<cal-W\><rsub|t>>*\<mathd\>x\<neq\>0>,
-    a contradiction.
-  </proof>
-
-  <\theorem>
-    <dueto|Existence, uniqueness and convergence of the whole
-    family><label|ef:thm:convergence>Let <math|m\<gtr\>0>,
-    <math|\<lambda\>\<gtr\>0> and <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>.
-    There is a unique translation-invariant probability measure <math|\<nu\>>
-    on <math|\<cal-S\><rprime|'><around|(|\<bbb-R\><rsup|2>|)>> satisfying
-    Hypothesis<nbsp><reference|ef:hyp:M>, the sign
-    <math|F<rsub|t>\<leqslant\>0> for every <math|t\<gtr\>0> and the
-    observable equation<nbsp><eqref|ef:eq:obs>; equivalently,
-    Hypotheses<nbsp><reference|ef:hyp:M> and<nbsp><reference|ef:hyp:DS> (for
-    every, or for some, mollifier) and<nbsp><eqref|ef:eq:obs>:
-    <math|\<cal-O\><rsub|w>=<around|{|\<nu\>|}>>. Moreover:
-
-    <\enumerate>
-      <item><math|<wide|\<nu\>|~><rsub|L>\<to\>\<nu\>> weakly on
-      <math|\<cal-H\><rsup|-s><rsub|q>> as <math|L\<to\>\<infty\>>, for every
-      <math|s\<gtr\>0> and <math|q\<gtr\>1>, without passing to subsequences;
-
-      <item>the joint laws of <math|<around|(|<wide|\<varphi\>|~><rsub|L>,<wide|\<Phi\>|~><rsup|L><rsub|\<tau\><rsub|1>>,\<ldots\>,<wide|\<Phi\>|~><rsup|L><rsub|\<tau\><rsub|j>>|)>>
-      converge to those of the filtering of <math|\<nu\>>;
-
-      <item>for bounded continuous functions <math|\<xi\>> of finitely many
-      pairings of the past with compactly supported tests, and smooth
-      compactly supported <math|h>, <math|\<bbb-E\><rsub|L><around|[|\<xi\>*<around|\<langle\>|\<cal-P\><rsub|L>*h,F<rsup|L><rsub|t>|\<rangle\>>|]>\<to\>\<bbb-E\><rsub|\<nu\>><around|[|\<xi\>*<around|\<langle\>|h,F<rsub|t>|\<rangle\>>|]>>,
-      and the means converge.
-    </enumerate>
-  </theorem>
-
-  <\proof>
-    Existence: Theorem<nbsp><reference|ef:thm:existence>. Uniqueness:
-    Theorem<nbsp><reference|ef:thm:unique-noint>; the equivalence of the two
-    descriptions is Proposition<nbsp><reference|ef:prop:Ow>, items 2 and 3.
-    Convergence: every sequence <math|L<rsub|k>\<to\>\<infty\>> has a
-    subsequence along which <math|<wide|\<nu\>|~><rsub|L<rsub|k>>> converges
-    (Lemma<nbsp><reference|ef:lem:ex-tight>); the limit lies in the class, so
-    it is <math|\<nu\>>, and a tight family whose limit points coincide
-    converges. Items 2 and 3 follow from Lemma<nbsp><reference|ef:lem:ex-joint>
-    and Proposition<nbsp><reference|ef:prop:ex-pass>, along arbitrary
-    sequences.
-  </proof>
-
-  <paragraph|Remarks>Uniqueness here is within the class: it does not say
-  that the measure of Albeverio and Høegh-Krohn<nbsp><cite|AHK74>, built in
-  Dirichlet boxes with correlation inequalities, is <math|\<nu\>>. The boxes
-  are not stationary, so the arguments above do not apply as they stand, and
-  the identification is open. Convergence of higher Schwinger functions needs
-  moments of order larger than two, uniform in <math|L>; a multiple-integral
-  computation as in Lemma<nbsp><reference|ef:lem:coulomb> is expected to give
-  <math|\<bbb-E\>*P<around|(|x|)><rsup|p>\<less\>\<infty\>> for
-  <math|p\<less\>1+8*\<pi\>/\<alpha\><rsup|2>>, but this is not checked; we
-  claim only convergence in law and of first moments.
-  Hypothesis<nbsp><reference|ef:hyp:I> is not needed for uniqueness or
-  convergence (Theorem<nbsp><reference|ef:thm:unique-noint>); for
-  <math|\<alpha\><rsup|2>\<geqslant\>4*\<pi\>> it remains an open regularity
-  property of <math|\<nu\>>. No statement is made about
-  Dobrushin\ULanford\URuelle states outside the class.
-
-  <part|Scale of regularity and open problems><label|part:open>
+  <part|Open problems><label|part:open>
 
   <section|A scale of regularity><label|ef:sec:scale>
 
@@ -5449,10 +6174,10 @@
     <with|par-mode|left|Hypothesis<nbsp><reference|ef:hyp:I>>
   </cell>|<\cell>
     <with|par-mode|left|the scale potential is integrable against the chaos
-    of the innovation: an energy condition, which makes the terminal pairing
-    of two solutions finite in the first uniqueness proof; automatic below
-    <math|4*\<pi\>> (Lemma<nbsp><reference|ef:lem:L2>), not needed for
-    uniqueness (Theorem<nbsp><reference|ef:thm:unique-noint>)>
+    of the innovation: an energy condition, which makes the four terms of the
+    terminal pairing finite in the limit (Remark<nbsp><reference|ef:thm:unique>);
+    automatic below <math|4*\<pi\>> (Lemma<nbsp><reference|ef:lem:L2>), not
+    needed for uniqueness (Theorem<nbsp><reference|ef:thm:unique-noint>)>
   </cell>>|<row|<\cell>
     <with|par-mode|left|Hypothesis<nbsp><reference|ef:hyp:R>>
   </cell>|<\cell>
@@ -5487,7 +6212,7 @@
     class is the germ of the observation up to a relative error
     <math|\<varepsilon\><rsub|t>> (Sections<nbsp><reference|ef:sec:error>\U<reference|ef:sec:sandwich>)>
   </cell>>|<row|<\cell>
-    <with|par-mode|left|class <math|\<cal-O\><rsub|w>>>
+    <with|par-mode|left|class <math|<with|mode|text|font|cal*|O>>>
   </cell>|<\cell>
     <with|par-mode|left|the moments, the sign of the force and the observable
     equation: it equals the observable class and has exactly one element, the
@@ -5521,30 +6246,48 @@
     <math|F<rsub|n><around|(|\<varphi\>|)>\<to\>\<frak-F\>>. In the class,
     the identification of <math|e<rsup|\<alpha\>*\<Xi\>>*\<cal-M\>> with the
     limit of the mollified Wick exponentials holds after the average, for
-    every mollifier (Proposition<nbsp><reference|ef:prop:ex-above>). What
-    remains open without Hypothesis<nbsp><reference|ef:hyp:R> is the pathwise
-    convergence, a question about the product of the chaos with a
+    every mollifier (Proposition<nbsp><reference|ef:prop:ex-above>); the
+    pathwise convergence is a question about the product of the chaos with a
     semicontinuous function, and about the convergence of the mollified
     potentials <math|\<rho\><rsub|n>\<ast\>\<Xi\>> on the support of the
-    chaos, a Lebesgue-null set. For the limit
+    chaos, a Lebesgue-null set. For the limit,
     Theorem<nbsp><reference|ef:thm:ex-sign> gives
     <math|\<Xi\>\<in\>L<rsup|2><rsub|loc>> almost surely, which is not enough
     for Hypothesis<nbsp><reference|ef:hyp:R>.
 
-    <item><strong|Hypothesis<nbsp><reference|ef:hyp:I> above
-    <math|4*\<pi\>>.> The comparison principle, the matching theorem, the
-    monotone uniqueness, the existence and the force sandwich on the plane
-    hold in the whole subcritical range of the chaos. The integrability
-    Hypothesis<nbsp><reference|ef:hyp:I> is proved below <math|4*\<pi\>> from
-    the observable equation; above, the bound of
-    Lemma<nbsp><reference|ef:lem:L2> diverges, and the Coulomb domination
-    cannot give it (Section<nbsp><reference|ef:sec:no-integrability>). It is
-    no longer needed for uniqueness or convergence
-    (Theorem<nbsp><reference|ef:thm:unique-noint>): it is a regularity
-    question about the unique measure. Conjecture<nbsp><reference|ef:conj:damping>
-    proposes that the damping makes Hypothesis<nbsp><reference|ef:hyp:I>
-    automatic in the whole range; the missing input is a Harnack-type
-    oscillation bound for the scale potential.
+    <item><strong|Integrability against the chaos above <math|4*\<pi\>>
+    (question).><label|ef:conj:damping> Does every measure of the observable
+    class satisfy Hypothesis<nbsp><reference|ef:hyp:I> for
+    <math|4*\<pi\>\<leqslant\>\<alpha\><rsup|2>\<less\>8*\<pi\>>? This is a
+    regularity property of the measure of
+    Theorem<nbsp><reference|ef:thm:main>, proved below <math|4*\<pi\>>
+    (Lemma<nbsp><reference|ef:lem:L2>) and not used by its proof; the Coulomb
+    domination cannot give it (Subsection<nbsp><reference|ef:sec:integrability>).
+    A heuristic suggests a positive answer. The undamped bound
+    <math|<around|\||F|\|>\<leqslant\>g<around|(|\<cal-W\>|)>> controls the
+    scale potential against the chaos, that is under the Palm rooting at a
+    point charged by the chaos, exactly for
+    <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>. If <math|\<Xi\><rsub|s>> varies
+    by a bounded amount on the scale <math|s<rsup|-1/2>>, then
+    <math|-\<partial\><rsub|s>*\<Xi\><rsub|s><around|(|x|)>=<around|(|<wide|Q|\<dot\>><rsub|s><around|\||F<rsub|s>|\|>|)><around|(|x|)>>
+    is comparable to <math|s<rsup|-2>*\<lambda\>*\<alpha\>*a<rsub|s>*e<rsup|\<alpha\>*\<cal-W\><rsub|s><around|(|x|)>>*e<rsup|\<alpha\>*\<Xi\><rsub|s><around|(|x|)>>>,
+    so <math|e<rsup|-\<alpha\>*\<Xi\><rsub|s>>> grows like
+    <math|1+\<alpha\>*N<rsub|s>>, with <math|N> the undamped integral, and
+    <math|<around|\||\<Xi\>|\|>\<approx\>\<alpha\><rsup|-1>*log
+    <around|(|1+\<alpha\>*N|)>> has a finite rooted mean as soon as <math|N>
+    has a fractional moment, that is for every
+    <math|\<alpha\><rsup|2>\<less\>8*\<pi\>> by
+    Lemma<nbsp><reference|ef:lem:damping>. The missing input is a
+    Harnack-type oscillation bound for the scale potential at the scale
+    <math|s<rsup|-1/2>>; the difficulty is that
+    <math|\<Xi\><rsub|s>=-<big|int><rsub|0><rsup|s><wide|Q|\<dot\>><rsub|u><around|\||F<rsub|u>|\|>*\<mathd\>u>
+    mixes scales. By Lemma<nbsp><reference|ef:lem:ex-palm>, under the Palm
+    rooting at a point of the mollified chaos the bounded functional
+    <math|min <around|(|1,\<alpha\>*<around|(|\<Xi\><rsub|T>-\<Xi\>|)>|)>>
+    has a fractional moment <math|O<around|(|T<rsup|-\<theta\>*\<varpi\><rsub|0>>|)>>;
+    a bound on <math|<around|\||\<Xi\>|\|>> itself, where the coarse scales
+    contribute the unbounded factor <math|<around|\||\<Xi\><rsub|T>|\|>> at
+    the chaos point, is missing. None of this is proved.
 
     <item><strong|A common effective force on the plane.> The finite-scale
     argument of Theorem<nbsp><reference|ef:thm:finite>, in the observation or
@@ -5557,10 +6300,9 @@
     <math|t> is the fine-scale Gibbs measure. At large <math|t> the
     fine-scale theory has covariance <math|C<rsub|t>>, of range
     <math|t<rsup|-1/2>>, so this is a question about a strongly massive
-    model. Uniqueness on the plane no longer needs it, but it would give a
-    finite-scale description of the force of the unique measure. The force
-    sandwich of Theorem<nbsp><reference|ef:thm:plane-sandwich> does not give
-    it.
+    model. It would give a finite-scale description of the force of the
+    measure of Theorem<nbsp><reference|ef:thm:main>; the force sandwich of
+    Theorem<nbsp><reference|ef:thm:plane-sandwich> does not give it.
 
     <item><strong|Locality of the force.> The bounds on the force and the
     random resolution are local on the plane
@@ -5590,19 +6332,21 @@
     and a lower bound on the Hessian of the effective action remain open.
 
     <item><strong|Identification and higher moments.> Whether the measure of
-    Albeverio and Høegh-Krohn<nbsp><cite|AHK74>, built in Dirichlet boxes,
-    coincides with the limit of Theorem<nbsp><reference|ef:thm:convergence>
-    is open; the boxes are not stationary. Convergence of higher Schwinger
-    functions needs moments of order larger than two uniform in the volume,
-    expected from <math|\<bbb-E\>*P<around|(|x|)><rsup|p>\<less\>\<infty\>>
-    for <math|p\<less\>1+8*\<pi\>/\<alpha\><rsup|2>>, which is not checked.
+    Albeverio and Høegh-Krohn<nbsp><cite|AHK74>, built in Dirichlet boxes
+    with correlation inequalities, coincides with the measure of
+    Theorem<nbsp><reference|ef:thm:main> is open; the boxes are not
+    stationary, so the arguments of Part<nbsp><reference|part:existence> do
+    not apply as they stand. Convergence of higher Schwinger functions needs
+    moments of order larger than two uniform in the volume, expected from
+    <math|\<bbb-E\>*P<around|(|x|)><rsup|p>\<less\>\<infty\>> for
+    <math|p\<less\>1+8*\<pi\>/\<alpha\><rsup|2>>, which is not checked.
 
-    <item><strong|Beyond translation invariance.> No statement is made about
-    Dobrushin\ULanford\URuelle states outside the class. The coupling uses
-    joint stationarity to reduce the terminal pairing to a density per unit
-    volume. A version for measures that are not translation invariant, in the
-    spirit of the Dobrushin\ULanford\URuelle uniqueness question, would need
-    a localized form of the energy identity.
+    <item><strong|Beyond translation invariance.> No statement is made here
+    about the Gibbs states, in the sense of Dobrushin, Lanford and Ruelle,
+    that lie outside the class. The coupling uses joint stationarity to
+    reduce the terminal pairing to a density per unit volume; a version for
+    measures that are not translation invariant would need a localized form
+    of the energy identity.
   </enumerate>
 
   <section*|References>
@@ -5637,6 +6381,11 @@
     <em|Strong solutions to the stochastic quantization equations>, Ann.
     Probab. 31 (2003), 1900\U1916.
 
+    <bibitem*|EXP><label|bib-EXP> <hlink|<em|Uniqueness for the exponential
+    interaction in the plane: stochastic observables, a comparison principle
+    and a monotone FBSDE>|exponential-interaction-uniqueness.tm>, an account
+    of this collection, November 2026.
+
     <bibitem*|HKK21><label|bib-HKK21> M. Hoshino, H. Kawabi and S. Kusuoka,
     <em|Stochastic quantization associated with the <math|exp
     <around|(|\<Phi\>|)><rsub|2>>-quantum field model driven by space-time
@@ -5661,15 +6410,15 @@
     inequality by N. Trudinger>, Indiana Univ. Math. J. 20 (1971),
     1077\U1092.
 
-    <bibitem*|PW99><label|bib-PW99> S. Peng and Z. Wu, <em|Fully coupled
-    forward-backward stochastic differential equations and applications to
-    optimal control>, SIAM J. Control Optim. 37 (1999), 825\U843.
-
     <bibitem*|Pit82><label|bib-Pit82> L. D. Pitt, <em|Positively correlated
     normal variables are associated>, Ann. Probab. 10 (1982), 496\U499.
 
     <bibitem*|Pre73><label|bib-Pre73> A. Prékopa, <em|On logarithmic concave
     measures and functions>, Acta Sci. Math. (Szeged) 34 (1973), 335\U343.
+
+    <bibitem*|PW99><label|bib-PW99> S. Peng and Z. Wu, <em|Fully coupled
+    forward-backward stochastic differential equations and applications to
+    optimal control>, SIAM J. Control Optim. 37 (1999), 825\U843.
 
     <bibitem*|RV14><label|bib-RV14> R. Rhodes and V. Vargas, <em|Gaussian
     multiplicative chaos and applications: a review>, Probab. Surv. 11
@@ -5696,242 +6445,284 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|I|2>>
-    <associate|auto-10|<tuple|7|5>>
-    <associate|auto-11|<tuple|8|6>>
-    <associate|auto-12|<tuple|3|7>>
-    <associate|auto-13|<tuple|II|7>>
-    <associate|auto-14|<tuple|4|7>>
-    <associate|auto-15|<tuple|5|8>>
-    <associate|auto-16|<tuple|III|10>>
-    <associate|auto-17|<tuple|6|10>>
+    <associate|auto-10|<tuple|6|6>>
+    <associate|auto-11|<tuple|7|7>>
+    <associate|auto-12|<tuple|4|8>>
+    <associate|auto-13|<tuple|II|8>>
+    <associate|auto-14|<tuple|5|8>>
+    <associate|auto-15|<tuple|6|9>>
+    <associate|auto-16|<tuple|8|11>>
+    <associate|auto-17|<tuple|III|12>>
     <associate|auto-18|<tuple|7|12>>
-    <associate|auto-19|<tuple|9|14>>
+    <associate|auto-19|<tuple|8|14>>
     <associate|auto-2|<tuple|1|2>>
-    <associate|auto-20|<tuple|7.1|14>>
-    <associate|auto-21|<tuple|IV|15>>
-    <associate|auto-22|<tuple|8|15>>
-    <associate|auto-23|<tuple|1|17>>
-    <associate|auto-24|<tuple|8.1|18>>
-    <associate|auto-25|<tuple|1|20>>
-    <associate|auto-26|<tuple|2|20>>
-    <associate|auto-27|<tuple|V|20>>
-    <associate|auto-28|<tuple|9|20>>
-    <associate|auto-29|<tuple|3|21>>
+    <associate|auto-20|<tuple|9|16>>
+    <associate|auto-21|<tuple|8.1|16>>
+    <associate|auto-22|<tuple|9|17>>
+    <associate|auto-23|<tuple|IV|19>>
+    <associate|auto-24|<tuple|10|19>>
+    <associate|auto-25|<tuple|1|22>>
+    <associate|auto-26|<tuple|2|22>>
+    <associate|auto-27|<tuple|10.1|22>>
+    <associate|auto-28|<tuple|1|23>>
+    <associate|auto-29|<tuple|V|23>>
     <associate|auto-3|<tuple|1|4>>
-    <associate|auto-30|<tuple|10|24>>
-    <associate|auto-31|<tuple|11|26>>
-    <associate|auto-32|<tuple|4|27>>
-    <associate|auto-33|<tuple|5|28>>
-    <associate|auto-34|<tuple|VI|28>>
-    <associate|auto-35|<tuple|12|28>>
-    <associate|auto-36|<tuple|6|28>>
-    <associate|auto-37|<tuple|13|31>>
-    <associate|auto-38|<tuple|7|32>>
-    <associate|auto-39|<tuple|14|33>>
+    <associate|auto-30|<tuple|11|23>>
+    <associate|auto-31|<tuple|2|24>>
+    <associate|auto-32|<tuple|12|24>>
+    <associate|auto-33|<tuple|3|25>>
+    <associate|auto-34|<tuple|4|25>>
+    <associate|auto-35|<tuple|12.1|25>>
+    <associate|auto-36|<tuple|12.2|26>>
+    <associate|auto-37|<tuple|12.3|28>>
+    <associate|auto-38|<tuple|1|28>>
+    <associate|auto-39|<tuple|12.4|29>>
     <associate|auto-4|<tuple|2|4>>
-    <associate|auto-40|<tuple|8|37>>
-    <associate|auto-41|<tuple|9|38>>
-    <associate|auto-42|<tuple|10|38>>
-    <associate|auto-43|<tuple|VII|38>>
-    <associate|auto-44|<tuple|15|38>>
-    <associate|auto-45|<tuple|11|39>>
-    <associate|auto-46|<tuple|12|39>>
-    <associate|auto-47|<tuple|13|41>>
-    <associate|auto-48|<tuple|16|42>>
-    <associate|auto-49|<tuple|17|43>>
+    <associate|auto-40|<tuple|12.5|31>>
+    <associate|auto-41|<tuple|1|31>>
+    <associate|auto-42|<tuple|2|31>>
+    <associate|auto-43|<tuple|3|32>>
+    <associate|auto-44|<tuple|13|32>>
+    <associate|auto-45|<tuple|4|32>>
+    <associate|auto-46|<tuple|14|34>>
+    <associate|auto-47|<tuple|15|35>>
+    <associate|auto-48|<tuple|5|36>>
+    <associate|auto-49|<tuple|16|39>>
     <associate|auto-5|<tuple|3|4>>
-    <associate|auto-50|<tuple|14|44>>
-    <associate|auto-51|<tuple|18|47>>
-    <associate|auto-52|<tuple|15|48>>
-    <associate|auto-53|<tuple|VIII|48>>
-    <associate|auto-54|<tuple|19|48>>
-    <associate|auto-55|<tuple|20|49>>
-    <associate|auto-56|<tuple|8|50>>
-    <associate|auto-6|<tuple|4|4>>
-    <associate|auto-7|<tuple|5|4>>
-    <associate|auto-8|<tuple|2|5>>
-    <associate|auto-9|<tuple|6|5>>
-    <associate|bib-AHK74|<tuple|AHK74|50>>
-    <associate|bib-AT07|<tuple|AT07|51>>
-    <associate|bib-BC17|<tuple|BC17|51>>
-    <associate|bib-BCG26|<tuple|BCG26|51>>
-    <associate|bib-BL76|<tuple|BL76|51>>
-    <associate|bib-Ber17|<tuple|Ber17|51>>
-    <associate|bib-DPD03|<tuple|DPD03|51>>
-    <associate|bib-HKK21|<tuple|HKK21|51>>
-    <associate|bib-HP95|<tuple|HP95|51>>
-    <associate|bib-L4|<tuple|L4|51>>
-    <associate|bib-L5|<tuple|L5|51>>
-    <associate|bib-Mos71|<tuple|Mos71|51>>
-    <associate|bib-PW99|<tuple|PW99|51>>
-    <associate|bib-Pit82|<tuple|Pit82|51>>
-    <associate|bib-Pre73|<tuple|Pre73|51>>
-    <associate|bib-RV14|<tuple|RV14|51>>
-    <associate|ef:conj:damping|<tuple|11.5|27>>
-    <associate|ef:cor:flow|<tuple|9.6|23>>
-    <associate|ef:cor:local|<tuple|11.4|27>>
-    <associate|ef:cor:plane-forecast|<tuple|11.2|26>>
-    <associate|ef:cor:unique|<tuple|8.6|17>>
-    <associate|ef:cor:unique-noint|<tuple|8.11|20>>
-    <associate|ef:def:Ow|<tuple|18.1|47>>
-    <associate|ef:def:filtering|<tuple|4.1|8>>
-    <associate|ef:def:force|<tuple|5.1|8>>
-    <associate|ef:def:monotone|<tuple|13.1|31>>
-    <associate|ef:def:obs|<tuple|7.2|13>>
-    <associate|ef:eq:DS|<tuple|6.1|11>>
-    <associate|ef:eq:Xi|<tuple|5.4|9>>
-    <associate|ef:eq:action|<tuple|12.3|29>>
-    <associate|ef:eq:apriori|<tuple|14.2|34>>
-    <associate|ef:eq:backward|<tuple|5.3|9>>
-    <associate|ef:eq:chaos-forecast|<tuple|5.6|10>>
-    <associate|ef:eq:coordinate-change|<tuple|14.7|37>>
-    <associate|ef:eq:coulomb|<tuple|15.2|39>>
-    <associate|ef:eq:coupling|<tuple|8.1|15>>
-    <associate|ef:eq:effective|<tuple|12.1|29>>
-    <associate|ef:eq:ell-nu|<tuple|6.2|11>>
-    <associate|ef:eq:error|<tuple|14.5|36>>
-    <associate|ef:eq:error-triple|<tuple|2.2|5>>
-    <associate|ef:eq:ex-K1|<tuple|17.3|46>>
-    <associate|ef:eq:ex-K2|<tuple|17.4|46>>
-    <associate|ef:eq:ex-kernel|<tuple|15.1|39>>
-    <associate|ef:eq:ex-lift|<tuple|16.1|42>>
-    <associate|ef:eq:ex-mollified|<tuple|17.1|44>>
-    <associate|ef:eq:ex-palm-D|<tuple|17.2|45>>
-    <associate|ef:eq:fbsde|<tuple|7.5|13>>
-    <associate|ef:eq:filtering|<tuple|4.1|8>>
-    <associate|ef:eq:fk|<tuple|9.6|23>>
-    <associate|ef:eq:force|<tuple|5.1|8>>
-    <associate|ef:eq:forecast-rep|<tuple|14.6|37>>
-    <associate|ef:eq:forward|<tuple|5.2|8>>
-    <associate|ef:eq:germ|<tuple|7.2|12>>
-    <associate|ef:eq:germ-flow|<tuple|9.2|21>>
-    <associate|ef:eq:germ-limit|<tuple|7.3|12>>
-    <associate|ef:eq:identities|<tuple|2.1|5>>
-    <associate|ef:eq:legendre|<tuple|12.5|29>>
-    <associate|ef:eq:legendre-coupling|<tuple|13.1|32>>
-    <associate|ef:eq:mgerm|<tuple|14.1|33>>
-    <associate|ef:eq:monotone|<tuple|7.1|12>>
-    <associate|ef:eq:moreau|<tuple|12.4|29>>
-    <associate|ef:eq:noint-endpoint|<tuple|8.2|19>>
-    <associate|ef:eq:obs|<tuple|7.4|13>>
-    <associate|ef:eq:obs-bsde|<tuple|9.4|22>>
-    <associate|ef:eq:obs-potential|<tuple|9.3|22>>
-    <associate|ef:eq:plane-fk|<tuple|9.5|22>>
-    <associate|ef:eq:plane-sandwich|<tuple|11.1|26>>
-    <associate|ef:eq:polchinski|<tuple|12.2|29>>
-    <associate|ef:eq:rooted-comparison|<tuple|9.7|23>>
-    <associate|ef:eq:rooting|<tuple|14.3|34>>
-    <associate|ef:eq:sandwich|<tuple|14.4|34>>
-    <associate|ef:eq:scale-decomposition|<tuple|9.1|21>>
-    <associate|ef:eq:smallness|<tuple|10.1|24>>
-    <associate|ef:eq:speed|<tuple|12.7|30>>
-    <associate|ef:eq:split|<tuple|5.5|10>>
-    <associate|ef:eq:terminal-DS|<tuple|6.4|11>>
-    <associate|ef:eq:terminal-any|<tuple|6.3|11>>
-    <associate|ef:eq:wetterich|<tuple|12.6|30>>
-    <associate|ef:fact:gmc|<tuple|2.1|6>>
-    <associate|ef:hyp:DS|<tuple|6.1|10>>
-    <associate|ef:hyp:I|<tuple|8.2|16>>
-    <associate|ef:hyp:M|<tuple|2.2|7>>
-    <associate|ef:hyp:P|<tuple|13.2|31>>
-    <associate|ef:hyp:R|<tuple|7.4|14>>
-    <associate|ef:lem:I|<tuple|8.4|16>>
-    <associate|ef:lem:L2|<tuple|8.3|16>>
-    <associate|ef:lem:ball|<tuple|10.2|25>>
-    <associate|ef:lem:chaos|<tuple|5.5|10>>
-    <associate|ef:lem:conditional|<tuple|4.2|8>>
-    <associate|ef:lem:coulomb|<tuple|15.1|39>>
-    <associate|ef:lem:damping|<tuple|10.3|25>>
-    <associate|ef:lem:ex-joint|<tuple|16.3|42>>
-    <associate|ef:lem:ex-lift|<tuple|16.1|42>>
-    <associate|ef:lem:ex-moments|<tuple|15.2|40>>
-    <associate|ef:lem:ex-palm|<tuple|17.6|45>>
-    <associate|ef:lem:ex-tail|<tuple|15.3|40>>
-    <associate|ef:lem:ex-tight|<tuple|16.2|42>>
-    <associate|ef:lem:ex-upper|<tuple|17.4|44>>
-    <associate|ef:lem:germ|<tuple|7.1|12>>
-    <associate|ef:lem:germ-flow|<tuple|9.2|21>>
-    <associate|ef:lem:kernel-facts|<tuple|9.1|21>>
-    <associate|ef:lem:kernels|<tuple|10.1|24>>
-    <associate|ef:lem:kernels-torus|<tuple|14.1|33>>
-    <associate|ef:lem:local-resolution|<tuple|11.3|27>>
-    <associate|ef:lem:noint-elem|<tuple|8.8|18>>
-    <associate|ef:lem:noint-endpoint|<tuple|8.9|19>>
-    <associate|ef:lem:noint-inputs|<tuple|8.7|18>>
-    <associate|ef:lem:pathwise|<tuple|14.11|37>>
-    <associate|ef:lem:rooting|<tuple|14.3|34>>
-    <associate|ef:lem:tail|<tuple|14.6|35>>
-    <associate|ef:prop:Ow|<tuple|18.2|47>>
-    <associate|ef:prop:bounds|<tuple|12.3|30>>
-    <associate|ef:prop:coupling|<tuple|8.1|15>>
-    <associate|ef:prop:effective|<tuple|12.1|29>>
-    <associate|ef:prop:error-defect|<tuple|14.13|38>>
-    <associate|ef:prop:ex-above|<tuple|17.7|46>>
-    <associate|ef:prop:ex-below|<tuple|17.5|44>>
-    <associate|ef:prop:ex-ds|<tuple|17.3|44>>
-    <associate|ef:prop:ex-error|<tuple|15.4|41>>
-    <associate|ef:prop:ex-pass|<tuple|16.4|42>>
-    <associate|ef:prop:forward|<tuple|5.2|8>>
-    <associate|ef:prop:innovation|<tuple|5.4|9>>
-    <associate|ef:prop:martingale|<tuple|5.3|9>>
-    <associate|ef:prop:nelson|<tuple|15.5|41>>
-    <associate|ef:prop:obs-potential|<tuple|9.3|22>>
-    <associate|ef:prop:plane-error|<tuple|9.4|22>>
-    <associate|ef:prop:tree|<tuple|9.7|23>>
-    <associate|ef:prop:undamped|<tuple|9.8|24>>
-    <associate|ef:prop:variational|<tuple|14.2|33>>
-    <associate|ef:sec:damping|<tuple|10|24>>
-    <associate|ef:sec:dpd|<tuple|7.1|14>>
-    <associate|ef:sec:error|<tuple|9|20>>
-    <associate|ef:sec:ex-class|<tuple|18|47>>
-    <associate|ef:sec:ex-compact|<tuple|16|42>>
-    <associate|ef:sec:ex-limit|<tuple|17|43>>
-    <associate|ef:sec:ex-torus|<tuple|15|38>>
-    <associate|ef:sec:exact|<tuple|3|7>>
-    <associate|ef:sec:filtering|<tuple|4|7>>
-    <associate|ef:sec:finite|<tuple|13|31>>
-    <associate|ef:sec:forward|<tuple|5|8>>
-    <associate|ef:sec:language|<tuple|2|5>>
-    <associate|ef:sec:legendre|<tuple|12|28>>
-    <associate|ef:sec:matching|<tuple|7|12>>
-    <associate|ef:sec:no-integrability|<tuple|8.1|18>>
-    <associate|ef:sec:open|<tuple|20|49>>
+    <associate|auto-50|<tuple|6|40>>
+    <associate|auto-51|<tuple|VI|40>>
+    <associate|auto-52|<tuple|17|40>>
+    <associate|auto-53|<tuple|7|40>>
+    <associate|auto-54|<tuple|18|43>>
+    <associate|auto-55|<tuple|8|45>>
+    <associate|auto-56|<tuple|VII|45>>
+    <associate|auto-57|<tuple|19|45>>
+    <associate|auto-58|<tuple|9|46>>
+    <associate|auto-59|<tuple|20|48>>
+    <associate|auto-6|<tuple|4|5>>
+    <associate|auto-60|<tuple|10|49>>
+    <associate|auto-61|<tuple|21|50>>
+    <associate|auto-62|<tuple|11|54>>
+    <associate|auto-63|<tuple|12|55>>
+    <associate|auto-64|<tuple|13|55>>
+    <associate|auto-65|<tuple|VIII|55>>
+    <associate|auto-66|<tuple|22|55>>
+    <associate|auto-67|<tuple|23|56>>
+    <associate|auto-68|<tuple|8|58>>
+    <associate|auto-7|<tuple|2|5>>
+    <associate|auto-8|<tuple|3|6>>
+    <associate|auto-9|<tuple|5|6>>
+    <associate|bib-AHK74|<tuple|AHK74|58>>
+    <associate|bib-AT07|<tuple|AT07|58>>
+    <associate|bib-BC17|<tuple|BC17|58>>
+    <associate|bib-BCG26|<tuple|BCG26|58>>
+    <associate|bib-BL76|<tuple|BL76|58>>
+    <associate|bib-Ber17|<tuple|Ber17|58>>
+    <associate|bib-DPD03|<tuple|DPD03|58>>
+    <associate|bib-EXP|<tuple|EXP|58>>
+    <associate|bib-HKK21|<tuple|HKK21|58>>
+    <associate|bib-HP95|<tuple|HP95|58>>
+    <associate|bib-L4|<tuple|L4|58>>
+    <associate|bib-L5|<tuple|L5|58>>
+    <associate|bib-Mos71|<tuple|Mos71|58>>
+    <associate|bib-PW99|<tuple|PW99|58>>
+    <associate|bib-Pit82|<tuple|Pit82|58>>
+    <associate|bib-Pre73|<tuple|Pre73|58>>
+    <associate|bib-RV14|<tuple|RV14|58>>
+    <associate|ef:conj:damping|<tuple|2|57>>
+    <associate|ef:cor:flow|<tuple|17.5|42>>
+    <associate|ef:cor:local|<tuple|18.4|45>>
+    <associate|ef:cor:plane-forecast|<tuple|18.2|44>>
+    <associate|ef:cor:sign|<tuple|7.4|14>>
+    <associate|ef:cor:torus-comparison|<tuple|12.6|29>>
+    <associate|ef:cor:unique|<tuple|10.6|22>>
+    <associate|ef:cor:unique-force|<tuple|18.5|45>>
+    <associate|ef:cor:unique-noint|<tuple|10.6|22>>
+    <associate|ef:def:Ow|<tuple|8.3|15>>
+    <associate|ef:def:filtering|<tuple|5.1|8>>
+    <associate|ef:def:force|<tuple|6.1|9>>
+    <associate|ef:def:monotone|<tuple|20.1|49>>
+    <associate|ef:def:obs|<tuple|8.2|14>>
+    <associate|ef:eq:DS|<tuple|7.1|12>>
+    <associate|ef:eq:Xi|<tuple|6.4|10>>
+    <associate|ef:eq:action|<tuple|19.3|46>>
+    <associate|ef:eq:apriori|<tuple|21.2|51>>
+    <associate|ef:eq:backward|<tuple|6.3|10>>
+    <associate|ef:eq:chaos-forecast|<tuple|6.6|11>>
+    <associate|ef:eq:coordinate-change|<tuple|21.7|54>>
+    <associate|ef:eq:coulomb|<tuple|13.2|32>>
+    <associate|ef:eq:coupling|<tuple|10.1|19>>
+    <associate|ef:eq:effective|<tuple|19.1|46>>
+    <associate|ef:eq:ell-nu|<tuple|7.2|12>>
+    <associate|ef:eq:error|<tuple|21.5|53>>
+    <associate|ef:eq:error-triple|<tuple|3.2|6>>
+    <associate|ef:eq:ex-K1|<tuple|15.3|38>>
+    <associate|ef:eq:ex-K2|<tuple|15.4|38>>
+    <associate|ef:eq:ex-kernel|<tuple|11.1|24>>
+    <associate|ef:eq:ex-lift|<tuple|13.1|32>>
+    <associate|ef:eq:ex-mollified|<tuple|15.1|36>>
+    <associate|ef:eq:ex-palm-D|<tuple|15.2|37>>
+    <associate|ef:eq:fbsde|<tuple|8.5|15>>
+    <associate|ef:eq:filtering|<tuple|5.1|8>>
+    <associate|ef:eq:fk|<tuple|17.5|42>>
+    <associate|ef:eq:force|<tuple|6.1|9>>
+    <associate|ef:eq:forecast-rep|<tuple|21.6|54>>
+    <associate|ef:eq:forward|<tuple|6.2|9>>
+    <associate|ef:eq:germ|<tuple|8.2|14>>
+    <associate|ef:eq:germ-flow|<tuple|17.1|41>>
+    <associate|ef:eq:germ-limit|<tuple|8.3|14>>
+    <associate|ef:eq:identities|<tuple|3.1|6>>
+    <associate|ef:eq:legendre|<tuple|19.5|47>>
+    <associate|ef:eq:legendre-coupling|<tuple|20.1|49>>
+    <associate|ef:eq:mgerm|<tuple|21.1|50>>
+    <associate|ef:eq:monotone|<tuple|8.1|14>>
+    <associate|ef:eq:moreau|<tuple|19.4|47>>
+    <associate|ef:eq:noint-endpoint|<tuple|10.2|21>>
+    <associate|ef:eq:obs|<tuple|8.4|14>>
+    <associate|ef:eq:obs-bsde|<tuple|17.3|41>>
+    <associate|ef:eq:obs-potential|<tuple|17.2|41>>
+    <associate|ef:eq:plane-fk|<tuple|17.4|41>>
+    <associate|ef:eq:plane-sandwich|<tuple|18.1|44>>
+    <associate|ef:eq:polchinski|<tuple|19.2|46>>
+    <associate|ef:eq:rooted-comparison|<tuple|17.6|43>>
+    <associate|ef:eq:rooting|<tuple|21.3|51>>
+    <associate|ef:eq:sandwich|<tuple|21.4|51>>
+    <associate|ef:eq:scale-decomposition|<tuple|9.1|17>>
+    <associate|ef:eq:smallness|<tuple|9.2|18>>
+    <associate|ef:eq:speed|<tuple|19.7|48>>
+    <associate|ef:eq:split|<tuple|6.5|10>>
+    <associate|ef:eq:terminal-DS|<tuple|7.4|13>>
+    <associate|ef:eq:terminal-any|<tuple|7.3|12>>
+    <associate|ef:eq:torus-D|<tuple|12.8|30>>
+    <associate|ef:eq:torus-chaos|<tuple|12.4|28>>
+    <associate|ef:eq:torus-germ|<tuple|12.6|30>>
+    <associate|ef:eq:torus-images|<tuple|12.1|26>>
+    <associate|ef:eq:torus-k|<tuple|12.2|26>>
+    <associate|ef:eq:torus-majorant|<tuple|12.7|30>>
+    <associate|ef:eq:torus-rooting|<tuple|12.9|30>>
+    <associate|ef:eq:torus-shift|<tuple|12.5|28>>
+    <associate|ef:eq:torus-split|<tuple|12.3|28>>
+    <associate|ef:eq:wetterich|<tuple|19.6|47>>
+    <associate|ef:fact:gmc|<tuple|3.1|7>>
+    <associate|ef:hyp:DS|<tuple|7.1|12>>
+    <associate|ef:hyp:I|<tuple|10.7|22>>
+    <associate|ef:hyp:M|<tuple|3.2|8>>
+    <associate|ef:hyp:P|<tuple|20.2|49>>
+    <associate|ef:hyp:R|<tuple|8.6|16>>
+    <associate|ef:lem:I|<tuple|10.9|23>>
+    <associate|ef:lem:L2|<tuple|10.8|22>>
+    <associate|ef:lem:ball|<tuple|9.3|18>>
+    <associate|ef:lem:chaos|<tuple|6.5|11>>
+    <associate|ef:lem:class|<tuple|8.4|15>>
+    <associate|ef:lem:conditional|<tuple|5.2|9>>
+    <associate|ef:lem:coulomb|<tuple|13.2|32>>
+    <associate|ef:lem:damping|<tuple|9.4|18>>
+    <associate|ef:lem:ex-joint|<tuple|14.2|34>>
+    <associate|ef:lem:ex-lift|<tuple|13.1|32>>
+    <associate|ef:lem:ex-moments|<tuple|13.3|33>>
+    <associate|ef:lem:ex-palm|<tuple|15.6|37>>
+    <associate|ef:lem:ex-tail|<tuple|13.4|33>>
+    <associate|ef:lem:ex-tight|<tuple|14.1|34>>
+    <associate|ef:lem:ex-upper|<tuple|15.4|36>>
+    <associate|ef:lem:germ|<tuple|8.1|14>>
+    <associate|ef:lem:germ-flow|<tuple|17.1|41>>
+    <associate|ef:lem:kernel-facts|<tuple|9.1|17>>
+    <associate|ef:lem:kernels|<tuple|9.2|17>>
+    <associate|ef:lem:kernels-torus|<tuple|9.2|17>>
+    <associate|ef:lem:local-resolution|<tuple|18.3|44>>
+    <associate|ef:lem:noint-elem|<tuple|10.3|21>>
+    <associate|ef:lem:noint-endpoint|<tuple|10.4|21>>
+    <associate|ef:lem:noint-inputs|<tuple|10.2|20>>
+    <associate|ef:lem:pathwise|<tuple|21.10|54>>
+    <associate|ef:lem:rooting|<tuple|21.2|51>>
+    <associate|ef:lem:tail|<tuple|21.5|52>>
+    <associate|ef:lem:torus-ball|<tuple|12.3|27>>
+    <associate|ef:lem:torus-damping|<tuple|12.4|27>>
+    <associate|ef:lem:torus-germ|<tuple|12.7|30>>
+    <associate|ef:lem:torus-kernels|<tuple|12.2|25>>
+    <associate|ef:lem:torus-rooted|<tuple|12.8|30>>
+    <associate|ef:lem:torus-tail|<tuple|12.10|31>>
+    <associate|ef:prop:Ow|<tuple|16.1|39>>
+    <associate|ef:prop:bounds|<tuple|19.3|47>>
+    <associate|ef:prop:coupling|<tuple|10.1|19>>
+    <associate|ef:prop:effective|<tuple|19.1|46>>
+    <associate|ef:prop:error-defect|<tuple|21.12|54>>
+    <associate|ef:prop:ex-above|<tuple|15.7|38>>
+    <associate|ef:prop:ex-below|<tuple|15.5|36>>
+    <associate|ef:prop:ex-ds|<tuple|15.3|36>>
+    <associate|ef:prop:ex-error|<tuple|13.5|33>>
+    <associate|ef:prop:ex-pass|<tuple|14.3|34>>
+    <associate|ef:prop:forward|<tuple|6.2|9>>
+    <associate|ef:prop:innovation|<tuple|6.4|10>>
+    <associate|ef:prop:martingale|<tuple|6.3|10>>
+    <associate|ef:prop:nelson|<tuple|6.6|11>>
+    <associate|ef:prop:obs-potential|<tuple|17.2|41>>
+    <associate|ef:prop:plane-error|<tuple|17.3|41>>
+    <associate|ef:prop:torus-T2|<tuple|12.5|29>>
+    <associate|ef:prop:torus-rooting|<tuple|12.9|30>>
+    <associate|ef:prop:tree|<tuple|17.6|43>>
+    <associate|ef:prop:undamped|<tuple|17.7|43>>
+    <associate|ef:prop:variational|<tuple|21.1|50>>
+    <associate|ef:rem:finite|<tuple|1.4|4>>
+    <associate|ef:sec:damping|<tuple|9|17>>
+    <associate|ef:sec:dpd|<tuple|8.1|16>>
+    <associate|ef:sec:error|<tuple|17|40>>
+    <associate|ef:sec:ex-bounds|<tuple|13|32>>
+    <associate|ef:sec:ex-class|<tuple|16|39>>
+    <associate|ef:sec:ex-compact|<tuple|14|34>>
+    <associate|ef:sec:ex-limit|<tuple|15|35>>
+    <associate|ef:sec:ex-torus|<tuple|11|23>>
+    <associate|ef:sec:exact|<tuple|4|8>>
+    <associate|ef:sec:filtering|<tuple|5|8>>
+    <associate|ef:sec:finite|<tuple|20|48>>
+    <associate|ef:sec:forward|<tuple|6|9>>
+    <associate|ef:sec:integrability|<tuple|10.1|22>>
+    <associate|ef:sec:language|<tuple|3|6>>
+    <associate|ef:sec:legendre|<tuple|19|45>>
+    <associate|ef:sec:matching|<tuple|8|14>>
+    <associate|ef:sec:no-integrability|<tuple|10|19>>
+    <associate|ef:sec:open|<tuple|23|56>>
     <associate|ef:sec:results|<tuple|1|2>>
-    <associate|ef:sec:sandwich|<tuple|11|26>>
-    <associate|ef:sec:scale|<tuple|19|48>>
-    <associate|ef:sec:terminal|<tuple|6|10>>
-    <associate|ef:sec:uniqueness|<tuple|8|15>>
-    <associate|ef:sec:uvs|<tuple|14|33>>
-    <associate|ef:thm:comparison|<tuple|6.3|11>>
-    <associate|ef:thm:convergence|<tuple|18.4|48>>
-    <associate|ef:thm:dpd|<tuple|7.5|14>>
-    <associate|ef:thm:dynamic|<tuple|14.5|35>>
-    <associate|ef:thm:ex-obs|<tuple|17.2|43>>
-    <associate|ef:thm:ex-sign|<tuple|17.1|43>>
-    <associate|ef:thm:existence|<tuple|18.3|47>>
-    <associate|ef:thm:finite|<tuple|13.3|32>>
-    <associate|ef:thm:fk|<tuple|9.5|23>>
-    <associate|ef:thm:forecast|<tuple|14.7|35>>
-    <associate|ef:thm:forecast-rep|<tuple|14.12|37>>
-    <associate|ef:thm:legendre|<tuple|12.2|29>>
+    <associate|ef:sec:roadmap|<tuple|2|5>>
+    <associate|ef:sec:sandwich|<tuple|18|43>>
+    <associate|ef:sec:scale|<tuple|22|55>>
+    <associate|ef:sec:terminal|<tuple|7|12>>
+    <associate|ef:sec:torus-input|<tuple|12|24>>
+    <associate|ef:sec:uniqueness|<tuple|10|19>>
+    <associate|ef:sec:uvs|<tuple|21|50>>
+    <associate|ef:thm:comparison|<tuple|7.3|13>>
+    <associate|ef:thm:convergence|<tuple|16.3|39>>
+    <associate|ef:thm:dpd|<tuple|8.7|16>>
+    <associate|ef:thm:dynamic|<tuple|21.4|52>>
+    <associate|ef:thm:ex-obs|<tuple|15.2|35>>
+    <associate|ef:thm:ex-sign|<tuple|15.1|35>>
+    <associate|ef:thm:existence|<tuple|16.2|39>>
+    <associate|ef:thm:finite|<tuple|20.3|49>>
+    <associate|ef:thm:fk|<tuple|17.4|42>>
+    <associate|ef:thm:force|<tuple|1.3|4>>
+    <associate|ef:thm:forecast|<tuple|21.6|52>>
+    <associate|ef:thm:forecast-rep|<tuple|21.11|54>>
+    <associate|ef:thm:legendre|<tuple|19.2|46>>
     <associate|ef:thm:main|<tuple|1.1|3>>
-    <associate|ef:thm:matching|<tuple|7.3|13>>
-    <associate|ef:thm:plane-sandwich|<tuple|11.1|26>>
-    <associate|ef:thm:sandwich|<tuple|14.4|34>>
-    <associate|ef:thm:terminal|<tuple|6.2|11>>
-    <associate|ef:thm:unique|<tuple|8.5|16>>
-    <associate|ef:thm:unique-noint|<tuple|8.10|19>>
-    <associate|ef:thm:uvs|<tuple|14.10|36>>
-    <associate|ef:thm:wetterich-int|<tuple|14.8|35>>
-    <associate|ef:thm:wick|<tuple|14.9|36>>
-    <associate|part:existence|<tuple|VII|38>>
-    <associate|part:fbsde|<tuple|III|10>>
-    <associate|part:finite|<tuple|VI|28>>
-    <associate|part:observables|<tuple|II|7>>
-    <associate|part:open|<tuple|VIII|48>>
-    <associate|part:plane|<tuple|V|20>>
+    <associate|ef:thm:matching|<tuple|8.5|15>>
+    <associate|ef:thm:plane-sandwich|<tuple|18.1|44>>
+    <associate|ef:thm:sandwich|<tuple|21.3|51>>
+    <associate|ef:thm:structure|<tuple|1.2|3>>
+    <associate|ef:thm:terminal|<tuple|7.2|12>>
+    <associate|ef:thm:torus-input|<tuple|12.1|24>>
+    <associate|ef:thm:unique|<tuple|10.10|23>>
+    <associate|ef:thm:unique-noint|<tuple|10.5|21>>
+    <associate|ef:thm:uvs|<tuple|21.9|53>>
+    <associate|ef:thm:wetterich-int|<tuple|21.7|52>>
+    <associate|ef:thm:wick|<tuple|21.8|53>>
+    <associate|part:existence|<tuple|V|23>>
+    <associate|part:fbsde|<tuple|III|12>>
+    <associate|part:finite|<tuple|VII|45>>
+    <associate|part:observables|<tuple|II|8>>
+    <associate|part:open|<tuple|VIII|55>>
+    <associate|part:plane|<tuple|VI|40>>
     <associate|part:statement|<tuple|I|2>>
-    <associate|part:uniqueness|<tuple|IV|15>>
+    <associate|part:uniqueness|<tuple|IV|19>>
   </collection>
 </references>
 
@@ -5944,9 +6735,19 @@
 
       AHK74
 
+      EXP
+
+      EXP
+
       Ber17
 
       RV14
+
+      Pit82
+
+      AT07
+
+      EXP
 
       AHK74
 
@@ -5956,9 +6757,17 @@
 
       L5
 
+      EXP
+
+      EXP
+
+      EXP
+
       L4
 
       L5
+
+      EXP
 
       Ber17
 
@@ -5968,15 +6777,27 @@
 
       DPD03
 
+      BL76
+
       DPD03
+
+      AT07
 
       HP95
 
       PW99
 
-      L5
+      EXP
+
+      Pit82
 
       AT07
+
+      Pit82
+
+      AT07
+
+      L5
 
       Pre73
 
@@ -6006,12 +6827,6 @@
 
       L5
 
-      AT07
-
-      BL76
-
-      AHK74
-
       AHK74
     </associate>
     <\associate|toc>
@@ -6019,8 +6834,8 @@
       and strategy> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-1><vspace|0.4fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Results
-      and scope> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Results>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-2><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|What uniqueness means
@@ -6039,13 +6854,12 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|<quote|2tab>|Organization
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>The
+      proof in six steps> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-7><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>A
-      common language for the field-equation corpus>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>A
+      common language> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|The germ and the Wick factor
@@ -6060,8 +6874,8 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Why
-      the exact scale equation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
+      exact scale equation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12><vspace|0.2fn>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|II<space|2spc>Filtering
@@ -6069,186 +6883,228 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13><vspace|0.4fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>The
       filtering> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Stochastic
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Stochastic
       observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|Nelson's noise
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-16>>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|III<space|2spc>The
       Dyson\USchwinger equation and the FBSDE>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.4fn>
+      <no-break><pageref|auto-17><vspace|0.4fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>The
       Dyson\USchwinger equation and the comparison principle>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.2fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Germs,
-      matching and the observable equation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Germs,
+      matching and the observable equation>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-19><vspace|0.2fn>
+
       <with|par-left|<quote|2tab>|The FBSDE in the common language
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19>>
-
-      <with|par-left|<quote|1tab>|7.1<space|2spc>The Da Prato\UDebussche
-      regime <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
+
+      <with|par-left|<quote|1tab>|8.1<space|2spc>The Da Prato\UDebussche
+      regime <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-21>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Kernel
+      and Gaussian estimates> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-22><vspace|0.2fn>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|IV<space|2spc>Monotone
       uniqueness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.4fn>
+      <no-break><pageref|auto-23><vspace|0.4fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>The
       monotone FBSDE and uniqueness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.2fn>
+      <no-break><pageref|auto-24><vspace|0.2fn>
 
-      <with|par-left|<quote|2tab>|The monotonicity argument in scale form
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23>>
-
-      <with|par-left|<quote|1tab>|8.1<space|2spc>Uniqueness without the
-      integrability hypothesis <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24>>
-
-      <with|par-left|<quote|2tab>|What replaced the integrability
+      <with|par-left|<quote|2tab>|Why no integrability is needed
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 
-      <with|par-left|<quote|2tab>|Hypothesis
-      <no-break><specific|screen|<resize|<move|<with|color|<quote|#A0A0FF>|->|-0.3em|>|0em||0em|>><reference|ef:hyp:I>
-      itself <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|2tab>|The monotonicity argument in scale form
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|V<space|2spc>The
-      force on the plane along the resolution>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.4fn>
+      <with|par-left|<quote|1tab>|10.1<space|2spc>Integrability against the
+      chaos <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-27>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>The
-      force error along the resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-28><vspace|0.2fn>
-
-      <with|par-left|<quote|2tab>|Rooting along the flow
+      <with|par-left|<quote|2tab>|The Coulomb domination
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29>>
+      <no-break><pageref|auto-28>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>A
-      fractional moment of the damping on the plane>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30><vspace|0.2fn>
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|V<space|2spc>Existence
+      on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29><vspace|0.4fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>The
-      force sandwich on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31><vspace|0.2fn>
-
-      <with|par-left|<quote|2tab>|What is local
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-32>>
-
-      <with|par-left|<quote|2tab>|Heuristic
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-33>>
-
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VI<space|2spc>Finite
-      volume and finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-34><vspace|0.4fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Effective
-      potential and effective action on the torus>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-35><vspace|0.2fn>
-
-      <with|par-left|<quote|2tab>|The torus
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-36>>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Monotone
-      uniqueness at finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37><vspace|0.2fn>
-
-      <with|par-left|<quote|2tab>|The Legendre form
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-38>>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Ultraviolet
-      stability on the torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-39><vspace|0.2fn>
-
-      <with|par-left|<quote|2tab>|The forecast coordinate
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-40>>
-
-      <with|par-left|<quote|2tab>|Further results on the torus
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-41>>
-
-      <with|par-left|<quote|2tab>|What is uniform
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-42>>
-
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VII<space|2spc>Existence
-      on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-43><vspace|0.4fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>The
-      torus measures and bounds uniform in the volume>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-44><vspace|0.2fn>
+      torus measures> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-30><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Torus inputs
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-45>>
+      <no-break><pageref|auto-31>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>The
+      torus input> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-32><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|The route
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-33>>
+
+      <with|par-left|<quote|2tab>|Inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-34>>
+
+      <with|par-left|<quote|1tab>|12.1<space|2spc>Torus kernels
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-35>>
+
+      <with|par-left|<quote|1tab>|12.2<space|2spc>The free fluctuation on the
+      torus <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-36>>
+
+      <with|par-left|<quote|1tab>|12.3<space|2spc>The sign, the germ bound
+      and the mass identity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-37>>
+
+      <with|par-left|<quote|2tab>|The shift property
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-38>>
+
+      <with|par-left|<quote|1tab>|12.4<space|2spc>Rooting along the flow on a
+      finite horizon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-39>>
+
+      <with|par-left|<quote|1tab>|12.5<space|2spc>Proof of Theorem
+      <no-break><specific|screen|<resize|<move|<with|color|<quote|#A0A0FF>|->|-0.3em|>|0em||0em|>><reference|ef:thm:torus-input>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-40>>
+
+      <with|par-left|<quote|2tab>|Dependence of the constants
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-41>>
+
+      <with|par-left|<quote|2tab>|Where a mollifier enters
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-42>>
+
+      <with|par-left|<quote|2tab>|What is not needed
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-43>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Bounds
+      uniform in the volume> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-44><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|The Coulomb potential
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-46>>
+      <no-break><pageref|auto-45>>
 
-      <with|par-left|<quote|2tab>|Nelson's noise
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-47>>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Compactness
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Compactness
       and the filtering of the limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-48><vspace|0.2fn>
+      <no-break><pageref|auto-46><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>The
       limit points> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-47><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|Remarks
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-48>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Existence
+      and convergence> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-49><vspace|0.2fn>
 
-      <with|par-left|<quote|2tab>|Remarks
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|2tab>|Remark <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-50>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>The
-      class <with|mode|<quote|math>|\<cal-O\><rsub|w>>, existence and
-      convergence> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-51><vspace|0.2fn>
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VI<space|2spc>The
+      force along the resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-51><vspace|0.4fn>
 
-      <with|par-left|<quote|2tab>|Remarks
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>The
+      force error along the resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-52><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|Rooting along the flow
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-52>>
+      <no-break><pageref|auto-53>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VIII<space|2spc>Scale
-      of regularity and open problems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-53><vspace|0.4fn>
-
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>A
-      scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>The
+      force sandwich on the plane> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-54><vspace|0.2fn>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>What
+      <with|par-left|<quote|2tab>|What is local
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-55>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VII<space|2spc>Finite
+      volume and finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-56><vspace|0.4fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Effective
+      potential and effective action on the torus>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-57><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|The torus
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-58>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>Monotone
+      uniqueness at finite scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-59><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|The Legendre form
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-60>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|21<space|2spc>Ultraviolet
+      stability on the torus> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-61><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|The forecast coordinate
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-62>>
+
+      <with|par-left|<quote|2tab>|Further results on the torus
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-63>>
+
+      <with|par-left|<quote|2tab>|What is uniform
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-64>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|VIII<space|2spc>Open
+      problems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-65><vspace|0.4fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|22<space|2spc>A
+      scale of regularity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-66><vspace|0.2fn>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|23<space|2spc>What
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-55><vspace|0.2fn>
+      <no-break><pageref|auto-67><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-56><vspace|0.2fn>
+      <no-break><pageref|auto-68><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
