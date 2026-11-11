@@ -68,3 +68,71 @@ range 4 pi <= alpha^2 < 8 pi (Conjecture 11.5); a common effective force
 on the plane; locality of the force; the rate above 4 pi; the forecast
 representation for the renormalized interaction; beyond translation
 invariance.
+
+Addendum A2 (11 November 2026): existence on the plane, and uniqueness
+without the integrability hypothesis, at the user's request ("try to
+prove existence on the plane via the FBSDE"; "remember that Nelson's
+noise has sub-Gaussian tail"; "close the missing points"). New in this
+account (not in exponential-interaction-uniqueness.tm):
+- Part VII, Existence on the plane (Sections 15-18): torus bounds uniform
+  in the volume (Coulomb domination |Xi| <= P, P = lambda alpha
+  int_0^infty Qdot_r g_r(W_r) dr, E P^2 < infty iff alpha^2 < 8 pi, with
+  no chaos second moments; the force error uniformly in L); Nelson's noise
+  at every resolution, omega_t = K Phi_t - J_t F_t = E[N_t | F_t] with
+  N_t ~ N(0, R_t) a bridge functional, for every measure with Hypothesis
+  2.2 (convex domination; equivalent to the observable equation);
+  compactness of the lifted periodic torus measures and of their
+  filterings; limit points satisfy the sign of the force and the
+  observable equation (class O_w); Lemma 17.6 (Palm fractional moment of
+  the mollified chaos) and Proposition 17.7 (Hypothesis 6.1 for every
+  mollifier, all alpha^2 < 8 pi), so O_w is the observable class;
+  Theorems 18.3, 18.4.
+- Section 8.1: uniqueness in O_w for all alpha^2 < 8 pi without
+  Hypothesis 8.2 (finite-T endpoint identity with all terms finite by the
+  Coulomb bound up to scale T; the pointwise bound
+  (Xi^1_T - Xi^2_T)(e^{alpha Xi^1} - e^{alpha Xi^2}) >= -1/(e alpha);
+  Fatou).
+- Headline: for m > 0, lambda > 0, 0 < alpha^2 < 8 pi, the periodic torus
+  measures converge without subsequences to the unique translation-
+  invariant measure with Hypothesis 2.2, the sign of the force and the
+  observable equation, equivalently with Hypotheses 2.2, 6.1 (every
+  mollifier) and the observable equation. Identification with the
+  Albeverio-Hoegh-Krohn measure, Hypothesis 8.2 as a regularity
+  statement, continuity of Xi (Hypothesis 7.4), higher moments and DLR
+  states outside the class remain open.
+Process. Each result was developed by a subagent in a working note and
+audited by an independent referee before entering the account:
+- existence note: sound with fixes (13 findings: topology of the joint
+  convergence via <Kh,phi> - <C_T^{-1}h, b_T> and bridge pairings with
+  compactly supported tests; proof order; the claim "Hypothesis 6.1 only
+  through the comparison principle" restricted to a verified list;
+  C_per; labels; constants depend on rho), all applied;
+- uniqueness without Hypothesis 8.2: sound with minor fixes (6 findings:
+  citations, inputs stated as Lemma 8.7, a remark derived or dropped, a
+  heat-kernel bound written out, "only obstruction" statements updated),
+  all applied; Monte Carlo check of the pointwise bound;
+- Lemma 17.6 (formerly sketched): sound with minor fixes (7 findings:
+  "suffices", liminf_n, one route for the outer bound, input list,
+  n >= sigma_rho sqrt T propagated, continuous version of the Gaussian
+  fluctuation, regularized-force caveat lifted), all applied; kernel
+  bounds (K1), (K2) checked numerically.
+Final audit of the TeXmacs text by one independent referee against the
+three audited notes: sound with fixes; key steps re-derived (endpoint
+identity and Fatou; Coulomb domination; passage to the limit; Lemma 17.6
+bookkeeping; the logical chain of Theorem 18.4, with no circularity and
+only proved inputs). Findings, all applied:
+ 1. framing: Section 8.1 and Part VII are new to this account; existence
+    depends on the torus inputs (T1)-(T3) from Part VI and [EXP];
+    subtitle and date updated;
+ 2. stale pointer after Definition 7.2 and Section 20 item 1: what is
+    open without Hypothesis 7.4 is the pathwise convergence F_n -> F;
+ 3. Theorem 1.1 retitled "Existence and uniqueness in the observable
+    class"; abstract: identification with [AHK74] open;
+ 4. Lemma 15.2: mean from (16.1), not from the torus Theorem 6.2;
+ 5. bridge pairings at resolutions including T; test class in
+    Theorem 18.4;
+ 6. vacuous sentence after Corollary 11.2 rephrased;
+ 7. Proposition 18.2(1) lists Theorem 6.3 items 2-3;
+ 8. notation: one normalization of P; sample point removed; N_t, B_s,
+    cells, sigma_rho, tau_i renamed;
+ 9. cosmetic.

@@ -92,3 +92,11 @@ Addendum (10 November 2026, after A6).
 SHA256:
   exponential-interaction-uniqueness.tm  fd655817c641bb573b41c3cfa4110332ee9f34d4ed081723788514c346ef332d
   exponential-interaction-uniqueness.pdf 4de1cfcfccfbad8d63ac7ea38624781ac08c89eb3d1aa41ff160e156e455b1cc
+
+Addendum (11 November 2026, after A7).
+- Checks clean; three passes, last two identical, no ?? or [?]; 37 pages.
+  HTML: 2194 formulas render, no dead links.
+
+SHA256:
+  exponential-interaction-uniqueness.tm  f04f6edc025ca35dd1c3b641e2fcc92a7b78638694ab62d6983cb4f9bc9e7042
+  exponential-interaction-uniqueness.pdf a54292ddd4bd04221c0e50af19a95f197860e3ec32388b0dd1c6ec4400d7d5e7

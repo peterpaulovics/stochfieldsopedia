@@ -128,10 +128,11 @@
   space|exponential-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<alpha\><rsup|2>\<less\>8*\<pi\>>, any
   <math|\<lambda\>\<gtr\>0>, <math|m\<gtr\>0>>|<\cell>
-    <with|par-mode|left|Consolidated account on the plane in the FBSDE
-    language and the notation of the full-space accounts: observables,
-    comparison principle, observable equation, monotone uniqueness, the force
-    as the bare germ up to a damped force error, finite scales>
+    <with|par-mode|left|Existence and uniqueness on the plane in the FBSDE
+    language and the notation of the full-space accounts: the periodic torus
+    measures converge to the unique translation-invariant solution of the
+    observable equation; comparison principle, damped force error, force
+    sandwich, Nelson's noise at every resolution, finite scales>
   </cell>>|<row|<cell|<hlink|Scalar Wilson\UFisher
   field|scalar-wilson-fisher.tm>>|<cell|<math|d=3>,
   <math|\<beta\>=<around|(|3+\<varepsilon\>|)>/2>, small
@@ -310,9 +311,15 @@
   nonnegative defect damped by the force seen at a rooted point; a fractional
   moment of the damping gives, for every solution of the observable equation
   and every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, the force as the bare
-  germ up to a relative error that decays after a local random resolution
-  (<hlink|Theorem<nbsp>1.1|exponential-full-space.tm#ef:thm:main>). Existence
-  on the plane is not shown.
+  germ up to a relative error that decays after a local random resolution. It
+  then proves existence and uniqueness: for every
+  <math|\<alpha\><rsup|2>\<less\>8*\<pi\>> the periodic torus measures
+  converge, without subsequences, to the unique translation-invariant measure
+  with a nonpositive force that satisfies the observable equation,
+  equivalently the Dyson\USchwinger equation for every mollifier; the
+  integrability condition of the earlier uniqueness theorem is not needed
+  (<hlink|Theorem<nbsp>1.1|exponential-full-space.tm#ef:thm:main>).
+  Identification with the measure of Albeverio and Høegh-Krohn is open.
 
   <subsection*|The scalar Wilson\UFisher field at small epsilon>
 
@@ -341,6 +348,17 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|11 November 2026> \<cdot\>
+    <with|font-shape|italic|account><next-line><with|font-series|bold|<hlink|The
+    massive exponential field in full space|exponential-full-space.tm>>
+
+    Existence and uniqueness on the plane for every
+    <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>: the periodic torus measures
+    converge to the unique translation-invariant solution of the observable
+    equation, and uniqueness no longer needs an integrability condition.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|10 November 2026> \<cdot\>

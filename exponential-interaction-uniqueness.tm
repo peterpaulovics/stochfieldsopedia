@@ -42,27 +42,30 @@
     equation (for instance, whose scale potential is continuous) and whose
     scale potential is integrable against the chaos of the innovation, and
     the integrability is automatic when <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>.
-    We do not show that this class is nonempty. Finally, on a torus the force
-    of the Gibbs measure is exactly minus the gradient of the effective
-    potential of the observation and of the effective action of the forecast;
-    the forecast is the Legendre transformed field, the effective potential
-    is convex, and for the regularized interaction the two functionals solve
-    the Polchinski and the Wetterich equations. Two measures whose forces are
-    a common effective force, monotone in mean, coincide, by the same
-    coupling at finite scales and without any integrability; on the plane
-    such an effective force is not constructed here. On the torus the germ
-    multiplicatively renormalized by the Wick factor computes the force and
-    the forecast with an error bounded pathwise, uniformly in the ultraviolet
-    cutoff, in the whole subcritical range, and the Wick-normalized effective
-    action increases along the Wetterich flow to the classical exponential
-    action. Along the resolution the germ minus the force is a conditional
-    expectation of a nonnegative defect, damped by the force seen at a rooted
-    point; a fractional moment of the damping reaches the whole subcritical
-    range, and since the argument uses only the sign of the force and the
-    observable equation, on the plane the force of every measure of the
-    uniqueness class is the bare germ of the observation up to a relative
-    error that decays like a power of the resolution after a local random
-    resolution.
+    This account does not show that the class is nonempty; the
+    <hlink|companion full-space account|exponential-full-space.tm#ef:thm:main>
+    does, for every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, and removes the
+    integrability condition from the uniqueness theorem. Finally, on a torus
+    the force of the Gibbs measure is exactly minus the gradient of the
+    effective potential of the observation and of the effective action of the
+    forecast; the forecast is the Legendre transformed field, the effective
+    potential is convex, and for the regularized interaction the two
+    functionals solve the Polchinski and the Wetterich equations. Two
+    measures whose forces are a common effective force, monotone in mean,
+    coincide, by the same coupling at finite scales and without any
+    integrability; on the plane such an effective force is not constructed
+    here. On the torus the germ multiplicatively renormalized by the Wick
+    factor computes the force and the forecast with an error bounded
+    pathwise, uniformly in the ultraviolet cutoff, in the whole subcritical
+    range, and the Wick-normalized effective action increases along the
+    Wetterich flow to the classical exponential action. Along the resolution
+    the germ minus the force is a conditional expectation of a nonnegative
+    defect, damped by the force seen at a rooted point; a fractional moment
+    of the damping reaches the whole subcritical range, and since the
+    argument uses only the sign of the force and the observable equation, on
+    the plane the force of every measure of the uniqueness class is the bare
+    germ of the observation up to a relative error that decays like a power
+    of the resolution after a local random resolution.
   </abstract>>
 
   <\table-of-contents|toc>
@@ -371,11 +374,16 @@
   except the existence, universality and moments of Gaussian multiplicative
   chaos, quoted in Fact<nbsp><reference|xp:fact:gmc>
   from<nbsp><cite|Ber17|RV14>. The theorem is a uniqueness statement: we do
-  not prove that its class is nonempty. The infinite-volume measure of the
-  model was constructed by Albeverio and Høegh-Krohn<nbsp><cite|AHK74>, and
-  its stochastic quantization on the torus has been studied
-  in<nbsp><cite|HKK21>; whether that measure satisfies the hypotheses of
-  Theorem<nbsp><reference|xp:thm:main> is discussed in
+  not prove here that its class is nonempty. The <hlink|companion full-space
+  account|exponential-full-space.tm#ef:thm:main> proves it: the periodic
+  torus measures converge, for every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>,
+  to the unique translation-invariant measure with
+  Hypotheses<nbsp><reference|xp:hyp:M> and<nbsp><reference|xp:hyp:DS> and the
+  observable equation, without Hypothesis<nbsp><reference|xp:hyp:I>. The
+  infinite-volume measure of the model was constructed by Albeverio and
+  Høegh-Krohn<nbsp><cite|AHK74>, and its stochastic quantization on the torus
+  has been studied in<nbsp><cite|HKK21>; whether that measure satisfies the
+  hypotheses of Theorem<nbsp><reference|xp:thm:main> is discussed in
   Section<nbsp><reference|xp:sec:open>.
 
   <paragraph|Comparison with sine\UGordon>For the sine\UGordon field the
@@ -3764,6 +3772,13 @@
     Theorem<nbsp><reference|xp:thm:unique> holds without it.
   </conjecture>
 
+  Uniqueness without Hypothesis<nbsp><reference|xp:hyp:I> has since been
+  proved by a different argument, which keeps the terminal pairing whole and
+  uses the damping only through the bound
+  <math|<around|\||\<Xi\>|\|>*e<rsup|\<alpha\>*\<Xi\>>\<leqslant\>1/<around|(|e*\<alpha\>|)>>
+  (<hlink|companion full-space account|exponential-full-space.tm#ef:thm:main>);
+  the conjecture remains a regularity statement.
+
   The undamped bound <math|<around|\||F|\|>\<leqslant\>g<around|(|\<cal-W\>|)>>
   controls the scale potential against the chaos, that is under the Palm
   rooting at a point charged by the chaos (not the Girsanov rooting at a
@@ -3866,9 +3881,14 @@
   <section|What remains open><label|xp:sec:open>
 
   <\enumerate>
-    <item><strong|Existence in the class.> We do not show that the class of
-    Corollary<nbsp><reference|xp:cor:unique> is nonempty. The natural
-    candidate is the infinite-volume measure of Albeverio and
+    <item><strong|Existence in the class.> This account does not show that
+    the class of Corollary<nbsp><reference|xp:cor:unique> is nonempty; the
+    <hlink|companion full-space account|exponential-full-space.tm#ef:thm:main>
+    shows that the periodic torus measures converge to a member of it, for
+    every <math|\<alpha\><rsup|2>\<less\>8*\<pi\>>, and that uniqueness holds
+    without Hypothesis<nbsp><reference|xp:hyp:I>; the identification with the
+    measure of Albeverio and Høegh-Krohn remains open. The natural candidate
+    is the infinite-volume measure of Albeverio and
     Høegh-Krohn<nbsp><cite|AHK74>. Heuristically its scale potential is a
     superposition of logarithmic potentials of measures dominated by the
     forecasts of the chaos, and the logarithmic potential of the chaos is
@@ -3908,9 +3928,11 @@
     <math|t> is the fine-scale Gibbs measure. At large <math|t> the
     fine-scale theory has covariance <math|C<rsub|t>>, of range
     <math|t<rsup|-1/2>>, so this is a question about a strongly massive
-    model. Conjecture<nbsp><reference|xp:conj:damping> proposes that the
-    damping makes Hypothesis<nbsp><reference|xp:hyp:I> automatic in the whole
-    range; the missing input is a Harnack-type oscillation bound for the
+    model. Uniqueness without Hypothesis<nbsp><reference|xp:hyp:I> in the
+    whole range is proved in the <hlink|companion full-space
+    account|exponential-full-space.tm#ef:thm:main>;
+    Conjecture<nbsp><reference|xp:conj:damping>, that the hypothesis itself
+    holds, remains open and needs a Harnack-type oscillation bound for the
     scale potential.
 
     <item><strong|Ultraviolet stability on the plane.> The bounds of
@@ -4036,162 +4058,162 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|2>>
-    <associate|auto-10|<tuple|7|13>>
-    <associate|auto-11|<tuple|1|16>>
-    <associate|auto-12|<tuple|8|16>>
-    <associate|auto-13|<tuple|2|16>>
-    <associate|auto-14|<tuple|9|20>>
-    <associate|auto-15|<tuple|3|21>>
-    <associate|auto-16|<tuple|10|21>>
-    <associate|auto-17|<tuple|4|28>>
-    <associate|auto-18|<tuple|11|28>>
-    <associate|auto-19|<tuple|5|29>>
+    <associate|auto-10|<tuple|7|12>>
+    <associate|auto-11|<tuple|1|15>>
+    <associate|auto-12|<tuple|8|15>>
+    <associate|auto-13|<tuple|2|15>>
+    <associate|auto-14|<tuple|9|19>>
+    <associate|auto-15|<tuple|3|20>>
+    <associate|auto-16|<tuple|10|20>>
+    <associate|auto-17|<tuple|4|27>>
+    <associate|auto-18|<tuple|11|27>>
+    <associate|auto-19|<tuple|5|28>>
     <associate|auto-2|<tuple|1|4>>
-    <associate|auto-20|<tuple|6|29>>
-    <associate|auto-21|<tuple|7|32>>
-    <associate|auto-22|<tuple|8|34>>
-    <associate|auto-23|<tuple|9|35>>
-    <associate|auto-24|<tuple|12|36>>
-    <associate|auto-25|<tuple|13|37>>
+    <associate|auto-20|<tuple|6|28>>
+    <associate|auto-21|<tuple|7|31>>
+    <associate|auto-22|<tuple|8|33>>
+    <associate|auto-23|<tuple|9|34>>
+    <associate|auto-24|<tuple|12|35>>
+    <associate|auto-25|<tuple|13|36>>
     <associate|auto-26|<tuple|5|37>>
-    <associate|auto-3|<tuple|2|4>>
+    <associate|auto-3|<tuple|2|5>>
     <associate|auto-4|<tuple|2|5>>
     <associate|auto-5|<tuple|3|6>>
-    <associate|auto-6|<tuple|4|7>>
-    <associate|auto-7|<tuple|5|9>>
+    <associate|auto-6|<tuple|4|6>>
+    <associate|auto-7|<tuple|5|8>>
     <associate|auto-8|<tuple|6|10>>
-    <associate|auto-9|<tuple|6.1|12>>
+    <associate|auto-9|<tuple|6.1|11>>
     <associate|bib-AHK74|<tuple|AHK74|37>>
-    <associate|bib-AT07|<tuple|AT07|38>>
-    <associate|bib-BC17|<tuple|BC17|38>>
-    <associate|bib-BCG26|<tuple|BCG26|38>>
-    <associate|bib-BL76|<tuple|BL76|38>>
-    <associate|bib-Ber17|<tuple|Ber17|38>>
-    <associate|bib-DPD03|<tuple|DPD03|38>>
-    <associate|bib-HKK21|<tuple|HKK21|38>>
-    <associate|bib-HP95|<tuple|HP95|38>>
-    <associate|bib-L4|<tuple|L4|38>>
-    <associate|bib-L5|<tuple|L5|38>>
-    <associate|bib-Mos71|<tuple|Mos71|38>>
-    <associate|bib-PW99|<tuple|PW99|38>>
-    <associate|bib-Pit82|<tuple|Pit82|38>>
-    <associate|bib-Pre73|<tuple|Pre73|38>>
-    <associate|bib-REG|<tuple|REG|38>>
-    <associate|bib-RV14|<tuple|RV14|38>>
-    <associate|bib-SG|<tuple|SG|38>>
-    <associate|xp:conj:damping|<tuple|11.16|35>>
-    <associate|xp:cor:flow|<tuple|11.4|30>>
-    <associate|xp:cor:unique|<tuple|7.6|15>>
+    <associate|bib-AT07|<tuple|AT07|37>>
+    <associate|bib-BC17|<tuple|BC17|37>>
+    <associate|bib-BCG26|<tuple|BCG26|37>>
+    <associate|bib-BL76|<tuple|BL76|37>>
+    <associate|bib-Ber17|<tuple|Ber17|37>>
+    <associate|bib-DPD03|<tuple|DPD03|37>>
+    <associate|bib-HKK21|<tuple|HKK21|37>>
+    <associate|bib-HP95|<tuple|HP95|37>>
+    <associate|bib-L4|<tuple|L4|37>>
+    <associate|bib-L5|<tuple|L5|37>>
+    <associate|bib-Mos71|<tuple|Mos71|37>>
+    <associate|bib-PW99|<tuple|PW99|37>>
+    <associate|bib-Pit82|<tuple|Pit82|37>>
+    <associate|bib-Pre73|<tuple|Pre73|37>>
+    <associate|bib-REG|<tuple|REG|37>>
+    <associate|bib-RV14|<tuple|RV14|37>>
+    <associate|bib-SG|<tuple|SG|37>>
+    <associate|xp:conj:damping|<tuple|11.16|34>>
+    <associate|xp:cor:flow|<tuple|11.4|29>>
+    <associate|xp:cor:unique|<tuple|7.6|14>>
     <associate|xp:def:filtering|<tuple|3.1|6>>
-    <associate|xp:def:force|<tuple|4.1|7>>
-    <associate|xp:def:monotone|<tuple|9.1|20>>
-    <associate|xp:def:obs|<tuple|6.2|11>>
+    <associate|xp:def:force|<tuple|4.1|6>>
+    <associate|xp:def:monotone|<tuple|9.1|19>>
+    <associate|xp:def:obs|<tuple|6.2|10>>
     <associate|xp:eq:DS|<tuple|5.1|9>>
     <associate|xp:eq:Xi|<tuple|4.4|8>>
-    <associate|xp:eq:action|<tuple|8.3|17>>
-    <associate|xp:eq:apriori|<tuple|10.3|23>>
-    <associate|xp:eq:backward|<tuple|4.3|8>>
+    <associate|xp:eq:action|<tuple|8.3|16>>
+    <associate|xp:eq:apriori|<tuple|10.3|22>>
+    <associate|xp:eq:backward|<tuple|4.3|7>>
     <associate|xp:eq:chaos-forecast|<tuple|4.6|8>>
-    <associate|xp:eq:coordinate-change|<tuple|11.8|33>>
-    <associate|xp:eq:coupling|<tuple|7.1|13>>
-    <associate|xp:eq:effective|<tuple|8.1|16>>
+    <associate|xp:eq:coordinate-change|<tuple|11.8|32>>
+    <associate|xp:eq:coupling|<tuple|7.1|12>>
+    <associate|xp:eq:effective|<tuple|8.1|15>>
     <associate|xp:eq:ell-nu|<tuple|5.2|9>>
-    <associate|xp:eq:error|<tuple|10.6|27>>
+    <associate|xp:eq:error|<tuple|10.6|26>>
     <associate|xp:eq:fbsde|<tuple|6.5|11>>
     <associate|xp:eq:filtering|<tuple|3.1|6>>
-    <associate|xp:eq:fk|<tuple|11.4|30>>
-    <associate|xp:eq:force|<tuple|4.1|7>>
-    <associate|xp:eq:forecast-rep|<tuple|11.7|33>>
+    <associate|xp:eq:fk|<tuple|11.4|29>>
+    <associate|xp:eq:force|<tuple|4.1|6>>
+    <associate|xp:eq:forecast-rep|<tuple|11.7|32>>
     <associate|xp:eq:forward|<tuple|4.2|7>>
-    <associate|xp:eq:germ|<tuple|6.2|11>>
-    <associate|xp:eq:germ-limit|<tuple|6.3|11>>
+    <associate|xp:eq:germ|<tuple|6.2|10>>
+    <associate|xp:eq:germ-limit|<tuple|6.3|10>>
     <associate|xp:eq:identities|<tuple|2.1|5>>
-    <associate|xp:eq:legendre|<tuple|8.5|17>>
-    <associate|xp:eq:legendre-coupling|<tuple|9.1|21>>
-    <associate|xp:eq:mgerm|<tuple|10.1|22>>
+    <associate|xp:eq:legendre|<tuple|8.5|16>>
+    <associate|xp:eq:legendre-coupling|<tuple|9.1|20>>
+    <associate|xp:eq:mgerm|<tuple|10.1|21>>
     <associate|xp:eq:monotone|<tuple|6.1|10>>
-    <associate|xp:eq:moreau|<tuple|8.4|17>>
-    <associate|xp:eq:obs|<tuple|6.4|11>>
-    <associate|xp:eq:obs-bsde|<tuple|11.3|29>>
-    <associate|xp:eq:obs-potential|<tuple|11.2|29>>
-    <associate|xp:eq:polchinski|<tuple|8.2|17>>
-    <associate|xp:eq:qv|<tuple|11.6|32>>
-    <associate|xp:eq:rooted-comparison|<tuple|11.5|30>>
-    <associate|xp:eq:rooting|<tuple|10.4|23>>
-    <associate|xp:eq:sandwich|<tuple|10.5|24>>
-    <associate|xp:eq:scale-decomposition|<tuple|11.1|29>>
-    <associate|xp:eq:smallness|<tuple|10.2|22>>
-    <associate|xp:eq:speed|<tuple|8.7|19>>
+    <associate|xp:eq:moreau|<tuple|8.4|16>>
+    <associate|xp:eq:obs|<tuple|6.4|10>>
+    <associate|xp:eq:obs-bsde|<tuple|11.3|28>>
+    <associate|xp:eq:obs-potential|<tuple|11.2|28>>
+    <associate|xp:eq:polchinski|<tuple|8.2|16>>
+    <associate|xp:eq:qv|<tuple|11.6|31>>
+    <associate|xp:eq:rooted-comparison|<tuple|11.5|29>>
+    <associate|xp:eq:rooting|<tuple|10.4|22>>
+    <associate|xp:eq:sandwich|<tuple|10.5|23>>
+    <associate|xp:eq:scale-decomposition|<tuple|11.1|28>>
+    <associate|xp:eq:smallness|<tuple|10.2|21>>
+    <associate|xp:eq:speed|<tuple|8.7|18>>
     <associate|xp:eq:split|<tuple|4.5|8>>
     <associate|xp:eq:terminal-DS|<tuple|5.4|9>>
     <associate|xp:eq:terminal-any|<tuple|5.3|9>>
-    <associate|xp:eq:wetterich|<tuple|8.6|17>>
+    <associate|xp:eq:wetterich|<tuple|8.6|16>>
     <associate|xp:fact:gmc|<tuple|2.1|5>>
-    <associate|xp:hyp:DS|<tuple|5.1|9>>
-    <associate|xp:hyp:I|<tuple|7.2|14>>
+    <associate|xp:hyp:DS|<tuple|5.1|8>>
+    <associate|xp:hyp:I|<tuple|7.2|13>>
     <associate|xp:hyp:M|<tuple|2.2|6>>
-    <associate|xp:hyp:P|<tuple|9.2|20>>
-    <associate|xp:hyp:R|<tuple|6.4|12>>
-    <associate|xp:lem:I|<tuple|7.4|15>>
-    <associate|xp:lem:L2|<tuple|7.3|14>>
-    <associate|xp:lem:ball|<tuple|11.7|31>>
+    <associate|xp:hyp:P|<tuple|9.2|19>>
+    <associate|xp:hyp:R|<tuple|6.4|11>>
+    <associate|xp:lem:I|<tuple|7.4|14>>
+    <associate|xp:lem:L2|<tuple|7.3|13>>
+    <associate|xp:lem:ball|<tuple|11.7|30>>
     <associate|xp:lem:chaos|<tuple|4.5|8>>
     <associate|xp:lem:conditional|<tuple|3.2|6>>
-    <associate|xp:lem:damping|<tuple|11.8|31>>
-    <associate|xp:lem:germ|<tuple|6.1|11>>
-    <associate|xp:lem:kernel-facts|<tuple|11.1|29>>
-    <associate|xp:lem:kernels|<tuple|10.1|22>>
-    <associate|xp:lem:local-resolution|<tuple|11.15|35>>
-    <associate|xp:lem:pathwise|<tuple|10.13|28>>
-    <associate|xp:lem:qv|<tuple|11.11|32>>
+    <associate|xp:lem:damping|<tuple|11.8|30>>
+    <associate|xp:lem:germ|<tuple|6.1|10>>
+    <associate|xp:lem:kernel-facts|<tuple|11.1|28>>
+    <associate|xp:lem:kernels|<tuple|10.1|21>>
+    <associate|xp:lem:local-resolution|<tuple|11.15|34>>
+    <associate|xp:lem:pathwise|<tuple|10.13|27>>
+    <associate|xp:lem:qv|<tuple|11.11|31>>
     <associate|xp:lem:rooted-moment|<tuple|10.4|23>>
-    <associate|xp:lem:rooting|<tuple|10.3|23>>
-    <associate|xp:lem:smooth|<tuple|10.8|25>>
-    <associate|xp:lem:tail|<tuple|11.10|32>>
-    <associate|xp:prop:bounds|<tuple|8.3|19>>
-    <associate|xp:prop:coupling|<tuple|7.1|13>>
-    <associate|xp:prop:defect|<tuple|10.11|27>>
-    <associate|xp:prop:effective|<tuple|8.1|16>>
-    <associate|xp:prop:error-defect|<tuple|11.13|34>>
+    <associate|xp:lem:rooting|<tuple|10.3|22>>
+    <associate|xp:lem:smooth|<tuple|10.8|24>>
+    <associate|xp:lem:tail|<tuple|11.10|31>>
+    <associate|xp:prop:bounds|<tuple|8.3|18>>
+    <associate|xp:prop:coupling|<tuple|7.1|12>>
+    <associate|xp:prop:defect|<tuple|10.11|26>>
+    <associate|xp:prop:effective|<tuple|8.1|15>>
+    <associate|xp:prop:error-defect|<tuple|11.13|33>>
     <associate|xp:prop:forward|<tuple|4.2|7>>
     <associate|xp:prop:innovation|<tuple|4.4|8>>
-    <associate|xp:prop:martingale|<tuple|4.3|8>>
-    <associate|xp:prop:obs-potential|<tuple|11.2|29>>
-    <associate|xp:prop:response|<tuple|10.7|25>>
-    <associate|xp:prop:tree|<tuple|11.5|30>>
-    <associate|xp:prop:undamped|<tuple|11.6|31>>
-    <associate|xp:prop:variational|<tuple|10.2|22>>
-    <associate|xp:sec:dpd|<tuple|6.1|12>>
-    <associate|xp:sec:dynamic|<tuple|11|28>>
+    <associate|xp:prop:martingale|<tuple|4.3|7>>
+    <associate|xp:prop:obs-potential|<tuple|11.2|28>>
+    <associate|xp:prop:response|<tuple|10.7|24>>
+    <associate|xp:prop:tree|<tuple|11.5|29>>
+    <associate|xp:prop:undamped|<tuple|11.6|30>>
+    <associate|xp:prop:variational|<tuple|10.2|21>>
+    <associate|xp:sec:dpd|<tuple|6.1|11>>
+    <associate|xp:sec:dynamic|<tuple|11|27>>
     <associate|xp:sec:filtering|<tuple|3|6>>
-    <associate|xp:sec:finite|<tuple|9|20>>
-    <associate|xp:sec:forward|<tuple|4|7>>
-    <associate|xp:sec:legendre|<tuple|8|16>>
+    <associate|xp:sec:finite|<tuple|9|19>>
+    <associate|xp:sec:forward|<tuple|4|6>>
+    <associate|xp:sec:legendre|<tuple|8|15>>
     <associate|xp:sec:matching|<tuple|6|10>>
     <associate|xp:sec:notation|<tuple|2|5>>
-    <associate|xp:sec:open|<tuple|13|37>>
+    <associate|xp:sec:open|<tuple|13|36>>
     <associate|xp:sec:results|<tuple|1|2>>
-    <associate|xp:sec:scale|<tuple|12|36>>
-    <associate|xp:sec:terminal|<tuple|5|9>>
-    <associate|xp:sec:uniqueness|<tuple|7|13>>
-    <associate|xp:sec:uvs|<tuple|10|21>>
-    <associate|xp:thm:comparison|<tuple|5.3|10>>
+    <associate|xp:sec:scale|<tuple|12|35>>
+    <associate|xp:sec:terminal|<tuple|5|8>>
+    <associate|xp:sec:uniqueness|<tuple|7|12>>
+    <associate|xp:sec:uvs|<tuple|10|20>>
+    <associate|xp:thm:comparison|<tuple|5.3|9>>
     <associate|xp:thm:dpd|<tuple|6.5|12>>
-    <associate|xp:thm:dynamic|<tuple|11.9|32>>
-    <associate|xp:thm:finite|<tuple|9.3|20>>
-    <associate|xp:thm:fk|<tuple|11.3|30>>
-    <associate|xp:thm:forecast|<tuple|10.6|25>>
-    <associate|xp:thm:forecast-rep|<tuple|11.12|33>>
-    <associate|xp:thm:legendre|<tuple|8.2|17>>
+    <associate|xp:thm:dynamic|<tuple|11.9|31>>
+    <associate|xp:thm:finite|<tuple|9.3|19>>
+    <associate|xp:thm:fk|<tuple|11.3|29>>
+    <associate|xp:thm:forecast|<tuple|10.6|24>>
+    <associate|xp:thm:forecast-rep|<tuple|11.12|32>>
+    <associate|xp:thm:legendre|<tuple|8.2|16>>
     <associate|xp:thm:main|<tuple|1.1|4>>
     <associate|xp:thm:matching|<tuple|6.3|11>>
-    <associate|xp:thm:plane-sandwich|<tuple|11.14|34>>
-    <associate|xp:thm:sandwich|<tuple|10.5|24>>
+    <associate|xp:thm:plane-sandwich|<tuple|11.14|33>>
+    <associate|xp:thm:sandwich|<tuple|10.5|23>>
     <associate|xp:thm:terminal|<tuple|5.2|9>>
-    <associate|xp:thm:unique|<tuple|7.5|15>>
-    <associate|xp:thm:uvs|<tuple|10.12|27>>
-    <associate|xp:thm:wetterich-int|<tuple|10.9|26>>
-    <associate|xp:thm:wick|<tuple|10.10|26>>
+    <associate|xp:thm:unique|<tuple|7.5|14>>
+    <associate|xp:thm:uvs|<tuple|10.12|26>>
+    <associate|xp:thm:wetterich-int|<tuple|10.9|25>>
+    <associate|xp:thm:wick|<tuple|10.10|25>>
   </collection>
 </references>
 

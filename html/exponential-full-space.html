@@ -58,12 +58,12 @@
           </tr>
         </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
           <tr>
-            <td><font style="font-size: 129.7%"><strong>Stochastic observables, the FBSDE, and
-            uniqueness</strong></font></td>
+            <td><font style="font-size: 129.7%"><strong>Stochastic observables, the FBSDE,
+            existence and uniqueness</strong></font></td>
           </tr>
         </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
           <tr>
-            <td><i>10 November 2026</i></td>
+            <td><i>11 November 2026</i></td>
           </tr>
         </table></td>
       </tr>
@@ -80,32 +80,40 @@
         the massive exponential (H&oslash;egh-Krohn) interaction \(\lambda
         \int : e^{\alpha \varphi} : \mathrm{d} x\) on the plane, for every
         mass \(m > 0\), every coupling \(\lambda > 0\) and \(0 < \alpha^2 < 8
-        \pi\), in the language of the field-equation accounts of this
-        collection: revealed field, force and forecast, a reference force with
-        its force error, its control and its contribution to the forecast, and
-        a forward&ndash;backward stochastic differential equation along the
-        heat scales. A translation-invariant measure is studied through the
+        \pi\), and add two results that are not in that account, an existence
+        theory and a uniqueness proof without integrability hypothesis. The
+        language is that of the field-equation accounts of this collection:
+        revealed field, force and forecast, a reference force with its force
+        error, its control and its contribution to the forecast, and a
+        forward&ndash;backward stochastic differential equation along the heat
+        scales. A translation-invariant measure is studied through the
         stochastic observables of its scale filtering. Under the
         Dyson&ndash;Schwinger equation the force is a nonpositive measure at
         every scale and the field lies below its innovation free field. The
         observable form of the equation, equivalent to the matching of the
         force with the bare germ \(- \lambda \alpha a_t e^{\alpha \Phi_t}\),
         makes the field the terminal value of an FBSDE whose reference force
-        is that germ, and convexity gives uniqueness, by a monotone coupling,
-        in the class of solutions whose scale potential is integrable against
-        the chaos of the innovation; the integrability is automatic below \(4
-        \pi\). We do not show that this class is nonempty. For every solution
-        of the observable equation, every \(\alpha^2 < 8 \pi\) and every
-        resolution \(t \geqslant m^2\) the force error is nonnegative and at
-        most a relative error \(\varepsilon_t\) of the germ, which decays like
-        a power of the resolution after a local random resolution: the force
-        seen at a rooted point damps the germ along the resolution, and a
-        fractional moment of the damping reaches the whole subcritical range.
-        The finite-scale and finite-volume results (monotone uniqueness at
-        finite scales, which is model independent, and, on the torus, the
-        effective potential and effective action, the Polchinski and Wetterich
-        equations and ultraviolet stability) are recalled with their
-        caveats.</font>
+        is that germ. For every \(\alpha^2 < 8 \pi\), convexity and the
+        damping of the terminal force give uniqueness, by a monotone coupling,
+        among the translation-invariant measures with second moments, a
+        nonpositive force and the observable equation, with no integrability
+        of the scale potential against the chaos. The periodic lifts of the
+        renormalized torus Gibbs measures converge, without subsequences, to
+        the unique such measure, which also satisfies the
+        Dyson&ndash;Schwinger equation with every mollifier; the existence
+        proof uses torus inputs from the uniqueness account. Its
+        identification with the infinite-volume measure of Albeverio and
+        H&oslash;egh-Krohn is open. For every solution of the observable
+        equation, every \(\alpha^2 < 8 \pi\) and every resolution \(t
+        \geqslant m^2\) the force error is nonnegative and at most a relative
+        error \(\varepsilon_t\) of the germ, which decays like a power of the
+        resolution after a local random resolution: the force seen at a rooted
+        point damps the germ along the resolution, and a fractional moment of
+        the damping reaches the whole subcritical range. The finite-scale and
+        finite-volume results (monotone uniqueness at finite scales, which is
+        model independent, and, on the torus, the effective potential and
+        effective action, the Polchinski and Wetterich equations and
+        ultraviolet stability) are recalled with their caveats.</font>
       </p>
     </div>
     <div class="max-toc">
@@ -121,7 +129,7 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-2">2</a>
       </p>
       <p>
-        What uniqueness means <span style="margin-left: 5mm"></span> <a href="#auto-3">3</a>
+        What uniqueness means <span style="margin-left: 5mm"></span> <a href="#auto-3">4</a>
       </p>
       <p>
         What is uniform <span style="margin-left: 5mm"></span> <a href="#auto-4">4</a>
@@ -137,7 +145,7 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>A common language for the
-        field-equation corpus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">4</a>
+        field-equation corpus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-8">5</a>
       </p>
       <p>
         The germ and the Wick factor <span style="margin-left: 5mm"></span> <a href="#auto-9">5</a>
@@ -146,7 +154,7 @@
         Observables <span style="margin-left: 5mm"></span> <a href="#auto-10">5</a>
       </p>
       <p>
-        Measures and other conventions <span style="margin-left: 5mm"></span> <a href="#auto-11">5</a>
+        Measures and other conventions <span style="margin-left: 5mm"></span> <a href="#auto-11">6</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Why the exact scale
@@ -197,78 +205,123 @@
       <p>
         The monotonicity argument in scale form <span style="margin-left: 5mm"></span> <a href="#auto-23">17</a>
       </p>
+      <p>
+        8.1<span style="margin-left: 1em"></span>Uniqueness without the integrability hypothesis
+        <span style="margin-left: 5mm"></span> <a href="#auto-24">18</a>
+      </p>
+      <p>
+        What replaced the integrability <span style="margin-left: 5mm"></span> <a href="#auto-25">20</a>
+      </p>
+      <p>
+        Hypothesis <a href="#ef:hyp:I">8.2</a> itself <span style="margin-left: 5mm"></span> <a href="#auto-26">20</a>
+      </p>
       <p style="margin-top: 1em; margin-bottom: 0.4em">
         <b><font style="font-size: 119.0%"><font color="#8c1c13">V<span style="margin-left: 1em"></span>The force on the
         plane along the resolution</font></font></b> <span style="margin-left: 5mm"></span> <a
-        href="#auto-24">18</a>
+        href="#auto-27">20</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">9<span style="margin-left: 1em"></span>The force error along the
-        resolution</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-25">18</a>
+        resolution</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-28">20</a>
       </p>
       <p>
-        Rooting along the flow <span style="margin-left: 5mm"></span> <a href="#auto-26">18</a>
+        Rooting along the flow <span style="margin-left: 5mm"></span> <a href="#auto-29">21</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">10<span style="margin-left: 1em"></span>A fractional moment of the
-        damping on the plane</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-27">21</a>
+        damping on the plane</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-30">24</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>The force sandwich on the
-        plane</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-28">23</a>
+        plane</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-31">26</a>
       </p>
       <p>
-        What is local <span style="margin-left: 5mm"></span> <a href="#auto-29">25</a>
+        What is local <span style="margin-left: 5mm"></span> <a href="#auto-32">27</a>
       </p>
       <p>
-        Heuristic <span style="margin-left: 5mm"></span> <a href="#auto-30">25</a>
+        Heuristic <span style="margin-left: 5mm"></span> <a href="#auto-33">28</a>
       </p>
       <p style="margin-top: 1em; margin-bottom: 0.4em">
         <b><font style="font-size: 119.0%"><font color="#8c1c13">VI<span style="margin-left: 1em"></span>Finite volume and
-        finite scales</font></font></b> <span style="margin-left: 5mm"></span> <a href="#auto-31">25</a>
+        finite scales</font></font></b> <span style="margin-left: 5mm"></span> <a href="#auto-34">28</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">12<span style="margin-left: 1em"></span>Effective potential and
-        effective action on the torus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-32">25</a>
+        effective action on the torus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-35">28</a>
       </p>
       <p>
-        The torus <span style="margin-left: 5mm"></span> <a href="#auto-33">26</a>
+        The torus <span style="margin-left: 5mm"></span> <a href="#auto-36">28</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">13<span style="margin-left: 1em"></span>Monotone uniqueness at finite
-        scales</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-34">28</a>
+        scales</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-37">31</a>
       </p>
       <p>
-        The Legendre form <span style="margin-left: 5mm"></span> <a href="#auto-35">29</a>
+        The Legendre form <span style="margin-left: 5mm"></span> <a href="#auto-38">32</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">14<span style="margin-left: 1em"></span>Ultraviolet stability on the
-        torus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-36">30</a>
+        torus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-39">33</a>
       </p>
       <p>
-        The forecast coordinate <span style="margin-left: 5mm"></span> <a href="#auto-37">34</a>
+        The forecast coordinate <span style="margin-left: 5mm"></span> <a href="#auto-40">37</a>
       </p>
       <p>
-        Further results on the torus <span style="margin-left: 5mm"></span> <a href="#auto-38">35</a>
+        Further results on the torus <span style="margin-left: 5mm"></span> <a href="#auto-41">38</a>
       </p>
       <p>
-        What is uniform <span style="margin-left: 5mm"></span> <a href="#auto-39">35</a>
+        What is uniform <span style="margin-left: 5mm"></span> <a href="#auto-42">38</a>
       </p>
       <p style="margin-top: 1em; margin-bottom: 0.4em">
-        <b><font style="font-size: 119.0%"><font color="#8c1c13">VII<span style="margin-left: 1em"></span>Scale of
+        <b><font style="font-size: 119.0%"><font color="#8c1c13">VII<span style="margin-left: 1em"></span>Existence on the
+        plane</font></font></b> <span style="margin-left: 5mm"></span> <a href="#auto-43">38</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">15<span style="margin-left: 1em"></span>The torus measures and bounds
+        uniform in the volume</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-44">38</a>
+      </p>
+      <p>
+        Torus inputs <span style="margin-left: 5mm"></span> <a href="#auto-45">39</a>
+      </p>
+      <p>
+        The Coulomb potential <span style="margin-left: 5mm"></span> <a href="#auto-46">39</a>
+      </p>
+      <p>
+        Nelson's noise <span style="margin-left: 5mm"></span> <a href="#auto-47">41</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">16<span style="margin-left: 1em"></span>Compactness and the filtering of
+        the limit</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-48">42</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">17<span style="margin-left: 1em"></span>The limit points</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-49">43</a>
+      </p>
+      <p>
+        Remarks <span style="margin-left: 5mm"></span> <a href="#auto-50">44</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">18<span style="margin-left: 1em"></span>The class \(\mathcal{O}_w\),
+        existence and convergence</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-51">47</a>
+      </p>
+      <p>
+        Remarks <span style="margin-left: 5mm"></span> <a href="#auto-52">48</a>
+      </p>
+      <p style="margin-top: 1em; margin-bottom: 0.4em">
+        <b><font style="font-size: 119.0%"><font color="#8c1c13">VIII<span style="margin-left: 1em"></span>Scale of
         regularity and open problems</font></font></b> <span style="margin-left: 5mm"></span> <a
-        href="#auto-40">36</a>
+        href="#auto-53">48</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">15<span style="margin-left: 1em"></span>A scale of regularity</font></b>
-        <span style="margin-left: 5mm"></span> <a href="#auto-41">36</a>
+        <b><font color="#8c1c13">19<span style="margin-left: 1em"></span>A scale of regularity</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-54">48</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">16<span style="margin-left: 1em"></span>What remains open</font></b>
-        <span style="margin-left: 5mm"></span> <a href="#auto-42">36</a>
+        <b><font color="#8c1c13">20<span style="margin-left: 1em"></span>What remains open</font></b>
+        <span style="margin-left: 5mm"></span> <a href="#auto-55">49</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-43">38</a>
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-56">50</a>
       </p>
     </div>
     <p>
@@ -312,8 +365,14 @@
       this collection, below [<a href="exponential-interaction-uniqueness.html">EXP</a>], and writes it in the language
       of stochastic observables [<a href="#bib-BCG26">BCG26</a>] and of
       forward&ndash;backward equations shared by the full-space accounts
-      (Section <a href="#ef:sec:language">2</a>). The plane comes first: everything stated on
-      the plane is proved here. The finite-volume results of [<a href="exponential-interaction-uniqueness.html">EXP</a>]
+      (Section <a href="#ef:sec:language">2</a>). The plane comes first. Subsection <a href="#ef:sec:no-integrability">8.1</a>
+      (uniqueness without the integrability hypothesis) and Part <a href="#part:existence">VII</a>
+      (existence and convergence of the torus measures) are new to this
+      account and are not in [<a href="exponential-interaction-uniqueness.html">EXP</a>]. Everything stated on the
+      plane is proved here, except that the existence theory of Part <a href="#part:existence">VII</a>
+      uses the torus inputs (T1)&ndash;(T3) of Section <a href="#ef:sec:ex-torus">15</a>, taken
+      from Part <a href="#part:finite">VI</a> and from [<a href="exponential-interaction-uniqueness.html">EXP</a>], which Part <a
+      href="#part:finite">VI</a> summarizes. The finite-volume results of [<a href="exponential-interaction-uniqueness.html">EXP</a>]
       are recalled in Part <a href="#part:finite">VI</a>, with their proofs summarized and
       pointers to the complete ones.
     </p>
@@ -321,15 +380,14 @@
       <div class="theorem">
         <p style="margin-top: 1em">
           <strong class="enunciation-name">Theorem <class style="font-style: normal">1.1</class>. </strong><i><class
-          style="font-style: normal"><strong>(Uniqueness and structure of the massive exponential
-          field on the plane) </strong></class><a id="ef:thm:main"></a>Let \(m > 0\),
-          \(\lambda > 0\), \(0 < \alpha^2 < 8 \pi\) and \(\alpha > 0\). Let
-          \(\nu\) be a translation-invariant probability measure on
-          \(\mathcal{S}' (\mathbb{R}^2)\) satisfying the moment Hypothesis <a
-          href="#ef:hyp:M">2.2</a>, let \(\Phi\) be its scale filtering (Definition <a
-          href="#ef:def:filtering">4.1</a>), \(B\) its innovation, \(\mathcal{W}\) its innovation
-          free field and \(\Xi = \varphi -\mathcal{W}\) its scale
-          potential.</i>
+          style="font-style: normal"><strong>(Existence and uniqueness in the observable class)
+          </strong></class><a id="ef:thm:main"></a>Let \(m > 0\), \(\lambda > 0\), \(0 <
+          \alpha^2 < 8 \pi\) and \(\alpha > 0\). Let \(\nu\) be a
+          translation-invariant probability measure on \(\mathcal{S}'
+          (\mathbb{R}^2)\) satisfying the moment Hypothesis <a href="#ef:hyp:M">2.2</a>,
+          let \(\Phi\) be its scale filtering (Definition <a href="#ef:def:filtering">4.1</a>),
+          \(B\) its innovation, \(\mathcal{W}\) its innovation free field and
+          \(\Xi = \varphi -\mathcal{W}\) its scale potential.</i>
         </p>
         <div style="margin-bottom: 1em">
           <i><ol>
@@ -378,20 +436,19 @@
                 \alpha : e^{\alpha \Phi_{\infty}} :\) (Wick ordered relative
                 to the innovation free field, Definition <a href="#ef:def:obs">7.2</a>):
                 the field is the terminal value \(\Phi_{\infty}\) of this
-                system (Definition <a href="#ef:def:obs">7.2</a>).
+                system.
               </p>
             </li>
             <li>
               <p>
                 <strong>Monotone uniqueness.</strong> There is at most one
-                such \(\nu\) that satisfies Hypothesis <a href="#ef:hyp:DS">6.1</a> (with
-                any mollifier), the observable equation and the integrability
-                Hypothesis <a href="#ef:hyp:I">8.2</a>; in particular at most one that
-                satisfies Hypotheses <a href="#ef:hyp:DS">6.1</a>, <a href="#ef:hyp:R">7.4</a> and <a
-                href="#ef:hyp:I">8.2</a>. If \(\alpha^2 < 4 \pi\), Hypothesis <a href="#ef:hyp:I">8.2</a>
-                follows from the observable equation and may be dropped
-                (Theorem <a href="#ef:thm:unique">8.5</a>, Lemma <a href="#ef:lem:L2">8.3</a>, Corollary
-                <a href="#ef:cor:unique">8.6</a>).
+                such \(\nu\) with a nonpositive force and the observable
+                equation; in particular at most one that satisfies Hypothesis
+                <a href="#ef:hyp:DS">6.1</a> (with any mollifier) and the observable
+                equation, and at most one that satisfies Hypotheses <a href="#ef:hyp:DS">6.1</a>
+                and <a href="#ef:hyp:R">7.4</a>. The integrability Hypothesis <a href="#ef:hyp:I">8.2</a>
+                is not needed (Theorem <a href="#ef:thm:unique-noint">8.10</a>, Corollary <a href="#ef:cor:unique-noint">8.11</a>);
+                below \(4 \pi\) it holds (Lemma <a href="#ef:lem:L2">8.3</a>).
               </p>
             </li>
             <li>
@@ -424,6 +481,24 @@
                 the plane such an effective force is not constructed here.
               </p>
             </li>
+            <li>
+              <p>
+                <strong>Existence.</strong> The periodic lifts of the torus
+                Gibbs measures are tight on \(\mathcal{H}^{- s}_q\), and every
+                limit point lies in the class \(\mathcal{O}_w\) of measures
+                with Hypothesis <a href="#ef:hyp:M">2.2</a>, a nonpositive force and the
+                observable equation, with \(| \Xi | \leqslant P\), the Coulomb
+                potential <class style="font-style: normal">(<a href="#ef:eq:coulomb">15.2</a>)</class> of the
+                innovation free field, \(\sup_x \mathbb{E} \Xi (x)^2 <
+                \infty\) and mean in \([- \lambda \alpha / m^2, 0)\); by item
+                5 it is unique, so the whole torus family converges to it
+                without subsequences, and it satisfies Hypothesis <a href="#ef:hyp:DS">6.1</a>
+                for every mollifier: \(\mathcal{O}_w\) equals the observable
+                class and is a single point \(\{\nu\}\), for every \(\alpha^2
+                < 8 \pi\) (Theorems <a href="#ef:thm:existence">18.3</a> and <a href="#ef:thm:convergence">18.4</a>,
+                Proposition <a href="#ef:prop:Ow">18.2</a>).
+              </p>
+            </li>
           </ol></i>
         </div>
       </div>
@@ -443,20 +518,22 @@
       <h5>What uniqueness means.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
         Theorem <a href="#ef:thm:main">1.1</a> is a uniqueness statement within a class:
-        translation-invariant measures with the moment Hypothesis <a href="#ef:hyp:M">2.2</a>
-        that satisfy the Dyson&ndash;Schwinger equation with a mollified Wick
-        exponential, its observable form <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>
-        and the integrability of the scale potential against the chaos of the
-        innovation. The observable equation is the terminal condition of the
-        FBSDE; it follows from the Dyson&ndash;Schwinger equation when the
-        scale potential is continuous, and the integrability follows from it
-        below \(4 \pi\). We do not show that the class is nonempty: whether
-        the infinite-volume measure of Albeverio and H&oslash;egh-Krohn [<a
-        href="#bib-AHK74">AHK74</a>] belongs to it is open (Section <a href="#ef:sec:open">16</a>). No
-        uniqueness of every Dobrushin&ndash;Lanford&ndash;Ruelle state is
-        claimed, and Conjecture <a href="#ef:conj:damping">11.5</a>, which would remove the
-        integrability hypothesis in the whole range, is supported by a
-        heuristic only.
+        translation-invariant measures with the moment Hypothesis <a href="#ef:hyp:M">2.2</a>,
+        a nonpositive force and the observable form <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>
+        of the Dyson&ndash;Schwinger equation, which is the terminal condition
+        of the FBSDE; equivalently, the moments, the Dyson&ndash;Schwinger
+        equation with a mollified Wick exponential and <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>.
+        No integrability of the scale potential against the chaos is assumed.
+        The class is not empty: it consists of the limit of the torus Gibbs
+        measures (Part <a href="#part:existence">VII</a>), for every \(\alpha^2 < 8 \pi\).
+        Whether the infinite-volume measure of Albeverio and
+        H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>] coincides with it is open
+        (Section <a href="#ef:sec:open">20</a>). No uniqueness of every
+        Dobrushin&ndash;Lanford&ndash;Ruelle state is claimed. The
+        integrability Hypothesis <a href="#ef:hyp:I">8.2</a>, used by the first
+        uniqueness proof (Theorem <a href="#ef:thm:unique">8.5</a>), is proved below \(4
+        \pi\); above it is an open regularity property of the measure
+        (Conjecture <a href="#ef:conj:damping">11.5</a>), no longer needed for uniqueness.
       </div>
     </p>
     <p>
@@ -482,21 +559,26 @@
       </div>
       <h5>Provenance.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
-        The mathematics is that of [<a href="exponential-interaction-uniqueness.html">EXP</a>], whose statements and
-        proofs are reused with the notation of Section <a href="#ef:sec:language">2</a>, with
-        the corrections recorded in its audit. Everything is proved here
-        except the existence, universality and moments of Gaussian
-        multiplicative chaos, quoted in Fact <a href="#ef:fact:gmc">2.1</a> from [<a href="#bib-Ber17">Ber17</a>,
-        <a href="#bib-RV14">RV14</a>], and the finite-volume results recalled in Part <a
+        Parts <a href="#part:observables">II</a>&ndash;<a href="#part:finite">VI</a>, except Subsection <a
+        href="#ef:sec:no-integrability">8.1</a>, are the mathematics of [<a href="exponential-interaction-uniqueness.html">EXP</a>], whose
+        statements and proofs are reused with the notation of Section <a href="#ef:sec:language">2</a>,
+        with the corrections recorded in its audit. Subsection <a href="#ef:sec:no-integrability">8.1</a>
+        and Part <a href="#part:existence">VII</a> are new to this account; the existence
+        theory depends on the torus inputs (T1)&ndash;(T3), taken from Part <a
+        href="#part:finite">VI</a> and [<a href="exponential-interaction-uniqueness.html">EXP</a>]. Everything is proved here except
+        the existence, universality and moments of Gaussian multiplicative
+        chaos, quoted in Fact <a href="#ef:fact:gmc">2.1</a> from [<a href="#bib-Ber17">Ber17</a>, <a
+        href="#bib-RV14">RV14</a>], and the finite-volume results recalled in Part <a
         href="#part:finite">VI</a>, whose proofs are summarized there with pointers to [<a
-        href="exponential-interaction-uniqueness.html">EXP</a>]; the torus statements of Part <a href="#part:plane">V</a> rely on
-        them. The structure (filtering, forward equation, martingale force,
-        terminal identification, coupling identity) is the one of the
-        sine&ndash;Gordon accounts (<a href="sine-gordon-full-space.html">full space</a>, <a href="sine-gordon-ds-fbsde.html">Dyson&ndash;Schwinger
-        and FBSDE</a>, <a href="sine-gordon-regularity.html">regularity</a>), reproved here without
-        reference to them. The infinite-volume measure was constructed by
-        Albeverio and H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>], and its
-        stochastic quantization on the torus is studied in [<a href="#bib-HKK21">HKK21</a>].
+        href="exponential-interaction-uniqueness.html">EXP</a>]; the torus statements of Part <a href="#part:plane">V</a> and the
+        existence theory of Part <a href="#part:existence">VII</a> rely on them. The structure
+        (filtering, forward equation, martingale force, terminal
+        identification, coupling identity) is the one of the sine&ndash;Gordon
+        accounts (<a href="sine-gordon-full-space.html">full space</a>, <a href="sine-gordon-ds-fbsde.html">Dyson&ndash;Schwinger and
+        FBSDE</a>, <a href="sine-gordon-regularity.html">regularity</a>), reproved here without reference
+        to them. The infinite-volume measure was constructed by Albeverio and
+        H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>], and its stochastic
+        quantization on the torus is studied in [<a href="#bib-HKK21">HKK21</a>].
       </div>
     </p>
     <p>
@@ -516,9 +598,10 @@
         so the bare germ serves as reference force and no coherent germ beyond
         it is needed. From convexity: the terminal pairing of two coupled
         solutions has a sign (a monotone operator). The coupling and the mass
-        are arbitrary. The price is the integrability Hypothesis <a href="#ef:hyp:I">8.2</a>
-        of the scale potential against the chaos, which is automatic when
-        \(\alpha^2 < 4 \pi\).
+        are arbitrary. No integrability of the scale potential against the
+        chaos is needed in the end: the boundedness of \(x \mapsto xe^{\alpha
+        x}\) on \((- \infty, 0]\), the damping of the terminal force, replaces
+        it (Theorem <a href="#ef:thm:unique-noint">8.10</a>).
       </div>
     </p>
     <p>
@@ -533,8 +616,10 @@
         FBSDE; Part <a href="#part:uniqueness">IV</a> proves monotone uniqueness; Part <a href="#part:plane">V</a>
         follows the force error along the resolution and proves the force
         sandwich on the plane; Part <a href="#part:finite">VI</a> recalls the finite-volume
-        and finite-scale results; Part <a href="#part:open">VII</a> collects what remains
-        open.
+        and finite-scale results; Part <a href="#part:existence">VII</a> constructs limit
+        points of the torus measures, places them in the class
+        \(\mathcal{O}_w\) and proves the convergence of the whole family; Part
+        <a href="#part:open">VIII</a> collects what remains open.
       </div>
     </p>
     <h2 id="auto-8"><a id="ef:sec:language"></a>2<span style="margin-left: 1em"></span>A common language for the
@@ -1504,9 +1589,9 @@ C_t^{- 1} h} \mathfrak{o}
       \cap
 [0, t], j \in \mathbb{N})\) for a countable dense family \((e_j)\),
       since \(t \mapsto \Phi_t\) is continuous; this was used in the
-      approximation of \(1_A\). Taking a jointly measurable version of \((r,
-      \omega) \mapsto F_r\), Fubini gives, almost surely, \(F_r \leqslant 0\)
-      for almost every \(r\), which is what enters <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class>.
+      approximation of \(1_A\). Taking a jointly measurable version of \(r
+      \mapsto F_r\), Fubini gives, almost surely, \(F_r \leqslant 0\) for
+      almost every \(r\), which is what enters <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class>.
       The kernel of \(\dot{Q}_r\) is positive, so \(\dot{Q}_r F_r (x) =
       \langle \dot{Q}_r (x - \cdot), F_r \rangle \leqslant 0\), for almost
       every \(r\), and by <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class> \(\Xi_t\)
@@ -1654,15 +1739,18 @@ a_t \alpha
       heat-scale version of \(\Xi\); under Hypothesis <a href="#ef:hyp:R">7.4</a> below
       it coincides with the limit of the mollified Wick exponentials, for
       every mollifier (Theorem <a href="#ef:thm:dpd">7.5</a>), and without it this is a
-      choice (Section <a href="#ef:sec:open">16</a>, item 2). In all cases \(|\mathfrak{F}|
-      \leqslant \lambda \alpha \mathcal{M}\). The definition is not circular:
-      \(\Xi\) is defined from the force by <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class>,
-      and <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> is a self-consistency
-      condition on the force. Hypothesis <a href="#ef:hyp:DS">6.1</a> enters only through
-      Theorem <a href="#ef:thm:comparison">6.3</a>, the sign and the version of \(\Xi\), and its
-      mollifier plays no role afterwards. With Propositions <a href="#ef:prop:forward">5.2</a>
-      and <a href="#ef:prop:martingale">5.3</a>, the observable equation says that the record
-      \((\Phi, F, B)\) solves the forward&ndash;backward system
+      choice: in the class the averaged identification holds for every
+      mollifier (Proposition <a href="#ef:prop:ex-above">17.7</a>), while the pathwise
+      convergence of the mollified forces to \(\mathfrak{F}\) is open (Section
+      <a href="#ef:sec:open">20</a>, item 1). In all cases \(|\mathfrak{F}| \leqslant
+      \lambda \alpha \mathcal{M}\). The definition is not circular: \(\Xi\) is
+      defined from the force by <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class>, and
+      <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> is a self-consistency condition
+      on the force. Hypothesis <a href="#ef:hyp:DS">6.1</a> enters only through Theorem <a
+      href="#ef:thm:comparison">6.3</a>, the sign and the version of \(\Xi\), and its mollifier
+      plays no role afterwards. With Propositions <a href="#ef:prop:forward">5.2</a> and <a
+      href="#ef:prop:martingale">5.3</a>, the observable equation says that the record \((\Phi, F,
+      B)\) solves the forward&ndash;backward system
     </p>
     <table width="100%">
       <tr>
@@ -2081,8 +2169,8 @@ F_s \rangle \mathrm{d} s.\)
       at every point,
     </p>
     <center>
-      \(\displaystyle 0 \leqslant - \Xi (x) \leqslant \lambda \alpha P (x),
-      \qquad P (x) =
+      \(\displaystyle 0 \leqslant - \Xi (x) \leqslant P (x), \qquad P (x) =
+      \lambda \alpha
 \int_0^{\infty} \int \dot{Q}_r (x - y) a_r e^{\alpha
       \mathcal{W}_r (y)}
 \mathrm{d} y \mathrm{d} r,\)
@@ -2259,11 +2347,357 @@ e^{\alpha^2 Q_r (x - y)} \leqslant e^{\alpha^2 Q_r (0)}\), since
         href="#ef:eq:obs">7.4</a>)</class>.
       </div>
     </p>
+    <h3 id="auto-24"><a id="ef:sec:no-integrability"></a>8.1<span style="margin-left: 1em"></span>Uniqueness without the
+    integrability hypothesis<span style="margin-left: 1em"></span></h3>
     <p>
-      <a id="auto-24"></a><strong><font style="font-size: 200%">V<span style="margin-left: 1em"></span>The force on the
+      The proof of Theorem <a href="#ef:thm:unique">8.5</a> passes to the limit \(T \to
+      \infty\) term by term in the terminal pairing, by monotone convergence,
+      and needs each of the four terms \(\mathbb{E} \int \chi \Xi^i e^{\alpha
+      \Xi^j} \mathrm{d} \mathcal{M}\) to be finite; the cross terms \(i \neq
+      j\) are not damped by their own exponential, and this is what Hypothesis
+      <a href="#ef:hyp:I">8.2</a> is used for. The pairing need not be split: its
+      integrand is bounded below, uniformly in \(T\), because its negative
+      part is controlled by the damped quantity \(| \Xi^i | e^{\alpha \Xi^i}\)
+      of the larger of the two potentials. Fatou's lemma then replaces
+      monotone convergence. At a finite resolution \(T\) the four terms are
+      finite for every \(\alpha^2 < 8 \pi\), by the Coulomb bound of Lemma <a
+      href="#ef:lem:L2">8.3</a> restricted to the scales \(r \leqslant T\).
+    </p>
+    <p>
+      Throughout this subsection the measures are translation invariant and
+      satisfy (H) Hypothesis <a href="#ef:hyp:M">2.2</a>, (S) \(F_t \leqslant 0\) for
+      every \(t > 0\), and (O) the observable equation <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>:
+      they form the class \(\mathcal{O}_w\) of Definition <a href="#ef:def:Ow">18.1</a>,
+      which contains the observable class (Theorem <a href="#ef:thm:comparison">6.3</a>, item 1)
+      and, by Proposition <a href="#ef:prop:Ow">18.2</a>, equals it. Under (S) alone,
+      Theorem <a href="#ef:thm:comparison">6.3</a>, items 2 and 3, hold, their proof using only
+      item 1, and Lemma <a href="#ef:lem:chaos">5.5</a> needs Hypothesis <a href="#ef:hyp:M">2.2</a>
+      only: almost surely, at every point, \(\Xi_t \leqslant 0\) decreases to
+      the heat-scale version \(\Xi \in [- \infty, 0]\), with \(e^{- \infty} =
+      0\) in \(\mathfrak{F}\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">8.7</class>. </strong><i><class
+        style="font-style: normal"><strong>(Two inputs of the coupling) </strong></class><a id="ef:lem:noint-inputs"></a>Let
+        \(\nu^1, \nu^2 \in \mathcal{O}_w\), in the joint construction of
+        Proposition <a href="#ef:prop:coupling">8.1</a>, with \(\mathcal{H}_T =\mathcal{F}^1_T
+        \vee \mathcal{F}^2_T\) and \(\mathfrak{F}^j = - \lambda \alpha
+        e^{\alpha \Xi^j} \mathcal{M}\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              For \(\mathcal{F}^i_{\infty}\)-measurable integrable \(X\),
+              \(\mathbb{E} [X \mid \mathcal{H}_T] =\mathbb{E} [X \mid
+              \mathcal{F}^i_T]\). Hence, for every \(T < \infty\) and every
+              nonnegative, continuous, compactly supported,
+              \(\mathcal{H}_T\)-measurable random field \(k\), \(\mathbb{E}
+              \langle k, |F^j_T | \rangle =\mathbb{E} \langle k,
+              |\mathfrak{F}^j
+| \rangle\) in \([0, \infty]\).
+            </p>
+          </li>
+          <li>
+            <p>
+              Almost surely, for almost every \(r > 0\), \(0 \leqslant |F^i_r
+              | \leqslant \lambda \alpha a_r e^{\alpha
+              \mathcal{W}_r}
+\mathrm{d} x\) as measures, with a jointly
+              measurable version of \(r \mapsto F^i_r\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> The first statement is
+      the conditional independence of \(\mathcal{F}^2_T\) and
+      \(\mathcal{F}^1_{\infty}\) given \(\mathcal{F}^1_T\), and symmetrically,
+      established in the proof of Proposition <a href="#ef:prop:coupling">8.1</a>. With \(X
+      =\mathfrak{F}^j\) tested against tests, \(\mathbb{E} [\mathfrak{F}^j
+      \mid \mathcal{H}_T] =\mathbb{E} [\mathfrak{F}^j
+\mid \mathcal{F}^j_T] =
+      F^j_T\) by (O). The nonnegative random measures \(|F^j_T |\) and
+      \(\mathbb{E} [|\mathfrak{F}^j | \mid \mathcal{H}_T]\) have locally
+      finite intensity and agree on smooth compactly supported tests, hence,
+      by monotone classes, against bounded nonnegative
+      \(\mathcal{H}_T\)-measurable multiples of indicators of bounded Borel
+      sets; \(k\) is approximated from below by dyadic step functions and
+      monotone convergence is applied on both sides, as in the proof of
+      Theorem <a href="#ef:thm:unique">8.5</a>. No finiteness is used.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 2.</em> By (O) and \(0 \leqslant |\mathfrak{F}^i | \leqslant
+      \lambda \alpha \mathcal{M}\), \(|F^i_r | =\mathbb{E} [|\mathfrak{F}^i |
+      \mid \mathcal{F}^i_r] \leqslant
+\lambda \alpha \mathbb{E} [\mathcal{M}
+      \mid \mathcal{F}^i_r] = \lambda \alpha
+a_r e^{\alpha \mathcal{W}_r}
+      \mathrm{d} x\), by the exact conditional expectation <class style="font-style: normal">(<a
+      href="#ef:eq:chaos-forecast">5.6</a>)</class> of Lemma <a href="#ef:lem:chaos">5.5</a>; the inequality between
+      the nonnegative random measures holds on continuous compactly supported
+      tests, hence by monotone classes against every nonnegative Borel
+      function, for each \(r\), and, by Fubini's theorem with a jointly
+      measurable version of \(F^i_r\), almost surely for almost every
+      \(r\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">8.8</class>. </strong><i><class
+        style="font-style: normal"><strong>(An elementary inequality) </strong></class><a id="ef:lem:noint-elem"></a>Let
+        \(\alpha > 0\), \(a, b \in [- \infty, 0]\) and \(a', b' \in (- \infty,
+        0]\) with \(a' \geqslant a\), \(b' \geqslant b\), and \(G = (a' - b') 
+        (e^{\alpha a} - e^{\alpha b})\), with \(e^{- \infty} = 0\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(G \geqslant - 1 / (e \alpha)\); more precisely \(G \geqslant
+              \min (0, ae^{\alpha a})\) if \(a \geqslant b\), and \(G
+              \geqslant \min (0, be^{\alpha b})\) if \(b \geqslant a\), with
+              \((- \infty) \cdot 0 = 0\).
+            </p>
+          </li>
+          <li>
+            <p>
+              If \(a'_T \downarrow a\) and \(b'_T \downarrow b\) as \(T \to
+              \infty\), with values in \((- \infty, 0]\), and \(G_T = (a'_T -
+              b'_T)  (e^{\alpha a} - e^{\alpha b})\), then \(\liminf_{T \to
+              \infty} G_T \geqslant 0\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> By symmetry assume \(a
+      \geqslant b\). If \(a = - \infty\) then \(a = b = - \infty\) and \(G =
+      0\). Otherwise \(c = e^{\alpha a} - e^{\alpha b} \in [0, e^{\alpha
+      a}]\). If \(a' - b' \geqslant 0\), \(G \geqslant 0\). Otherwise, since
+      \(b' \leqslant 0\), \(0 > a' - b' \geqslant a' \geqslant a\), and \(G
+      \geqslant (a' - b') e^{\alpha a} \geqslant ae^{\alpha a}\). Finally
+      \(\inf_{x \leqslant 0} xe^{\alpha x} = - 1 / (e \alpha)\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 2.</em> If \(a, b\) are finite, \(G_T \to (a - b)  (e^{\alpha
+      a} - e^{\alpha b}) \geqslant 0\). If \(a = b = - \infty\), \(G_T = 0\).
+      If \(a = - \infty < b\), \(G_T = (b'_T - a'_T) e^{\alpha b} \to +
+      \infty\); symmetrically if \(b = - \infty < a\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The negative part of \(G\) is bounded by the damped quantity \(|a|
+      e^{\alpha a}\) of the larger of the two terminal values, never by an
+      undamped \(|a' | e^{\alpha b}\) with \(b > a\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">8.9</class>. </strong><i><class
+        style="font-style: normal"><strong>(The endpoint identity at a finite resolution)
+        </strong></class><a id="ef:lem:noint-endpoint"></a>Let \(0 < \alpha^2 < 8 \pi\), \(\nu^1,
+        \nu^2 \in \mathcal{O}_w\) in the joint construction of Proposition <a
+        href="#ef:prop:coupling">8.1</a>, \(T < \infty\) and</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle I_T = \int_0^T r^{- 2} e^{- m^2 / r} e^{\alpha^2 Q_r
+          (0)} \mathrm{d} r <
+\infty .\)
+        </center></i>
+      </p>
+      <p>
+        <i>For \(i, j \in \{1, 2\}\) and continuous compactly supported \(\chi
+        \geqslant 0\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \mathbb{E} \int \chi | \Xi^i_T | \mathrm{d}
+          |\mathfrak{F}^j | \leqslant
+\lambda \alpha \mathbb{E} \int \chi |
+          \Xi^i_T | \mathrm{d} \mathcal{M}
+\leqslant (\lambda \alpha)^2 I_T 
+          \int \chi,\)
+        </center></i>
+      </p>
+      <p>
+        <i>If \(\chi\) is moreover smooth, then</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="ef:eq:noint-endpoint"></a>\(\displaystyle \mathcal{J}_T  \int
+          \chi =\mathbb{E} \langle \chi (\Xi^1_T - \Xi^2_T),
+\mathfrak{F}^1
+          -\mathfrak{F}^2 \rangle = - \lambda \alpha \mathbb{E} \int \chi
+G_T
+          \mathrm{d} \mathcal{M}, \qquad G_T = (\Xi^1_T - \Xi^2_T) 
+          (e^{\alpha
+\Xi^1} - e^{\alpha \Xi^2}), \)</td>
+          <td align="right">(8.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>all four terms of the expansion being finite.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(I_T < \infty\) because on \([0, T]\)
+      the integrand is bounded, \(Q_r (0) \leqslant Q_T (0)\). The first
+      inequality is \(|\mathfrak{F}^j | \leqslant \lambda \alpha
+      \mathcal{M}\). For the second, Lemma <a href="#ef:lem:noint-inputs">8.7</a>, item 2, tested
+      against the positive kernel \(\dot{Q}_r (x - \cdot)\) and integrated
+      over \(r \leqslant T\) in <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class>,
+      gives, almost surely and at every \(x\), \(0 \leqslant - \Xi^i_T (x)
+      \leqslant P_{\leqslant T} (x)\) with \(P_{\leqslant T} (x) = \lambda
+      \alpha \int_0^T \int \dot{Q}_r (x - y) a_r
+e^{\alpha \mathcal{W}_r (y)}
+      \mathrm{d} y \mathrm{d} r\). For \(r \leqslant s\) and continuous
+      compactly supported \(f \geqslant 0\), the variable \(X = a_r e^{\alpha
+      \mathcal{W}_r (y)} \geqslant 0\) is \(\mathcal{F}^i_s\)-measurable, so
+      the tower property and <class style="font-style: normal">(<a href="#ef:eq:chaos-forecast">5.6</a>)</class> give
+      \(\mathbb{E} [X \langle f, \mathcal{M} \rangle] = \int f (x) e^{\alpha^2
+      Q_r (x
+- y)} \mathrm{d} x \leqslant e^{\alpha^2 Q_r (0)}  \int f\), the
+      pair \((\mathcal{W}_r (y), \mathcal{W}_s (x))\) having covariance \(Q_r
+      (x - y)\) (Proposition <a href="#ef:prop:innovation">5.4</a>). By monotone classes and
+      Tonelli's theorem, \(\mathbb{E} \int \chi P_{\leqslant T} \mathrm{d}
+      \mathcal{M} \leqslant \lambda
+\alpha I_T  \int \chi\).
+    </p>
+    <p style="margin-bottom: 1em">
+      For the identity, Proposition <a href="#ef:prop:coupling">8.1</a> gives \(\mathcal{J}_T 
+      \int \chi =\mathbb{E} \langle \chi d_T, \delta F_T \rangle\) with \(d_T
+      = \Xi^1_T - \Xi^2_T\) continuous and \(F^j_T\) nonpositive Radon
+      measures. The fields \(k_{ij} = \chi | \Xi^i_T |\) are nonnegative,
+      continuous, compactly supported and \(\mathcal{H}_T\)-measurable, so by
+      Lemma <a href="#ef:lem:noint-inputs">8.7</a>, item 1, and the bound above, \(\mathbb{E}
+      \langle k_{ij}, |F^j_T | \rangle =\mathbb{E} \langle
+      k_{ij},
+|\mathfrak{F}^j | \rangle \leqslant (\lambda \alpha)^2 I_T  \int
+      \chi\). So the four variables \(\langle \chi \Xi^i_T, F^j_T \rangle\)
+      are integrable, the expectation splits, each term may be replaced by
+      \(\mathbb{E} \langle \chi \Xi^i_T, \mathfrak{F}^j \rangle\), and the
+      four finite terms recombine into <class style="font-style: normal">(<a href="#ef:eq:noint-endpoint">8.2</a>)</class>.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      This is Lemma <a href="#ef:lem:L2">8.3</a> restricted to the scales \(r \leqslant
+      T\): it holds for every \(\alpha\), the threshold \(4 \pi\) being the
+      convergence of \(I_{\infty}\), which is not needed.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">8.10</class>. </strong><i><class
+        style="font-style: normal"><strong>(Monotone uniqueness without the integrability
+        hypothesis) </strong></class><a id="ef:thm:unique-noint"></a>Let \(m > 0\), \(\lambda > 0\)
+        and \(0 < \alpha^2 < 8 \pi\). There is at most one
+        translation-invariant probability measure on \(\mathcal{S}'
+        (\mathbb{R}^2)\) satisfying Hypothesis <a href="#ef:hyp:M">2.2</a>, \(F_t
+        \leqslant 0\) for every \(t > 0\), and the observable equation <class
+        style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>: the class \(\mathcal{O}_w\) has at
+        most one element. Hypothesis <a href="#ef:hyp:I">8.2</a> is not assumed.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Take \(\nu^1, \nu^2 \in \mathcal{O}_w\)
+      in the joint construction of Proposition <a href="#ef:prop:coupling">8.1</a> and a smooth
+      compactly supported \(\chi \geqslant 0\) with \(\int \chi > 0\). By
+      <class style="font-style: normal">(<a href="#ef:eq:noint-endpoint">8.2</a>)</class>, \(0 \leqslant \mathcal{J}_T 
+      \int \chi = - \lambda \alpha \mathbb{E} \int \chi
+G_T \mathrm{d}
+      \mathcal{M}\) for every \(T\). Almost surely, at every \(x\), \(\Xi^i_T
+      (x) \in (- \infty, 0]\) decreases to \(\Xi^i (x) \in [- \infty, 0]\), so
+      Lemma <a href="#ef:lem:noint-elem">8.8</a>, applied pointwise with \(a = \Xi^1 (x)\), \(b =
+      \Xi^2 (x)\), \(a' = \Xi^1_T (x)\), \(b' = \Xi^2_T (x)\), gives \(G_T
+      \geqslant - 1 / (e \alpha)\) for all \(x, T\) and \(\liminf_T G_T (x)
+      \geqslant 0\). On \(\Omega \times \mathbb{R}^2\) with the measure
+      \(\mathbb{P} \otimes \mathcal{M}\), under which a function integrates as
+      \(\mathbb{E} \int \cdot \mathrm{d} \mathcal{M}\), the function \(\chi
+      G_T\) is measurable, and \(\chi / (e \alpha)\) is integrable, since
+      \(\mathbb{E} \int \chi \mathrm{d} \mathcal{M}= \int \chi\) (Fact <a
+      href="#ef:fact:gmc">2.1</a>). Along any sequence \(T_k \to \infty\) Fatou's lemma
+      gives \(\liminf_k \mathbb{E} \int \chi G_{T_k} \mathrm{d} \mathcal{M}
+      \geqslant 0\), hence \(\limsup_k \mathcal{J}_{T_k} \leqslant 0\). Since
+      \(\mathcal{J}_T \geqslant 0\) is nondecreasing, \(\mathcal{J} \equiv
+      0\), and \(\nu^1 = \nu^2\) by the remark after Proposition <a href="#ef:prop:coupling">8.1</a>.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">8.11</class>.
+        </strong><i><class style="font-style: normal"><strong>(Theorem <a href="#ef:thm:unique">8.5</a> and
+        Corollary <a href="#ef:cor:unique">8.6</a> without Hypothesis <a href="#ef:hyp:I">8.2</a>)
+        </strong></class><a id="ef:cor:unique-noint"></a>Let \(0 < \alpha^2 < 8 \pi\). There is at
+        most one translation-invariant probability measure satisfying
+        Hypotheses <a href="#ef:hyp:M">2.2</a> and <a href="#ef:hyp:DS">6.1</a> (possibly with
+        different mollifiers) and the observable equation <class style="font-style: normal">(<a
+        href="#ef:eq:obs">7.4</a>)</class>, and at most one satisfying Hypotheses <a href="#ef:hyp:M">2.2</a>,
+        <a href="#ef:hyp:DS">6.1</a> and <a href="#ef:hyp:R">7.4</a>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Hypothesis <a href="#ef:hyp:DS">6.1</a> gives the
+      sign (Theorem <a href="#ef:thm:comparison">6.3</a>, item 1), and Theorem <a href="#ef:thm:dpd">7.5</a>
+      gives the observable equation under Hypothesis <a href="#ef:hyp:R">7.4</a>; apply
+      Theorem <a href="#ef:thm:unique-noint">8.10</a>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-25"></a>
+      </div>
+      <h5>What replaced the integrability.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        In Theorem <a href="#ef:thm:unique">8.5</a>, Hypothesis <a href="#ef:hyp:I">8.2</a> was used for
+        the finiteness of the four endpoint terms, now Lemma <a href="#ef:lem:noint-endpoint">8.9</a>,
+        valid for every \(\alpha\) since only scales \(r \leqslant T\) enter,
+        and for the monotone convergence of each term, now replaced by Fatou's
+        lemma for the sum. Three facts enter: \(\Xi^i_T \leqslant 0\)
+        decreasing to \(\Xi^i\), the monotonicity of \(x \mapsto e^{\alpha
+        x}\), and the boundedness of \(x \mapsto xe^{\alpha x}\) on \((-
+        \infty, 0]\). The last is the damping: for \(\nu \in \mathcal{O}_w\)
+        and bounded Borel \(A\), \(\mathbb{E} \int_A | \Xi | \mathrm{d}
+        |\mathfrak{F}| = \lambda \alpha
+\mathbb{E} \int_A | \Xi | e^{\alpha
+        \Xi} \mathrm{d} \mathcal{M} \leqslant
+\lambda |A| / e\): the scale
+        potential is always integrable against the terminal force. No
+        regularity of \(\Xi\) is used, and no rate is needed, since
+        \(\mathcal{J}_T\) is monotone. In the sine&ndash;Gordon account none
+        of these three facts is available, which is why a small coupling is
+        needed there.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-26"></a>
+      </div>
+      <h5>Hypothesis <a href="#ef:hyp:I">8.2</a> itself.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        For \(4 \pi \leqslant \alpha^2 < 8 \pi\), whether \(\mathbb{E} \int_{B
+        (0, 1)} | \Xi | \mathrm{d} \mathcal{M}< \infty\) is not decided; it is
+        now a regularity question about the unique measure, not needed for
+        uniqueness. The Coulomb domination \(| \Xi | \leqslant P\) by the
+        potential <class style="font-style: normal">(<a href="#ef:eq:coulomb">15.2</a>)</class> cannot give it:
+        \(\mathbb{E} \int_A P \mathrm{d} \mathcal{M}= \lambda \alpha |A|
+        
+\int_0^{\infty} \int \dot{Q}_r (z) e^{\alpha^2 Q_r (z)} \mathrm{d}
+        z
+\mathrm{d} r\), and \(Q_r (0) - Q_r (z) = \int_0^r e^{- m^2 / u}  (4
+        \pi u)^{- 1}  (1 - e^{- u|z|^2
+/ 4}) \mathrm{d} u \leqslant r |z|^2 /
+        (16 \pi) \leqslant 1 / (16 \pi)\) for \(|z|^2 \leqslant 1 / r\), while
+        \(\dot{Q}_r\) carries a fixed fraction of its mass \(r^{- 2} e^{- m^2
+        / r}\) on that disc; so the \(r\)-integrand is at least \(cr^{- 2}
+        e^{\alpha^2 Q_r (0)} \geqslant c' r^{\alpha^2 / 4 \pi - 2}\) for large
+        \(r\), not integrable for \(\alpha^2 \geqslant 4 \pi\).
+      </div>
+    </p>
+    <p>
+      <a id="auto-27"></a><strong><font style="font-size: 200%">V<span style="margin-left: 1em"></span>The force on the
       plane along the resolution<span style="margin-left: 1em"></span></font></strong><a id="part:plane"></a>
     </p>
-    <h2 id="auto-25"><a id="ef:sec:error"></a>9<span style="margin-left: 1em"></span>The force error along the
+    <h2 id="auto-28"><a id="ef:sec:error"></a>9<span style="margin-left: 1em"></span>The force error along the
     resolution<span style="margin-left: 1em"></span></h2>
     <p>
       The reference force of Section <a href="#ef:sec:language">2</a> is the bare germ, \(f_t
@@ -2370,7 +2804,7 @@ e^{\alpha^2 Q_r (x - y)} \leqslant e^{\alpha^2 Q_r (0)}\), since
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-26"></a>
+        <a id="auto-29"></a>
       </div>
       <h5>Rooting along the flow.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -2812,7 +3246,7 @@ s} (w) \mathrm{d} s \mathrm{d}
       Theorem <a href="#ef:thm:sandwich">14.4</a>. The damping in the feedback of <class style="font-style: normal">(<a
       href="#ef:eq:obs-bsde">9.4</a>)</class> is what removes it.
     </p>
-    <h2 id="auto-27"><a id="ef:sec:damping"></a>10<span style="margin-left: 1em"></span>A fractional moment of the
+    <h2 id="auto-30"><a id="ef:sec:damping"></a>10<span style="margin-left: 1em"></span>A fractional moment of the
     damping on the plane<span style="margin-left: 1em"></span></h2>
     <p>
       The estimates of this section use only the kernels of the plane and the
@@ -2937,13 +3371,13 @@ t))\);
       \sigma_{\ast}} \mathbb{M}_{\sigma_{\ast}, s}\). On \(B_r\),
       \(\mathbb{M}_{t, \sigma_{\ast}} (w) \leqslant \mathbb{M}_{t,
       \sigma_{\ast}} (z)
-e^{\alpha \mathcal{O}}\), with \(\mathcal{O}\) the
+e^{\alpha \mathfrak{O}}\), with \(\mathfrak{O}\) the
       oscillation of the free fluctuation at resolution \(\sigma_{\ast}\) over
       the ball, whose canonical metric has bounded diameter (Lemma <a href="#ef:lem:kernels">10.1</a>,
       item 4, since \(\sigma_{\ast} r^2 \leqslant 1\), and item 2 in the
       resolution); Dudley's bound and the Borell&ndash;TIS inequality [<a
-      href="#bib-AT07">AT07</a>] give \(\mathbb{E}e^{q\mathcal{O}} \leqslant C (q)\). The
-      factor \(\int_{B_r} \sup_{S_j} \mathbb{M}_{\sigma_{\ast}, s}\) is
+      href="#bib-AT07">AT07</a>] give \(\mathbb{E}e^{q\mathfrak{O}} \leqslant C (q)\).
+      The factor \(\int_{B_r} \sup_{S_j} \mathbb{M}_{\sigma_{\ast}, s}\) is
       independent of the rest, and its \(\theta\)-moment is at most \((C \pi
       r^2)^{\theta}\) by Jensen's inequality. H&ouml;lder's inequality with
       exponents \(p, p'\) gives the factor \((\mathbb{E}\mathbb{M}_{t,
@@ -3029,7 +3463,7 @@ e^{\alpha \mathcal{O}}\), with \(\mathcal{O}\) the
       Proposition <a href="#ef:prop:undamped">9.8</a> comes from, and a fractional moment removes
       it.
     </p>
-    <h2 id="auto-28"><a id="ef:sec:sandwich"></a>11<span style="margin-left: 1em"></span>The force sandwich on the
+    <h2 id="auto-31"><a id="ef:sec:sandwich"></a>11<span style="margin-left: 1em"></span>The force sandwich on the
     plane<span style="margin-left: 1em"></span></h2>
     <p>
       The proofs of Lemma <a href="#ef:lem:germ-flow">9.2</a>, Propositions <a href="#ef:prop:plane-error">9.4</a> and
@@ -3141,8 +3575,9 @@ Y_t + C_t \mathfrak{e}_t\) by
       forecast in place of the approximate forecast of the torus. It does not
       give a common effective force for Theorem <a href="#ef:thm:finite">13.3</a>: the rooted
       weight \(\tilde{\mathbb{E}} [e^{- \alpha I}]\) depends on \(\nu\)
-      through its path law, and two members of the observable class have
-      forces that agree only up to the relative error \(\varepsilon_t\).
+      through its path law, and the force bound alone, without Theorem <a
+      href="#ef:thm:unique-noint">8.10</a>, would identify the forces of two such measures only up
+      to the relative error \(\varepsilon_t\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
@@ -3161,19 +3596,20 @@ Y_t + C_t \mathfrak{e}_t\) by
     </div>
     <p style="margin-top: 1em; margin-bottom: 1em">
       <strong class="enunciation-name">Proof. </strong>Take \(t \in [2^k, 2^{k + 1}]\) and cells
-      \(Q\) of side \(2^{- k / 2}\) at distance \(2^{- k / 2} D_Q\) from
-      \(z\). Since \(Q_t (0) \geqslant (4 \pi)^{- 1} \log t - c\), the event
-      \(\mathfrak{d}_t (z) > t^{- \kappa}\) for some \(t\) in the block and
-      \(w \in Q\) forces \(\sup \alpha \mathcal{W}> ak + c' D_Q^2 - C\) on \(Q
-      \times [2^k, 2^{k + 1}]\), with \(a = (1 - \kappa + \alpha^2 / 8 \pi)
-      \log 2 > 0\). The canonical metric there has bounded diameter, so
-      Dudley's bound and the Borell&ndash;TIS inequality, with the variance of
-      \(\alpha \mathcal{W}\) at most \(\alpha^2  ((4 \pi)^{- 1} (k + 1) \log 2
-      + c)\), bound the probability, with \(c\) depending on \(\alpha\), by
-      \(\exp (- (ak + c' D_Q^2 - C)^2 / (c (k + 1)))\). At most \(C (D + 1)\)
-      cells have \(D_Q \in [D, D + 1)\), so the sum over the cells is at most
-      \(Ce^{- a^2 k / c''}\); the Borel&ndash;Cantelli lemma concludes.<span
-      style="margin-left: 1em"></span>\(\Box\)
+      \(\mathcal{Q}\) of side \(2^{- k / 2}\) at distance \(2^{- k / 2}
+      D_{\mathcal{Q}}\) from \(z\). Since \(Q_t (0) \geqslant (4 \pi)^{- 1}
+      \log t - c\), the event \(\mathfrak{d}_t (z) > t^{- \kappa}\) for some
+      \(t\) in the block and \(w \in \mathcal{Q}\) forces \(\sup \alpha
+      \mathcal{W}> ak + c' D_{\mathcal{Q}}^2 - C\) on \(\mathcal{Q} \times
+      [2^k, 2^{k + 1}]\), with \(a = (1 - \kappa + \alpha^2 / 8 \pi) \log 2 >
+      0\). The canonical metric there has bounded diameter, so Dudley's bound
+      and the Borell&ndash;TIS inequality, with the variance of \(\alpha
+      \mathcal{W}\) at most \(\alpha^2  ((4 \pi)^{- 1} (k + 1) \log 2 + c)\),
+      bound the probability, with \(c\) depending on \(\alpha\), by \(\exp (-
+      (ak + c' D_{\mathcal{Q}}^2 - C)^2 / (c (k + 1)))\). At most \(C (D +
+      1)\) cells have \(D_{\mathcal{Q}} \in [D, D + 1)\), so the sum over the
+      cells is at most \(Ce^{- a^2 k / c''}\); the Borel&ndash;Cantelli lemma
+      concludes.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
       At a fixed point \(\mathfrak{d}_t (z) = t^{- 1 - \alpha^2 / 8 \pi + o
@@ -3233,7 +3669,7 @@ Y_t + C_t \mathfrak{e}_t\) by
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-29"></a>
+        <a id="auto-32"></a>
       </div>
       <h5>What is local.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -3261,13 +3697,17 @@ Y_t + C_t \mathfrak{e}_t\) by
         id="ef:conj:damping"></a>For \(0 < \alpha^2 < 8 \pi\), every measure satisfying
         Hypotheses <a href="#ef:hyp:M">2.2</a> and <a href="#ef:hyp:DS">6.1</a> and the observable
         equation <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> satisfies Hypothesis
-        <a href="#ef:hyp:I">8.2</a>, so that Theorem <a href="#ef:thm:unique">8.5</a> holds without
-        it.</i>
+        <a href="#ef:hyp:I">8.2</a>.</i>
       </p>
     </div>
     <p>
+      Uniqueness no longer depends on it (Theorem <a href="#ef:thm:unique-noint">8.10</a>): the
+      conjecture is a regularity statement about the unique measure, proved
+      below \(4 \pi\) (Lemma <a href="#ef:lem:L2">8.3</a>).
+    </p>
+    <p>
       <div style="display: inline">
-        <a id="auto-30"></a>
+        <a id="auto-33"></a>
       </div>
       <h5>Heuristic.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -3286,14 +3726,19 @@ Y_t + C_t \mathfrak{e}_t\) by
         href="#ef:lem:damping">10.3</a>. The missing input is this Harnack-type oscillation
         bound for the scale potential at the scale \(s^{- 1 / 2}\); the
         difficulty is that \(\Xi_s = - \int_0^s \dot{Q}_u |F_u | \mathrm{d}
-        u\) mixes scales. None of this is proved.
+        u\) mixes scales. None of this is proved. By Lemma <a href="#ef:lem:ex-palm">17.6</a>,
+        the bounded functional \(\min (1, \alpha (\Xi_T - \Xi))\) has, under
+        the Palm rooting at a point of the mollified chaos, a fractional
+        moment \(O (T^{- \theta \varpi_0})\) (Section <a href="#ef:sec:ex-limit">17</a>); what
+        is missing is a bound on \(| \Xi |\) itself, where the coarse scales
+        contribute the unbounded factor \(| \Xi_T |\) at the chaos point.
       </div>
     </p>
     <p>
-      <a id="auto-31"></a><strong><font style="font-size: 200%">VI<span style="margin-left: 1em"></span>Finite volume and
+      <a id="auto-34"></a><strong><font style="font-size: 200%">VI<span style="margin-left: 1em"></span>Finite volume and
       finite scales<span style="margin-left: 1em"></span></font></strong><a id="part:finite"></a>
     </p>
-    <h2 id="auto-32"><a id="ef:sec:legendre"></a>12<span style="margin-left: 1em"></span>Effective potential and effective
+    <h2 id="auto-35"><a id="ef:sec:legendre"></a>12<span style="margin-left: 1em"></span>Effective potential and effective
     action on the torus<span style="margin-left: 1em"></span></h2>
     <p>
       In Part <a href="#part:uniqueness">IV</a> the force is compared with the Wick exponential
@@ -3313,7 +3758,7 @@ Y_t + C_t \mathfrak{e}_t\) by
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-33"></a>
+        <a id="auto-36"></a>
       </div>
       <h5>The torus.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -3732,7 +4177,7 @@ C_t)
       and Proposition <a href="#ef:prop:bounds">12.3</a> gives two-sided bounds on the force,
       the forecast and the speed of the Wetterich flow.
     </p>
-    <h2 id="auto-34"><a id="ef:sec:finite"></a>13<span style="margin-left: 1em"></span>Monotone uniqueness at finite
+    <h2 id="auto-37"><a id="ef:sec:finite"></a>13<span style="margin-left: 1em"></span>Monotone uniqueness at finite
     scales<span style="margin-left: 1em"></span></h2>
     <p>
       If the force is a common monotone function of the observation, the
@@ -3843,11 +4288,11 @@ C_t)
       of scales, would amount to a Gibbs property at the scale \(t\): the
       conditional law of the field given its observation would be the
       fine-scale Gibbs measure, which on the plane is itself still to be
-      defined (Section <a href="#ef:sec:open">16</a>).
+      defined (Section <a href="#ef:sec:open">20</a>).
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-35"></a>
+        <a id="auto-38"></a>
       </div>
       <h5>The Legendre form.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -3887,7 +4332,7 @@ C_t)
       value and the corresponding energy is the Coulomb energy of the chaos;
       it does not appear at finite scales.
     </p>
-    <h2 id="auto-36"><a id="ef:sec:uvs"></a>14<span style="margin-left: 1em"></span>Ultraviolet stability on the
+    <h2 id="auto-39"><a id="ef:sec:uvs"></a>14<span style="margin-left: 1em"></span>Ultraviolet stability on the
     torus<span style="margin-left: 1em"></span></h2>
     <p>
       This section recalls from [<a href="exponential-interaction-uniqueness.html">EXP</a>, Sections <a href="exponential-interaction-uniqueness.html#xp:sec:uvs">10</a>
@@ -4540,7 +4985,7 @@ C_t | \Pi_t (\Phi) |\), since \(Y^{\natural} \leqslant
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-37"></a>
+        <a id="auto-40"></a>
       </div>
       <h5>The forecast coordinate.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -4672,7 +5117,7 @@ Y^{\natural})}\), the error <class
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-38"></a>
+        <a id="auto-41"></a>
       </div>
       <h5>Further results on the torus.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -4691,7 +5136,7 @@ Y^{\natural})}\), the error <class
     </p>
     <p>
       <div style="display: inline">
-        <a id="auto-39"></a>
+        <a id="auto-42"></a>
       </div>
       <h5>What is uniform.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
@@ -4712,14 +5157,1510 @@ Y^{\natural})}\), the error <class
         Lemma <a href="#ef:lem:local-resolution">11.3</a>); the local limit of the posteriors and a
         local form of Theorem <a href="#ef:thm:forecast">14.7</a> are missing, and they are the
         inputs of a common effective force for Theorem <a href="#ef:thm:finite">13.3</a>
-        (Section <a href="#ef:sec:open">16</a>).
+        (Section <a href="#ef:sec:open">20</a>).
       </div>
     </p>
     <p>
-      <a id="auto-40"></a><strong><font style="font-size: 200%">VII<span style="margin-left: 1em"></span>Scale of
+      <a id="auto-43"></a><strong><font style="font-size: 200%">VII<span style="margin-left: 1em"></span>Existence on the
+      plane<span style="margin-left: 1em"></span></font></strong><a id="part:existence"></a>
+    </p>
+    <h2 id="auto-44"><a id="ef:sec:ex-torus"></a>15<span style="margin-left: 1em"></span>The torus measures and bounds
+    uniform in the volume<span style="margin-left: 1em"></span></h2>
+    <p>
+      This part constructs limit points of the torus Gibbs measures and places
+      them in a class to which the uniqueness theory of Part <a href="#part:uniqueness">IV</a>
+      applies. Fix \(m > 0\), \(\lambda > 0\), \(0 < \alpha^2 < 8 \pi\),
+      \(\alpha > 0\), and let
+    </p>
+    <center>
+      \(\displaystyle \nu_L =\mathcal{Z}_L^{- 1} e^{- \lambda \mathcal{M}_L
+      (\mathbb{T}^2_L)}
+\mu^{C_L}\)
+    </center>
+    <p>
+      be the renormalized Gibbs measure of Section <a href="#ef:sec:legendre">12</a> on
+      \(\mathbb{T}^2_L\), with \(C_L = (m^2 - \Delta)^{- 1}\) on the torus and
+      \(\mathcal{M}_L\) the chaos of the field Wick ordered with respect to
+      \(C_L\). Let \(\tilde{\nu}_L\) be its periodic lift to \(\mathcal{S}'
+      (\mathbb{R}^2)\). The limits are taken in this order: first the cutoff
+      \(n \to \infty\) at fixed \(L\) (Section <a href="#ef:sec:legendre">12</a>), then \(L \to
+      \infty\); the torus inputs are used only for the renormalized
+      interaction. On the torus we write \(Q^L_t\), \(a^L_t = e^{- \alpha^2
+      Q^L_t (0) / 2}\), \(g^L_t\) and so on, and \(\mathcal{P}_L h = \sum_{n
+      \in \mathbb{Z}^2} h (\cdot + nL)\) for the periodization. For a Fourier
+      multiplier \(f (K)\) with smooth symbol and integrable plane kernel the
+      torus kernel is the periodization of the plane kernel (Poisson
+      summation), \(f (K_L) \mathcal{P}_L h =\mathcal{P}_L f (K) h\); we use
+      this for \(J_t, Q_t, C_t, C_t^{- 1}, \dot{Q}_t\), \(t > 0\). Since \(Q_r
+      (u) \leqslant C (u) \leqslant c (1 + | \log |u||) e^{- m |u|}\) and
+      \(\sum_{n \neq 0} C (nL) \leqslant c_m\) for \(L \geqslant 1\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ef:eq:ex-kernel"></a>\(\displaystyle 0 \leqslant Q^L_r (u)
+        \leqslant Q^L_r (0) = \sum_n Q_r (nL) \leqslant Q_r (0)
++ c_m, \qquad
+        a_t e^{- \alpha^2 c_m / 2} \leqslant a^L_t \leqslant a_t, \)</td>
+        <td align="right">(15.1)</td>
+      </tr>
+    </table>
+    <p>
+      and \(a^L_t \to a_t\) as \(L \to \infty\) at fixed \(t\). On the plane
+      \(Q_t (0) \leqslant (4 \pi)^{- 1} \log (1 + t / m^2) + c_0\), and \(\int
+      \dot{Q}_r = r^{- 2} e^{- m^2 / r}\) on the plane and on every torus.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-45"></a>
+      </div>
+      <h5>Torus inputs.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Let \(\Phi^L\) be the torus scale filtering of \(\nu_L\), \(F^L_t\)
+        its force, \(B^L\) its innovation, \(\mathcal{W}^L_t = \int_0^t
+        \Sigma_s \mathrm{d} B^L_s\) and \(\Xi^L_t = \Phi^L_t
+        -\mathcal{W}^L_t\).
+      </div>
+    </p>
+    <dl>
+      <p>
+        <dt>
+          (T1)
+        </dt>
+        <dd>
+          <p>
+            The forward equation, the martingale property of the force, the
+            innovation free field and the split \(\varphi
+            =\mathcal{W}^L_{\infty} + \Xi^L\), \(\Xi^L_t = \int_0^t \dot{Q}_r
+            F^L_r \mathrm{d} r\): Lemma <a href="#ef:lem:conditional">4.2</a>, Propositions <a
+            href="#ef:prop:forward">5.2</a>&ndash;<a href="#ef:prop:innovation">5.4</a> and Lemma <a href="#ef:lem:chaos">5.5</a>
+            hold on the torus with the same proofs, which use only Fourier
+            multipliers (Section <a href="#ef:sec:legendre">12</a>; Proposition <a href="#ef:prop:innovation">5.4</a>
+            and Lemma <a href="#ef:lem:chaos">5.5</a> are not listed there, but their proofs
+            apply verbatim).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          (T2)
+        </dt>
+        <dd>
+          <p>
+            \(- g^L_t (\Phi^L_t) \leqslant F^L_t \leqslant 0\) for every \(t >
+            0\) (Proposition <a href="#ef:prop:bounds">12.3</a>, item 2, Lemma <a href="#ef:lem:rooting">14.3</a>);
+            hence \(\Xi^L_t\) is nonpositive and nonincreasing and \(\Phi^L_t
+            \leqslant \mathcal{W}^L_t\) (Lemma <a href="#ef:lem:pathwise">14.11</a>).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          (T3)
+        </dt>
+        <dd>
+          <p>
+            There are a universal \(c_1\) and a constant \(K'_{\theta}\),
+            depending on \(\alpha, \theta, p\) and on the auxiliary mollifier
+            \(\rho\) of [<a href="exponential-interaction-uniqueness.html">EXP</a>, Lemmas <a href="exponential-interaction-uniqueness.html#xp:lem:rooted-moment">10.4</a> and <a
+            href="exponential-interaction-uniqueness.html#xp:lem:damping">11.8</a>], fixed once, such that for \(t \geqslant t_0 (L) =
+            \max (m^2, c_1 L^{- 2})\) and every \(L\), \(0 \leqslant
+            \mathfrak{e}^L_t \leqslant \varepsilon^L_t (\Phi^L_t)
+            g^L_t
+(\Phi^L_t)\), with \(\varepsilon^L_t (y) = K'_{\theta} 
+            (\lambda a^L_t t^{- 1} \mathfrak{M}^L_t
+(y))^{\theta}\) and
+            \(\mathfrak{M}^L_t\) the functional <class style="font-style: normal">(<a href="#ef:eq:smallness">10.1</a>)</class>
+            with the torus distance (Theorems <a href="#ef:thm:sandwich">14.4</a> and <a href="#ef:thm:dynamic">14.5</a>).
+          </p>
+        </dd>
+      </p>
+    </dl>
+    <p>
+      We fix \(\theta \in (0, 1)\) with \((1 + \theta) \alpha^2 < 8 \pi\) and
+      put \(\varpi_0 = 1 - (1 + \theta) \alpha^2 / 8 \pi > 0\), the value of
+      \(\varpi\) of <class style="font-style: normal">(<a href="#ef:eq:smallness">10.1</a>)</class> at \(p = 1\). We
+      put \(L_0 = \max (1, \sqrt{c_1} / m)\), so that \(t_0 (L) = m^2\) for
+      \(L \geqslant L_0\), and consider only \(L \geqslant L_0\). For a
+      periodic continuous \(y\) with lift \(\tilde{y}\), \(\mathfrak{M}^L_t
+      (y) =\mathfrak{M}_t (\tilde{y})\), since the torus distance is \(\min_n
+      |w + nL - z|\): the torus and plane functionals agree on lifts.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-46"></a>
+      </div>
+      <h5>The Coulomb potential.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        For a field \(\mathcal{W}\) with the law of the Gaussian scale process
+        on \(\mathbb{R}^2\) or on \(\mathbb{T}^2_L\) put
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ef:eq:coulomb"></a>\(\displaystyle P (x) = \int_0^{\infty}
+        (\dot{Q}_r g_r (\mathcal{W}_r)) (x) \mathrm{d} r =
+\lambda \alpha
+        \int_0^{\infty} \int \dot{Q}_r (x - y) a_r e^{\alpha
+\mathcal{W}_r
+        (y)} \mathrm{d} y \mathrm{d} r \in [0, \infty], \)</td>
+        <td align="right">(15.2)</td>
+      </tr>
+    </table>
+    <p>
+      with torus kernels and \(a^L_r\) on the torus, and its tail \(P_T\) with
+      \(r \geqslant T\). Let
+    </p>
+    <center>
+      \(\displaystyle \mathcal{K}= 2 \lambda^2 \alpha^2 e^{\alpha^2 c_m} 
+      \int_0^{\infty} r^{- 3}
+e^{- m^2 / r} e^{\alpha^2 Q_r (0)} \mathrm{d}
+      r,\)
+    </center>
+    <p>
+      and \(\mathcal{K}_T\) the same with \(r \geqslant T\); on the plane the
+      factor \(e^{\alpha^2 c_m}\) is not needed.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">15.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(Coulomb domination) </strong></class><a id="ef:lem:coulomb"></a>Let
+        \(0 < \alpha^2 < 8 \pi\) and \(L \geqslant 1\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\mathbb{E}P (x) = \lambda \alpha / m^2\) and \(\sup_x
+              \mathbb{E}P (x)^2 \leqslant \mathcal{K}< \infty\), on
+              \(\mathbb{T}^2_L\) and on \(\mathbb{R}^2\); \(\mathbb{E}P_T
+              (x)^2 \leqslant \mathcal{K}_T \to 0\) as \(T \to \infty\).
+            </p>
+          </li>
+          <li>
+            <p>
+              Under \(\nu_L\), almost surely and for every \(x\), \(0
+              \leqslant - \Xi^L_t (x) \leqslant - \Xi^L (x) \leqslant P^L
+              (x)\) and \(0 \leqslant \Xi^L_T (x) - \Xi^L (x) \leqslant P^L_T
+              (x)\), with \(P^L\) built on \(\mathcal{W}^L\). In particular
+              \(\sup_{L \geqslant 1} \sup_x \mathbb{E}_{\nu_L} \Xi^L (x)^2
+              \leqslant
+\mathcal{K}\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> For \(r \leqslant s\),
+      \(\mathbb{E} [a_r e^{\alpha \mathcal{W}_r (y)} a_s e^{\alpha
+      \mathcal{W}_s
+(y')}] = e^{\alpha^2 Q_r (y - y')} \leqslant e^{\alpha^2
+      Q_r (0)}\), since each Wick factor normalizes its own variance; on the
+      torus use <class style="font-style: normal">(<a href="#ef:eq:ex-kernel">15.1</a>)</class>. By Tonelli's
+      theorem and \(\int \dot{Q}_r = r^{- 2} e^{- m^2 / r}\),
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E}P (x)^2 \leqslant 2 \lambda^2 \alpha^2
+      e^{\alpha^2 c_m} 
+\int_0^{\infty} r^{- 2} e^{- m^2 / r} e^{\alpha^2 Q_r
+      (0)}  \int_r^{\infty}
+s^{- 2} \mathrm{d} s \mathrm{d} r =\mathcal{K}.\)
+    </center>
+    <p>
+      As \(r \to \infty\), \(e^{\alpha^2 Q_r (0)} \leqslant C (r /
+      m^2)^{\alpha^2 / 4 \pi}\), so the integrand is \(O (r^{\alpha^2 / 4 \pi
+      - 3})\), integrable exactly when \(\alpha^2 < 8 \pi\); near \(r = 0\)
+      the factor \(e^{- m^2 / r}\) makes it integrable. The tail is the same
+      computation with \(r \geqslant T\), and the mean is \(\lambda \alpha
+      \int_0^{\infty} r^{- 2} e^{- m^2 / r} \mathrm{d} r = \lambda
+\alpha /
+      m^2\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 2.</em> By (T1), \(\Xi^L_t = - \int_0^t \dot{Q}_r |F^L_r |
+      \mathrm{d} r\), and by (T2) \(|F^L_r | \leqslant g^L_r (\Phi^L_r)
+      \leqslant g^L_r (\mathcal{W}^L_r)\) as measures; the kernel of
+      \(\dot{Q}_r\) is positive. So \(0 \leqslant - \Xi^L_t \leqslant P^L\),
+      and \(- \Xi^L_t\) increases to a limit at most \(P^L\); since
+      \(\mathbb{E}P^L < \infty\), monotone convergence identifies it with the
+      distribution \(\varphi -\mathcal{W}^L_{\infty}\), as in the proof of
+      Theorem <a href="#ef:thm:comparison">6.3</a>. The tail is the same argument on \([T,
+      \infty)\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The bound is finite in the whole subcritical range: it is a second
+      moment of a potential integrated against Lebesgue measure. The quantity
+      that diverges at \(4 \pi\) is the integral against the chaos (Lemma <a
+      href="#ef:lem:L2">8.3</a>).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">15.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Moments uniform in the volume) </strong></class><a id="ef:lem:ex-moments"></a>For
+        \(s > 0\), \(q > 1\) and \(L \geqslant 1\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \mathbb{E}_{\tilde{\nu}_L} \| \varphi
+          \|_{\mathcal{H}^{- s}_q}^2 \leqslant 2
+C_{s, q, m} + 2 C_q
+          \mathcal{K}.\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>Moreover \(\mathbb{E}_{\nu_L} \varphi = \bar{\varphi}_L \in [-
+        \lambda \alpha / m^2, 0]\), and \(\mathbb{E} \langle e, \varphi
+        \rangle^2 \leqslant 2 \langle |e|,
+C_{\operatorname{per}} |e| \rangle
+        + 2\mathcal{K} \|e\|_1^2\) for Schwartz \(e\), with
+        \(C_{\operatorname{per}} = \sum_n C (\cdot + nL) \geqslant C\), which
+        converges to \(C\) as \(L \to \infty\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Write \(\varphi =\mathcal{W}^L_{\infty} +
+      \Xi^L\). The lift of \(\mathcal{W}^L_{\infty}\) is a stationary Gaussian
+      field with covariance \(C_{\operatorname{per}}\). With \(\mathcal{B}_s\)
+      the positive, integrable, exponentially decaying kernel of \((1 -
+      \Delta)^{- s}\) and \(\langle x \rangle^{- q}  \langle y \rangle^{- q}
+      \leqslant \frac{1}{2} 
+(\langle x \rangle^{- 2 q} + \langle y \rangle^{-
+      2 q})\), \(\mathbb{E} \| \langle x \rangle^{- q} \mathcal{W}\|_{H^{-
+      s}}^2 \leqslant \int
+\langle x \rangle^{- 2 q} \mathrm{d} x \int
+      \mathcal{B}_s (u)
+C_{\operatorname{per}} (u) \mathrm{d} u \leqslant
+      C_{s, q, m}\), uniformly in \(L \geqslant 1\). For the remainder,
+      \(\mathbb{E} \| \langle x \rangle^{- q} \Xi \|_{L^2}^2 \leqslant \int
+      \langle x
+\rangle^{- 2 q} \mathbb{E} \Xi (x)^2 \mathrm{d} x \leqslant
+      C_q \mathcal{K}\) by Lemma <a href="#ef:lem:coulomb">15.1</a>, and \(L^2 \hookrightarrow
+      H^{- s}\). The same splitting gives the bound on \(\langle e, \varphi
+      \rangle\). For the mean, <class style="font-style: normal">(<a href="#ef:eq:ex-lift">16.1</a>)</class> with
+      \(\xi = 1\), the bridge having mean zero, gives \(\mathbb{E} \langle
+      \mathcal{P}_L h, F^L_t \rangle =\mathbb{E} \langle Kh,
+\tilde{\varphi}_L
+      \rangle = m^2  \bar{\varphi}_L  \int h\), and \(|F^L_t | \leqslant g^L_t
+      (\mathcal{W}^L_t)\) gives \(m^2  | \bar{\varphi}_L | \leqslant
+      \mathbb{E}g^L_t (\mathcal{W}^L_t) (0) =
+\lambda \alpha\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">15.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Rooted tail of the free germ) </strong></class><a id="ef:lem:ex-tail"></a>Let
+        \(T \geqslant m^2\) and \(L \geqslant L_0\). Then, for every
+        \(z\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \mathbb{E} [g^L_T (\mathcal{W}^L_T) (z) \min (1,
+          \varepsilon^L_T
+(\mathcal{W}^L_T) (z))] \leqslant C_1 T^{- \theta
+          \varpi_0},\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>with \(C_1\) depending on \(\alpha, \theta, \lambda, m\) and on
+        \(\rho\) (through \(K'_{\theta}\)). The same holds on the plane, with
+        \(K_{\theta}\) of Lemma <a href="#ef:lem:damping">10.3</a> in place of \(K'_{\theta}\);
+        there \(C_1\) does not depend on \(\rho\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Use \(\min (1, \varepsilon) \leqslant
+      \varepsilon\). <em>Rooting.</em> The density \(a^L_T e^{\alpha
+      \mathcal{W}_T (z)}\) has mean one, and by the Cameron&ndash;Martin
+      formula, under it \(\mathcal{W}_T\) has the law of \(\mathcal{W}_T +
+      \alpha Q^L_T (\cdot - z)\), with \(Q^L_T (\cdot - z) \leqslant Q_T (0) +
+      c_m\) by <class style="font-style: normal">(<a href="#ef:eq:ex-kernel">15.1</a>)</class>. Since
+      \(\mathfrak{M}_T\) is monotone and \(\mathfrak{M}_T (y + c) = e^{\alpha
+      c} \mathfrak{M}_T (y)\), and \(a^L_T \leqslant a_T\), the left side is
+      at most \(\lambda \alpha K'_{\theta}  (\lambda a_T T^{- 1} e^{\alpha^2
+      (Q_T (0) +
+c_m)})^{\theta} \mathbb{E} [\mathfrak{M}_T (\mathcal{W}_T)
+      (z)^{\theta}]\).
+    </p>
+    <p>
+      <em>Cells.</em> Cover the plane by cells \(c\) of side \(T^{- 1 / 2}\)
+      at distance \(d_c\) from \(z\). By subadditivity of \(x \mapsto
+      x^{\theta}\), \(\mathfrak{M}_T^{\theta} \leqslant \sum_c e^{- \theta
+      Td_c^2 / 64} e^{\theta
+\alpha \sup_c \mathcal{W}_T}\). On a cell the
+      canonical metric has bounded diameter (Lemma <a href="#ef:lem:kernels">10.1</a>, item 4,
+      uniformly on tori by periodization), so Dudley's bound gives
+      \(\mathbb{E} \sup_c \mathcal{W}_T \leqslant C_0\), and Gaussian
+      concentration [<a href="#bib-AT07">AT07</a>] with maximal variance \(Q^L_T (0)\)
+      gives \(\mathbb{E}e^{\theta \alpha \sup_c \mathcal{W}_T} \leqslant
+      e^{\theta \alpha
+C_0 + \theta^2 \alpha^2  (Q_T (0) + c_m) / 2}\). The
+      sum over the cells is at most \(C_{\theta}\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Collecting.</em> With \(a_T e^{\alpha^2 Q_T (0)} = e^{\alpha^2 Q_T
+      (0) / 2}\), the left side is at most \(CT^{- \theta} e^{\theta (1 +
+      \theta) \alpha^2 Q_T (0) / 2} \leqslant C_1 T^{-
+\theta}  (T /
+      m^2)^{\theta (1 + \theta) \alpha^2 / 8 \pi}\) for \(T \geqslant
+      m^2\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The same computation with \(\theta = 1\) and without the minimum gives
+      \(T^{- 1 + \alpha^2 / 4 \pi}\), which decays only below \(4 \pi\); the
+      fractional power reaches the whole range, as in Lemma <a href="#ef:lem:tail">14.6</a>,
+      here rooted at the origin of the resolution.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">15.4</class>.
+        </strong><i><class style="font-style: normal"><strong>(The force error, uniformly in the
+        volume) </strong></class><a id="ef:prop:ex-error"></a>For \(L \geqslant L_0\), \(T
+        \geqslant m^2\) and continuous compactly supported \(h \geqslant
+        0\),</i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i><center>
+          \(\displaystyle 0 \leqslant \mathbb{E}_{\nu_L}  \langle
+          \mathcal{P}_L h, \mathfrak{e}^L_T
+\rangle \leqslant C_1 T^{- \theta
+          \varpi_0}  \int h.\)
+        </center></i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By (T2) and (T3), \(0 \leqslant
+      \mathfrak{e}^L_T \leqslant g^L_T (\Phi_T) \min (1,
+      \varepsilon^L_T
+(\Phi_T))\) pointwise, since \(t_0 (L) = m^2 \leqslant
+      T\). The map \(y \mapsto g^L_T (y) (z) \min (1, \varepsilon^L_T (y)
+      (z))\) is nondecreasing in the field, a product of nonnegative
+      nondecreasing functionals, and \(\Phi^L_T \leqslant \mathcal{W}^L_T\) by
+      (T2). Take expectations, use stationarity and Lemma <a href="#ef:lem:ex-tail">15.3</a>.<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-47"></a>
+      </div>
+      <h5>Nelson's noise.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The following proposition holds for every measure with Hypothesis <a
+        href="#ef:hyp:M">2.2</a>, on the plane or on a torus, and does not involve the
+        interaction. It was found in answer to the question whether Nelson's
+        noise has sub-Gaussian tails, and gives an alternative route to
+        moments and tightness at a fixed resolution. Put
+      </div>
+    </p>
+    <center>
+      \(\displaystyle \omega_t = K \Phi_t - J_t F_t, \qquad \mathfrak{N}_t =
+      J_t \mathfrak{C}_t^{-
+1} \mathfrak{b}_t, \qquad \langle h,
+      \mathfrak{N}_t \rangle = \langle K (1 -
+J_t)^{- 1} h, \mathfrak{b}_t
+      \rangle,\)
+    </center>
+    <p>
+      with the bridge \(\mathfrak{b}_t\) of covariance \(\mathfrak{C}_t = Q_t 
+      (1 - J_t)\) (Section <a href="#ef:sec:filtering">4</a>).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">15.5</class>.
+        </strong><i><class style="font-style: normal"><strong>(Nelson's noise is sub-Gaussian at
+        every resolution) </strong></class><a id="ef:prop:nelson"></a>Assume Hypothesis <a
+        href="#ef:hyp:M">2.2</a>. \(\mathfrak{N}_t\) is a Gaussian field with covariance
+        \(\mathcal{R}_t = J_t \mathfrak{C}_t^{- 1} J_t = K / (e^{K / t} -
+        1)\), a functional of the bridge independent of \(\varphi\), and:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\omega_t =\mathbb{E} [\mathfrak{N}_t \mid \mathcal{F}_t]\).
+              Hence \(\mathbb{E} \Psi (\omega_t) \leqslant \mathbb{E} \Psi
+              (\mathfrak{N}_t)\) for every convex \(\Psi\) of finitely many
+              pairings or of a Hilbert norm; in particular
+              \(\mathbb{E}e^{\langle h, \omega_t \rangle} \leqslant e^{\langle
+              h,
+\mathcal{R}_t h \rangle / 2}\), and \(\omega_t\) is smooth
+              with sub-Gaussian local norms, uniformly in \(L\) at fixed
+              \(t\).
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\omega_t = K \psi_t - F_t =\mathbb{E} [K \varphi \mid
+              \mathcal{F}_t] - F_t\). So, under Hypothesis <a href="#ef:hyp:M">2.2</a>
+              and \(F_t \leqslant 0\) for all \(t\), the observable equation
+              <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> is equivalent to the
+              field equation at every resolution, \(\omega_t =\mathbb{E} [K
+              \varphi -\mathfrak{F} \mid \mathcal{F}_t]\), \(t > 0\).
+            </p>
+          </li>
+          <li>
+            <p>
+              If \(F_t \leqslant 0\), then \(\Phi_t = K^{- 1} \omega_t - K^{-
+              1} J_t |F_t | \leqslant K^{- 1} \omega_t\); if moreover \(|F_t |
+              \leqslant g_t (\mathcal{W}_t)\), the last term has all moments,
+              uniformly in \(L\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>By Lemma <a href="#ef:lem:conditional">4.2</a>, \(\Phi_t = J_t
+      \varphi +\mathfrak{b}_t\) with \(\mathfrak{b}_t\) independent of
+      \(\varphi\), so \(\mathbb{E} [\mathfrak{N}_t \mid \mathcal{F}_t] = J_t
+      \mathfrak{C}_t^{- 1} 
+(\Phi_t - J_t \psi_t)\) against Schwartz tests.
+      Substitute \(\psi_t = \Phi_t + C_t F_t\), \(J_t \mathfrak{C}_t^{- 1} = K
+      (1 - J_t)^{- 1}\) and \(C_t = K^{- 1}  (1 - J_t)\): this gives \(K
+      \Phi_t - J_t F_t\). The covariance of \(\mathfrak{N}_t\) is \(KJ_t  (1 -
+      J_t)^{- 1} =\mathcal{R}_t \leqslant te^{- K / 2 t}\), a smoothing
+      multiplier, and the domination is conditional Jensen. For item 2, \(K
+      \psi_t - F_t = K \Phi_t + (KC_t - 1) F_t = K \Phi_t - J_t F_t\), and
+      <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> reads \(F_t =\mathbb{E}
+      [\mathfrak{F} \mid \mathcal{F}_t]\). For item 3, \(K^{- 1} J_t\) has a
+      positive kernel.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The identity and its convex domination hold intrinsically, for every
+      measure with Hypothesis <a href="#ef:hyp:M">2.2</a>; they need no passage to the
+      limit. The field equation of item 2 is a restatement of the observable
+      equation, not a new constraint, and does not identify the force by
+      itself: below, the force is identified by Proposition <a href="#ef:prop:ex-error">15.4</a>.
+      Combined with item 3 and the domination of the force by the free germ,
+      the noise gives a second proof of the moments of Lemma <a href="#ef:lem:ex-moments">15.2</a>
+      at a fixed resolution and of the tightness of \(\Phi_t\). A variance
+      bound \(\mathbb{E} \langle e, \varphi - \psi_t \rangle^2 \leqslant
+      \langle e, C_t e
+\rangle\), by the Brascamp&ndash;Lieb inequality [<a
+      href="#bib-BL76">BL76</a>] for the convex posterior of Proposition <a href="#ef:prop:effective">12.1</a>
+      through finite-dimensional approximations, would complete this to the
+      terminal field; we only outline it and do not use it. A sub-Gaussian
+      bound on the posterior fluctuation by Harg&eacute;'s inequality for
+      log-concave perturbations of a Gaussian is plausible, but its
+      infinite-dimensional version is not checked and is not used.
+    </p>
+    <h2 id="auto-48"><a id="ef:sec:ex-compact"></a>16<span style="margin-left: 1em"></span>Compactness and the filtering of
+    the limit<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">16.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(The lifted filtering) </strong></class><a id="ef:lem:ex-lift"></a>Let
+        \(\tilde{\Phi}^L\) and \(\tilde{\varphi}_L\) be the periodic lifts of
+        the torus filtering and field. Then \(\tilde{\Phi}^L_t = J_t 
+        \tilde{\varphi}_L + \tilde{\mathfrak{b}}^L_t\) with the plane operator
+        \(J_t\), where \(\tilde{\mathfrak{b}}^L\) is a centred Gaussian
+        process, independent of \(\tilde{\varphi}_L\), whose covariance
+        kernels are the periodizations \(\sum_n \mathfrak{c}_{s, t} (\cdot +
+        nL)\) of the plane kernels \(\mathfrak{c}_{s, t}\) of \(Q_s  (1 -
+        J_t)\), \(s \leqslant t\). The filtrations of \(\Phi^L\) and of
+        \(\tilde{\Phi}^L\) coincide, and for Schwartz \(h\) and bounded
+        \(\mathcal{F}^L_t\)-measurable \(\xi\),</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="ef:eq:ex-lift"></a>\(\displaystyle \mathbb{E}_L [\xi
+            \langle \mathcal{P}_L h, F^L_t \rangle] =\mathbb{E}_L [\xi
+\langle
+            C_t^{- 1} h, \tilde{\varphi}_L - \tilde{\Phi}^L_t
+            \rangle]
+=\mathbb{E}_L [\xi (\langle Kh, \tilde{\varphi}_L \rangle
+            - \langle C_t^{- 1}
+h, \tilde{\mathfrak{b}}^L_t \rangle)] .
+            \)</td>
+            <td align="right">(16.1)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>The torus filtering is \(J_t \varphi
+      +\mathfrak{b}^L_t\), by <class style="font-style: normal">(<a href="#ef:eq:filtering">4.1</a>)</class> on the
+      torus; on periodic distributions the plane heat semigroup acts as the
+      torus one, and the lifted bridge has the periodized covariance, by
+      Poisson summation. The first identity is \(C_t^{- 1} \mathcal{P}_L
+      =\mathcal{P}_L C_t^{- 1}\) and \(\psi_t =\mathbb{E} [\varphi \mid
+      \mathcal{F}_t]\); the second is \(C_t^{- 1}  (1 - J_t) = K\).<span
+      style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">16.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(Tightness) </strong></class><a id="ef:lem:ex-tight"></a>For every \(s >
+        0\) and \(q > 1\) the family \(\{ \tilde{\nu}_L \}_{L \geqslant L_0}\)
+        is tight on \(\mathcal{H}^{- s}_q\). Every limit point \(\nu\) (along
+        a sequence \(L_k \to \infty\), by a diagonal argument simultaneously
+        for \(s = q - 1 = 1 / j\), \(j \in \mathbb{N}\)) is translation
+        invariant, satisfies \(\mathbb{E}_{\nu} \| \varphi \|_{\mathcal{H}^{-
+        s}_q}^2 \leqslant \liminf_k
+\mathbb{E}_{L_k} \| \varphi
+        \|_{\mathcal{H}^{- s}_q}^2\), hence Hypothesis <a href="#ef:hyp:M">2.2</a>, and
+        has mean \(\bar{\varphi} = \lim_k \bar{\varphi}_{L_k}\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>For \(0 < s_0 < s\) and \(1 < q_0 < q\)
+      the embedding \(\mathcal{H}^{- s_0}_{q_0} \hookrightarrow \mathcal{H}^{-
+      s}_q\) is compact, as in the <a href="sine-gordon-full-space.html">sine&ndash;Gordon full-space
+      account</a>, Section 13.5; Lemma <a href="#ef:lem:ex-moments">15.2</a> and Markov's
+      inequality give tightness. Each \(\tilde{\nu}_L\) is invariant under all
+      translations of \(\mathbb{R}^2\), and translations act continuously. The
+      norm is lower semicontinuous, and the means converge by uniform
+      integrability.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">16.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Convergence of the filtered observations)
+        </strong></class><a id="ef:lem:ex-joint"></a>Let \(\tilde{\nu}_{L_k} \to \nu\) on
+        \(\mathcal{H}^{- s}_q\), and let \(\Phi\) be the plane filtering of
+        \(\nu\) (Definition <a href="#ef:def:filtering">4.1</a>). For \(0 < \tau_1 < \cdots <
+        \tau_j\) and finitely many pairings of the lifted bridge at
+        resolutions among the \(\tau_i\) with Schwartz functions \(k_1,
+        \ldots, k_l\) (the resolutions may include any fixed \(T\)), the joint
+        law of</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle (\tilde{\varphi}_{L_k}, \tilde{\Phi}^{L_k}_{\tau_1},
+          \ldots,
+\tilde{\Phi}^{L_k}_{\tau_j}, \langle k_1,
+          \tilde{\mathfrak{b}}^{L_k}_{\tau_1}
+\rangle, \ldots, \langle k_l,
+          \tilde{\mathfrak{b}}^{L_k}_{\tau_j} \rangle)\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>on \(\mathcal{H}^{- s}_q \times C^1_{\operatorname{loc}}
+        (\mathbb{R}^2)^j \times
+\mathbb{R}^l\) converges to the corresponding
+        joint law for \(\nu\) and its bridge.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(J_s\) maps \(\mathcal{H}^{- s}_q\)
+      continuously into weighted \(C^1\), its kernel being Gaussian. The
+      lifted bridge is Gaussian, independent of the field, and its covariance
+      kernels and their derivatives converge locally uniformly to the plane
+      kernels, the image terms being \(O (e^{- cL^2 s})\); the covariances of
+      the finitely many pairings with Schwartz tests converge by Poisson
+      summation, jointly with the kernels. By Kolmogorov's criterion,
+      uniformly in \(L\), the law of the bridge converges in
+      \(C^1_{\operatorname{loc}}\) jointly with the pairings, the limit being
+      jointly Gaussian. Independence of field and bridge gives joint
+      convergence, and the limit is \(J_s \varphi +\mathfrak{b}_s\) with
+      \(\mathfrak{b}\) independent of \(\varphi\): the plane filtering of
+      \(\nu\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      So the limit of the filterings is the filtering of the limit, exactly in
+      law. All forces, forecasts and innovations of \(\nu\) below are the
+      intrinsic objects of Part <a href="#part:observables">II</a> for \(\nu\); they are never
+      constructed as limits.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">16.4</class>.
+        </strong><i><class style="font-style: normal"><strong>(Passage of tested identities)
+        </strong></class><a id="ef:prop:ex-pass"></a>Let \(\xi\) be a bounded continuous
+        function of finitely many pairings \(\langle \Phi_{\tau_i}, e_l
+        \rangle\) with smooth compactly supported \(e_l\), \(\tau_i \leqslant
+        t \leqslant T\), and \(h\) smooth and compactly supported. Along
+        \(L_k\):</i>
+      </p>
+      <i><ol>
+        <li>
+          <p>
+            \(\mathbb{E}_{L_k} [\xi \langle \mathcal{P}_L h, F^{L_k}_T
+            \rangle] \to
+\mathbb{E}_{\nu} [\xi \langle h, F_T \rangle]\);
+          </p>
+        </li>
+        <li>
+          <p>
+            \(\mathbb{E}_{L_k} [\xi \langle \mathcal{P}_L h, g^{L_k}_T
+            (\Phi^{L_k}_T)
+\rangle] \to \mathbb{E}_{\nu} [\xi \langle h, g_T
+            (\Phi_T) \rangle]\).
+          </p>
+        </li>
+      </ol></i>
+      <p style="margin-bottom: 1em">
+        <i>The tests \(e_l\) may be taken compactly supported: such pairings
+        still generate \(\mathcal{F}_t\), since \(r \mapsto \Phi_r\) is
+        continuous.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> By <class style="font-style: normal">(<a
+      href="#ef:eq:ex-lift">16.1</a>)</class> the left side is \(\mathbb{E} [\xi (\langle Kh,
+      \tilde{\varphi} \rangle - \langle C_T^{- 1} h,
+\tilde{\mathfrak{b}}_T
+      \rangle)]\). The pairings of \(\Phi_{\tau_i}\) with compactly supported
+      tests are continuous on \(C^0_{\operatorname{loc}}\), \(\langle Kh,
+      \varphi \rangle\) is continuous on \(\mathcal{H}^{- s}_q\), and the
+      bridge pairing with the Schwartz function \(C_T^{- 1} h\) at resolution
+      \(T\) is one of the variables of Lemma <a href="#ef:lem:ex-joint">16.3</a>, applied with
+      the resolutions \(\tau_i\) and \(T\). The integrand is uniformly
+      integrable, its second moment being bounded uniformly by Lemma <a href="#ef:lem:ex-moments">15.2</a>
+      and the Gaussian bridge. Its limit is \(\mathbb{E}_{\nu} [\xi \langle
+      C_T^{- 1} h, \varphi - \Phi_T \rangle]
+=\mathbb{E}_{\nu} [\xi \langle h,
+      F_T \rangle]\), by <class style="font-style: normal">(<a href="#ef:eq:force">5.1</a>)</class>.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 2.</em> The integrand \(\xi \lambda \alpha a^L_T  \int
+      he^{\alpha \tilde{\Phi}_T}\) is continuous on
+      \(C^0_{\operatorname{loc}}\), \(a^L_T \to a_T\), and its second moment
+      is at most \(\| \xi \|_{\infty}^2  (\lambda \alpha)^2  (\int |h|)^2
+      \sup_x \mathbb{E}a_T^2
+e^{2 \alpha \mathcal{W}^L_T (x)} \leqslant C
+      (T)\) uniformly in \(L\), because \(\Phi^L_T \leqslant \mathcal{W}^L_T\)
+      by (T2) and <class style="font-style: normal">(<a href="#ef:eq:ex-kernel">15.1</a>)</class>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-49"><a id="ef:sec:ex-limit"></a>17<span style="margin-left: 1em"></span>The limit points<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">17.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(Sign, germ bound and moments of the limit)
+        </strong></class><a id="ef:thm:ex-sign"></a>Let \(\nu\) be a limit point of \(\{
+        \tilde{\nu}_L \}\). Then:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              for every \(t > 0\), almost surely, \(F_t \leqslant 0\);
+            </p>
+          </li>
+          <li>
+            <p>
+              the conclusions of Theorem <a href="#ef:thm:comparison">6.3</a>, items 2 and 3,
+              hold: \(\Xi_t\) is nonpositive and nonincreasing, its upper
+              semicontinuous limit \(\Xi\) with values in \([- \infty, 0]\) is
+              locally integrable and equals \(\varphi -\mathcal{W}\),
+              \(\varphi \leqslant \mathcal{W}\) and \(\Phi_t \leqslant
+              \mathcal{W}_t\);
+            </p>
+          </li>
+          <li>
+            <p>
+              for every \(t > 0\), almost surely, \(0 \leqslant |F_t |
+              \leqslant g_t (\Phi_t)\) as measures, so \(- F_t\) has a density
+              and \(\mathfrak{e}_t \geqslant 0\);
+            </p>
+          </li>
+          <li>
+            <p>
+              \(|F_t | \leqslant g_t (\mathcal{W}_t)\), \(| \Xi (x) |
+              \leqslant P (x)\) and \(\Xi_T - \Xi \leqslant P_T\) pointwise,
+              with \(P\) of <class style="font-style: normal">(<a href="#ef:eq:coulomb">15.2</a>)</class> built on
+              the innovation free field of \(\nu\). Hence \(\sup_x \mathbb{E}
+              \Xi (x)^2 \leqslant \mathcal{K}\), \(\Xi\) is finite
+              Lebesgue-almost everywhere and in \(L^2_{\operatorname{loc}}\)
+              almost surely, and \(- \lambda \alpha / m^2 \leqslant
+              \bar{\varphi} \leqslant 0\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> Let \(\xi \geqslant 0\)
+      and \(h \geqslant 0\) be as in Proposition <a href="#ef:prop:ex-pass">16.4</a>. By (T2),
+      \(\mathbb{E}_L [\xi \langle \mathcal{P}_L h, F^L_t \rangle] \leqslant
+      0\), and by Proposition <a href="#ef:prop:ex-pass">16.4</a>, item 1, this passes to
+      \(\nu\). A bounded \(\mathcal{F}_t\)-measurable \(\xi \geqslant 0\) is
+      the limit in probability of uniformly bounded continuous cylindrical
+      \(\xi_k \geqslant 0\), since \(\mathcal{F}_t\) is countably generated by
+      such pairings (proof of Theorem <a href="#ef:thm:comparison">6.3</a>), and \(\langle h, F_t
+      \rangle\) is integrable by Hypothesis <a href="#ef:hyp:M">2.2</a>; dominated
+      convergence along a subsequence gives \(\mathbb{E} [\xi \langle h, F_t
+      \rangle] \leqslant 0\), so \(\langle h, F_t \rangle \leqslant 0\) almost
+      surely, and a countable dense family of nonnegative tests gives \(F_t
+      \leqslant 0\) as a measure.
+    </p>
+    <p>
+      <em>Item 2.</em> The proof of Theorem <a href="#ef:thm:comparison">6.3</a>, items 2 and 3,
+      uses only \(F_r \leqslant 0\) for almost every \(r\), with a jointly
+      measurable version, and Proposition <a href="#ef:prop:innovation">5.4</a>.
+    </p>
+    <p>
+      <em>Item 3.</em> By (T2), \(\mathbb{E}_L [\xi \langle \mathcal{P}_L h,
+      F^L_t + g^L_t (\Phi^L_t) \rangle]
+\geqslant 0\), and both terms pass to
+      \(\nu\) by Proposition <a href="#ef:prop:ex-pass">16.4</a>. With \(\xi = 1\), item 2 of
+      that proposition gives \(\mathbb{E}_{\nu}  \langle h, g_t (\Phi_t)
+      \rangle < \infty\), so the extension to bounded
+      \(\mathcal{F}_t\)-measurable \(\xi\) is the same as in item 1.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 4.</em> By item 2, \(g_t (\Phi_t) \leqslant g_t
+      (\mathcal{W}_t)\); then argue as in Lemma <a href="#ef:lem:coulomb">15.1</a>, item 2,
+      with Lemma <a href="#ef:lem:coulomb">15.1</a>, item 1, on the plane. The mean bound is
+      \(m^2  | \bar{\varphi} | =\mathbb{E} |F_t | (0) \leqslant
+      \mathbb{E}g_t
+(\mathcal{W}_t) (0) = \lambda \alpha\), by Theorem <a
+      href="#ef:thm:terminal">6.2</a> with \(\mathfrak{o}= 1\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      Hypothesis <a href="#ef:hyp:M">2.2</a> for the limit does not require the chaos
+      mass to have second moments: the scale potential is dominated pointwise
+      by \(P\), which has finite second moments for every \(\alpha^2 < 8
+      \pi\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">17.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(The observable equation for the limit)
+        </strong></class><a id="ef:thm:ex-obs"></a>Let \(\nu\) be a limit point and \(0 <
+        \alpha^2 < 8 \pi\). Then:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              for \(T \geqslant m^2\) and continuous compactly supported \(h
+              \geqslant 0\), \(0 \leqslant \mathbb{E}_{\nu}  \langle h,
+              \mathfrak{e}_T \rangle \leqslant C_1
+T^{- \theta \varpi_0}  \int
+              h\);
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\nu\) satisfies the observable equation <class style="font-style: normal">(<a
+              href="#ef:eq:obs">7.4</a>)</class>.
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> For smooth \(h\),
+      Proposition <a href="#ef:prop:ex-pass">16.4</a> with \(\xi = 1\) and Proposition <a href="#ef:prop:ex-error">15.4</a>
+      give \(\mathbb{E}_{\nu}  \langle h, \mathfrak{e}_T \rangle = \lim_k
+      \mathbb{E}_{L_k} 
+\langle \mathcal{P}_L h, \mathfrak{e}^{L_k}_T \rangle
+      \leqslant C_1 T^{-
+\theta \varpi_0}  \int h\); nonnegativity is Theorem
+      <a href="#ef:thm:ex-sign">17.1</a>, item 3, and continuous \(h\) follow by monotone
+      approximation, \(\mathfrak{e}_T\) being a nonnegative measure.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 2.</em> Let \(t \leqslant T\), \(\xi\) bounded and
+      \(\mathcal{F}_t\)-measurable, \(h\) smooth and compactly supported, and
+      \(\chi \geqslant |h|\) continuous and compactly supported. Since
+      \(\mathfrak{e}_T \geqslant 0\), \(|\mathbb{E}[\xi \langle h,
+      \mathfrak{e}_T \rangle] | \leqslant \| \xi
+\|_{\infty} \mathbb{E}
+      \langle \chi, \mathfrak{e}_T \rangle \to 0\). This is the matching of
+      Theorem <a href="#ef:thm:matching">7.3</a>, item 2. The proof of item 2 \(\Rightarrow\)
+      item 1 there uses the martingale property (Proposition <a href="#ef:prop:martingale">5.3</a>,
+      Hypothesis <a href="#ef:hyp:M">2.2</a> only) and Lemma <a href="#ef:lem:germ">7.1</a>, whose
+      proof uses Hypothesis <a href="#ef:hyp:DS">6.1</a> only through Theorem <a href="#ef:thm:comparison">6.3</a>
+      and Lemma <a href="#ef:lem:chaos">5.5</a>; both are available by Theorem <a href="#ef:thm:ex-sign">17.1</a>,
+      item 2.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-50"></a>
+      </div>
+      <h5>Remarks.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The only dependence on \(L\) is through \(t_0 (L) = m^2\) for \(L
+        \geqslant L_0\) and through \(a^L_t\) and \(Q^L_t\), controlled by
+        <class style="font-style: normal">(<a href="#ef:eq:ex-kernel">15.1</a>)</class>. At finite cutoff (T3) holds
+        only for \(t \leqslant n^2\), and the decay of Lemma <a href="#ef:lem:ex-tail">15.3</a>
+        would need \(T \leqslant n^2\); taking \(n \to \infty\) first avoids
+        this. The pathwise sandwich need not pass to the limit: only the mean
+        of the force error does, and it is bounded uniformly in \(L\) by the
+        monotone free-field estimate, which needs only \(\Phi_T \leqslant
+        \mathcal{W}_T\) and the torus sandwich at the single resolution \(T\);
+        rooting at the origin of the resolution gives the rate \(T^{- \theta
+        \varpi_0}\). At scale \(T\) the Dyson&ndash;Schwinger equation is the
+        identity \(\mathbb{E} [\mathfrak{o} \langle h, F_T \rangle] =
+        \ell^{\nu}_h (\mathfrak{G})\) of Theorem <a href="#ef:thm:terminal">6.2</a>, valid for
+        every measure with Hypothesis <a href="#ef:hyp:M">2.2</a>; the germ enters
+        through the identity <class style="font-style: normal">(<a href="#ef:eq:germ">7.2</a>)</class> for its
+        forecast, which passes to the limit by Proposition <a href="#ef:prop:ex-pass">16.4</a>,
+        item 2. The mollified Hypothesis <a href="#ef:hyp:DS">6.1</a> is a different
+        statement, a limit after the average in \(\varphi\) alone; it is
+        treated next.
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">17.3</class>.
+        </strong><i><class style="font-style: normal"><strong>(Dyson&ndash;Schwinger equation with
+        the intrinsic Wick exponential) </strong></class><a id="ef:prop:ex-ds"></a>Let
+        \(\nu\) satisfy Hypothesis <a href="#ef:hyp:M">2.2</a>, \(F_t \leqslant 0\) for
+        all \(t\), and <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>. Then, for
+        every cylindrical \(\mathfrak{G}\) and smooth compactly supported
+        \(h\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \ell^{\nu}_h (\mathfrak{G}) =\mathbb{E}_{\nu}
+          [\mathfrak{G}(\varphi) \langle
+h, K \varphi \rangle - \mathrm{D}_h
+          \mathfrak{G}(\varphi)] =\mathbb{E}_{\nu}
+[\mathfrak{G}(\varphi)
+          \langle h, \mathfrak{F} \rangle] .\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>In particular this holds for every limit point.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Write \(\mathfrak{G} (\varphi) = u
+      (\langle \varphi, e_1 \rangle, \ldots, \langle
+\varphi, e_k \rangle)\)
+      and take the observable \(\mathfrak{o}=\mathfrak{G} (\Phi_t)\). By
+      Theorem <a href="#ef:thm:terminal">6.2</a>, \(\mathbb{E} [\mathfrak{G}(\Phi_t) \langle h,
+      F_t \rangle] = \ell^{\nu}_h
+(\mathfrak{G}_t)\) with \(\mathfrak{G}_t
+      (\varphi) =\mathbb{E}_{\mathfrak{b}} u (\langle \varphi, J_t
+e_i \rangle
+      + \langle \mathfrak{b}_t, e_i \rangle)\). As \(t \to \infty\), \(J_t e_i
+      \to e_i\) in \(\mathcal{S}\), \(\text{Var} \langle \mathfrak{b}_t, e_i
+      \rangle = \langle e_i, Q_t (1 - J_t)
+e_i \rangle \to 0\) and
+      \(\mathrm{D}_h \mathfrak{G}_t =\mathbb{E}_{\mathfrak{b}} \sum_i
+      \partial_i u
+(\ldots)  \langle J_t h, e_i \rangle\), so \(\mathfrak{G}_t
+      \to \mathfrak{G}\) and \(\mathrm{D}_h \mathfrak{G}_t \to \mathrm{D}_h
+      \mathfrak{G}\) boundedly and pointwise, and dominated convergence with
+      \(\mathbb{E} | \langle h, K \varphi \rangle | < \infty\) gives
+      \(\ell^{\nu}_h (\mathfrak{G}_t) \to \ell^{\nu}_h (\mathfrak{G})\). On
+      the other hand, by <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>,
+      \(\mathbb{E} [\mathfrak{G}(\Phi_t) \langle h, F_t \rangle]
+      =\mathbb{E}
+[\mathfrak{G}(\Phi_t) \langle h, \mathfrak{F} \rangle]\),
+      which tends to \(\mathbb{E} [\mathfrak{G}(\varphi) \langle h,
+      \mathfrak{F} \rangle]\), since \(\Phi_t \to \varphi\) almost surely in
+      \(\mathcal{S}'\), \(u\) is bounded and continuous, and \(| \langle h,
+      \mathfrak{F} \rangle | \leqslant \lambda \alpha \langle |h|,
+\mathcal{M}
+      \rangle\) is integrable.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      This is the Dyson&ndash;Schwinger equation \(K \varphi + \lambda \alpha
+      : e^{\alpha \varphi} : = \eta\) in averaged form, with \(: e^{\alpha
+      \varphi} : = e^{\alpha \Xi} \mathcal{M} (\mathcal{W})\), the Wick
+      exponential relative to the innovation free field. Hypothesis <a href="#ef:hyp:DS">6.1</a>
+      asks in addition that this object be the limit, after the average, of
+      the mollified Wick exponentials of \(\varphi\). Let \(\rho, \rho_n, c_n,
+      F_n\) be as in Fact <a href="#ef:fact:gmc">2.1</a> and Hypothesis <a href="#ef:hyp:DS">6.1</a>,
+      and \(\mathcal{M}_n = e^{\alpha \rho_n \ast \mathcal{W}- \alpha^2 c_n /
+      2}
+\mathrm{d} x\) the mollified chaos of the innovation free field. For
+      \(\nu\) as in Proposition <a href="#ef:prop:ex-ds">17.3</a> with \(\Xi \in
+      L^1_{\operatorname{loc}}\), \(\rho_n \ast \Xi\) is continuous, finite
+      and nonpositive, and
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ef:eq:ex-mollified"></a>\(\displaystyle \langle h, F_n (\varphi)
+        \rangle = - \lambda \alpha \langle (\rho_n \ast h)
+e^{\alpha \rho_n
+        \ast \Xi}, \mathcal{M}_n \rangle, \qquad \mathbb{E}_{\nu}
+e^{\alpha
+        \rho_n \ast \varphi (0)} \leqslant e^{\alpha^2 c_n / 2} . \)</td>
+        <td align="right">(17.1)</td>
+      </tr>
+    </table>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">17.4</class>. </strong><i><class
+        style="font-style: normal"><strong>(Upper half) </strong></class><a id="ef:lem:ex-upper"></a>In this
+        setting, for \(\mathfrak{G} \geqslant 0\) bounded measurable and \(h
+        \geqslant 0\) continuous and compactly supported, \(\limsup_n
+        \mathbb{E} [\mathfrak{G} \langle (\rho_n \ast h) e^{\alpha \rho_n
+\ast
+        \Xi}, \mathcal{M}_n \rangle] \leqslant \mathbb{E} [\mathfrak{G}
+        \langle
+he^{\alpha \Xi}, \mathcal{M} \rangle]\), for every \(\alpha^2
+        < 8 \pi\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>\(\Xi \leqslant \Xi_T\) gives \(e^{\alpha
+      \rho_n \ast \Xi} \leqslant e^{\alpha \rho_n \ast \Xi_T}\); since
+      \(\Xi_T\) is continuous, \(\langle (\rho_n \ast h) e^{\alpha \rho_n \ast
+      \Xi_T}, \mathcal{M}_n \rangle
+\to \langle he^{\alpha \Xi_T}, \mathcal{M}
+      \rangle\) in \(L^1\), by the first step of the proof of Theorem <a href="#ef:thm:dpd">7.5</a>.
+      Then let \(T \to \infty\): \(e^{\alpha \Xi_T} \downarrow e^{\alpha
+      \Xi}\), with the integrable bound \(\|h\|_{\infty} \mathcal{M}
+      (A)\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">17.5</class>.
+        </strong><i><class style="font-style: normal"><strong>(Hypothesis <a href="#ef:hyp:DS">6.1</a> below
+        \(4 \pi\)) </strong></class><a id="ef:prop:ex-below"></a>Let \(0 < \alpha^2 < 4 \pi\)
+        and \(\nu\) as in Proposition <a href="#ef:prop:ex-ds">17.3</a>, for instance a limit
+        point. Then \(\nu\) satisfies Hypothesis <a href="#ef:hyp:DS">6.1</a> for every
+        mollifier \(\rho\), with \(\ell_h (\mathfrak{G}) =\mathbb{E}
+        [\mathfrak{G} \langle h, \mathfrak{F}
+\rangle] = \ell^{\nu}_h
+        (\mathfrak{G})\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>By linearity (\(\mathfrak{G}=
+      (\mathfrak{G}+ c) - c\), \(h = (h + c \chi) - c \chi\) with smooth
+      \(\chi \geqslant 0\) equal to one on the support of \(h\)) it suffices
+      to treat \(\mathfrak{G} \geqslant 0\) bounded and \(h \geqslant 0\); let
+      \(A\) contain the supports of all \(\rho_n \ast h\). By <class style="font-style: normal">(<a
+      href="#ef:eq:ex-mollified">17.1</a>)</class> and Proposition <a href="#ef:prop:ex-ds">17.3</a> it suffices to
+      show \(\mathbb{E} [\mathfrak{G}X_n] \to \mathbb{E} [\mathfrak{G}X]\),
+      with \(X_n = \langle (\rho_n \ast h) e^{\alpha \rho_n \ast \Xi},
+      \mathcal{M}_n
+\rangle\) and \(X = \langle he^{\alpha \Xi}, \mathcal{M}
+      \rangle\). The upper half is Lemma <a href="#ef:lem:ex-upper">17.4</a>. For the lower
+      half, <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> and <class style="font-style: normal">(<a
+      href="#ef:eq:chaos-forecast">5.6</a>)</class> give \(|F_r | \leqslant g_r (\mathcal{W}_r)\) as
+      measures for almost every \(r\) (proof of Lemma <a href="#ef:lem:L2">8.3</a>), hence
+      \(\Xi \geqslant \Xi_T - P_T\) and \(e^{\alpha \rho_n \ast \Xi} \geqslant
+      e^{\alpha \rho_n \ast \Xi_T}  (1 - \alpha
+\rho_n \ast P_T)\). Since
+      \(e^{\alpha \rho_n \ast \Xi_T} \leqslant 1\),
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [\mathfrak{G}X_n] \geqslant \mathbb{E}
+      [\mathfrak{G} \langle
+(\rho_n \ast h) e^{\alpha \rho_n \ast \Xi_T},
+      \mathcal{M}_n \rangle] - \alpha
+\|\mathfrak{G}\|_{\infty} 
+      \|h\|_{\infty}  \int_A \mathbb{E} \left[ (\rho_n
+\ast P_T) (x)
+      \frac{\mathrm{d} \mathcal{M}_n}{\mathrm{d} x} (x) \right]
+\mathrm{d}
+      x.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Since \(\text{Cov} (\mathcal{W}_r (z), \rho_n \ast \mathcal{W}(x)) =
+      (Q_r \rho_n) (z -
+x) \leqslant Q_r (0)\), \(\mathbb{E} [a_r e^{\alpha
+      \mathcal{W}_r (z)} \mathrm{d} \mathcal{M}_n /
+\mathrm{d} x] \leqslant
+      e^{\alpha^2 Q_r (0)}\), and by Tonelli's theorem the last expectation is
+      at most \(\pi_T = \lambda \alpha \int_T^{\infty} r^{- 2} e^{\alpha^2 Q_r
+      (0)} \mathrm{d}
+r\), which is finite and tends to zero, uniformly in
+      \(n\) and in \(\rho\), exactly when \(\alpha^2 < 4 \pi\). Let \(n \to
+      \infty\), the first term converging as in Lemma <a href="#ef:lem:ex-upper">17.4</a>, then
+      \(T \to \infty\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      In the range \(4 \pi \leqslant \alpha^2 < 8 \pi\) the bound \(\pi_T\) is
+      the undamped Coulomb energy and diverges; as in Part <a href="#part:plane">V</a>, a
+      fractional moment with the damping replaces it. Let \(\rho\) be any
+      mollifier as in Fact <a href="#ef:fact:gmc">2.1</a>, with support in \(B_R\), and
+      \(\varsigma_{\rho} = \max (1, 2 R)\) (not to be confused with \(L_{\rho}
+      = \max (1, 4 R)\) of Lemma <a href="#ef:lem:kernels-torus">14.1</a>). For a point \(x\) and \(n
+      \geqslant 1\) let \(\tilde{\mathbb{P}}^{(x), n}\) have density \(D_n (x)
+      = \mathrm{d} \mathcal{M}_n / \mathrm{d} x (x) = e^{\alpha \rho_n
+      \ast
+\mathcal{W} (x) - \alpha^2 c_n / 2}\) with respect to
+      \(\mathbb{P}\): a Palm-type rooting at a point of the mollified chaos,
+      over all scales. Put \(Y^n_T (x) = \alpha \rho_n \ast (\Xi_T - \Xi) (x)
+      \in [0, \infty]\), and, for a continuous field \(y\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ef:eq:ex-palm-D"></a>\(\displaystyle \mathfrak{D}^n_T [y] (x)
+        = \lambda a_T  \int e^{\alpha y (w)}  \int_T^{\infty}
+\kappa^n_s (w -
+        x) \mathbb{M}_{T, s} (w) \mathrm{d} s \mathrm{d} w, \qquad
+\kappa^n_s
+        (u) = \alpha^2  (\rho_n \ast \dot{Q}_s) (u) e^{\alpha^2  ((Q_s -
+Q_T)
+        \ast \rho_n) (u)}, \)</td>
+        <td align="right">(17.2)</td>
+      </tr>
+    </table>
+    <p>
+      with \(\mathbb{M}_{T, s} = e^{\alpha \tilde{X}_s - \alpha^2  (Q_s - Q_T)
+      (0) / 2}\) built on a centred Gaussian process \(\tilde{X}\) with
+      covariance \(Q_{s \wedge s'} - Q_T\), \(s, s' \geqslant T\). We always
+      use a version of \(\tilde{X}\) continuous in \((s, w)\), so that the
+      suprema over blocks and the frozen functional below are measurable.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">17.6</class>. </strong><i><class
+        style="font-style: normal"><strong>(Palm fractional moment) </strong></class><a id="ef:lem:ex-palm"></a>Let
+        \(0 < \alpha^2 < 8 \pi\), \(\nu\) as in Proposition <a href="#ef:prop:ex-ds">17.3</a>,
+        \(T \geqslant m^2\) and \(n \geqslant \varsigma_{\rho}  \sqrt{T}\).
+        Then, for every \(x\):</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\tilde{\mathbb{P}}^{(x), n}\)-almost surely, \(Y^n_T (x)
+              \leqslant \mathfrak{D}^n_T [\Phi_T] (x)\), where under
+              \(\tilde{\mathbb{P}}^{(x), n}\) the process \(\tilde{X}\) in
+              <class style="font-style: normal">(<a href="#ef:eq:ex-palm-D">17.2</a>)</class> is the Gaussian
+              process above, independent of \(\mathcal{F}_T\);
+            </p>
+          </li>
+          <li>
+            <p>
+              for every continuous \(y\), \(\mathbb{E} [\mathfrak{D}^n_T [y]
+              (x)^{\theta}] \leqslant K''  (\lambda a_T
+T^{- 1} \mathfrak{M}_T
+              (y) (x))^{\theta}\), and hence \(\tilde{\mathbb{E}}^{(x), n}
+              [\mathfrak{D}^n_T [\Phi_T] (x)^{\theta} \mid
+\mathcal{F}_T]
+              \leqslant K''  (\lambda a_T T^{- 1} \mathfrak{M}_T
+              (\Phi_T)
+(x))^{\theta}\), with \(K''\) depending on \(\alpha,
+              \theta, R, \| \rho \|_{\infty}\) only, not on \(n, x, T,
+              \lambda, m\);
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\tilde{\mathbb{E}}^{(x), n} [\min (1, Y^n_T (x))] \leqslant
+              C_2  (T / m^2)^{-
+\theta \varpi_0}\), with \(C_2 = C (\lambda /
+              m^2)^{\theta}\) and \(C\) depending on \(\alpha, \theta, R, \|
+              \rho \|_{\infty}\); equivalently a bound \(C_2' T^{- \theta
+              \varpi_0}\) with \(C_2' = C_2 m^{2 \theta \varpi_0}\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> By Propositions <a href="#ef:prop:forward">5.2</a>
+      and <a href="#ef:prop:innovation">5.4</a>, \(\rho_n \ast \mathcal{W} (x) = \int_0^{\infty}
+      \langle \eta_u, \mathrm{d} B_u
+\rangle\) with the deterministic
+      integrand \(\eta_u = \Sigma_u \rho_n (\cdot - x)\), \(\int_0^{\infty} \|
+      \eta_u \|_{L^2}^2 \mathrm{d} u = c_n < \infty\), so \(D_n (x)\) is the
+      terminal value of an exponential martingale bounded in \(L^2\). By
+      Girsanov's theorem (on finitely many coordinates, then L&eacute;vy's
+      characterization), \(\tilde{B}_s = B_s - \alpha \int_0^s \eta_u
+      \mathrm{d} u\) is a cylindrical Brownian motion of \((\mathcal{F}_s)\)
+      under \(\tilde{\mathbb{P}} = \tilde{\mathbb{P}}^{(x), n}\), and
+      \(\mathcal{W}_s -\mathcal{W}_T = \tilde{X}_s + \alpha ((Q_s - Q_T) \ast
+      \rho_n)
+(\cdot - x)\) with \(\tilde{X}_s = \int_T^s \Sigma_u \mathrm{d}
+      \tilde{B}_u\), which has the stated law and is independent of
+      \(\mathcal{F}_T\). By <class style="font-style: normal">(<a href="#ef:eq:Xi">5.4</a>)</class>, the sign
+      and Theorem <a href="#ef:thm:comparison">6.3</a> (with a jointly measurable version of
+      \(F_r\)), monotone convergence and Tonelli's theorem give \(Y^n_T (x) =
+      \alpha \int_T^{\infty} \int (\rho_n \ast \dot{Q}_s) (w - x)  |F_s
+| (w)
+      \mathrm{d} w \mathrm{d} s\). By Proposition <a href="#ef:prop:plane-error">9.4</a>, item 1,
+      valid under the sign by Proposition <a href="#ef:prop:Ow">18.2</a>, item 1, \(|F_s |
+      \leqslant g_s (\Phi_s)\) almost surely for almost every \(s\), hence
+      also \(\tilde{\mathbb{P}}\)-almost surely, since \(\tilde{\mathbb{P}}
+      \ll \mathbb{P}\). The forward equation and \(\dot{Q}_u F_u \leqslant 0\)
+      give \(\Phi_s \leqslant \Phi_T +\mathcal{W}_s -\mathcal{W}_T\) for \(s
+      \geqslant T\); with \(a_s = a_T e^{- \alpha^2  (Q_s - Q_T) (0) / 2}\)
+      this is \(|F_s | (w) \leqslant \lambda \alpha a_T e^{\alpha \Phi_T (w)}
+      e^{\alpha^2 
+((Q_s - Q_T) \ast \rho_n) (w - x)} \mathbb{M}_{T, s} (w)\),
+      and inserting it gives item 1.
+    </p>
+    <p>
+      <em>Kernel bounds.</em> Write \(t = T\), \(N = n^2 / t \geqslant
+      \varsigma_{\rho}^2\), \(r_{\ast} = \varsigma_{\rho} / n \leqslant t^{- 1
+      / 2}\) and \(S_j = [2^j t, 2^{j + 1} t)\); constants \(C\) depend on
+      \(\alpha, \theta, R, \| \rho \|_{\infty}\) only. The kernels \(\dot{Q}_s
+      (u) = (4 \pi s)^{- 1} e^{- m^2 / s} e^{- s |u|^2 / 4}\) and \((Q_s -
+      Q_t) (u)\) are radially nonincreasing, \((Q_s - Q_t) (0) \leqslant (4
+      \pi)^{- 1} \log (s / t)\) and \((Q_s - Q_t) (u) \leqslant C_t (u)\)
+      (Lemma <a href="#ef:lem:kernel-facts">9.1</a>). Away from the root, for \(|u| \geqslant 2 R /
+      n\), in particular for \(|u| \geqslant r_{\ast}\), every \(v\) in the
+      support of \(\rho_n\) has \(|u - v| \geqslant |u| / 2\), so \(\kappa^n_s
+      (u) \leqslant \kappa_s (u / 2) = \alpha^2  \dot{Q}_s (u / 2)
+e^{\alpha^2
+      (Q_s - Q_t) (u / 2)}\), and Lemma <a href="#ef:lem:kernels">10.1</a>, item 1, gives
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ef:eq:ex-K1"></a>\(\displaystyle \int_{S_j} \kappa_s (u /
+        2) \mathrm{d} s \leqslant C \min (2^j, 1 + 16 /
+(t|u|^2))^{\gamma}
+        e^{- 2^j t |u|^2 / 16} . \)</td>
+        <td align="right">(17.3)</td>
+      </tr>
+    </table>
+    <p>
+      For \(|u| \geqslant t^{- 1 / 2}\), summing over \(j\) with \(\sum_{j
+      \geqslant 0} e^{- 2^j z} \leqslant Ce^{- z}\) for \(z = t |u|^2 / 16
+      \geqslant 1 / 16\) gives \(\int_t^{\infty} \kappa^n_s (u) \mathrm{d} s
+      \leqslant Ce^{- t |u|^2 / 16}\). Near the root, for every \(u\),
+      \((\rho_n \ast \dot{Q}_s) (u) \leqslant \min ((4 \pi s)^{- 1}, \|
+      \rho
+\|_{\infty} n^2 s^{- 2})\) and \(((Q_s - Q_t) \ast \rho_n) (u)
+      \leqslant (4 \pi)^{- 1} \log (\min (s, n^2) / t)
++ \| \rho
+      \|_{\infty}\), so
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ef:eq:ex-K2"></a>\(\displaystyle \int_{S_j} \kappa^n_s (u)
+        \mathrm{d} s \leqslant C \min (1, N 2^{- j}) \min
+(2^j, N)^{\gamma} .
+        \)</td>
+        <td align="right">(17.4)</td>
+      </tr>
+    </table>
+    <p>
+      <em>Item 2.</em> Fix \(x\) and \(y\) with \(\mathfrak{M}=\mathfrak{M}_t
+      (y) (x) < \infty\). Split the \(w\)-integral into the inner ball
+      \(B_{\ast} = B_{r_{\ast}} (x)\), the pieces \(A_k' = \{r_{k + 1}
+      \leqslant |w - x| < r_k \} \setminus B_{\ast}\), \(r_k = 2^{- k} t^{- 1
+      / 2}\), and the cells of side \(t^{- 1 / 2}\) outside \(B_{r_0} (x)\),
+      and the \(s\)-integral into the blocks \(S_j\); by subadditivity of \(z
+      \mapsto z^{\theta}\) it suffices to bound the \(\theta\)-moment of each
+      piece, bounding on a piece \(\mathfrak{U}\) the double integral by
+      \(\sup_{\mathfrak{U}} e^{\alpha y}\) times \(\sup_{u \in \mathfrak{U}-
+      x} \int_{S_j} \kappa^n_s (u) \mathrm{d} s\) times \(\int_{\mathfrak{U}}
+      \sup_{S_j} \mathbb{M}_{t, s}\). On balls of radius at most \(t^{- 1 /
+      2}\) around \(x\), \(e^{\alpha y} \leqslant e^{1 / 64} \mathfrak{M}\),
+      and the ball lemma, Lemma <a href="#ef:lem:ball">10.2</a>, applies verbatim, the
+      fluctuation being the unmollified one. Put \(b = \theta \gamma (1 + p
+      \theta) / 2\), so that \(\theta - b = \theta \varpi > 0\). On the inner
+      ball \((tr_{\ast}^2)^{- 1} = N / \varsigma_{\rho}^2\), and by <class
+      style="font-style: normal">(<a href="#ef:eq:ex-K2">17.4</a>)</class> the block \(j\) contributes at most
+      \(C (\lambda a_t t^{- 1} \mathfrak{M})^{\theta} N^{- \theta} \min (1, N
+      2^{-
+j})^{\theta} \min (2^j, N)^b\); the sum over \(j\) is at most \(C
+      (\lambda a_t t^{- 1} \mathfrak{M})^{\theta} N^{- \theta \varpi}
+      \leqslant C
+(\lambda a_t t^{- 1} \mathfrak{M})^{\theta}\); this piece
+      contains all resolutions \(s > n^2\) at the root. On \(A_k'\), \(|u|
+      \geqslant \max (r_{k + 1}, r_{\ast})\), and <class style="font-style: normal">(<a href="#ef:eq:ex-K1">17.3</a>)</class>
+      gives \(\int_{S_j} \kappa^n_s \leqslant C \min (2^j, 4^k)^{\gamma} e^{-
+      2^j 4^{- k} /
+64}\); with the ball lemma on \(B_{r_k} (x)\) the pair
+      \((k, j)\) contributes \(C (\lambda a_t \mathfrak{M})^{\theta}  (\pi /
+      t)^{\theta} 4^{- k \theta} \min
+(2^j, 4^k)^b e^{- \theta 2^j 4^{- k} /
+      64}\), and the sum over \(j\) and \(k\) is as in the proof of Lemma <a
+      href="#ef:lem:damping">10.3</a>, at most \(C (1 - 4^{- \theta \varpi})^{- 1}  (\lambda
+      a_t t^{- 1} \mathfrak{M})^{\theta}\). On a cell \(\mathcal{Q}\) at
+      distance \(d_{\mathcal{Q}}\) Jensen's inequality and
+      \(\mathbb{E}\mathbb{M}_{t, s} = 1\) bound the moment by \((\lambda a_t
+      \sup_{\mathcal{Q}} e^{\alpha y} Ct^{- 1} e^{- td_{\mathcal{Q}}^2
+/
+      16})^{\theta}\); with \(\sup_{\mathcal{Q}} e^{\alpha y} \leqslant
+      \mathfrak{M}e^{t (d_{\mathcal{Q}} +
+\sqrt{2} t^{- 1 / 2})^2 / 64}\) and
+      \((D + \sqrt{2})^2 / 64 - D^2 / 16 \leqslant 1 / 16 - D^2 / 32\), the
+      sum over the cells is at most \(C (\lambda a_t t^{- 1}
+      \mathfrak{M})^{\theta}\). The conditional form follows by freezing
+      \(\Phi_T\), which is \(\mathcal{F}_T\)-measurable, while \(\tilde{X}\)
+      is independent of \(\mathcal{F}_T\).
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>Item 3.</em> By \(\min (1, z) \leqslant z^{\theta}\) and items 1 and
+      2, the left side is at most \(K''  (\lambda a_T T^{- 1})^{\theta} 
+      \tilde{\mathbb{E}} [\mathfrak{M}_T
+(\Phi_T) (x)^{\theta}]\). Now
+      \(\Phi_T \leqslant \mathcal{W}_T\) (Theorem <a href="#ef:thm:comparison">6.3</a>), and under
+      \(\tilde{\mathbb{P}}\), \(\mathcal{W}_T = \hat{X}_T + \alpha (Q_T \ast
+      \rho_n) (\cdot - x)\) with \(\hat{X}_T\) of law \(\mu^{Q_T}\) and \(Q_T
+      \ast \rho_n \leqslant Q_T (0)\), so \(\mathfrak{M}_T (\Phi_T) \leqslant
+      e^{\alpha^2 Q_T (0)} \mathfrak{M}_T
+(\hat{X}_T)\). The cell argument of
+      the proof of Lemma <a href="#ef:lem:ex-tail">15.3</a> gives \(\mathbb{E}\mathfrak{M}_T
+      (\hat{X}_T)^{\theta} \leqslant Ce^{\theta^2 \alpha^2
+Q_T (0) / 2}\), and
+      with \(a_T = e^{- \alpha^2 Q_T (0) / 2}\) and \(Q_T (0) \leqslant (4
+      \pi)^{- 1}  (\log (T / m^2) + 1)\) for \(T \geqslant m^2\), the bound is
+      \(C (\lambda / T)^{\theta} e^{\theta (1 + \theta) \alpha^2 Q_T (0) /
+      2}
+\leqslant C (\lambda / m^2)^{\theta}  (T / m^2)^{- \theta
+      \varpi_0}\), uniformly in \(x\) and \(n \geqslant \varsigma_{\rho} 
+      \sqrt{T}\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">17.7</class>.
+        </strong><i><class style="font-style: normal"><strong>(Hypothesis <a href="#ef:hyp:DS">6.1</a> in the
+        whole range) </strong></class><a id="ef:prop:ex-above"></a>Let \(0 < \alpha^2 < 8 \pi\)
+        and \(\nu\) as in Proposition <a href="#ef:prop:ex-ds">17.3</a>. Then \(\nu\)
+        satisfies Hypothesis <a href="#ef:hyp:DS">6.1</a> for every mollifier \(\rho\),
+        with \(\ell_h (\mathfrak{G}) =\mathbb{E} [\mathfrak{G} \langle h,
+        \mathfrak{F}
+\rangle] = \ell^{\nu}_h (\mathfrak{G})\).</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Reduce to \(\mathfrak{G} \geqslant 0\)
+      bounded and \(h \geqslant 0\), as in the proof of Proposition <a href="#ef:prop:ex-below">17.5</a>;
+      the upper half is Lemma <a href="#ef:lem:ex-upper">17.4</a>. For the lower half write
+      \(e^{\alpha \rho_n \ast \Xi} = e^{\alpha \rho_n \ast \Xi_T} e^{-
+      Y^n_T}
+\geqslant e^{\alpha \rho_n \ast \Xi_T} - \min (1, Y^n_T)\), using
+      \(e^{\alpha \rho_n \ast \Xi_T} \leqslant 1\). By Tonelli's theorem and
+      Lemma <a href="#ef:lem:ex-palm">17.6</a>, item 3, for \(n \geqslant \varsigma_{\rho} 
+      \sqrt{T}\),
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} [\mathfrak{G}X_n] \geqslant \mathbb{E}
+      [\mathfrak{G} \langle
+(\rho_n \ast h) e^{\alpha \rho_n \ast \Xi_T},
+      \mathcal{M}_n \rangle] -
+\|\mathfrak{G}\|_{\infty}  \int h \cdot C_2  (T
+      / m^2)^{- \theta \varpi_0} .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Take \(\liminf_n\): the first term converges as in the proof of Lemma <a
+      href="#ef:lem:ex-upper">17.4</a>. Then let \(T \to \infty\), by dominated convergence.
+      With the upper half, \(\lim_n \mathbb{E} [\mathfrak{G}X_n] =\mathbb{E}
+      [\mathfrak{G}X]\); the exponential moments are <class style="font-style: normal">(<a href="#ef:eq:ex-mollified">17.1</a>)</class>,
+      and Proposition <a href="#ef:prop:ex-ds">17.3</a> identifies the limit with
+      \(\ell^{\nu}\). The restriction \(n \geqslant \varsigma_{\rho} 
+      \sqrt{T}\) is harmless, since \(n \to \infty\) first at fixed
+      \(T\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The rooting is at a point charged by the mollified chaos, over all
+      scales: the Palm rooting that the heuristic after Conjecture <a href="#ef:conj:damping">11.5</a>
+      identifies as the difficulty for Hypothesis <a href="#ef:hyp:I">8.2</a>. Only the
+      bounded quantity \(\min (1, Y)\) of the tail \(\Xi_T - \Xi\) is needed,
+      not \(| \Xi |\), and the free-field fractional moment suffices for it.
+      Only the root carries the mollifier: the field and the fluctuation are
+      unmollified, so the ball lemma of the plane applies unchanged.
+    </p>
+    <h2 id="auto-51"><a id="ef:sec:ex-class"></a>18<span style="margin-left: 1em"></span>The class \(\mathcal{O}_w\),
+    existence and convergence<span style="margin-left: 1em"></span></h2>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Definition <class style="font-style: normal">18.1</class>. </strong><i><a
+        id="ef:def:Ow"></a>The class \(\mathcal{O}_w\) consists of the
+        translation-invariant probability measures \(\nu\) on \(\mathcal{S}'
+        (\mathbb{R}^2)\) satisfying Hypothesis <a href="#ef:hyp:M">2.2</a>, the sign
+        condition (S): \(F_t \leqslant 0\) for every \(t > 0\), and the
+        observable equation <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>.</i>
+      </p>
+    </div>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">18.2</class>.
+        </strong><i><class style="font-style: normal"><strong>(The uniqueness theory in
+        \(\mathcal{O}_w\)) </strong></class><a id="ef:prop:Ow"></a>Let \(0 < \alpha^2 < 8
+        \pi\).</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              Theorem <a href="#ef:thm:comparison">6.3</a>, items 2 and 3, Lemma <a href="#ef:lem:germ">7.1</a>,
+              Theorem <a href="#ef:thm:matching">7.3</a> (the equivalence of items 1 and 2),
+              Proposition <a href="#ef:prop:coupling">8.1</a>, Lemma <a href="#ef:lem:L2">8.3</a>, Theorem <a
+              href="#ef:thm:unique">8.5</a>, Lemma <a href="#ef:lem:germ-flow">9.2</a>, Proposition <a href="#ef:prop:plane-error">9.4</a>,
+              Proposition <a href="#ef:prop:tree">9.7</a>, Lemma <a href="#ef:lem:damping">10.3</a>, Theorem
+              <a href="#ef:thm:plane-sandwich">11.1</a> and Corollaries <a href="#ef:cor:plane-forecast">11.2</a> and <a href="#ef:cor:local">11.4</a>
+              hold with Hypothesis <a href="#ef:hyp:DS">6.1</a> replaced by (S).
+            </p>
+          </li>
+          <li>
+            <p>
+              The observable class (Hypotheses <a href="#ef:hyp:M">2.2</a> and <a href="#ef:hyp:DS">6.1</a>
+              and <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>) is contained in
+              \(\mathcal{O}_w\).
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\mathcal{O}_w\) equals the observable class, and every member
+              satisfies Hypothesis <a href="#ef:hyp:DS">6.1</a> for every mollifier.
+            </p>
+          </li>
+          <li>
+            <p>
+              There is at most one \(\nu \in \mathcal{O}_w\).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong><em>Item 1.</em> In the listed results
+      Hypothesis <a href="#ef:hyp:DS">6.1</a> enters only through Theorem <a href="#ef:thm:comparison">6.3</a>,
+      whose items 2 and 3 follow from item 1, which is (S). Lemma <a href="#ef:lem:germ">7.1</a>
+      uses Theorem <a href="#ef:thm:comparison">6.3</a> and Lemma <a href="#ef:lem:chaos">5.5</a>; the
+      equivalence of items 1 and 2 in Theorem <a href="#ef:thm:matching">7.3</a> uses Lemma <a
+      href="#ef:lem:germ">7.1</a> and Proposition <a href="#ef:prop:martingale">5.3</a>, while its item 3
+      involves the regularized force and is not claimed; Proposition <a href="#ef:prop:coupling">8.1</a>
+      uses Hypothesis <a href="#ef:hyp:M">2.2</a> only; Lemma <a href="#ef:lem:L2">8.3</a> uses
+      <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>, <class style="font-style: normal">(<a href="#ef:eq:chaos-forecast">5.6</a>)</class>
+      and the sign; Theorem <a href="#ef:thm:unique">8.5</a> uses Proposition <a href="#ef:prop:coupling">8.1</a>,
+      Theorem <a href="#ef:thm:comparison">6.3</a>, Lemma <a href="#ef:lem:chaos">5.5</a>, <class style="font-style: normal">(<a
+      href="#ef:eq:obs">7.4</a>)</class> and Hypothesis <a href="#ef:hyp:I">8.2</a>, and its
+      mollifiers play no role; the results of Part <a href="#part:plane">V</a> use the
+      sign, <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> through Proposition <a
+      href="#ef:prop:plane-error">9.4</a> and the forward equation. <em>Item 2</em> is Theorem <a
+      href="#ef:thm:comparison">6.3</a>, item 1. <em>Item 3</em> is Proposition <a href="#ef:prop:ex-above">17.7</a>
+      with item 2. <em>Item 4</em> is Theorem <a href="#ef:thm:unique-noint">8.10</a>. Since
+      \(\mathcal{O}_w\) equals the observable class, the results that use the
+      regularized force, such as <class style="font-style: normal">(<a href="#ef:eq:terminal-DS">6.4</a>)</class>,
+      Theorem <a href="#ef:thm:matching">7.3</a>, item 3, and Corollary <a href="#ef:cor:unique">8.6</a>, also
+      hold in \(\mathcal{O}_w\); Theorem <a href="#ef:thm:dpd">7.5</a> still needs
+      Hypothesis <a href="#ef:hyp:R">7.4</a>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">18.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(Existence in \(\mathcal{O}_w\)) </strong></class><a
+        id="ef:thm:existence"></a>Let \(m > 0\), \(\lambda > 0\) and \(0 < \alpha^2 < 8 \pi\).
+        The family \(\{ \tilde{\nu}_L \}\) is tight on \(\mathcal{H}^{- s}_q\)
+        for all \(s > 0\), \(q > 1\), and every limit point \(\nu\) lies in
+        \(\mathcal{O}_w\). Moreover:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\mathbb{E} \| \varphi \|_{\mathcal{H}^{- s}_q}^2 < \infty\),
+              \(| \Xi | \leqslant P\), \(\sup_x \mathbb{E} \Xi (x)^2 \leqslant
+              \mathcal{K}\), and \(- \lambda \alpha / m^2 \leqslant
+              \bar{\varphi} < 0\); in particular \(\nu \neq \mu^C\);
+            </p>
+          </li>
+          <li>
+            <p>
+              \(0 \leqslant \mathbb{E}\mathfrak{e}_T (0) \leqslant C_1 T^{-
+              \theta \varpi_0}\) for \(T \geqslant m^2\), and the force
+              sandwich <class style="font-style: normal">(<a href="#ef:eq:plane-sandwich">11.1</a>)</class> and the local
+              decay of Corollary <a href="#ef:cor:local">11.4</a> hold;
+            </p>
+          </li>
+          <li>
+            <p>
+              the averaged Dyson&ndash;Schwinger equation of Proposition <a
+              href="#ef:prop:ex-ds">17.3</a> holds, and Nelson's noise is convexly dominated
+              by \(N (0, \mathcal{R}_t)\) and satisfies the field equation at
+              every resolution (Proposition <a href="#ef:prop:nelson">15.5</a>);
+            </p>
+          </li>
+          <li>
+            <p>
+              \(\nu\) satisfies Hypothesis <a href="#ef:hyp:DS">6.1</a> for every
+              mollifier, hence lies in the observable class; if \(\alpha^2 < 4
+              \pi\) it also satisfies Hypothesis <a href="#ef:hyp:I">8.2</a> (Lemma <a
+              href="#ef:lem:L2">8.3</a>).
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Lemma <a href="#ef:lem:ex-tight">16.2</a> gives tightness,
+      translation invariance and Hypothesis <a href="#ef:hyp:M">2.2</a>; Theorem <a href="#ef:thm:ex-sign">17.1</a>
+      gives (S) and the bounds of item 1 except the strict sign; Theorem <a
+      href="#ef:thm:ex-obs">17.2</a> gives <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class> and the
+      mean bound of item 2, so \(\nu \in \mathcal{O}_w\). The sandwich and its
+      local decay follow by Proposition <a href="#ef:prop:Ow">18.2</a>, item 1. Items 3 and
+      4 are Propositions <a href="#ef:prop:ex-ds">17.3</a>, <a href="#ef:prop:nelson">15.5</a> and <a href="#ef:prop:ex-above">17.7</a>.
+    </p>
+    <p style="margin-bottom: 1em">
+      <em>The strict sign,</em> which uses the observable equation. Suppose
+      \(\bar{\varphi} = 0\). Then \(\mathbb{E} \langle h, F_t \rangle = m^2 
+      \bar{\varphi}  \int h = 0\) with \(F_t \leqslant 0\), so \(F \equiv 0\),
+      \(\Xi \equiv 0\) and \(\varphi =\mathcal{W}\). Then \(\mathfrak{F}= -
+      \lambda \alpha \mathcal{M}\), and <class style="font-style: normal">(<a href="#ef:eq:obs">7.4</a>)</class>
+      with <class style="font-style: normal">(<a href="#ef:eq:chaos-forecast">5.6</a>)</class> gives \(F_t = - \lambda
+      \alpha a_t e^{\alpha \mathcal{W}_t} \mathrm{d} x \neq 0\), a
+      contradiction.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">18.4</class>. </strong><i><class
+        style="font-style: normal"><strong>(Existence, uniqueness and convergence of the whole
+        family) </strong></class><a id="ef:thm:convergence"></a>Let \(m > 0\), \(\lambda > 0\) and
+        \(0 < \alpha^2 < 8 \pi\). There is a unique translation-invariant
+        probability measure \(\nu\) on \(\mathcal{S}' (\mathbb{R}^2)\)
+        satisfying Hypothesis <a href="#ef:hyp:M">2.2</a>, the sign \(F_t \leqslant 0\)
+        for every \(t > 0\) and the observable equation <class style="font-style: normal">(<a
+        href="#ef:eq:obs">7.4</a>)</class>; equivalently, Hypotheses <a href="#ef:hyp:M">2.2</a> and
+        <a href="#ef:hyp:DS">6.1</a> (for every, or for some, mollifier) and <class style="font-style: normal">(<a
+        href="#ef:eq:obs">7.4</a>)</class>: \(\mathcal{O}_w = \{\nu\}\). Moreover:</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><ol>
+          <li>
+            <p>
+              \(\tilde{\nu}_L \to \nu\) weakly on \(\mathcal{H}^{- s}_q\) as
+              \(L \to \infty\), for every \(s > 0\) and \(q > 1\), without
+              passing to subsequences;
+            </p>
+          </li>
+          <li>
+            <p>
+              the joint laws of \((\tilde{\varphi}_L, \tilde{\Phi}^L_{\tau_1},
+              \ldots, \tilde{\Phi}^L_{\tau_j})\) converge to those of the
+              filtering of \(\nu\);
+            </p>
+          </li>
+          <li>
+            <p>
+              for bounded continuous functions \(\xi\) of finitely many
+              pairings of the past with compactly supported tests, and smooth
+              compactly supported \(h\), \(\mathbb{E}_L [\xi \langle
+              \mathcal{P}_L h, F^L_t \rangle] \to \mathbb{E}_{\nu}
+[\xi
+              \langle h, F_t \rangle]\), and the means converge.
+            </p>
+          </li>
+        </ol></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Existence: Theorem <a href="#ef:thm:existence">18.3</a>.
+      Uniqueness: Theorem <a href="#ef:thm:unique-noint">8.10</a>; the equivalence of the two
+      descriptions is Proposition <a href="#ef:prop:Ow">18.2</a>, items 2 and 3.
+      Convergence: every sequence \(L_k \to \infty\) has a subsequence along
+      which \(\tilde{\nu}_{L_k}\) converges (Lemma <a href="#ef:lem:ex-tight">16.2</a>); the
+      limit lies in the class, so it is \(\nu\), and a tight family whose
+      limit points coincide converges. Items 2 and 3 follow from Lemma <a
+      href="#ef:lem:ex-joint">16.3</a> and Proposition <a href="#ef:prop:ex-pass">16.4</a>, along arbitrary
+      sequences.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-52"></a>
+      </div>
+      <h5>Remarks.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Uniqueness here is within the class: it does not say that the measure
+        of Albeverio and H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>], built in
+        Dirichlet boxes with correlation inequalities, is \(\nu\). The boxes
+        are not stationary, so the arguments above do not apply as they stand,
+        and the identification is open. Convergence of higher Schwinger
+        functions needs moments of order larger than two, uniform in \(L\); a
+        multiple-integral computation as in Lemma <a href="#ef:lem:coulomb">15.1</a> is
+        expected to give \(\mathbb{E}P (x)^p < \infty\) for \(p < 1 + 8 \pi /
+        \alpha^2\), but this is not checked; we claim only convergence in law
+        and of first moments. Hypothesis <a href="#ef:hyp:I">8.2</a> is not needed for
+        uniqueness or convergence (Theorem <a href="#ef:thm:unique-noint">8.10</a>); for \(\alpha^2
+        \geqslant 4 \pi\) it remains an open regularity property of \(\nu\).
+        No statement is made about Dobrushin&ndash;Lanford&ndash;Ruelle states
+        outside the class.
+      </div>
+    </p>
+    <p>
+      <a id="auto-53"></a><strong><font style="font-size: 200%">VIII<span style="margin-left: 1em"></span>Scale of
       regularity and open problems<span style="margin-left: 1em"></span></font></strong><a id="part:open"></a>
     </p>
-    <h2 id="auto-41"><a id="ef:sec:scale"></a>15<span style="margin-left: 1em"></span>A scale of regularity<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-54"><a id="ef:sec:scale"></a>19<span style="margin-left: 1em"></span>A scale of regularity<span style="margin-left: 1em"></span></h2>
     <p>
       The hypotheses of the theory can be read as positions in the scale of
       regularity defined by the filtering, as the heat semigroup defines the
@@ -4764,7 +6705,9 @@ Y^{\natural})}\), the error <class
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
             the scale potential is integrable against the chaos of the
             innovation: an energy condition, which makes the terminal pairing
-            of two solutions finite; automatic below \(4 \pi\) (Lemma <a href="#ef:lem:L2">8.3</a>)
+            of two solutions finite in the first uniqueness proof; automatic
+            below \(4 \pi\) (Lemma <a href="#ef:lem:L2">8.3</a>), not needed for
+            uniqueness (Theorem <a href="#ef:thm:unique-noint">8.10</a>)
           </div></td>
         </tr><tr>
           <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
@@ -4799,15 +6742,25 @@ Y^{\natural})}\), the error <class
             href="#ef:sec:uvs">14</a>)
           </div></td>
         </tr><tr>
-          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; vertical-align: top"><div align="left">
             rooted damping <class style="font-style: normal">(<a href="#ef:eq:fk">9.6</a>)</class>
           </div></td>
-          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; vertical-align: top"><div align="left">
             the force seen at a rooted point kills the germ along the
             resolution; its fractional moment reaches the whole subcritical
             range, and on the plane the force of every measure of the
             observable class is the germ of the observation up to a relative
             error \(\varepsilon_t\) (Sections <a href="#ef:sec:error">9</a>&ndash;<a href="#ef:sec:sandwich">11</a>)
+          </div></td>
+        </tr><tr>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 32%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+            class \(\mathcal{O}_w\)
+          </div></td>
+          <td style="text-align: center; vertical-align: middle; padding-left: 0.6em; padding-right: 0.6em; padding-top: 0.45em; padding-bottom: 0.45em; text-align: left; width: 62%; border-bottom: 1px solid; vertical-align: top"><div align="left">
+            the moments, the sign of the force and the observable equation: it
+            equals the observable class and has exactly one element, the limit
+            of the torus measures, for every \(\alpha^2 < 8 \pi\) (Theorems <a
+            href="#ef:thm:unique-noint">8.10</a> and <a href="#ef:thm:convergence">18.4</a>)
           </div></td>
         </tr></tbody>
       </table></font>
@@ -4823,49 +6776,41 @@ Y^{\natural})}\), the error <class
       \(|\mathfrak{F}| \leqslant \lambda \alpha \mathcal{M}\) of the terminal
       force by the chaos of a free field, at every coupling.
     </p>
-    <h2 id="auto-42"><a id="ef:sec:open"></a>16<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-55"><a id="ef:sec:open"></a>20<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
     <ol>
       <li>
         <p>
-          <strong>Existence in the class.</strong> We do not show that the
-          class of Corollary <a href="#ef:cor:unique">8.6</a> is nonempty. The natural
-          candidate is the infinite-volume measure of Albeverio and
-          H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>]. Heuristically its scale
-          potential is a superposition of logarithmic potentials of measures
-          dominated by the forecasts of the chaos, and the logarithmic
-          potential of the chaos is continuous in the whole subcritical range,
-          since the chaos gives mass at most \(Cr^{\theta}\), \(\theta > 0\),
-          to every ball of radius \(r\); this suggests Hypothesis <a href="#ef:hyp:R">7.4</a>
-          for \(\alpha^2 < 8 \pi\), but it is not proved here. Below \(4
-          \pi\), Hypothesis <a href="#ef:hyp:I">8.2</a> is then automatic (Lemma <a href="#ef:lem:L2">8.3</a>).
-          A construction in the language of this note would solve the FBSDE
-          <class style="font-style: normal">(<a href="#ef:eq:fbsde">7.5</a>)</class> directly, with the bare
-          germ as reference force.
+          <strong>Continuity of the scale potential.</strong> Existence and
+          uniqueness do not need Hypothesis <a href="#ef:hyp:R">7.4</a>: the limit of the
+          torus measures satisfies the observable equation and Hypothesis <a
+          href="#ef:hyp:DS">6.1</a> for every mollifier (Theorem <a href="#ef:thm:convergence">18.4</a>).
+          Whether its scale potential is continuous is open. Continuity of
+          \(\Xi\) is the sufficient condition of Theorem <a href="#ef:thm:dpd">7.5</a> for
+          the pathwise (\(L^1\)) convergence \(F_n (\varphi) \to
+          \mathfrak{F}\). In the class, the identification of \(e^{\alpha \Xi}
+          \mathcal{M}\) with the limit of the mollified Wick exponentials
+          holds after the average, for every mollifier (Proposition <a href="#ef:prop:ex-above">17.7</a>).
+          What remains open without Hypothesis <a href="#ef:hyp:R">7.4</a> is the
+          pathwise convergence, a question about the product of the chaos with
+          a semicontinuous function, and about the convergence of the
+          mollified potentials \(\rho_n \ast \Xi\) on the support of the
+          chaos, a Lebesgue-null set. For the limit Theorem <a href="#ef:thm:ex-sign">17.1</a>
+          gives \(\Xi \in L^2_{\operatorname{loc}}\) almost surely, which is
+          not enough for Hypothesis <a href="#ef:hyp:R">7.4</a>.
         </p>
       </li>
       <li>
         <p>
-          <strong>Removing the regularity hypothesis.</strong> By Theorem <a
-          href="#ef:thm:matching">7.3</a>, the Dyson&ndash;Schwinger equation gives the
-          observable equation as soon as the regularized force matches the
-          bare germ against observables of fixed scales. Continuity of \(\Xi\)
-          is a sufficient condition. Without it, the identification of
-          \(e^{\alpha \Xi} \mathcal{M}\) with the limit of the mollified Wick
-          exponentials is a question about the product of the chaos with a
-          semicontinuous function, and about the convergence of the mollified
-          potentials \(\rho_n \ast \Xi\) on the support of the chaos, a
-          Lebesgue-null set.
-        </p>
-      </li>
-      <li>
-        <p>
-          <strong>The range \(4 \pi \leqslant \alpha^2 < 8 \pi\).</strong> The
-          comparison principle, the matching theorem, the monotone uniqueness
-          and the force sandwich on the plane hold in the whole subcritical
-          range of the chaos. The integrability Hypothesis <a href="#ef:hyp:I">8.2</a> is
-          proved below \(4 \pi\) from the observable equation; above, the
-          bound of Lemma <a href="#ef:lem:L2">8.3</a> diverges. Conjecture <a href="#ef:conj:damping">11.5</a>
-          proposes that the damping makes Hypothesis <a href="#ef:hyp:I">8.2</a>
+          <strong>Hypothesis <a href="#ef:hyp:I">8.2</a> above \(4 \pi\).</strong> The
+          comparison principle, the matching theorem, the monotone uniqueness,
+          the existence and the force sandwich on the plane hold in the whole
+          subcritical range of the chaos. The integrability Hypothesis <a
+          href="#ef:hyp:I">8.2</a> is proved below \(4 \pi\) from the observable
+          equation; above, the bound of Lemma <a href="#ef:lem:L2">8.3</a> diverges, and
+          the Coulomb domination cannot give it (Section <a href="#ef:sec:no-integrability">8.1</a>). It
+          is no longer needed for uniqueness or convergence (Theorem <a href="#ef:thm:unique-noint">8.10</a>):
+          it is a regularity question about the unique measure. Conjecture <a
+          href="#ef:conj:damping">11.5</a> proposes that the damping makes Hypothesis <a href="#ef:hyp:I">8.2</a>
           automatic in the whole range; the missing input is a Harnack-type
           oscillation bound for the scale potential.
         </p>
@@ -4883,9 +6828,10 @@ Y^{\natural})}\), the error <class
           given the observation at scale \(t\) is the fine-scale Gibbs
           measure. At large \(t\) the fine-scale theory has covariance
           \(C_t\), of range \(t^{- 1 / 2}\), so this is a question about a
-          strongly massive model. The force sandwich of Theorem <a href="#ef:thm:plane-sandwich">11.1</a>
-          does not give it: two members of the observable class have forces
-          that agree only up to the relative error \(\varepsilon_t\).
+          strongly massive model. Uniqueness on the plane no longer needs it,
+          but it would give a finite-scale description of the force of the
+          unique measure. The force sandwich of Theorem <a href="#ef:thm:plane-sandwich">11.1</a> does
+          not give it.
         </p>
       </li>
       <li>
@@ -4924,16 +6870,28 @@ Y^{\natural})}\), the error <class
       </li>
       <li>
         <p>
-          <strong>Beyond translation invariance.</strong> The coupling uses
-          joint stationarity to reduce the terminal pairing to a density per
-          unit volume. A version for measures that are not translation
-          invariant, in the spirit of the Dobrushin&ndash;Lanford&ndash;Ruelle
-          uniqueness question, would need a localized form of the energy
-          identity.
+          <strong>Identification and higher moments.</strong> Whether the
+          measure of Albeverio and H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>],
+          built in Dirichlet boxes, coincides with the limit of Theorem <a
+          href="#ef:thm:convergence">18.4</a> is open; the boxes are not stationary. Convergence of
+          higher Schwinger functions needs moments of order larger than two
+          uniform in the volume, expected from \(\mathbb{E}P (x)^p < \infty\)
+          for \(p < 1 + 8 \pi / \alpha^2\), which is not checked.
+        </p>
+      </li>
+      <li>
+        <p>
+          <strong>Beyond translation invariance.</strong> No statement is made
+          about Dobrushin&ndash;Lanford&ndash;Ruelle states outside the class.
+          The coupling uses joint stationarity to reduce the terminal pairing
+          to a density per unit volume. A version for measures that are not
+          translation invariant, in the spirit of the
+          Dobrushin&ndash;Lanford&ndash;Ruelle uniqueness question, would need
+          a localized form of the energy identity.
         </p>
       </li>
     </ol>
-    <h2 id="auto-43">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-56">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>

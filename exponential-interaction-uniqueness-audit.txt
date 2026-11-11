@@ -271,3 +271,10 @@ with D V_t is nonnegative, so that with the force is nonpositive;
 Proposition 11.6: infinite for the renormalized interaction when
 alpha^2 >= 4 pi. Also: the a priori bound is (10.3) (two mentions in
 addenda A4 corrected).
+
+Addendum A7 (11 November 2026): pointers to the companion account
+exponential-full-space.tm, where existence on the plane and uniqueness
+without Hypothesis 7.2 are proved (its audit A2). Updated: abstract,
+"What is proved and what is imported", the paragraph after Conjecture
+11.16 (the conjecture is now a regularity statement), open items 1 and 3.
+No change to the mathematics of this account.

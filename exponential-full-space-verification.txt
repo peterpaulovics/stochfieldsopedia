@@ -18,3 +18,14 @@ Verification record: The massive exponential field in full space
 SHA256:
   exponential-full-space.tm  b8f1f094b0bf3179fb33197a6ee233bd81ea513d2486cfba916cafaeda794692
   exponential-full-space.pdf edb84750c53d632c98530bfc46ff39961bb6cf83ab88a629d8ee5b206d9ce81b
+
+Addendum (11 November 2026, after audit A2).
+- Checks: no <leq>/<geq>; scan.py, around_pairs.py, nbsp.py clean; three
+  typesetting passes, last two identical, no ?? or [?]; 51 pages; changed
+  pages inspected.
+- HTML: 3011 formulas render (mathjax-check, no errors); no empty
+  formulas; no dead internal links; links to other pages resolve.
+
+SHA256:
+  exponential-full-space.tm  c37f413cad6c0f2370338509f536ef52b6a7faad105a3904a46d54bbb194ec23
+  exponential-full-space.pdf cf93061e98baa0f75557461b38ff6ade25dde81193ad54f43d2d4c26b96757ca
