@@ -270,7 +270,7 @@
   bilinear form, defined almost surely for each pair of tests.
 
   <paragraph|Observables>Observables, germs and local observables are those
-  of<nbsp><cite|BCG26> (Definitions<nbsp>1 and<nbsp>6), recalled
+  of<nbsp><cite|BCG26> (Definitions<nbsp>1 and<nbsp>14), recalled
   in<nbsp><cite|TSF>, Section<nbsp>2. The free field has exactly caloric
   germs (<cite|TSF>, Example<nbsp>2.2), among which the one we need.
 
@@ -581,7 +581,7 @@
     is missing. For the noise of the field equation at every resolution,
     Nelson's noise observable is dominated in the convex order by a Gaussian,
     uniformly in the interaction (<cite|BCG26>,
-    Proposition<nbsp>26;<nbsp><cite|CQFT>, Lecture<nbsp>5,
+    Proposition<nbsp>31;<nbsp><cite|CQFT>, Lecture<nbsp>5,
     Proposition<nbsp>9.6). At coarse scales a coercivity estimate of the
     force is missing; the energy identity of the synchronous coupling
     (<hlink|[REG, (11.1)]|sine-gordon-regularity.tm#rg:eq:coupling>) is used
@@ -691,8 +691,9 @@
 
   <\bib-list|BCG26>
     <bibitem*|BCG26><label|bib-BCG26> I. Bailleul, I. Chevyrev and M.
-    Gubinelli, <em|Stochastic observables and Wilson\UItô diffusions>, in
-    preparation.
+    Gubinelli, <em|Stochastic observables and Wilson\UItô diffusions: the
+    filtering picture>, in preparation (numbering of the version of 11
+    November 2026).
 
     <bibitem*|CQFT><label|bib-CQFT> M. Gubinelli, <em|A constructive
     introduction to quantum field theory>, SISSA lecture notes, 2026,

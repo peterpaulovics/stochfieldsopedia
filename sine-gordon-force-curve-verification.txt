@@ -28,6 +28,13 @@ Verification record: sine-gordon-force-curve.tm
   formulas, no dead links. index.tm unchanged (numbers of the cited
   Proposition 5.1 unchanged).
 
+11 November 2026 (citations of [BCG26]).
+- [BCG26] now cited in the numbering of the reorganised WIDE paper
+  (WIDE-filter.tm, v61), as in the general note: Definitions 1 and 14
+  (were 1 and 6), Proposition 31 (was 26); bibliography entry updated.
+  Three passes, no unresolved references; HTML rebuilt, mathjax-check
+  clean, no dead links.
+
 SHA256:
-  b91b952da1b98cccecb20d5fdfd5f9f426264a3889b449e7501c60a1f68a58b3  sine-gordon-force-curve.tm
-  4dd8570ffe8ea1ec018be7bb54deab0a73870c25a1a984f15f73c63dd3cf4a36  sine-gordon-force-curve.pdf
+  0e0d5982d0219aa5e08e2574a308c15da2dc1a2506c6cdaf0434eb6f87681da0  sine-gordon-force-curve.tm
+  2193c5a7e8828e4a8e1e31309c8f9635ded3d90d9633cc566afa5e1719fe38f1  sine-gordon-force-curve.pdf
