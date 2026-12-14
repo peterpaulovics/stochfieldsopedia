@@ -39,7 +39,10 @@ The accounts consolidate sources in the sibling repository
 [ai-stochfields](https://github.com/mgubi/ai-stochfields), cloned locally as
 `../ai-stochfields/`. Its README indexes the accounts with their scope.
 
-PDFs and the HTML edition are generated, not committed (`.gitignore`).
+PDFs are generated, not committed (`.gitignore`). The HTML edition is
+committed in `html/` and published at
+<https://stochfields.github.io/stochfieldsopedia/> by the workflow
+`.github/workflows/pages.yml` on every push to `main` that changes `html/`.
 
 ## Requirements
 
