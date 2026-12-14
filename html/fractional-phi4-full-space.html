@@ -3,7 +3,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
     <title>The massive fractional quartic field in full space</title>
-    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <style type="text/css">
       body { text-align: justify } h5 { display: inline; padding-right: 1em }
       h6 { display: inline; padding-right: 1em } table { border-collapse:
@@ -72,17 +72,19 @@
         strictly subcritical range \(3 / 4 < \sigma \leqslant 1\). The
         construction begins with normalized lattice laws and ends with
         translation-invariant full-space subsequential limits with quartic
-        exponential moments. The proof retains a globally flowing cubic,
-        subtracts local quadratic divergences by a finite recursion, and
-        controls the error under the exact interacting law; weighted elliptic
-        estimates make the bounds uniform in volume. On a fixed torus the
-        whole lattice sequence converges, and the limit has quartic
-        exponential Sobolev bounds at the Gaussian threshold. The limits
-        satisfy tested field equations at every scale. The model and the main
-        theorem come first; the stochastic representation, the tools and the
-        intermediate results are then stated, and the proofs follow in
-        separate modules. The notation follows the mass-scale and forecast
-        conventions of Lectures 4&ndash;6.</font>
+        exponential moments. Every nonzero smooth compactly supported test has
+        positive variance, so all these limits are non-Gaussian. The proof
+        retains a globally flowing cubic, subtracts local quadratic
+        divergences by a finite recursion, and controls the error under the
+        exact interacting law; weighted elliptic estimates make the bounds
+        uniform in volume. On a fixed torus the whole lattice sequence
+        converges, and the limit has quartic exponential Sobolev bounds at the
+        Gaussian threshold. The limits satisfy tested field equations at every
+        scale. The model and the main theorem come first; the stochastic
+        representation, the tools and the intermediate results are then
+        stated, and the proofs follow in separate modules. The notation
+        follows the mass-scale and forecast conventions of Lectures
+        4&ndash;6.</font>
       </p>
     </div>
     <div class="max-toc">
@@ -248,31 +250,31 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">15<span style="margin-left: 1em"></span>Proofs of the integrability
-        estimates</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-41">38</a>
+        estimates</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-41">39</a>
       </p>
       <p>
         15.1<span style="margin-left: 1em"></span>Sources and quartic exponential tails <span
-        style="margin-left: 5mm"></span> <a href="#auto-42">38</a>
+        style="margin-left: 5mm"></span> <a href="#auto-42">39</a>
       </p>
       <p>
         15.2<span style="margin-left: 1em"></span>Quartic tails from the Laplace bound <span
-        style="margin-left: 5mm"></span> <a href="#auto-43">39</a>
+        style="margin-left: 5mm"></span> <a href="#auto-43">40</a>
       </p>
       <p>
         15.3<span style="margin-left: 1em"></span>Spatial norms <span style="margin-left: 5mm"></span> <a href="#auto-44">40</a>
       </p>
       <p>
-        15.4<span style="margin-left: 1em"></span>Quadratic tilts <span style="margin-left: 5mm"></span> <a href="#auto-45">41</a>
+        15.4<span style="margin-left: 1em"></span>Quadratic tilts <span style="margin-left: 5mm"></span> <a href="#auto-45">42</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">16<span style="margin-left: 1em"></span>Proofs of the field
         equations</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-46">45</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">Provenance</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-47">49</a>
+        <b><font color="#8c1c13">Provenance</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-47">50</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-48">49</a>
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-48">50</a>
       </p>
     </div>
     <p>
@@ -405,8 +407,10 @@
         </p>
         <p>
           <i>The corresponding local Sobolev bound holds for \(\rho > 3 / 4\).
-          The laws satisfy the local scale equations and the combined
-          renormalized endpoint equation of Proposition <a href="#prop:tested-eom">10.5</a>.</i>
+          For every nonzero such \(f\), \(\mathbb{E}_{\nu} | \varphi (f) |^2 >
+          0\). In particular every limit is non-Gaussian. The laws satisfy the
+          local scale equations and the combined renormalized endpoint
+          equation of Proposition <a href="#prop:tested-eom">10.5</a>.</i>
         </p>
         <p style="margin-bottom: 1em">
           <i>On a fixed torus the entire prescribed ultraviolet sequence
@@ -958,11 +962,13 @@ f_q^c (\Phi_q), \qquad Z_q = \psi_q - Y_q =
       </div>
       <h5>Goals and strategy for the approximate force.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
-        The tree force is globally Lipschitz <class style="font-style: normal">(<a href="#eq:tree-global">6.3</a>)</class>,
-        its Hessian is the positive resolvent \(G_q\) dominated by \(C_q\),
-        and its defect in the force equation is pure diffusion <class style="font-style: normal">(<a
-        href="#eq:tree-defect">6.4</a>)</class>. Relative to the natural size \(r_q / q\) of a
-        forecast increment that defect is of first order,
+        The tree force is globally Lipschitz by <class style="font-style: normal">(<a href="#eq:tree-global">6.3</a>)</class>.
+        The Hessian of the tree potential is \(K_q - K_q G_q K_q\). The
+        combination \(C_q + C_q \mathrm{D} f_q^0 C_q\) is the positive
+        resolvent \(G_q\) dominated by \(C_q\). The force defect is pure
+        diffusion by <class style="font-style: normal">(<a href="#eq:tree-defect">6.4</a>)</class>. Relative to the
+        natural size \(r_q / q\) of a forecast increment that defect is of
+        first order,
       </div>
     </p>
     <center>
@@ -1004,10 +1010,9 @@ f_q^c (\Phi_q), \qquad Z_q = \psi_q - Y_q =
       </li>
       <li>
         <p>
-          Section <a href="#sec:clipping">6.4</a> clips only the regular corrections outside
-          the analytic ball. The flowing cubic and the quadratic forms are
-          kept exactly, so the corrected force is defined for all fields and
-          keeps the coercive cubic.
+          Section <a href="#sec:clipping">6.4</a> clips the regular corrections, including
+          the local mass terms, outside the analytic ball. The flowing cubic
+          and the centered quadratic forms remain unchanged.
         </p>
       </li>
     </ol>
@@ -1482,29 +1487,30 @@ x) .\)
         is odd, as in the odd-count convention of Section <a href="#intro:construction">1</a>. A
         field on the torus of side \(L\) and mesh \(h\) is an \(L\)-periodic
         field on the infinite lattice \(h\mathbb{Z}^3\), and its cell
-        interpolation is an \(L\)-periodic function on \(\mathbb{R}^3\). Every
-        linear operator of the construction, and the tree map, acts on
-        periodic fields as the corresponding operator of the full lattice.
-        This does not hold for the clipped functionals \(f_q^c\), \(h_q^c\)
-        and \(E_q^c\): they are the torus functionals, built from the torus
-        coefficients described at the end of this subsection. The lattice
-        Laplacian is local. The operators \((- \Delta_h)^{\sigma}\), \(C_q\),
-        \(\dot{Q}_q\) and the heat semigroup have positive kernels on
-        \(h\mathbb{Z}^3\), with tails at most \(C |z|^{- 3 - s}\), and their
-        torus kernels are the periodizations of these. For a periodic
-        background \(y\) the operator \(G_q = (K_q + H (y))^{- 1}\) on bounded
-        fields of \(h\mathbb{Z}^3\) coincides on periodic fields with its
-        torus version: the periodic extension of the torus solution solves the
-        full-lattice equation, and bounded solutions are unique, because
-        Kato's inequality gives \(K_q |u| \leqslant 0\) for a bounded solution
-        \(u\) of \((K_q + H) u = 0\), hence \(|u| = C_q K_q |u| \leqslant 0\).
-        The same holds for the tree map \(y_q\). Consequently the torus path
-        \(\Phi_q, Y_q^0, \zeta_q, Z_q\), read as periodic fields, satisfies
-        the field equation, the tree identities and the remainder equation
-        with the full-lattice linear operators and tree map and with the torus
-        functionals \(f_q^c\), \(h_q^c\), \(E_q^c\), and the estimates below
-        are proved on \(h\mathbb{Z}^3\), where the weights are elementary. Fix
+        interpolation is an \(L\)-periodic function on \(\mathbb{R}^3\). The
+        free operators and the tree map act on periodic fields as their
+        full-lattice counterparts. All loop contractions, including the
+        diagonal of \(G_q^2\), use torus kernels. We therefore retain the
+        torus coefficients in the corrected force and its defect throughout.
       </div>
+    </p>
+    <p>
+      The lattice Laplacian is local. The operator \((- \Delta_h)^{\sigma}\)
+      has nonnegative jump rates and nonpositive off-diagonal entries. The
+      heat semigroup, \(C_q\) and \(\dot{Q}_q\) have nonnegative kernels.
+      Periodization gives the corresponding torus operators. For a periodic
+      background \(y\) the operator \(G_q = (K_q + H (y))^{- 1}\) on bounded
+      fields of \(h\mathbb{Z}^3\) coincides on periodic fields with its torus
+      version: the periodic extension of the torus solution solves the
+      full-lattice equation, and bounded solutions are unique, because Kato's
+      inequality gives \(K_q |u| \leqslant 0\) for a bounded solution \(u\) of
+      \((K_q + H) u = 0\), hence \(|u| = C_q K_q |u| \leqslant 0\). The same
+      holds for the tree map \(y_q\). Consequently the torus path \(\Phi_q,
+      Y_q^0, \zeta_q, Z_q\), read as periodic fields, satisfies the field
+      equation, the tree identities and the remainder equation with the
+      full-lattice linear operators and tree map and with the torus
+      functionals \(f_q^c\), \(h_q^c\), \(E_q^c\), and the estimates below are
+      proved on \(h\mathbb{Z}^3\), where the weights are elementary. Fix
     </p>
     <center>
       \(\displaystyle 0 \leqslant 3 \alpha < \zeta < s, \qquad w_x (y) =
@@ -2063,8 +2069,9 @@ U_{q, N}^c (x)}
               \leqslant M\), as \(N \to \infty\), \(\mu_{j, N} (q) \to \mu_j
               (q)\), and \(C_q \Theta_{j, N} (q) \to C_q \Theta_j (q)\) in
               \(L^1\) under the cell embedding and in \(\| \cdot \|_{1, q,
-              \zeta'}\) for every \(\zeta' < \zeta\), with \(\hat{\Theta}_{j,
-              N} (q, k) \to \hat{\Theta}_j (q, k)\) for each frequency \(k\).
+              \zeta'}\) for every \(0 < \zeta' < \zeta\), with
+              \(\hat{\Theta}_{j, N} (q, k) \to \hat{\Theta}_j (q, k)\) for
+              each frequency \(k\).
             </p>
           </li>
         </ol>
@@ -2482,9 +2489,9 @@ v,
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Lemma <class style="font-style: normal">9.7</class>. </strong><i><class
         style="font-style: normal"><strong>(Quadratic tilt with the original force)
-        </strong></class><a id="lem:quadratic-source"></a>For \(\theta > 0\) introduce a
-        finite-dimensional Gaussian source \(f \sim \mu^{2 \theta B_N}\) and
-        the joint endpoint law</i>
+        </strong></class><a id="lem:quadratic-source"></a>For \(\theta > 0\) introduce the Gaussian
+        reference measure \(\mu^{2 \theta B_N}\) for the source \(f\) and the
+        joint endpoint law</i>
       </p>
       <p>
         <i><center>
@@ -2495,12 +2502,14 @@ v,
         </center></i>
       </p>
       <p>
-        <i>Its endpoint marginal is \(\nu_N^{\theta}\). Conditional on \(f\),
-        use the source scale process of Lemma <a href="#lem:source-identity">9.1</a>. The resulting
-        process \(X\) has the original drift \(C_q^2 F_q (X_q)\), with \(f\)
-        included in its initial sigma-field. Put \(Y_q^0 = y_q (X_q)\) and
-        \(Z_q = C_q \mathfrak{e}_q (X_q)\). There is a noise \(\chi_q\) such
-        that</i>
+        <i>Its endpoint marginal is \(\nu_N^{\theta}\). Its source marginal
+        weights the Gaussian reference measure by \(\mathbb{E}_{\nu_N}
+        e^{\langle f, \varphi \rangle} /\mathcal{Z}_N (\theta)\). Conditional
+        on \(f\), use the source scale process of Lemma <a href="#lem:source-identity">9.1</a>. The
+        resulting process \(X\) has the original drift \(C_q^2 F_q (X_q)\),
+        with \(f\) included in its initial sigma-field. Put \(Y_q^0 = y_q
+        (X_q)\) and \(Z_q = C_q \mathfrak{e}_q (X_q)\). There is a noise
+        \(\chi_q\) such that</i>
       </p>
       <i><table width="100%">
         <tr>
@@ -3004,6 +3013,24 @@ R^{-
         </div></i>
       </div>
     </div>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">10.6</class>.
+        </strong><i><class style="font-style: normal"><strong>(Non-degeneracy) </strong></class><a
+        id="prop:nondegeneracy"></a>For each nonzero \(f \in C_c^{\infty} (\mathbb{R}^3 ;
+        \mathbb{R}^n)\) there is \(c_f > 0\) such that every full-space limit
+        \(\nu\) of Theorem <a href="#thm:infinite-extension">8.6</a> satisfies</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \text{Var}_{\nu} (\varphi (f)) \geqslant c_f .\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>Each of these observables has a non-Gaussian law. The same
+        conclusions hold on a fixed torus for each nonzero smooth test.</i>
+      </p>
+    </div>
     <p>
       
     </p>
@@ -3032,7 +3059,8 @@ R^{-
       \rho}\), \(\rho > 3 / 4\), and the local tightness in \(H^{-
       \rho}_{\text{loc}}\) for \(\rho > 3 / 4\). Proposition <a href="#prop:tested-eom">10.5</a>
       gives the local scale equations and the combined renormalized endpoint
-      equation.
+      equation. Proposition <a href="#prop:nondegeneracy">10.6</a> proves the variance bound and
+      excludes Gaussian limits.
     </p>
     <p style="margin-bottom: 1em">
       On a fixed torus, Theorem <a href="#thm:finite-unique">8.5</a> proves the convergence of the
@@ -3448,12 +3476,16 @@ g_q^j,\)
       <strong class="enunciation-name">Proof of Lemma <a href="#lem:weighted-resolvents">7.1</a>. </strong>The function
       \(f = w_x^{- b} = (1 + |y - x|^2 / \ell_0^2)^{\alpha b / 2}\) is smooth
       on \(\mathbb{R}^3\) with \(| \mathrm{D}^2 f| \leqslant C \ell_0^{- 2}
-      f\). With Peetre's inequality, second differences at displacements \(z\)
-      bounded by \(\ell_0\) are bounded below by \(- C |z|^2 \ell_0^{- 2} f\),
-      and at larger displacements \(f (y + z) / f (y) \leqslant C (1 + |z| /
-      \ell_0)^{b \alpha}\). The subordinate random-walk representation of the
-      fractional lattice generator, or its positive jump-kernel representation
-      on \(h\mathbb{Z}^3\), then gives
+      f\). By Peetre's inequality, for \(|z| \leqslant \ell_0\) the absolute
+      second difference satisfies \(| \delta_z^2 f| \leqslant C |z|^2
+      \ell_0^{- 2} f\). At larger displacements \(f (y + z) / f (y) \leqslant
+      C (1 + |z| / \ell_0)^{b \alpha}\). Thus the absolute second difference
+      divided by \(f\) is bounded globally both by \(C (|z| / \ell_0)^2\) and
+      by \(C (|z| / \ell_0)^{b \alpha}\). For \(0 < \sigma < 1\) use symmetry
+      of the ordinary walk and its second moment \(6 u\). The corresponding
+      bounds for \(|P_u^h f - f| / f\) are \(Cu / \ell_0^2\) and \(C (u /
+      \ell_0^2)^{b \alpha / 2}\). Integrating against \(u^{- 1 - \sigma}
+      \mathrm{d} u\), splitting at \(\ell_0^2\), gives
     </p>
     <center>
       \(\displaystyle (- \Delta_h)^{\sigma} f \geqslant - c_b \ell_0^{- s}
@@ -3780,11 +3812,14 @@ C_q h_q^c + Z_q) .\)
       case cover the torus by at most \(CL^3\) unit cubes; a union bound gives
       the same tail for \(\| \zeta_q / r_q \|_{\infty}\), with a constant
       depending on \(L\). In the localized case cover \(\mathbb{R}^3\) by the
-      unit cubes centered at the points \(j \in \mathbb{Z}^3\). The tail of
-      the weighted supremum is bounded by \(\sum_{j \in \mathbb{Z}^3} \exp [-
-      cu^2 (1 + |j| / \ell_0)^{2 \alpha} / g_q]\), which is at most \(C \exp
-      [- c' u^2 / g_q]\) for \(u^2 / g_q \geqslant 1\), uniformly in \(L\).
-      Integrating these tails yields in both cases
+      unit cubes centered at \(x + j\), \(j \in \mathbb{Z}^3\). On the cube
+      indexed by \(j\) the weight is at most \(C (1 + |j| / \ell_0)^{-
+      \alpha}\). For the comparison field the probability that the weighted
+      supremum exceeds \(C \sqrt{g_q \log (2 + q)} + u\) is thus bounded by a
+      constant times \(\sum_{j \in \mathbb{Z}^3} \exp [- cu^2 (1 + |j| /
+      \ell_0)^{2 \alpha} / g_q]\), which is at most \(C \exp [- c' u^2 /
+      g_q]\) for \(u^2 / g_q \geqslant 1\), uniformly in \(L\). Integrating
+      these tails yields in both cases
     </p>
     <center>
       \(\displaystyle \mathbb{E} \exp (c \textsf{z}_x^2 / g_q) \leqslant C (2
@@ -4376,16 +4411,25 @@ b_t \} + C_1 c_0,\)
       These statements hold uniformly on compact scale intervals.
     </p>
     <p>
-      Induct in the finite recursion. The convergent tree series, dominated at
-      a smaller analytic radius, passes to the limit term by term. Trace
-      contractions use the uniform convergence of \(\dot{Q}_t\); bilinear
-      contractions use the \(L^1\) convergence of the resolvent kernels.
-      Quadratic projections commute with these limits on a smaller analytic
-      radius. For the centered integral, first smooth by \(C_q\): <class
-      style="font-style: normal">(<a href="#eq:centered">6.9</a>)</class> bounds its high-scale tail uniformly,
-      with strictly positive margin \(j \epsilon + \zeta / s - 1\). The
-      regular transport integral has uniformly vanishing tail by <class style="font-style: normal">(<a
-      href="#eq:compose">6.13</a>)</class>, with margin \(j \epsilon\).
+      At each degree regard a rooted lattice kernel as an atomic signed
+      measure on the product of the displacement tori, including the lattice
+      integration factors. Induct on the order in the recursion using weak
+      convergence of these measures. The rooted bounds control their total
+      variations on compact scale intervals. Joining two kernels at one vertex
+      and changing the root amount to pushing their product forward by
+      continuous sums and differences of displacements. Products converge
+      weakly by uniform approximation of continuous tests by finite sums of
+      product tests. A trace multiplies by the uniformly convergent continuous
+      covariance kernel \(\dot{Q}_t\) on the two contracted slots and projects
+      away those slots. These operations include local delta measures. At
+      fixed degree the tree expansion is finite. A smaller analytic radius
+      controls the tails in degree also after differentiation, and dominated
+      convergence applies on compact scale intervals. For the centered
+      integral, first smooth by \(C_q\): <class style="font-style: normal">(<a href="#eq:centered">6.9</a>)</class>
+      bounds its high-scale tail uniformly, with strictly positive margin \(j
+      \epsilon + \zeta / s - 1\). The regular transport integral has uniformly
+      vanishing tail by <class style="font-style: normal">(<a href="#eq:compose">6.13</a>)</class>, with margin
+      \(j \epsilon\).
     </p>
     <p>
       This gives (b). At each fixed \(t\) the induction gives \(b_{j, N} (t) =
@@ -4400,14 +4444,16 @@ g_t^j \mathfrak{l}_t^{D_j}\) by <class style="font-style: normal">(<a href="#eq:
       same majorant is integrable because \(j \epsilon > 1\); it converges by
       dominated convergence as well. For the kernels, the Fourier multipliers
       \(\widehat{\dot{M}}_{j, N} (t, k)\) converge at each \(t\) and \(k\),
-      with the \(N\)-independent majorant used in <class style="font-style: normal">(<a href="#eq:Kfourier">13.7</a>)</class>,
-      so dominated convergence in \(t\) gives \(\hat{\Theta}_{j, N} (q, k) \to
-      \hat{\Theta}_j (q, k)\); this identifies the limit of \(C_q \Theta_{j,
-      N} (q)\). Split the \(t\)-integral defining \(C_q \Theta_{j, N} (q)\) at
-      a large \(T\). On \([T, \infty)\) it is small in \(\| \cdot \|_{1, q,
-      \zeta}\), uniformly in \(N\): with \(D_t = \dot{M}_{j, N} (t)\) and
-      \(b_t = b_{j, N} (t)\), <class style="font-style: normal">(<a href="#eq:free-difference">6.8</a>)</class> and
-      <class style="font-style: normal">(<a href="#eq:Mdot-bound">6.23</a>)</class> give the integrand bound
+      including \(k = 0\). By evenness the integrable majorant in <class
+      style="font-style: normal">(<a href="#eq:Kfourier">13.7</a>)</class> applies to the difference
+      \(\widehat{\dot{M}}_{j, N} (t, k) - b_{j, N} (t)\). Dominated
+      convergence for this difference in \(t\) gives \(\hat{\Theta}_{j, N} (q,
+      k) \to \hat{\Theta}_j (q, k)\); this identifies the limit of \(C_q
+      \Theta_{j, N} (q)\). Split the \(t\)-integral defining \(C_q \Theta_{j,
+      N} (q)\) at a large \(T\). On \([T, \infty)\) it is small in \(\| \cdot
+      \|_{1, q, \zeta}\), uniformly in \(N\): with \(D_t = \dot{M}_{j, N}
+      (t)\) and \(b_t = b_{j, N} (t)\), <class style="font-style: normal">(<a href="#eq:free-difference">6.8</a>)</class>
+      and <class style="font-style: normal">(<a href="#eq:Mdot-bound">6.23</a>)</class> give the integrand bound
     </p>
     <center>
       \(\displaystyle \|C_q (D_t - b_t I)\|_{1, q, \zeta} \leqslant Cq^{- 1 +
@@ -4419,15 +4465,23 @@ g_t^j \mathfrak{l}_t^{D_j}\) by <class style="font-style: normal">(<a href="#eq:
       On \([q, T]\) the integrands \(C_q  (\dot{M}_{j, N} (t) - b_{j, N} (t)
       I)\) converge in \(L^1\) under the cell embedding at each \(t\) and are
       bounded by \(C_j q^{- 1} g_t^j \mathfrak{l}_t^{D_j}\), so dominated
-      convergence applies. Hence \(C_q \Theta_{j, N} (q)\) converges in
+      convergence applies. Indeed, cell embedding of each convolution is
+      exactly convolution of the cell embedding of the free kernel with the
+      centered atomic measure. Replacing the first factor by its continuum
+      limit costs a vanishing \(L^1\) error by the uniform total variation
+      bound. Approximate that limit in \(L^1\) by a continuous kernel. Weak
+      convergence of the measures now gives uniform convergence of the
+      convolutions, since translates of the continuous kernel form a compact
+      set in the uniform norm. This proves the required smoothed convergence
+      at this induction step. Hence \(C_q \Theta_{j, N} (q)\) converges in
       \(L^1\). Finally, the uniform bound on \(\|C_q \Theta_{j, N} (q)\|_{1,
       q, \zeta}\) of Proposition <a href="#prop:induction">6.5</a> passes to the limit by
       Fatou's lemma. Splitting at \(q^{1 / s} d (x, 0) = R\), the region
       \(q^{1 / s} d (x, 0) > R\) contributes at most \(CR^{\zeta' - \zeta}\)
       to the \(\| \cdot \|_{1, q, \zeta'}\)-distance, and on the complement
       this distance is at most \(1 + R^{\zeta'}\) times the \(L^1\)-distance.
-      This proves convergence in \(\| \cdot \|_{1, q, \zeta'}\) for \(\zeta' <
-      \zeta\), and completes (b).
+      This proves convergence in \(\| \cdot \|_{1, q, \zeta'}\) for \(0 <
+      \zeta' < \zeta\), and completes (b).
     </p>
     <p>
       The same induction gives convergence of the analytic regular potentials
@@ -4552,10 +4606,12 @@ g_t^j \mathfrak{l}_t^{D_j}\) by <class style="font-style: normal">(<a href="#eq:
       constants can depend on it, but not on \(N\) or \(q\). On the support of
       \(\chi_q\), Proposition <a href="#prop:posterior-potential">8.3</a> bounds the logarithmic ratio of
       the exact and approximate unnormalized densities by \(\varepsilon_q\).
-      After normalization their ratio is between \(e^{- 2 \varepsilon_q}\) and
-      \(e^{2 \varepsilon_q}\). Removing the soft conditioning from the exact
-      law costs at most \(2 p_q\). Consequently, with either standard
-      convention for total variation and a harmless factor two,
+      Multiply both densities by \(\chi_q\) and normalize separately. On their
+      common support the resulting ratio lies between \(e^{- 2
+      \varepsilon_q}\) and \(e^{2 \varepsilon_q}\). Removing the soft
+      conditioning from the exact law costs at most \(2 p_q\). Consequently,
+      with either standard convention for total variation and a harmless
+      factor two,
     </p>
     <table width="100%">
       <tr>
@@ -4567,7 +4623,8 @@ g_t^j \mathfrak{l}_t^{D_j}\) by <class style="font-style: normal">(<a href="#eq:
       </tr>
     </table>
     <p>
-      Soft conditioning avoids needing it.
+      The continuous cutoff avoids any assumption on the probability of the
+      boundary of a ball.
     </p>
     <p>
       It remains to compare an endpoint and its scale marginal. Couple them by
@@ -4593,22 +4650,25 @@ g_t^j \mathfrak{l}_t^{D_j}\) by <class style="font-style: normal">(<a href="#eq:
       </tr>
     </table>
     <p style="margin-bottom: 1em">
-      For two subsequential endpoint limits, evaluate any bounded 1-Lipschitz
-      function on \(H^{- \rho}\). At fixed \(q\), replace each endpoint by its
-      marginal using <class style="font-style: normal">(<a href="#eq:bridge-approximation">14.2</a>)</class>, then replace
-      the marginal by \(\hat{\nu}_{N, q}\) using <class style="font-style: normal">(<a href="#eq:reference-TV">14.1</a>)</class>.
-      Lemma <a href="#lem:reference-consistency">8.4</a> gives the same reference limit for both
-      subsequences. Their expectations differ by at most \(2 \delta_q + 2
-      d_q\). Sending \(q \to \infty\) proves equality. Tightness gives
-      full-sequence convergence, and lower semicontinuity passes the
-      exponential bounds. These bounds are stated for the cell embedding and
-      lattice-sampled tests; the cell and Fourier embeddings have the same
-      limits, and the sampled pairings converge to the continuum ones, by the
-      comparison at the end of the proof of Theorem <a href="#thm:quartic-sharp-sobolev">9.10</a>. The
-      stronger bounds of Theorem <a href="#thm:quartic-sharp-sobolev">9.10</a>, used at a strictly smaller
-      exponent than \(\rho > 3 / 2 - \sigma\), give tightness in this stronger
-      Sobolev space. Every subsequential limit there is the already identified
-      distributional limit, proving the last claim.<span style="margin-left: 1em"></span>\(\Box\)
+      For two subsequential endpoint limits, evaluate any 1-Lipschitz function
+      on \(H^{- \rho}\) with supremum norm at most one. At fixed \(q\),
+      replace each endpoint by its marginal using <class style="font-style: normal">(<a href="#eq:bridge-approximation">14.2</a>)</class>,
+      then replace the marginal by \(\hat{\nu}_{N, q}\) using <class style="font-style: normal">(<a
+      href="#eq:reference-TV">14.1</a>)</class>. Lemma <a href="#lem:reference-consistency">8.4</a> gives the same reference
+      limit for both subsequences. Their expectations differ by at most \(2
+      \delta_q + 2 d_q\). Sending \(q \to \infty\) proves equality. Tightness
+      gives full-sequence convergence, and lower semicontinuity passes the
+      exponential bounds. The proof of Theorem <a href="#thm:quartic-spatial">9.5</a> compares the
+      cell and Fourier embeddings. For a sampled smooth test its discrete
+      Fourier coefficients sum the continuum coefficients over aliases. The
+      contribution from nonzero aliases tends to zero in every fixed positive
+      Sobolev norm on the Brillouin zone by rapid decay. Duality and the
+      uniform endpoint moments therefore also give convergence of the sampled
+      pairings. The stronger bounds of Theorem <a href="#thm:quartic-sharp-sobolev">9.10</a>, used at a
+      strictly smaller exponent than \(\rho > 3 / 2 - \sigma\), give tightness
+      in this stronger Sobolev space. Every subsequential limit there is the
+      already identified distributional limit, proving the last claim.<span
+      style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
       The order of limits is essential: first remove the lattice cutoff at a
@@ -5837,6 +5897,80 @@ u\|_{H^{- r} (\mathbb{R}^3)}^2 <
     </p>
     <p>
       
+    </p>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof of Proposition <a href="#prop:nondegeneracy">10.6</a>. </strong>Work at
+      finite cutoff and write \(f\) also for its cell averages. Throughout the
+      proof the mesh is sufficiently fine and the box contains a fixed
+      neighbourhood of the support. Write \(a_f, b_f\) for positive constants
+      independent of the cutoffs and of \(q \geqslant q_{\ast}\). Their values
+      may change from line to line. By total variance and <class style="font-style: normal">(<a
+      href="#eq:innovation-covariance">9.12</a>)</class>,
+    </p>
+    <center>
+      \(\displaystyle \text{Var} (\varphi (f)) \geqslant \mathbb{E} \langle f,
+      (G_q + C_q \mathrm{D}
+h_q^c C_q + C_q \mathrm{D} \mathfrak{e}_q C_q) f
+      \rangle,\)
+    </center>
+    <p>
+      where we evaluate the operators at \(\Phi_q\). The covariance identity
+      is finite-dimensional. The bound <class style="font-style: normal">(<a href="#eq:innovation-correction-form">9.13</a>)</class>
+      is uniform in volume here, since its proof uses only the rooted row and
+      column bounds and the convolution estimate of Section <a href="#sec:weights">7.1</a>.
+    </p>
+    <p>
+      First, Proposition <a href="#prop:coercive">7.3</a>, Lemma <a href="#lem:noise">7.4</a> and <class
+      style="font-style: normal">(<a href="#eq:localized-rem-final">7.13</a>)</class> give \(\sup_x \mathbb{E} |Y_q^0 (x)
+      |^2 \leqslant Cq\) by centering the weight at each site and using
+      \(\|y_q (\phi)\|_{w_x^3} \leqslant 4 \| \phi \|_{w_x^3}\). Thus
+      \(\mathbb{E}H (Y_q^0) \preceq CqI\). The test has a uniformly positive
+      squared norm and bounded kinetic energy. Indeed its first lattice
+      differences are averages of translates of first derivatives, and
+      \(a^{\sigma} \leqslant 1 + a\) for \(a \geqslant 0\).
+      Cauchy&ndash;Schwarz in space and probability gives
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \langle f, G_q f \rangle \geqslant
+      \frac{\|f\|_2^4}{\mathbb{E}
+\langle f, (K_q + H (Y_q^0)) f \rangle}
+      \geqslant \frac{a_f}{q} .\)
+    </center>
+    <p>
+      The second term costs at most \(b_f g_q / q\) by <class style="font-style: normal">(<a href="#eq:innovation-correction-form">9.13</a>)</class>.
+      For the last term use <class style="font-style: normal">(<a href="#eq:scale-ds">10.1</a>)</class> with
+      zero source, direction \(f /\mathcal{R}_q\) and observable \(\langle f,
+      Z_q \rangle\). Since \(J_q =\mathcal{R}_q C_q\), this gives
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \langle f, C_q \mathrm{D} \mathfrak{e}_q C_q
+      f \rangle
+=\mathcal{R}_q^{- 1} \mathbb{E} [\langle f, Z_q \rangle
+      \langle f, \omega_q
+\rangle] .\)
+    </center>
+    <p>
+      One may first cut off the observable in field space. At fixed cutoff the
+      posterior moments and the covariance identity give integrability of its
+      derivative, and the cutoff derivative vanishes in the limit. The
+      reciprocal weight is bounded on the test support for a fixed nearby
+      center. By <class style="font-style: normal">(<a href="#eq:localized-rem-final">7.13</a>)</class> and <class style="font-style: normal">(<a
+      href="#eq:ds-noise-bound">10.6</a>)</class> the absolute value of the right side is at most
+      \(b_f \mathcal{R}_q^{- 1 / 2} r_q \varkappa_q \leqslant C_f
+      \varkappa_q\). Hence
+    </p>
+    <center>
+      \(\displaystyle \text{Var} (\varphi (f)) \geqslant \frac{a_f - b_f
+      g_q}{q} - C_f \varkappa_q .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Fix a sufficiently large scale before removing either cutoff. Since
+      \(g_q + q \varkappa_q \to 0\), the right side is at least \(a_f / (2
+      q)\). The quartic exponential moment in Theorem <a href="#thm:infinite-extension">8.6</a> gives
+      uniform integrability of the squares and passes the bound to every
+      limit. On a fixed torus use the constant weight and Theorem <a href="#thm:quartic-spatial">9.5</a>.
+      A Gaussian of positive variance has no finite positive fourth-power
+      exponential moment.<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <h2 id="auto-47">Provenance<span style="margin-left: 1em"></span></h2>
     <p>

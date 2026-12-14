@@ -36,3 +36,17 @@ cross-document links.
 d33b0a2490097928efdccc9a831c6ab5ca045ebfe615429ae28bd5b7a99cd4f8  fractional-phi4-ds-uniqueness.tm
 Remark 6.7 added: 13 pages, stable, no unresolved references; HTML: 738 formulas pass MathJax, no dead links.
 03602c2310f81f564db329cfc1e59835610e8ae70b70d7697fdcc7426b364208  fractional-phi4-ds-uniqueness.tm
+
+14 December 2026 — Revised proofs and regenerated editions
+
+Three fresh native PDF passes with a local headless TeXmacs 2.1.4
+build using the installed 2.1.5 resources. All three extracted texts
+agree. The PDF has 15 pages and no unresolved reference markers.
+Inspected page renders and checked text bounds, delimiters and spacing.
+The source has 46 distinct labels and 159 reference uses including the
+contents. No duplicate labels or missing targets. The regenerated HTML
+has 753 formulas checked by MathJax and 254 links. No formula errors
+or broken local links or anchors were found, including incoming links.
+
+5b53b32b4a1a228d7a9730b6d61c83fa9f54ff1642b5208b65ed1400c40c78c4  fractional-phi4-ds-uniqueness.tm
+24f8a822121a5567f5d49dbc115ea0b70f866bb03c3273a1042474150a7d52a9  fractional-phi4-ds-uniqueness.pdf

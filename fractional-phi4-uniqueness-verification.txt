@@ -104,3 +104,17 @@ absence of the energy identity and of class stationarity; HTML 4642 formulas,
 no MathJax errors, no dead links.
 d8ed1d88e0621206ddc1b7eb9307511837e3911c7f3f991c1b991324c1993e15  fractional-phi4-uniqueness.tm
 9c23e35bb916ec1abff3c9d7a65bf7bc9d32c916239c65ae27073ba3ad09720b  numerics/fractional-phi4-uniqueness/source.tex
+
+14 December 2026 — Revised proofs and regenerated editions
+
+Three fresh native PDF passes with a local headless TeXmacs 2.1.4
+build using the installed 2.1.5 resources. All three extracted texts
+agree. The PDF has 63 pages and no unresolved reference markers.
+Inspected page renders and checked text bounds, delimiters and spacing.
+The source has 155 distinct labels and 776 reference uses including the
+contents. No duplicate labels or missing targets. The regenerated HTML
+has 4448 formulas checked by MathJax and 816 links. No formula errors
+or broken local links or anchors were found, including incoming links.
+
+8f006154e5f97c23290377a10610edd59d076794e89bd2e359c020e35e7e783e  fractional-phi4-uniqueness.tm
+93bcd5356b806c7188e862a4eb06b44a83408248d7a114c9b8539b278365b178  fractional-phi4-uniqueness.pdf

@@ -109,3 +109,172 @@ comparison at depth j < M misses by T r_T g_T^{j+1} -> infinity, and (4.3) is
 then undefined; a mass shift (about |r-r'| T^{-(1+eps)/2}) is smaller than the
 neglected degree-two terms. Placed after Conjecture 6.6 so that no number
 changes. 13 pages.
+
+14 December 2026 — Re-audit of the Dyson–Schwinger argument
+
+Scope. Propositions 3.4 and 3.5 and the field identity (3.4) in Theorem 3.6
+follow from the observation model under stationarity and Hypothesis 2.1.
+The past is reduced by a Brownian bridge, the innovation has the required
+bracket, and the force is K_{q_0} psi_q minus the conditional mean of
+B_{R_q}. Gaussian integration by parts gives the derivative of G with the
+factor R_{t_i} for each observation and the minus sign in the field
+equation. For the resolvent directions use the signed identity
+K_{q_0} C_T = I - R_T C_T. Cutoffs can be removed by summing local test
+norms over cubes. Small jumps use two derivatives via second differences,
+large jumps use the summable tail of order 3+s. At s=2 use the local
+Laplacian. None of these steps uses a nonlinear field equation for nu.
+
+Hypothesis 2.2 gives only averaged limits for fixed tests. It supplies
+neither the uniformity over random tests in (5.1) nor the rate
+liminf T delta(T)=0 of Hypothesis 5.1. The implication from (a) to (c)
+in Theorem 5.3 explicitly assumes Hypothesis 4.2. Even a repaired proof
+of that implication requires the reference bounds. The identification
+with the full-space law in (d) depends on [FQU], in particular its
+Section 13. See the re-audit of that account of the same date.
+
+Lemma 5.2. The identity d_T(k)=E<k,Z_T> has the correct sign. To recover
+the extended weighted supremum for a distribution, take a countable
+family dense in the smooth test topology on each closed ball, normalize
+each by max(1, integral |h| w_0^(-3)), and include both signs. Weighted
+L^1 density alone can miss a delta, since all functions in such a dense
+set can vanish near the origin. The normalized smooth family determines
+the distribution, and a finite supremum gives a weighted L^infinity
+representative by duality. For a finite maximizing partition first
+condition the indicator vector on finitely many observations, and
+approximate in L^2 by smooth cylindrical functions with values in the
+simplex (approximate continuous simplex-valued functions, then mollify).
+Take the increasing finite maxima. This also repairs the argument used
+before (4.2) to show that psi_q is a function.
+
+Lemma 4.1. The leading coefficient one in the barrier bound matters.
+The claimed full small factor on every weighted correction needs more
+than the stated bound in [FQU, Proposition 13.5(2)]. There is a way to
+avoid that loss once the moment argument of [FQU] is repaired. Write
+B_t=A_t-G_t for the sum of the nonzero Neumann orders. Its absolute
+row mass is O(eta_t/t) by the unweighted series, with eta_t of order
+g_t times a log power. If the uniform zeta moment of its rows is O(1/t),
+interpolation gives the weight of order 3 alpha<=zeta/2 at cost
+O(sqrt(eta_t)/t). This is integrable at infinity. Even with only a
+zeta/2 moment one can choose 3 alpha strictly below zeta/2 and use
+the corresponding positive interpolation exponent. This suffices for
+the t/q propagator bound. Cite [FQU, Lemma 14.1(2)] for the unweighted
+propagator.
+
+Proposition 4.3(2). The algebraic cancellation giving (4.2) is correct.
+Hypothesis 4.2 is for fixed smooth compactly supported tests. It does
+not itself authorize the random tests U_{q,t}^* h, and a class (D) bound
+on the proposed product cannot construct the stochastic integral.
+A way to complete the argument, conditional on the reference estimates,
+is as follows.
+
+* First prove the deterministic weak equation with tests chi_R C_t h,
+  using time partitions, then let the spatial cutoff tend to infinity.
+  On compact scale intervals K_t maps W^{2,1}(w_0^(-3)) into
+  L^1(w_0^(-3)) by the second-difference estimate and 3 alpha<s.
+  Write R_t=K_t Z_t and Pf_t=K_t(C_t Pf_t) in the drift. For the noise,
+  Df_t C_t=K_t(A_t-C_t) and symmetry and Schur bounds for A_t give
+  L^2 control on the adjoint applied to the tests. Treat the force
+  martingale by testing its conditional expectations. The time derivative
+  of C_t contributes -C_t^2. These limiting estimates must be supplied
+  along with the tested Itô assumption.
+
+* Fix T with E||Z_T||_{w_0^3}<infinity. From psi_t=E_t psi_T and the
+  reference bounds one has sup_{t<=T} E||Z_t||_{w_0^3}<infinity.
+  Condition the integrated weak equation on the past at u. In pairings,
+
+    Z_u = E_u [Z_T + integral_u^T (A_t Z_t + C_t Pf_t) dt].
+
+  Extend this to past-measurable tests of bounded L^1(w_0^(-3)) norm
+  by simple approximation. Iterate the identity at deterministic times
+  with the adjoint kernels applied to the earlier tests. The tower
+  property applies since each test is measurable at its current time.
+  On [q,T] a uniform operator bound B gives a remainder at order n
+  bounded in L^1 by a constant times B^n (T-q)^n/n!. This yields the
+  time-ordered propagator formula without a stochastic product against
+  a distribution-valued martingale. Arbitrarily large good T give the
+  required integrability at each finite time.
+
+* The tail now uses [FQU, Lemma 14.1(2)–(3)] (the citation to (3)–(4)
+  is off by one). The source is integrable since ell epsilon>3/2.
+  Lemma 4.1, stationarity and the terminal norm bound give a contribution
+  at most C ||h||_1 T delta(T)/q. The good subsequence suffices because
+  the integral formula already gives existence of the full limit.
+
+Theorem 5.3, (d) implies (c). Brownian compatibility does not imply that
+the driving Brownian motion is adapted to the smaller observation
+filtration. Instead test increments of the two forward equations against
+bounded past cylinders and compare (3.3). Differentiate in time on a
+countable determining family. Continuity gives F^Phi_{t-}=F^Phi_t for
+t>q_0. Injectivity of C_t then identifies Z_t with E[Z_t^sel | F^Phi_t]
+almost everywhere. Project selection by the tower property, since the
+integrand depends on the observed path. To extend its bound to a fixed q,
+take good t_n decreasing to q and use in deterministic pairings
+
+    Z_q = E_q [Z_{t_n} + y_{t_n} - y_q].
+
+Tested L^1 continuity of y passes the deterministic bound to q. This
+does not require right continuity of the observation filtration.
+
+Section 6. Mass separation still assumes Hypothesis 6.2. Conjecture 6.6
+is open. A uniform small-error comparison to the free propagator is
+obstructed even on constant paths. On a torus with a large constant
+Legendre background the form bound makes A_u tend to zero uniformly
+over [s,2s]. On constants U_{s,2s} tends to I while C_s K_{2s}=2I.
+This does not exclude an estimate averaged over the filtered process.
+
+Remark 6.7 overstates the power counting. With gamma=3 lambda one has
+
+    T r_T g_T^(j+1) = gamma^(j+1/2) T^(3/2-(j+1)epsilon).
+
+For sigma=1 and j=2 this is constant. Depth in [FQU, (1.3)] need not
+be minimal. Divergence of an upper majorant does not establish divergence
+of the actual integral, and the upper bound on U does not prove an exact
+1/T asymptotic for Lambda. Finally, the sign of the divergent bare mass
+alone gives no divergence result for the combined coupling endpoint.
+For identical coupled trajectories that endpoint vanishes. What fails
+is a uniform sign argument that estimates the two terms separately.
+
+14 December 2026 — Repairs following the Dyson–Schwinger re-audit
+
+1. The quantitative proof no longer assumes a continuum force Itô
+formula. Lemma 4.2 replaces the former Hypothesis 4.2. For a finite T
+with integrable weighted forecast error, the conditional expectation
+of the terminal forecast norm controls earlier times. Mollify only the
+forecast drift. Drive the lattice equation on centred tori with the cell
+averages of the innovation, preserving the trace term exactly. Ordinary
+finite-dimensional Itô calculus for y = Phi + C f gives drift
+A (psi - y) + C P f and noise A dW.
+
+2. Pass tested martingale increments first through the joint cutoff
+limit, then through removal of the mollification. The Gaussian inputs
+use L^2 convergence of the free rows and increment estimates. The drift
+uses [FQU, Theorem 13.23], local row convergence, displacement moments
+and weak-star convergence of the mollified forecast against a fixed
+limiting row. The conditional envelope needs only a first moment.
+
+3. Lemma 4.1 interpolates the small mass of the nonzero Neumann orders
+with their full displacement moment. The excess over 1/t is integrable.
+In Proposition 4.3 subtract the coordinate drift from the forecast and
+condition the weak equation. Extend to bounded past-measurable tests in
+weighted L^1, then iterate using the tower property. The factorial
+remainder tends to zero at fixed T. No stochastic integral against the
+random propagated test is needed.
+
+4. Lemma 5.2 uses a countable normalized family with both signs and
+approximates the maximizing selector by smooth cylindrical simplex
+weights. Theorem 5.3 only needs liminf T delta(T) = 0. The full terminal
+limit exists by the backward formula, so that a good subsequence kills
+it. Selection gives the all-scale bound. For the converse use the joint
+observation law of [FQU, Lemma 17.4], compare the two drifts on past
+cylinders and project onto the observation filtration. The larger noise
+need not be observable. Tested continuity extends the bound to fixed times.
+
+5. Section 6 distinguishes quantitative selection from Conjecture 6.6
+for the ordinary mollified cubic with a mass condition. That implication
+remains open. Mass separation uses Hypothesis 6.2, which is not an input
+of Theorem 5.3. At sigma = 1 and j = 2 the power of T in the majorant is
+zero. An upper estimate alone gives neither divergence of an integral
+nor an asymptotic equivalent for the terminal term.
+
+5b53b32b4a1a228d7a9730b6d61c83fa9f54ff1642b5208b65ed1400c40c78c4  fractional-phi4-ds-uniqueness.tm
+24f8a822121a5567f5d49dbc115ea0b70f866bb03c3273a1042474150a7d52a9  fractional-phi4-ds-uniqueness.pdf

@@ -198,3 +198,154 @@ complete; four minor fixes applied (resolvent-bound citation, log factor in the
 abstract, unstated alpha < zeta, display text); it also caught a failed
 conversion, after which the TeXmacs conversion strips the pdflatex-only
 \tmtikz definition before import. 57 pages.
+
+14 December 2026 — Re-audit of the large-mass argument
+
+The earlier verdict of completeness is withdrawn. The endpoint contraction
+in Section 16 works conditional on the deterministic estimates. The mesh
+and joint limits used to supply those estimates and to put the constructed
+law in the selected class have gaps. In particular, this account does not
+yet establish Theorem 1.1 for the full-space limits of [FQ]. The examples
+below concern intermediate assertions. They give no example of two laws.
+
+1. Definition 13.15 and Lemmas 13.16–13.17. Already on the infinite lattice
+take a scalar field, zero background and the local fourth derivative of
+A^(0). Its kernel is 6 lambda times the diagonal. Use 1 and (1+|z|)^a
+on the two tested legs, with 0<a<=zeta/4. These are admissible and U=1.
+The absolute row mass after left dressing at x is
+
+    6 lambda C_t[(1+|.|)^a](x).
+
+Even the single diagonal lattice summand tends to infinity as |x| grows.
+Thus (K1) fails at order zero, before any loop induction. A displacement
+moment controls growth relative to the root, while the tests in (K1)
+allow growth relative to a fixed origin. This breaks the proof of
+Theorem 13.18, hence also Theorems 13.23 and 6.2 in the stated topology.
+
+For a repair, impose global row bounds only for bounded joint tests.
+Prove a joint absolute zeta moment of all displacements from the dressed
+root, including the first killed line (Lemma 7.13). For roots in a compact
+K, truncating at maximum displacement R then costs O_K(R^(a-zeta/2))
+in the input moment of order zeta/2, where a is the total test growth.
+Prove local convergence first on bounded product tests and only then
+remove the truncation. Lemma 13.8 needs beta>0 or separate tightness
+at beta=0 (mass can escape). The marked loop estimates, integrations
+over scale and mixed volume/mesh passage still need this repaired argument.
+
+2. Rows and columns in Lemma 13.17. Symmetry of a vertex and of a line
+does not make their product symmetric. On h Z^3 take a scalar background
+zero except for y_h(z_h)=h^(-s/2), with |z_h| increasing fast enough for
+the required positive polynomial growth exponent. The local limit is zero.
+For G_t D^3 A^(0)[1] the absolute column mass at z_h is exactly
+
+    6 lambda h^(-s/2) / (t (1 + 3 lambda h^(3-s) C_t^h(0))).
+
+This follows by the rank-one inverse formula, with C_t^h a density
+relative to h^3 counting measure. Since h^3 C_t^h(0)=O(h^s), this diverges.
+The claimed global column control does not follow even for bounded tests.
+Orient each arc towards the seam and write the rest as L S (L')^transpose,
+with L and L' built in row orientation. Check both placements of the
+input in that orientation. No column bound on a general unit is available.
+
+3. Proposition 13.13(3), Proposition 13.20(2) and Lemma 17.2. The row of
+E_h I^h is uniform on a cell, mutually singular with the point mass at x.
+The total variation norm of their difference is 2. At y=0 this already
+contradicts local row convergence for I - tilde G V. Keep the identity
+as a separate algebraic unit, prove row convergence of the integral
+parts D-I and U-I, and evaluate the identity on converging functions
+directly. This includes the term of order zero and U_{q,q}. In Section 16
+one can then pass D C_q = Abar to the limit without comparing identity
+kernels in L^1.
+
+4. Proposition 13.5. Estimate (13.1) concerns the product Gbar Abar_c.
+Taking absolute values before composing with the singular Theta loses
+the cancellation. Use Gbar Theta = (I-Gbar Hbar) C Theta before taking
+absolute values. For B=|Gbar Abar_c| with row mass rho<=6 eta<1 and
+uniform zeta displacement moment M, Lemma 12.1 bounds the corresponding
+moment of B^n by n^(3/2) M rho^(n-1). This gives weighted summability
+and uniqueness by iteration on the indicated growth spaces. A finite
+weight comparison constant alone does not give a one-step contraction.
+Use the absolute matrix row bound as an upper bound for the induced norm.
+
+5. Remaining dependencies. In Lemma 13.22(e) the killed difference
+estimate does not by itself control C_q times the Psi error. Compose
+D C_q = Abar before estimating, with a comparison of the killings at the
+two backgrounds. In the scale difference of Lemma 13.24(2), Proposition
+11.4 estimates a dressed defect derivative. In the resolvent identity
+keep the derivative paired with its inverse at the same background.
+These are obligations for the mixed limit and continuity proofs.
+Lemma 14.1(1) needs solvability for data of the specified growth, with
+uniqueness in the prescribed class. A self-bijection on that growth
+space needs an additional argument since the forward cubic can triple
+the growth exponent.
+
+6. Conditional conclusion. Specify adaptedness of Phi in Definition 15.1.
+In (15.3) use ||Z_q|| <= E[||Gamma_q|| | F_q] followed by the deterministic
+majorant. For two compatible records with common noise, that bound and
+Lemma 16.4 give finite X = ess sup over paths of sup_t ||delta chi_t||/t.
+The path derivative estimate and conditional expectation then give
+||delta Z_v|| <= c_B c_1 varkappa_v X almost everywhere. Substituting in
+the forward estimate yields
+
+    X <= c_F c_B c_1 c'_1 varkappa_{q_0} X.
+
+The constants are uniform under (1.1), |r|<=g_{q_0} q_0 and ell epsilon>3/2.
+For small g_{q_0}=3 lambda m^(-2 epsilon) the multiplier is below one.
+Compatibility permits the conditional coupling in Section 17. This proves
+at most one law under the required inputs. It leaves the verification
+of those inputs and the membership of the limits as separate tasks.
+
+14 December 2026 — Repairs following the large-mass re-audit
+
+The counterexamples above concern the earlier formulations. The revised
+argument for Theorem 1.1 uses the following replacements.
+
+1. Sections 7 and 13. At the nearest-neighbour endpoint separate the
+short-time lattice estimate. At fixed mesh use the actual seam bound
+h^(-3) t^(-2), retaining the scale decay that pays for removal of the
+outer dressing. For a finite product first restrict all intermediate
+points to a box. On its complement at least one displacement is large.
+Use its moment, then interpolate the fixed-root tails to the half weight.
+A global weight comparison cannot be iterated as a contraction.
+
+2. Proposition 13.5. Compose the centred singular term first, using
+Gbar Theta = (I - Gbar Hbar) C Theta. For the absolute kernel of the
+whole product Gbar Abar_c the mass is bounded by rho <= 6 eta < 1.
+With displacement moment M the nth power costs at most
+n^(3/2) M rho^(n-1) in that moment. Sum these bounds and iterate the
+homogeneous equation to prove uniqueness. Absolute matrix row mass
+bounds the induced norm from above. Keep the identity separate in D
+and U, including at coincident scales. Only their integral remainders
+are compared in row norm.
+
+3. Definition 13.15 and the proof of Theorem 13.18. Use bounded joint tests
+for global row estimates. For compact roots K and total polynomial
+growth a <= zeta/4 the truncation error is O_K(R^(a-zeta/2)).
+Include the first killed displacement. Close the two arcs in the
+orientation L S (L')^transpose and approximate the seam on compact
+sets by separated functions. This avoids the invalid column bound.
+Positive majorants and the spare moment control the marked tails.
+The gradient statement in Corollary 13.19 concerns the dressed object.
+
+4. Propositions 13.20–13.21 and the joint limit. Compare the averaged
+regular terms using Gbar (K + V_theta) = I + Gbar (V_theta - Hbar).
+Use the composed inverse in the stability estimate for the coordinate.
+Lemma 14.1 asserts existence and uniqueness for each datum of the
+specified growth. The proofs of 13.22–13.24 truncate lifted rows and pass
+through the zero-background induction jointly in mesh and volume.
+Differentiate the finite resolvent before passage to the limit, keeping
+the defect derivative paired with the inverse at the same background.
+
+5. Sections 15–18. Require adaptedness and take the conditional norm
+bound in (15.3). Check the finite-mesh terminal estimate before taking
+limits. Sum the time-ordered series for U-I and pass the conditional
+equations on past cylinders. Lemma 17.4 identifies the terminal law
+jointly with its observations, as needed for the converse in the
+Dyson–Schwinger account. The contraction above applies under (1.1),
+|r| <= g_{q_0} q_0, ell epsilon > 3/2 and sufficiently small
+g_{q_0} = 3 lambda m^(-2 epsilon). This is uniqueness in the selected
+class and of the constructed limit. It does not characterize arbitrary
+solutions of a weak cubic field equation.
+
+8f006154e5f97c23290377a10610edd59d076794e89bd2e359c020e35e7e783e  fractional-phi4-uniqueness.tm
+93bcd5356b806c7188e862a4eb06b44a83408248d7a114c9b8539b278365b178  fractional-phi4-uniqueness.pdf

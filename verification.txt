@@ -261,3 +261,39 @@ render (MathJax check), no dead internal links. What's new item of
 8 November extended.
 8f1fa8cbac5374ef2e853530a259141f37542cb24220872dd4f1f050052b4046  fractional-phi4-full-space.tm
 02b6643bc2694f496448cbaeab3776f3ec5c21cd7d8a1b8dd8df69fe02de2fee  fractional-phi4-full-space.pdf (not committed)
+
+14 December 2026 — Fractional quartic construction and index
+
+Rebuilt the account (50 pages) and entry document (8 pages). Each had
+three fresh native PDF passes. The text from passes two and three was
+identical in each case, with no unresolved reference markers. Used a
+local headless build of TeXmacs 2.1.4 with the native PDF backend and
+the installed 2.1.5 resources. The 2.1.4 signature in the saved files
+reflects that build. The desktop executable could not initialize the
+macOS remote controller here. No application changes were installed.
+
+Inspected renders of the revised statements and proofs, including the
+last page, and the index. Set the column widths and wrapped the index
+table to keep all entries on the page. Checked the exported trees,
+delimiter pairs, references and spacing. All 354 local reference uses
+resolve, with 189 distinct labels in the account. Regenerated both HTML
+pages and checked 2,047 formulas in the account and 42 in the index with
+MathJax. No formula errors or broken local HTML links or fragments.
+The two companion reviews changed their audit records only.
+
+da6d15dc275294238073ffd16b50d1eb03063520ba50d04cf84da12f415d2525  fractional-phi4-full-space.tm
+fe6543b85f83c9a45ba08c977465afb22e4670e2ba24f9ae6836779326ee3813  fractional-phi4-full-space.pdf
+1ad9e1ac3e0945ff2d8494bcbd8fe0983adec9a2285328b1d156728b53c46aca  index.tm
+fb7e75528bc59e12ddc4b1708b863ee2aa2063916c1f09ef614a44c5e1746a61  index.pdf
+
+14 December 2026 — Index after revision of both uniqueness accounts
+
+Updated both entries and the news. Three fresh native PDF passes with
+the same headless build as above. The last two extracted texts agree,
+with no unresolved references. Inspected the index and news renders.
+The index has eight pages. All 42 HTML formulas passed MathJax and the
+local destinations among 71 links resolve. Companion audits and
+verification records now refer to the revised proofs.
+
+34ebd4b0eae3d882be251402993b8d6c26d285e8eec466dabfd828bdf0ffe4fa  index.tm
+9714c94a388ad07b23033004e5acc171de9f571cad2e3b433bdafea792d12e90  index.pdf

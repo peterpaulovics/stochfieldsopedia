@@ -1,4 +1,4 @@
-<TeXmacs|2.1.5>
+<TeXmacs|2.1.4>
 
 <style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
@@ -339,7 +339,10 @@
   respect to the physical spatial measure, as in [FQ]. For an operator
   <math|B> with matrix-valued kernel <math|B*<around|(|x,z|)>> we write
   <math|<around|\||B|\|>> for the scalar kernel
-  <math|<around|\<\|\|\>|B*<around|(|x,z|)>|\<\|\|\>>>.
+  <math|<around|\<\|\|\>|B*<around|(|x,z|)>|\<\|\|\>>>. Throughout, the
+  supremum of the absolute row masses bounds the induced supremum norm. We
+  retain this stronger row bound in matrix products and take absolute values
+  after composing a centred two-leg term with its line.
 
   The model is the lattice law <math|\<nu\><rsub|N,L>> of <hlink|[FQ,
   Section<nbsp>1]|fractional-phi4-full-space.tm#intro:construction> on the
@@ -1318,7 +1321,7 @@
 
       <item*|(L4)>in the killed rooted norm,
       <math|<around|\<\|\|\>|\<Psi\><rsub|j>|\<\|\|\>><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>>,
-      <math|<around|\<\|\|\>|\<mathD\><rsup|3>\<cal-A\><rsub|j>|[>\<cdot\>,\<cdot\>,z]\<\|\|\><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>*<around|(|\<lambda\>/q|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>
+      <math|<around|\<\|\|\>|\<mathD\><rsup|3>\<cal-A\><rsub|j><around|[|\<cdot\>,\<cdot\>,z|]>|\<\|\|\>><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c<rsub|L>*g<rsub|q><rsup|j>*\<frak-l\><rsub|q><rsup|D>*<around|(|\<lambda\>/q|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>
       and, if <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>,
       <math|<around|\<\|\|\>|\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<cal-A\>>|\<\|\|\>><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c<rsub|L>*\<varkappa\><rsub|q>/q>.
     </enumerate>
@@ -1369,11 +1372,12 @@
       <math|<math-ss|Y><rsub|\<alpha\>>>; the kernels of
       <math|<math-ss|A><rsub|q>> and <math|<math-ss|A><rsub|q>A> have rows
       with <math|\<zeta\>>-moments at scale <math|q<rsup|-1/s>> bounded
-      uniformly; <math|<math-ss|A><rsub|q>> is the unique inverse of
-      <math|K<rsub|q>+A> on fields of growth less than <math|\<zeta\>/2>; and
-      these objects are continuous in <math|q\<geqslant\>q<rsub|0>>, locally
-      uniformly over fields with a common growth bound. Consequently, along
-      every path <math|q\<mapsto\>\<Phi\><rsub|q>> continuous in
+      uniformly. The inverse <math|<math-ss|A><rsub|q>> is characterized on
+      fields of growth less than <math|\<zeta\>/2> by the resolvent equation
+      in Proposition<nbsp><reference|F:L5coef>, and these objects are
+      continuous in <math|q\<geqslant\>q<rsub|0>>, locally uniformly over
+      fields with a common growth bound. Consequently, along every path
+      <math|q\<mapsto\>\<Phi\><rsub|q>> continuous in
       <math|<math-ss|Y><rsub|\<alpha\>>>, the maps
       <math|q\<mapsto\><math-ss|A><rsub|q><around|(|\<Phi\><rsub|q>|)>>,
       <math|C<rsub|q>\<mathD\><rsup|2>U<rsub|q><around|(|\<Phi\><rsub|q>|)>>
@@ -1434,7 +1438,7 @@
   With <math|\<varpi\><rsub|v,\<beta\>><around|(|\<tau\>|)>=<frac|v<rsup|\<beta\>>|\<Gamma\><around|(|\<beta\>|)>>*\<tau\><rsup|\<beta\>-1>*e<rsup|-v*\<tau\>/2>>,
 
   <\equation>
-    <label|g1:eq:laplace>C<rsub|t>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*\<tau\>>*p<rsub|\<tau\>>*<space|0.17em>d*\<tau\>,<space|2em>\<cal-F\><rsub|v,\<beta\>>\<assign\>v<rsup|\<beta\>>*<around|(|v/2+B<rsub|0>|)><rsup|-\<beta\>>=<big|int><rsub|0><rsup|\<infty\>>\<varpi\><rsub|v,\<beta\>><around|(|\<tau\>|)>*<space|0.17em>p<rsub|\<tau\>>*<space|0.17em>d*\<tau\>,
+    <label|g1:eq:laplace>C<rsub|t>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*\<tau\>>*p<rsub|\<tau\>>*\<mathd\>\<tau\>,<space|2em>\<cal-F\><rsub|v,\<beta\>>\<assign\>v<rsup|\<beta\>>*<around|(|v/2+B<rsub|0>|)><rsup|-\<beta\>>=<big|int><rsub|0><rsup|\<infty\>>\<varpi\><rsub|v,\<beta\>><around|(|\<tau\>|)>*<space|0.17em>p<rsub|\<tau\>>*\<mathd\>\<tau\>,
   </equation>
 
   and we put <math|\<cal-F\><rsub|\<infty\>,\<beta\>>\<assign\>2<rsup|\<beta\>>*\<delta\>>,
@@ -1480,7 +1484,7 @@
       <math|\<beta\>\<in\><around|[|\<beta\><rsub|0>,1|]>> there is a measure
       <math|\<nu\>\<geqslant\>0> on <math|<around|[|t/<around|(|2*\<frak-d\>|)>,\<infty\>|)>\<times\><around|[|\<beta\>,1|]>>
       of mass at most <math|C*<around|(|t/v|)><rsup|\<zeta\>/s>> with
-      <math|min <around|(|1,<around|(|<around|\||a|\|>*t<rsup|1/s>|)><rsup|\<zeta\>>|)>*\<cal-F\><rsub|v,\<beta\>><around|(|a|)>\<leqslant\><big|int>\<cal-F\><rsub|v<rprime|'>,\<beta\><rprime|'>><around|(|a|)>*<space|0.17em>\<nu\><around|(|d*v<rprime|'>,d*\<beta\><rprime|'>|)>>
+      <math|min <around|(|1,<around|(|<around|\||a|\|>*t<rsup|1/s>|)><rsup|\<zeta\>>|)>*\<cal-F\><rsub|v,\<beta\>><around|(|a|)>\<leqslant\><big|int>\<cal-F\><rsub|v<rprime|'>,\<beta\><rprime|'>><around|(|a|)>*<space|0.17em>\<nu\><around|(|\<mathd\>v<rprime|'>,\<mathd\>\<beta\><rprime|'>|)>>
       for all <math|a>.
     </enumerate>
 
@@ -1495,7 +1499,7 @@
     (2) For <math|\<sigma\>\<less\>1>, with the density
     <math|\<varrho\><rsub|\<sigma\>>> of Lemma<nbsp><reference|g1:lem:stable>
     and <math|\<varrho\><rsub|\<sigma\>,\<tau\>><around|(|\<varsigma\>|)>=\<tau\><rsup|-1/\<sigma\>>*\<varrho\><rsub|\<sigma\>>*<around|(|\<varsigma\>*\<tau\><rsup|-1/\<sigma\>>|)>>,
-    <math|p<rsub|\<tau\>><around|(|x|)>=<big|int><rsub|0><rsup|\<infty\>>\<varrho\><rsub|\<sigma\>,\<tau\>><around|(|\<varsigma\>|)>*P<rsup|h><rsub|\<varsigma\>><around|(|x|)>*<space|0.17em>d*\<varsigma\>>.
+    <math|p<rsub|\<tau\>><around|(|x|)>=<big|int><rsub|0><rsup|\<infty\>>\<varrho\><rsub|\<sigma\>,\<tau\>><around|(|\<varsigma\>|)>*P<rsup|h><rsub|\<varsigma\>><around|(|x|)>*\<mathd\>\<varsigma\>>.
     (3) Torus kernels are the periodizations of the kernels on
     <math|\<Lambda\><rsub|h>>: <math|p<rsup|L><rsub|\<tau\>><around|(|x|)>=<big|sum><rsub|m>p<rsub|\<tau\>>*<around|(|x+L*m|)>>,
     and the same for <math|C<rsub|t>>, <math|\<cal-F\><rsub|v,\<beta\>>> and
@@ -1506,7 +1510,7 @@
     (1) <math|\<Delta\><rsub|h>=h<rsup|-2>*\<Delta\><rsub|1>> in the
     coordinates <math|x=h*y>, and (2) for the second identity. (2) Spectral
     theorem for the bounded operator <math|-\<Delta\><rsub|h>\<geqslant\>0>
-    and <math|e<rsup|-\<tau\>*\<lambda\><rsup|\<sigma\>>>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varsigma\>*\<lambda\>>*\<varrho\><rsub|\<sigma\>,\<tau\>><around|(|\<varsigma\>|)>*<space|0.17em>d*\<varsigma\>>.
+    and <math|e<rsup|-\<tau\>*\<lambda\><rsup|\<sigma\>>>=<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varsigma\>*\<lambda\>>*\<varrho\><rsub|\<sigma\>,\<tau\>><around|(|\<varsigma\>|)>*\<mathd\>\<varsigma\>>.
     (3) <math|\<Delta\><rsub|h>> commutes with periodic lifting; power
     series, then (2) and Tonelli.
   </proof>
@@ -1515,7 +1519,7 @@
   <math|<around|(|x,a,\<tau\>,t,v|)>\<mapsto\><around|(|x/h,a/h,\<tau\>*h<rsup|-s>,t*h<rsup|s>,v*h<rsup|s>|)>>,
   kernels multiplied by <math|h<rsup|3>>, may be proved at <math|h=1>; all
   statements of Theorem<nbsp><reference|g1:thm> are of this form. By (3), an
-  inequality <math|<around|\||X<around|(|x|)>|\|>\<leqslant\><big|sum><rsub|e><big|int>p<rsub|u>*<around|(|x+e|)>*\<mu\>*<around|(|d*u|)>>
+  inequality <math|<around|\||X<around|(|x|)>|\|>\<leqslant\><big|sum><rsub|e><big|int>p<rsub|u>*<around|(|x+e|)>*\<mu\>*<around|(|\<mathd\>u|)>>
   on <math|\<Lambda\><rsub|h>> implies the same on <math|\<bbb-T\>> (sum over
   images; for (d) use <math|<around|\||a|\|><rsub|\<bbb-T\>>\<leqslant\><around|\||a+L*m|\|>>),
   so (b)\U(d) on <math|\<bbb-T\>> follow from <math|\<Lambda\><rsub|h>>.
@@ -1527,7 +1531,7 @@
 
   <\equation>
     <label|g1:eq:1d>Q<rsub|\<varsigma\>><around|(|n|)>=<frac|1|2*\<pi\>>*<big|int><rsub|-\<pi\>><rsup|\<pi\>>e<rsup|i*n*\<theta\>>*e<rsup|-2*\<varsigma\>*<around|(|1-cos
-    \<theta\>|)>>*d*\<theta\>=e<rsup|-2*\<varsigma\>>*<big|sum><rsub|l\<geqslant\>0><frac|\<varsigma\><rsup|2*l+<around|\||n|\|>>|l!<space|0.17em><around|(|l+<around|\||n|\|>|)>!>,
+    \<theta\>|)>>*\<mathd\>\<theta\>=e<rsup|-2*\<varsigma\>>*<big|sum><rsub|l\<geqslant\>0><frac|\<varsigma\><rsup|2*l+<around|\||n|\|>>|l!<space|0.17em><around|(|l+<around|\||n|\|>|)>!>,
   </equation>
 
   and <math|P<rsup|1><rsub|\<varsigma\>><around|(|x|)>=<big|prod><rsub|i=1><rsup|3>Q<rsub|\<varsigma\>><around|(|x<rsub|i>|)>>
@@ -1566,7 +1570,7 @@
     <math|Q<rsub|\<varsigma\>><around|(|n|)>\<leqslant\><around|(|<frac|n+1|\<varsigma\>>+1|)>*Q<rsub|\<varsigma\>>*<around|(|n+1|)>>;
     iterate, and use <math|<frac|\<varsigma\>|l+1+\<varsigma\>>\<geqslant\>e<rsup|-<around|(|l+1|)>/\<varsigma\>>>;
     and <math|Q<rsub|\<varsigma\>><around|(|0|)>\<geqslant\><frac|1|2*\<pi\>>*<big|int><rsub|<around|\||\<theta\>|\|>\<leqslant\>min
-    <around|(|\<pi\>,\<varsigma\><rsup|-1/2>|)>>e<rsup|-\<varsigma\>*\<theta\><rsup|2>>*d*\<theta\>>.
+    <around|(|\<pi\>,\<varsigma\><rsup|-1/2>|)>>e<rsup|-\<varsigma\>*\<theta\><rsup|2>>*\<mathd\>\<theta\>>.
     (4) Shift the contour to <math|\<theta\>+i*\<xi\>>,
     <math|<around|\||\<xi\>|\|>\<leqslant\>1>: with <math|cosh
     \<xi\>-1\<leqslant\>0.55*\<xi\><rsup|2>> and <math|1-cos
@@ -1653,12 +1657,12 @@
     <dueto|Stable subordinator><label|g1:lem:stable> Let
     <math|0\<less\>\<sigma\>\<less\>1>. There is a probability density
     <math|\<varrho\><rsub|\<sigma\>>> on <math|<around|(|0,\<infty\>|)>> with
-    <math|<big|int>e<rsup|-\<lambda\>*u>*\<varrho\><rsub|\<sigma\>><around|(|u|)>*d*u=e<rsup|-\<lambda\><rsup|\<sigma\>>>>,
+    <math|<big|int>e<rsup|-\<lambda\>*u>*\<varrho\><rsub|\<sigma\>><around|(|u|)>*\<mathd\>u=e<rsup|-\<lambda\><rsup|\<sigma\>>>>,
     and (B1) <math|\<varrho\><rsub|\<sigma\>>\<leqslant\>C<rsub|\<varrho\>>*min
     <around|(|1,u<rsup|-1-\<sigma\>>|)>>,
     <math|\<varrho\><rsub|\<sigma\>><around|(|u|)>\<geqslant\>c<rsub|\<varrho\>>*u<rsup|-1-\<sigma\>>>
     for <math|u\<geqslant\>u<rsub|0>>; (B2)
-    <math|<big|int>u<rsup|-m>*\<varrho\><rsub|\<sigma\>><around|(|u|)>*d*u=\<Gamma\>*<around|(|1+m/\<sigma\>|)>/\<Gamma\>*<around|(|1+m|)>>
+    <math|<big|int>u<rsup|-m>*\<varrho\><rsub|\<sigma\>><around|(|u|)>*\<mathd\>u=\<Gamma\>*<around|(|1+m/\<sigma\>|)>/\<Gamma\>*<around|(|1+m|)>>
     for <math|m\<gtr\>0>.
   </lemma>
 
@@ -1670,7 +1674,7 @@
     <math|\<varrho\><rsub|\<sigma\>><around|(|u|)>=<frac|\<sigma\>|\<Gamma\>*<around|(|1-\<sigma\>|)>>*u<rsup|-1-\<sigma\>>*<around|(|1+O<around|(|u<rsup|-\<sigma\>>|)>|)>>,
     from Pollard's series (H.<nbsp>Pollard, Bull. Amer. Math. Soc. 52 (1946)
     908\U910; Feller, Vol.<nbsp>II, ŸXVII.6); it is cited. (B2):
-    <math|u<rsup|-m>=\<Gamma\><around|(|m|)><rsup|-1>*<big|int>\<lambda\><rsup|m-1>*e<rsup|-\<lambda\>*u>*d*\<lambda\>>
+    <math|u<rsup|-m>=\<Gamma\><around|(|m|)><rsup|-1>*<big|int>\<lambda\><rsup|m-1>*e<rsup|-\<lambda\>*u>*\<mathd\>\<lambda\>>
     and Tonelli.
   </proof>
 
@@ -1680,7 +1684,7 @@
     <math|T=\<tau\><rsup|1/\<sigma\>>>, and let <math|\<rho\>\<geqslant\>0>
     satisfy <math|\<rho\><around|(|u|)>\<leqslant\>A*u<rsup|-1-\<sigma\>>>
     for <math|u\<geqslant\>1> and <math|<big|int><around|(|1+u<rsup|-8>|)>*\<rho\>\<leqslant\>A>.
-    Then <math|<big|int><rsub|0><rsup|\<infty\>>T<rsup|-1>*\<rho\>*<around|(|\<varsigma\>/T|)>*\<cal-E\><rsup|c<rsub|0>><rsub|\<varsigma\>><around|(|x|)>*<space|0.17em>d*\<varsigma\>\<leqslant\>C*<around|(|\<sigma\>,c<rsub|0>|)>*A*<space|0.17em><wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>>.
+    Then <math|<big|int><rsub|0><rsup|\<infty\>>T<rsup|-1>*\<rho\>*<around|(|\<varsigma\>/T|)>*\<cal-E\><rsup|c<rsub|0>><rsub|\<varsigma\>><around|(|x|)>*\<mathd\>\<varsigma\>\<leqslant\>C*<around|(|\<sigma\>,c<rsub|0>|)>*A*<space|0.17em><wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>>.
   </lemma>
 
   <\proof>
@@ -1696,7 +1700,7 @@
     <em|The point <math|x=0>.> <math|\<cal-E\><rsup|c<rsub|0>><rsub|\<varsigma\>><around|(|0|)>=min
     <around|(|1,\<varsigma\><rsup|-3/2>|)>>, so
     <math|I<around|(|0|)>=<big|int>\<rho\><around|(|u|)>*min
-    <around|(|1,<around|(|u*T|)><rsup|-3/2>|)>*<space|0.17em>d*u\<leqslant\>min
+    <around|(|1,<around|(|u*T|)><rsup|-3/2>|)>*\<mathd\>u\<leqslant\>min
     <around*|(|<big|int>\<rho\>,<space|0.17em>T<rsup|-3/2>*<space|-0.17em><big|int>u<rsup|-3/2>*\<rho\>|)>\<leqslant\>A*min
     <around|(|1,T<rsup|-3/2>|)>=A*<space|0.17em><wide|p|\<bar\>><rsub|\<tau\>><around|(|0|)>>.
 
@@ -1725,7 +1729,7 @@
     <math|<wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>=T<rsup|-3/2>> (as
     <math|T\<geqslant\>1> and <math|T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>\<geqslant\>T<rsup|-3/2>>),
     and <math|I<around|(|x|)>\<leqslant\>C*<big|int>\<rho\><around|(|u|)>*min
-    <around|(|1,<around|(|u*T|)><rsup|-3/2>|)>*<space|0.17em>d*u\<leqslant\>C*T<rsup|-3/2>*<big|int>u<rsup|-3/2>*\<rho\>\<leqslant\>C*A*<space|0.17em><wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>>.
+    <around|(|1,<around|(|u*T|)><rsup|-3/2>|)>*\<mathd\>u\<leqslant\>C*T<rsup|-3/2>*<big|int>u<rsup|-3/2>*\<rho\>\<leqslant\>C*A*<space|0.17em><wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>>.
 
     <em|Case <math|T\<less\><around|\||x|\|><rsup|2>>.> Then
     <math|<wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>=T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>,
@@ -1737,21 +1741,21 @@
       <item><math|\<varsigma\>\<geqslant\><around|\||x|\|><rsup|2>>: here
       <math|u=\<varsigma\>/T\<gtr\>1> and
       <math|\<rho\><around|(|u|)>\<leqslant\>A*u<rsup|-1-\<sigma\>>>, so the
-      piece is at most <math|A*T<rsup|\<sigma\>>*<big|int><rsub|<around|\||x|\|><rsup|2>><rsup|\<infty\>>\<varsigma\><rsup|-5/2-\<sigma\>>*d*\<varsigma\>=<frac|A|3/2+\<sigma\>>*T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>.
+      piece is at most <math|A*T<rsup|\<sigma\>>*<big|int><rsub|<around|\||x|\|><rsup|2>><rsup|\<infty\>>\<varsigma\><rsup|-5/2-\<sigma\>>*\<mathd\>\<varsigma\>=<frac|A|3/2+\<sigma\>>*T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>.
 
       <item><math|max <around|(|1,T|)>\<leqslant\>\<varsigma\>\<leqslant\><around|\||x|\|><rsup|2>>:
       with <math|\<rho\>*<around|(|\<varsigma\>/T|)>\<leqslant\>A*<around|(|\<varsigma\>/T|)><rsup|-1-\<sigma\>>>,
-      the piece is at most <math|C<around|\||x|\|><rsup|-6>*A*T<rsup|\<sigma\>>*<big|int><rsub|0><rsup|<around|\||x|\|><rsup|2>>\<varsigma\><rsup|1/2-\<sigma\>>*d*\<varsigma\>=<frac|C*A|3/2-\<sigma\>>*T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>.
+      the piece is at most <math|C<around|\||x|\|><rsup|-6>*A*T<rsup|\<sigma\>>*<big|int><rsub|0><rsup|<around|\||x|\|><rsup|2>>\<varsigma\><rsup|1/2-\<sigma\>>*\<mathd\>\<varsigma\>=<frac|C*A|3/2-\<sigma\>>*T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>.
 
       <item><math|1\<leqslant\>\<varsigma\>\<leqslant\>T> (only if
       <math|T\<gtr\>1>): <math|\<varsigma\><rsup|3/2>\<leqslant\>T<rsup|3/2>>,
       so the piece is at most <math|C<around|\||x|\|><rsup|-6>*T<rsup|3/2>*<big|int>\<rho\>\<leqslant\>C*A*T<rsup|3/2><around|\||x|\|><rsup|-6>=C*A*<space|0.17em>T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>*<around|(|T/<around|\||x|\|><rsup|2>|)><rsup|3/2-\<sigma\>>\<leqslant\>C*A*<space|0.17em><wide|p|\<bar\>><rsub|\<tau\>><around|(|x|)>>.
 
       <item><math|\<varsigma\>\<less\>1>: the piece is at most
-      <math|C<around|\||x|\|><rsup|-6>*T*<big|int><rsub|0><rsup|1/T>u*\<rho\><around|(|u|)>*<space|0.17em>d*u>.
+      <math|C<around|\||x|\|><rsup|-6>*T*<big|int><rsub|0><rsup|1/T>u*\<rho\><around|(|u|)>*\<mathd\>u>.
       If <math|T\<gtr\>1> this is at most
       <math|C<around|\||x|\|><rsup|-6>*<big|int>\<rho\>\<leqslant\>C*A<around|\||x|\|><rsup|-6>\<leqslant\>C*A*T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>.
-      If <math|T\<leqslant\>1>, <math|<big|int><rsub|0><rsup|1/T>u*\<rho\>\<leqslant\><big|int><rsub|0><rsup|1>\<rho\>+A*<big|int><rsub|1><rsup|1/T>u<rsup|-\<sigma\>>*d*u\<leqslant\>A+<frac|A|1-\<sigma\>>*T<rsup|\<sigma\>-1>>,
+      If <math|T\<leqslant\>1>, <math|<big|int><rsub|0><rsup|1/T>u*\<rho\>\<leqslant\><big|int><rsub|0><rsup|1>\<rho\>+A*<big|int><rsub|1><rsup|1/T>u<rsup|-\<sigma\>>*\<mathd\>u\<leqslant\>A+<frac|A|1-\<sigma\>>*T<rsup|\<sigma\>-1>>,
       and the piece is at most <math|<frac|C*A|1-\<sigma\>>*T<rsup|\<sigma\>><around|\||x|\|><rsup|-6>\<leqslant\><frac|C*A|1-\<sigma\>>*T<rsup|\<sigma\>><around|\||x|\|><rsup|-3-2*\<sigma\>>>,
       using <math|T\<leqslant\>T<rsup|\<sigma\>>> and
       <math|<around|\||x|\|>\<geqslant\>1>.
@@ -1796,7 +1800,7 @@
     <math|0\<less\>\<tau\>\<leqslant\>1/t> and <math|a\<ne\>0>:
 
     <\equation*>
-      min <around|(|1,<around|(|<around|\||a|\|>*t<rsup|1/s>|)><rsup|\<zeta\>>|)>*p<rsub|\<tau\>><around|(|a|)>\<leqslant\>C*<around*|[|<around|(|t*\<tau\>|)><rsup|\<zeta\>/s>*p<rsub|\<frak-d\>*\<tau\>><around|(|a|)>+t<rsup|\<zeta\>/s>*\<tau\>*<big|int><rsub|\<tau\>><rsup|2/t>u<rsup|\<zeta\>/s-2>*p<rsub|\<frak-d\>*u><around|(|a|)>*<space|0.17em>d*u|]>,
+      min <around|(|1,<around|(|<around|\||a|\|>*t<rsup|1/s>|)><rsup|\<zeta\>>|)>*p<rsub|\<tau\>><around|(|a|)>\<leqslant\>C*<around*|[|<around|(|t*\<tau\>|)><rsup|\<zeta\>/s>*p<rsub|\<frak-d\>*\<tau\>><around|(|a|)>+t<rsup|\<zeta\>/s>*\<tau\>*<big|int><rsub|\<tau\>><rsup|2/t>u<rsup|\<zeta\>/s-2>*p<rsub|\<frak-d\>*u><around|(|a|)>*\<mathd\>u|]>,
     </equation*>
 
     and <math|p<rsub|\<tau\>>\<leqslant\>C*p<rsub|\<frak-d\>*\<tau\>>> for
@@ -1831,9 +1835,9 @@
     <math|v\<geqslant\>t>, <math|<wide|\<beta\>|\<bar\>>=min
     <around|(|1,\<beta\>+\<zeta\>/s|)>> and <math|m<around|(|u|)>=min
     <around|(|1,<around|(|t*u|)><rsup|\<zeta\>/s>|)>*\<varpi\><rsub|v,\<beta\>><around|(|u|)>+t<rsup|\<zeta\>/s>*u<rsup|\<zeta\>/s-2>*<with|math-font|Bbb|1><rsub|u\<leqslant\>2/t>*<big|int><rsub|0><rsup|min
-    <around|(|u,1/t|)>>\<tau\>*\<varpi\><rsub|v,\<beta\>><around|(|\<tau\>|)>*d*\<tau\>>.
-    Then <math|m<around|(|u|)>\<leqslant\><big|int>\<varpi\><rsub|v<rprime|'>,\<beta\><rprime|'>><around|(|u|)>*\<nu\><rsub|0><around|(|d*v<rprime|'>,d*\<beta\><rprime|'>|)>>
-    with <math|\<nu\><rsub|0>=C*<around|(|t/v|)><rsup|\<zeta\>/s>*\<delta\><rsub|<around|(|v/2,<wide|\<beta\>|\<bar\>>|)>>+C*t<rsup|\<zeta\>/s>*v<rsup|-1>*v<rprime|'><rsup|-\<zeta\>/s>*<with|math-font|Bbb|1><rsub|<around|[|t/2,v|]>><around|(|v<rprime|'>|)>*d*v<rprime|'>\<otimes\>\<delta\><rsub|\<beta\>>>,
+    <around|(|u,1/t|)>>\<tau\>*\<varpi\><rsub|v,\<beta\>><around|(|\<tau\>|)>*\<mathd\>\<tau\>>.
+    Then <math|m<around|(|u|)>\<leqslant\><big|int>\<varpi\><rsub|v<rprime|'>,\<beta\><rprime|'>><around|(|u|)>*\<nu\><rsub|0><around|(|\<mathd\>v<rprime|'>,\<mathd\>\<beta\><rprime|'>|)>>
+    with <math|\<nu\><rsub|0>=C*<around|(|t/v|)><rsup|\<zeta\>/s>*\<delta\><rsub|<around|(|v/2,<wide|\<beta\>|\<bar\>>|)>>+C*t<rsup|\<zeta\>/s>*v<rsup|-1>*v<rprime|'><rsup|-\<zeta\>/s>*<with|math-font|Bbb|1><rsub|<around|[|t/2,v|]>><around|(|v<rprime|'>|)>*\<mathd\>v<rprime|'>\<otimes\>\<delta\><rsub|\<beta\>>>,
     of mass <math|\<leqslant\>C*<around|(|t/v|)><rsup|\<zeta\>/s>>.
   </lemma>
 
@@ -1855,7 +1859,7 @@
   <around|(|1,<around|\||a|\|><rsup|2>*\<tau\><rsup|-2/s>|)>\<leqslant\>min
   <around|(|1,<around|(|<around|\||a|\|>*\<tau\><rsup|-1/s>|)><rsup|\<zeta\>>|)>>,
   <math|<around|\||\<delta\><rsup|2><rsub|a>*C<rsub|t><around|(|x|)>|\|>\<leqslant\>C*<big|sum><rsub|e><big|int>e<rsup|-t*\<tau\>>*min
-  <around|(|1,<around|(|<around|\||a|\|>*\<tau\><rsup|-1/s>|)><rsup|\<zeta\>>|)>*p<rsub|\<frak-d\>*\<tau\>>*<around|(|x+e|)>*d*\<tau\>>.
+  <around|(|1,<around|(|<around|\||a|\|>*\<tau\><rsup|-1/s>|)><rsup|\<zeta\>>|)>*p<rsub|\<frak-d\>*\<tau\>>*<around|(|x+e|)>*\<mathd\>\<tau\>>.
   If <math|<around|\||a|\|>*t<rsup|1/s>\<leqslant\>1> bound the minimum by
   <math|<around|\||a|\|><rsup|\<zeta\>>*\<tau\><rsup|-\<zeta\>/s>> and
   recognize <math|c*<space|0.17em>t<rsup|\<zeta\>/s-1>*\<cal-F\><rsub|2*t/\<frak-d\>,1-\<zeta\>/s>>;
@@ -1864,10 +1868,10 @@
   and <math|\<cal-F\><rsub|2*v,1>\<leqslant\>C*\<cal-F\><rsub|v,\<beta\><rprime|'>>>.
   (d) At <math|a=0> the left side vanishes. Otherwise insert
   Lemma<nbsp><reference|g1:lem:star> into
-  <math|\<cal-F\><rsub|v,\<beta\>>=<big|int>\<varpi\><rsub|v,\<beta\>>*p<rsub|\<tau\>>*d*\<tau\>>
+  <math|\<cal-F\><rsub|v,\<beta\>>=<big|int>\<varpi\><rsub|v,\<beta\>>*p<rsub|\<tau\>>*\<mathd\>\<tau\>>
   (for <math|\<tau\>\<gtr\>1/t> use <math|p<rsub|\<tau\>>\<leqslant\>C*p<rsub|\<frak-d\>*\<tau\>>>),
   exchange the integrals, and apply Lemma<nbsp><reference|g1:lem:weights>;
-  <math|<big|int>\<varpi\><rsub|v<rprime|'>,\<beta\><rprime|'>><around|(|u|)>*p<rsub|\<frak-d\>*u>*d*u=\<cal-F\><rsub|v<rprime|'>/\<frak-d\>,\<beta\><rprime|'>>>.
+  <math|<big|int>\<varpi\><rsub|v<rprime|'>,\<beta\><rprime|'>><around|(|u|)>*p<rsub|\<frak-d\>*u>*\<mathd\>u=\<cal-F\><rsub|v<rprime|'>/\<frak-d\>,\<beta\><rprime|'>>>.
 
   At <math|\<sigma\>=1> the scale <math|t> in (c) is replaced by
   <math|t/\<frak-d\><rsub|0>>, and the class of (d) is supported on scales
@@ -1881,7 +1885,7 @@
   <\lemma>
     <dueto|Jump kernel><label|F:J> For <math|3/4\<less\>\<sigma\>\<less\>1>,
     <math|<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>*f<around|(|x|)>=<big|sum><rsub|z\<ne\>0>h<rsup|3>*J<rsub|h><around|(|z|)>*<around|(|f<around|(|x|)>-f*<around|(|x+z|)>|)>>
-    with <math|J<rsub|h><around|(|z|)>=<frac|\<sigma\>|\<Gamma\>*<around|(|1-\<sigma\>|)>>*<big|int><rsub|0><rsup|\<infty\>>P<rsup|h><rsub|\<varsigma\>><around|(|z|)>*\<varsigma\><rsup|-1-\<sigma\>>*d*\<varsigma\>=h<rsup|-3-s>*J<rsub|1>*<around|(|z/h|)>>
+    with <math|J<rsub|h><around|(|z|)>=<frac|\<sigma\>|\<Gamma\>*<around|(|1-\<sigma\>|)>>*<big|int><rsub|0><rsup|\<infty\>>P<rsup|h><rsub|\<varsigma\>><around|(|z|)>*\<varsigma\><rsup|-1-\<sigma\>>*\<mathd\>\<varsigma\>=h<rsup|-3-s>*J<rsub|1>*<around|(|z/h|)>>
     and <math|0\<less\>J<rsub|h><around|(|z|)>\<leqslant\>c<rsub|J><around|\||z|\|><rsup|-3-s>>
     for all <math|z\<ne\>0>, uniformly in <math|h>;
     <math|J<rsub|h><around|(|z<rsub|h>|)>\<to\>c<rsub|3,s><around|\||z|\|><rsup|-3-s>>
@@ -1892,10 +1896,10 @@
   </lemma>
 
   <\proof>
-    Bochner's formula <math|\<lambda\><rsup|\<sigma\>>=<frac|\<sigma\>|\<Gamma\>*<around|(|1-\<sigma\>|)>>*<big|int><around|(|1-e<rsup|-\<varsigma\>*\<lambda\>>|)>*\<varsigma\><rsup|-1-\<sigma\>>*d*\<varsigma\>>
+    Bochner's formula <math|\<lambda\><rsup|\<sigma\>>=<frac|\<sigma\>|\<Gamma\>*<around|(|1-\<sigma\>|)>>*<big|int><around|(|1-e<rsup|-\<varsigma\>*\<lambda\>>|)>*\<varsigma\><rsup|-1-\<sigma\>>*\<mathd\>\<varsigma\>>
     and the spectral theorem. By Lemma<nbsp><reference|g1:lem:3d>(1) at
     <math|h=1>, <math|<around|\||n|\|>\<geqslant\>1>:
-    <math|J<rsub|1><around|(|n|)>\<leqslant\>C*<big|int><rsub|0><rsup|1>\<varsigma\><rsup|-\<sigma\>>*e<rsup|-<around|\||n|\|>/36>*d*\<varsigma\>+C*<big|int><rsub|1><rsup|\<infty\>>\<varsigma\><rsup|-5/2-\<sigma\>>*e<rsup|-\<phi\><rsub|\<varsigma\>><around|(|<around|\||n|\|>|)>/36>*d*\<varsigma\>\<leqslant\>C<around|\||n|\|><rsup|-3-2*\<sigma\>>>;
+    <math|J<rsub|1><around|(|n|)>\<leqslant\>C*<big|int><rsub|0><rsup|1>\<varsigma\><rsup|-\<sigma\>>*e<rsup|-<around|\||n|\|>/36>*\<mathd\>\<varsigma\>+C*<big|int><rsub|1><rsup|\<infty\>>\<varsigma\><rsup|-5/2-\<sigma\>>*e<rsup|-\<phi\><rsub|\<varsigma\>><around|(|<around|\||n|\|>|)>/36>*\<mathd\>\<varsigma\>\<leqslant\>C<around|\||n|\|><rsup|-3-2*\<sigma\>>>;
     scaling. The limit: local central limit for
     <math|P<rsup|h><rsub|\<varsigma\>><around|(|z<rsub|h>|)>> (Fourier) and
     dominated convergence.
@@ -1923,13 +1927,14 @@
     <math|f<rsub|R><around|(|x|)>=f*<around|(|<around|(|x-X<rsub|0>|)>/R|)>>.
     Dynkin's formula and optional stopping give
     <math|\<bbb-P\>*<around|(|T<rsub|R>\<leqslant\>u|)>\<leqslant\>u*<around|\<\|\|\>|\<cal-L\>*f<rsub|R>|\<\|\|\>><rsub|\<infty\>>>,
-    and by symmetry of <math|J<rsub|h>> and Lemma<nbsp><reference|F:J>,
-    <math|<around|\<\|\|\>|\<cal-L\>*f<rsub|R>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c*<big|sum><rsub|z\<ne\>0>h<rsup|3><around|\||z|\|><rsup|-3-s>*min
+    and for <math|\<sigma\>\<less\>1>, by symmetry and
+    Lemma<nbsp><reference|F:J>, <math|<around|\<\|\|\>|\<cal-L\>*f<rsub|R>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c*<big|sum><rsub|z\<ne\>0>h<rsup|3><around|\||z|\|><rsup|-3-s>*min
     <around|(|1,<around|\||z|\|><rsup|2>/R<rsup|2>|)>\<leqslant\>c*R<rsup|-s>>
-    (<math|c*R<rsup|-2>> if <math|\<sigma\>=1>). The torus process is a
-    projection, with larger exit times. (ii)
-    <math|\<bbb-E\>*e<rsup|-t*T<rsub|R>>=<big|int>t*e<rsup|-t*u>*\<bbb-P\>*<around|(|T<rsub|R>\<leqslant\>u|)>*d*u>.
-    (iii) <math|\<bbb-E\>*d*<around|(|X<rsub|\<tau\>>,X<rsub|0>|)><rsup|\<zeta\>>\<leqslant\>\<tau\><rsup|\<zeta\>/s>+<big|int><rsub|\<tau\><rsup|1/s>><rsup|\<infty\>>\<zeta\>*r<rsup|\<zeta\>-1>*c*\<tau\>*r<rsup|-s>*d*r>.
+    by splitting the sum at <math|R>. For <math|\<sigma\>=1> use just the six
+    nearest neighbours and the second difference bound
+    <math|c*h<rsup|2>/R<rsup|2>>. The torus process is a projection, with
+    larger exit times. (ii) <math|\<bbb-E\>*e<rsup|-t*T<rsub|R>>=<big|int>t*e<rsup|-t*u>*\<bbb-P\>*<around|(|T<rsub|R>\<leqslant\>u|)>*\<mathd\>u>.
+    (iii) <math|\<bbb-E\>*d*<around|(|X<rsub|\<tau\>>,X<rsub|0>|)><rsup|\<zeta\>>\<leqslant\>\<tau\><rsup|\<zeta\>/s>+<big|int><rsub|\<tau\><rsup|1/s>><rsup|\<infty\>>\<zeta\>*r<rsup|\<zeta\>-1>*c*\<tau\>*r<rsup|-s>*\<mathd\>r>.
     This is the upper half of Pruitt's estimate (W.<nbsp>E.<nbsp>Pruitt, Ann.
     Probab. 9 (1981) 948\U956).
   </proof>
@@ -1946,7 +1951,7 @@
   </lemma>
 
   <\proof>
-    Feynman\UKac: <math|<wide|G|~><rsub|t>*\<varphi\><around|(|z|)>=\<bbb-E\><rsub|z>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*u-<big|int><rsub|0><rsup|u>V<around|(|X|)>>*\<varphi\><around|(|X<rsub|u>|)>*d*u>.
+    Feynman\UKac: <math|<wide|G|~><rsub|t>*\<varphi\><around|(|z|)>=\<bbb-E\><rsub|z>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t*u-<big|int><rsub|0><rsup|u>V<around|(|X|)>>*\<varphi\><around|(|X<rsub|u>|)>*\<mathd\>u>.
     Let <math|T<rsub|k>> be the exit time of the ball of radius
     <math|2<rsup|k>*t<rsup|-1/s>> about <math|z>, <math|T<rsub|-1>=0>. On
     <math|<around|[|T<rsub|k-1>,T<rsub|k>|)>> the weight is
@@ -2024,9 +2029,9 @@
     <math|\<psi\><rsup|\<sharp\>><rsub|u>=<around|(|u+B|)><rsup|-1>*V<rsup|\<sharp\>>*1>.
     Then <math|B*\<psi\><rsup|\<sharp\>><rsub|u>\<geqslant\>-u*\<psi\><rsup|\<sharp\>><rsub|u>>
     and <math|B<rsub|0>*\<psi\><rsup|\<sharp\>><rsub|u>\<geqslant\>-u*\<psi\><rsup|\<sharp\>><rsub|u>>.
-    Consequently, for <math|f<around|(|b|)>=<big|int><rsub|0><rsup|\<infty\>>m<around|(|\<tau\>|)>*e<rsup|-\<tau\>*b>*d*\<tau\>>
+    Consequently, for <math|f<around|(|b|)>=<big|int><rsub|0><rsup|\<infty\>>m<around|(|\<tau\>|)>*e<rsup|-\<tau\>*b>*\<mathd\>\<tau\>>
     with <math|m\<geqslant\>0> and <math|L\<in\><around|{|B,B<rsub|0>|}>>,
-    pointwise <math|f<around|(|L|)>*\<psi\><rsup|\<sharp\>><rsub|u>\<leqslant\><around*|(|<big|int>m<around|(|\<tau\>|)>*e<rsup|u*\<tau\>>*d*\<tau\>|)>*\<psi\><rsup|\<sharp\>><rsub|u>>.
+    pointwise <math|f<around|(|L|)>*\<psi\><rsup|\<sharp\>><rsub|u>\<leqslant\><around*|(|<big|int>m<around|(|\<tau\>|)>*e<rsup|u*\<tau\>>*\<mathd\>\<tau\>|)>*\<psi\><rsup|\<sharp\>><rsub|u>>.
   </lemma>
 
   <\proof>
@@ -2998,7 +3003,7 @@
 
   <\proof>
     The first bound is (E) at <math|d=2>, since <math|\<psi\>\<leqslant\>1>.
-    For the second, <math|<around|\||\<mathD\><rsup|3>W<rsub|j>|[>\<cdot\>,\<cdot\>,z]\|\<leqslant\><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>*<big|sum><rsub|x>w*<wide|O|\<bar\>><rsup|<around|(|1|)>>>
+    For the second, <math|<around|\||\<mathD\><rsup|3>W<rsub|j><around|[|\<cdot\>,\<cdot\>,z|]>|\|>\<leqslant\><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>*<big|sum><rsub|x>w*<wide|O|\<bar\>><rsup|<around|(|1|)>>>
     and <math|\<mathD\><rsup|3>> of the quadratic part vanishes. By
     Cauchy\USchwarz in the summed variables, with
     <math|w=\<lambda\><rsup|1/2>*V<rsup|1/2>>, and then for the positive
@@ -3456,7 +3461,7 @@
     <dueto|(L4), bounds><label|L:L4> For <math|j\<leqslant\>M>,
     <math|q\<geqslant\>q<rsub|0>>, uniformly in mesh, volume and real
     <math|y>: (1) <math|<around|\<\|\|\>|\<Psi\><rsub|j>|\<\|\|\>><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c*\<gamma\><rsub|j><around|(|q|)>>;
-    (2) for bounded <math|z>, <math|<around|\<\|\|\>|\<mathD\><rsup|3>\<cal-A\><rsub|j>|[>\<cdot\>,\<cdot\>,z]\<\|\|\><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c*\<gamma\><rsub|j><around|(|q|)>*<around|(|\<lambda\>/q|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>;
+    (2) for bounded <math|z>, <math|<around|\<\|\|\>|\<mathD\><rsup|3>\<cal-A\><rsub|j><around|[|\<cdot\>,\<cdot\>,z|]>|\<\|\|\>><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c*\<gamma\><rsub|j><around|(|q|)>*<around|(|\<lambda\>/q|)><rsup|1/2><around|\<\|\|\>|z|\<\|\|\>><rsub|\<infty\>>>;
     (3) for <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>,
     <math|<around|\<\|\|\>|\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<leqslant\>M>|\<\|\|\>><rsup|<math-up|k>><rsub|q,\<zeta\>>\<leqslant\>c*\<varkappa\><rsub|q>/q>.
   </theorem>
@@ -3485,8 +3490,9 @@
   the fields of [FQ, Section<nbsp>7.1] have weights of any small positive
   order, so this is no restriction. Write
   <math|\<omega\><rsub|x><around|(|x<rprime|'>|)>=1+<around|(|q<rsup|1/s>*d*<around|(|x,x<rprime|'>|)>|)><rsup|\<zeta\>>>.
-  All uniqueness statements below are in the class of fields of growth less
-  than <math|\<zeta\>/2>.
+  We consider the linear resolvent on fields of growth strictly less than
+  <math|\<zeta\>/2>. For the nonlinear equation we take both the datum and
+  its solution of growth at most <math|\<alpha\>>.
 
   <subsection|The infinite lattice at fixed mesh><label|sec:fixedmesh>
 
@@ -3531,8 +3537,9 @@
   </proof>
 
   <\lemma>
-    <dueto|Large scales at fixed mesh><label|L:larget> At fixed <math|h> and
-    for <math|t\<geqslant\>h<rsup|-s>>, the rows of
+    <dueto|Large scales at fixed mesh><label|L:larget> For fixed <math|h>, a
+    common growth bound <math|Y>, <math|2\<leqslant\>d\<leqslant\>d<rsub|j>>
+    and <math|t\<geqslant\>max<around|(|q<rsub|0>,h<rsup|-s>|)>>, the rows of
     <math|\<mathD\><rsup|d>S<rsub|j>*<around|(|t,y|)>> are bounded by
     <math|c<rsub|h>*<around|(|1+<around|\||x|\|>|)><rsup|c*\<alpha\>>*t<rsup|-2>>,
     and the rows of <math|\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|t,y|)>>
@@ -3541,11 +3548,25 @@
   </lemma>
 
   <\proof>
-    Induction on <math|j>. Rows of <math|G<rsub|t>> are
-    <math|\<leqslant\>1/t> and the seam is
-    <math|\<leqslant\>a<rsub|2><around|(|t|)>\<leqslant\>h<rsup|-3>*t<rsup|-2>>;
-    then <math|\<mathD\><rsup|d>\<cal-A\><rsub|j><around|(|t|)>=\<mathD\><rsup|d>\<cal-A\><rsub|j><around|(|\<infty\>|)>-<big|int><rsub|t><rsup|\<infty\>>\<mathD\><rsup|d>S<rsub|j>>
-    with a quadratic terminal value.
+    Work first on tori. In the loop estimate of
+    Lemma<nbsp><reference|t3:loop> retain the actual seam bound
+    <math|a<rsub|2><around|(|t|)>\<leqslant\>h<rsup|-3>*t<rsup|-2>>. A vertex
+    with <math|m> external derivatives contributes at most
+    <math|c<rsub|h>*r<rsub|t><rsup|-m>> in the killed estimate. This follows
+    from (E) and (Z), the pairing of marks and Cauchy\USchwarz with (O0) and
+    (O2) for an unpaired mark. For the tree use the local bounds, and for a
+    centred quadratic vertex use its composed line. The factors
+    <math|g<rsub|t><rsup|i>*\<frak-l\><rsub|t><rsup|D>> are bounded for
+    positive orders. Thus the product contributes
+    <math|c<rsub|h>*t<rsup|-d/2>>. Removing the first killing by
+    Lemma<nbsp><reference|L:dom> costs at most
+    <math|c<rsub|h,Y>*t*<around|(|1+<around|\||x|\|>|)><rsup|2*\<alpha\>>>.
+    This proves the integrable bound. Integrate from <math|q<rsub|0>>
+    using<nbsp><eqref|eq:hierarchy>. At the initial scale and on the
+    intervening compact interval use the same row estimates, recovering a
+    bare quadratic term as <math|K<rsub|t>*<around|(|C<rsub|t>*\<Theta\>|)>>
+    at fixed mesh. The bounds pass to the infinite lattice by the following
+    proof, which uses them only on the approximating tori.
   </proof>
 
   <\proposition>
@@ -3554,17 +3575,19 @@
     uniform growth bound <math|Y*<around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>>>,
     each <math|y<rsub|n>> either a field on <math|h*\<bbb-Z\><rsup|3>> or
     <math|L<rsub|n>>-periodic with <math|L<rsub|n>\<to\>\<infty\>> (torus
-    objects read as periodic objects). Then for each <math|x>,
-    <math|j\<leqslant\>M>, <math|d\<leqslant\>d<rsub|j>> and
-    <math|t\<geqslant\>q<rsub|0>> the rows
+    rows extended by zero from the cell centred at the root). Then for each
+    <math|x>, <math|j\<leqslant\>M>, <math|2\<leqslant\>d\<leqslant\>d<rsub|j>>
+    and <math|t\<geqslant\>q<rsub|0>> the rows
     <math|\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|t,y<rsub|n>|)><around|(|x,\<cdot\>|)>>
     converge to <math|\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|t,y|)><around|(|x,\<cdot\>|)>>
     in <math|\<ell\><rsup|1><around|(|\<omega\><rsub|x><rsup|1/2>|)>>, and
     <math|\<mathD\>\<cal-A\><rsub|j>*<around|(|t,y<rsub|n>|)><around|(|x|)>\<to\>\<mathD\>\<cal-A\><rsub|j>*<around|(|t,y|)><around|(|x|)>>.
-    The limits satisfy <math|\<cal-T\><rsub|j>>, (W) and
-    Corollary<nbsp><reference|cor:L1L2>, Theorem<nbsp><reference|L:L4> and
-    Propositions<nbsp><reference|L:hess>,<nbsp><reference|L:grad> on
-    <math|h*\<bbb-Z\><rsup|3>> with the same constants.
+    For several inputs use the maximum displacement from the root in the
+    weight. The limits satisfy <math|\<cal-T\><rsub|j>>, (W),
+    Corollary<nbsp><reference|cor:L1L2> and Theorem<nbsp><reference|L:L4> on
+    <math|h*\<bbb-Z\><rsup|3>> with the same constants, including the bounds
+    of Propositions<nbsp><reference|L:hess> and<nbsp><reference|L:grad> when
+    <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>.
   </proposition>
 
   <\proof>
@@ -3578,29 +3601,59 @@
     <math|<big|sum><rsub|c>C<rsub|t>*<around|(|a,c|)>*c*<around|(|1+<around|\||c|\|>|)><rsup|2*\<alpha\>>*C<rsub|t>*<around|(|c,\<cdot\>|)>>,
     summable with the weight <math|\<omega\><rsub|a><rsup|1/2>> since
     <math|2*\<alpha\>+\<zeta\>/2\<less\>s>; it tends to zero by dominated
-    convergence. (ii) Compositions: if the rows of <math|A<rsub|n>>,
-    <math|B<rsub|n>> converge in <math|\<ell\><rsup|1><around|(|\<omega\><rsup|1/2>|)>>
-    with bounds <math|c<rsub|h>*<around|(|1+<around|\||x|\|>|)><rsup|c*\<alpha\>>>
-    (Lemma<nbsp><reference|L:dom>, applied to each factor), and the rows of
-    <math|A> have <math|\<zeta\>>-moments, then
-    <math|A<rsub|n>*B<rsub|n>-A*B=<around|(|A<rsub|n>-A|)>*B<rsub|n>+A*<around|(|B<rsub|n>-B|)>>
-    converges, the first term by Peetre's inequality and the uniform bounds,
-    the second by dominated convergence in the intermediate point, using
-    <math|<around|(|1+<around|\||c|\|>|)><rsup|c*\<alpha\>>\<leqslant\><around|(|1+<around|\||x|\|>|)><rsup|c*\<alpha\>>*\<omega\><rsub|x><around|(|c|)><rsup|1/2>>
-    (<math|c*\<alpha\>\<leqslant\>\<zeta\>/2>). Closures (the seam, kernel
-    values) converge pointwise. (iii) Scale integrals: dominated convergence,
-    by Lemma<nbsp><reference|L:larget> on
-    <math|<around|[|h<rsup|-s>,\<infty\>|)>> and by
-    Lemma<nbsp><reference|L:dom> with the tower bounds on
-    <math|<around|[|q<rsub|0>,h<rsup|-s>|]>>. (iv) The gradient:
-    <math|\<Psi\><rsub|j>*<around|(|t,\<theta\>*y<rsub|n>|)><around|[|y<rsub|n>|]>\<to\>\<Psi\><rsub|j>*<around|(|t,\<theta\>*y|)><around|[|y|]>>
-    by (ii), uniformly in <math|\<theta\>>. (v) Every bound of the tower is
-    of the form <math|<wide|G|~>*\<Sigma\>\<leqslant\>b*<space|0.17em>\<phi\>>,
-    for a nonnegative combination <math|\<Sigma\>> of <math|<around|\||F|\|>>
-    and a profile or constant <math|\<phi\>>, and passes to the limit by
-    Fatou along a periodic approximating sequence. Two approximating
-    sequences can be interlaced, so the limit does not depend on the
-    sequence.
+    convergence. The same argument treats the scalar killing. Seams converge
+    entrywise by composing two such rows, using symmetry and the fixed-mesh
+    bound on kernel values.
+
+    <em|Products and loops.> Keep each vertex attached to the line entering
+    it. These units, with other legs tested by bounded functions, have
+    uniformly bounded absolute row masses and uniformly bounded displacement
+    moments of order <math|\<zeta\>>. Indeed split each displacement at the
+    first vertex and apply Lemma<nbsp><reference|L:KM> to the first line and
+    (W) to the remaining displacement. For a centred term use
+    <math|G*\<Theta\>=<around|(|I-G*H|)>*<around|(|C*\<Theta\>|)>>. The
+    estimates on finite tori suffice here.
+
+    Induct in the order, first at a fixed source scale. With all external
+    sites fixed, split the loop at its squared line. Starting on both sides
+    of the root vertex, orient the two chains towards that line, transposing
+    the second chain at the seam. Restrict every displacement, including
+    those to other vertex legs, to a ball of radius <math|R>. The omitted
+    absolute sum is at most <math|c<rsub|h,t>*R<rsup|-\<zeta\>>> at a fixed
+    root, by putting the moment on the omitted step, using row masses
+    elsewhere and the uniform seam bound. A vertex with an unpaired mark uses
+    Cauchy\USchwarz as above. If the first vertex has a fixed external root,
+    remove its killing by Lemma<nbsp><reference|L:dom>. Kept paths lie in a
+    fixed finite set and no longer wind for large volume. Hence entrywise
+    convergence of the lower orders gives entrywise convergence of the
+    source. This includes the zero background. At fixed mesh a centred vertex
+    can also be recovered from its free dressing by multiplication by
+    <math|K<rsub|t>>, whose absolute row has a finite <math|\<zeta\>>-moment.
+
+    <em|Integration and bounds.> Integrate the entries by
+    Lemma<nbsp><reference|L:larget> and compact-interval domination. At zero
+    background the source row mass determines its zero mode. Row convergence
+    there follows by truncation using the source moment. Thus the prescribed
+    mass anchors and the centred integrals converge at this order, using the
+    same integrable bound for the zero mode. The absolute moments of the
+    resulting vertices are uniform at a fixed root by (W) and
+    Lemma<nbsp><reference|L:dom>. Consequently the tail in the half-weight
+    norm is bounded by <math|c<rsub|h,t,x>*R<rsup|-\<zeta\>/2>>. On the
+    finite remainder entrywise convergence suffices. Applying this to the
+    gradient formula and integrating over the segment gives the last
+    convergence, since <math|\<alpha\>\<less\>\<zeta\>/2>.
+
+    The same finite-set truncations show independence of the periodic
+    approximation and then give the assertion for arbitrary sequences of
+    infinite-lattice backgrounds by diagonal approximation. The absolute
+    estimates pass by Fatou. For auxiliary marks take pointwise subsequential
+    limits of their positive majorants. Tightness with weight <math|w>
+    follows by the displacement argument in Step<nbsp>3 of the proof of
+    Theorem<nbsp><reference|F:ind>, which uses only the finite-torus bounds.
+    The same step treats the positive mixtures at zero background, here with
+    fixed mesh. For the defect, truncate its word series before taking limits
+    and sum the uniform geometric majorants in
+    Section<nbsp><reference|sec:L3>.
   </proof>
 
   <\lemma>
@@ -3673,32 +3726,65 @@
     <math|<around|[|0,3/4|]>>; the sharper bound for
     <math|y<rsub|0>=y<rsub|1>> keeps the factor
     <math|\<eta\>\<leqslant\>c*g<rsub|q>*\<frak-l\><rsub|q><rsup|D<rsub|1>>>
-    of the first term. On the weighted spaces, Peetre's inequality bounds the
-    ratio of weights by <math|c*<space|0.17em>\<omega\><rsub|x><around|(|x<rprime|'>|)>>,
-    and (2) applied to each factor gives the same convergence. Uniqueness: if
-    <math|<around|(|K+<wide|A|\<bar\>>|)>*u=0> with <math|u> of growth less
-    than <math|\<zeta\>/2>, then <math|u=-<wide|G|\<bar\>>*<wide|A|\<bar\>><rsub|c>*u>
-    (bounded solutions of <math|<around|(|K+<wide|H|\<bar\>>|)>*u=f> in that
-    class are unique, by Kato and [FQ, Lemma<nbsp>7.1]), so
-    <math|<around|\<\|\|\>|u|\<\|\|\>><rsub|w>\<leqslant\><frac|3|4><around|\<\|\|\>|u|\<\|\|\>><rsub|w>>
-    in a weighted norm. (2) The <math|n>-th term is a chain of <math|2*n+1>
-    factors; by Lemma<nbsp><reference|L:path> the weight goes on one factor
-    at cost <math|<around|(|2*n+1|)><rsup|3/2>>. A weighted line:
-    Lemma<nbsp><reference|L:KM> with the downstream function
-    <math|\<varphi\>=<around|\||<wide|A|\<bar\>><rsub|c>|\|><around|(|<wide|G|\<bar\>><around|\||<wide|A|\<bar\>><rsub|c>|\|>|)><rsup|m>*<wide|G|\<bar\>>*1>,
-    for which <math|<wide|G|~><rsup|<wide|V|\<bar\>>>*\<varphi\>\<leqslant\><around|(|6*\<eta\>|)><rsup|m+1>/q>.
-    A weighted vertex: Theorem<nbsp><reference|L:L4>(1) for <math|\<Psi\>> at
-    each <math|y<rsub|\<theta\>>>, transferred from the killing by
-    <math|V<rsub|\<theta\>>> to <math|<wide|V|\<bar\>>\<geqslant\>V<rsub|\<theta\>>/6>
-    by Lemma<nbsp><reference|L:avg>(ii) (cost <math|6>); for the dressed
-    <math|\<Theta\>>, the rooted norm of <math|C<rsub|q>*\<Theta\>> and
-    Lemma<nbsp><reference|L:KM> for <math|<wide|G|\<bar\>>*<wide|H|\<bar\>>>.
-    Sum: <math|<big|sum><rsub|n><around|(|2*n+1|)><rsup|2>*<around|(|6*\<eta\>|)><rsup|n>*c/q>.
-    (3) The chain ends with <math|<wide|G|\<bar\>>*<wide|A|\<bar\>>>, and
-    <math|<wide|G|~><rsup|<wide|V|\<bar\>>>*<around|(|<around|\||<wide|H|\<bar\>>|\|>+<around|\||<wide|A|\<bar\>><rsub|c>|\|>|)>\<leqslant\>3+6*\<eta\>>;
-    the moments of the last factor <math|<wide|G|\<bar\>>*<wide|H|\<bar\>>>
-    by Lemma<nbsp><reference|L:KM> with <math|\<varphi\>=<wide|V|\<bar\>>>.
-    (4) <math|<math-ss|A><around|(|K+A|)>=I> gives
+    of the first term. For the remaining claims put
+    <math|B=<wide|G|\<bar\>>*<wide|A|\<bar\>><rsub|c>> and
+    <math|\<rho\>=6*\<eta\>>. By<nbsp><eqref|L:avgbound> its absolute row
+    mass is at most <math|\<rho\>>. We first prove a uniform displacement
+    moment of order <math|\<zeta\>> for this whole product.
+
+    For the regular vertex at <math|y<rsub|\<theta\>>> split the displacement
+    at the end of the first line. For the displacement within the vertex use
+    Theorem<nbsp><reference|L:L4>(1), transferring the bound to
+    <math|<wide|V|\<bar\>>\<geqslant\>V<rsub|\<theta\>>/6> by
+    Lemma<nbsp><reference|L:avg>(ii). For the first displacement apply
+    Lemma<nbsp><reference|L:KM> with the absolute row mass of the regular
+    vertex as downstream function, using the same transfer. Integrate in
+    <math|\<theta\>>. Treat the mass by the free line and use
+
+    <\equation*>
+      <wide|G|\<bar\>>*\<Theta\>=<around|(|I-<wide|G|\<bar\>>*<wide|H|\<bar\>>|)>*<around|(|C<rsub|q>*\<Theta\>|)>.
+    </equation*>
+
+    The two factors have bounded absolute moments by
+    Lemma<nbsp><reference|L:KM> with downstream function
+    <math|<wide|V|\<bar\>>> and by Lemma<nbsp><reference|L:Fmom>. Splitting
+    at their common point proves the assertion without an absolute estimate
+    on the bare centred vertex.
+
+    If <math|M<rsub|B>> bounds the moment of <math|B>, then for
+    <math|n\<geqslant\>1> the absolute row mass of <math|B<rsup|n>> is at
+    most <math|\<rho\><rsup|n>> and its displacement moment is at most
+
+    <\equation*>
+      n<rsup|3/2>*M<rsub|B>*\<rho\><rsup|n-1>.
+    </equation*>
+
+    Indeed Lemma<nbsp><reference|L:path> puts the weight on one step at cost
+    <math|n<rsup|1/2>>, and all other steps use their row masses. Both series
+    are summable. Peetre's inequality gives convergence in the asserted
+    weighted norms. Multiplying by <math|<wide|G|\<bar\>>> gives (2), using
+    its free moment bound. Symmetry follows by reversing each term. For (3)
+    use the same series ending in <math|<wide|G|\<bar\>>*<wide|H|\<bar\>>+B>.
+
+    More explicitly the inverse solves <math|u=<wide|G|\<bar\>>*v-B*u>. For
+    the homogeneous equation iterate <math|u=-B*u> and use the preceding
+    summable bounds, obtaining <math|u=0>. At fixed mesh this formulation
+    agrees with <math|<around|(|K<rsub|q>+<wide|A|\<bar\>>|)>*u=v>. To see
+    this, the resolvent of the killed operator inverts its equation by
+    exhaustion. For a field of growth exponent
+    <math|\<beta\>\<less\>\<zeta\>/2> the boundary term vanishes by
+    comparison with a positive polynomial barrier of exponent strictly
+    between <math|\<beta\>> and <math|\<zeta\>/2>, with length large enough
+    for <hlink|[FQ, Lemma<nbsp>7.1]|fractional-phi4-full-space.tm#lem:weighted-resolvents>.
+    Indeed the killed scalar walk stopped on exiting a ball has expected
+    discounted barrier at most its initial value. Outside the ball the ratio
+    of the field to the barrier tends uniformly to zero. The potential of the
+    absolute source is finite at fixed mesh by the regular vertex estimates
+    above and the finite absolute moment of
+    <math|\<Theta\>=K<rsub|q>*<around|(|C<rsub|q>*\<Theta\>|)>> there.
+    Conversely multiply the resolvent equation by the killed operator at
+    fixed mesh. The absolute bounds justify all the sums. (4)
+    <math|<math-ss|A><around|(|K+A|)>=I> gives
     <math|C<space|0.17em>\<mathD\><rsup|2>U=C*<around|(|K-K<math-ss|A>K|)>=I-<math-ss|A>K=<math-ss|A>A>,
     and (3).
   </proof>
@@ -3723,7 +3809,7 @@
       with <math|<around|\<\|\|\>|\<frak-D\>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c>
       and <math|\<omega\>>-moments.
 
-      <item>(bijectivity) For every <math|\<phi\>> of growth <math|\<alpha\>>
+      <item>(solvability) For every <math|\<phi\>> of growth <math|\<alpha\>>
       there is a unique <math|y=y<rsub|q><around|(|\<phi\>|)>> of growth
       <math|\<alpha\>> with <math|F<around|(|y|)>=\<phi\>>, and
       <math|<around|\||y<around|(|x|)>|\|>\<leqslant\><big|sum><rsub|x<rprime|'>><around|\||\<frak-D\>|\|><around|(|x,x<rprime|'>|)><around|\||\<phi\><around|(|x<rprime|'>|)>|\|>>;
@@ -3812,6 +3898,15 @@
   and <math|sup<rsub|h> \<tau\><rsub|F<rsup|h>>*<around|(|\<rho\>;\<beta\>|)>\<to\>0>
   as <math|\<rho\>\<to\>\<infty\>>.
 
+  We adjoin the identity separately. For <math|a*I+F> the scalar coefficient
+  converges in the ordinary sense and the preceding row topology applies to
+  <math|F> alone. The lattice identity acts exactly on lattice functions. Its
+  cell kernel averages over one cell and cannot converge in total variation
+  to a point mass. Products with this identity are evaluated before
+  embedding. The estimates below extend by expansion, with zero displacement
+  for the identity. In particular an empty chain leaves a function or a
+  continuous kernel unchanged.
+
   <\lemma>
     <dueto|Local row algebra><label|F:alg> If <math|A<rsup|h>\<to\>A>,
     <math|B<rsup|h>\<to\>B> locally in rows, all tight of order
@@ -3829,15 +3924,16 @@
 
   <\proof>
     For <math|x\<in\>K> and <math|K<rsub|\<rho\>>=K+B<rsub|\<rho\>>>,
-    <math|<big|int><around|\||A<rsup|h>*B<rsup|h>-A*B|\|>*<around|(|x,\<cdot\>|)>\<leqslant\><around|\<\|\|\>|A<rsup|h>-A|\<\|\|\>><rsub|K><around|\<\|\|\>|B<rsup|h>*<around|\<\|\|\>|<rsub|\<frak-B\>>+<around|\<\|\|\>|A|\<\|\|\>><rsub|\<frak-B\>>|\<\|\|\>>*B<rsup|h>-B|\<\|\|\>><rsub|K<rsub|\<rho\>>>+2*\<tau\><rsub|A>*<around|(|\<rho\>;0|)>*sup<rsub|h><around|\<\|\|\>|B<rsup|h>|\<\|\|\>><rsub|\<frak-B\>>>;
+    <math|<big|int><around|\||A<rsup|h>*B<rsup|h>-A*B|\|>*<around|(|x,\<cdot\>|)>\<leqslant\><around|\<\|\|\>|A<rsup|h>-A|\<\|\|\>><rsub|K>*<around|\<\|\|\>|B<rsup|h>|\<\|\|\>><rsub|\<frak-B\>>+<around|\<\|\|\>|A|\<\|\|\>><rsub|\<frak-B\>>*<around|\<\|\|\>|B<rsup|h>-B|\<\|\|\>><rsub|K<rsub|\<rho\>>>+2*\<tau\><rsub|A>*<around|(|\<rho\>;0|)>*sup<rsub|h><around|\<\|\|\>|B<rsup|h>|\<\|\|\>><rsub|\<frak-B\>>>;
     let <math|h\<to\>0>, then <math|\<rho\>\<to\>\<infty\>>. For the tails,
     <math|<around|\||x<rprime|'>-x|\|>\<gtr\>2*\<rho\>> forces one long step.
     The other claims are the same estimate.
   </proof>
 
   <\lemma>
-    <dueto|Joint tests><label|F:joint> Let <math|T<rsup|h>*<around|(|x;X|)>>,
-    <math|X\<in\>\<bbb-R\><rsup|3*m>>, satisfy <math|sup<rsub|h> sup<rsub|x>
+    <dueto|Joint tests><label|F:joint> Let <math|\<beta\>\<gtr\>0> and let
+    <math|T<rsup|h>*<around|(|x;X|)>>, <math|X\<in\>\<bbb-R\><rsup|3*m>>,
+    satisfy <math|sup<rsub|h> sup<rsub|x>
     <big|int><around|\||T<rsup|h>|\|><around|(|x;X|)>*<big|prod><rsub|i><around|(|1+<around|\||X<rsub|i>-x|\|>|)><rsup|2*\<beta\>>\<mathd\>X\<less\>\<infty\>>,
     and suppose that <math|<big|int>T<rsup|h>*<around|(|x;X|)>*<big|prod><rsub|i>\<phi\><rsub|i><around|(|X<rsub|i>|)>\<mathd\>X>
     converges to the same expression for <math|T> uniformly on compacts in
@@ -3875,23 +3971,23 @@
 
   <\lemma>
     <dueto|Free kernels><label|F:free> Fix <math|t\<gtr\>0>,
-    <math|\<tau\>\<gtr\>0>, <math|\<beta\>\<less\>s>. As <math|h\<to\>0>: (a)
-    <math|<around|\<\|\|\>|E<rsub|h>*p<rsup|h><rsub|\<tau\>>-p<rsub|\<tau\>>|\<\|\|\>><rsub|\<frak-B\>>\<to\>0>
+    <math|\<tau\>\<gtr\>0>, <math|0\<leqslant\>\<beta\>\<less\>s>. As
+    <math|h\<to\>0>: (a) <math|<around|\<\|\|\>|E<rsub|h>*p<rsup|h><rsub|\<tau\>>-p<rsub|\<tau\>>|\<\|\|\>><rsub|\<frak-B\>>\<to\>0>
     and <math|p<rsup|h><rsub|\<tau\>><around|(|x<rsub|h>|)>\<to\>p<rsub|\<tau\>><around|(|x|)>>;
     (b) <math|<around|\<\|\|\>|E<rsub|h>*C<rsup|h><rsub|t>-C<rsub|t>|\<\|\|\>><rsub|\<frak-B\>>\<to\>0>
     with weight <math|<around|(|1+<around|\||x-x<rprime|'>|\|>|)><rsup|\<beta\>>>,
     and the family is tight of order <math|\<beta\>>; the same for
     <math|\<cal-F\><rsub|v,\<beta\><rprime|'>>> and every positive
     superposition <math|<big|int>p<rsub|\<tau\>>*m<around|(|\<mathd\>\<tau\>|)>>
-    with <math|<big|int><around|(|1+\<tau\><rsup|\<beta\>/s>|)>\<mathd\>m\<less\>\<infty\>>;
+    on strictly positive times with <math|<big|int><around|(|1+\<tau\><rsup|\<beta\>/s>|)>\<mathd\>m\<less\>\<infty\>>;
     moreover <math|sup<rsub|h> sup<rsub|<around|\||a|\|>\<leqslant\>\<delta\>><around|\<\|\|\>|C<rsup|h><rsub|t>*<around|(|\<cdummy\>+a|)>-C<rsup|h><rsub|t>|\<\|\|\>><rsub|L<rsup|1>>\<to\>0>
     as <math|\<delta\>\<to\>0>; (c) the seam
     <math|S<rsup|h><rsub|t>=<around|(|C<rsup|h><rsub|t>|)><rsup|2>> satisfies
     <math|sup<rsub|x><around|\||S<rsup|h><rsub|t><around|(|x<rsub|h>|)>-S<rsub|t><around|(|x|)>|\|>\<to\>0>,
     <math|0\<leqslant\>S<rsup|h><rsub|t>\<leqslant\>S<rsup|h><rsub|t><around|(|0|)>=a<rsup|h><rsub|2><around|(|t|)>\<to\>a<rsub|2><around|(|t|)>>,
     and <math|<around|\||S<rsup|h><rsub|t><around|(|x|)>-S<rsup|h><rsub|t><around|(|x<rprime|'>|)>|\|>\<leqslant\>c*<around|\||x-x<rprime|'>|\|><rsup|\<beta\><rsub|1>>>
-    for <math|\<beta\><rsub|1>\<less\>2*s-3>, uniformly in <math|h>; (d) for
-    <math|\<varphi\>\<in\>C<rsup|2><rsub|c>>:
+    at lattice sites for <math|0\<less\>\<beta\><rsub|1>\<less\>2*s-3>,
+    uniformly in <math|h>. In (d) take <math|\<varphi\>\<in\>C<rsup|2><rsub|c>>:
     <math|<around|\||<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>*\<varphi\><around|(|x<rsub|h>|)>|\|>\<leqslant\>c<rsub|\<varphi\>>*<around|(|1+<around|\||x|\|>|)><rsup|-3-s>>
     uniformly in <math|h>, and <math|E<rsub|h>*<around|(|-\<Delta\><rsub|h>|)><rsup|\<sigma\>>*\<varphi\>\<to\><around|(|-\<Delta\>|)><rsup|\<sigma\>>*\<varphi\>>
     in <math|L<rsup|1>>.
@@ -3902,15 +3998,21 @@
     <math|\<omega\><rsub|h><around|(|k|)>\<geqslant\>4<around|\||k|\|><rsup|2>/\<pi\><rsup|2>>
     and dominated convergence; Scheffé's lemma for the cell densities, and
     for translation-invariant kernels <math|<big|int><around|\||E<rsub|h>*T<rsup|h>*<around|(|x,x<rprime|'>|)>-T*<around|(|x-x<rprime|'>|)>|\|>\<mathd\>x<rprime|'>\<leqslant\><around|\<\|\|\>|T<rsup|\<natural\>><rsub|h>-T|\<\|\|\>><rsub|L<rsup|1>>+sup<rsub|a\<in\><around|[|0,h|)><rsup|3>><around|\<\|\|\>|T*<around|(|\<cdummy\>+a|)>-T|\<\|\|\>><rsub|L<rsup|1>>>.
-    (b) Superpose (a); the weight by uniform integrability, since
-    <math|<big|int>C<rsup|h><rsub|t><around|(|x|)><around|\||x|\|><rsup|\<beta\><rprime|''>>\<leqslant\>c>
-    for <math|\<beta\><rprime|''>\<less\>s>
-    (Lemma<nbsp><reference|F:pruitt>). (c)
+    (b) For each positive time first use a moment of order strictly between
+    <math|\<beta\>> and <math|s> in Lemma<nbsp><reference|F:pruitt> to obtain
+    weighted convergence. The moment of order <math|\<beta\>> then supplies
+    the integrable bound <math|c*<around|(|1+\<tau\><rsup|\<beta\>/s>|)>> for
+    superposition. Uniform translation continuity follows from convergence in
+    <math|L<rsup|1>> and translation continuity of the limit. For meshes
+    bounded below, translating a cell density costs at most its mass times a
+    constant times the shift divided by the mesh. (c)
     <math|<around|(|t+c<around|\||k|\|><rsup|s>|)><rsup|-2>\<in\>L<rsup|1><around|(|\<bbb-R\><rsup|3>|)>>
     since <math|2*s\<gtr\>3>; positivity of the Fourier transform gives
-    <math|S<rsup|h>\<leqslant\>S<rsup|h><around|(|0|)>>. (d)
-    Lemma<nbsp><reference|F:J>, and <math|\<Delta\><rsub|h>*\<varphi\>\<to\>\<Delta\>*\<varphi\>>
-    for <math|\<sigma\>=1>.
+    <math|S<rsup|h>\<leqslant\>S<rsup|h><around|(|0|)>>. The same majorant
+    times <math|<around|\||k|\|><rsup|\<beta\><rsub|1>>> gives the increment
+    estimate. For (d) use Lemma<nbsp><reference|F:J>, and
+    <math|\<Delta\><rsub|h>*\<varphi\>\<to\>\<Delta\>*\<varphi\>> for
+    <math|\<sigma\>=1>.
   </proof>
 
   <paragraph|Killed resolvents and seams> Fix a radial nonincreasing
@@ -3975,8 +4077,9 @@
     and <math|<wide|G|~><rsub|t>*<around|(|t+V|)>*1=1>; (2) the seams
     converge uniformly on compacts, bounded by <math|a<rsub|2>>; (3)
     <math|G<rsup|h>*<around|(|K<rsup|h><rsub|t>+V<rsup|h>|)>=I+G<rsup|h>*<around|(|V<rsup|h>-H<rsup|h>|)>>
-    and <math|I-<wide|G|~><rsup|h>*V<rsup|h>> converge locally in rows, are
-    tight of order <math|\<beta\>\<less\>\<zeta\>>, with
+    and <math|I-<wide|G|~><rsup|h>*V<rsup|h>> converge locally in rows after
+    subtracting the identity, and are tight of order
+    <math|\<beta\>\<less\>\<zeta\>>, with
     <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>><rsub|\<frak-B\>>\<leqslant\>4>;
     and <math|<wide|G|~><rsup|h>*M<rsub|w<rsup|h>>\<to\><wide|G|~>*M<rsub|w>>
     locally in rows. The same holds for families indexed by
@@ -4071,49 +4174,106 @@
     proved here from the class <math|\<cal-S\>>. Local uniformity in <math|t>
     follows from the same bounds.
 
-    <em|Joint limit and bounds.> For the joint limit, the torus objects
-    differ from those of <math|h*\<bbb-Z\><rsup|3>> by the volume error of
-    Lemma<nbsp><reference|lem:winding>(2), which is uniform in
-    <math|h\<leqslant\>1> and locally uniform in <math|t>; its proof treats
-    the zero-background objects directly and does not use the present lemma.
-    The bounds of the limit hold by Proposition<nbsp><reference|prop:zero>(M)
-    and Lemma<nbsp><reference|L:Fmom>, uniformly in <math|h> and <math|L>,
-    and pass to the limit by Fatou's lemma; the convergence itself is only
+    <em|Joint limit and bounds.> On growing tori apply the same
+    compact-interval and tail estimates to centred rows. The independent
+    induction that supplies the zero-background input on those intervals is
+    given in Lemma<nbsp><reference|lem:winding>(2). It uses only the
+    estimates just proved separately at each cutoff. The bounds of the limit
+    hold by Proposition<nbsp><reference|prop:zero>(M) and
+    Lemma<nbsp><reference|L:Fmom>, uniformly in <math|h> and <math|L>, and
+    pass to the limit by Fatou's lemma; the convergence itself is only
     claimed with weights <math|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>>,
     <math|\<beta\>\<less\>\<zeta\>>, not in
     <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>><rsub|1,t,\<zeta\>>>.
   </proof>
 
   <paragraph|Killed convergence> A <em|vertex> is a symmetric kernel
-  <math|B*<around|(|x<rsub|1>,\<ldots\>,x<rsub|d>|)>> (a measure; local
-  vertices contain deltas). For a root leg <math|\<ell\>>, an input leg
-  <math|i> and a test <math|\<Psi\>> on the remaining legs,
-  <math|B<rsub|\<ell\>\<leftarrow\>i><around|[|\<Psi\>|]><around|(|x,c|)>> is
-  the kernel with <math|x<rsub|\<ell\>>=x>, <math|x<rsub|i>=c>, the rest
+  <math|B*<around|(|x<rsub|1>,\<ldots\>,x<rsub|d>|)>>. Local vertices contain
+  diagonal measures. A centered two-leg kernel <math|\<Theta\>> may be a
+  distribution and is used only after composition with a line. For a root leg
+  <math|\<ell\>>, an input leg <math|i> and a test <math|\<Psi\>> on the
+  remaining legs, <math|B<rsub|\<ell\>\<leftarrow\>i><around|[|\<Psi\>|]><around|(|x,c|)>>
+  is the kernel with <math|x<rsub|\<ell\>>=x>, <math|x<rsub|i>=c>, the rest
   integrated against <math|\<Psi\>>. A test family
   <math|\<Psi\><rsup|h>\<to\>\<Psi\>> is <em|admissible> if <math|\<Psi\>> is
   continuous, the convergence is locally uniform and
   <math|<around|\||\<Psi\><rsup|h><around|(|X|)>|\|>\<leqslant\>U*<big|prod><rsub|k><around|(|1+<around|\||X<rsub|k>|\|>|)><rsup|\<alpha\><rsub|k>>>
-  with <math|<big|sum><rsub|k>\<alpha\><rsub|k>\<leqslant\>\<zeta\>/4>.
+  with <math|\<alpha\><rsub|k>\<geqslant\>0> and
+  <math|a=<big|sum><rsub|k>\<alpha\><rsub|k>\<leqslant\>\<zeta\>/4>. A
+  bounded family has <math|a=0>.
 
   <\definition>
-    <dueto|Killed convergence <math|\<cal-K\><rsub|t>>><label|F:K>
-    <math|B<rsup|h>\<to\>B> in <math|\<cal-K\><rsub|t>> if, for every root
-    leg <math|\<ell\>>, input <math|i> and admissible tests: (K1) the
-    operators <math|<wide|G|~><rsup|h><rsub|t>*B<rsup|h><rsub|\<ell\>\<leftarrow\>i><around|[|\<Psi\><rsup|h>|]>>
-    are tight of order <math|\<zeta\>/2> with
-    <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>><rsub|\<frak-B\>>\<leqslant\>b*U>
-    uniformly in <math|h>; (K2) they converge locally in rows to
-    <math|<wide|G|~><rsub|t>*B<rsub|\<ell\>\<leftarrow\>i><around|[|\<Psi\>|]>>.
+    <dueto|Killed convergence <math|\<cal-K\><rsub|t>>><label|F:K> For every
+    root <math|\<ell\>>, input <math|i> and bounded admissible test family
+    write <math|P<rsup|h>=<wide|G|~><rsup|h><rsub|t>*B<rsup|h><rsub|\<ell\>\<leftarrow\>i><around|[|\<Psi\><rsup|h>|]>>.
+    We say that <math|B<rsup|h>\<to\>B> in <math|\<cal-K\><rsub|t>> when the
+    following hold.
+
+    <\enumerate>
+      <item*|(K1)>The rows of <math|P<rsup|h>> are tight of order
+      <math|\<zeta\>/2> and <math|<around|\<\|\|\>|P<rsup|h>|\<\|\|\>><rsub|\<frak-B\>>\<leqslant\>b*U>
+      uniformly in <math|h>.
+
+      <item*|(K2)>They converge locally in rows to
+      <math|<wide|G|~><rsub|t>*B<rsub|\<ell\>\<leftarrow\>i><around|[|\<Psi\>|]>>,
+      with the limiting row continuous in its output point as an
+      <math|L<rsup|1>>-valued function.
+    </enumerate>
   </definition>
 
-  By Lemma<nbsp><reference|F:alg>, (K1)\U(K2) give local uniform convergence
-  of <math|<wide|G|~><rsup|h><rsub|t>*B<rsup|h><rsub|\<ell\>><around|[|\<Psi\><rsup|h>|]>>,
-  and by Lemma<nbsp><reference|F:free>(d),
-  <math|<around|\<langle\>|\<varphi\>\<otimes\>\<Psi\><rsup|h>,B<rsup|h>|\<rangle\>>=<around|\<langle\>|<around|(|K<rsup|h><rsub|t>+V<rsup|h>|)>*\<varphi\>,<wide|G|~><rsup|h><rsub|t>*B<rsup|h><rsub|\<ell\>><around|[|\<Psi\><rsup|h>|]>|\<rangle\>>\<to\><around|\<langle\>|\<varphi\>\<otimes\>\<Psi\>,B|\<rangle\>>>
-  for <math|\<varphi\>\<in\>C<rsup|2><rsub|c>>. (K1) is what the tower and
-  (W) provide: the moment of order <math|\<zeta\>> gives tightness of order
-  <math|\<zeta\>/2> and absorbs test growth <math|\<leqslant\>\<zeta\>/4>.
+  <em|Testing at a compact set of roots.> Here is the extension we use for
+  the vertices of the tower. For an ordinary vertex let <math|z> be the
+  output of the first killed line, <math|X=<around|(|x<rsub|1>,\<ldots\>,x<rsub|d>|)>>
+  the legs and <math|D=max<rsub|k> <around|\||x<rsub|k>-z|\|>>. The joint
+  absolute measure before testing satisfies
+
+  <\equation*>
+    sup<rsub|z><big|int><around*|(|1+<around|(|t<rsup|1/s>*D|)><rsup|\<zeta\>>|)>*<wide|G|~><rsup|h><rsub|t>*<around|(|z,x<rsub|\<ell\>>|)>*<around|\||B<rsup|h>|\|><around|(|\<mathd\>X|)>\<leqslant\>c*<around|\<\|\|\>|B<rsup|h>|\<\|\|\>><rsup|<math-up|k>><rsub|t,\<zeta\>>.
+  </equation*>
+
+  Indeed split each distance at the root leg. Its displacement from <math|z>
+  is controlled by Lemma<nbsp><reference|L:KM> with downstream function
+  <math|<wide|B|^><rsub|\<ell\>>>. The remaining distances are in the killed
+  rooted norm. Use lattice points in this estimate before cell embedding. The
+  bounded cell offsets do not affect tightness at fixed <math|t>. For
+  <math|\<Theta\>> use the absolute row of the composed unit throughout.
+
+  The estimate gives (K1) for bounded tests. For <math|z> in a compact
+  <math|K>, an admissible test of growth <math|a> costs at most
+  <math|c<rsub|K>*U*<around|(|1+D|)><rsup|a>>. Thus discarding
+  <math|D\<gtr\>R\<geqslant\>1> in the row with input weight
+  <math|<around|(|1+<around|\||x<rsub|i>-z|\|>|)><rsup|\<zeta\>/2>> costs at
+  most <math|c<rsub|K,t>*U*R<rsup|a-\<zeta\>/2>> times the uniform rooted
+  bound. Consequently it suffices to prove (K2) for bounded product tests. On
+  a fixed box, tensor products of continuous partitions of unity approximate
+  the limiting test uniformly by sums of products, with the approximants
+  supported on a slightly larger box and bounded by the supremum there. A
+  continuous cutoff on the tested variables, followed by the tail estimate,
+  gives (K2) locally even with this input weight for every admissible test.
+  The global growth bound for the resulting row mass contains
+  <math|<around|(|1+<around|\||z|\|>|)><rsup|a>>.
+
+  <em|Identification.> Integrating the last input gives locally uniform
+  convergence of the fully tested rows. For compact product tests on the
+  other legs, the bare limit is determined by
+
+  <\equation*>
+    <around|\<langle\>|\<varphi\>\<otimes\>\<Psi\><rsup|h>,B<rsup|h>|\<rangle\>>=<around*|\<langle\>|<around|(|K<rsup|h><rsub|t>+V<rsup|h>|)>*\<varphi\>,<wide|G|~><rsup|h><rsub|t>*B<rsup|h><rsub|\<ell\>><around|[|\<Psi\><rsup|h>|]>|\<rangle\>>,<space|2em>\<varphi\>\<in\>C<rsup|2><rsub|c>.
+  </equation*>
+
+  The right side converges by Lemma<nbsp><reference|F:free>(d). For ordinary
+  vertices the total variations are locally bounded. Indeed, integrate the
+  absolute killed bound against a smooth nonnegative function positive on the
+  compact set of roots. Its killed potential converges locally uniformly and
+  has a positive minimum there by positivity of the heat semigroup with
+  locally bounded killing. Thus every vague limit is identified by the
+  display, independently of the choice of root. The notation for a composed
+  row denotes its continuous representative. To identify the composition,
+  test the output with a compact smooth function and move the killed line
+  onto it. Truncate the legs, pass by vague convergence and
+  Proposition<nbsp><reference|F:C0>, then remove the truncation by the joint
+  estimate. For a centered vertex the display determines its distribution
+  directly.
 
   <\lemma>
     <dueto|Units><label|F:units> (1) If <math|B<rsup|h>\<to\>B> in
@@ -4122,13 +4282,15 @@
     and so does <math|C<rsub|t>*B> at <math|y=0>. (2) The local vertices
     <math|\<lambda\>>, <math|\<mathD\><rsup|2>H>,
     <math|\<mathD\><rsup|4>\<cal-A\><rsup|<around|(|0|)>>>,
-    <math|<math-ss|V>>, and <math|\<mu\><rsup|\<cal-A\>><rsub|i><around|(|t|)>>,
-    <math|\<Theta\><rsup|\<cal-A\>><rsub|i><around|(|t|)>> are in
-    <math|\<cal-K\><rsub|t>>. (3) If <math|B\<in\>\<cal-K\><rsub|u>> and
-    <math|q\<leqslant\>u> then <math|B\<in\>\<cal-K\><rsub|q>>, with the
-    bound multiplied by <math|u/q>. (4) If
-    <math|C<rsub|u>*B<rsup|h>\<to\>C<rsub|u>*B> locally in rows and tightly,
-    then <math|B\<in\>\<cal-K\><rsub|u>> at every background.
+    <math|<math-ss|V>> satisfy (K1) and (K2). So do
+    <math|\<mu\><rsup|\<cal-A\>><rsub|i><around|(|t|)>> and
+    <math|\<Theta\><rsup|\<cal-A\>><rsub|i><around|(|t|)>> once
+    Lemma<nbsp><reference|F:zero> is established at order <math|i>. (3) If
+    <math|B\<in\>\<cal-K\><rsub|u>> and <math|q\<leqslant\>u> then
+    <math|B\<in\>\<cal-K\><rsub|q>>, with the row mass bound multiplied by
+    <math|u/q>. (4) For a two-leg vertex the same conclusion at scale
+    <math|u> and any background follows from (K1) and (K2) for its free
+    dressing <math|C<rsub|u>*B>.
   </lemma>
 
   <\proof>
@@ -4140,6 +4302,17 @@
     with Lemma<nbsp><reference|F:zero>. (3)
     <math|<wide|G|~><rsub|q>=<wide|G|~><rsub|u>+<around|(|u-q|)>*<wide|G|~><rsub|q>*<wide|G|~><rsub|u>>.
     (4) <math|<wide|G|~><rsub|u>=<around|(|I-<wide|G|~><rsub|u>*V|)>*C<rsub|u>>.
+    In each identity the unit acts separately. The remaining integral factors
+    have continuous limiting rows. Indeed the free resolvent has continuous
+    translates in <math|L<rsup|1>>. For bounded potentials use the resolvent
+    identity with the free line on the left, then truncate the potential as
+    in Proposition<nbsp><reference|F:C0>. Multiplication on the right by
+    <math|H>, <math|V> or <math|w> is handled first on compact sets and then
+    by the uniform tails there. For <math|\<Theta\>> take absolute values
+    only after composing with the free line. Its composed moment follows by
+    splitting the product in (2) at the intermediate point, using
+    Lemma<nbsp><reference|L:KM> on the first step and the rooted bound of
+    Lemma<nbsp><reference|F:zero> on the second.
   </proof>
 
   <\lemma>
@@ -4147,45 +4320,46 @@
     <math|T=\<pm\><math-up|Tr><around|[|G<rsub|t>*B<rsub|1>*G<rsub|t>*\<cdots\>*B<rsub|v>*G<rsub|t>|]>>,
     differentiated as in Section<nbsp><reference|sec:profiles>, with
     <math|B<rsup|h><rsub|k>\<to\>B<rsub|k>> in <math|\<cal-K\><rsub|t>> and
-    the bounds of <math|\<cal-T\>> and (W). Then <math|T<rsup|h>\<to\>T> in
-    <math|\<cal-K\><rsub|t>>, with (K1) constant
-    <math|c<around|(|v|)>*a<rsub|2><around|(|t|)>*<big|prod><rsub|k>s<around|(|B<rsub|k>|)>>
-    after pairing; the same for the majorants <math|<wide|O|\<bar\>><rsub|S>>
-    (mark tested by <math|w>, <math|\<lambda\>> or <math|V>) and for loops at
+    the bounds of <math|\<cal-T\>> and (W) for the vertices of the tower.
+    Assume there are at least two external legs. Then <math|T<rsup|h>\<to\>T>
+    in <math|\<cal-K\><rsub|t>>, with the row mass estimate of
+    Lemma<nbsp><reference|t3:loop> after pairing. This includes loops at
     <math|y=0>.
   </lemma>
 
   <\proof>
-    <em|Reduction.> By Lemma<nbsp><reference|F:joint> it suffices to take
-    product tests: each external leg other than the root <math|\<ell\>> and
-    the input <math|i> is tested by its own factor
-    <math|\<varphi\><rsup|h>\<to\>\<varphi\>>, admissible. A vertex
-    <math|B<rsub|k>> with its external legs so tested is a kernel
-    <math|B<rsub|k><around|[|\<varphi\>|]>> between its two loop legs, and
-    <math|B<rsup|h><rsub|k><around|[|\<varphi\><rsup|h>|]>\<to\>B<rsub|k><around|[|\<varphi\>|]>>
-    in <math|\<cal-K\><rsub|t>> by hypothesis. The pairing of weights is used
-    only for the bounds; convergence is proved for the actual terms.
+    <em|Reduction.> Fix the root and input. By the joint estimate above, we
+    can take bounded continuous product tests on all other external legs, of
+    supremum at most one. Use the signed vertices for convergence. Use their
+    majorants only for estimates, orienting the mark of each odd vertex from
+    its root-side leg. An unpaired weight is bounded by Cauchy\USchwarz using
+    <math|w<rsup|2>=\<lambda\>*V> and the estimates with weights <math|1> and
+    <math|V>.
 
-    <em|(K1).> The supremum bound <math|<around|\<\|\|\>|<wide|G|~><rsub|t>*<wide|T|^>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>a<rsub|2>*<big|prod><rsub|k>s<around|(|B<rsub|k>|)>>
-    is Lemma<nbsp><reference|t3:loop>, and the rooted <math|\<zeta\>>-moment
-    bound is Lemma<nbsp><reference|L:mloop>, both uniform in <math|h>. Since
-    <math|<around|(|1+<around|\||x<rprime|'>-x|\|>|)><rsup|\<zeta\>/2>*<with|math-font|Bbb|1><rsub|<around|\||x<rprime|'>-x|\|>\<gtr\>\<rho\>>\<leqslant\>c<rsub|t>*\<rho\><rsup|-\<zeta\>/2>*<around|(|1+<around|(|t<rsup|1/s>*<around|\||x<rprime|'>-x|\|>|)><rsup|\<zeta\>>|)>>,
-    the moment bound gives tightness of order <math|\<zeta\>/2>, and absorbs
-    test growth up to <math|\<zeta\>/4>.
+    <em|(K1).> The absolute mass estimate is Lemma<nbsp><reference|t3:loop>,
+    and the rooted <math|\<zeta\>>-moment bound is
+    Lemma<nbsp><reference|L:mloop>. The joint estimate includes the initial
+    killed line. In a two-leg centered unit use the entire product
+    <math|G<rsub|t>*\<Theta\>> as one step.
 
-    <em|The rest of the loop.> With the root on <math|B<rsub|\<star\>>>, the
-    rest of the loop is <math|R=L*<space|0.17em>S*<space|0.17em>L<rprime|'>>,
-    where <math|S=G<rsub|t><around|(|y|)><rsup|2>> is the seam and <math|L>,
-    <math|L<rprime|'>> are the two seam-free chains of units
-    <math|G<rsub|t>*B<rsub|k><around|[|\<varphi\>|]>>. Each unit converges
-    locally in rows and columns and is tight
-    (Lemma<nbsp><reference|F:units>(1)), so the chains do
-    (Lemma<nbsp><reference|F:alg>, first statement); the seams converge
-    uniformly on compacts with <math|<around|\||S<rsup|h>|\|>\<leqslant\>a<rsub|2>>
-    (Proposition<nbsp><reference|F:C0>(2)); and Lemma<nbsp><reference|F:alg>,
-    last statement, gives <math|R<rsup|h>\<to\>R> uniformly on compacts of
-    <math|\<bbb-R\><rsup|6>>, with <math|<around|\||R<rsup|h>|\|>,<around|\||R|\|>\<leqslant\>a<rsub|2>*<big|prod><rsub|k\<ne\>\<star\>>s<around|(|B<rsub|k>|)>>
-    by Lemma<nbsp><reference|t3:loop>.
+    <em|The rest of the loop.> With the root on <math|B<rsub|\<star\>>>,
+    orient each remaining arc from that vertex towards the seam
+    <math|S=G<rsub|t><rsup|2>>. The two chains <math|L> and
+    <math|L<rprime|'>> start with the line next to the root, each step being
+    a unit <math|G<rsub|t>*B<rsub|k><around|[|\<varphi\>|]>>. By symmetry of
+    each individual line and vertex the closing kernel is
+
+    <\equation*>
+      R=L*S*<around|(|L<rprime|'>|)><rsup|<math-ss|T>>.
+    </equation*>
+
+    By Lemmas<nbsp><reference|F:units> and<nbsp><reference|F:alg> both chains
+    converge locally in rows with tight tails. Empty chains act as the
+    identity. Thus Proposition<nbsp><reference|F:C0>(2) and the last
+    assertion of Lemma<nbsp><reference|F:alg> give local uniform convergence
+    of the closing kernels to a continuous limit. Only rows of the two chains
+    are used. Their product with the seam is bounded as in
+    Lemma<nbsp><reference|t3:loop>.
 
     <em|Input on <math|B<rsub|\<star\>>>.> Then
     <math|<wide|G|~><rsub|t>*T<rsub|\<ell\>\<leftarrow\>i><around|[|\<varphi\>|]><around|(|x,c|)>=<wide|G|~><rsub|t>*B<rsub|\<star\>,\<ell\>\<leftarrow\>i><around|[|\<Psi\>|]><around|(|x,c|)>>
@@ -4203,12 +4377,13 @@
     <math|b<rprime|'>> of <math|B<rsub|k>> back to <math|a> through the seam.
     As for <math|R>, <math|Q<rsup|h>\<to\>Q> uniformly on compacts and
     <math|<around|\||Q<rsup|h>|\|>,<around|\||Q|\|>\<leqslant\>a<rsub|2>*<big|prod>s>.
-    Fix a compact <math|K\<ni\>x>, <math|\<varepsilon\>\<gtr\>0> and
-    <math|\<rho\>\<gtr\>0>. On the box <math|<around|{|<around|\||a-x|\|>,<around|\||b<rprime|'>-x|\|>\<leqslant\>\<rho\>|}>>
-    approximate <math|Q> uniformly within <math|\<varepsilon\>> by a finite
-    sum <math|<big|sum><rsub|m>\<alpha\><rsub|m><around|(|b<rprime|'>|)>*\<beta\><rsub|m><around|(|a|)>>
-    of continuous functions (Stone\UWeierstrass); for <math|h> small,
-    <math|Q<rsup|h>> is within <math|2*\<varepsilon\>> of the same sum. Each
+    Fix a compact set of dressed outputs <math|z\<in\>K> and
+    <math|\<rho\>\<gtr\>0>. Approximate <math|Q> on the product of the two
+    <math|\<rho\>>-neighbourhoods of <math|K> to within <math|\<varepsilon\>>
+    by a finite sum <math|<big|sum><rsub|m>\<alpha\><rsub|m><around|(|b<rprime|'>|)>*\<beta\><rsub|m><around|(|a|)>>.
+    Use product partitions of unity with compact cutoffs so the sum is
+    globally bounded by the same supremum bound. For small <math|h>, the
+    error for <math|Q<rsup|h>> there is at most <math|2*\<varepsilon\>>. Each
     term gives <math|<around|(|<wide|G|~><rsub|t>*B<rsub|\<star\>><around|[|\<beta\><rsub|m>|]>|)>*<space|0.17em>P<space|0.17em><around|(|B<rsub|k><around|[|\<alpha\><rsub|m>|]>|)>>,
     in which the last line of <math|P> and
     <math|B<rsub|k><around|[|\<alpha\><rsub|m>|]>> form a unit; it is a
@@ -4216,22 +4391,19 @@
     converges by Lemma<nbsp><reference|F:alg>. The box error is at most
     <math|2*\<varepsilon\>> times the loop with the closing chain replaced by
     <math|1>, which is bounded uniformly in <math|h> by the proof of
-    Lemma<nbsp><reference|t3:loop>. Outside the box one of
-    <math|<around|\||a-x|\|>>, <math|<around|\||b<rprime|'>-x|\|>> exceeds
-    <math|\<rho\>>, and this part is at most
-    <math|<around|(|t<rsup|1/s>*\<rho\>|)><rsup|-\<zeta\>>> times the loop
-    weighted by <math|<around|(|t<rsup|1/s>*<around|\||a-x|\|>|)><rsup|\<zeta\>>+<around|(|t<rsup|1/s>*<around|\||b<rprime|'>-x|\|>|)><rsup|\<zeta\>>>,
-    which the proof of Lemma<nbsp><reference|L:mloop> (the weight placed on
-    one step of the path from <math|x>) bounds uniformly in <math|h> and
-    <math|x\<in\>K>. Let <math|h\<to\>0>, then <math|\<varepsilon\>\<to\>0>
-    and <math|\<rho\>\<to\>\<infty\>>.
-
-    <em|Majorants and zero background.> The same argument applies to the
-    majorants <math|<wide|O|\<bar\>><rsub|S>>, the mark being an external leg
-    tested by <math|w>, <math|\<lambda\>> or <math|V> (admissible, of growth
-    at most <math|2*\<alpha\>\<leqslant\>\<zeta\>/4>), and to loops at
-    <math|y=0>, with lines <math|C<rsub|t>>
-    (Lemma<nbsp><reference|F:units>(1)).
+    Lemma<nbsp><reference|t3:loop>. Outside the box at least one of
+    <math|a,b<rprime|'>> has distance greater than <math|\<rho\>> from
+    <math|z>. The open chain from <math|z> to <math|c> passes through both of
+    the vertices bearing these legs. Its absolute integral, with either
+    distance raised to <math|\<zeta\>>, is uniformly bounded. Indeed use
+    Lemma<nbsp><reference|L:path> along the chain to the indicated leg, the
+    joint estimate for the step bearing the weight, and the row mass bounds
+    for the remaining steps. Here each centered factor stays attached to its
+    preceding line. This gives an error <math|O<rsub|t><around|(|\<rho\><rsup|-\<zeta\>>|)>>
+    independent of the number of products. First let <math|h\<to\>0>, then
+    <math|\<varepsilon\>\<to\>0> and <math|\<rho\>\<to\>\<infty\>>. The
+    uniform approximation by compositions with continuous limiting rows
+    proves (K2), including continuity.
   </proof>
 
   <\theorem>
@@ -4246,7 +4418,7 @@
     <math|\<mu\><rsup|\<cal-A\>><rsub|j>>,
     <math|\<Theta\><rsup|\<cal-A\>><rsub|j>> and <math|\<Psi\><rsub|j>>. The
     limits satisfy every bound of <math|\<cal-T\><rsub|j>>, (W) and
-    Theorem<nbsp><reference|L:L4> with the same constants.
+    Theorem<nbsp><reference|L:L4>(1) and (2) with the same constants.
   </theorem>
 
   <\proof>
@@ -4261,38 +4433,110 @@
     <math|Z<rsup|d<rprime|'>><rsub|i><around|(|u|)>> with <math|i\<less\>j>;
     these converge by the induction hypothesis (Lemma<nbsp><reference|F:zero>
     and the present theorem at order <math|i>), with the uniform bounds of
-    Proposition<nbsp><reference|prop:zero>. Each loop is a
-    translation-invariant kernel; after the seam is bounded and the root
-    vertex dressed by its line, it is a convolution of the convergent kernels
-    just listed, so <math|E<rsub|h>*<around|(|C<rsup|h><rsub|u>*K<rsup|h><rsub|j,u>|)>\<to\>C<rsub|u>*K<rsub|j,u>>
-    in <math|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>,
-    <math|\<beta\>\<less\>\<zeta\>> (Lemmas<nbsp><reference|F:free>(b),<nbsp><reference|F:alg>
-    and<nbsp><reference|F:loop> at <math|y=0>; the tightness comes from the
-    moments of Lemma<nbsp><reference|L:Fmom>). This is the hypothesis of
+    Proposition<nbsp><reference|prop:zero>. Apply
+    Lemma<nbsp><reference|F:loop> with the free lines and take the row at
+    zero, using evenness. This gives <math|E<rsub|h>*<around|(|C<rsup|h><rsub|u>*K<rsup|h><rsub|j,u>|)>\<to\>C<rsub|u>*K<rsub|j,u>>
+    in <math|L<rsup|1>>. The joint bound with the initial free line, by
+    Lemmas<nbsp><reference|L:Fmom> and<nbsp><reference|L:mloop>, bounds the
+    moment of order <math|\<zeta\>> uniformly. Truncation therefore gives the
+    same convergence with every weight of order
+    <math|\<beta\>\<less\>\<zeta\>>. This proves the input of
     Lemma<nbsp><reference|F:zero> at order <math|j>, which gives the
     convergence of <math|\<mu\><rsup|\<cal-A\>><rsub|j>> and
     <math|C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j>> with the
     self-contained bounds of Propositions<nbsp><reference|prop:masses>
     and<nbsp><reference|prop:zero>. Moreover
     <math|K<rsub|j,u>\<in\>\<cal-K\><rsub|u>> at any background
-    (Lemma<nbsp><reference|F:units>(4)). Step<nbsp>2, scale integrals, split
-    at a finite <math|T>: on <math|<around|[|q,T|]>> the integrands converge
-    in <math|\<cal-K\><rsub|q>> with (K1) bounds uniform in <math|u> (factor
-    <math|T/q>), and Fubini and dominated convergence apply; the tails are
-    uniformly small, for even <math|d\<geqslant\>4> and odd <math|d> by the
-    crude integrals of Theorem<nbsp><reference|thm:closure> and
-    Proposition<nbsp><reference|L:Wclose>, and for
-    <math|\<Psi\><rsub|j>=-<big|int><around|[|\<mathD\><rsup|2>S<rsub|j>*<around|(|u,y|)>-K<rsub|u>|]>\<mathd\>u>
-    by profile integration of the difference,
-    <math|<wide|G|~><rsub|q>*<wide|<big|int><rsub|T><rsup|\<infty\>>F<rsub|u>|^>\<leqslant\><around|(|1+2<rsup|k+2>|)>*c*<big|int><rsub|T><rsup|\<infty\>>\<gamma\><rsub|j><around|(|u|)>\<mathd\>u/u\<to\>0>,
-    and Proposition<nbsp><reference|L:Wclose> for its moment part. The two
-    terms of <math|\<Psi\><rsub|j>> do not converge separately at
-    <math|T=\<infty\>>. Step<nbsp>3, the bounds of the limit: each is
-    <math|<wide|G|~>*\<Sigma\>\<leqslant\>b*<space|0.17em>\<phi\>>, for a
-    nonnegative combination <math|\<Sigma\>> of <math|<around|\||F|\|>> and
-    <math|\<phi\>> a constant or <math|\<psi\><rsub|q,k>>, and passes by
-    Fatou, with <math|\<psi\><rsup|h><rsub|q,k>\<to\>\<psi\><rsub|q,k>>
-    locally uniformly (Proposition<nbsp><reference|F:C0>(3)).
+    (Lemma<nbsp><reference|F:units>(4)). Only now do we add the quadratic
+    coefficients of order <math|j>. This argument first uses
+    Lemma<nbsp><reference|F:zero> on the infinite lattice alone.
+
+    <em|Step<nbsp>2. Integration over scales.> On <math|<around|[|q,T|]>>
+    change the first line by Lemma<nbsp><reference|F:units>(3), at cost at
+    most <math|T/q>. The row norms are bounded uniformly on this interval.
+    Integrate (K2) by dominated convergence in the local row norm. The
+    uniform absolute bounds for the tails follow from
+    Theorem<nbsp><reference|thm:closure>. For even <math|d\<geqslant\>4> the
+    row mass of the tail is bounded by
+
+    <\equation*>
+      c*q<rsup|-1>*<big|int><rsub|T><rsup|\<infty\>>\<gamma\><rsub|j><around|(|u|)>*r<rsub|u><rsup|2-d>\<mathd\>u,
+    </equation*>
+
+    which tends to zero. For odd <math|d\<geqslant\>3>, the tail with mark
+    weight one costs at most <math|c*q<rsup|-1>*<big|int><rsub|T><rsup|\<infty\>>\<gamma\><rsub|j><around|(|u|)>*r<rsub|u><rsup|3-d>\<mathd\>u/u>.
+    For the mark weight <math|V> use (O2) for the entire positive integral.
+    Cauchy\USchwarz against this measure gives a vanishing tail with weight
+    <math|w>. For <math|d=2> retain the difference
+
+    <\equation*>
+      \<Psi\><rsub|j>=-<big|int><rsub|q><rsup|\<infty\>><around|[|\<mathD\><rsup|2>S<rsub|j>*<around|(|u,y|)>-K<rsub|j,u>|]>\<mathd\>u.
+    </equation*>
+
+    Profile integration (P5) applied to the estimates (A) and (B) in
+    Theorem<nbsp><reference|thm:closure> bounds the killed absolute tail by
+    <math|c*<big|int><rsub|T><rsup|\<infty\>>\<gamma\><rsub|j><around|(|u|)>\<mathd\>u/u>.
+    In each case the uniform moments of Proposition<nbsp><reference|L:Wclose>
+    and the first-line estimate give (K1) and the extension to admissible
+    tests.
+
+    <em|Step<nbsp>3. Absolute bounds and marks.> For the inequalities
+    involving absolute values we use lower semicontinuity of total variation.
+    Test a killed bound at the output with a smooth nonnegative compactly
+    supported function. Move the line onto that function and cut off the
+    vertex variables continuously on compact sets. The new multiplier
+    converges locally uniformly by Proposition<nbsp><reference|F:C0>, also
+    with the displacement weights. Vague convergence and increasing cutoffs
+    give the bound for the limit. This proves the row inequalities almost
+    everywhere, with the same constants. For positive potentials one may also
+    use the lower semicontinuous version of the kernel of the killed
+    resolvent, integrating its heat kernel first over times bounded away from
+    zero in increasing bounded domains with killing at exit. The bound then
+    holds everywhere for a continuous right side.
+
+    To apply this argument to the auxiliary positive majorants in (O), we
+    need compactness of the mark when it bears <math|w>. In fact with mark
+    weight one the moment bound (W) also holds up to a constant for the
+    displacement from the root to the mark. This follows by the same
+    induction as Proposition<nbsp><reference|L:Wclose>. The tree mark is
+    local. Follow the path avoiding the seam to the unique vertex whose mark
+    is retained in (C). All earlier steps bear an ordinary leg displacement,
+    estimated by Lemma<nbsp><reference|L:mloop>. On the last vertex use the
+    induction hypothesis at its root-side leg, or at the external root if
+    this is the root vertex. The new moment of the source is thus bounded by
+    <math|c*\<gamma\><rsub|j><around|(|u|)>*r<rsub|u><rsup|3-d>/u<rsup|2>>.
+    The scale conversion in<nbsp><eqref|L:conv> costs at most <math|u/q>,
+    already integrable against this bound.
+
+    For fixed scale and background take a vague subsequential limit of the
+    positive majorant for each root. Local boundedness follows as for the
+    ordinary vertices above. With the ordinary legs in a compact set the mass
+    from marks outside radius <math|R> is
+    <math|O<around|(|R<rsup|-\<zeta\>>|)>> for weight one, hence
+    <math|O<around|(|R<rsup|-\<zeta\>/2>|)>> for weight <math|w> by (O2).
+    Therefore the limit still dominates the absolute odd vertex after
+    integration against <math|w>. For (O0), (O2), (W) use the preceding lower
+    semicontinuity argument, truncating also the mark. For (O1) insert the
+    profile at the designated input before passing to the limit. For every
+    fixed scale its local uniform convergence follows from
+    <math|\<psi\><rsub|u>=1-u*<wide|G|~><rsub|u>*1>. This proves existence of
+    majorants without requiring their choice to converge along the whole
+    sequence.
+
+    Finally the dominations (M) and (Z) persist. Expand the edge mixtures in
+    the tree majorants of Proposition<nbsp><reference|prop:zero>. At fixed
+    order and degree there are finitely many tree shapes in its construction,
+    with uniformly bounded masses of the mixing measures. Use weak
+    compactness on the product of the compactified edge parameter spaces in
+    Section<nbsp><reference|sec:profiles>. Along converging parameters the
+    edge measures converge weakly by<nbsp><eqref|g1:eq:laplace> and
+    Lemma<nbsp><reference|F:free>. At infinite scale the normalized Gamma
+    time tends to zero in probability and the uniform displacement moment
+    gives the point mass limit. Products and the sums of edge displacements
+    along the paths of a rooted tree preserve weak convergence. Thus the
+    limiting mixtures dominate the limiting total variations. The transfer
+    bounds follow by the fractional class calculus, with the indices and
+    prefactors chosen in Proposition<nbsp><reference|prop:zero>.
   </proof>
 
   <\corollary>
@@ -4301,24 +4545,38 @@
     <math|y<rsup|h>\<to\>y> in <math|<math-ss|Y><rsub|\<alpha\>>>:
     <math|\<Psi\><rsub|j>*<around|(|q,y<rsup|h>|)>>,
     <math|\<mathD\><rsup|3>\<cal-A\><rsub|j>*<around|(|q,y<rsup|h>|)><around|[|\<cdummy\>,\<cdummy\>,z<rsup|h>|]>>
-    (<math|z<rsup|h>\<to\>z> admissible) and, for
+    (for bounded admissible <math|z<rsup|h>\<to\>z>) and, for
     <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>,
     <math|\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<leqslant\>M><around|(|q,y<rsup|h>|)>>
     converge in <math|\<cal-K\><rsub|q>>, and the limits satisfy
-    Theorem<nbsp><reference|L:L4>; <math|\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>
-    and <math|<math-ss|G>\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>
-    converge locally uniformly with the bounds of
-    Proposition<nbsp><reference|L:grad>.
+    Theorem<nbsp><reference|L:L4>. For admissible polynomial growth of
+    <math|z<rsup|h>> we assert convergence on compact sets of roots with the
+    input weight of order <math|\<zeta\>/2>. For the gradient the converging
+    quantities are <math|<wide|G|~><rsub|q>*\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>
+    and <math|<math-ss|G>*\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>,
+    locally uniformly with the bounds of Proposition<nbsp><reference|L:grad>.
   </corollary>
 
   <\proof>
-    Theorem<nbsp><reference|F:ind>. For <math|\<mathD\><rsup|2><rsub|y>\<cal-D\>>
-    use<nbsp><eqref|L:D>: each loop converges by
-    Lemma<nbsp><reference|F:loop>, and the tail
-    <math|<big|sum><rsub|n\<gtr\>N>> is <math|\<leqslant\>c*<around|(|c*\<eta\>|)><rsup|N>>
-    in the (K1) norm uniformly (Lemma<nbsp><reference|L:words>).
-    <math|<math-ss|G>=<big|sum><rsub|n><around|(|-G*A<rsub|c>|)><rsup|n>*G>
-    converges locally in rows with geometric domination.
+    The first assertions follow from Theorem<nbsp><reference|F:ind> and the
+    truncation estimate after Definition<nbsp><reference|F:K>.
+    Differentiate<nbsp><eqref|L:D> at fixed cutoff. For the Hessian use
+    Lemma<nbsp><reference|F:loop> term by term. For the gradient there is
+    just one external leg. Root the first killed line there and test the two
+    loop legs of its vertex against the closing kernel
+    <math|L*S*<around|(|L<rprime|'>|)><rsup|T>> of that proof. This is a
+    bounded locally uniformly convergent test. Integrate the remaining input
+    against one, using tightness. This gives local uniform convergence for
+    the scalar killing and, by Lemma<nbsp><reference|F:units>, for <math|G>.
+    The absolute bounds in the proofs of Propositions<nbsp><reference|L:hess>
+    and<nbsp><reference|L:grad> sum the tails uniformly, since at word length
+    <math|n> the polynomial number of placements multiplies a geometric
+    majorant. The displacement estimates of Theorem<nbsp><reference|L:L4>(3)
+    give tightness for the Hessian. Finally apply the convergent Neumann
+    series to the gradient already composed with <math|G>, using
+    Lemma<nbsp><reference|F:alg> on each finite product and the uniform
+    geometric row bound. This proves the assertion without taking a pointwise
+    limit of a bare defect gradient.
   </proof>
 
   <\proposition>
@@ -4331,10 +4589,11 @@
     locally uniformly, with growth <math|\<leqslant\>c*<around|(|1+<around|\||x|\|>|)><rsup|3*\<alpha\>>>;
     (2) <math|<math-ss|A><rsup|h><rsub|q>\<to\><math-ss|A><rsub|q>>,
     <math|<wide|<math-ss|A>|\<bar\>><rsup|h>\<to\><wide|<math-ss|A>|\<bar\>>>
-    and <math|\<frak-D\><rsup|h>\<to\>\<frak-D\>> locally in rows and
-    columns, tight of order <math|\<zeta\>/2>; the limits are the unique
-    inverses on fields of growth less than <math|\<zeta\>/2> and have the
-    moments and bounds of Proposition<nbsp><reference|L:Aq>, in particular
+    locally in rows and columns, and <math|\<frak-D\><rsup|h>-I\<to\>\<frak-D\>-I>
+    locally in rows, all tight of order <math|\<zeta\>/2>. The two inverse
+    kernels are unique in the resolvent formulation below on fields of growth
+    less than <math|\<zeta\>/2>. The bounds of
+    Proposition<nbsp><reference|L:Aq> hold, in particular
     <math|<around|\<\|\|\>|<wide|<math-ss|A>|\<bar\>>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>q<rsup|-1>/<around|(|1-6*\<eta\>|)>\<leqslant\><around|(|1+24*\<eta\>|)>/q>;
     (3) <math|C<rsub|q>\<mathD\><rsup|2>U<rsub|q>=<math-ss|A><rsub|q>A>
     converges locally in rows, and <math|C<rsub|q>*\<cal-P\>*f<rsub|q>=-<math-ss|A><rsub|q>\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>
@@ -4347,24 +4606,56 @@
     test of growth <math|\<alpha\>\<leqslant\>\<zeta\>/4> on one leg:
     <math|<wide|G|~><rsub|q>*\<Psi\><rsub|j><around|[|y|]>> converges locally
     uniformly (Theorem<nbsp><reference|F:ind>), and
-    <math|C<rsub|q>*\<Psi\><rsub|j><around|[|y|]>=<around|(|I+C<rsub|q>*V|)>*<wide|G|~><rsub|q>*\<Psi\><rsub|j><around|[|y|]>>;
-    dominated convergence in <math|\<theta\>>; <math|\<cal-M\><rsub|j>> by
-    Lemma<nbsp><reference|F:zero>. (2) Neumann series of units
-    <math|G*A<rsub|i>> with <math|<around|\<\|\|\>|<around|\||G*A<rsub|c>|\|>|\<\|\|\>><rsub|\<frak-B\>>\<leqslant\>\<eta\>>
-    (resp.<nbsp><eqref|L:avgbound>), partial sums by
-    Lemma<nbsp><reference|F:alg>, tightness from the moment bound of
-    Proposition<nbsp><reference|L:Aq>(2); uniqueness as there. The bounds
-    pass by Fatou: for <math|x> in a compact <math|K>,
-    <math|<big|int><around|\||<wide|<math-ss|A>|\<bar\>>|\|><around|(|x,\<cdot\>|)>\<leqslant\><around|\<\|\|\>|<wide|<math-ss|A>|\<bar\>>-<wide|<math-ss|A>|\<bar\>><rsup|h>|\<\|\|\>><rsub|K>+<around|\<\|\|\>|<wide|<math-ss|A>|\<bar\>><rsup|h>|\<\|\|\>><rsub|\<frak-B\>>>,
-    and <math|h\<to\>0>. (3) <math|<math-ss|A><rsub|q>A=<math-ss|A><rsub|q><around|(|H+\<mu\><rsup|\<cal-A\>>+\<Psi\>|)>+\<frak-D\>*<space|0.17em><around|(|C<rsub|q>*\<Theta\><rsup|\<cal-A\>>|)>>
-    with <math|\<frak-D\>=<math-ss|A><rsub|q>K<rsub|q>> from (2), so the
-    kernel <math|\<Theta\><rsup|\<cal-A\>>> never appears undressed;
-    Lemma<nbsp><reference|F:alg>, Lemma<nbsp><reference|F:zero> and
-    Corollary<nbsp><reference|F:L4>.
+    <math|C<rsub|q>*\<Psi\><rsub|j><around|[|y|]>=<around|(|I+C<rsub|q>*V|)>*<wide|G|~><rsub|q>*\<Psi\><rsub|j><around|[|y|]>>.
+    The killed application grows at most as
+    <math|<around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>>> uniformly in
+    <math|\<theta\>>, by its absolute displacement moment. Multiplication by
+    <math|V> raises the exponent to at most
+    <math|3*\<alpha\>\<less\>\<zeta\>/2>, so truncate the last free
+    convolution and use dominated convergence in <math|\<theta\>>. The
+    quadratic term follows from Lemma<nbsp><reference|F:zero>.
+
+    (2) Write <math|B=<wide|G|\<bar\>>*<wide|A|\<bar\>><rsub|c>>. The
+    averaged killing and Hessian satisfy the same pointwise comparisons as
+    the original pair. The proof of Proposition<nbsp><reference|F:C0>
+    therefore gives local row convergence of <math|<wide|G|\<bar\>>> and
+    <math|<wide|G|\<bar\>>*<wide|H|\<bar\>>>. For a regular vertex
+    <math|\<Psi\>> evaluated at the intermediate background
+    <math|y<rsub|\<theta\>>> use
+
+    <\equation*>
+      <wide|G|\<bar\>>*\<Psi\>=<around|(|I+<wide|G|\<bar\>>*<around|(|V<rsub|\<theta\>>-<wide|H|\<bar\>>|)>|)>*<around|(|<wide|G|~><rsup|V<rsub|\<theta\>>>*\<Psi\>|)>.
+    </equation*>
+
+    Since <math|V<rsub|\<theta\>>\<leqslant\>6*<wide|V|\<bar\>>>, the first
+    factor is handled by compact truncation and Lemma<nbsp><reference|L:KM>.
+    The second converges by Corollary<nbsp><reference|F:L4>. Integrate over
+    the segment by dominated convergence. Compose the centred part first as
+    in Proposition<nbsp><reference|L:Aq>. This proves local row convergence
+    of <math|B>, with precisely the mass and moment bounds used there. On the
+    lattice set <math|P=<around|(|I+B|)><rsup|-1>>. Then
+
+    <\equation*>
+      <wide|<math-ss|A>|\<bar\>>=P*<wide|G|\<bar\>>,<space|2em>\<frak-D\>=P*<around|(|I-<wide|G|\<bar\>>*<wide|H|\<bar\>>|)>.
+    </equation*>
+
+    Pass each partial sum using Lemma<nbsp><reference|F:alg> and the identity
+    convention. The summable bounds for the powers in
+    Proposition<nbsp><reference|L:Aq> give convergence of the series and
+    their moments. The first kernel is symmetric by passage in pairings,
+    giving column convergence as well, with the transposed representative.
+    Its action on <math|v> is the unique solution of
+    <math|u=<wide|G|\<bar\>>*v-B*u> in the specified growth space by the same
+    iteration. This equation defines the continuum inverse, with each
+    singular coefficient composed before it acts.
+
+    (3) Take the two backgrounds equal. The dressed Hessian is
+    <math|I-\<frak-D\>>. For the defect use Corollary<nbsp><reference|F:L4>.
   </proof>
 
   <\proposition>
-    <dueto|Continuum Legendre map><label|F:leg> If
+    <dueto|Continuum Legendre map><label|F:leg> Assume
+    <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>. If
     <math|\<Phi\><rsup|h>\<to\>\<Phi\>> in
     <math|<math-ss|Y><rsub|\<alpha\>>>, then
     <math|y<rsub|q><around|(|\<Phi\><rsup|h>|)>\<to\>y> in
@@ -4375,9 +4666,9 @@
     <math|<math-ss|A><rsub|q><around|(|\<Phi\><rsup|h>|)>>,
     <math|C<rsub|q>\<mathD\><rsup|2>U<rsub|q><around|(|\<Phi\><rsup|h>|)>>,
     <math|C<rsub|q>*\<cal-P\>*f<rsub|q><around|(|\<Phi\><rsup|h>|)>> converge
-    as in Proposition<nbsp><reference|F:L5coef>, and the stability,
-    bijectivity and locality statements of Proposition<nbsp><reference|L:leg>
-    hold in the continuum with the same constants.
+    as in Proposition<nbsp><reference|F:L5coef>, and the stability, unique
+    solvability and locality statements of Proposition<nbsp><reference|L:leg>
+    hold with the same constants.
   </proposition>
 
   <\proof>
@@ -4394,16 +4685,30 @@
     (Proposition<nbsp><reference|F:L5coef>(1) with the joint convergence), so
     the limit solves the equation. Uniqueness: the continuum stability
     identity <math|y<rsub|1>-y<rsub|0>=\<frak-D\>*<around|[|F<around|(|y<rsub|1>|)>-F<around|(|y<rsub|0>|)>|]>>,
-    obtained from the lattice one by Proposition<nbsp><reference|F:L5coef>(2).
-    The other objects are compositions; the bounds pass by Fatou.
+    follows by applying lattice stability to restrictions of the two
+    backgrounds. Their forward images converge locally with growth at most
+    <math|3*\<alpha\>\<less\>\<zeta\>/2>. Apply the identity part directly
+    and Proposition<nbsp><reference|F:L5coef>(2) to the integral part. This
+    also proves the claimed continuity of the inverse for varying inputs by
+    subsequence uniqueness. For the argument within the continuum,
+    approximate each pair of inputs and outputs on increasing compact sets by
+    lattice ones with errors tending to zero. The bounds on the inverse
+    preserve a common growth constant. For a continuous direction of the same
+    growth apply stability to the data <math|\<Phi\>+a*v> and <math|\<Phi\>>
+    and divide by <math|a\<neq\>0>. As <math|a\<to\>0> the two backgrounds
+    converge to the same coordinate. By (2) of
+    Proposition<nbsp><reference|F:L5coef> the difference quotients converge
+    locally uniformly to <math|\<frak-D\>*v> at that coordinate. The
+    remaining kernel limits follow by composition.
   </proof>
 
   <subsection|Volume and mesh jointly><label|sec:joint>
 
-  The lattice laws live on tori of side <math|L> and mesh <math|h>. We reduce
-  the joint limit to the full-lattice limit of
-  Section<nbsp><reference|sec:continuum>: localize, periodize, then let
-  <math|h\<to\>0>.
+  The finite-volume recursion uses torus contractions at every order. We pass
+  to the limit directly in these contractions. Only the free and killed lines
+  and their squares are obtained by periodization. More general kernels are
+  compared on bounded sets after controlling the tails in displacements from
+  the root.
 
   <\lemma>
     <dueto|Winding><label|lem:winding> Let <math|L>
@@ -4439,29 +4744,7 @@
       <math|L\<to\>\<infty\>>, such that for
       <math|q<rsub|0>\<leqslant\>t\<leqslant\>T> and <math|j\<leqslant\>M>:
       <math|<around|\||\<mu\><rsup|\<cal-A\>,<around|(|L|)>><rsub|j><around|(|t|)>-\<mu\><rsup|\<cal-A\>><rsub|j><around|(|t|)>|\|>\<leqslant\>\<varepsilon\><rsub|T><around|(|L|)>>
-      and <math|<around|\<\|\|\>|<around|(|C<rsub|t>*\<Theta\><rsup|\<cal-A\>,<around|(|L|)>><rsub|j><around|(|t|)>|)><rsup|\<natural\>>-C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|t|)>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>\<leqslant\>\<varepsilon\><rsub|T><around|(|L|)>>;
-
-      <item>(coefficients) for <math|q<rsub|0>\<leqslant\>t\<leqslant\>T>,
-      <math|j\<leqslant\>M> and <math|2\<leqslant\>d\<leqslant\>d<rsub|j>>,
-      the difference <math|\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|t,y|)><rsup|<around|(|L|)>*\<natural\>>-\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|t,y|)>>
-      (for <math|d=2>, its <math|\<Psi\>> part; the parts
-      <math|\<mu\><rsup|\<cal-A\>>> and <math|C<rsub|t>*\<Theta\><rsup|\<cal-A\>>>
-      are in (2)) is bounded by <math|\<varepsilon\><rsub|T><around|(|L|)>>
-      in the killed rooted norm of order <math|\<beta\>> of
-      Section<nbsp><reference|sec:bounds> (for odd <math|d> through a marked
-      majorant, the mark tested by <math|w>, <math|\<lambda\>> or <math|V>),
-      and hence in the norms of (K1) with test growth at most
-      <math|\<beta\>>;
-
-      <item>(reference objects) for <math|q<rsub|0>\<leqslant\>q\<leqslant\>T>
-      and <math|g<rsub|q<rsub|0>>\<less\>g<rsub|1>>: the same holds for
-      <math|\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>, for
-      <math|<math-ss|A><rsub|q>>, <math|<math-ss|A><rsub|q>A> and
-      <math|\<frak-D\>> in the norms of Proposition<nbsp><reference|L:Aq>(2)\U(3)
-      with the weight <math|\<omega\><rsup|\<beta\>/\<zeta\>>>, for
-      <math|C<rsub|q>*\<cal-P\>*f<rsub|q>> in supremum norm, and, for
-      periodic <math|\<phi\>> of growth <math|\<alpha\>>,
-      <math|<around|\||y<rsup|<around|(|L|)>><rsub|q><around|(|\<phi\>|)>-y<rsub|q><around|(|\<phi\>|)>|\|><around|(|x|)>\<leqslant\>\<varepsilon\><rsub|T><around|(|L|)>*<around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<alpha\>>>.
+      and <math|<around|\<\|\|\>|<around|(|C<rsub|t>*\<Theta\><rsup|\<cal-A\>,<around|(|L|)>><rsub|j><around|(|t|)>|)><rsup|\<natural\>>-C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|t|)>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>\<leqslant\>\<varepsilon\><rsub|T><around|(|L|)>>.
     </enumerate>
   </lemma>
 
@@ -4492,12 +4775,9 @@
     is carried by points <math|b<rprime|'>> (<math|=b+m*L>, resp. <math|b>)
     with <math|<around|\||b<rprime|'>-a|\|><rsub|\<infty\>>\<geqslant\>L/2>.
     Since <math|<around|\||b-a|\|>\<leqslant\><around|\||b+m*L-a|\|>> for
-    <math|b\<in\>Q<rsub|a>>, a weight <math|<around|(|1+t<rsup|1/s>*<around|\||b-a|\|>|)><rsup|\<beta\>>>,
-    a periodic factor <math|\<varphi\><around|(|b|)>> or a growth factor
-    <math|<around|(|1+<around|\||b|\|>|)><rsup|\<alpha\><rprime|'>>> is at
-    most its value at <math|b<rprime|'>> (for the growth factor after
-    Peetre's inequality <math|<around|(|1+<around|\||b|\|>|)><rsup|\<alpha\><rprime|'>>\<leqslant\><around|(|1+<around|\||a|\|>|)><rsup|\<alpha\><rprime|'>>*<around|(|1+<around|\||b-a|\|>|)><rsup|\<alpha\><rprime|'>>>).
-    For <math|x=t<rsup|1/s>*<around|\||b<rprime|'>-a|\|>\<geqslant\>t<rsup|1/s>*L/2\<geqslant\>1/2>,
+    <math|b\<in\>Q<rsub|a>>, folding decreases the displacement and preserves
+    every periodic factor <math|\<varphi\>\<geqslant\>0>. For
+    <math|x=t<rsup|1/s>*<around|\||b<rprime|'>-a|\|>\<geqslant\>t<rsup|1/s>*L/2\<geqslant\>1/2>,
     <math|<around|(|1+x|)><rsup|\<beta\>>\<leqslant\>3<rsup|\<beta\>>*2<rsup|\<zeta\>-\<beta\>>*<around|(|t<rsup|1/s>*L|)><rsup|-<around|(|\<zeta\>-\<beta\>|)>>*x<rsup|\<zeta\>>>.
     Therefore
 
@@ -4505,13 +4785,8 @@
       <label|L:cell><big|sum><rsub|b><around|\||<around|(|<math-up|Per><space|0.17em>F<rsup|\<infty\>>|)><rsup|\<natural\>>-F<rsup|\<infty\>>|\|>*<around|(|a,b|)>*<around|(|1+t<rsup|1/s>*<around|\||b-a|\|>|)><rsup|\<beta\>>*\<varphi\><around|(|b|)>\<leqslant\>c*<space|0.17em><around|(|t<rsup|1/s>*L|)><rsup|-<around|(|\<zeta\>-\<beta\>|)>>*<big|sum><rsub|b><around|\||F<rsup|\<infty\>>|\|><around|(|a,b|)>*<around|(|t<rsup|1/s>*<around|\||b-a|\|>|)><rsup|\<zeta\>>*\<varphi\><around|(|b|)>,
     </equation>
 
-    and for kernels with several legs the same holds leg by leg, the right
-    side being a rooted <math|\<zeta\>>-moment. A cell-restriction error is
-    thus bounded by <math|<around|(|t<rsup|1/s>*L|)><rsup|-<around|(|\<zeta\>-\<beta\>|)>>>
-    times a rooted <math|\<zeta\>>-moment of the <math|h*\<bbb-Z\><rsup|3>>
-    object, which (W), Theorem<nbsp><reference|L:L4> and
-    Proposition<nbsp><reference|L:Aq>(2) provide on
-    <math|h*\<bbb-Z\><rsup|3>> (Proposition<nbsp><reference|L:per>).
+    with the two occurrences of a displaced point absorbed into the constant.
+    We use this estimate only for periodized kernels.
 
     <em|(b) Lines and seams.> At a periodic background
     <math|G<rsup|<around|(|L|)>><rsub|t>=<math-up|Per><space|0.17em>G<rsub|t>>
@@ -4537,9 +4812,12 @@
     and <math|<math-ss|S><rsub|t><around|(|x|)>=<big|int>\<tau\>*e<rsup|-t*\<tau\>>*p<rsub|\<tau\>><around|(|x|)>\<mathd\>\<tau\>\<leqslant\>c*<space|0.17em>t<rsup|-3><around|\||x|\|><rsup|-3-s>>
     for <math|<around|\||x|\|>\<geqslant\>t<rsup|-1/s>/2>, by
     Theorem<nbsp><reference|g1:thm>(a) (<math|p<rsub|\<tau\>><around|(|x|)>\<leqslant\>C*\<tau\><around|\||x|\|><rsup|-3-s>>)
-    and, for <math|\<sigma\>=1>, the Gaussian bound of
-    Lemma<nbsp><reference|g1:lem:3d>; and
-    <math|<big|sum><rsub|k<rprime|'>\<ne\>0><around|(|<around|\||k<rprime|'>|\|><rsub|\<infty\>>*L/2|)><rsup|-3-s>\<leqslant\>c*L<rsup|-3-s>>.
+    and by Lemma<nbsp><reference|g1:lem:3d>(1) for <math|\<sigma\>=1>. Indeed
+    in lattice units at times below one the off-diagonal envelope is bounded
+    by time times an exponential in the displacement. At later times its
+    exponential absorbs five powers of the displacement in diffusive units.
+    Scaling back gives <math|p<rsub|\<tau\>><around|(|x|)>\<leqslant\>C*\<tau\>*<around|\||x|\|><rsup|-5>>
+    off the diagonal. Finally <math|<big|sum><rsub|k<rprime|'>\<ne\>0><around|(|<around|\||k<rprime|'>|\|><rsub|\<infty\>>*L/2|)><rsup|-3-s>\<leqslant\>c*L<rsup|-3-s>>.
     The identity is <math|3/s=2-\<epsilon\>>. For
     <math|c<rprime|'>\<in\>Q<rsub|c>>, <math|<around|\||S<rsup|<around|(|L|)>><rsub|t>-S<rsub|t>|\|>*<around|(|c,c<rprime|'>|)>\<leqslant\><big|sum><rsub|k\<ne\>0><math-ss|S><rsub|t><around|(|c<rprime|'>+k*L-c|)>>;
     as <math|<math-ss|S><rsub|t>> is even, the orientation of the seam is
@@ -4548,205 +4826,105 @@
     indicator term of<nbsp><eqref|L:seamwind> vanishes, and (1) for seams
     follows.
 
-    <em|(c) Loops: torus coefficient <math|=> <math|h*\<bbb-Z\><rsup|3>>
-    coefficient <math|+> winding remainder.> We prove (2)\U(3) by induction
-    on <math|j>, and state the hypothesis for orders <math|i\<less\>j> as
-    follows: every vertex <math|B> of order <math|i> at a scale
-    <math|u\<in\><around|[|q<rsub|0>,T<rprime|'>|]>> is
-    <math|B<rsup|<around|(|L|)>>=<math-up|Per><space|0.17em>B+W<rsub|B>>,
-    with a periodic remainder <math|W<rsub|B>> such that
-    <math|W<rsub|B><rsup|\<natural\>>> is bounded, in the norm in which the
-    size <math|s<around|(|B|)>> of Section<nbsp><reference|sec:profiles> is
-    measured (for odd vertices through a marked majorant) and with moments of
-    order <math|\<beta\>>, by <math|\<varepsilon\><rsub|i,T<rprime|'>><around|(|L|)>*<space|0.17em>s<around|(|B|)>>,
-    where <math|\<varepsilon\><rsub|i,T<rprime|'>><around|(|L|)>\<to\>0> as
-    <math|L\<to\>\<infty\>> for every <math|T<rprime|'>>. At order zero the
-    vertices are local and <math|W<rsub|B>=0>. This hypothesis is equivalent
-    to the bounds on <math|B<rsup|<around|(|L|)>*\<natural\>>-B> of (2)\U(3):
-    <math|W<rsub|B><rsup|\<natural\>>=<around|[|B<rsup|<around|(|L|)>*\<natural\>>-B|]>-<around|[|<around|(|<math-up|Per><space|0.17em>B|)><rsup|\<natural\>>-B|]>>,
-    and the second bracket is at most <math|c*<around|(|q<rsub|0><rsup|1/s>*L|)><rsup|-<around|(|\<zeta\>-\<beta\>|)>>*s<around|(|B|)>>
-    by<nbsp><eqref|L:cell> with the rooted <math|\<zeta\>>-moment of <math|B>
-    ((W), Lemma<nbsp><reference|L:Fmom>). Let <math|\<Gamma\>> be a loop term
-    of <math|\<mathD\><rsup|d>S<rsub|j>*<around|(|u,y|)>>,
-    <math|u\<leqslant\>T<rprime|'>>, or one of the majorants
-    <math|<wide|O|\<bar\>><rsub|S><around|(|u|)>>, rooted at <math|x> on
-    <math|B<rsub|\<star\>>>, with <math|v> vertices.
+    <em|Products on growing tori.> We give the local argument needed for (2)
+    and for the joint limit below. Lift rows to their centred cells only
+    after composing on the torus. Suppose a finite chain consists of units
+    with uniformly bounded absolute row masses and uniformly tight
+    displacement tails. An identity factor acts as the unit throughout. Cut
+    off each integral step smoothly at distance <math|R>, retaining steps of
+    length at most <math|R/2>. For a chain of length <math|p> with row masses
+    at most <math|b\<geqslant\>1>, the error in absolute row mass is at most
+    <math|p*b<rsup|p-1>*max<rsub|i>\<tau\><rsub|i><around|(|R/2,0|)>>, by
+    replacing one factor at a time. If <math|2*p*R\<less\>L>, every retained
+    path lifts from its root into its centred cell, with the same endpoint as
+    the centred representative of the torus endpoint. On a compact set of
+    roots, convergence of lifted rows now gives convergence of the product by
+    Lemma<nbsp><reference|F:alg>. First let the cutoffs tend to their limits
+    and then let <math|R\<to\>\<infty\>>. Moments of order <math|\<zeta\>>
+    give the same conclusion with any smaller displacement weight by
+    truncation. The same proof applies to a chain ending in a locally
+    convergent field of controlled growth below the available moment.
 
-    (c1) <em|Vertex remainders.> Telescoping,
-    <math|<big|prod><rsub|k>B<rsup|<around|(|L|)>><rsub|k>-<big|prod><rsub|k><math-up|Per><space|0.17em>B<rsub|k>=<big|sum><rsub|k><math-up|Per><space|0.17em>B<rsub|1>*\<cdots\><math-up|Per><space|0.17em>B<rsub|k-1>*<space|0.17em>W<rsub|B<rsub|k>>*<space|0.17em>B<rsup|<around|(|L|)>><rsub|k+1>*\<cdots\>*B<rsup|<around|(|L|)>><rsub|v>>
-    (along the loop, lines in between). In the <math|k>-th term the remainder
-    costs <math|\<varepsilon\><rsub|i<rsub|k>,T<rprime|'>><around|(|L|)>*s<around|(|B<rsub|k>|)>>
-    and every other factor its size (<math|<around|\<\|\|\>|<wide|G|~><rsup|<around|(|L|)>><rsub|u><around|\||<math-up|Per><space|0.17em>B|\|>|\<\|\|\>>\<leqslant\><around|\<\|\|\>|<wide|G|~><rsub|u><around|\||B|\|>|\<\|\|\>>>).
-    Lemma<nbsp><reference|t3:loop> on the torus, with
-    <math|a<rsup|<around|(|L|)>><rsub|2><around|(|u|)>\<leqslant\>c<rsub|2>*u<rsup|-\<epsilon\>>>
-    by<nbsp><eqref|eq:volume>, and the proof of
-    Lemma<nbsp><reference|L:mloop> for the moment, which places the weight on
-    one factor, bound these <math|v> terms by
-    <math|c*<space|0.17em>v*max<rsub|i\<less\>j>
-    \<varepsilon\><rsub|i,T<rprime|'>><around|(|L|)>\<cdot\>c<rsub|2>*u<rsup|-\<epsilon\>>*<big|prod><rsub|k>s<around|(|B<rsub|k>|)>>.
+    For loops cut at the seam. Orient both chains towards the seam and use
+    <math|P*S*Q<rsup|<math-ss|T>>>. The previous error bound applies on
+    either side with the extra factor given by the uniform seam bound and the
+    other chain's row mass. The two lifted endpoints stay in a fixed compact
+    set for fixed <math|R> and compact starting sets, so local uniform
+    convergence of the seam suffices. This proves convergence of the closing
+    chain used in both placements of the input in
+    Lemma<nbsp><reference|F:loop>. For the open arc apply the product
+    argument after approximation of that closing chain by separated tests.
+    The approximation may be made with a partition of unity and uniformly
+    bounded sup norm. Thus the same tail bound applies before and after
+    approximation. All contractions with a singular two-leg vertex keep the
+    adjacent line inside the unit.
 
-    (c2) <em|Unfolding.> In the remaining term every line and vertex is a
-    periodization. Cut the loop at the seam:
-    <math|B<rsub|\<star\>>*<around|(|x,a<rprime|'>,a|)>>, the seam-free chain
-    from <math|a<rprime|'>> to <math|c>, the seam
-    <math|S<rsup|<around|(|L|)>><rsub|u>*<around|(|c,c<rprime|'>|)>> and the
-    seam-free chain from <math|c<rprime|'>> back to <math|a>.
-    Apply<nbsp><eqref|L:unfold> factor by factor, from the root outwards
-    along each chain: the downstream function of each factor (the rest of its
-    chain, the seam, and the other chain back to <math|B<rsub|\<star\>>>) is
-    periodic in the summed point, because
-    <math|S<rsup|<around|(|L|)>><rsub|u>> is periodic in each variable and
-    periodizations are <math|L*\<bbb-Z\><rsup|3>>-covariant. Every internal
-    torus sum becomes a sum over <math|h*\<bbb-Z\><rsup|3>> with the
-    <math|h*\<bbb-Z\><rsup|3>> factor; unfolding the external legs in the
-    same way, <math|\<Gamma\><rsup|<around|(|L|)>>=<math-up|Per><space|0.17em><wide|\<Gamma\>|~>>,
-    where <math|<wide|\<Gamma\>|~>> is the <math|h*\<bbb-Z\><rsup|3>> loop
-    with <math|S<rsub|u>> replaced by <math|S<rsup|<around|(|L|)>><rsub|u>=S<rsub|u>+<big|sum><rsub|k\<ne\>0>S<rsub|u>*<around|(|\<cdummy\>,\<cdummy\>+k*L|)>>.
-    So <math|<wide|\<Gamma\>|~>=\<Gamma\>+\<Gamma\><rsup|<math-up|w>>>, the
-    seam-winding term <math|\<Gamma\><rsup|<math-up|w>>> having the seam
-    <math|<big|sum><rsub|k\<ne\>0>S<rsub|u>*<around|(|c,c<rprime|'>+k*L|)>>,
-    bounded by<nbsp><eqref|L:seamwind>.
+    Joint tests can first be taken compactly supported and periodized from
+    the cell at zero. To see that changing cells costs nothing locally, let
+    <math|r> be the maximum torus displacement from the dressed root to any
+    external leg. With root in a compact set <math|K>, the argument of
+    Lemma<nbsp><reference|L:mloop> and Lemma<nbsp><reference|L:KM> on the
+    first killed line give a uniform absolute <math|\<zeta\>>-moment of
+    <math|r> at fixed order and scale. For a test of total polynomial growth
+    <math|a\<leqslant\>\<zeta\>/4>, the part <math|r\<gtr\>R> therefore costs
+    at most <math|c<rsub|K>*R<rsup|a-\<zeta\>/2>> even with the input weight
+    of order <math|\<zeta\>/2>. Indeed, both the representative nearest the
+    origin and that nearest the root have norm at most the norm of the root
+    plus the displacement. On <math|r\<leqslant\>R> the two lifts agree for
+    large <math|L>. This argument applies to the absolute majorants after
+    pairing marks, using (W). It requires no convergence of choices of
+    majorants. The signed vertices converge by testing. In particular the
+    estimates use torus distances throughout the truncation.
 
-    (c3) <em|The seam-winding term.> The constant part
-    <math|c*<space|0.17em>u<rsup|-\<epsilon\>>*<around|(|u<rsup|1/s>*L|)><rsup|-3-s>>
-    of<nbsp><eqref|L:seamwind> replaces <math|a<rsub|2><around|(|u|)>> in
-    Lemmas<nbsp><reference|t3:loop> and<nbsp><reference|L:mloop> and
-    contributes <math|c<around|(|v|)>*<around|(|u<rsup|1/s>*L|)><rsup|-3-s>\<cdot\>c<rsub|2>*u<rsup|-\<epsilon\>>*<big|prod>s>.
-    For the part <math|a<rsub|2><around|(|u|)>*<with|math-font|Bbb|1>*<around|[|<around|\||c-c<rprime|'>|\|><rsub|\<infty\>>\<geqslant\>L/2|]>>:
-    the path from <math|c> to <math|c<rprime|'>> through the two seam-free
-    chains and <math|B<rsub|\<star\>>> has at most <math|2*v+1> steps (lines
-    and vertices), so <math|<around|\||c-c<rprime|'>|\|><rsub|\<infty\>>\<geqslant\>L/2>
-    forces one factor of this path, with displacement <math|d<rsub|k>>, to
-    have <math|d<rsub|k>\<geqslant\>L/<around|(|2*<around|(|2*v+1|)>|)>>.
-    With <math|<with|math-font|Bbb|1>*<around|[|d<rsub|k>\<geqslant\>\<rho\>|]>\<leqslant\><around|(|u<rsup|1/s>*\<rho\>|)><rsup|-\<zeta\>>*<around|(|u<rsup|1/s>*d<rsub|k>|)><rsup|\<zeta\>>>,
-    <math|\<rho\>=L/<around|(|4*v+2|)>>, this part is at most
-    <math|<big|sum><rsub|k><around|(|u<rsup|1/s>*L/<around|(|4*v+2|)>|)><rsup|-\<zeta\>>>
-    times the loop in which the factor <math|k> carries the weight
-    <math|<around|(|u<rsup|1/s>*d<rsub|k>|)><rsup|\<zeta\>>>. That factor is
-    bounded by Lemma<nbsp><reference|L:path>, Lemma<nbsp><reference|L:KM> (a
-    line, with its downstream function) and (W) or
-    Lemma<nbsp><reference|L:Fmom> (a vertex), as in the proof of
-    Lemma<nbsp><reference|L:mloop>; the rest of the loop by
-    Lemma<nbsp><reference|t3:loop>. Hence this part is at most
-    <math|c<around|(|v|)>*<space|0.17em>a<rsub|2><around|(|u|)>*<big|prod><rsub|k>s<around|(|B<rsub|k>|)>*<space|0.17em><around|(|u<rsup|1/s>*L/<around|(|4*v+2|)>|)><rsup|-\<zeta\>>>.
-    For the moment of order <math|\<beta\>> at the root, use the indicator
-    with exponent <math|\<zeta\>-\<beta\>> and Young's inequality
-    <math|<around|(|u<rsup|1/s>*d<rsub|k>|)><rsup|\<zeta\>-\<beta\>>*<around|(|u<rsup|1/s>*d<rsub|k<rprime|'>>|)><rsup|\<beta\>>\<leqslant\><around|(|u<rsup|1/s>*d<rsub|k>|)><rsup|\<zeta\>>+<around|(|u<rsup|1/s>*d<rsub|k<rprime|'>>|)><rsup|\<zeta\>>>
-    with Lemma<nbsp><reference|L:path>: the factor becomes
-    <math|<around|(|u<rsup|1/s>*L/<around|(|4*v+2|)>|)><rsup|-<around|(|\<zeta\>-\<beta\>|)>>>.
+    <em|Zero background.> Consider any sequence
+    <math|L<rsub|n>\<to\>\<infty\>>, <math|0\<less\>h<rsub|n>\<leqslant\>1>.
+    Pass to a subsequence with <math|h<rsub|n>\<to\>h<rsub|\<ast\>>>. For
+    <math|h<rsub|\<ast\>>=0> the full-lattice lines converge by
+    Lemma<nbsp><reference|F:free> and Proposition<nbsp><reference|F:C0>. For
+    <math|h<rsub|\<ast\>>\<gtr\>0> identify lattice sites by their integer
+    indices and include the cell volume in each sum. The free line and its
+    square converge pointwise by dominated convergence on the unit Brillouin
+    zone, since the spectral multiplier is a continuous function of the mesh
+    there. The moment bound gives row convergence. In either case (1) gives
+    the same limits for the torus.
 
-    (c4) <em|External legs.> <math|\<Gamma\><rsup|<around|(|L|)>*\<natural\>>-\<Gamma\>=<around|[|<around|(|<math-up|Per><space|0.17em><wide|\<Gamma\>|~>|)><rsup|\<natural\>>-<wide|\<Gamma\>|~>|]>+\<Gamma\><rsup|<math-up|w>>>,
-    and the bracket is bounded by<nbsp><eqref|L:cell> with the rooted
-    <math|\<zeta\>>-moment of <math|<wide|\<Gamma\>|~>>, which is that of
-    Lemma<nbsp><reference|L:mloop> with <math|a<rsup|<around|(|L|)>><rsub|2>\<leqslant\>c<rsub|2>*u<rsup|-\<epsilon\>>>
-    in place of <math|a<rsub|2>>.
+    Induct on the order for all even derivatives at zero. At order zero the
+    quartic vertex identifies its legs, so its dressing reduces to the free
+    line. At order <math|j> all the vertices of
+    <math|\<mathD\><rsup|d>S<rsub|j><around|(|u,0|)>> have smaller order.
+    Apply the preceding product and seam argument at each fixed <math|u> to
+    the loops of Lemma<nbsp><reference|F:loop>. In particular the lifted row
+    at zero of <math|C<rsub|u>*K<rsub|j,u>> and its full-lattice counterpart
+    have the same limit in weighted <math|L<rsup|1>> for
+    <math|\<beta\>\<less\>\<zeta\>>. Here ordinary row convergence is
+    upgraded by the uniform moment, using
+    Proposition<nbsp><reference|prop:zero> and Lemma<nbsp><reference|L:Fmom>.
+    The zero mode is <math|u> times the integral of this row. Thus the mass
+    and centred integral argument of Lemma<nbsp><reference|F:zero> applies
+    separately to both sequences, using the product argument on the finite
+    window and the uniform tail estimates there. This uses only the window
+    and tail estimates of that lemma at the current order. For
+    <math|d\<geqslant\>4> integrate the dressed sources as in
+    Theorem<nbsp><reference|F:ind>, with the uniform tails of
+    Proposition<nbsp><reference|L:Wclose> and the zero-background bounds.
+    This supplies the remaining vertices for the next order.
 
-    Collecting (c1)\U(c4): in the killed rooted norm of order <math|\<beta\>>
-    at scale <math|u\<in\><around|[|q<rsub|0>,T<rprime|'>|]>>,
-    <math|\<Gamma\><rsup|<around|(|L|)>*\<natural\>>-\<Gamma\>> is at most
-    <math|e<rsub|j,T<rprime|'>><around|(|L|)>> times the size
-    <math|c<rsub|2>*u<rsup|-\<epsilon\>>*<big|prod><rsub|k>s<around|(|B<rsub|k>|)>>
-    that bounds <math|\<Gamma\>> in Sections<nbsp><reference|sec:profiles>\U<reference|sec:L4>,
-    with <math|e<rsub|j,T<rprime|'>><around|(|L|)>=c*<space|0.17em><around|[|<around|(|q<rsub|0><rsup|1/s>*L|)><rsup|-<around|(|\<zeta\>-\<beta\>|)>>+max<rsub|i\<less\>j>
-    \<varepsilon\><rsub|i,T<rprime|'>><around|(|L|)>|]>>, <math|c> depending
-    on <math|j>, <math|M> and <math|T<rprime|'>> (the latter through the
-    ratios <math|\<gamma\><rsub|i><around|(|q<rsub|0>|)>/\<gamma\><rsub|i><around|(|u|)>>
-    in the zero-background vertices). For odd <math|d> the decomposition and
-    the pairing of marks are applied to absolute values after (c1)\U(c2), so
-    the remainders have marked majorants with the same relative error. At
-    <math|y=0> the same holds with lines <math|C<rsub|u>> and sizes defined
-    with <math|C<rsub|u>> (Lemma<nbsp><reference|t3:loop>).
-
-    <em|(d) Scale integrals with uniform tails.> Let
-    <math|t\<in\><around|[|q<rsub|0>,T|]>> and
-    <math|T<rprime|'>\<geqslant\>T>. For <math|d\<geqslant\>3>,
-    <math|\<mathD\><rsup|d>\<cal-A\><rsub|j><around|(|t|)>=-<big|int><rsub|t><rsup|T<rprime|'>>\<mathD\><rsup|d>S<rsub|j><around|(|u|)>\<mathd\>u-<big|int><rsub|T<rprime|'>><rsup|\<infty\>>\<mathD\><rsup|d>S<rsub|j><around|(|u|)>\<mathd\>u>,
-    on the torus and on <math|h*\<bbb-Z\><rsup|3>> (no terminal term). On the
-    window, (c) and<nbsp><eqref|L:conv> bound the remainder by
-    <math|<big|int><rsub|t><rsup|T<rprime|'>><around|(|u/t|)>*<space|0.17em>e<rsub|j,T<rprime|'>><around|(|L|)><space|0.17em><math-up|size><around|(|u|)>\<mathd\>u\<leqslant\>c*<around|(|T<rprime|'>/q<rsub|0>|)>*<space|0.17em>e<rsub|j,T<rprime|'>><around|(|L|)>>
-    times the size at <math|t>. The two tails are bounded separately, each by
-    <math|\<tau\><rsub|j><around|(|T<rprime|'>|)>>, uniformly in <math|h>,
-    <math|L> and <math|y>, with <math|\<tau\><rsub|j><around|(|T<rprime|'>|)>\<to\>0>
-    as <math|T<rprime|'>\<to\>\<infty\>>: for the parts controlled by
-    profiles ((E), (O2)) by profile integration (P5) restricted to
-    <math|<around|[|T<rprime|'>,\<infty\>|)>>, for the others by the crude
-    integrals of Theorem<nbsp><reference|thm:closure>, and for the moments by
-    the integrals of Proposition<nbsp><reference|L:Wclose>, all convergent;
-    this is Step<nbsp>2 of Theorem<nbsp><reference|F:ind>. For <math|d=2>,
-    <math|\<Psi\><rsub|j>=-<big|int><rsub|t><rsup|\<infty\>><around|[|\<mathD\><rsup|2>S<rsub|j>*<around|(|u,y|)>-K<rsub|u>|]>\<mathd\>u>
-    with <math|K<rsub|u>=\<mathD\><rsup|2>S<rsub|j>*<around|(|u,0|)>>: on the
-    window the two terms are treated separately by (c), and the tail by
-    profile integration of the difference and
-    Proposition<nbsp><reference|L:Wclose>, as there.
-
-    At zero background we split the scale integrals exactly as in the proof
-    of Lemma<nbsp><reference|F:zero>, whose tail bounds hold on the torus and
-    on <math|h*\<bbb-Z\><rsup|3>> uniformly in <math|h> and <math|L>, with
-    (c) in place of the convergence of the integrand on the window. We write
-    <math|<around|\<\|\|\>|F|\<\|\|\>><rsub|1>=u*<around|\<\|\|\>|C<rsub|u>*<wide|F|^>|\<\|\|\>><rsub|\<infty\>>>
-    for translation-invariant <math|F>. The anchors of
-    Proposition<nbsp><reference|prop:masses>(2) are the same on the torus and
-    on <math|h*\<bbb-Z\><rsup|3>>, so for <math|j*\<epsilon\>\<leqslant\>1>
-    the window is <math|<around|[|q<rsub|0>,t|]>> and
-    <math|<around|\||\<mu\><rsup|\<cal-A\>,<around|(|L|)>><rsub|j><around|(|t|)>-\<mu\><rsup|\<cal-A\>><rsub|j><around|(|t|)>|\|>\<leqslant\><big|int><rsub|q<rsub|0>><rsup|t><around|\<\|\|\>|K<rsup|<around|(|L|)>*\<natural\>><rsub|j,u>-K<rsub|j,u>|\<\|\|\>><rsub|1>\<mathd\>u>.
-    For <math|j*\<epsilon\>\<gtr\>1> (where
-    <math|\<mu\><rsup|\<cal-A\>><rsub|j><around|(|\<infty\>|)>=0>; the
-    initial value <math|\<mu\><rsub|j><around|(|q<rsub|0>|)>> of [FQ, (6.18)]
-    depends on <math|h> and <math|L> and is no anchor) and for
-    <math|C<rsub|t>*\<Theta\><rsup|\<cal-A\>><rsub|j>> we split at
-    <math|T<rprime|'>>: the window <math|<around|[|t,T<rprime|'>|]>> is
-    controlled by (c), using <math|<around|\<\|\|\>|C<rsub|t>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>\<leqslant\>c<around|(|t|)>>
-    for <math|\<Theta\>>, and the tails on
-    <math|<around|[|T<rprime|'>,\<infty\>|)>>, of the mass and of the
-    second-difference representation of <math|\<Theta\>>, are included in
-    <math|\<tau\><rsub|j><around|(|T<rprime|'>|)>>.
-
-    Altogether, for the objects of order <math|j> on
-    <math|<around|[|q<rsub|0>,T|]>> the relative error is at most
+    The convergence of the mass and centred rows is uniform on compact scale
+    intervals. Indeed the derivative of the mass is the zero mode above. For
+    the centred row differentiate on the lattice, writing
+    <math|\<Theta\>=\<Theta\><rsup|\<cal-A\>><rsub|j>> and
+    <math|K=K<rsub|j,t>> in this identity only,
 
     <\equation*>
-      \<varepsilon\><rsub|j,T><around|(|L|)>\<assign\>inf<rsub|T<rprime|'>\<geqslant\>T><around*|[|c*<around|(|T<rprime|'>/q<rsub|0>|)>*<space|0.17em>e<rsub|j,T<rprime|'>><around|(|L|)>+\<tau\><rsub|j><around|(|T<rprime|'>|)>|]>,
+      \<partial\><rsub|t>*<around|(|C<rsub|t>*\<Theta\>|)>=-C<rsub|t>*<around|(|C<rsub|t>*\<Theta\>|)>+C<rsub|t>*K-<wide|K|^><around|(|0|)>*C<rsub|t>.
     </equation*>
 
-    and since <math|e<rsub|j,T<rprime|'>><around|(|L|)>\<to\>0> as
-    <math|L\<to\>\<infty\>> for each <math|T<rprime|'>> by the induction
-    hypothesis, <math|limsup<rsub|L\<to\>\<infty\>>
-    \<varepsilon\><rsub|j,T><around|(|L|)>\<leqslant\>\<tau\><rsub|j><around|(|T<rprime|'>|)>>
-    for every <math|T<rprime|'>>, so <math|\<varepsilon\><rsub|j,T><around|(|L|)>\<to\>0>.
-    The bound is uniform in <math|h\<leqslant\>1> and in <math|y>, because
-    every ingredient is. Multiplying by the sizes, which are bounded on
-    <math|<around|[|q<rsub|0>,T|]>>, and taking the maximum over
-    <math|j\<leqslant\>M> gives (2) and (3).
-
-    <em|(e) Reference objects.> <math|\<mathD\><rsup|2><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>
-    is the series<nbsp><eqref|L:D> of loops at scale <math|q>; apply (c) term
-    by term: the constants <math|c<around|(|v|)>> of (c1)\U(c4) grow
-    polynomially in <math|v>, so Lemma<nbsp><reference|L:words> sums them.
-    <math|<math-ss|A><rsub|q>=<big|sum><rsub|n><around|(|-G*A<rsub|c>|)><rsup|n>*G>,
-    <math|<math-ss|A><rsub|q>A> and <math|\<frak-D\>> are chains without
-    seam: unfold them by<nbsp><eqref|L:unfold>, telescope the remainders of
-    the vertices <math|A<rsub|i>> (by (2), (3)), and bound the cell
-    restriction by<nbsp><eqref|L:cell> with the moments of
-    Proposition<nbsp><reference|L:Aq>(2); the <math|n>-th term is at most
-    <math|c*<space|0.17em>n<rsup|c>*<around|(|6*\<eta\>|)><rsup|n>*\<varepsilon\><rsub|T><around|(|L|)>>,
-    which is summable. <math|C<rsub|q>*\<cal-P\>*f<rsub|q>=-<math-ss|A><rsub|q>\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>>
-    likewise, with Proposition<nbsp><reference|L:grad>. For the Legendre map
-    let <math|\<phi\>> be periodic of growth <math|\<alpha\>>; then
-    <math|y<rsup|<around|(|L|)>>=y<rsup|<around|(|L|)>><rsub|q><around|(|\<phi\>|)>>
-    and <math|y=y<rsub|q><around|(|\<phi\>|)>> are periodic (uniqueness and
-    covariance, Proposition<nbsp><reference|L:leg>(2)), with
-    <math|<around|\<\|\|\>|y<rsup|<around|(|L|)>>|\<\|\|\>><rsub|\<alpha\>>\<leqslant\>c<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<alpha\>>>
-    (Proposition<nbsp><reference|L:leg>(1) on the torus,
-    <math|F<around|(|0|)>=0>). By Proposition<nbsp><reference|L:leg>(1) on
-    <math|h*\<bbb-Z\><rsup|3>>, <math|y<rsup|<around|(|L|)>>-y=\<frak-D\>*<around|[|F<around|(|y<rsup|<around|(|L|)>>|)>-F<around|(|y|)>|]>>,
-    and <math|F<around|(|y|)>=\<phi\>=F<rsup|<around|(|L|)>><around|(|y<rsup|<around|(|L|)>>|)>>,
-    so <math|F<around|(|y<rsup|<around|(|L|)>>|)>-\<phi\>=C<rsub|q>*<big|sum><rsub|j><around*|[|<around|(|\<cal-M\><rsub|j>-\<cal-M\><rsup|<around|(|L|)>><rsub|j>|)>*y<rsup|<around|(|L|)>>+<big|int><rsub|0><rsup|1><around|(|\<Psi\><rsub|j>-\<Psi\><rsup|<around|(|L|)>><rsub|j>|)>*<around|(|\<theta\>*y<rsup|<around|(|L|)>>|)><around|[|y<rsup|<around|(|L|)>>|]>\<mathd\>\<theta\>|]>>,
-    read on the cell by (a). By (2), (3) with
-    <math|\<beta\>\<geqslant\>\<alpha\>> and Peetre's inequality this is at
-    most <math|c*<space|0.17em>\<varepsilon\><rsub|T><around|(|L|)>*<around|(|1+<around|\||x<rprime|'>|\|>|)><rsup|\<alpha\>><around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<alpha\>>>
-    at <math|x<rprime|'>>, and the <math|\<omega\>>-moments of the rows of
-    <math|\<frak-D\>> (Proposition<nbsp><reference|L:Aq>(3)) give the bound
-    at <math|x>.
+    The weighted row norms on the right are bounded uniformly on the interval
+    by the same moment estimates and the convolution inequality for the torus
+    distance or the lattice distance. Equicontinuity and a finite net give
+    uniformity in <math|t>. If (2) failed, a violating sequence would have a
+    subsequence as above on which the difference tends to zero. This proves
+    (2).
   </proof>
 
   <\theorem>
@@ -4757,21 +4935,68 @@
     <math|<math-ss|Y><rsub|\<alpha\>>>. Then all the convergence statements
     of Theorem<nbsp><reference|F:ind>, Corollary<nbsp><reference|F:L4> and
     Propositions<nbsp><reference|F:L5coef>,<nbsp><reference|F:leg> hold for
-    the torus objects at <math|y<rsub|n>>.
+    the torus objects, with lifted rows, under the respective hypotheses on
+    the background or the input field. For the inverse map use periodic input
+    fields converging in <math|<math-ss|Y><rsub|\<alpha\>>>.
   </theorem>
 
   <\proof>
-    On a compact <math|K>, compare the torus object at <math|y<rsub|n>> with
-    the <math|h<rsub|n>*\<bbb-Z\><rsup|3>> object at the same periodic
-    background (Lemma<nbsp><reference|lem:winding>(1)\U(4): on scales in
-    <math|<around|[|q<rsub|0>,T|]>> the error is at most
-    <math|\<varepsilon\><rsub|T><around|(|L<rsub|n>|)>\<to\>0>, uniformly in
-    <math|h<rsub|n>\<leqslant\>1>, in the backgrounds and in the row point),
-    and that with the continuum object at <math|y>
-    (Theorem<nbsp><reference|F:ind> and the propositions cited, applied to
-    the family <math|y<rsub|n>\<to\>y> in <math|<math-ss|Y><rsub|\<alpha\>>>
-    on <math|h<rsub|n>*\<bbb-Z\><rsup|3>>,
-    Proposition<nbsp><reference|F:C0>).
+    The periodic extensions are admissible backgrounds for
+    Proposition<nbsp><reference|F:C0>. Lemma<nbsp><reference|lem:winding>(1)
+    therefore gives local row convergence of the torus lines and local
+    uniform convergence of the seams. For a line followed by a factor
+    <math|V> use<nbsp><eqref|L:cell> with that periodic factor and
+    Lemma<nbsp><reference|L:KM>, since <math|<wide|G|~><rsub|t>*V*1\<leqslant\>1>.
+    This covers <math|H> and <math|w> by domination. The scalar killing and
+    matrix Hessian averaged on a segment are treated in the same way, with
+    the average of <math|V> as killing.
+
+    Now induct as in Theorem<nbsp><reference|F:ind>. At each fixed source
+    scale the rooted loop proof on growing tori is the product argument of
+    Lemma<nbsp><reference|lem:winding>, with (2) for the centred units. For
+    changes of the dressing scale use the resolvent identity on the torus
+    before lifting the row. On a finite scale interval the resulting
+    integrands have a common row bound. Above it, the estimates of
+    Step<nbsp>2 of that theorem apply on each torus. In particular the
+    high-scale tail of <math|\<Psi\><rsub|j>> is estimated on the difference
+    of the sources at the given background and at zero, before integration.
+    This gives the asserted tower convergence. In the defect and inverse
+    series pass first in a finite number of terms, then use the geometric
+    bounds of Lemma<nbsp><reference|L:words> and
+    Proposition<nbsp><reference|L:Aq>. The identity in <math|\<frak-D\>> acts
+    directly on fields. For the defect gradient use its killed version
+    followed by the Neumann series, as in Corollary<nbsp><reference|F:L4>.
+
+    To identify the Legendre coordinate, first fix a converging family of
+    backgrounds <math|y>. At <math|z=\<theta\>*y> put
+    <math|V<rsub|z>=\<lambda\>*<around|\||z|\|><rsup|2>> and use on each
+    torus
+
+    <\equation*>
+      C<rsub|q>*\<Psi\><rsub|j><around|(|q,z|)><around|[|y|]>=<around|(|I+C<rsub|q>*V<rsub|z>|)>*<wide|G|~><rsub|q><around|(|z|)>*\<Psi\><rsub|j><around|(|q,z|)><around|[|y|]>.
+    </equation*>
+
+    The killed application grows at most as
+    <math|<around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>>> by its
+    displacement moment, uniformly in <math|0\<leqslant\>\<theta\>\<leqslant\>1>.
+    Multiplication by <math|V<rsub|z>> raises the exponent to at most
+    <math|3*\<alpha\>\<less\>\<zeta\>>. Hence the last free convolution
+    converges locally by truncation, and dominated convergence applies in
+    <math|\<theta\>>. Adding the tree and the dressed zero-background terms
+    proves convergence of the forward map on such families.
+
+    Finally the torus stability identity gives the growth bound and compact
+    equicontinuity of the inverse coordinates as in
+    Proposition<nbsp><reference|F:leg>. For clarity, apply the identity to
+    inputs translated by lattice shifts tending to zero and to the original
+    inputs. In rows rooted in a compact set the tail beyond distance <math|R>
+    costs <math|O<around|(|R<rsup|\<alpha\>-\<zeta\>>|)>> by
+    Proposition<nbsp><reference|L:Aq>, while the inner difference tends
+    uniformly to zero by continuity of the limiting input. Interpolating
+    between adjacent sites thus gives compactness with the same limits as the
+    cell extension. Every subsequential limit solves the continuum equation
+    by the preceding paragraph and is unique by the stability identity.
+    Substitution into the dressed kernels and fields concludes the proof.
   </proof>
 
   <\proposition>
@@ -4780,27 +5005,18 @@
     <math|Q\<gtr\>q<rsub|0>>. On every torus, on <math|h*\<bbb-Z\><rsup|3>>
     and on <math|\<bbb-R\><rsup|3>>, for fields <math|\<phi\>> with
     <math|<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<alpha\>>\<leqslant\>Y>
-    (growth <math|\<alpha\>\<leqslant\>\<alpha\><rsub|\<ast\>>>) and
-    <math|q,q<rprime|'>\<in\><around|[|q<rsub|0>,Q|]>>:
+    and <math|0\<leqslant\>\<alpha\>\<leqslant\>\<alpha\><rsub|\<ast\>>>, the
+    following objects are Lipschitz in <math|q\<in\><around|[|q<rsub|0>,Q|]>>
+    at fixed <math|\<phi\>>,
 
-    <\enumerate>
-      <item><math|sup<rsub|<around|\<\|\|\>|y|\<\|\|\>><rsub|\<alpha\>>\<leqslant\>Y>>
-      of the (K1) norm at scale <math|q<rsub|0>> of
-      <math|\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|q<rprime|'>,y|)>-\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|q,y|)>>,
-      and the <math|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>
-      norms of <math|C<rsub|q<rprime|'>>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>-C<rsub|q>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q|)>>
-      and <math|<around|\||\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>-\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|\|>>,
-      are at most <math|c<rsub|Q>*<around|\||q<rprime|'>-q|\|>>, uniformly in
-      the mesh and the volume;
+    <\equation*>
+      y<rsub|q>,<space|1em>C<rsub|q>*f<rsub|q>,<space|1em>C<rsub|q>*\<cal-P\>*f<rsub|q>,<space|1em><math-ss|A><rsub|q>,<space|1em>C<rsub|q>*\<mathD\><rsup|2>U<rsub|q>.
+    </equation*>
 
-      <item><math|<around|\||y<rsub|q<rprime|'>><around|(|\<phi\>|)>-y<rsub|q><around|(|\<phi\>|)>|\|><around|(|x|)>\<leqslant\>c<rsub|Q,Y>*<around|\||q<rprime|'>-q|\|>*<around|(|1+<around|\||x|\|>|)><rsup|3*\<alpha\>>>,
-      and the rows at <math|x> of <math|<math-ss|A><rsub|q<rprime|'>><around|(|\<phi\>|)>-<math-ss|A><rsub|q><around|(|\<phi\>|)>>
-      and of <math|C<rsub|q<rprime|'>>\<mathD\><rsup|2>U<rsub|q<rprime|'>><around|(|\<phi\>|)>-C<rsub|q>\<mathD\><rsup|2>U<rsub|q><around|(|\<phi\>|)>>
-      have <math|L<rsup|1>> norms, and <math|<around|\||C<rsub|q<rprime|'>>*\<cal-P\>*f<rsub|q<rprime|'>><around|(|\<phi\>|)>-C<rsub|q>*\<cal-P\>*f<rsub|q><around|(|\<phi\>|)>|\|><around|(|x|)>>
-      is, at most <math|c<rsub|Q,Y>*<around|\||q<rprime|'>-q|\|>*<around|(|1+<around|\||x|\|>|)><rsup|4*\<alpha\>>>;
-      note <math|4*\<alpha\>\<leqslant\>\<zeta\>/2> since
-      <math|\<alpha\>\<leqslant\>\<alpha\><rsub|\<ast\>>=\<zeta\>/8>.
-    </enumerate>
+    At <math|x> the Lipschitz constant in the pointwise norm for the first
+    three and in the absolute row norm for the last two is at most
+    <math|c<rsub|Q,Y>*<around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>>>,
+    independently of the cutoffs.
 
     Consequently, if <math|q\<mapsto\>\<Phi\><rsub|q>> is continuous in
     <math|<math-ss|Y><rsub|\<alpha\>>> on <math|<around|[|q<rsub|0>,Q|]>>,
@@ -4814,143 +5030,121 @@
   </proposition>
 
   <\proof>
-    At fixed mesh and volume first, with constants uniform in both. We use
-    that the rows of <math|C<rsub|t>>, <math|<wide|G|~><rsub|t>> and
-    <math|<around|\||G<rsub|t>|\|>> have <math|\<omega\>>-moments
-    (Lemma<nbsp><reference|F:pruitt>(iii), Lemma<nbsp><reference|L:KM>), so
-    that, by Peetre's inequality and <math|<around|(|1+d|)><rsup|\<beta\><rprime|'>>\<leqslant\>c*<space|0.17em>\<omega\><rsub|x>>
-    for <math|\<beta\><rprime|'>\<leqslant\>\<zeta\>>, they map functions of
-    growth <math|\<beta\><rprime|'>> to functions of growth
-    <math|\<beta\><rprime|'>> with norm <math|\<leqslant\>c/t>.
+    Work on a finite torus at finite mesh. In this proof a dot means
+    differentiation in <math|q> at fixed input <math|\<phi\>>, whereas
+    <math|\<partial\><rsub|q>> holds the Legendre coordinate <math|y> fixed.
+    Put <math|S=<big|sum><rsub|1\<leqslant\>j\<leqslant\>M>S<rsub|j>>,
+    <math|P=<math-ss|A><rsub|q>=<around|(|K<rsub|q>+A|)><rsup|-1>>,
+    <math|J=\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M>> and
+    <math|b=C<rsub|q>*\<cal-P\>*f<rsub|q>=-P*J>. All are evaluated at
+    <math|y=y<rsub|q><around|(|\<phi\>|)>> unless otherwise indicated.
 
-    (1) <em|Lines at fixed <math|y>.> <math|G<rsub|q<rprime|'>><around|(|y|)>-G<rsub|q><around|(|y|)>=<around|(|q-q<rprime|'>|)>*G<rsub|q><around|(|y|)>*G<rsub|q<rprime|'>><around|(|y|)>>;
-    since <math|<around|\||G<rsub|t>|\|>\<leqslant\>C<rsub|t>> and the rows
-    of <math|C<rsub|t>> sum to <math|1/t>, the rows of the difference are at
-    most <math|<around|\||q-q<rprime|'>|\|>/<around|(|q*q<rprime|'>|)>>, and
-    likewise for <math|<wide|G|~>> and <math|C>.
-
-    <em|Coefficients at fixed <math|y>.> By<nbsp><eqref|eq:terminal-legendre>,
-    <math|\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|q<rprime|'>,y|)>-\<mathD\><rsup|d>\<cal-A\><rsub|j>*<around|(|q,y|)>=<big|int><rsub|q><rsup|q<rprime|'>>\<mathD\><rsup|d>S<rsub|j>*<around|(|u,y|)>\<mathd\>u>
-    for <math|d\<geqslant\>3>, and <math|\<Psi\><rsub|j>*<around|(|q<rprime|'>,y|)>-\<Psi\><rsub|j>*<around|(|q,y|)>=<big|int><rsub|q><rsup|q<rprime|'>><around|[|\<mathD\><rsup|2>S<rsub|j>*<around|(|u,y|)>-K<rsub|u>|]>\<mathd\>u>
-    for <math|d=2>. At scale <math|u> the integrand is bounded in the (K1)
-    norm by its size: <math|c*\<gamma\><rsub|j><around|(|u|)>*r<rsub|u><rsup|2-d>/u>
-    for even <math|d> and <math|c*\<gamma\><rsub|j><around|(|u|)>*r<rsub|u><rsup|3-d>/u>
-    for the majorants of odd <math|d> with mark weight <math|V> (the tower,
-    Theorem<nbsp><reference|thm:closure>), with the rooted moments of
-    Proposition<nbsp><reference|L:Wclose>; these are bounded functions of
-    <math|u\<in\><around|[|q<rsub|0>,Q|]>>, uniformly in <math|y>. By
-    Lemma<nbsp><reference|F:units>(3) the (K1) norm at scale <math|q<rsub|0>>
-    is at most <math|u/q<rsub|0>\<leqslant\>Q/q<rsub|0>> times that at scale
-    <math|u>. Integrating over <math|u> between <math|q> and
-    <math|q<rprime|'>> gives <math|c<rsub|Q>*<around|\||q<rprime|'>-q|\|>>.
-
-    <em|Masses and centered kernels.> By Proposition<nbsp><reference|prop:masses>(1),
-    <math|\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>-\<mu\><rsup|\<cal-A\>><rsub|j><around|(|q|)>=<big|int><rsub|q><rsup|q<rprime|'>><wide|K|^><rsub|j,u><around|(|0|)>\<mathd\>u>
-    and <math|<around|\||<wide|K|^><rsub|j,u><around|(|0|)>|\|>\<leqslant\><around|\<\|\|\>|K<rsub|j,u>|\<\|\|\>><rsub|1>\<leqslant\>c*\<gamma\><rsub|j><around|(|u|)>>.
-    For the centered kernels write <math|C<rsub|q<rprime|'>>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>-C<rsub|q>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q|)>=<around|(|q-q<rprime|'>|)>*C<rsub|q>*<space|0.17em><around|(|C<rsub|q<rprime|'>>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>|)>+C<rsub|q>*<around|[|\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>-\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q|)>|]>>.
-    The space <math|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>
-    is a convolution algebra (Peetre), <math|<around|\<\|\|\>|C<rsub|q>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>\<leqslant\>c<around|(|q<rsub|0>|)>>,
-    and <math|C<rsub|q<rprime|'>>*\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>>
-    is bounded there by Proposition<nbsp><reference|prop:zero>(M) and
-    Lemma<nbsp><reference|L:Fmom>; this bounds the first term. For the
-    second, <math|\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q<rprime|'>|)>-\<Theta\><rsup|\<cal-A\>><rsub|j><around|(|q|)>=<big|int><rsub|q><rsup|q<rprime|'>><around|(|K<rsub|j,u>-<wide|K|^><rsub|j,u><around|(|0|)>*\<delta\>|)>\<mathd\>u>,
-    and, by the resolvent identity <math|C<rsub|q>=C<rsub|u>+<around|(|u-q|)>*C<rsub|q>*C<rsub|u>>,
-    <math|C<rsub|q>*<around|(|K<rsub|j,u>-<wide|K|^><rsub|j,u><around|(|0|)>*\<delta\>|)>>
-    is bounded in <math|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>
-    by <math|c*<around|(|1+u/q|)><around|\<\|\|\>|C<rsub|u>*K<rsub|j,u>|\<\|\|\>><rsub|L<rsup|1><around|(|<around|(|1+<around|\||x|\|>|)><rsup|\<beta\>>|)>>+c<around|\||<wide|K|^><rsub|j,u><around|(|0|)>|\|>\<leqslant\>c<rsub|Q>>
-    on <math|<around|[|q<rsub|0>,Q|]>> (Lemma<nbsp><reference|L:Fmom> for the
-    class <math|\<cal-S\>> of <math|K<rsub|j,u>>).
-
-    (2) <em|Legendre map.> Let <math|y=y<rsub|q><around|(|\<phi\>|)>>,
-    <math|y<rprime|'>=y<rsub|q<rprime|'>><around|(|\<phi\>|)>> and
-    <math|F<rsub|q><around|(|z|)>=z+C<rsub|q>\<mathD\>\<cal-A\>*<around|(|q,z|)>>.
-    Then <math|F<rsub|q><around|(|y|)>=\<phi\>=F<rsub|q<rprime|'>><around|(|y<rprime|'>|)>>,
-    so <math|F<rsub|q><around|(|y<rprime|'>|)>-F<rsub|q><around|(|y|)>=F<rsub|q><around|(|y<rprime|'>|)>-F<rsub|q<rprime|'>><around|(|y<rprime|'>|)>>,
-    and the stability identity of Proposition<nbsp><reference|L:leg>(1) at
-    scale <math|q> gives <math|y<rprime|'>-y=\<frak-D\>*<space|0.17em><around|[|F<rsub|q><around|(|y<rprime|'>|)>-F<rsub|q<rprime|'>><around|(|y<rprime|'>|)>|]>>,
-    with <math|\<frak-D\>> the averaged operator of
-    Proposition<nbsp><reference|L:Aq>(3) between <math|y> and
-    <math|y<rprime|'>>. The quartic force <math|p> does not depend on
-    <math|q>, so
+    <em|One scale derivative at fixed background.> On the scale interval we
+    have, uniformly in the field,
 
     <\equation*>
-      F<rsub|q><around|(|y<rprime|'>|)>-F<rsub|q<rprime|'>><around|(|y<rprime|'>|)>=<around|(|q<rprime|'>-q|)>*C<rsub|q>*C<rsub|q<rprime|'>>\<mathD\>\<cal-A\>*<around|(|q<rprime|'>,y<rprime|'>|)>+C<rsub|q>*<big|sum><rsub|j><around*|[|<around|(|\<cal-M\><rsub|j><around|(|q|)>-\<cal-M\><rsub|j><around|(|q<rprime|'>|)>|)>*y<rprime|'>+<big|int><rsub|0><rsup|1><around|(|\<Psi\><rsub|j>*<around|(|q,\<theta\>*y<rprime|'>|)>-\<Psi\><rsub|j>*<around|(|q<rprime|'>,\<theta\>*y<rprime|'>|)>|)><around|[|y<rprime|'>|]>\<mathd\>\<theta\>|]>.
+      <around|\<\|\|\>|P*\<mathD\><rsub|y>S|\<\|\|\>><rsub|\<infty\>>+<around|\<\|\|\>|P*\<mathD\><rsup|2><rsub|y>S|\<\|\|\>><rsub|\<frak-B\>>+<around|\<\|\|\>|P*\<partial\><rsub|q>J|\<\|\|\>><rsub|\<infty\>>\<leqslant\>c<rsub|Q>.
     </equation*>
 
-    Here <math|<around|\<\|\|\>|y<rprime|'>|\<\|\|\>><rsub|\<alpha\>>\<leqslant\>c<around|\<\|\|\>|\<phi\>|\<\|\|\>><rsub|\<alpha\>>>
-    (Proposition<nbsp><reference|L:leg>(1), <math|F<around|(|0|)>=0>);
-    <math|\<mathD\>\<cal-A\>*<around|(|q<rprime|'>,y<rprime|'>|)>> has growth
-    <math|3*\<alpha\>>, from <math|<around|\||p<around|(|y<rprime|'>|)>|\|>\<leqslant\>\<lambda\><around|\||y<rprime|'>|\|><rsup|3>>,
-    and <math|C<rsub|q<rprime|'>>> maps it to growth <math|3*\<alpha\>> with
-    norm <math|c/q<rprime|'>>; the bracket is bounded by (1), applied with
-    the test <math|y<rprime|'>> of growth <math|\<alpha\>>, with
-    <math|\<cal-M\><rsub|j>> dressed by <math|C<rsub|q>> as in (1). Both
-    terms are at most <math|c<rsub|Q,Y>*<around|\||q-q<rprime|'>|\|>*<around|(|1+<around|\||x|\|>|)><rsup|3*\<alpha\>>>,
-    and the <math|\<omega\>>-moments of the rows of <math|\<frak-D\>>
-    (Proposition<nbsp><reference|L:Aq>(3)), with
-    <math|3*\<alpha\>\<leqslant\>3*\<zeta\>/8\<less\>\<zeta\>>, give the
-    bound for <math|y<rprime|'>-y>.
+    Here <math|\<frak-B\>> denotes the supremum of the absolute row masses.
+    It suffices to bound the absolute values after applying <math|G> on the
+    left, since the remaining Neumann series has row ratio at most
+    <math|\<eta\>>. For the first two estimates the words
+    of<nbsp><eqref|eq:hierarchy> are finite. With one external leg apply the
+    argument of Proposition<nbsp><reference|L:grad>. With two use
+    Lemma<nbsp><reference|t3:loop> and the vertex bounds of
+    Section<nbsp><reference|sec:L3>, pairing the two odd vertices when they
+    occur. In particular this bounds the loop size of
+    <math|\<mathD\><rsup|2>S<rsub|i>>. The external size of
+    <math|\<mathD\><rsup|3>S<rsub|i>> is bounded as well. Apply
+    Cauchy\USchwarz to the unpaired mark, with the weights <math|1> and
+    <math|V> in the source estimates for (O0) and (O2) in the proof of
+    Theorem<nbsp><reference|thm:closure>.
 
-    <em|The resolvent <math|<math-ss|A>>.> Since
-    <math|<math-ss|A><rsub|q><around|(|\<phi\>|)>=<around|(|K<rsub|q>+A*<around|(|q,y|)>|)><rsup|-1>>
-    and <math|K<rsub|q>-K<rsub|q<rprime|'>>=q-q<rprime|'>>,
+    Now differentiate the words for <math|J> in<nbsp><eqref|L:D> once in
+    scale at fixed background. A line becomes <math|-G*I*G>, so one inserts a
+    two-leg identity with loop size at most <math|1/q>, including when the
+    differentiated line belongs to the seam. A vertex <math|A<rsub|i>>
+    becomes <math|\<mathD\><rsup|2>S<rsub|i>> by<nbsp><eqref|eq:hierarchy>.
+    If the leg was on that vertex its derivative becomes
+    <math|\<mathD\><rsup|3>S<rsub|i>>. The tree vertex has zero explicit
+    derivative. Thus at most two of the original positions have exceptional
+    size, one for the external leg and one for the scale derivative. After
+    summation over their indices they cost a bounded factor on this interval.
+    Each other position contributes at most <math|\<eta\>\<leqslant\>1/8>
+    after summation. The number of choices in a word of length <math|n> is at
+    most <math|c*<around|(|n+1|)><rsup|2>>. This gives absolute summability
+    with the external killing by Lemma<nbsp><reference|t3:loop>. At fixed
+    cutoff the same estimate with <math|<wide|G|~>> applied to the absolute
+    rooted sum allows differentiation of the series on bounded sets, since
+    the positive diagonal there is bounded below. Only the dressed estimates
+    are used uniformly.
+
+    <em|Variation of the input coordinate.> Differentiate
+    <math|K<rsub|q>*y+\<mathD\><rsub|y>\<cal-A\>=K<rsub|q>*\<phi\>>.
+    By<nbsp><eqref|eq:hierarchy>,
 
     <\equation*>
-      <math-ss|A><rsub|q<rprime|'>><around|(|\<phi\>|)>-<math-ss|A><rsub|q><around|(|\<phi\>|)>=<math-ss|A><rsub|q><around*|[|<around|(|q-q<rprime|'>|)>+A*<around|(|q,y|)>-A*<around|(|q<rprime|'>,y<rprime|'>|)>|]><math-ss|A><rsub|q<rprime|'>>,
+      <wide|y|\<dot\>>=P*<around|(|\<phi\>-y-\<mathD\><rsub|y>S|)>.
+    </equation*>
+
+    Write <math|m<rsub|x>=<around|(|1+d<around|(|x,0|)>|)><rsup|\<alpha\>>>
+    using torus distance. A periodic input satisfies the growth bound with
+    this weight by taking nearest representatives.
+    Proposition<nbsp><reference|L:leg> gives
+    <math|<around|\||y<around|(|x|)>|\|>\<leqslant\>c*Y*m<rsub|x>>. Hence
+    <math|<around|\||<wide|y|\<dot\>><around|(|x|)>|\|>\<leqslant\>c<rsub|Q,Y>*m<rsub|x>>
+    by the preceding estimate and the row moments of <math|P>.
+
+    Put <math|B=I+\<mathD\><rsup|2><rsub|y>S+\<mathD\><rsub|y>A<around|[|<wide|y|\<dot\>>|]>>.
+    The row of <math|P*B> at <math|x> has absolute mass bounded by
+    <math|c<rsub|Q,Y>*m<rsub|x>>. For the last summand use
+    <math|m<rsub|z>\<leqslant\>m<rsub|x>*<around|(|1+d<around|(|x,z|)>|)><rsup|\<alpha\>>>
+    on the differentiated leg. The required moment for the third derivative
+    at this leg follows by the proof of Theorem<nbsp><reference|L:L4>(2),
+    putting the weight on that leg before summation.
+    Lemma<nbsp><reference|L:KM> accounts for the distance from the row point
+    to the first vertex. For the local tree derivative use
+    <math|6*\<lambda\>*<around|\||y|\|>\<leqslant\>c<rsub|Q>*<around|(|q+V|)>>
+    and the same lemma. Finally the Neumann prefactor
+    <math|<around|(|I+G*A<rsub|c>|)><rsup|-1>> preserves this growth by the
+    moment estimate in the proof of Proposition<nbsp><reference|L:Aq>. The
+    same reasoning with Theorem<nbsp><reference|L:L4>(3) bounds
+    <math|P*<around|(|\<mathD\><rsub|y>J|)>*<wide|y|\<dot\>>> by
+    <math|c<rsub|Q,Y>*m<rsub|x>>.
+
+    <em|Dressed derivatives.> Since <math|B> is the total derivative of
+    <math|K<rsub|q>+A> and <math|P*A=I-P*K<rsub|q>>, we obtain
+
+    <\equation*>
+      <wide|P|\<dot\>>=-P*B*P,<space|2em><wide|<around|(|P*A|)>|\<dot\>>=P*B*<around|(|I-P*A|)>-P,
     </equation*>
 
     <\equation*>
-      A*<around|(|q,y|)>-A*<around|(|q<rprime|'>,y<rprime|'>|)>=<around|[|H<around|(|y|)>-H<around|(|y<rprime|'>|)>|]>+<around|[|A<rsub|c>*<around|(|q,y|)>-A<rsub|c>*<around|(|q,y<rprime|'>|)>|]>+<around|[|A<rsub|c>*<around|(|q,y<rprime|'>|)>-A<rsub|c>*<around|(|q<rprime|'>,y<rprime|'>|)>|]>,<space|2em>A<rsub|c>*<around|(|q,z|)>=<big|sum><rsub|j>A<rsub|j>*<around|(|q,z|)>.
+      <wide|b|\<dot\>>=-P*B*b-P*\<partial\><rsub|q>J-P*<around|(|\<mathD\><rsub|y>J|)>*<wide|y|\<dot\>>.
     </equation*>
 
-    The first bracket is a multiplication bounded by
-    <math|3*\<lambda\>*<around|(|<around|\||y|\|>+<around|\||y<rprime|'>|\|>|)>*<around|\||y-y<rprime|'>|\|>\<leqslant\>c<rsub|Q,Y>*<around|\||q-q<rprime|'>|\|>*<around|(|1+<around|\||x|\|>|)><rsup|4*\<alpha\>>>.
-    The second is <math|<big|int><rsub|0><rsup|1>\<mathD\><rsup|3>\<cal-A\><rsub|c>*<around|(|q,y<rsub|\<theta\>>|)><around|[|\<cdummy\>,\<cdummy\>,y-y<rprime|'>|]>\<mathd\>\<theta\>>,
-    <math|y<rsub|\<theta\>>=y<rprime|'>+\<theta\>*<around|(|y-y<rprime|'>|)>>,
-    bounded by (L2) and (L4) with the direction <math|y-y<rprime|'>>, whose
-    growth <math|3*\<alpha\>> is absorbed by the moments. The third is
-    bounded by (1). The rows of <math|<math-ss|A><rsub|q>> and
-    <math|<math-ss|A><rsub|q<rprime|'>>> have <math|\<omega\>>-moments
-    (Proposition<nbsp><reference|L:Aq>(2)), which absorb the growth
-    <math|<around|(|1+<around|\||x|\|>|)><rsup|4*\<alpha\>>> of the middle
-    factor (the first bracket has growth <math|\<alpha\>+3*\<alpha\>>, the
-    second <math|3*\<alpha\>>, the third none); so the rows of the difference
-    have <math|L<rsup|1>> norms <math|\<leqslant\>c<rsub|Q,Y>*<around|\||q-q<rprime|'>|\|>*<around|(|1+<around|\||x|\|>|)><rsup|4*\<alpha\>>>.
+    In the term involving <math|B*b> the inverse stays paired with the defect
+    gradient at the same background. Thus Proposition<nbsp><reference|L:grad>
+    bounds <math|b> and Proposition<nbsp><reference|L:Aq> bounds the rows of
+    <math|P> and <math|P*A>. This gives the asserted derivative estimates.
+    Also <math|C<rsub|q>*f<rsub|q>=y-\<phi\>>. Integrate in scale before
+    passing to the limit. At fixed mesh the difference bounds pass by
+    periodic approximation, and in the continuum by
+    Theorem<nbsp><reference|thm:joint> applied at the two endpoints to the
+    same approximating inputs. No scale derivative of a continuum kernel is
+    needed.
 
-    <em|Compositions.> <math|C<rsub|q>*f<rsub|q>=y<rsub|q>-\<phi\>> has
-    growth <math|3*\<alpha\>> by the bound on <math|y<rprime|'>-y>. For
-    <math|C<rsub|q>\<mathD\><rsup|2>U<rsub|q>=<math-ss|A><rsub|q>A>,
-    <math|<math-ss|A><rsub|q<rprime|'>>A*<around|(|q<rprime|'>,y<rprime|'>|)>-<math-ss|A><rsub|q>A*<around|(|q,y|)>=<around|(|<math-ss|A><rsub|q<rprime|'>>-<math-ss|A><rsub|q>|)>*A*<around|(|q<rprime|'>,y<rprime|'>|)>+<math-ss|A><rsub|q><around|[|A*<around|(|q<rprime|'>,y<rprime|'>|)>-A*<around|(|q,y|)>|]>>;
-    the first term is <math|<math-ss|A><rsub|q><around|[|\<cdots\>|]>*<space|0.17em><around|(|<math-ss|A><rsub|q<rprime|'>>A*<around|(|q<rprime|'>,y<rprime|'>|)>|)>>
-    with the dressed factor of bounded rows
-    (Proposition<nbsp><reference|L:Aq>(4)), and the second is
-    <math|<math-ss|A><rsub|q>> times the three brackets above, so both have
-    growth <math|4*\<alpha\>>. For <math|C<rsub|q>*\<cal-P\>*f<rsub|q>=-<math-ss|A><rsub|q>\<mathD\><rsub|y>\<cal-D\><rsup|\<leqslant\>M><around|(|q,y<rsub|q>|)>>
-    write the difference as <math|-<around|(|<math-ss|A><rsub|q<rprime|'>>-<math-ss|A><rsub|q>|)>\<mathD\><rsub|y>\<cal-D\><around|(|q<rprime|'>,y<rprime|'>|)>-<math-ss|A><rsub|q><around|[|\<mathD\><rsub|y>\<cal-D\><around|(|q<rprime|'>,y<rprime|'>|)>-\<mathD\><rsub|y>\<cal-D\><around|(|q,y<rprime|'>|)>|]>-<math-ss|A><rsub|q><around|[|\<mathD\><rsub|y>\<cal-D\><around|(|q,y<rprime|'>|)>-\<mathD\><rsub|y>\<cal-D\><around|(|q,y|)>|]>>.
-    The first term applies rows of growth <math|4*\<alpha\>> to the bounded
-    field <math|\<mathD\><rsub|y>\<cal-D\>>
-    (Proposition<nbsp><reference|L:grad>); the second is bounded by (1)
-    applied to each loop of the series<nbsp><eqref|L:D>, which converges
-    geometrically (Lemma<nbsp><reference|L:words>); the third is
-    <math|<big|int><rsub|0><rsup|1>\<mathD\><rsup|2><rsub|y>\<cal-D\><around|(|q,y<rsub|\<theta\>>|)>*<around|[|y<rprime|'>-y|]>\<mathd\>\<theta\>>,
-    with the direction <math|y<rprime|'>-y> of growth <math|3*\<alpha\>>
-    absorbed by the rooted moments of <math|\<mathD\><rsup|2><rsub|y>\<cal-D\>>
-    ((L4)). With the moments of <math|<math-ss|A><rsub|q>> the growth is at
-    most <math|4*\<alpha\>>. All constants are uniform in the mesh and the
-    volume, so the bounds pass to <math|h*\<bbb-Z\><rsup|3>> and to
-    <math|\<bbb-R\><rsup|3>> with the limits of
-    Propositions<nbsp><reference|L:per>,<nbsp><reference|F:L5coef>,<nbsp><reference|F:leg>
-    and Theorem<nbsp><reference|thm:joint>, by Fatou's lemma.
-
-    For the consequence, write <math|X*<around|(|q,\<phi\>|)>> for any of the
-    objects. Then <math|X*<around|(|q<rprime|'>,\<Phi\><rsub|q<rprime|'>>|)>-X*<around|(|q,\<Phi\><rsub|q>|)>=<around|[|X*<around|(|q<rprime|'>,\<Phi\><rsub|q<rprime|'>>|)>-X*<around|(|q,\<Phi\><rsub|q<rprime|'>>|)>|]>+<around|[|X*<around|(|q,\<Phi\><rsub|q<rprime|'>>|)>-X*<around|(|q,\<Phi\><rsub|q>|)>|]>>.
-    The first bracket is at most <math|c<rsub|Q,Y>*<around|\||q<rprime|'>-q|\|>>
-    by (2), with <math|Y=sup<rsub|<around|[|q<rsub|0>,Q|]>><around|\<\|\|\>|\<Phi\>|\<\|\|\>><rsub|\<alpha\>>>;
-    the second tends to zero as <math|q<rprime|'>\<to\>q> by the continuity
-    in the field at the fixed scale <math|q>
-    (Theorem<nbsp><reference|thm:Llim>(L5):
-    Propositions<nbsp><reference|F:L5coef> and<nbsp><reference|F:leg>). An
-    adapted process with continuous paths is progressively measurable.
+    For a moving scale and a converging family of inputs, first replace the
+    scale by its limit using the common growth bound, then apply the
+    fixed-scale convergence on compact sets. The same argument gives
+    continuity within the continuum by approximating each input and output on
+    an increasing sequence of compact sets by their lattice versions with
+    error tending to zero. On each fixed growth ball the input topology is
+    metrized by local uniform convergence. The balls are Borel in the local
+    topology by testing the bound on countably many points, so the maps are
+    measurable on their union. Adaptedness and continuity then give
+    progressive measurability.
   </proof>
 
   (L1), (L2): Corollary<nbsp><reference|cor:L1L2>,
@@ -4993,10 +5187,13 @@
       as forms, with <math|\<eta\>=\<eta\><around|(|q|)>\<leqslant\>1/8> and
       <math|\<eta\><around|(|q|)>\<leqslant\>c*g<rsub|q>*\<frak-l\><rsub|q><rsup|D>>,
       and the map<nbsp><eqref|eq:legendre-map> is a global diffeomorphism,
-      smooth in the field; on <math|h*\<bbb-Z\><rsup|3>> and
-      <math|\<bbb-R\><rsup|3>> it is a bijection on fields of growth at most
-      <math|\<alpha\><rsub|\<ast\>>>; <math|f<rsub|q>=-\<mathD\>U<rsub|q>> is
-      defined for all such fields;
+      smooth in the field. On <math|h*\<bbb-Z\><rsup|3>> and
+      <math|\<bbb-R\><rsup|3>>, each datum (continuous in the continuum case)
+      of growth <math|\<alpha\>\<leqslant\>\<alpha\><rsub|\<ast\>>> has a
+      unique solution of that growth, continuous in the continuum case. The
+      force <math|f<rsub|q>> is defined distributionally by
+      <math|K<rsub|q>*<around|(|y<rsub|q><around|(|\<phi\>|)>-\<phi\>|)>>. We
+      make no growth-preservation claim for the forward cubic map.
 
       <item><math|<around|\<\|\|\>|<math-ss|A><rsub|q>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\><around|(|1+c*g<rsub|q>*\<frak-l\><rsub|q><rsup|D>|)>/q>,
       and the propagator <math|\<partial\><rsub|t>*\<cal-U\><rsub|q,t>=\<cal-U\><rsub|q,t><math-ss|A><rsub|t>>,
@@ -5028,10 +5225,11 @@
 
     On <math|h*\<bbb-Z\><rsup|3>> and <math|\<bbb-R\><rsup|3>>, (2) and (3)
     follow by Theorems<nbsp><reference|thm:L> and<nbsp><reference|thm:Llim>
-    and Fatou, and bijectivity by Propositions<nbsp><reference|L:leg>
-    and<nbsp><reference|F:leg>. Only supremum norms are used on
-    <math|h*\<bbb-Z\><rsup|3>> and <math|\<bbb-R\><rsup|3>>: no form bound
-    and no pairing per unit volume is needed there.
+    and Fatou, and unique solvability follows by
+    Propositions<nbsp><reference|L:leg> and<nbsp><reference|F:leg>. Only
+    supremum norms are used on <math|h*\<bbb-Z\><rsup|3>> and
+    <math|\<bbb-R\><rsup|3>>: no form bound and no pairing per unit volume is
+    needed there.
   </proof>
 
   <section|The selected class><label|sec:class>
@@ -5050,7 +5248,7 @@
       whose future increments are independent of the present (Brownian
       compatibility);
 
-      <item><math|\<Phi\><rsub|q<rsub|0>>=0>,
+      <item><math|\<Phi\>> is adapted, <math|\<Phi\><rsub|q<rsub|0>>=0>,
       <math|<around|(|q,x|)>\<mapsto\>\<Phi\><rsub|q><around|(|x|)>> is
       continuous, with weighted supremum moments
       <math|\<bbb-E\>*sup<rsub|q<rsub|0>\<leqslant\>q\<leqslant\>Q><around|\<\|\|\>|\<Phi\><rsub|q>|\<\|\|\>><rsub|\<alpha\>><rsup|p>\<less\>\<infty\>>,
@@ -5092,9 +5290,15 @@
   The record of <math|Z> through its histories is that of the sine-Gordon
   account, Section<nbsp>14: weak-<math|\<ast\>> limits in
   <math|<around|(|q,x|)>> determine <math|Z> only <math|\<mathd\>q>-almost
-  everywhere, and equality of the histories is equality modulo null sets.
-  In<nbsp><eqref|eq:selection> the propagator acts on the left, on fields, in
-  supremum norm: by Lemma<nbsp><reference|lem:reference>(2),
+  everywhere, and equality of the histories is equality modulo null sets. We
+  read the forward equation in integrated form, with
+  <math|C<rsub|t><rsup|2>*f<rsub|t>=C<rsub|t>*<around|(|y<rsub|t>-\<Phi\><rsub|t>|)>>.
+  Conditional expectations of bounded fields are taken against the countable
+  dense family, hence by duality against all <math|L<rsup|1>> tests. In
+  particular they require no strong measurability in the norm of
+  <math|L<rsup|\<infty\>>>. In<nbsp><eqref|eq:selection> the propagator acts
+  on the left, on fields, in supremum norm: by
+  Lemma<nbsp><reference|lem:reference>(2),
   <math|<around|\<\|\|\>|\<cal-U\><rsub|q,t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c*t/q>.
   This differs from the sine-Gordon account, where the transports act on
   tests, as adjoints. The propagator is well defined:
@@ -5112,7 +5316,7 @@
   implies the deterministic bound, for almost every <math|q>,
 
   <\equation>
-    <label|eq:Z-deterministic><around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|\<infty\>>\<leqslant\><around|\<\|\|\>|\<Gamma\><rsub|q>|\<\|\|\>><rsub|\<infty\>>\<leqslant\><frac|c|q>*<big|int><rsub|q><rsup|\<infty\>>r<rsub|t>*\<varkappa\><rsub|t>\<mathd\>t\<leqslant\>c*<space|0.17em>r<rsub|q>*\<varkappa\><rsub|q>,
+    <label|eq:Z-deterministic><around|\<\|\|\>|Z<rsub|q>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>\<bbb-E\><around|[|<around|\<\|\|\>|\<Gamma\><rsub|q>|\<\|\|\>><rsub|\<infty\>>\<mid\>\<cal-F\><rsub|q>|]>\<leqslant\><frac|c|q>*<big|int><rsub|q><rsup|\<infty\>>r<rsub|t>*\<varkappa\><rsub|t>\<mathd\>t\<leqslant\>c*<space|0.17em>r<rsub|q>*\<varkappa\><rsub|q>,
   </equation>
 
   since <math|r<rsub|t>*\<varkappa\><rsub|t>> is integrable exactly because
@@ -5139,12 +5343,13 @@
   <section|Synchronous coupling><label|sec:coupling>
 
   In this section <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>>> is the
-  essential supremum of fields on <math|\<bbb-R\><rsup|3>> or on a torus, and
-  for operators <math|<around|\<\|\|\>|T|\<\|\|\>>=<around|\<\|\|\>|T|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>=sup<rsub|x>
-  <big|int><around|\||T|\|><around|(|x,x<rprime|'>|)>\<mathd\>x<rprime|'>>
-  (sums with <math|h<rsup|3>> on lattices). We write
-  <math|\<eta\><around|(|q|)>> for the quantity <math|\<eta\>> of
-  Lemma<nbsp><reference|L:eta> at scale <math|q>; so
+  essential supremum of fields on <math|\<bbb-R\><rsup|3>> or on a torus. For
+  operators <math|<around|\<\|\|\>|T|\<\|\|\>>=<around|\<\|\|\>|T|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>>.
+  This norm is bounded above by the supremum of the absolute row masses,
+  integrating the matrix norm, with the factor <math|h<rsup|3>> on lattices.
+  A separate identity term contributes its coefficient in absolute value to
+  this upper bound. We write <math|\<eta\><around|(|q|)>> for the quantity
+  <math|\<eta\>> of Lemma<nbsp><reference|L:eta> at scale <math|q>; so
   <math|\<eta\><around|(|q|)>\<leqslant\><frac|1|8>> and
   <math|\<eta\><around|(|q|)>\<leqslant\>c*g<rsub|q>*\<frak-l\><rsub|q><rsup|D>>
   (Lemma<nbsp><reference|lem:reference>(1)).
@@ -5294,12 +5499,13 @@
     (Proposition<nbsp><reference|F:leg>),
     <math|\<delta\>*y<rsub|t>=\<frak-D\>*<around|[|\<Phi\><rsup|1><rsub|t>-\<Phi\><rsup|2><rsub|t>|]>=\<frak-D\>*<around|(|C<rsub|t>*\<delta\>*\<chi\><rsub|t>|)>>.
     On lattices <math|\<frak-D\><rsup|h>*C<rsup|h><rsub|t>=<wide|<math-ss|A>|\<bar\>><rsup|h>K<rsup|h><rsub|t>*C<rsup|h><rsub|t>=<wide|<math-ss|A>|\<bar\>><rsup|h>>
-    (Proposition<nbsp><reference|L:Aq>(3)); <math|\<frak-D\><rsup|h>> and
-    <math|C<rsup|h><rsub|t>> converge locally in rows and are tight
-    (Proposition<nbsp><reference|F:L5coef>(2),
-    Lemma<nbsp><reference|F:free>(b)), so Lemma<nbsp><reference|F:alg> gives
-    <math|\<frak-D\>*C<rsub|t>=<wide|<math-ss|A>|\<bar\>><rsub|t>>, and
-    <math|\<frak-D\>*<around|(|C<rsub|t>*\<delta\>*\<chi\><rsub|t>|)>=<around|(|\<frak-D\>*C<rsub|t>|)>*\<delta\>*\<chi\><rsub|t>>
+    (Proposition<nbsp><reference|L:Aq>(3)). The regular part
+    <math|\<frak-D\><rsup|h>-I> and <math|C<rsup|h><rsub|t>> converge locally
+    in rows and are tight (Proposition<nbsp><reference|F:L5coef>(2),
+    Lemma<nbsp><reference|F:free>(b)). Expand the product as
+    <math|C<rsup|h><rsub|t>+<around|(|\<frak-D\><rsup|h>-I|)>*C<rsup|h><rsub|t>>.
+    Lemma<nbsp><reference|F:alg> gives <math|\<frak-D\>*C<rsub|t>=<wide|<math-ss|A>|\<bar\>><rsub|t>>,
+    and <math|\<frak-D\>*<around|(|C<rsub|t>*\<delta\>*\<chi\><rsub|t>|)>=<around|(|\<frak-D\>*C<rsub|t>|)>*\<delta\>*\<chi\><rsub|t>>
     by Fubini. Hence <math|\<delta\>*\<chi\><rsub|q>=<big|int><rsub|q<rsub|0>><rsup|q><around|(|<wide|<math-ss|A>|\<bar\>><rsub|t>\<delta\>*\<chi\><rsub|t>+\<delta\>*Z<rsub|t>|)>\<mathd\>t>.
 
     <em|Boundedness.> For <math|x<rsub|0>\<in\>\<bbb-R\><rsup|3>> let
@@ -5525,15 +5731,25 @@
     uniformly to <math|<around|\||\<Gamma\><rsub|v><around|(|\<phi\><rsup|1>|)>-\<Gamma\><rsub|v><around|(|\<phi\><rsup|2>|)>|\|>>.
   </proof>
 
+  <em|A priori bound.> Let <math|\<cal-X\>=<math-up|ess>sup<rsub|\<omega\>>
+  sup<rsub|t\<geqslant\>q<rsub|0>><around|\<\|\|\>|\<xi\><rsub|t>|\<\|\|\>>>,
+  with <math|\<xi\><rsub|t>=\<delta\>*\<chi\><rsub|t>/t>; the supremum may be
+  taken over rational <math|t>, by continuity. By
+  Lemma<nbsp><reference|lem:sync-forward> and
+  <math|<around|\<\|\|\>|\<delta\>*Z<rsub|v>|\<\|\|\>>\<leqslant\>2*c*r<rsub|v>*\<varkappa\><rsub|v>>,
+  <math|<around|\<\|\|\>|\<xi\><rsub|t>|\<\|\|\>>\<leqslant\>2*c*c<rsub|F>*<big|int><rsub|q<rsub|0>><rsup|\<infty\>>r<rsub|v>*\<varkappa\><rsub|v>\<mathd\>v/v\<less\>\<infty\>>
+  deterministically, so <math|\<cal-X\>\<less\>\<infty\>> and
+  <math|sup<rsub|u><around|\<\|\|\>|\<delta\>*\<chi\><rsub|u>|\<\|\|\>>/u\<leqslant\>\<cal-X\>>
+  almost surely.
+
   <em|Backward bound.> By Lemmas<nbsp><reference|lem:sync-diff>
   and<nbsp><reference|lem:sync-forward>, for almost every <math|\<omega\>>
   the paths <math|\<Phi\><rsup|1><around|(|\<omega\>|)>>,
   <math|\<Phi\><rsup|2><around|(|\<omega\>|)>> satisfy the hypotheses of
-  Proposition<nbsp><reference|prop:sync-lip>, except possibly
-  <math|sup<rsub|u><around|\<\|\|\>|\<delta\>*\<chi\><rsub|u>|\<\|\|\>>/u\<less\>\<infty\>>,
-  which is proved below. For <math|g\<in\>\<cal-C\>> the selection identities
-  give, by conditional Fubini (the integrands are bounded
-  by<nbsp><eqref|eq:Z-deterministic>), <math|<around|\<langle\>|Z<rsup|i><rsub|v>,g|\<rangle\>>=\<bbb-E\><around|[|<around|\<langle\>|\<Gamma\><rsub|v><around|(|\<Phi\><rsup|i>|)>,g|\<rangle\>>\<mid\>\<cal-F\><rsub|v>|]>>
+  Proposition<nbsp><reference|prop:sync-lip>. For <math|g\<in\>\<cal-C\>> the
+  selection identities give, by conditional Fubini (the integrands are
+  bounded by<nbsp><eqref|eq:Z-deterministic>),
+  <math|<around|\<langle\>|Z<rsup|i><rsub|v>,g|\<rangle\>>=\<bbb-E\><around|[|<around|\<langle\>|\<Gamma\><rsub|v><around|(|\<Phi\><rsup|i>|)>,g|\<rangle\>>\<mid\>\<cal-F\><rsub|v>|]>>
   for almost every <math|v>, almost surely, in the common filtration. By
   Proposition<nbsp><reference|prop:sync-lip>,
   <math|<around|\||<around|\<langle\>|\<delta\>*Z<rsub|v>,g|\<rangle\>>|\|>\<leqslant\>\<bbb-E\><around|[|D<rsub|v>\<mid\>\<cal-F\><rsub|v>|]><space|0.17em><around|\<\|\|\>|g|\<\|\|\>><rsub|L<rsup|1>>>,
@@ -5546,16 +5762,8 @@
     <around|\<\|\|\>|\<delta\>*Z<rsub|v>|\<\|\|\>>\<leqslant\>\<bbb-E\><around|[|D<rsub|v>\<mid\>\<cal-F\><rsub|v>|]>.
   </equation*>
 
-  <em|Closing.> Let <math|\<cal-X\>=<math-up|ess>sup<rsub|\<omega\>>
-  sup<rsub|t\<geqslant\>q<rsub|0>><around|\<\|\|\>|\<xi\><rsub|t>|\<\|\|\>>>,
-  with <math|\<xi\><rsub|t>=\<delta\>*\<chi\><rsub|t>/t>; the supremum may be
-  taken over rational <math|t>, by continuity. By
-  Lemma<nbsp><reference|lem:sync-forward> and
-  <math|<around|\<\|\|\>|\<delta\>*Z<rsub|v>|\<\|\|\>>\<leqslant\>2*c*r<rsub|v>*\<varkappa\><rsub|v>>,
-  <math|<around|\<\|\|\>|\<xi\><rsub|t>|\<\|\|\>>\<leqslant\>2*c*c<rsub|F>*<big|int><rsub|q<rsub|0>><rsup|\<infty\>>r<rsub|v>*\<varkappa\><rsub|v>\<mathd\>v/v\<less\>\<infty\>>
-  deterministically, so <math|\<cal-X\>\<less\>\<infty\>> and
-  <math|sup<rsub|u><around|\<\|\|\>|\<delta\>*\<chi\><rsub|u>|\<\|\|\>>/u\<leqslant\>\<cal-X\>>
-  almost surely. Then <math|D<rsub|v>\<leqslant\><frac|c<rsub|B>|v>*\<cal-X\>*<big|int><rsub|v><rsup|\<infty\>>\<varkappa\><rsub|u>\<mathd\>u\<leqslant\>c<rsub|B>*c<rsub|1>*\<varkappa\><rsub|v>*\<cal-X\>>
+  <em|Closing.> By the deterministic bound above,
+  <math|D<rsub|v>\<leqslant\><frac|c<rsub|B>|v>*\<cal-X\>*<big|int><rsub|v><rsup|\<infty\>>\<varkappa\><rsub|u>\<mathd\>u\<leqslant\>c<rsub|B>*c<rsub|1>*\<varkappa\><rsub|v>*\<cal-X\>>
   by Lemma<nbsp><reference|lem:sync-scale>(a), so
   <math|<around|\<\|\|\>|\<delta\>*Z<rsub|v>|\<\|\|\>>\<leqslant\>c<rsub|B>*c<rsub|1>*\<varkappa\><rsub|v>*\<cal-X\>>
   for almost every <math|v>, and Lemma<nbsp><reference|lem:sync-forward> with
@@ -5597,14 +5805,24 @@
   record with respect to the whole Brownian path,
   <math|P<rsub|i>*<around|(|\<mathd\>y,\<mathd\>b|)>=\<pi\><rsub|i>*<around|(|b,\<mathd\>y|)>*\<bbb-W\><around|(|\<mathd\>b|)>>,
   and take <math|\<pi\><rsub|1>*<around|(|b,\<mathd\>y<rsub|1>|)>*\<pi\><rsub|2>*<around|(|b,\<mathd\>y<rsub|2>|)>*\<bbb-W\><around|(|\<mathd\>b|)>>.
-  Brownian compatibility says that the conditional law of an own-past
-  variable given the whole Brownian path depends only on its past; testing
-  with products of the two pasts preserves both forward equations and the
-  conditional expectations in<nbsp><eqref|eq:selection> in the joint
-  filtration. This is the argument of the sine-Gordon account,
-  Section<nbsp>19, without change. The two records then satisfy the
-  hypotheses of Theorem<nbsp><reference|thm:sync>, which gives uniqueness in
-  law.
+  These are regular conditional laws on standard Borel spaces. Use continuous
+  paths, countably many tested histories and the Brownian coordinates in a
+  fixed orthonormal basis. A tested value of <math|Z<rsub|q>> is measurable
+  in the record up to <math|q> at almost every scale by left differentiation
+  of the histories. Thus projection onto its own past
+  preserves<nbsp><eqref|eq:selection> for each record.
+
+  For a bounded function <math|H<rsub|i>> of past <math|i> up to <math|q>,
+  Brownian compatibility makes <math|\<pi\><rsub|i>*H<rsub|i>> a function of
+  the Brownian past alone, by independence of future increments. Conditional
+  independence gives the product of these two functions for
+  <math|H<rsub|1>*H<rsub|2>>. This proves compatibility for the joint past.
+  In the first selection identity tested by <math|H<rsub|1>*H<rsub|2>>,
+  integrate out record two. The extra factor <math|\<pi\><rsub|2>*H<rsub|2>>
+  belongs to the first past, so the equality holds. Interchange the indices
+  and use the monotone class theorem. Each forward identity holds by its
+  marginal law since the Wiener integral is a functional of the Brownian
+  path. Now Theorem<nbsp><reference|thm:sync> gives uniqueness in law.
 
   <paragraph|Existence><label|sec:existence> At finite mesh <math|h> and side
   <math|L> let <math|\<Phi\>> be the exact Gibbs scale process of <hlink|[FQ,
@@ -5614,8 +5832,9 @@
   fields and embedded by cells.
 
   <\enumerate>
-    <item>The forward equation<nbsp><eqref|eq:class-forward> holds with the
-    original Brownian motion: it is [FQ, (5.1)] rewritten.
+    <item>Use the observation filtration and let <math|B> denote its
+    innovation Brownian motion. Then<nbsp><eqref|eq:class-forward> is [FQ,
+    (5.1)] rewritten.
 
     <item>Since <math|\<cal-P\>*F=0>, Itô's formula in finite dimension, for
     the smooth function <math|R<rsub|q>=F<rsub|q>-f<rsub|q>> of
@@ -5625,10 +5844,11 @@
       <label|eq:class-backward>\<mathd\>R<rsub|q>=<around*|(|-\<cal-P\>*f<rsub|q><around|(|\<Phi\><rsub|q>|)>+\<mathD\><rsup|2>U<rsub|q><around|(|\<Phi\><rsub|q>|)>*C<rsub|q><rsup|2>*R<rsub|q>|)>\<mathd\>q+\<mathd\>N<rsub|q>
     </equation>
 
-    with a martingale <math|N>. Since <math|\<partial\><rsub|q>*C<rsub|q>=-C<rsub|q><rsup|2>>
-    and <math|<math-ss|A><rsub|q>=C<rsub|q>-C<rsub|q>\<mathD\><rsup|2>U<rsub|q>*C<rsub|q>>,
+    with a local martingale <math|N>. Since
+    <math|\<partial\><rsub|q>*C<rsub|q>=-C<rsub|q><rsup|2>> and
+    <math|<math-ss|A><rsub|q>=C<rsub|q>-C<rsub|q>\<mathD\><rsup|2>U<rsub|q>*C<rsub|q>>,
     this gives <math|\<mathd\>Z=-<around|(|<math-ss|A>Z+C*\<cal-P\>*f|)>\<mathd\>q+\<mathd\>\<cal-M\>>,
-    <math|\<cal-M\>=<big|int>C\<mathd\>N>, and
+    <math|\<cal-M\>=<big|int>C\<mathd\>N>. Variation of constants gives
     <math|Z<rsub|q>=\<bbb-E\>*<around|[|\<cal-U\><rsub|q,T>*Z<rsub|T>+<big|int><rsub|q><rsup|T>\<cal-U\><rsub|q,t>*C<rsub|t>*\<cal-P\>*f<rsub|t>\<mathd\>t\<mid\>\<cal-F\><rsub|q>|]>>.
 
     <item>Terminal matching, at fixed mesh and volume, where all spaces are
@@ -5644,19 +5864,33 @@
     <math|<around|\<\|\|\>|G<rsub|t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>1/t>
     and <math|a<rsub|2><around|(|t|)>\<leqslant\>c<rsub|h>*t<rsup|-2>> (the
     argument of Lemma<nbsp><reference|L:larget>, which holds on the torus);
-    hence <math|\<cal-A\><rsub|j><around|(|T|)>-\<cal-A\><rsub|j><around|(|\<infty\>|)>=O<around|(|1/T|)>>
-    with its derivatives. With <math|y<rsub|T><around|(|\<phi\>|)>-\<phi\>=C<rsub|T>*f<rsub|T><around|(|\<phi\>|)>=O<around|(|1/T|)>>
-    this gives <math|f<rsub|T><around|(|\<phi\>|)>=-\<mathD\>\<cal-A\>*<around|(|T,y<rsub|T><around|(|\<phi\>|)>|)>=-\<mathD\>V<rsub|\<infty\>,N><around|(|\<phi\>|)>+O<around|(|1/T|)>>,
-    polynomially in <math|\<phi\>>. The exact force is
-    <math|F<rsub|T>=-\<mathD\>U<rsub|T>> with
-    <math|e<rsup|-U<rsub|T><around|(|\<phi\>|)>>\<propto\>\<bbb-E\>*<space|0.17em>e<rsup|-V<rsub|\<infty\>,N>*<around|(|\<phi\>+\<xi\><rsub|T>|)>>>,
-    <math|\<xi\><rsub|T>> the Gaussian field of covariance <math|C<rsub|T>>
-    ([FQ, Section<nbsp>5]); since <math|<around|\<\|\|\>|C<rsub|T>|\<\|\|\>>\<leqslant\>1/T>,
-    a second-order expansion in <math|\<xi\><rsub|T>> gives
-    <math|F<rsub|T><around|(|\<phi\>|)>=-\<mathD\>V<rsub|\<infty\>,N><around|(|\<phi\>|)>+O<around|(|1/T|)>>,
-    polynomially in <math|\<phi\>>. The Gibbs moments of
-    <math|\<Phi\><rsub|T>> are bounded uniformly in <math|T> at fixed mesh
-    and volume, so <math|<around|\<\|\|\>|F<rsub|T>-f<rsub|T>|\<\|\|\>><rsub|L<rsup|p>>=O<rsub|N,L><around|(|T<rsup|-1>|)>>
+    hence the gradient error is <math|O<around|(|1/T|)>> with polynomial
+    growth. By the stability bound against zero,
+    <math|<around|\<\|\|\>|y<rsub|T><around|(|\<phi\>|)>|\<\|\|\>>\<leqslant\>c*<around|\<\|\|\>|\<phi\>|\<\|\|\>>>.
+    The identity <math|y<rsub|T>-\<phi\>=-C<rsub|T>*\<mathD\>\<cal-A\><around|(|T,y<rsub|T>|)>>
+    then gives <math|y<rsub|T>-\<phi\>=O<around|(|1/T|)>>, polynomially in
+    <math|\<phi\>>. The same holds for <math|f<rsub|T><around|(|\<phi\>|)>-b<around|(|\<phi\>|)>>
+    with <math|b=-\<mathD\>V<rsub|\<infty\>,N>>.
+
+    Differentiation of the finite Gaussian convolution gives
+    <math|F<rsub|T><around|(|\<Phi\><rsub|T>|)>=\<bbb-E\><around|[|b<around|(|\<varphi\>|)>\<mid\>\<cal-F\><rsub|T>|]>>
+    in the observation filtration. On compact scale intervals this martingale
+    and <math|\<Phi\>> have supremum moments of all orders by Doob's
+    inequality and the observation representation of [FQ, Section<nbsp>5].
+    Together with the polynomial bound on the reference and
+    Lemma<nbsp><reference|lem:reference>(2)\U(3), this makes the stopped
+    products in step<nbsp>2 uniformly integrable, justifying the conditional
+    expectation.
+
+    Write <math|e=\<varphi\>-\<Phi\><rsub|T>>. The bridge representation
+    gives <math|e=O<rsub|L<rsup|p>><around|(|T<rsup|-1/2>|)>> for each finite
+    <math|p> and uniform moments of <math|\<Phi\><rsub|T>> at fixed cutoff.
+    The posterior mean identity gives <math|\<bbb-E\><around|[|e\<mid\>\<cal-F\><rsub|T>|]>=C<rsub|T>*F<rsub|T><around|(|\<Phi\><rsub|T>|)>>.
+    Expand the cubic <math|b<around|(|\<Phi\><rsub|T>+e|)>> before
+    conditioning. The linear term contributes
+    <math|\<mathD\>b<around|(|\<Phi\><rsub|T>|)>*C<rsub|T>*F<rsub|T>> and the
+    higher terms contain at least two factors of <math|e>. Conditional Jensen
+    and Hölder therefore give <math|<around|\<\|\|\>|F<rsub|T>-f<rsub|T>|\<\|\|\>><rsub|L<rsup|p>>=O<rsub|N,L><around|(|T<rsup|-1>|)>>
     for every <math|p>, and <math|T<around|\<\|\|\>|Z<rsub|T>|\<\|\|\>><rsub|L<rsup|p>>\<leqslant\><around|\<\|\|\>|F<rsub|T>-f<rsub|T>|\<\|\|\>><rsub|L<rsup|p>>\<to\>0>.
     With Lemma<nbsp><reference|lem:reference>(2) the propagated terminal term
     vanishes and<nbsp><eqref|eq:selection> holds;
@@ -5673,14 +5907,20 @@
     <math|\<varphi\><rsup|n>=\<Phi\><rsup|n><rsub|\<infty\>>>, tight in
     <math|H<rsup|-\<rho\>><rsub|<math-up|loc>>> for <math|\<rho\>\<gtr\>3/2>
     by <hlink|[FQ, Theorem<nbsp>8.6]|fractional-phi4-full-space.tm#thm:infinite-extension>,
-    and the Brownian evaluations on a countable family of tests, as in the
-    sine-Gordon account, Section<nbsp>20, and take a Skorokhod representation
+    and the Brownian evaluations on a countable dense family of smooth
+    compactly supported <math|L<rsup|2>> tests. Use the lattice cell averages
+    on one fundamental box and the corresponding physical pairing. Take a
+    joint Skorokhod representation along a convergent subsequence of records
     along a sequence <math|<around|(|h<rsub|n>,L<rsub|n>|)>\<to\><around|(|0,\<infty\>|)>>
     with <math|L<rsub|n>> satisfying<nbsp><eqref|eq:volume>. The limit
     filtration <math|<around|(|\<cal-F\><rsub|q>|)>> is generated by the
     limit record up to scale <math|q>: <math|\<Phi\><rsub|t>>,
     <math|I<rsub|a,t><around|(|g|)>> and the Brownian evaluations,
-    <math|t\<leqslant\>q>.
+    <math|t\<leqslant\>q>. Include the suprema of the growth norms as
+    auxiliary tight variables, for increasing integer horizons and a
+    countable sequence of positive exponents decreasing to zero. Likewise
+    take endpoint exponents decreasing to <math|3/2>. Neither these auxiliary
+    variables nor the endpoint is put into the past.
 
     <item>Passage to the limit. The forward equation in integrated form,
     <math|\<Phi\><rsub|q>=X<rsub|q>+<big|int><rsub|q<rsub|0>><rsup|q>C<rsub|t>*<around|(|y<rsub|t>-\<Phi\><rsub|t>|)>\<mathd\>t+<big|int><rsub|q<rsub|0>><rsup|q>C<rsub|t>*Z<rsub|t>\<mathd\>t>
@@ -5692,10 +5932,39 @@
     Lemma<nbsp><reference|lem:tight>(3) for the term
     <math|C<rsub|t>*Z<rsub|t>>, where <math|Z> is the weak-<math|\<ast\>>
     limit of <math|Z<rsup|n>>, that is the field whose histories are
-    <math|I<rsub|a,t>>. The identity <math|X=<big|int>C\<mathd\>B> and
-    Brownian compatibility pass as in the sine-Gordon account,
-    Section<nbsp>20. The selection identity and the terminal identification
-    pass by Lemmas<nbsp><reference|lem:selection-limit>
+    <math|I<rsub|a,t>>. Indeed the drift converges locally at each scale and
+    its tails after applying <math|C<rsub|t>> are uniformly small by the
+    common growth bound and Lemma<nbsp><reference|F:free>(b). The limit of
+    the noise term is thus determined by subtraction.
+
+    To identify it, let <math|P<rsub|n>> take cell averages on the
+    fundamental box and extend lattice vectors by cells, now by zero outside
+    the box, using its adjoint <math|P<rsub|n><rsup|\<ast\>>>. For a compact
+    smooth test <math|g> and fixed <math|t>,
+    <math|P<rsub|n><rsup|\<ast\>>*C<rsub|t><rsup|n>*P<rsub|n>*g\<to\>C<rsub|t>*g>
+    strongly in <math|L<rsup|2>>, where <math|C<rsub|t><rsup|n>> is the torus
+    resolvent. Indeed local uniform convergence follows by the method of
+    images as in Proposition<nbsp><reference|prop:sync-lip>. The absolute
+    mass outside a ball of radius <math|R> is bounded by
+    <math|<around|\<\|\|\>|g|\<\|\|\>><rsub|1>> times the free kernel tail
+    beyond <math|R/2> for large <math|R> and all sufficiently large boxes, by
+    measuring distance on the torus from the support. The uniform supremum
+    bound then gives the squared tail estimate. The norm bound <math|1/t>
+    gives the same convergence in space and time on a compact scale interval.
+
+    The Brownian evaluations converge to those of a cylindrical Brownian
+    motion <math|B>, since the covariances of their increments converge by
+    <math|P<rsub|n><rsup|\<ast\>>*P<rsub|n>*g\<to\>g>. The joint Gaussian
+    covariances of these evaluations and <math|<around|\<langle\>|X<rsup|n><rsub|q>,g|\<rangle\>>>
+    converge by the same strong convergence and the Wiener isometry. They
+    identify the latter limit with <math|<big|int><rsub|q<rsub|0>><rsup|q><around|\<langle\>|C<rsub|t>*g,\<mathd\>B<rsub|t>|\<rangle\>>>
+    since the limiting mean square error against simple Wiener integrals is
+    the squared distance of the integrands. A countable determining family
+    and continuity give the forward equation. Independence of future
+    increments passes by testing their characteristic functions against
+    bounded continuous past cylinders and then using the monotone class
+    theorem. The selection identity and the terminal identification pass by
+    Lemmas<nbsp><reference|lem:selection-limit>
     and<nbsp><reference|lem:terminal-id> below.
   </enumerate>
 
@@ -5788,28 +6057,35 @@
     <math|D<rsub|q>=\<Phi\><rsub|q>-X<rsub|q>> satisfies
     <math|<around|\||D<rsub|q><around|(|x|)>-D<rsub|q<rprime|'>><around|(|x|)>|\|>\<leqslant\>c*<around|\||q-q<rprime|'>|\|>*<around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>>*<around|(|N<rsub|Q>+c|)>/q<rsub|0>>,
     and <math|<around|\||D<rsub|q>*<around|(|x+a|)>-D<rsub|q><around|(|x|)>|\|>\<leqslant\><around|(|1+<around|\||x|\|>|)><rsup|\<alpha\>>*<around|(|N<rsub|Q>+c|)>*<big|int><rsub|q<rsub|0>><rsup|Q><big|int><around|\||C<rsup|h><rsub|t>*<around|(|z+a|)>-C<rsup|h><rsub|t><around|(|z|)>|\|>*<around|(|1+<around|\||z|\|>|)><rsup|\<alpha\>>\<mathd\>z\<mathd\>t>,
-    which tends to zero as <math|<around|\||a|\|>\<to\>0> uniformly in
-    <math|h> by Lemma<nbsp><reference|F:free>(b) (the weight by the uniform
-    tails). This proves (2).
+    for lattice shifts <math|a> and lattice points <math|x>, using the full
+    lattice with periodic fields. The last integral tends to zero uniformly
+    as <math|<around|\||a|\|>\<to\>0> by Lemma<nbsp><reference|F:free>(b) and
+    the uniform weighted tails. For the cell fields use the shift between the
+    two lattice representatives, whose length is at most the original
+    distance plus <math|2*<sqrt|3>*h>. This proves (2).
 
     (3) The bound is<nbsp><eqref|eq:Z-deterministic> at finite mesh. For
-    fixed <math|<around|(|q,x|)>>, <math|<big|int><rsub|q<rsub|0>><rsup|q>C<rsup|h><rsub|t>*Z<rsup|n><rsub|t>\<mathd\>t<space|0.17em><around|(|x|)>=<big|iint><with|math-font|Bbb|1><rsub|t\<leqslant\>q>*C<rsup|h><rsub|t>*<around|(|x-z|)>*Z<rsup|n><rsub|t><around|(|z|)>\<mathd\>z\<mathd\>t>;
-    the kernels <math|<with|math-font|Bbb|1><rsub|t\<leqslant\>q>*C<rsup|h><rsub|t>*<around|(|x-\<cdot\>|)>>
+    fixed <math|<around|(|q,x|)>>, <math|<big|int><rsub|q<rsub|0>><rsup|q>C<rsup|h><rsub|t>*Z<rsup|n><rsub|t>\<mathd\>t<space|0.17em><around|(|x|)>=<big|iint><with|math-font|Bbb|1><rsub|t\<leqslant\>q>*C<rsup|h><rsub|t>*<around|(|x<rsub|h>-z<rsub|h>|)>*Z<rsup|n><rsub|t><around|(|z|)>\<mathd\>z\<mathd\>t>;
+    the kernels <math|<with|math-font|Bbb|1><rsub|t\<leqslant\>q>*E<rsub|h>*C<rsup|h><rsub|t>*<around|(|x,\<cdot\>|)>>
     converge in <math|L<rsup|1>*<around|(|<around|[|q<rsub|0>,Q|]>\<times\>\<bbb-R\><rsup|3>|)>>
     (Lemma<nbsp><reference|F:free>(b), uniformly in
     <math|t\<in\><around|[|q<rsub|0>,Q|]>>), with uniformly small tails, and
     <math|Z<rsup|n>> is bounded and converges weakly-<math|\<ast\>>; so the
     integrals converge, and the equicontinuity just proved makes the
-    convergence locally uniform. Bounded sets of <math|L<rsup|\<infty\>>> are
-    weak-<math|\<ast\>> compact and metrizable on compacts; along the
+    convergence locally uniform. Closed balls of <math|L<rsup|\<infty\>>> are
+    weak-<math|\<ast\>> compact and metrizable on compacts. Along the
     Skorokhod representation the convergence of the tested histories
     identifies the weak-<math|\<ast\>> limit
-    (Lemma<nbsp><reference|lem:selection-limit>). The remaining statements
-    follow from (1), (2) by Prokhorov's theorem and the Arzelà\UAscoli
-    criterion for cell functions with vanishing asymptotic oscillation; the
-    uniform growth constant is the a.s. finite
-    <math|sup<rsub|n><around|\<\|\|\>|\<Phi\><rsup|n>|\<\|\|\>><rsub|\<alpha\>>>
-    of the representation.
+    (Lemma<nbsp><reference|lem:selection-limit>). To apply Prokhorov's
+    theorem, use the closed span in the local uniform topology of the
+    continuous paths and the cell paths on these countably many meshes. This
+    is a separable complete space, since each mesh has countably many cells
+    and continuous time coordinates. Multilinear interpolants are tight by
+    (1), (2) and Arzelà\UAscoli, and their difference from the cell paths
+    tends to zero locally uniformly in probability by (2). Brownian test
+    coordinates are tight by their bounded variance rates. The representation
+    therefore has continuous limit fields and almost surely bounded growth
+    constants along the sequence. Fatou's lemma gives the asserted moments.
   </proof>
 
   <\lemma>
@@ -5822,7 +6098,7 @@
     for <math|q<rsub|0>\<leqslant\>q\<leqslant\>t>:
 
     <\enumerate>
-      <item><math|\<cal-U\><rsup|n><rsub|q,t>\<to\>\<cal-U\><rsub|q,t>>
+      <item><math|\<cal-U\><rsup|n><rsub|q,t>-I\<to\>\<cal-U\><rsub|q,t>-I>
       locally in rows, tight of order <math|\<zeta\>/2>, uniformly for
       <math|q\<leqslant\>t\<leqslant\>Q>, and
       <math|<around|\<\|\|\>|\<cal-U\><rsub|q,t>|\<\|\|\>><rsub|\<infty\>\<to\>\<infty\>>\<leqslant\>c*t/q>;
@@ -5835,8 +6111,10 @@
   <\proof>
     (1) Since <math|\<partial\><rsub|t>*\<cal-U\><rsub|q,t>=\<cal-U\><rsub|q,t><math-ss|A><rsub|t>>,
     the Dyson series <math|\<cal-U\><rsub|q,t>=<big|sum><rsub|m\<geqslant\>0><big|int><rsub|q\<leqslant\>s<rsub|1>\<leqslant\>\<cdots\>\<leqslant\>s<rsub|m>\<leqslant\>t><math-ss|A><rsub|s<rsub|1>>\<cdots\><math-ss|A><rsub|s<rsub|m>>\<mathd\>s>
-    converges in <math|\<frak-B\>>, the <math|m>-th term being bounded by
-    <math|<around|(|<big|int><rsub|q><rsup|t><around|\<\|\|\>|<math-ss|A><rsub|s>|\<\|\|\>><rsub|\<frak-B\>>\<mathd\>s|)><rsup|m>/m>!
+    converges in the row algebra with the identity adjoined. Order zero acts
+    directly as the identity on the fields in each space. For positive orders
+    the integrals are defined locally in rows, and the <math|m>-th term has
+    row norm bounded by <math|<around|(|<big|int><rsub|q><rsup|t><around|\<\|\|\>|<math-ss|A><rsub|s>|\<\|\|\>><rsub|\<frak-B\>>\<mathd\>s|)><rsup|m>/m>!
     with <math|<around|\<\|\|\>|<math-ss|A><rsub|s>|\<\|\|\>><rsub|\<frak-B\>>\<leqslant\><around|(|1+c*g<rsub|s>*\<frak-l\><rsub|s><rsup|D>|)>/s>,
     uniformly in <math|n>, so the sum is <math|\<leqslant\>c*t/q> as in
     Lemma<nbsp><reference|lem:reference>(2). For each <math|s>,
@@ -5844,12 +6122,22 @@
     locally in rows (Theorem<nbsp><reference|thm:joint>,
     Propositions<nbsp><reference|F:leg>,<nbsp><reference|F:L5coef>(2)), with
     rows having <math|\<omega\>>-moments <math|\<leqslant\>c/s> uniformly
-    (Proposition<nbsp><reference|L:Aq>(2)). Each <math|m>-fold product
-    converges locally in rows by Lemma<nbsp><reference|F:alg>, its rows have
-    moments <math|\<leqslant\>c*m<rsup|3/2>*<big|prod><rsub|i><around|(|c/s<rsub|i>|)>>
-    by Lemma<nbsp><reference|L:path>, and dominated convergence in
-    <math|<around|(|s<rsub|1>,\<ldots\>,s<rsub|m>|)>> and in <math|m>
-    concludes. (2) <math|C<rsub|t>*\<cal-P\>*f<rsub|t><around|(|\<Phi\><rsup|n><rsub|t>|)>\<to\>C<rsub|t>*\<cal-P\>*f<rsub|t><around|(|\<Phi\><rsub|t>|)>>
+    (Proposition<nbsp><reference|L:Aq>(2)). For each fixed
+    <math|m\<geqslant\>1> the product converges locally in rows by
+    Lemma<nbsp><reference|F:alg>. Its rows have moments
+    <math|\<leqslant\>c*m<rsup|3/2>*<big|prod><rsub|i><around|(|c/s<rsub|i>|)>>
+    by Lemma<nbsp><reference|L:path>. On the torus represent inputs by the
+    closest image to the root. For a fixed product one may first discard
+    steps longer than <math|R> at a cost tending to zero with <math|R>, by
+    the uniform moment bounds. On compact sets of roots all retained paths
+    stay in one fundamental box for sufficiently large volume. The row
+    argument then applies without a boundary term. Dominated convergence on
+    the full simplex up to <math|Q> bounds the error simultaneously on every
+    subsimplex indexed by <math|q,t>. Summing the factorial bounds, also with
+    the factor <math|m<rsup|3/2>>, gives the claim. The identical reasoning
+    with moving endpoints and Proposition<nbsp><reference|F:qcont> gives
+    local row continuity of the integral part along continuum paths. (2)
+    <math|C<rsub|t>*\<cal-P\>*f<rsub|t><around|(|\<Phi\><rsup|n><rsub|t>|)>\<to\>C<rsub|t>*\<cal-P\>*f<rsub|t><around|(|\<Phi\><rsub|t>|)>>
     locally uniformly for each <math|t> (Proposition<nbsp><reference|F:L5coef>(3)
     with Theorem<nbsp><reference|thm:joint>), bounded by
     <math|c*r<rsub|t>*\<varkappa\><rsub|t>/t>
@@ -5877,7 +6165,7 @@
     <math|<around|\||Z<rsup|n><rsub|u>|\|>\<leqslant\>c*r<rsub|u>*\<varkappa\><rsub|u>>,
     and <math|I<rsup|n><rsub|a,t><around|(|g|)>\<to\>I<rsub|a,t><around|(|g|)>>
     uniformly in <math|t> on compacts, for all rational <math|a> and
-    <math|g\<in\>\<cal-C\>>, almost surely. Since bounded sets of
+    <math|g\<in\>\<cal-C\>>, almost surely. Since closed balls of
     <math|L<rsup|\<infty\>>> are weak-<math|\<ast\>> compact and
     <math|\<cal-C\>> is dense in <math|L<rsup|1>>, the limits are the tested
     histories of a unique (modulo null sets) field <math|Z> with
@@ -5887,17 +6175,21 @@
     For each <math|g>, <math|<around|\<langle\>|Z<rsub|u>,g|\<rangle\>>=lim<rsub|k>
     k*<space|0.17em>I<rsub|u-1/k,u><around|(|g|)>> for almost every <math|u>
     (Lebesgue's differentiation theorem; <math|I<rsub|u-1/k,u><around|(|g|)>=I<rsub|a,u><around|(|g|)>-I<rsub|a,u-1/k><around|(|g|)>>
-    for rational <math|a\<less\>u-1/k>), and the <math|limsup> is
-    <math|\<cal-F\><rsub|u>>-measurable; this defines a progressive version
-    of <math|Z> as an element of <math|L<rsup|\<infty\>>>, tested by
-    <math|\<cal-C\>>. By Lemma<nbsp><reference|lem:propagator>(2),
+    for rational <math|a\<less\>u-1/k>). The backward averages are
+    progressive, being differences of continuous adapted histories with
+    rational starting times, on a countable measurable partition of the time
+    interval. The same histories are available for normalized indicators of
+    dyadic cubes by <math|L<rsup|1>> approximation and the deterministic
+    bound. Take limits of the backward averages first and then let the cubes
+    shrink, setting failed limits to zero. Lebesgue differentiation and
+    Fubini give a jointly measurable, progressive version of the field
+    itself. By Lemma<nbsp><reference|lem:propagator>(2),
     <math|\<Gamma\><rsup|n><rsub|u>\<to\>\<Gamma\><rsub|u>> locally uniformly
     for every <math|u>, almost surely, with
     <math|<around|\||\<Gamma\><rsup|n><rsub|u>|\|>,<around|\||\<Gamma\><rsub|u>|\|>\<leqslant\>c*r<rsub|u>*\<varkappa\><rsub|u>>;
     <math|u\<mapsto\>\<Gamma\><rsub|u>> is continuous
     (Proposition<nbsp><reference|F:qcont> and
-    Lemma<nbsp><reference|lem:propagator>), and we fix a progressively
-    measurable version of <math|u\<mapsto\>\<bbb-E\><around|[|\<Gamma\><rsub|u>\<mid\>\<cal-F\><rsub|u>|]>>.
+    Lemma<nbsp><reference|lem:propagator>).
 
     <em|The integrated identity.> Fix <math|g\<in\>\<cal-C\>>, rational
     <math|a\<less\>b>, and a bounded continuous function <math|\<Xi\>> of
@@ -5952,11 +6244,11 @@
     every bounded <math|\<cal-F\><rsub|a>>-measurable <math|\<Xi\>>.
 
     <em|From integrals to almost every scale.> Put
-    <math|D<rsub|u>=<around|\<langle\>|Z<rsub|u>,g|\<rangle\>>-\<bbb-E\><around|[|<around|\<langle\>|\<Gamma\><rsub|u>,g|\<rangle\>>\<mid\>\<cal-F\><rsub|u>|]>>,
-    bounded and progressive. For <math|\<Xi\>\<in\>b*\<cal-F\><rsub|a>> and
-    <math|u\<geqslant\>a>, <math|\<bbb-E\>*<around|[|\<Xi\>*<around|\<langle\>|Z<rsub|u>-\<Gamma\><rsub|u>,g|\<rangle\>>|]>=\<bbb-E\>*<around|[|\<Xi\>*D<rsub|u>|]>>
-    by the tower property, so <math|<big|int><rsub|a><rsup|b>\<bbb-E\>*<around|[|\<Xi\>*D<rsub|u>|]>\<mathd\>u=0>
-    for all rational <math|b\<gtr\>a>, and
+    <math|D<rsub|u>=<around|\<langle\>|Z<rsub|u>-\<Gamma\><rsub|u>,g|\<rangle\>>>.
+    This process is bounded and jointly measurable. For
+    <math|\<Xi\>\<in\>b*\<cal-F\><rsub|a>> we have
+    <math|<big|int><rsub|a><rsup|b>\<bbb-E\>*<around|[|\<Xi\>*D<rsub|u>|]>\<mathd\>u=0>
+    for all rational <math|b\<gtr\>a>, so
     <math|\<bbb-E\>*<around|[|\<Xi\>*D<rsub|u>|]>=0> for <math|u> outside a
     Lebesgue null set depending on <math|<around|(|a,\<Xi\>,g|)>>. The
     <math|\<sigma\>>-field <math|\<cal-F\><rsub|a>> is countably generated
@@ -5971,10 +6263,11 @@
     hence, by the monotone class theorem, for every bounded
     <math|\<cal-F\><rsub|u->>-measurable <math|\<Xi\>>. The filtration
     generated by the continuous processes of the record is left-continuous,
-    <math|\<cal-F\><rsub|u->=\<cal-F\><rsub|u>>, and <math|D<rsub|u>> is
-    <math|\<cal-F\><rsub|u>>-measurable, so <math|D<rsub|u>=0> almost surely.
-    Taking the union of the null sets over the countable family of tests
-    <math|g>, which determine bounded fields, gives
+    <math|\<cal-F\><rsub|u->=\<cal-F\><rsub|u>> for <math|u\<gtr\>q<rsub|0>>.
+    Thus <math|\<bbb-E\><around|[|D<rsub|u>\<mid\>\<cal-F\><rsub|u>|]>=0>
+    almost surely. The first term is already measurable in this past. Taking
+    the union of the null sets over the countable family of tests <math|g>,
+    which determine bounded fields, gives
     <math|Z<rsub|u>=\<bbb-E\><around|[|\<Gamma\><rsub|u>\<mid\>\<cal-F\><rsub|u>|]>>
     for almost every <math|u>, almost surely.
   </proof>
@@ -5995,7 +6288,9 @@
       <math|\<chi\>\<in\>C<rsup|\<infty\>><rsub|c><around|(|\<bbb-R\><rsup|3>|)>>,
       <math|\<delta\><rsub|q>\<assign\>sup<rsub|n>
       \<bbb-E\>*<around|\<\|\|\>|\<chi\>*<around|(|\<Phi\><rsup|n><rsub|q>-\<varphi\><rsup|n>|)>|\<\|\|\>><rsub|H<rsup|-\<rho\>>>\<to\>0>
-      as <math|q\<to\>\<infty\>>.
+      as <math|q\<to\>\<infty\>>. In any joint limit the scale path and
+      endpoint have the law of the Gaussian observation process of that
+      endpoint, smoothed by <math|C<rsub|q>>, and the endpoint itself.
 
       <item>Along the Skorokhod representation of step<nbsp>4, with
       <math|\<varphi\><rsup|n>\<to\>\<varphi\><rsub|\<infty\>>> in
@@ -6012,13 +6307,14 @@
     only on the joint law of <math|<around|(|\<Phi\><rsup|n><rsub|q>,\<varphi\><rsup|n>|)>>,
     so we may use the realization of <hlink|[FQ,
     Section<nbsp>5.1]|fractional-phi4-full-space.tm#sec:exact-flow>:
-    <math|P<rsub|q>=\<cal-R\><rsub|q>*\<varphi\>+B<rsub|\<cal-R\><rsub|q>>>,
-    <math|\<Phi\><rsub|q>=C<rsub|q>*P<rsub|q>>, with <math|B> a Brownian
-    motion independent of <math|\<varphi\>>. This is the bridge decomposition
-    of <hlink|[FQ, Section<nbsp>5.2]|fractional-phi4-full-space.tm#sec:nelson-noise>,
-    <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>,
+    <math|P<rsub|q>=\<cal-R\><rsub|q>*\<varphi\>+<wide|B|~><rsub|\<cal-R\><rsub|q>>>,
+    <math|\<Phi\><rsub|q>=C<rsub|q>*P<rsub|q>>, with <math|<wide|B|~>> a
+    Brownian motion independent of <math|\<varphi\>>. This noise is distinct
+    from the innovation of step<nbsp>1. The bridge decomposition of
+    <hlink|[FQ, Section<nbsp>5.2]|fractional-phi4-full-space.tm#sec:nelson-noise>
+    gives <math|\<Phi\><rsub|q>=J<rsub|q>*\<varphi\>+\<beta\><rsup|<math-up|br>><rsub|q>>,
     with <math|J<rsub|q>=\<cal-R\><rsub|q>*C<rsub|q>> and
-    <math|\<beta\><rsup|<math-up|br>><rsub|q>=C<rsub|q>*B<rsub|\<cal-R\><rsub|q>>\<sim\>N<around|(|0,\<cal-R\><rsub|q>*C<rsub|q><rsup|2>|)>>
+    <math|\<beta\><rsup|<math-up|br>><rsub|q>=C<rsub|q>*<wide|B|~><rsub|\<cal-R\><rsub|q>>\<sim\>N<around|(|0,\<cal-R\><rsub|q>*C<rsub|q><rsup|2>|)>>
     independent of <math|\<varphi\>>. Since
     <math|I-J<rsub|q>=C<rsub|q>*<around|(|K<rsub|q>-\<cal-R\><rsub|q>|)>=K<rsub|q<rsub|0>>*C<rsub|q>>,
 
@@ -6110,7 +6406,31 @@
     </equation*>
 
     let <math|q\<to\>\<infty\>>, then <math|R<rprime|'>\<to\>\<infty\>>.
-    Together with the Gaussian part this proves (1).
+    Together with the Gaussian part this gives the uniform approximation.
+
+    <em|Joint observation law.> For finitely many fixed scales and compact
+    smooth tests the Gaussian terms converge jointly, independently of the
+    endpoint. Indeed the covariance between the two tested terms at
+    <math|q,t> is <math|min<around|(|\<cal-R\><rsub|q>,\<cal-R\><rsub|t>|)>>
+    times the scalar product of the two resolvent tests, which converges by
+    the strong convergence in step<nbsp>5. For the signal, use the full
+    lattice probabilities <math|\<pi\><rsub|q>> above acting by translations
+    on the periodic endpoint. At a fixed <math|q> these probabilities, placed
+    at the lattice points, converge weakly to the continuum probability with
+    density <math|q*C<rsub|q>> by Lemma<nbsp><reference|F:free>(b) and the
+    vanishing cell diameter. Insert a smooth cutoff in the shift variable.
+    For a compact smooth test <math|g> the resulting averages of
+    <math|\<tau\><rsub|-z>*g> converge with every derivative on a common
+    compact support by weak convergence and uniform continuity. Pairing them
+    with the convergent endpoints gives convergence of the truncated signals
+    jointly with those endpoints. The discarded terms cost in mean at most a
+    constant depending on <math|g> times the probability tail, by the uniform
+    translated moment bound above. The same estimate holds in the limit by
+    approximation with lattice shifts and Fatou. Remove the cutoff and
+    multiply by <math|\<cal-R\><rsub|q>/q>. This identifies all the joint
+    finite-dimensional distributions. By continuity and a countable
+    determining family they determine the joint path and endpoint law,
+    proving (1).
 
     (2) For fixed <math|q>, <math|\<Phi\><rsup|n><rsub|q>\<to\>\<Phi\><rsub|q>>
     locally uniformly with a uniform growth bound, so
@@ -6150,8 +6470,9 @@
   supremum norm, with the path derivative of the selected forecast on tori
   and its passage to the continuum (Section<nbsp><reference|sec:coupling>);
   and, in the existence part (Section<nbsp><reference|sec:coupling-laws>),
-  the terminal matching, the tightness of the records, the passage of the
-  selection identity and the terminal identification
+  the coupling of laws, terminal matching, tightness of the records,
+  identification of the driving Brownian motion and of the joint observation
+  law, passage of the selection identity and terminal identification
   (Lemmas<nbsp><reference|lem:tight>,<nbsp><reference|lem:propagator>,<nbsp><reference|lem:selection-limit>
   and<nbsp><reference|lem:terminal-id>). The explicit one- and two-loop
   bounds of Appendix<nbsp><reference|app:low> are not used by the general
@@ -6183,13 +6504,6 @@
 
     <item>The classical tail of the one-sided stable density
     (Lemma<nbsp><reference|g1:lem:stable>(B1)).
-
-    <item>The steps of Section<nbsp><reference|sec:coupling-laws> that
-    transcribe the sine-Gordon account, Sections<nbsp>19\U20: the coupling of
-    laws, which provides the selection identity in the common filtration
-    assumed in Theorem<nbsp><reference|thm:sync>, and the passage of Brownian
-    compatibility and of <math|X=<big|int>C\<mathd\>B>. They are indicated as
-    such where they are used.
   </enumerate>
 
   <paragraph|Remarks> Theorem<nbsp><reference|thm:L> is the analogue of the
@@ -6228,15 +6542,16 @@
   and in the scale and progressively measurable along adapted continuous
   paths (Proposition<nbsp><reference|F:qcont>).
   Lemma<nbsp><reference|lem:reference> collects the properties used below:
-  coercivity of <math|K<rsub|q>+A> on tori and the Legendre bijection, the
-  bounds on <math|<math-ss|A><rsub|q>> and on the propagator, and the defect
-  bound; Proposition<nbsp><reference|L:Aq> adds the bound on the averaged
-  inverse, and Theorem<nbsp><reference|thm:L> the third-derivative and
-  Hessian-defect bounds used in Lemma<nbsp><reference|lem:sync-torus>. In
-  particular the propagator of<nbsp><eqref|eq:selection> exists
-  (Lemma<nbsp><reference|lem:propagator>), the selected class of
-  Definition<nbsp><reference|def:class> is well defined, and every member
-  satisfies the deterministic bound<nbsp><eqref|eq:Z-deterministic>.
+  coercivity of <math|K<rsub|q>+A> on tori and solvability of the Legendre
+  equation, the bounds on <math|<math-ss|A><rsub|q>> and on the propagator,
+  and the defect bound; Proposition<nbsp><reference|L:Aq> adds the bound on
+  the averaged inverse, and Theorem<nbsp><reference|thm:L> the
+  third-derivative and Hessian-defect bounds used in
+  Lemma<nbsp><reference|lem:sync-torus>. In particular the propagator
+  of<nbsp><eqref|eq:selection> exists (Lemma<nbsp><reference|lem:propagator>),
+  the selected class of Definition<nbsp><reference|def:class> is well
+  defined, and every member satisfies the deterministic
+  bound<nbsp><eqref|eq:Z-deterministic>.
 
   <em|Step<nbsp>2: item (1).> Let <math|P<rsub|1>>, <math|P<rsub|2>> be laws
   of records in the selected class. The coupling of laws of
@@ -6679,47 +6994,47 @@
 
 <\references>
   <\collection>
-    <associate|F:C0|<tuple|13.13|33>>
+    <associate|F:C0|<tuple|13.13|35>>
     <associate|F:J|<tuple|7.11|15>>
-    <associate|F:K|<tuple|13.15|34>>
-    <associate|F:L4|<tuple|13.19|36>>
-    <associate|F:L5coef|<tuple|13.20|36>>
-    <associate|F:Y|<tuple|13.9|32>>
-    <associate|F:alg|<tuple|13.7|32>>
-    <associate|F:bdd|<tuple|13.12|33>>
-    <associate|F:free|<tuple|13.10|32>>
-    <associate|F:ind|<tuple|13.18|35>>
-    <associate|F:joint|<tuple|13.8|32>>
-    <associate|F:leg|<tuple|13.21|36>>
-    <associate|F:loc|<tuple|13.11|33>>
-    <associate|F:loop|<tuple|13.17|35>>
+    <associate|F:K|<tuple|13.15|36>>
+    <associate|F:L4|<tuple|13.19|40>>
+    <associate|F:L5coef|<tuple|13.20|40>>
+    <associate|F:Y|<tuple|13.9|34>>
+    <associate|F:alg|<tuple|13.7|34>>
+    <associate|F:bdd|<tuple|13.12|35>>
+    <associate|F:free|<tuple|13.10|34>>
+    <associate|F:ind|<tuple|13.18|38>>
+    <associate|F:joint|<tuple|13.8|34>>
+    <associate|F:leg|<tuple|13.21|41>>
+    <associate|F:loc|<tuple|13.11|35>>
+    <associate|F:loop|<tuple|13.17|38>>
     <associate|F:pruitt|<tuple|7.12|16>>
-    <associate|F:qcont|<tuple|13.24|40>>
-    <associate|F:units|<tuple|13.16|34>>
-    <associate|F:zero|<tuple|13.14|33>>
-    <associate|L:Aq|<tuple|13.5|30>>
-    <associate|L:D|<tuple|11.1|26>>
+    <associate|F:qcont|<tuple|13.24|44>>
+    <associate|F:units|<tuple|13.16|37>>
+    <associate|F:zero|<tuple|13.14|36>>
+    <associate|L:Aq|<tuple|13.5|32>>
+    <associate|L:D|<tuple|11.1|27>>
     <associate|L:Fmom|<tuple|12.2|28>>
     <associate|L:KM|<tuple|7.13|16>>
     <associate|L:L4|<tuple|12.5|29>>
-    <associate|L:Wclose|<tuple|12.4|28>>
-    <associate|L:avg|<tuple|13.4|30>>
-    <associate|L:avgbound|<tuple|13.1|30>>
-    <associate|L:cell|<tuple|13.3|38>>
-    <associate|L:conv|<tuple|12.1|27>>
-    <associate|L:dom|<tuple|13.1|29>>
+    <associate|L:Wclose|<tuple|12.4|29>>
+    <associate|L:avg|<tuple|13.4|31>>
+    <associate|L:avgbound|<tuple|13.1|32>>
+    <associate|L:cell|<tuple|13.3|42>>
+    <associate|L:conv|<tuple|12.1|28>>
+    <associate|L:dom|<tuple|13.1|30>>
     <associate|L:eta|<tuple|11.1|27>>
-    <associate|L:grad|<tuple|11.4|27>>
-    <associate|L:hess|<tuple|11.3|27>>
+    <associate|L:grad|<tuple|11.4|28>>
+    <associate|L:hess|<tuple|11.3|28>>
     <associate|L:larget|<tuple|13.2|30>>
-    <associate|L:leg|<tuple|13.6|31>>
-    <associate|L:mloop|<tuple|12.3|28>>
+    <associate|L:leg|<tuple|13.6|33>>
+    <associate|L:mloop|<tuple|12.3|29>>
     <associate|L:path|<tuple|12.1|28>>
-    <associate|L:per|<tuple|13.3|30>>
-    <associate|L:seamwind|<tuple|13.4|38>>
-    <associate|L:unfold|<tuple|13.2|37>>
+    <associate|L:per|<tuple|13.3|31>>
+    <associate|L:seamwind|<tuple|13.4|42>>
+    <associate|L:unfold|<tuple|13.2|42>>
     <associate|L:words|<tuple|11.2|27>>
-    <associate|app:low|<tuple|A|54>>
+    <associate|app:low|<tuple|A|60>>
     <associate|auto-1|<tuple|I|2>>
     <associate|auto-10|<tuple|3|7>>
     <associate|auto-11|<tuple|4|7>>
@@ -6740,78 +7055,78 @@
     <associate|auto-25|<tuple|8.1|19>>
     <associate|auto-26|<tuple|8.1|20>>
     <associate|auto-27|<tuple|9|20>>
-    <associate|auto-28|<tuple|14|20>>
-    <associate|auto-29|<tuple|10|22>>
+    <associate|auto-28|<tuple|14|21>>
+    <associate|auto-29|<tuple|10|23>>
     <associate|auto-3|<tuple|1|3>>
-    <associate|auto-30|<tuple|15|22>>
+    <associate|auto-30|<tuple|15|23>>
     <associate|auto-31|<tuple|16|23>>
-    <associate|auto-32|<tuple|17|23>>
-    <associate|auto-33|<tuple|18|23>>
+    <associate|auto-32|<tuple|17|24>>
+    <associate|auto-33|<tuple|18|24>>
     <associate|auto-34|<tuple|19|24>>
     <associate|auto-35|<tuple|10.1|25>>
-    <associate|auto-36|<tuple|11|26>>
-    <associate|auto-37|<tuple|1|26>>
-    <associate|auto-38|<tuple|12|27>>
-    <associate|auto-39|<tuple|2|28>>
+    <associate|auto-36|<tuple|11|27>>
+    <associate|auto-37|<tuple|1|27>>
+    <associate|auto-38|<tuple|12|28>>
+    <associate|auto-39|<tuple|2|29>>
     <associate|auto-4|<tuple|2|3>>
-    <associate|auto-40|<tuple|13|29>>
-    <associate|auto-41|<tuple|13.1|29>>
-    <associate|auto-42|<tuple|1|29>>
-    <associate|auto-43|<tuple|2|32>>
-    <associate|auto-44|<tuple|13.2|32>>
-    <associate|auto-45|<tuple|1|32>>
-    <associate|auto-46|<tuple|2|33>>
-    <associate|auto-47|<tuple|3|34>>
-    <associate|auto-48|<tuple|13.3|37>>
-    <associate|auto-49|<tuple|III|42>>
+    <associate|auto-40|<tuple|13|30>>
+    <associate|auto-41|<tuple|13.1|30>>
+    <associate|auto-42|<tuple|1|30>>
+    <associate|auto-43|<tuple|2|33>>
+    <associate|auto-44|<tuple|13.2|34>>
+    <associate|auto-45|<tuple|1|34>>
+    <associate|auto-46|<tuple|2|35>>
+    <associate|auto-47|<tuple|3|36>>
+    <associate|auto-48|<tuple|13.3|41>>
+    <associate|auto-49|<tuple|III|46>>
     <associate|auto-5|<tuple|2|4>>
-    <associate|auto-50|<tuple|14|42>>
-    <associate|auto-51|<tuple|15|42>>
-    <associate|auto-52|<tuple|1|43>>
-    <associate|auto-53|<tuple|16|43>>
-    <associate|auto-54|<tuple|17|47>>
-    <associate|auto-55|<tuple|2|47>>
-    <associate|auto-56|<tuple|3|47>>
-    <associate|auto-57|<tuple|18|52>>
-    <associate|auto-58|<tuple|18.1|52>>
-    <associate|auto-59|<tuple|1|52>>
+    <associate|auto-50|<tuple|14|46>>
+    <associate|auto-51|<tuple|15|47>>
+    <associate|auto-52|<tuple|1|48>>
+    <associate|auto-53|<tuple|16|48>>
+    <associate|auto-54|<tuple|17|52>>
+    <associate|auto-55|<tuple|2|52>>
+    <associate|auto-56|<tuple|3|52>>
+    <associate|auto-57|<tuple|18|58>>
+    <associate|auto-58|<tuple|18.1|58>>
+    <associate|auto-59|<tuple|1|58>>
     <associate|auto-6|<tuple|2.1|5>>
-    <associate|auto-60|<tuple|2|52>>
-    <associate|auto-61|<tuple|3|53>>
-    <associate|auto-62|<tuple|18.2|53>>
-    <associate|auto-63|<tuple|A|54>>
-    <associate|auto-64|<tuple|A.1|54>>
-    <associate|auto-65|<tuple|A.2|55>>
-    <associate|auto-66|<tuple|A.4|57>>
+    <associate|auto-60|<tuple|2|58>>
+    <associate|auto-61|<tuple|3|59>>
+    <associate|auto-62|<tuple|18.2|59>>
+    <associate|auto-63|<tuple|A|60>>
+    <associate|auto-64|<tuple|A.1|60>>
+    <associate|auto-65|<tuple|A.2|61>>
+    <associate|auto-66|<tuple|A.4|63>>
     <associate|auto-7|<tuple|II|5>>
     <associate|auto-8|<tuple|3|5>>
     <associate|auto-9|<tuple|4|6>>
-    <associate|bib-FQ|<tuple|FQ|57>>
-    <associate|bib-SG|<tuple|SG|57>>
+    <associate|bib-FQ|<tuple|FQ|63>>
+    <associate|bib-SG|<tuple|SG|63>>
     <associate|cor:L1L2|<tuple|10.3|25>>
     <associate|cor:profile|<tuple|8.2|17>>
-    <associate|def:class|<tuple|15.1|43>>
+    <associate|def:class|<tuple|15.1|47>>
     <associate|eq:CE|<tuple|3.4|6>>
-    <associate|eq:Z-deterministic|<tuple|15.3|43>>
+    <associate|eq:Z-deterministic|<tuple|15.3|47>>
     <associate|eq:a2|<tuple|1.2|3>>
-    <associate|eq:class-backward|<tuple|17.1|47>>
-    <associate|eq:class-forward|<tuple|15.1|43>>
+    <associate|eq:class-backward|<tuple|17.1|52>>
+    <associate|eq:class-forward|<tuple|15.1|47>>
     <associate|eq:depth-u|<tuple|1.3|3>>
     <associate|eq:hierarchy|<tuple|4.1|6>>
     <associate|eq:legendre-identities|<tuple|3.2|6>>
     <associate|eq:legendre-map|<tuple|3.1|6>>
-    <associate|eq:lip-torus|<tuple|16.1|45>>
-    <associate|eq:logint|<tuple|8.1|16>>
+    <associate|eq:lip-torus|<tuple|16.1|50>>
+    <associate|eq:logint|<tuple|8.1|17>>
     <associate|eq:one-loop|<tuple|4.4|7>>
-    <associate|eq:one-loop-derivatives|<tuple|A.1|54>>
+    <associate|eq:one-loop-derivatives|<tuple|A.1|60>>
     <associate|eq:quadratic-legendre|<tuple|4.5|7>>
     <associate|eq:scale|<tuple|5.1|9>>
     <associate|eq:second-variations|<tuple|3.5|6>>
-    <associate|eq:selection|<tuple|15.2|43>>
+    <associate|eq:selection|<tuple|15.2|47>>
     <associate|eq:terminal-legendre|<tuple|4.2|6>>
     <associate|eq:theta-second-diff|<tuple|9.1|22>>
     <associate|eq:truncation-defect|<tuple|4.3|7>>
-    <associate|eq:two-loop|<tuple|A.2|55>>
+    <associate|eq:two-loop|<tuple|A.2|61>>
     <associate|eq:volume|<tuple|1.1|2>>
     <associate|eq:wetterich|<tuple|3.3|6>>
     <associate|eq:zeta|<tuple|6.1|11>>
@@ -6835,58 +7150,58 @@
     <associate|lem:elementary|<tuple|5.1|8>>
     <associate|lem:fk|<tuple|5.4|9>>
     <associate|lem:legendre|<tuple|3.1|6>>
-    <associate|lem:propagator|<tuple|17.2|49>>
-    <associate|lem:reference|<tuple|14.1|42>>
+    <associate|lem:propagator|<tuple|17.2|55>>
+    <associate|lem:reference|<tuple|14.1|46>>
     <associate|lem:scale|<tuple|5.3|9>>
     <associate|lem:scale-R|<tuple|5.5|10>>
     <associate|lem:schur|<tuple|5.2|8>>
-    <associate|lem:selection-limit|<tuple|17.3|50>>
+    <associate|lem:selection-limit|<tuple|17.3|55>>
     <associate|lem:sunset|<tuple|5.6|10>>
-    <associate|lem:sync-diff|<tuple|16.3|44>>
-    <associate|lem:sync-forward|<tuple|16.4|45>>
-    <associate|lem:sync-path|<tuple|16.6|45>>
-    <associate|lem:sync-scale|<tuple|16.2|44>>
-    <associate|lem:sync-torus|<tuple|16.5|45>>
-    <associate|lem:terminal-id|<tuple|17.4|51>>
-    <associate|lem:tight|<tuple|17.1|48>>
-    <associate|lem:two-loop-closed|<tuple|A.2|55>>
-    <associate|lem:winding|<tuple|13.22|37>>
+    <associate|lem:sync-diff|<tuple|16.3|49>>
+    <associate|lem:sync-forward|<tuple|16.4|49>>
+    <associate|lem:sync-path|<tuple|16.6|50>>
+    <associate|lem:sync-scale|<tuple|16.2|48>>
+    <associate|lem:sync-torus|<tuple|16.5|50>>
+    <associate|lem:terminal-id|<tuple|17.4|56>>
+    <associate|lem:tight|<tuple|17.1|53>>
+    <associate|lem:two-loop-closed|<tuple|A.2|61>>
+    <associate|lem:winding|<tuple|13.22|41>>
     <associate|part:legendre|<tuple|II|5>>
     <associate|part:statement|<tuple|I|2>>
-    <associate|part:uniqueness|<tuple|III|42>>
+    <associate|part:uniqueness|<tuple|III|46>>
     <associate|prop:counterterms|<tuple|4.1|7>>
-    <associate|prop:masses|<tuple|9.1|20>>
-    <associate|prop:sync-lip|<tuple|16.7|46>>
+    <associate|prop:masses|<tuple|9.1|21>>
+    <associate|prop:sync-lip|<tuple|16.7|51>>
     <associate|prop:zero|<tuple|9.2|21>>
     <associate|rem:scaling|<tuple|1.2|4>>
     <associate|rem:status|<tuple|1.3|4>>
-    <associate|sec:L3|<tuple|11|26>>
-    <associate|sec:L4|<tuple|12|27>>
-    <associate|sec:L5|<tuple|13|29>>
+    <associate|sec:L3|<tuple|11|27>>
+    <associate|sec:L4|<tuple|12|28>>
+    <associate|sec:L5|<tuple|13|30>>
     <associate|sec:bounds|<tuple|6|11>>
     <associate|sec:calculus|<tuple|5|8>>
-    <associate|sec:class|<tuple|15|42>>
-    <associate|sec:continuum|<tuple|13.2|32>>
-    <associate|sec:coupling|<tuple|16|43>>
-    <associate|sec:coupling-laws|<tuple|17|47>>
-    <associate|sec:existence|<tuple|3|47>>
-    <associate|sec:fixedmesh|<tuple|13.1|29>>
+    <associate|sec:class|<tuple|15|47>>
+    <associate|sec:continuum|<tuple|13.2|34>>
+    <associate|sec:coupling|<tuple|16|48>>
+    <associate|sec:coupling-laws|<tuple|17|52>>
+    <associate|sec:existence|<tuple|3|52>>
+    <associate|sec:fixedmesh|<tuple|13.1|30>>
     <associate|sec:hierarchy|<tuple|4|6>>
-    <associate|sec:joint|<tuple|13.3|37>>
+    <associate|sec:joint|<tuple|13.3|41>>
     <associate|sec:lattice|<tuple|7|12>>
     <associate|sec:legendre|<tuple|3|5>>
-    <associate|sec:one-loop|<tuple|A.1|54>>
+    <associate|sec:one-loop|<tuple|A.1|60>>
     <associate|sec:order-two|<tuple|10.1|25>>
     <associate|sec:profiles|<tuple|8|16>>
-    <associate|sec:proof-main|<tuple|18.2|53>>
-    <associate|sec:reference|<tuple|14|42>>
+    <associate|sec:proof-main|<tuple|18.2|59>>
+    <associate|sec:reference|<tuple|14|46>>
     <associate|sec:results|<tuple|1|2>>
-    <associate|sec:scope|<tuple|18|52>>
-    <associate|sec:status|<tuple|18.1|52>>
+    <associate|sec:scope|<tuple|18|58>>
+    <associate|sec:status|<tuple|18.1|58>>
     <associate|sec:strategy|<tuple|2|4>>
-    <associate|sec:strip|<tuple|A.4|57>>
-    <associate|sec:tower|<tuple|10|22>>
-    <associate|sec:two-loop|<tuple|A.2|55>>
+    <associate|sec:strip|<tuple|A.4|63>>
+    <associate|sec:tower|<tuple|10|23>>
+    <associate|sec:two-loop|<tuple|A.2|61>>
     <associate|sec:zero|<tuple|9|20>>
     <associate|t3:arc|<tuple|10.1|23>>
     <associate|t3:loop|<tuple|8.5|19>>
@@ -6895,11 +7210,11 @@
     <associate|thm:L|<tuple|6.1|11>>
     <associate|thm:Llim|<tuple|6.2|12>>
     <associate|thm:closure|<tuple|10.2|24>>
-    <associate|thm:joint|<tuple|13.23|40>>
+    <associate|thm:joint|<tuple|13.23|44>>
     <associate|thm:main|<tuple|1.1|4>>
-    <associate|thm:one-loop|<tuple|A.1|54>>
-    <associate|thm:sync|<tuple|16.1|44>>
-    <associate|thm:two-loop|<tuple|A.3|55>>
+    <associate|thm:one-loop|<tuple|A.1|60>>
+    <associate|thm:sync|<tuple|16.1|48>>
+    <associate|thm:two-loop|<tuple|A.3|61>>
   </collection>
 </references>
 

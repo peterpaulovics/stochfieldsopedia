@@ -283,3 +283,45 @@ the lattice sup; Lemma 15.1 reduced to a remark (direct mixture bound);
 Theorem 2.1 states the lattice convention (h | L, L/h odd, torus
 counterterms mu_{N,L}); equation reference (6.23) in the proof of Prop. 7.7.
 Re-audit: accept; numbering of cited results unchanged. 49 pages, stable.
+
+14 December 2026 — Construction, non-degeneracy and companion arguments
+
+The fixed-torus UV limit and subsequential full-space construction in
+Theorem 2.1 retain the same mass, component and subcriticality ranges.
+The following changes concern the TeXmacs account.
+
+* Section 6.1 distinguishes the tree Hessian K-KGK from the posterior
+  resolvent G, and specifies which mass and quadratic terms are clipped.
+  Section 7.1 distinguishes jump rates from the off-diagonal entries of
+  the positive operator and keeps torus contractions, including the
+  diagonal of G^2, separate from periodization of free operators.
+* The proof of Lemma 7.1 estimates absolute second differences and splits
+  the subordination integral at the square of the weight length. The proof
+  of Lemma 7.4 keeps the square-root logarithmic offset in the weighted
+  tail bound and centres the cube covering at the weight centre.
+* Lemma 8.4 uses weak convergence of finite rooted measures on the fixed
+  torus, including diagonal measures. Smoothing the centred kernel gives
+  L^1 convergence by continuous approximation and a uniform variation
+  bound on compact scale intervals. The integrable Fourier majorant
+  applies to the difference from the zero mode. The proof also specifies
+  the weighted exponents, normalization under the continuous cutoff,
+  bounded Lipschitz tests and the sampling error from Fourier aliases.
+  Lemma 9.7 distinguishes the Gaussian reference from the tilted source
+  marginal.
+* Proposition 10.6 strengthens Theorem 2.1. At finite cutoff use total
+  variance and (9.12). Cauchy–Schwarz in space and probability bounds
+  the expected tree quadratic form below by a_f/q. The correction costs
+  O_f(g_q/q) by (9.13). In (10.1) use direction f/R_q and observable
+  <f,Z_q>. Equations (7.13) and (10.6) bound the remaining expectation
+  by O_f(varkappa_q). Choose q large and fixed using q varkappa_q -> 0,
+  then remove the cutoffs. Quartic exponential moments pass the variance
+  bound and exclude every Gaussian marginal on a nonzero test. This uses
+  neither a large-mass condition nor uniqueness of a subsequential limit.
+
+The independent uniqueness and Dyson–Schwinger accounts have separate
+re-audits dated 14 December. The mesh-limit issues in the Legendre
+argument do not enter the direct construction above. The combined
+renormalized insertion in Proposition 10.5 does not by itself establish
+the quantitative hypothesis of the Dyson–Schwinger uniqueness account.
+da6d15dc275294238073ffd16b50d1eb03063520ba50d04cf84da12f415d2525  fractional-phi4-full-space.tm
+fe6543b85f83c9a45ba08c977465afb22e4670e2ba24f9ae6836779326ee3813  fractional-phi4-full-space.pdf

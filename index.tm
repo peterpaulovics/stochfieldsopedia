@@ -1,4 +1,4 @@
-<TeXmacs|2.1.5>
+<TeXmacs|2.1.4>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -59,28 +59,26 @@
 
   <section*|The accounts>
 
-  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|3|3|cell-hyphen|t>|<cwith|1|-1|3|3|cell-width|0.42par>|<table|<row|<cell|Model>|<cell|Setting>|<cell|Main
+  <padded-centered|1fn|1fn|<with|font-size|0.84|par-mode|left|<data-table|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|-1|cell-hmode|exact>|<cwith|1|-1|1|1|cell-width|0.26par>|<cwith|1|-1|2|2|cell-width|0.21par>|<cwith|1|-1|3|3|cell-width|0.53par>|<table|<row|<cell|Model>|<cell|Setting>|<cell|Main
   results>>|<row|<cell|<hlink|Massive fractional quartic
   field|fractional-phi4-full-space.tm>>|<cell|<math|d=3>,
   <math|3/4\<less\>\<sigma\>\<leqslant\>1>,
   <math|\<lambda\>,m\<gtr\>0>>|<\cell>
-    <with|par-mode|left|UV convergence on a fixed torus;
-    translation-invariant full-space limits; quartic exponential and Sobolev
-    bounds; field equations>
+    <with|par-mode|left|UV convergence on a fixed torus; non-Gaussian
+    full-space limits with positive variance on every nonzero test, quartic
+    exponential bounds and field equations>
   </cell>>|<row|<cell|<hlink|Fractional quartic field:
   uniqueness|fractional-phi4-uniqueness.tm>>|<cell|as above, small
   <math|\<lambda\>*m<rsup|-2*\<epsilon\>>>>|<\cell>
-    <with|par-mode|left|Uniqueness of the full-space limit at large mass:
-    field-uniform Legendre bounds at every order by a marked-tower induction,
-    lattice estimates, infinite volume and continuum limit, synchronous
-    coupling>
+    <with|par-mode|left|Convergence of the Legendre reference as the cutoffs
+    are removed. Synchronous coupling gives uniqueness at large mass under
+    the stated mass and volume conditions.>
   </cell>>|<row|<cell|<hlink|Fractional quartic field: from the
   Dyson\USchwinger equation|fractional-phi4-ds-uniqueness.tm>>|<cell|as
   above, full space>|<\cell>
-    <with|par-mode|left|The scale filtering of a measure solves the forward
-    equation with a martingale force identified by its field equation; at
-    large mass, a quantitative Dyson\USchwinger equation renormalized by the
-    Legendre reference characterizes the full-space law>
+    <with|par-mode|left|Gaussian filtering and a martingale force. A
+    quantitative Dyson\USchwinger equation characterizes the law at large
+    mass.>
   </cell>>|<row|<cell|<hlink|Massive sine-Gordon
   field|sine-gordon-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
@@ -144,7 +142,7 @@
   <math|N\<gtr\>8>, small <math|\<sigma\>\<gtr\>0>>|<\cell>
     <with|par-mode|left|Global critical Polchinski trajectory; infrared limit
     at a scale-invariant fixed point; scaling limit of the field law>
-  </cell>>>>>>
+  </cell>>>>>>>
 
   <subsection*|The massive fractional quartic field in full space>
 
@@ -156,7 +154,10 @@
   approximate force is a flowing cubic, an interpolation between the
   Polchinski and Wetterich descriptions, corrected by a finite recursion of
   counterterms. Further parts prove quartic exponential bounds, the sharp
-  Sobolev estimate and the field equations at every scale.
+  Sobolev estimate and the field equations at every scale. The posterior
+  covariance gives positive variance on every nonzero compact smooth test
+  (<hlink|Proposition<nbsp>10.6|fractional-phi4-full-space.tm#prop:nondegeneracy>).
+  Together with the quartic exponential bounds this excludes Gaussian limits.
 
   <subsection*|Uniqueness of the fractional quartic field at large mass>
 
@@ -168,11 +169,10 @@
   induction over the loop order: a calculus for resolvents killed by the
   background, a killing profile that makes the scale integrals converge,
   marked majorants that pair the background weights, and power counting at
-  zero background. With lattice estimates, the infinite-volume and continuum
-  limits, and a synchronous coupling of two solutions of the scale
-  forward\Ubackward equation, this proves uniqueness of the full-space limit
-  at large mass (<hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>),
-  under the standing assumptions stated there.
+  zero background. The continuum proof takes limits of composed kernels
+  locally in their rows. This gives the reference used in the synchronous
+  coupling and identifies the full-space limit at large mass under the
+  hypotheses of <hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>.
 
   <subsection*|The fractional quartic field from the Dyson\USchwinger
   equation>
@@ -182,14 +182,14 @@
   The Gaussian observation of a translation-invariant measure along the
   total-mass scale solves the forward equation of the construction, its force
   is a martingale, and the force at every scale is identified by the field
-  equation of the measure. At large mass, and assuming Itô's formula for the
-  reference force along the filtered process, the measure is the full-space
-  law of the uniqueness account if and only if its Dyson\USchwinger equation
-  at scale <math|T>, regularized by the Legendre reference force, holds up to
-  an error <math|o<around|(|1/T|)>> uniformly over tests of resolution
-  <math|T> (<hlink|Theorem<nbsp>1.1|fractional-phi4-ds-uniqueness.tm#fu:thm:main>).
-  Whether a mollified cubic suffices is reduced to a
-  regularization-independence statement.
+  equation of the measure. Finite-dimensional Itô formulas give the drift of
+  the Legendre coordinate in the limit. Iterated conditioning then gives the
+  backward equation in integral form. Under the moment and large-mass
+  hypotheses, the characterization is quantitative. Along some sequence
+  <math|T\<to\>\<infty\>>, the Dyson\USchwinger equation regularized by the
+  Legendre reference force must hold up to <math|o<around|(|1/T|)>> uniformly
+  over tests of resolution <math|T> (<hlink|Theorem<nbsp>1.1|fractional-phi4-ds-uniqueness.tm#fu:thm:main>).
+  Whether a mollified cubic suffices remains open.
 
   <subsection*|The massive sine-Gordon field in full space>
 
@@ -349,6 +349,28 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|14 December 2026> \<cdot\>
+    <with|font-shape|italic|revised proofs><next-line><with|font-series|bold|<hlink|Uniqueness
+    at large mass|fractional-phi4-uniqueness.tm#sec:continuum> and the
+    <hlink|Dyson\USchwinger equation|fractional-phi4-ds-uniqueness.tm#fu:sec:reduction>>
+
+    The two accounts give the joint limit of the reference and a proof of the
+    forecast equation using only finite-dimensional stochastic calculus. The
+    terminal estimate is still required.
+  </news-item>
+
+  <\news-item>
+    <with|font-series|bold|14 December 2026> \<cdot\>
+    <with|font-shape|italic|proof and review><next-line><with|font-series|bold|<hlink|Non-degeneracy
+    of the fractional quartic field|fractional-phi4-full-space.tm#prop:nondegeneracy>>
+
+    A lower bound on the posterior covariance gives positive variance at
+    every mass for each nonzero smooth compactly supported test. The account
+    also clarifies the weighted noise estimate and the convergence of the
+    centered kernels.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|11 November 2026> \<cdot\>
@@ -621,7 +643,7 @@
     <associate|auto-1|<tuple|?|1>>
     <associate|auto-10|<tuple|?|4>>
     <associate|auto-11|<tuple|?|4>>
-    <associate|auto-12|<tuple|?|4>>
+    <associate|auto-12|<tuple|?|5>>
     <associate|auto-13|<tuple|?|5>>
     <associate|auto-14|<tuple|?|5>>
     <associate|auto-15|<tuple|?|5>>
