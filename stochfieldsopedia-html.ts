@@ -44,14 +44,26 @@
 
   <\active*>
     <\src-comment>
-      Link back to the entry page of the collection (index.html), inserted
-      by build-html.sh at the top of each account.
+      Links inserted by build-html.sh. sfo-backlink, at the top of each
+      account: back to the entry page of the collection (index.html), and
+      to the PDF of the account (name.pdf, copied next to the pages).
+      sfo-pdflink, at the top of the entry page: its PDF. sfo-pdf, after
+      each account in the contents table of the entry page: its PDF.
     </src-comment>
   </active*>
 
-  <assign|sfo-backlink|<macro|<hlink|Stochfieldsopedia|index.tm>>>
+  <assign|sfo-backlink|<macro|name|<hlink|Stochfieldsopedia|index.tm>>>
 
-  <assign|tmhtml-sfo-backlink|<macro|<html-div-class|sfo-back|<hlink|Stochfieldsopedia|index.tm>>>>
+  <assign|tmhtml-sfo-backlink|<macro|name|<html-div-class|sfo-back|<concat|<hlink|Stochfieldsopedia|index.tm><html-class|sfo-pdf|<hlink|PDF|<merge|<arg|name>|.pdf>>>>>>>
+
+  <assign|sfo-pdflink|<macro|name|<hlink|PDF|<merge|<arg|name>|.pdf>>>>
+
+  <assign|tmhtml-sfo-pdflink|<macro|name|<html-div-class|sfo-pdf-top|<hlink|PDF
+  version|<merge|<arg|name>|.pdf>>>>>
+
+  <assign|sfo-pdf|<macro|name|<hlink|PDF|<merge|<arg|name>|.pdf>>>>
+
+  <assign|tmhtml-sfo-pdf|<macro|name|<html-class|sfo-pdf|<hlink|PDF|<merge|<arg|name>|.pdf>>>>>
 </body>
 
 <\initial>

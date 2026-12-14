@@ -39,8 +39,8 @@ The accounts consolidate sources in the sibling repository
 [ai-stochfields](https://github.com/mgubi/ai-stochfields), cloned locally as
 `../ai-stochfields/`. Its README indexes the accounts with their scope.
 
-PDFs are generated, not committed (`.gitignore`). The HTML edition is
-committed in `html/` and published at
+PDFs are generated, not committed (`.gitignore`), except for the copies in
+`html/` that the web pages link to. The HTML edition is committed in `html/` and published at
 <https://stochfields.github.io/stochfieldsopedia/> by the workflow
 `.github/workflows/pages.yml` on every push to `main` that changes `html/`.
 
@@ -102,19 +102,22 @@ The script, for each document:
 3. rewrites the script letters `<with|mode|text|font|cal*|X>` (used because
    the PDF fonts have no script alphabet) as `<with|math-font|cal*|X>`,
    which the MathJax export writes as `\mathscr{X}`;
-4. puts a link back to the entry page (`index.html`) at the top of each
-   account;
+4. puts a link back to the entry page (`index.html`) and a link to the PDF
+   at the top of each account; on the entry page, a link to its PDF at the
+   top and one after each account in the contents table;
 5. exports it with MathJax to `html/<name>.html`. Links `x.tm#label`
    between the documents become `x.html#label`.
 
 It then copies `max-html.css`, `max-html.js` (from the plugin),
 `stochfieldsopedia.css` and `html-assets/` (the Source Sans Pro fonts of
-the entry page header, under the SIL Open Font License) into `html/`.
+the entry page header, under the SIL Open Font License) into `html/`,
+with the PDFs of the documents built.
 TeXmacs runs headless with a private home folder, so the build does not
 interfere with an open TeXmacs.
 
 Typeset the documents first: the HTML takes the equation, theorem and
-section numbers from the references stored in each `.tm`.
+section numbers from the references stored in each `.tm`, and the PDFs
+linked from the pages are the ones in the repository folder.
 
 To change the look, edit `stochfieldsopedia.css` (colours, key results) or
 `stochfieldsopedia-html.ts` (stylesheets and scripts of the pages). Generic

@@ -6,7 +6,8 @@
 # Each document is copied to a build folder with stochfieldsopedia-html added
 # to its style, exported to html/<name>.html, and the max-html resources,
 # stochfieldsopedia.css and html-assets/ (fonts) are copied next to the
-# pages. Links "x.tm#label" between the documents become "x.html#label".
+# pages, with the PDFs of the documents (linked from the pages). Links
+# "x.tm#label" between the documents become "x.html#label".
 # Typeset the documents first (their stored references give the numbers).
 #
 # Needs: TeXmacs, the max-html plugin (~/.TeXmacs/plugins/max-html), and the
@@ -40,11 +41,19 @@ for f in glob.glob(sys.argv[1] + '/*.tm'):
     # writes as \text{X}; <with|math-font|cal*|X> exports as \mathscr{X}.
     t = re.sub(r'<with\|mode\|text\|font\|cal\*\|([^<>|]*)>',
                r'<with|math-font|cal*|\1>', t)
-    # link back to the entry page, at the top of each account
-    if not f.endswith('/index.tm'):
-        t, n = re.subn(r'(<\\body>\n)', r'\1  <sfo-backlink>\n\n', t, count=1)
-        if n != 1:
-            sys.exit('no body in ' + f)
+    # at the top of each account: links to the entry page and to the PDF;
+    # on the entry page: a link to its PDF, and one to the PDF of each
+    # account in the contents table
+    name = f.rsplit('/', 1)[1][:-3]
+    top = '<sfo-pdflink|index>' if name == 'index' else '<sfo-backlink|%s>' % name
+    t, n = re.subn(r'(<\\body>\n)', lambda m: m.group(1) + '  ' + top + '\n\n', t, count=1)
+    if n != 1:
+        sys.exit('no body in ' + f)
+    if name == 'index':
+        t, n = re.subn(r'(<row\|<cell\|<hlink\|[^|<>]*\|([\w-]+)\.tm>)>',
+                       r'\1 <sfo-pdf|\2>>', t)
+        if n == 0:
+            sys.exit('no account rows in index.tm')
     open(f, 'w', encoding='latin-1', newline='').write(t)
 EOF
 
@@ -61,4 +70,8 @@ done
 cp "$PLUGIN/resources/max-html.css" "$PLUGIN/resources/max-html.js" stochfieldsopedia.css "$OUT/"
 cp -R html-assets/. "$OUT/"   # fonts of the entry page header
 cp *.png "$OUT/"               # images referenced by the documents (logo)
+for f in "$@"; do               # PDFs of the documents, linked from the pages
+  b=$(basename "$f" .tm)
+  if [ -f "$b.pdf" ]; then cp "$b.pdf" "$OUT/"; else echo "no $b.pdf: typeset it first"; fi
+done
 echo "build folder: $B"

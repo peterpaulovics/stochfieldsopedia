@@ -51,7 +51,13 @@ table { border-collapse: collapse; }
 
 /* Link back to the entry page, at the top of each account. */
 .sfo-back { font-size: .9em; margin: 0 0 1.5em; }
-.sfo-back a::before { content: "\2190\00a0"; }
+.sfo-back > a:first-child::before { content: "\2190\00a0"; }
+/* PDF links: after the back link of an account, after each account in
+   the contents table, and at the top of the entry page. */
+a.sfo-pdf { font-size: .9em; white-space: nowrap; }
+.sfo-back a.sfo-pdf { font-size: 1em; }
+a.sfo-pdf::before { content: "\00b7"; display: inline-block; margin: 0 .4em 0 .25em; color: var(--muted); }
+.sfo-pdf-top { font-size: .9em; margin: 0 0 1em; text-align: right; }
 
 /* Framed note: ragged right, so that the grant number is not split. */
 .framed-note p { text-align: left; }
