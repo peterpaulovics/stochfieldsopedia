@@ -1,0 +1,1783 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>Abelian Higgs and the Dyson&ndash;Schwinger equations</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="favicon-32x32.png" rel="icon"></link>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-back">
+      <a href="index.html">Stochfieldsopedia</a><a class="sfo-pdf" href="abelian-higgs-ds.pdf">PDF</a>
+    </div>
+    <table class="title-block" style="margin-bottom: 2em">
+      <tr>
+        <td><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 168.2%"><strong>Abelian Higgs and the
+            Dyson&ndash;Schwinger equations</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 129.7%"><strong>Identification on a torus and the role of
+            the infrared normalization</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><i>16 December 2026</i></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+    <div style="margin-top: 2em; margin-bottom: 0.5em; margin-left: 60px; margin-right: 60px">
+      <p style="margin-bottom: 0.5em">
+        <font style="font-size: 84.1%"><strong>Abstract</strong></font>
+      </p>
+    </div>
+    <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
+      <p>
+        <font style="font-size: 84.1%">We study which laws the renormalized local equations
+        determine in three dimensions. On a fixed torus we prove uniqueness
+        under scale moment bounds and an integrability condition on the error
+        in the drift of a joint Gaussian observation. The proof transports the
+        high resolution density to a convex set of free paths. On the full
+        space the local equations alone admit distinct stationary laws, even
+        with zero mean connection. The example uses a random constant
+        connection and disappears under the Maxwell bound of the construction.
+        For the normalized periodic limits we give a sufficient uniqueness
+        criterion in terms of bounded sources along one sequence of boxes. We
+        leave open both that criterion and uniqueness of the normalized
+        full-space law.</font>
+      </p>
+    </div>
+    <div class="max-toc">
+      <div class="max-toc-title">
+        Contents
+      </div>
+      <p>
+        How to read the equations <span style="margin-left: 5mm"></span> <a href="#auto-1">1</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">1<span style="margin-left: 1em"></span>Which equations determine the
+        law?</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-2">1</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>Reconstruction from terminal
+        tests</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-3">2</a>
+      </p>
+      <p>
+        2.1<span style="margin-left: 1em"></span>Starting from the ordinary force <span style="margin-left: 5mm"></span>
+        <a href="#auto-4">4</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Comparison on a convex set of
+        free paths</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-5">5</a>
+      </p>
+      <p>
+        The path and its derivative <span style="margin-left: 5mm"></span> <a href="#auto-6">5</a>
+      </p>
+      <p>
+        Probability of the restriction <span style="margin-left: 5mm"></span> <a href="#auto-7">6</a>
+      </p>
+      <p>
+        The likelihood <span style="margin-left: 5mm"></span> <a href="#auto-8">6</a>
+      </p>
+      <p>
+        Gaussian comparison <span style="margin-left: 5mm"></span> <a href="#auto-9">6</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>The constant connection on the
+        full space</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-10">8</a>
+      </p>
+      <p>
+        4.1<span style="margin-left: 1em"></span>The tilted harmonic slice <span style="margin-left: 5mm"></span>
+        <a href="#auto-11">9</a>
+      </p>
+      <p>
+        4.2<span style="margin-left: 1em"></span>Why the output constants stay the same <span
+        style="margin-left: 5mm"></span> <a href="#auto-12">9</a>
+      </p>
+      <p>
+        4.3<span style="margin-left: 1em"></span>Separation and the infrared condition <span
+        style="margin-left: 5mm"></span> <a href="#auto-13">11</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>A uniqueness test for normalized
+        periodic limits</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-14">12</a>
+      </p>
+      <p>
+        5.1<span style="margin-left: 1em"></span>Excluding constant backgrounds in the pressure
+        test <span style="margin-left: 5mm"></span> <a href="#auto-15">14</a>
+      </p>
+      <p>
+        5.2<span style="margin-left: 1em"></span>Why finitely many scales can give a false
+        positive <span style="margin-left: 5mm"></span> <a href="#auto-16">15</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">16</a>
+      </p>
+    </div>
+    <p>
+      <div style="display: inline">
+        <a id="auto-1"></a>
+      </div>
+      <h5>How to read the equations.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The <a href="abelian-higgs-3d.html#main">construction</a> starts from finite probability
+        measures. Here the starting point is a candidate law on distributions.
+        We can always add an independent Gaussian observation to it. Its
+        conditional mean is a forecast, even before we know whether the law
+        arises from the lattice model. The issue is to identify its drift from
+        identities tested at the endpoint.
+      </div>
+    </p>
+    <p>
+      The proof first conditions the terminal identity on a finite resolution,
+      then estimates what is lost as the resolution increases. The integral in
+      <class style="font-style: normal">(<a href="#budget">2.5</a>)</class> pays for tests on a growing
+      space of modes. The comparison in Section <a href="#comparison">3</a> uses this
+      estimate on paths. The <a href="abelian-higgs-ds.html#nonunique">constant connection example</a> and the
+      <a href="abelian-higgs-ds.html#criterion">pressure criterion</a> address separate questions on the full
+      space.
+    </p>
+    <h2 id="auto-2"><a id="classes"></a>1<span style="margin-left: 1em"></span>Which equations determine the
+    law?<span style="margin-left: 1em"></span></h2>
+    <p>
+      Fix \(e \ne 0\), \(\lambda > 0\) and \(\rho \in \mathbb{R}\). We use the
+      estimates and definitions in the construction account [<a href="#bib-C">C</a>],
+      denoting its numbered formulas by <a href="abelian-higgs-3d.html#terminalDS">C(11.3)</a> and so on. We
+      keep its link action, mass matching and one joint observation. Write
+      \(\Theta = (A, \phi)\), representing the charged scalar by two real
+      components. The metric is real, with volume measure, and \(K =
+      \text{diag} (- \Delta, 1 - \Delta)\). On a torus we work on the
+      transverse, zero-mean link space and all scalar modes. On
+      \(\mathbb{R}^3\) require \(\text{div} A = 0\).
+    </p>
+    <p>
+      Let \(g\) be a smooth cylinder on smooth tests, with derivatives of
+      polynomial growth. Use Schwartz tests on the full space. The terminal
+      equation for a law \(\nu\) is
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ds"></a>\(\displaystyle \lim_{k \to \infty}
+        \mathbb{E}_{\nu} [g (\Theta) \langle h, \mathcal{P}_k
+(\Theta)
+        \rangle] =\mathbb{E}_{\nu}  [g (\Theta) \langle Kh, \Theta \rangle
+        -
+\mathrm{D}_h g (\Theta)] . \)</td>
+        <td align="right">(1.1)</td>
+      </tr>
+    </table>
+    <p>
+      Here \(h\) is a smooth physical pair on the torus. On the full space its
+      components are a compact smooth curl and a compact smooth scalar
+      variation. The force \(\mathcal{P}_k\) is the specific polynomial <a
+      href="abelian-higgs-3d.html#normal">C(11.2)</a> with the bridge noise integrated out. On transverse
+      full-space inputs the link multiplier uses the smooth scalar extension
+      through zero as in <a href="abelian-higgs-3d.html#terminalDS">C(11.3)</a>. The local version conditions
+      both sides on the open exterior of a cube containing the variation
+      strictly inside. In the ordinary version put \((a, u) = T_k  (A,
+      \phi)\), where \(T_k = \tau (- \Delta / k^2)\) is the common smooth
+      cutoff of <a href="abelian-higgs-3d.html#ordinary">C(16.1)</a>. Replace \(\mathcal{P}_k\) in <class
+      style="font-style: normal">(<a href="#ds">1.1</a>)</class> by
+    </p>
+    <center>
+      \(\displaystyle \mathfrak{F}_k (\Theta) = \left( \begin{array}{c}
+  - e
+      \text{Im} (\bar{u} \nabla u) - e^2 |u|^2 a - c_A (k) a\\
+  2 \mathrm{i}
+      e \hspace{0.17em} a \cdot \nabla u - e^2 |a|^2 u - \lambda
+  |u|^2 u -
+      c_s (k) u
+\end{array} \right) .\)
+    </center>
+    <p>
+      Use <em>both</em> output constants of <a href="abelian-higgs-3d.html#ordinarymass">C(16.2)</a>, with finite
+      parts specified in <a href="abelian-higgs-3d.html#outputflow">C(16.6)</a>&ndash;<a href="abelian-higgs-3d.html#outputconstants">C(16.8)</a>. No
+      new constant is chosen for a candidate law. The first subtraction
+      corrects a smoothed current and does not change the gauge energy.
+    </p>
+    <p>
+      There are three separate issues.
+    </p>
+    <ol>
+      <li>
+        <p>
+          On a fixed torus, uniqueness of one UV approximation does not by
+          itself identify an arbitrary solution of <class style="font-style: normal">(<a href="#ds">1.1</a>)</class>.
+          Sections <a href="#observations">2</a> and <a href="#comparison">3</a> give a sufficient
+          condition on such a solution. It only uses finite dimensional
+          observations of the law.
+        </p>
+      </li>
+      <li>
+        <p>
+          On \(\mathbb{R}^3\), local variations cannot prescribe the constant
+          part of a Coulomb connection. Section <a href="#sectors">4</a> checks this
+          directly for the renormalized forces, including ordinary
+          mollification and conditioning.
+        </p>
+      </li>
+      <li>
+        <p>
+          In the class of the construction the infrared condition is
+        </p>
+        <table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="maxwell"></a>\(\displaystyle \mathbb{E}_{\nu}
+            e^{\langle b, A \rangle} \leqslant \exp \left(
+            \tfrac{1}{2}
+\langle b, (- \Delta)^{- 1} \Pi b \rangle \right)
+            \)</td>
+            <td align="right">(1.2)</td>
+          </tr>
+        </table>
+        <p>
+          for every real Schwartz vector \(b\), with \(\Pi\) the transverse
+          projection. The preceding ambiguity is absent. In Section <a href="#response">5</a>
+          we test uniqueness of the periodic accumulation laws in this class
+          by a family of bounded sources.
+        </p>
+      </li>
+    </ol>
+    <h2 id="auto-3"><a id="observations"></a>2<span style="margin-left: 1em"></span>Reconstruction from terminal
+    tests<span style="margin-left: 1em"></span></h2>
+    <p>
+      Work on a fixed torus of side \(L\). Use logarithmic time \(t\), \(k =
+      e^t\), and <a href="abelian-higgs-3d.html#split">C(3.1)</a>&ndash;<a href="abelian-higgs-3d.html#profile">C(3.2)</a> in the
+      continuum. Denote the free covariance by \(C = K^{- 1}\) and the
+      observation precision by \(r_t\). Write
+    </p>
+    <center>
+      \(\displaystyle S_t = (K + r_t)^{- 1}, \quad J_t = S_t r_t, \quad Q_t =
+      C - S_t, \quad
+\Gamma_t = \dot{Q}_t = S_t  \dot{r}_t S_t, \quad \sigma_t
+      = S_t 
+\sqrt{\dot{r}_t} .\)
+    </center>
+    <p>
+      All these operators commute. The active space \(E_t = \text{Ran} Q_t\)
+      is finite dimensional and increasing. Denote its orthogonal projection
+      by \(\pi_t\). Condition on a fresh endpoint of law \(\nu\) and construct
+      the joint observation with independent Brownian noise \(\mathcal{B}\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="bridge"></a>\(\displaystyle j_t = r_t \Theta +
+        \int_{- \infty}^t \sqrt{\dot{r}_u} \mathrm{d}
+\mathcal{B}_u, \qquad
+        X_t = S_t j_t = J_t \Theta + \xi_t . \)</td>
+        <td align="right">(2.1)</td>
+      </tr>
+    </table>
+    <p>
+      Expectation given the observations through \(t\) is \(\mathbb{E}_t\).
+      For \(u \leqslant t\) the covariance of \(\xi_u, \xi_t\) is \(J_u S_t\).
+      The free endpoint gives the independent-increment Gaussian path with
+      covariance \(Q_t\) at time \(t\). Conditioning the free path up to \(t\)
+      on \(X_t\) gives the same backward bridge for every prior, by the
+      Gaussian likelihood for \(j\).
+    </p>
+    <p>
+      Use the continuum torus polynomial \(U_t\) of <a href="abelian-higgs-3d.html#rec">C(4.1)</a>
+      through order \(240\), ignoring constants, and \(P_t = - \mathrm{D}
+      U_t\). All derivatives before restriction use the convention of [<a
+      href="#bib-C">C</a>]. Thus \(\mathcal{P}_k (\theta) =\mathbb{E}_{\xi} P_t  (J_t
+      \theta + \xi_t)\). Define the density \(\rho_t\) of \(X_t\) relative to
+      \(\gamma_{Q_t}\) on \(E_t\). Completing the square gives, with \(x \in
+      E_t\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="score"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \rho_t (x) & = \det_{E_t} (I + Cr_t)^{1 / 2} \exp \left( -
+        \tfrac{1}{2}
+  \langle x, S_t^{- 1} x \rangle \right)\\
+  & \quad
+        \times \int \exp \left( \langle S_t^{- 1} x, \theta \rangle -
+ 
+        \tfrac{1}{2} \langle \theta, r_t \theta \rangle \right) \nu
+        (\mathrm{d}
+  \theta),\\
+  f_t (x) & = \mathrm{D}_{E_t} \log \rho_t
+        (x) = \pi_t S_t^{- 1} 
+  (\mathbb{E}[\Theta \mid X_t = x] - x)
+        .
+\end{array} \)</td>
+        <td align="right">(2.2)</td>
+      </tr>
+    </table>
+    <p>
+      Only the active components enter the integral. The prefactor is the
+      reciprocal of the free integral at zero source. The density is smooth
+      and positive there because \(r_t\) is strictly positive on these
+      finitely many components. Its value at \(X_t\) is also the density on
+      paths through \(t\). This argument works if the endpoint law is singular
+      to the free field.
+    </p>
+    <p>
+      Here and below candidate laws on distributions have all finite moments
+      on each smooth test. Conditional centring and the product rule give on
+      finite intervals
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="drift"></a>\(\displaystyle \mathrm{d} X_t = \Gamma_t
+        f_t (X_t) \mathrm{d} t + \sigma_t \mathrm{d} W_t,
+\qquad B_t =
+        \Gamma_t  (f_t (X_t) - P_t (X_t)) . \)</td>
+        <td align="right">(2.3)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed \(j\) has observed drift \(\dot{r}_t \mathbb{E}_t \Theta\). Its
+      centred part has deterministic bracket \(\dot{r}_t \mathrm{d} t\), with
+      independent noise allowed on inactive modes. This retains the full mixed
+      posterior covariance in the derivative of the forecast. One can measure
+      \(B_t\) using only conditional regression of the joint field, as \(S_t 
+      \dot{r}_t  (\mathbb{E}_t \Theta - X_t) - \Gamma_t P_t (X_t)\).
+    </p>
+    <p>
+      For \(1 \leqslant p < \infty\) put \([Y]_p = (\mathbb{E}
+      \int_{\mathbb{T}_L^3} |Y (x) |^p \mathrm{d} x)^{1 / p}\). We use the
+      following two bounds at \(k \geqslant k_0\),
+    </p>
+    <center>
+      <a id="mom"></a><a id="budget"></a>\(\displaystyle \begin{array}{rl}
+  {}[X_{\log
+      k}]_p & \leqslant C_{p, L}  \sqrt{k}  \quad \text{for all finite
+  } p,
+      \hspace{3cm}   \text{(2.4)} \\
+  \int_{k_0}^{\infty} k^{3 / 2} [B_{\log
+      k}]_q \hspace{0.17em}
+  \frac{\mathrm{d} k}{k} & < \infty \qquad
+      \text{for some } q > 2.
+  \hspace{3cm}   \text{(2.5)} 
+\end{array}\)
+    </center>
+    <p>
+      The second condition allows, for example, decay of the drift error as
+      \(k^{- 3 / 2 - \epsilon}\). It imposes no smallness on the drift at low
+      resolution. It is an extra UV hypothesis. We do not deduce it from fixed
+      cylinder identities.
+    </p>
+    <div class="key-result">
+      <div class="theorem">
+        <p style="margin-top: 1em; margin-bottom: 1em">
+          <strong class="enunciation-name">Theorem <class style="font-style: normal">2.1</class>. </strong><i><class
+          style="font-style: normal"><strong>(Fixed-volume uniqueness) </strong></class><a id="torus"></a>
+          Among laws on the prescribed torus slice satisfying <class style="font-style: normal">(<a
+          href="#mom">2.4</a>)</class> and <class style="font-style: normal">(<a href="#budget">2.5</a>)</class>,
+          equation <class style="font-style: normal">(<a href="#ds">1.1</a>)</class> determines exactly
+          one law, the UV limit \(\mu_L\) of [<a href="#bib-C">C</a>]. The same result
+          holds if one assumes only the ordinarily mollified version of <class
+          style="font-style: normal">(<a href="#ds">1.1</a>)</class>, with the same two bounds. Neither
+          a density at the endpoint nor a preassigned innovation is
+          required.</i>
+        </p>
+      </div>
+    </div>
+    <p>
+      We first prove a general reconstruction estimate. The key distinction is
+      between a fixed test in <class style="font-style: normal">(<a href="#ds">1.1</a>)</class> and an
+      arbitrary test of all modes visible at the current resolution.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">2.2</class>. </strong><i><a id="reconstruct"></a>Under
+        the assumptions of Theorem <a href="#torus">2.1</a>, writing \(R_t = f_t (X_t)
+        - \pi_t P_t (X_t)\), one has for \(k \geqslant k_0\)</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="residual"></a>\(\displaystyle [R_t]_2 \leqslant C_L 
+          \left( k^{- 19} + \int_k^{\infty} v^{3 / 2} [B_{\log
+v}]_q
+          \hspace{0.17em} \frac{\mathrm{d} v}{v} \right) . \)</td>
+          <td align="right">(2.6)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>In particular the entire visible score error tends to zero.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Fix \(t\) and \(h \in E_t\). First let
+      \(g\) be a smooth compactly supported function of \(X_t\). We claim that
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="weak"></a>\(\displaystyle \lim_{u \to \infty}
+        \mathbb{E} [g (X_t) \langle h, P_u (X_u) \rangle]
+=\mathbb{E} [g (X_t)
+        \langle h, f_t (X_t) \rangle] . \)</td>
+        <td align="right">(2.7)</td>
+      </tr>
+    </table>
+    <p>
+      To use the terminal equation, decorrelate \(\xi_u\) from \(\xi_t\)
+      conditionally on \(\Theta\). Interpolate their cross covariance linearly
+      from \(0\) to \(J_t S_u\), leaving the two variances fixed.
+      Differentiating the joint Gaussian integral pairs one derivative of
+      \(g\) with one of \(P_u\) against this cross covariance. This follows by
+      differentiating the Gaussian characteristic function and then by smooth
+      approximation. There are only \(\dim E_t\) directions in this pairing.
+      For \(v = e^u\) the image of each fixed basis direction under \(S_u
+      J_t\) has supremum norm \(O_t (v^{- 2})\).
+    </p>
+    <p>
+      Here are the derivative estimates. <a href="abelian-higgs-3d.html#monomial">C(4.7)</a> gives absolute
+      multilinear kernel masses bounded, for arity \(j\) and loop number
+      \(l\), by \(Cv^{3 - j - l} \log^c (2 + v)\) with no logarithm at \(l =
+      0\). Each input is restricted to a fixed multiple of the \(v\)-band.
+      After differentiation, the remaining \(j - 1\) inputs cost \(O
+      (\sqrt{v})\) each by <class style="font-style: normal">(<a href="#mom">2.4</a>)</class>. Use
+      translation of the space variable under the displacement integrals and
+      H&ouml;lder in probability and space. At loop zero \(j \geqslant 2\) and
+      otherwise \(l \geqslant 1\). Consequently
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="slot"></a>\(\displaystyle [\mathrm{D} P_u (X_u)
+        H]_2 \leqslant C_L v^{3 / 2} [H]_q \)</td>
+        <td align="right">(2.8)</td>
+      </tr>
+    </table>
+    <p>
+      for any random direction in the band, allowing all dependence. The
+      interpolation leaves the marginal of \(X_u\) unchanged. The error on
+      decorrelation is therefore \(O_{t, g, h} (v^{- 1 / 2})\).
+    </p>
+    <p>
+      After decorrelation apply <class style="font-style: normal">(<a href="#ds">1.1</a>)</class> to
+      the fixed cylinder \(\bar{g} (\theta) =\mathbb{E}_{\xi} g (J_t \theta +
+      \xi_t)\). This gives \(\mathbb{E} [g (X_t) \langle Kh, \Theta \rangle -
+      \mathrm{D}_{J_t h} g (X_t)]\). By Gaussian integration by parts in
+      \(\xi_t\) the second term before its minus sign is \(\mathbb{E} [g (X_t)
+      \langle h, j_t - r_t \Theta \rangle]\). This proves <class style="font-style: normal">(<a
+      href="#weak">2.7</a>)</class> by <class style="font-style: normal">(<a href="#score">2.2</a>)</class>.
+    </p>
+    <p>
+      For \(u \geqslant t\), It&ocirc;'s formula on the finite active band
+      gives the drift of \(P_u (X_u)\) as
+    </p>
+    <center>
+      \(\displaystyle \mathcal{L} (P_u) (X_u) + \mathrm{D} P_u (X_u) B_u,
+      \qquad \mathcal{L} (P) =
+\dot{P} + \tfrac{1}{2} \text{Tr} (\Gamma
+      \mathrm{D}^2 P) + \mathrm{D} P
+\hspace{0.17em} \Gamma P.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      On each finite interval one can work in the band at its right endpoint.
+      The moments there justify conditional expectation. The first term costs
+      \(C_L v^{- 19}\) in \([\hspace{0.17em} \cdot \hspace{0.17em}]_2\) by <a
+      href="abelian-higgs-3d.html#defP">C(4.8)</a>, using the multilinear count with <class style="font-style: normal">(<a
+      href="#mom">2.4</a>)</class> on the product of space and probability. The
+      second is bounded by <class style="font-style: normal">(<a href="#slot">2.8</a>)</class>. By <class
+      style="font-style: normal">(<a href="#budget">2.5</a>)</class> the drift is integrable. Thus \(\pi_t
+      \mathbb{E}_t P_u (X_u)\) has a strong \(L^2\) limit. It depends only on
+      \(X_t\), since the posterior and the future observation conditional on
+      the past do. Identity <class style="font-style: normal">(<a href="#weak">2.7</a>)</class>
+      identifies this limit with \(f_t (X_t)\). Subtract the initial
+      polynomial and use conditional contraction. This gives <class style="font-style: normal">(<a
+      href="#residual">2.6</a>)</class>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h3 id="auto-4"><a id="ord"></a>2.1<span style="margin-left: 1em"></span>Starting from the ordinary
+    force<span style="margin-left: 1em"></span></h3>
+    <p>
+      We justify the same reconstruction when the only terminal identity
+      assumed uses <a href="abelian-higgs-3d.html#ordinary">C(16.1)</a>. No conditional force estimate for the
+      candidate is used. Put \(w = \log \kappa\). Let \(L_w (x)\) be the sum
+      of the two bare forces on the inputs \(Rx\) of <a href="abelian-higgs-3d.html#premoll">C(16.5)</a>,
+      with the linear subtractions \((b_2 + b_4) Rx\) of <a href="abelian-higgs-3d.html#outputflow">C(16.6)</a>&ndash;<a
+      href="abelian-higgs-3d.html#outputconstants">C(16.8)</a>. Denote the transported difference of <a href="abelian-higgs-3d.html#outputflow">C(16.6)</a>
+      by \(\mathcal{D}_u\), so \(\mathcal{D}_w = L_w - P_w\). The
+      deterministic coefficient bounds <a href="abelian-higgs-3d.html#outgainbound">C(16.9)</a> apply
+      independently of the endpoint law.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">2.3</class>. </strong><i><a id="ordlemma"></a>Under
+        <class style="font-style: normal">(<a href="#mom">2.4</a>)</class> and <class style="font-style: normal">(<a href="#budget">2.5</a>)</class>,
+        for each fixed \(t\) and every smooth physical \(h\),</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \|\mathbb{E}_t \langle h, \mathcal{D}_w (X_w)
+          \rangle \|_{L^2} \longrightarrow
+0.\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>Thus <class style="font-style: normal">(<a href="#weak">2.7</a>)</class> and <class style="font-style: normal">(<a
+        href="#residual">2.6</a>)</class> also hold starting from the ordinarily
+        mollified version of <class style="font-style: normal">(<a href="#ds">1.1</a>)</class>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>By conditional contraction we can
+      increase the fixed starting time to at least \(\log k_0\). Apply
+      It&ocirc;'s formula between that time and \(w\). The initial term goes
+      to zero by <a href="abelian-higgs-3d.html#outgainbound">C(16.9)</a>. At radius \(v = e^u\), <a href="abelian-higgs-3d.html#outdrift">C(16.11)</a>
+      is an algebraic identity with the last drift term replaced by
+      \(\mathrm{D} \mathcal{D}_u (X_u) B_u\). The omitted orders cost
+    </p>
+    <center>
+      \(\displaystyle C_L  (v / \kappa)^{3 / 4} v^{- 19} \log^a (2 + \kappa)\)
+    </center>
+    <p>
+      in \([\hspace{0.17em} \cdot \hspace{0.17em}]_2\) by the count of <a
+      href="abelian-higgs-3d.html#defP">C(4.8)</a> with <class style="font-style: normal">(<a href="#mom">2.4</a>)</class>. At order
+      \(n\) the derivative term costs
+    </p>
+    <center>
+      \(\displaystyle C_L  (v / \kappa)^{3 / 4} v^{2 - n / 2} \log^{a_n} (2 +
+      \kappa) [B_u]_q,\)
+    </center>
+    <p>
+      by the same slot estimate as <class style="font-style: normal">(<a href="#slot">2.8</a>)</class>.
+      At \(n = 1\) there is no logarithm. At \(n \geqslant 2\) the factor \((v
+      / \kappa)^{3 / 4} \log^{a_n} (2 + \kappa)\) is bounded by \(C \log^{a_n}
+      (2 + v)\) for \(1 \leqslant v \leqslant \kappa\), absorbed by the extra
+      half power of \(v\). All terms tend to zero at fixed \(v\). Their norms
+      are dominated in logarithmic time by an integrable function by <class
+      style="font-style: normal">(<a href="#budget">2.5</a>)</class>. The martingale term disappears on
+      conditioning. This proves the first claim.
+    </p>
+    <p style="margin-bottom: 1em">
+      Consequently \(L_w\) can replace \(P_w\) on the left of <class style="font-style: normal">(<a
+      href="#weak">2.7</a>)</class>. Decorrelation there works identically. Indeed
+      the bare forces are quadratic with one derivative and cubic without
+      derivatives, \(\|R\|\) is bounded on the band and \(|b_2 | + |b_4 |
+      \leqslant C \kappa\). Thus their differentiated slots still cost at most
+      \(C_L \kappa^{3 / 2}\). After decorrelation the contractions <a href="abelian-higgs-3d.html#outputconstants">C(16.8)</a>
+      give exactly the ordinary force up to the rapidly small finite-volume
+      variance error in that formula. Indeed the error coefficient is \(O_J
+      (\kappa (1 + \kappa L)^{- J})\) and the smoothed field costs \(O_L
+      (\sqrt{\kappa})\) by \(RJ_w = T_{\kappa}\) and conditional Jensen. This
+      uses only independent Gaussian noise. Testing the ordinary equation on
+      \(\bar{g}\) now proves <class style="font-style: normal">(<a href="#weak">2.7</a>)</class>. The
+      rest of the reconstruction is unchanged.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-5"><a id="comparison"></a>3<span style="margin-left: 1em"></span>Comparison on a convex set of free
+    paths<span style="margin-left: 1em"></span></h2>
+    <p>
+      A small gradient error in the growing space \(E_t\) need not imply a
+      small discrepancy of measures with a nonconvex potential. We use a
+      change of variables before estimating the gradient. Its starting radius
+      will stay fixed while the terminal radius tends to infinity.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">3.1</class>. </strong><i><a
+        id="fisher"></a>Let two torus priors satisfy <class style="font-style: normal">(<a href="#mom">2.4</a>)</class>.
+        If for both of them \([R_b]_2\) tends to zero along a common sequence
+        \(b \to \infty\), the priors coincide.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Write \(\beta = 3 / 5\), \(a = \log A\),
+      \(b > a\), taking \(A\) sufficiently large depending on the fixed
+      parameters. Let \(Y\) on \([a, b]\) have free law \(\gamma\) with
+      initial covariance \(Q_a\) and independent increments \(\sigma_t
+      \mathrm{d} W_t\). Set
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="transform"></a>\(\displaystyle \mathcal{O}_{a, b} = \{ Y
+        : \sup_{a \leqslant t \leqslant b} e^{- \beta t}
+\|Y_t \|_{\infty}
+        \leqslant 1 \}, \qquad X_t = Y_t + \int_a^t \Gamma_u P_u
+(X_u)
+        \mathrm{d} u. \)</td>
+        <td align="right">(3.1)</td>
+      </tr>
+    </table>
+    <p>
+      Use a smooth global truncation of the vector field outside
+      \(\|x\|_{\infty} \leqslant 3 e^{\beta t}\) for each finite \(b\), so the
+      change of variables is invertible. For instance cut off in the ambient
+      \(E_b\) Euclidean norm beyond \(4 L^{3 / 2} e^{\beta b}\). The cutoff
+      does not enter calculations on \(\mathcal{O}_{a, b}\).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-6"></a>
+      </div>
+      <h5>The path and its derivative.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        For \(k = e^t\), \(\|x\|_{\infty} \leqslant 2 k^{\beta}\) and \(x \in
+        E_t\), <a href="abelian-higgs-3d.html#monomial">C(4.7)</a> and the kernel bound for \(\Gamma\) give
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="tangent"></a>\(\displaystyle \begin{array}{rl}
+  \|
+        \Gamma_t P_t (x)\|_{\infty} & \leqslant Ck^{2 \beta - 1},\\
+  \|
+        \Gamma_t \mathrm{D} P_t (x) h\|_2 & \leqslant Ck^{\beta - 1} \|h\|_2
+ 
+        \qquad (h \in E_t) .
+\end{array} \)</td>
+        <td align="right">(3.2)</td>
+      </tr>
+    </table>
+    <p>
+      The second estimate uses the \(L^2\) norm in one slot under the absolute
+      displacement kernels. The largest tree term has two force inputs before
+      differentiation. Loop terms gain at least \(k^{- 1}\) up to logarithms
+      in the derivative after applying \(\Gamma\). The output is in \(E_t\).
+      By a first exit argument the path on \(\mathcal{O}_{a, b}\) stays within
+      \(2 k^{\beta}\), since the integrated drift is at most \(Ck^{2 \beta -
+      1} \leqslant k^{\beta} / 2\) for large \(A\).
+    </p>
+    <p>
+      A Cameron&ndash;Martin direction \(H\) of \(Y\) is the image of a
+      deterministic initial coordinate and a square integrable white noise
+      control. Evaluation at \(t\) has norm \(\|Q_t \|^{1 / 2} \leqslant
+      \|C\|^{1 / 2}\) from this Hilbert space to spatial \(L^2\). The
+      derivative \(Z\) of the transformed path satisfies
+    </p>
+    <center>
+      \(\displaystyle Z_t = H_t + \int_a^t \Gamma_u \mathrm{D} P_u (X_u) Z_u
+      \mathrm{d} u.\)
+    </center>
+    <p>
+      It stays in \(E_t\). Since \(\int_a^{\infty} e^{(\beta - 1) u}
+      \mathrm{d} u\) is finite, Gronwall gives
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="cm"></a>\(\displaystyle \|Z_b \|_2 \leqslant C_L
+        \|H\|_{\text{CM}} \)</td>
+        <td align="right">(3.3)</td>
+      </tr>
+    </table>
+    <p>
+      on \(\mathcal{O}_{a, b}\) uniformly in \(b\).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-7"></a>
+      </div>
+      <h5>Probability of the restriction.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Under either candidate the original observed path satisfies
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="exit"></a>\(\displaystyle \mathbb{P}_{\nu} 
+        (\sup_{t \geqslant a} e^{- \beta t} \|X_t \|_{\infty} > 1 /
+2) = o_A
+        (1) . \)</td>
+        <td align="right">(3.4)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed, on a dyadic interval \(l \leqslant k \leqslant 2 l\) write the
+      signal as a multiplier of \(J_{\log (4 l)} \Theta\). The quotient of the
+      two \(J\) symbols has bounded kernel mass by smoothness in units of
+      \(l\), with the scalar extension on transverse inputs. The denominator
+      is bounded away from zero on the smaller band. Conditional Jensen in
+      <class style="font-style: normal">(<a href="#bridge">2.1</a>)</class> and Bernstein give an \(L^p\)
+      bound \(C_{p, L} l^{1 / 2 + 3 / p}\) on the supremum in space and time
+      of the signal. For the noise use the same construction with an
+      independent free endpoint. The resulting free path is a martingale with
+      site variance at most \(C_L l\) on this interval. Use Doob at a site,
+      integrate in space and use Bernstein, then subtract the free signal,
+      already estimated in the same manner. Summing over dyadic intervals with
+      \(3 / p < \beta - 1 / 2\) proves <class style="font-style: normal">(<a href="#exit">3.4</a>)</class>.
+      For an observed path with the displayed supremum at most \(1 / 2\),
+      subtracting the drift in <class style="font-style: normal">(<a href="#transform">3.1</a>)</class> gives
+      a path in \(\mathcal{O}_{a, b}\) by <class style="font-style: normal">(<a href="#tangent">3.2</a>)</class>.
+      Thus the image of the restriction has candidate probability at least \(1
+      - o_A (1)\) uniformly in \(b\).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-8"></a>
+      </div>
+      <h5>The likelihood.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Put \(\mathcal{H}_t = \dot{U}_t + \tfrac{1}{2} \text{Tr} (\Gamma_t
+        \mathrm{D}^2 U_t)
+- \tfrac{1}{2} \langle \mathrm{D} U_t, \Gamma_t
+        \mathrm{D} U_t \rangle\). On the restricted paths, the density of the
+        candidate, pulled back to \(Y\), relative to \(\gamma\), is
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="factor"></a>\(\displaystyle \begin{array}{rl}
+  W_{a,
+        b} (Y) H_b (Y)^2, \qquad W_{a, b} & = \exp \left( - U_a (Y_a) -
+ 
+        \int_a^b (\mathcal{H}_t (X_t) -\mathcal{H}_t (0)) \mathrm{d} t
+        \right),\\
+  H_b & = \left( \rho_b (X_b) \exp \left( U_b (X_b) -
+        \int_a^b \mathcal{H}_t
+  (0) \mathrm{d} t \right) \right)^{1 / 2}
+        .
+\end{array} \)</td>
+        <td align="right">(3.5)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed the transformed free law relative to the free law has log density
+      \(U_a (X_a) - U_b (X_b) + \int_a^b \mathcal{H}_t (X_t) \mathrm{d} t\)
+      there, by the stochastic exponential with control \(\sigma_t^{\ast}
+      P_t\) and It&ocirc;'s formula. The finite interval truncation bounds the
+      control, and one may stop on leaving the larger region where the cutoff
+      is inactive. Divide the candidate density <class style="font-style: normal">(<a href="#score">2.2</a>)</class>
+      by this density and use the inverse transformation. In particular
+      \(W_{a, b}\) is the same for both candidates. On \(\mathcal{O}_{a, b}\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="weights"></a>\(\displaystyle 0 < c_{A, L} \leqslant
+        W_{a, b} \leqslant C_{A, L} < \infty . \)</td>
+        <td align="right">(3.6)</td>
+      </tr>
+    </table>
+    <p>
+      The starting polynomial is bounded on a fixed compact set and <a href="abelian-higgs-3d.html#defP">C(4.8)</a>
+      gives the integrable bound \(CL^3 k^{- 18}\) on the centred integrand.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-9"></a>
+      </div>
+      <h5>Gaussian comparison.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        For the restriction of the Gaussian law \(\gamma_{\mathcal{O}} =
+        \gamma (\cdot \mid \mathcal{O}_{a, b})\),
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="poincare"></a>\(\displaystyle
+        \text{Var}_{\gamma_{\mathcal{O}}} H_b
+        \leqslant
+\mathbb{E}_{\gamma_{\mathcal{O}}} \| \mathrm{D}_{\text{CM}}
+        H_b \|^2 . \)</td>
+        <td align="right">(3.7)</td>
+      </tr>
+    </table>
+    <p>
+      Here the conditioning is on a convex set of the free path. For
+      completeness, in finite dimensions the Gaussian Poincar&eacute;
+      inequality on a convex set has constant one, as in [<a href="#bib-PW">PW</a>].
+      One can also approximate the indicator by the exponential of minus a
+      smooth convex penalty tending to zero inside and to infinity outside.
+      Use regularized squared distance times an increasing constant. For the
+      total negative log density \(V\) the Hessian is at least the identity.
+      The diffusion with generator \(\Delta - \mathrm{D} V \cdot \mathrm{D}\)
+      contracts gradients by \(e^{- t}\) by differentiation of the flow.
+      Integrating twice the squared gradient along this semigroup gives the
+      variance bound. Convergence to the mean for bounded Lipschitz tests
+      follows from the same contraction against a stationary copy. Pass to the
+      penalty limit.
+    </p>
+    <p>
+      To see <class style="font-style: normal">(<a href="#poincare">3.7</a>)</class> directly, on nested time
+      grids including \(a, b\) interpolate \(Y\) linearly in \(E_b\), impose
+      the bounds only on the sampled path values and evaluate the truncated
+      integral equation on this interpolant. The restriction is convex in
+      independent Gaussian coordinates. In applying the finite dimensional
+      inequality, extend \(H_b\) smoothly with a cutoff in the terminal value
+      beyond the possible terminal norms for this fixed \(a, b\). The
+      quantities on the grids are uniformly bounded there since the vector
+      field is truncated, the initial and final values are bounded and \(b\)
+      is fixed. Between grid points the interpolant can leave \(E_t\). Use the
+      polynomials on the whole ambient \(E_b\) there. We need no uniform band
+      estimate on the interpolants. For the derivatives the interpolated
+      evaluation operators on the common Cameron&ndash;Martin space converge
+      uniformly in operator norm to the true evaluations. Indeed their
+      increments have squared norm at most \(\|Q_t - Q_s \|\) for \(s
+      \leqslant t\). The derivative integral equation then gives convergence
+      in operator norm for the terminal derivative, by boundedness and
+      continuity of the truncated first derivative. On the grid the
+      Cameron&ndash;Martin gradient norm is exactly the Euclidean gradient
+      norm in independent standard coordinates on the span of the evaluations.
+      The events decrease to \(\mathcal{O}_{a, b}\), of positive probability
+      by the finite dimensional continuous Gaussian path law. Dominated
+      convergence proves <class style="font-style: normal">(<a href="#poincare">3.7</a>)</class>. This
+      argument uses <class style="font-style: normal">(<a href="#cm">3.3</a>)</class> only on the
+      limiting restricted paths.
+    </p>
+    <p>
+      By <class style="font-style: normal">(<a href="#score">2.2</a>)</class> and <class style="font-style: normal">(<a href="#cm">3.3</a>)</class>,
+      \(\| \mathrm{D}_{\text{CM}} H_b \| \leqslant C_L H_b \|R_b \|_2\) on
+      this set, evaluating \(R_b\) at \(X_b (Y)\). Hence <class style="font-style: normal">(<a
+      href="#factor">3.5</a>)</class>&ndash;<class style="font-style: normal">(<a href="#poincare">3.7</a>)</class>
+      give
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="var"></a>\(\displaystyle \int_{\mathcal{O}_{a, b}}
+        (H_b -\mathbb{E}_{\gamma_{\mathcal{O}}} H_b)^2
+\mathrm{d} \gamma
+        \leqslant C_{A, L} [R_b]_2^2 . \)</td>
+        <td align="right">(3.8)</td>
+      </tr>
+    </table>
+    <p>
+      The score on the right is measured under the candidate. The integral of
+      \(H_b^2\) over the set is at most \(c_{A, L}^{- 1}\). By
+      Cauchy&ndash;Schwarz replacing \(H_b^2\) in <class style="font-style: normal">(<a href="#factor">3.5</a>)</class>
+      by the square of its conditional mean costs at most \(C_{A, L} [R_b]_2\)
+      in \(L^1 (\gamma)\) on the set.
+    </p>
+    <p style="margin-bottom: 1em">
+      For large fixed \(A\) the restricted candidate mass is at least \(1 /
+      2\). After normalizing, the two restricted laws therefore approach the
+      same probability proportional to \(\textbf{1}_{\mathcal{O}_{a, b}} W_{a,
+      b} \mathrm{d} \gamma\) along the given sequence, in total variation.
+      Push forward by <class style="font-style: normal">(<a href="#transform">3.1</a>)</class>. The full
+      observed laws at \(b\) differ in total variation by at most \(o_A (1) +
+      o_{b \to \infty ; A, L} (1)\). For any finite family of Fourier
+      coordinates, \(X_b\) converges in probability on those coordinates to
+      \(\Theta\) by <class style="font-style: normal">(<a href="#bridge">2.1</a>)</class>. First let \(b\)
+      increase and then \(A\). Equality on the resulting cylinders determines
+      the law.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof of Theorem <a href="#torus">2.1</a>. </strong>Lemmas <a
+      href="#reconstruct">2.2</a> and <a href="#ordlemma">2.3</a> together with Proposition <a href="#fisher">3.1</a>
+      prove at most one. For the constructed \(\mu_L\) use <a href="abelian-higgs-3d.html#drift">C(9.1)</a>
+      and <a href="abelian-higgs-3d.html#terminalDS">C(11.3)</a>. By <a href="abelian-higgs-3d.html#trans">C(8.8)</a> in the limit, the
+      projected force in <class style="font-style: normal">(<a href="#score">2.2</a>)</class> is the
+      projection of the raw force, with raw error against \(P_t\) bounded in
+      site moments by \(C_p k^{- 8}\). Equivalently pass <a href="abelian-higgs-3d.html#trans">C(8.8)</a>
+      at fixed time by testing against bounded functions of the visible
+      coordinates, using <a href="abelian-higgs-3d.html#joint">C(3.3)</a> and conditional duality. Apply
+      \(\Gamma_t\) before passing to the limit. It kills the missing modes and
+      has kernel mass \(O (k^{- 2})\). Thus \([B_t]_q \leqslant C_{q, L} k^{-
+      10}\), which gives <class style="font-style: normal">(<a href="#budget">2.5</a>)</class>.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The constants in <class style="font-style: normal">(<a href="#weights">3.6</a>)</class> need not stay
+      bounded as \(L\) grows. Moreover the norm of the free covariance on the
+      physical link space grows as \(L^2\). The conclusion of Proposition <a
+      href="#fisher">3.1</a> is a fixed-volume statement.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">3.2</class>. </strong><i><class
+        style="font-style: normal"><strong>(A test using only second moments) </strong></class><a
+        id="subsqrt"></a> Assume <class style="font-style: normal">(<a href="#mom">2.4</a>)</class> and either
+        terminal equation. On the fixed torus uniqueness follows if for some
+        \(\epsilon > 0\)</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle \int_{k_0}^{\infty} k^{3 / 2 + \epsilon} [B_{\log
+          k}]_2 \hspace{0.17em}
+\frac{\mathrm{d} k}{k} < \infty .\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>In particular a bound \([R_{\log k}]_2 = O (k^{1 / 2 - \delta})\)
+        for any \(\delta > 0\) suffices, even if it allows growth.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>First \([B_{\log k}]_4 \leqslant C_L 
+      \sqrt{k}\). Indeed \(S_t  \dot{r}_t\) has a smooth bounded symbol in
+      scale units on the physical blocks, by scalar extension on links. On its
+      support insert \(J_{\log (2 k)}^{- 1} J_{\log (2 k)}\). The new
+      multiplier has bounded kernel mass and one may use conditional
+      contraction twice and <class style="font-style: normal">(<a href="#mom">2.4</a>)</class> to bound
+      the forecast term in <class style="font-style: normal">(<a href="#drift">2.3</a>)</class>. The
+      \(X_t\) term has the same bound and \(\Gamma_t P_t (X_t)\) costs \(O_L
+      (1)\) by <a href="abelian-higgs-3d.html#monomial">C(4.7)</a>. Choose \(2 / (2 + \epsilon) < \theta < 1\)
+      and \(1 / q = \theta / 2 + (1 - \theta) / 4\). Then
+    </p>
+    <center>
+      \(\displaystyle k^{3 / 2} [B_t]_q \leqslant C_L k^{2 - \theta (2 +
+      \epsilon)} (k^{3 / 2 +
+\epsilon} [B_t]_2)^{\theta} .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      H&ouml;lder in logarithmic time gives <class style="font-style: normal">(<a href="#budget">2.5</a>)</class>.
+      Finally \([B_t]_2 \leqslant Ck^{- 2} [R_t]_2\), so take \(\epsilon <
+      \delta\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      There is an equivalent test formulation of the last sufficient bound.
+      Take the supremum of
+    </p>
+    <center>
+      \(\displaystyle | \mathbb{E} [\langle Q_t^{- 1} X_t - P_t (X_t), H (X_t)
+      \rangle - \text{div}
+H (X_t)] |\)
+    </center>
+    <p>
+      over smooth compactly supported vector functions on \(E_t\) with values
+      there and \([H (X_t)]_2 \leqslant 1\). This gives exactly \([R_t]_2\) by
+      finite dimensional integration by parts and density. The divergence here
+      is in field coordinates. In contrast, the exact scale identity with
+      \(f_t\) in place of \(P_t\) holds for every prior by <class style="font-style: normal">(<a
+      href="#score">2.2</a>)</class>.
+    </p>
+    <h2 id="auto-10"><a id="sectors"></a>4<span style="margin-left: 1em"></span>The constant connection on the
+    full space<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let \(\mu\) be a stationary accumulation law from the construction. For
+      \(c \in \mathbb{R}^3\) set
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="twist"></a>\(\displaystyle \mathcal{T}_c (A, \phi)
+        (x) = (A (x) + c, e^{- \mathrm{i} ec \cdot x} \phi
+(x)), \qquad \mu_c
+        = (\mathcal{T}_c)_{\ast} \mu . \)</td>
+        <td align="right">(4.1)</td>
+      </tr>
+    </table>
+    <p>
+      For <class style="font-style: normal">(<a href="#ds">1.1</a>)</class> on transverse fields with a
+      constant component use the smooth scalar extension \(J_A (p) = j (|p|^2
+      / k^2) I\) of <a href="abelian-higgs-3d.html#split">C(3.1)</a>, with \(J_A (0) = I\), in the input of
+      <a href="abelian-higgs-3d.html#normal">C(11.2)</a>. The statement with ordinary mollification below
+      needs no extension convention.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">4.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(Nonuniqueness of the local hierarchy)
+        </strong></class><a id="nonunique"></a> Every \(\mu_c\) is stationary, with the
+        same \(e, \lambda, \rho\), and satisfies <class style="font-style: normal">(<a href="#ds">1.1</a>)</class>.
+        The conditional estimates <a href="abelian-higgs-3d.html#conditionalDS">C(12.19)</a> and <a href="abelian-higgs-3d.html#ordinaryward">C(16.4)</a>
+        hold, including the replacement of the polynomial by the ordinary
+        force <a href="abelian-higgs-3d.html#ordinary">C(16.1)</a> with the original constants. The laws are
+        pairwise singular for distinct \(c\). The laws \((\mu_c + \mu_{- c}) /
+        2\), for example for \(c\) along one ray of distinct positive lengths,
+        give distinct centred stationary solutions. They differ already in
+        scalar correlations. Only \(c = 0\) in this family is compatible with
+        <class style="font-style: normal">(<a href="#maxwell">1.2</a>)</class>.</i>
+      </p>
+    </div>
+    <p>
+      A proof is needed because ordinary smoothing of a phase rotation is
+      different from phase rotation of a smoothed field. We first change the
+      harmonic constraint at the mesh and then remove the cutoffs. The
+      estimates below detail the dependence on that constraint.
+    </p>
+    <h3 id="auto-11">4.1<span style="margin-left: 1em"></span>The tilted harmonic slice<span style="margin-left: 1em"></span></h3>
+    <p>
+      Realise \(\mu\) along \(N, L \to \infty\), using a diagonal sequence for
+      an iterated limit. Choose \(c_L\) with \(ec_L \in (2 \pi / L)
+      \mathbb{Z}^3\) and \(c_L \to c\). The scalar phase in <class style="font-style: normal">(<a
+      href="#twist">4.1</a>)</class> is then periodic. The exact link identity is
+    </p>
+    <center>
+      \(\displaystyle \nabla^{a + c_L}_j  (e^{- \mathrm{i} ec_L \cdot x} u)
+      (x) = e^{- \mathrm{i}
+ec_L \cdot x} \nabla_j^a u (x) .\)
+    </center>
+    <p>
+      The gauge energy is unchanged, as are the radial terms, Lebesgue measure
+      and the divergence constraint. Consequently the image law is exactly <a
+      href="abelian-higgs-3d.html#law">C(2.1)</a> on the affine slice of mean \(c_L\). In particular the
+      scalar mass has not changed. The transformed law is stationary by the
+      global scalar phase symmetry of the original law. The same holds after
+      passage to the limit.
+    </p>
+    <p>
+      Here are useful uniform bounds under these images. The low block of the
+      gauge field gains a bounded constant. Multiplication of the scalar by
+      this phase preserves the moment bound \(C_p  \sqrt{l}\) on each smooth
+      dyadic block of radius \(l \geqslant 1\), including the last mesh block.
+      Indeed after demodulation the multiplier is translated in the frequency
+      cube by the bounded vector \(ec_L\). For \(l\) larger than a fixed
+      multiple of this bound it meets only a bounded number of comparable
+      blocks, using periodic frequency distance at the mesh. Their translated
+      kernel masses stay bounded. The finitely many low blocks are controlled
+      by a fixed enlarged ball. This uses <a href="abelian-higgs-3d.html#blocks">C(9.3)</a> and its
+      full-cube version in the proof of <a href="abelian-higgs-3d.html#meshdual">C(12.14)</a>. For fixed
+      compact smooth tests the phase converges with all derivatives on compact
+      sets. The mesh dual bound <a href="abelian-higgs-3d.html#meshdual">C(12.14)</a> controls the test
+      errors. Equivalently use sampled tests and then sum their rapidly
+      decreasing upper bands. These bounds give convergence on local tests to
+      <class style="font-style: normal">(<a href="#twist">4.1</a>)</class> and uniform integrability of
+      products. They also allow Schwartz tests by spatial truncation.
+    </p>
+    <p>
+      Observe the translated gauge fluctuation \(A - c_L\) and the rotated
+      scalar jointly by <a href="abelian-higgs-3d.html#joint">C(3.3)</a>. Add \(c_L\) to the gauge
+      component of \(X_t\). Thus the link part of the bridge is \(c_L + J_A 
+      (A - c_L) + \xi_t^A\). The fluctuation precision, noise and all
+      \(\Gamma_t\) are unchanged. Evaluate the original force polynomials at
+      this \(X_t\), including their constant link inputs. This is possible
+      because <a href="abelian-higgs-3d.html#rec">C(4.1)</a> differentiates the vertices on all links
+      before restricting the propagator. The bound <a href="abelian-higgs-3d.html#monomial">C(4.7)</a>
+      includes zero external momenta. For \(m = \min (k, N)\) and \(k
+      \geqslant 1\) the dyadic bounds and the independent bridge give
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="shiftbounds"></a>\(\displaystyle \sup_x \|X_t (x)\|_{L^p}
+        \leqslant C_{p, c}  \sqrt{m}, \qquad \sup_x \| \Theta
+(x)\|_{L^p}
+        \leqslant C_{p, c}  \sqrt{N} . \)</td>
+        <td align="right">(4.2)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed use the smooth extensions of \(J_t\) with absolute row mass
+      bounded on the \(m\)-band and sum the lower blocks. The noise variance
+      is at most \(Cm\). Against fixed smooth tests the error \(X_t - \Theta\)
+      costs \(C_{p, c} / k\) for \(k \leqslant N\). On a low annulus of radius
+      \(l \leqslant k\) the signal error multiplier costs \(C (l / k)^2\), the
+      high test bands are rapidly small and the noise has operator standard
+      deviation \(O (1 / k)\). The constant component cancels exactly.
+    </p>
+    <h3 id="auto-12">4.2<span style="margin-left: 1em"></span>Why the output constants stay the same<span
+    style="margin-left: 1em"></span></h3>
+    <p>
+      For the convenience of the reader we give the transfer argument for the
+      force. It avoids applying the centred Maxwell bound to the translated
+      field. In the following formulas \(F_t^D\) is the conditional
+      expectation of the raw negative interaction derivative with the exterior
+      revealed, as in <a href="abelian-higgs-3d.html#pinnedF">C(12.11)</a>. One may omit the exterior
+      throughout. All expectations use the transformed law. Put
+    </p>
+    <center>
+      \(\displaystyle R^D = F^D - P_t (X_t), \qquad V^D = B^D - \Gamma_t P_t
+      (X_t), \qquad B^D = S_t
+\dot{r}_t  (m^D - X_t) .\)
+    </center>
+    <p>
+      In the last formula \(m^D\) is the conditional forecast. Since \(Kc_L =
+      0\) in the link block, \(B^D\) has the form \(\Gamma_t  (Km^D -
+      \eta^D)\), with \(\eta^D\) the projected observation noise. The
+      observation projection here means conditional expectation. On variations
+      supported in \(D\) which preserve the slice, integration by parts gives
+    </p>
+    <center>
+      \(\displaystyle \langle h, Km^D - \eta^D \rangle = \langle h, F^D
+      \rangle .\)
+    </center>
+    <p>
+      The admissible variations and the crossing bonds are unchanged by
+      translation of the affine slice.
+    </p>
+    <p>
+      We spell out the estimates needed to use the interior argument of Lemma
+      12.2 of [<a href="#bib-C">C</a>]. Write \(A_D (Z) = \sup_x d_D (x)^{80} \|Z
+      (x)\|_{L^p}\), \(d_D = \min (1, \text{dist} (\cdot, D^c))\) and \(\tau =
+      m / k\). Without exterior data take \(d_D = 1\). Then
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="shiftpin"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \sup_x \|V^D (x)\|_{L^p} & \leqslant C_{p, c} \tau \sqrt{m},\\
+  A_D
+        (V^D) & \leqslant Ck^{- 2} A_D (R^D) + C_{p, c} \tau m^{- 30},\\
+  A_D
+        (\mathrm{D} P_t (X_t) V^D) & \leqslant Cm^{2 - 1 / 4} A_D (V^D) +
+        C_{p,
+  c} \tau m^{- 25} .
+\end{array} \)</td>
+        <td align="right">(4.3)</td>
+      </tr>
+    </table>
+    <p>
+      For the first line use the band of \(S_t  \dot{r}_t\) on \(\Theta -
+      X_t\) and <class style="font-style: normal">(<a href="#shiftbounds">4.2</a>)</class> with the dyadic sum
+      for \(k \leqslant CN\). Far above the mesh the signal error has row mass
+      \(O (\tau^2)\) and the noise site deviation is \(O (\tau \sqrt{N})\).
+      The polynomial drift costs \(O_p (\tau^2)\). For the second line the
+      kernel localization <a href="abelian-higgs-3d.html#rowcurl">C(12.15)</a> multiplies the scalar row by a
+      cutoff and takes a discrete double curl of a cut off potential for the
+      link row. These tests have zero link mean on every slice. Where \(d_D
+      \geqslant m^{- 1 / 2}\) the discarded rows have arbitrarily many inverse
+      powers of \(m\) through four differences, by the kernel moments. Indeed,
+      for a discarded row \(T'_x\) the term \(\langle T'_x, Km^D \rangle\)
+      uses <a href="abelian-higgs-3d.html#meshdual">C(12.14)</a> with test \(KT'_x\), requiring both \(\|KT'_x
+      \|_1\) and \(\|BKT'_x \|_1\) with \(B = \nabla^{\ast} \nabla\) in the
+      notation of the construction. The remaining pairings use conditional
+      Jensen for the noise and the polynomial site moments, exactly as in <a
+      href="abelian-higgs-3d.html#pinnedV">C(12.13)</a>. Nearer the boundary the first line suffices. For the
+      third line, in every undifferentiated slot restrict first to \(|X_t (x)
+      | / m \leqslant m^{- 1 / 4}\). A tree has at least one such slot, and a
+      loop gives \(m^{- 1}\) up to logarithms. The complementary contribution
+      is rapidly small by <class style="font-style: normal">(<a href="#shiftbounds">4.2</a>)</class> and the
+      first line at higher moments. Transfer of the distance weight uses the
+      same kernel moment of order \(80\) as in <a href="abelian-higgs-3d.html#pinprod">C(12.16)</a>.
+    </p>
+    <p>
+      The terminal Taylor error is \(O_p (N^{- 47})\) by <class style="font-style: normal">(<a
+      href="#shiftbounds">4.2</a>)</class> and the exact phase remainder from Section 5 of
+      [<a href="#bib-C">C</a>]. At a fixed mesh all moments are finite and the
+      observation recovers the endpoint, the constant already being known.
+      Apply It&ocirc;'s formula to \(P_t (X_t)\) and project backwards. <a
+      href="abelian-higgs-3d.html#defP">C(4.8)</a> and <class style="font-style: normal">(<a href="#shiftpin">4.3</a>)</class> give, with
+      \(m = \min (v, N)\) and \(\tau = m / v\) inside the integral,
+    </p>
+    <center>
+      \(\displaystyle A_D (R_t^D) \leqslant C_{p, c} N^{- 47} +
+      \int_k^{\infty} (C_{p, c} \tau m^{-
+19} + C \tau^2 m^{- 1 / 4} A_D
+      (R_{\log v}^D))  \frac{\mathrm{d} v}{v} .\)
+    </center>
+    <p>
+      Multiplying by \(\min (k, N)^{12}\) and taking the supremum on \(k
+      \geqslant k_1\) absorbs the last term since its integrated coefficient
+      is \(O (k_1^{- 1 / 4})\) for \(N \geqslant k_1\). This proves <a href="abelian-higgs-3d.html#pinnedF">C(12.11)</a>
+      also on the translated slice. The argument without exterior data uses
+      \(V = \Gamma R\) directly.
+    </p>
+    <p>
+      For a fixed smooth physical test \(h\), the tested polynomial has
+      \(L^p\) cost \(C_{p, h, c}  \sqrt{k}\) on \(k_1 \leqslant k \leqslant
+      N\). Indeed its drift is integrable by the preceding estimates without
+      exterior, and its martingale row costs \(C_{p, h, c}  \sqrt{k}\) by <a
+      href="abelian-higgs-3d.html#monomial">C(4.7)</a>, <class style="font-style: normal">(<a href="#shiftbounds">4.2</a>)</class> and \(\|
+      \sigma_t \| \leqslant C / k\), as in <a href="abelian-higgs-3d.html#testedF">C(11.1)</a>. Replacing \(g
+      (\Theta)\) by \(g (X_t)\) in the correlation thus costs \(O_p (k^{- 1 /
+      2})\) after conditioning on the exterior. The polynomial is already
+      observable. Replace it in the pairing by \(F_t^D\) using <a href="abelian-higgs-3d.html#pinnedF">C(12.11)</a>,
+      apply the affine integration by parts above, then integrate the
+      observation noise by parts given the endpoint. This gives \(\mathbb{E}
+      [g (X_t) \langle Kh, \Theta \rangle - \mathrm{D}_{J_t h} g (X_t)
+\mid
+      \mathcal{B}_D]\) up to the stated errors. The test error in replacing
+      \(J_t h\) by \(h\) is \(O (k^{- 2})\). Passing on fixed bands against
+      sampled exterior cylinders and using duality proves <a href="abelian-higgs-3d.html#conditionalDS">C(12.19)</a>
+      for \(\mu_c\) and hence <class style="font-style: normal">(<a href="#ds">1.1</a>)</class>.
+    </p>
+    <p>
+      For ordinary mollification, the multipliers <a href="abelian-higgs-3d.html#premoll">C(16.5)</a>, the
+      insertion <a href="abelian-higgs-3d.html#outputflow">C(16.6)</a> and its matching <a href="abelian-higgs-3d.html#outputmatch">C(16.7)</a> use
+      only the deterministic vertices, including their formal zero external
+      legs. The bridge contractions <a href="abelian-higgs-3d.html#outputconstants">C(16.8)</a> use only the noise.
+      At frequency zero the scalar extension of the link input recovers
+      \(c_L\) and the bridge has no link noise there. Indeed \(R_A (0) = 1\)
+      in <a href="abelian-higgs-3d.html#premoll">C(16.5)</a>, so \(R_A  (c_L + J_A (A - c_L)) = T_{\kappa}
+      A\). Thus the same insertion at \(w = \log \kappa\) gives the comparison
+      of the two force prescriptions. More explicitly, its drift is <a href="abelian-higgs-3d.html#outdrift">C(16.11)</a>.
+      In a test strictly inside \(D\), the omitted orders cost \(C (v /
+      \kappa)^{3 / 4} v^{- 19} \log^a (2 + \kappa)\) at radius \(v \leqslant
+      \kappa\). For the term with \(V^D\), the second line of <class style="font-style: normal">(<a
+      href="#shiftpin">4.3</a>)</class> now gives \(A_D (V^D) \leqslant Cv^{- 14}\). The
+      differentiated insertion kernel has mass at order \(n\) bounded by \(C
+      (v / \kappa)^{3 / 4} v^{2 - n / 2} \log^{a_n} (2 + \kappa)\) by <a href="abelian-higgs-3d.html#outgainbound">C(16.9)</a>
+      and <class style="font-style: normal">(<a href="#shiftbounds">4.2</a>)</class>, with \(a_1 = 0\). This
+      gives an integrable drift with power at most \(- 12\). The tested row
+      costs an extra \(1 / v\). Consequently the projection of the final
+      tested insertion at radius \(v\) has norm at most
+    </p>
+    <center>
+      \(\displaystyle C (v / \kappa)^{3 / 4}  (\sqrt{v} + \log^a (2 +
+      \kappa)),\)
+    </center>
+    <p>
+      by integrating the row variance up to \(v\) and projecting the later
+      drift. Telescope \(g (X_{\log v})\) over doubling radii. Each increment
+      costs \(O_p (1 / v)\), and the sum, including the initial value and
+      endpoint error, is \(O_p (\kappa^{- 1 / 2})\) as in <a href="abelian-higgs-3d.html#outweak">C(16.12)</a>.
+      This proves the ordinary replacement with the same constants. For a
+      gradient test use the bare derivative and the interior change of scalar
+      phase in the proof of <a href="abelian-higgs-3d.html#ordinaryward">C(16.4)</a>. Only the scalar variables
+      are changed in the integral. The raw link derivative along \(\nabla
+      \alpha\) is identified by gauge covariance of the matter action before
+      restriction. No longitudinal variation of the Coulomb slice is used. The
+      output subtraction pairs to zero also on this slice, since \(\langle
+      \nabla \alpha, c_L \rangle = 0\). This proves the equation assertions of
+      Theorem <a href="#nonunique">4.1</a>.
+    </p>
+    <h3 id="auto-13">4.3<span style="margin-left: 1em"></span>Separation and the infrared condition<span
+    style="margin-left: 1em"></span></h3>
+    <p>
+      Take a smooth real compact mask \(\psi\) with integral one, \(\psi_s (x)
+      = s^{- 3} \psi (x / s)\). By <class style="font-style: normal">(<a href="#maxwell">1.2</a>)</class>
+      under \(\mu\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="detect"></a>\(\displaystyle \mathbb{E}_{\mu_c} |
+        \langle \psi_s, A \rangle - c|^2 \leqslant C_{\psi} / s. \)</td>
+        <td align="right">(4.4)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed each component is tested separately and rescaling the Maxwell
+      quadratic form gives \(s^{- 1}\). On dyadic radii \(\langle \psi_s, A
+      \rangle \to c\) almost surely. This proves singularity and excludes all
+      nonzero shifts and their symmetric mixtures from <class style="font-style: normal">(<a href="#maxwell">1.2</a>)</class>.
+      The symmetric mixtures have zero mean by phase symmetry and centering of
+      the original gauge field. For the conditional equations in a mixture,
+      condition first also on the choice of component and then project onto
+      the exterior alone.
+    </p>
+    <p>
+      One can distinguish the laws even if one observes only the charged
+      scalar. Write \(M (x, y) =\mathbb{E}_{\mu} [\overline{\phi (x)} \phi
+      (y)]\) as a distribution. It has nonzero restriction to arbitrarily
+      small dilates of any product of disjoint open balls. Indeed, for
+      nonnegative nonzero smooth \(f, g\) supported in the two balls, put
+      \(f_k (x) = k^3 f (kx)\) and similarly for \(g\). By <a href="abelian-higgs-3d.html#splitfinal">C(13.10)</a>,
+    </p>
+    <center>
+      \(\displaystyle k^{- 1} M (\bar{f}_k \otimes g_k) \longrightarrow 2
+      \langle f, (- \Delta)^{-
+1} g \rangle > 0.\)
+    </center>
+    <p>
+      The two real free fields give the factor two. In the other terms the
+      error field against \(f_k\) costs \(O_p (k^{\epsilon})\) for any \(0 <
+      \epsilon < 1 / 2\) by the negative H&ouml;lder bound in <a href="abelian-higgs-3d.html#splitfinal">C(13.10)</a>,
+      or by summing dyadic blocks up to \(k\) and using smooth test decay
+      above \(k\). Each free pairing costs \(O_p (\sqrt{k})\). This proves the
+      limit.
+    </p>
+    <p>
+      The scalar kernel for \(\mu_c\) is \(e^{\mathrm{i} ec \cdot (x - y)} M
+      (x, y)\), and for the symmetric mixture the multiplier is \(\cos (ec
+      \cdot (x - y))\). For two different positive lengths on a ray, choose
+      disjoint balls separated in that direction. On small enough common
+      dilates the difference of cosines never vanishes there. Equality of the
+      two kernels would force \(M\) to vanish on their product, contradicting
+      the preceding limit. This finishes the proof. The examples are gauge
+      related and do not separate laws on the algebra of fully gauge invariant
+      observables.
+    </p>
+    <p>
+      Every transverse Schwartz vector has integral zero, since \(p \cdot
+      \hat{b} (p) = 0\) along every ray implies \(\hat{b} (0) = 0\). Thus the
+      examples even satisfy the Maxwell inequality on such tests. Its
+      unrestricted vector test class in <class style="font-style: normal">(<a href="#maxwell">1.2</a>)</class>
+      matters. Averaging over the six shifts \(\pm r \textbf{e}_i\) preserves
+      cubic symmetry if present. The scalar multiplier is then the average of
+      three cosines, and the same separation follows from the quadratic Taylor
+      term.
+    </p>
+    <h2 id="auto-14"><a id="response"></a>5<span style="margin-left: 1em"></span>A uniqueness test for normalized
+    periodic limits<span style="margin-left: 1em"></span></h2>
+    <p>
+      The remaining question concerns the actual zero-mean periodic
+      approximation. A bound on the pressure as a function of the mass
+      controls a single composite density. We give a criterion involving
+      bounded probes that determine the whole law. In particular, failure of
+      uniqueness would have a consequence along <em>every</em> joint cutoff
+      sequence, even one whose laws themselves converge.
+    </p>
+    <p>
+      Let \(\mathcal{M}\) denote all the stationary accumulation laws of [<a
+      href="#bib-C">C</a>], including UV-first limits. Let \(\mathcal{M}_{\ast}\)
+      include these and their conditionings on any translation-invariant event
+      of positive probability. We do not impose <class style="font-style: normal">(<a href="#maxwell">1.2</a>)</class>
+      anew on a conditioning. The second moment in <class style="font-style: normal">(<a href="#detect">4.4</a>)</class>
+      with \(c = 0\) still holds with the constant divided by the probability
+      of the event.
+    </p>
+    <p>
+      For a real Schwartz pair \(h\) with smooth compact Fourier support write
+      \(f_h (\theta) = \exp (\mathrm{i} \langle h, \theta \rangle)\). Its real
+      and imaginary parts are our real probes. On a lattice periodise and
+      sample \(h\), translating by mesh sites \(z\). For any of these
+      functions \(f\) write
+    </p>
+    <center>
+      \(\displaystyle \bar{f}_{N, L} (\theta) = \frac{N^{- 3}}{L^3}  \sum_z f
+      (\theta (\cdot + z)) .\)
+    </center>
+    <p>
+      Denote by \(P_{N, L}\) the actual probability law <a href="abelian-higgs-3d.html#law">C(2.1)</a>.
+      Fix a joint sequence \((N_i, L_i) \to (\infty, \infty)\) with no
+      relation between the two rates. We use \(V_i = L_i^3\), \(P_i = P_{N_i,
+      L_i}\) and \(\bar{f}_i = \bar{f}_{N_i, L_i}\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">5.1</class>. </strong><i><class
+        style="font-style: normal"><strong>(Probability of prescribed empirical means)
+        </strong></class><a id="transfer"></a> For \(\nu \in \mathcal{M}_{\ast}\), any
+        finite list of probes and any \(\delta > 0\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="prob"></a>\(\displaystyle \lim_{i \to \infty} 
+          \frac{1}{V_i} \log P_i  (\max_j | \bar{f}_{h_j, i}
+-\mathbb{E}_{\nu}
+          f_{h_j} | < \delta) = 0. \)</td>
+          <td align="right">(5.1)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>The same holds for any finite convex combination of these target
+        laws. The assertion allows probabilities tending to zero more slowly
+        than exponentially in volume.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>We first transfer a fixed finite set of
+      observations at a radius \(r > 1\). Let \(\textbf{P}_i\) be the true
+      path law in the original clock, including the endpoint. Use coordinates
+      <a href="abelian-higgs-3d.html#whitepath">C(20.3)</a> starting at time zero with white initial
+      coordinates. At fixed \(T > r\), on cubes of side \(s_i = \lfloor N_i s
+      \rfloor / N_i\) use independent copies of the continuum observation for
+      \(\nu\) through \(\log T\), projected onto the cells as in the proof of
+      <a href="abelian-higgs-3d.html#blocktransfer">C(22.5)</a>. Use free white coordinates on the leftover set.
+      Continue by the trial drift <a href="abelian-higgs-3d.html#trialdrift">C(20.13)</a> to the mesh endpoint.
+      Denote the resulting path law by \(\textbf{Q}_{i, s, T}\). Then
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="cost"></a>\(\displaystyle \limsup_{s \to \infty}
+        \limsup_{i \to \infty} V_i^{- 1} \textsf{D}
+(\textbf{Q}_{i, s, T} \mid
+        \textbf{P}_i) \leqslant p (\rho) -\mathfrak{p}_T
+(\rho, \nu) + C_{\nu}
+        T^{- 3 / 4} . \)</td>
+        <td align="right">(5.2)</td>
+      </tr>
+    </table>
+    <p>
+      Here \(\textsf{D}\) denotes relative entropy and \(\mathfrak{p}_T\) is
+      the finite-horizon comparison functional following <a href="abelian-higgs-3d.html#pressuredata">C(22.3)</a>.
+      To verify the sign, the relative entropy is the trial entropy against
+      the free path plus its expectation of the interaction plus the logarithm
+      of the true partition function. By <a href="abelian-higgs-3d.html#trialidentity">C(20.14)</a> the first two
+      terms, divided by volume, are bounded above by the block entropy per
+      volume, the averaged trial potential at \(\log T\) and the vacuum
+      integral after \(\log T\), up to \(O_{\nu} (T^{- 18})\). The initial
+      cost is at most the number of blocks times \(D_s^{\nu}\) of <a href="abelian-higgs-3d.html#pressuredata">C(22.3)</a>
+      before division. Apply <a href="abelian-higgs-3d.html#blocktransfer">C(22.5)</a> to the potential. Adding the
+      logarithm per volume and using <a href="abelian-higgs-3d.html#vacerr">C(10.6)</a> for the vacuum
+      remainder gives \(p - c_T + h_T + e_T\) up to the displayed error. By <a
+      href="abelian-higgs-3d.html#phasepressure">C(22.8)</a> the right hand side tends to zero as \(T\) increases.
+      For a finite mixture one can first mix the observation laws on each
+      block. Entropy per volume is affine in the large-block limit by the
+      finite mixing entropy bound, and the uniform moment estimates are
+      inherited by the mixture. Equivalently randomize independently the
+      choice of law in each block before drawing its data.
+    </p>
+    <p>
+      For each of our finitely many \(h\) choose \(r\) large enough that its
+      support lies strictly inside the flat bands. Use \(d_h = J_{\log r}^{-
+      1} h\) with the scalar multiplier in the vector block. More explicitly,
+      on the lattice use \(1 + \omega^2 / r^4\) on links and \(1 + (1 +
+      \omega) / r^2\) on the scalar, multiplying the sampled test. For all
+      large \(i\) there is no alias on these supports. The inverse convention
+      on links is only used in pairings with transverse, zero-mean fields.
+      Write
+    </p>
+    <center>
+      \(\displaystyle G_{h, i} = \frac{N_i^{- 3}}{V_i}  \sum_z \exp
+      (\mathrm{i} \langle d_{h, i}
+(\cdot - z), X_{\log r} \rangle) .\)
+    </center>
+    <p>
+      The following convergence is in probability under the trial law,
+      successively as \(i \to \infty\) and \(s \to \infty\) at fixed \(T\):
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="blockmean"></a>\(\displaystyle G_{h, i} \longrightarrow
+        a_h \mathbb{E}_{\nu} f_h, \qquad a_h = \exp \left( -
+\tfrac{1}{2}
+        \langle d_h, J_{\log r} S_{\log r} d_h \rangle \right) > 0. \)</td>
+        <td align="right">(5.3)</td>
+      </tr>
+    </table>
+    <p>
+      For a direct proof truncate the spatial kernels from the initial
+      coordinate and the white increments to this pairing at distance \(R\).
+      The truncation error in mean tends to zero uniformly in large boxes as
+      \(R\) increases. Indeed the initial link row has uniformly small squared
+      tail by removing a low ball first at squared cost \(O_r (\epsilon)\) and
+      using smoothness on its complement. The initial link data have the
+      linear \(L^2\) test bound of the proof of <a href="abelian-higgs-3d.html#blocktransfer">C(22.5)</a>. The
+      other rows have vanishing absolute and squared tails as used there.
+      Apply the absolute tail to the drift of the copied coordinates and the
+      squared tail to the innovation. These estimates apply to the extra
+      smooth test as well, and the exponential is Lipschitz on the real
+      argument. At distance greater than \(R\) from block boundaries, the
+      truncated variables are functions of one independent copy. Their
+      expectations converge to the corresponding truncated continuum
+      expectation by cell projection and convergence of the kernels, uniformly
+      in the position inside that block by translation of the continuum test.
+      Discarding the other centres costs \(O (R / s + s / L_i)\) at fixed
+      \(R\). The variance of the retained average is at most \(Cs^3 / V_i\) by
+      independence between blocks and boundedness. First increase \(i\), next
+      \(s\), finally \(R\). The independent bridge under \(\nu\) gives the
+      stated expectation. This proves <class style="font-style: normal">(<a href="#blockmean">5.3</a>)</class>,
+      with the same proof for both real components.
+    </p>
+    <p>
+      It remains to recover the empirical means of the <em>endpoint</em> under
+      the trial. Its continuation need not give the true conditional Gaussian
+      bridge. Under \(\textbf{P}_i\) that bridge is exact and
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E}_{\textbf{P}_i} [G_{h, i} \mid \Theta] = a_{h,
+      i}  \bar{f}_{h, i}
+(\Theta), \qquad a_{h, i} \to a_h .\)
+    </center>
+    <p>
+      The constants are the same Gaussian formula on the lattice, with
+      variance convergence by Fourier summation. Conditionally on the
+      endpoint, the real and imaginary parts of \(G_{h, i}\) have Lipschitz
+      constants at most \(C_{h, r} / \sqrt{V_i}\) in standard Gaussian
+      coordinates. Indeed convolution by \(d_{h, i}\) has bounded \(L^2\)
+      operator norm, spatial averaging costs \(V_i^{- 1 / 2}\) by
+      Cauchy&ndash;Schwarz, and the noise covariance has bounded norm at this
+      fixed radius. Consequently for any \(\eta > 0\)
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="gaussian"></a>\(\displaystyle \textbf{P}_i (|G_{h, i} -
+        a_{h, i}  \bar{f}_{h, i} | > \eta) \leqslant 4 \exp
+(- c_{h, r} \eta^2
+        V_i) . \)</td>
+        <td align="right">(5.4)</td>
+      </tr>
+    </table>
+    <p>
+      For instance represent a standard Gaussian as Brownian motion at time
+      one. The conditional expectation of a Lipschitz function is a martingale
+      with integrand bounded by its Lipschitz constant, by heat convolution.
+      The exponential martingale inequality gives <class style="font-style: normal">(<a href="#gaussian">5.4</a>)</class>.
+    </p>
+    <p>
+      Choose \(T\) and \(s\) tending to infinity sufficiently slowly along the
+      given sequence, using <class style="font-style: normal">(<a href="#cost">5.2</a>)</class> and
+      <class style="font-style: normal">(<a href="#blockmean">5.3</a>)</class>. This gives trials
+      \(\textbf{Q}_i\) of relative entropy \(o (V_i)\) with convergence in
+      probability in <class style="font-style: normal">(<a href="#blockmean">5.3</a>)</class> for the whole
+      finite list. For clarity, at step \(n\) choose \(T\) giving cost bound
+      below \(1 / n\), then \(s\) giving limiting cost below \(2 / n\) and
+      limiting error probability below \(1 / n\) at tolerance \(1 / n\), then
+      the first index beyond which both bounds hold with another \(1 / n\)
+      slack. For every event \(E\) the binary entropy inequality gives
+    </p>
+    <center>
+      \(\displaystyle \textbf{Q}_i (E) \log (1 / \textbf{P}_i (E)) \leqslant
+      \textsf{D}
+(\textbf{Q}_i \mid \textbf{P}_i) + \log 2.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      Apply it to <class style="font-style: normal">(<a href="#gaussian">5.4</a>)</class>, then to the event
+      in <class style="font-style: normal">(<a href="#prob">5.1</a>)</class>, which now has trial
+      probability tending to one since all \(a_h > 0\). This proves the
+      theorem.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">5.2</class>. </strong><i><a id="gaussprobes"></a>One
+        may add any finite list of real probes \(f_h^0 (\theta) = \exp (-
+        \langle h, \theta \rangle^2 / 2)\) to <class style="font-style: normal">(<a href="#prob">5.1</a>)</class>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Increase \(r\) for the whole list so that
+      the noise variance \(v_h = \langle d_h, J_{\log r} S_{\log r} d_h
+      \rangle\) is less than \(1 / 2\) for each additional probe. This is
+      possible on fixed bands since \(S = O (r^{- 2})\) and \(d_h\) stays
+      bounded. Then \(v_{h, i} \to v_h\) with \(v_{h, i} < 3 / 4\) eventually.
+      Replace the exponential in the definition of \(G_{h, i}\) by the real
+      function
+    </p>
+    <center>
+      \(\displaystyle q_v (y) = (1 - v)^{- 1 / 2} \exp (- y^2 / (2 (1 - v))),
+      \qquad v = v_{h, i} .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      It is uniformly bounded and Lipschitz and converges uniformly as \(v \to
+      v_h\). For a standard normal \(Z\), \(\mathbb{E}q_v  (y + \sqrt{v} Z) =
+      \exp (- y^2 / 2)\) by completing the square. The block and concentration
+      estimates therefore apply with \(a_h = a_{h, i} = 1\) for these
+      probes.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h3 id="auto-15">5.1<span style="margin-left: 1em"></span>Excluding constant backgrounds in the
+    pressure test<span style="margin-left: 1em"></span></h3>
+    <p>
+      Take a real Schwartz mask \(\psi\) of integral one with smooth compact
+      Fourier support. Let \(\psi_R = R^{- 3} \psi (\cdot / R)\) and
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="exclude"></a>\(\displaystyle \begin{array}{rl}
+  D_R
+        (\Theta) & = \sum_{l = 1}^3 (1 - \exp (- \langle \psi_R, A_l \rangle^2
+        /
+  2)),\\
+  E_{i, J, m} & = \bigcap_{j = J}^m \{ \overline{D_{2^j}}_i
+        < 2^{- j / 2} \},
+  \qquad m \geqslant J.
+\end{array} \)</td>
+        <td align="right">(5.5)</td>
+      </tr>
+    </table>
+    <p>
+      The estimate <class style="font-style: normal">(<a href="#detect">4.4</a>)</class> holds also for
+      this mask by the same scaling. Thus \(\mathbb{E}_{\nu} D_R = O_{\nu}
+      (R^{- 1})\) in \(\mathcal{M}_{\ast}\). For each nonzero translated
+      background the limit of the expectation is strictly positive. In fact
+      the limiting function of \(c\) is bounded away from zero outside every
+      neighbourhood of zero, with uniform error \(O (R^{- 1 / 2})\) by
+      Lipschitz continuity. We do not claim that <class style="font-style: normal">(<a href="#exclude">5.5</a>)</class>
+      implies the full Maxwell bound.
+    </p>
+    <p>
+      Let \(f\) be one real probe. Write
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="tilt"></a>\(\displaystyle \begin{array}{rl}
+  q_{i,
+        J, m} (t) & = \frac{1}{V_i} \log \mathbb{E}_{P_i}  [\textbf{1}_{E_{i,
+
+        J, m}} \exp (tV_i  \bar{f}_i)],\\
+  p_{f, J} (t) & = \lim_{m \to
+        \infty} \limsup_{i \to \infty} q_{i, J, m} (t)
+  .
+\end{array} \)</td>
+        <td align="right">(5.6)</td>
+      </tr>
+    </table>
+    <p>
+      For large enough fixed \(J\) each event with fixed \(m\) has zero
+      limiting cost per volume by Corollary <a href="#gaussprobes">5.2</a>. The logarithms
+      divided by volume are eventually finite and Lipschitz with constant one.
+      The upper limit preserves convexity by taking the convexity inequality
+      at any two fixed arguments. The outer limit decreases in \(m\) and is
+      bounded below by \(- |t|\). Thus \(p_{f, J}\) is convex and \(p_{f, J}
+      (0) = 0\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Corollary <class style="font-style: normal">5.3</class>. </strong><i><class
+        style="font-style: normal"><strong>(A test along a single joint sequence)
+        </strong></class><a id="criterion"></a> For each \(\nu \in \mathcal{M}_{\ast}\)
+        and every \(J\) large enough depending on \(\nu\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="interval"></a>\(\displaystyle p'_{f, J, -} (0)
+          \leqslant \mathbb{E}_{\nu} f \leqslant p'_{f, J, +} (0) . \)</td>
+          <td align="right">(5.7)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>If for each member of a countable determining family of real and
+        imaginary parts of probes the function in <class style="font-style: normal">(<a href="#tilt">5.6</a>)</class>
+        is differentiable at zero for arbitrarily large fixed \(J\), all
+        periodic accumulation laws coincide and this common law is ergodic
+        under translations. It suffices to verify this on one joint sequence.
+        Conversely if two periodic limits differ on \(f\), every sequence has
+        a corner for that probe at every sufficiently large fixed \(J\), of
+        width at least their discrepancy.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em; margin-bottom: 1em">
+      <strong class="enunciation-name">Proof. </strong>Choose \(J\) so that \(\mathbb{E}_{\nu}
+      D_{2^j} < 2^{- j / 2}\) for every \(j \geqslant J\). For each fixed
+      \(m\) include these finitely many probes by Corollary <a href="#gaussprobes">5.2</a>.
+      On events of zero limiting cost per volume, \(E_{i, J, m}\) holds and
+      \(\bar{f}_i\) approximates \(\mathbb{E}_{\nu} f\) to any fixed
+      tolerance. Restrict the exponential to such an event, then send the
+      tolerance to zero. This gives \(\liminf_i q_{i, J, m} (t) \geqslant
+      t\mathbb{E}_{\nu} f\) for both signs of \(t\). It follows that \(p_{f,
+      J} (t) \geqslant t\mathbb{E}_{\nu} f\), giving <class style="font-style: normal">(<a href="#interval">5.7</a>)</class>.
+      Take a countable dense set of real Schwartz pairs with smooth compact
+      Fourier support, including rational linear combinations. The
+      characteristic functional on this set determines the law by continuity
+      and finite dimensional Fourier uniqueness. Equality also for
+      conditioning on any invariant event of positive probability implies that
+      such an event has probability one.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      A sharper sufficient test uses integrated variances. Write
+      \(\text{Var}_{i, J, m, t}\) for variance under the normalized tilt in
+      <class style="font-style: normal">(<a href="#tilt">5.6</a>)</class>. Given \(\nu, \nu' \in
+      \mathcal{M}_{\ast}\) take \(J\) large enough for both. Since \(q_{i, J,
+      m} (0) \leqslant 0\), convexity and differentiation give for each \(s >
+      0\) and each fixed \(m \geqslant J\), with \(q_i = q_{i, J, m}\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="variance"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \liminf_i V_i  \int_{- s}^s \text{Var}_{i, J, m, t} (\bar{f}_i)
+        \mathrm{d} t
+  & = \liminf_i (q_i' (s) - q_i' (- s))\\
+  & \geqslant
+        \liminf_i  \frac{q_i (s) + q_i  (- s)}{s} \geqslant
+ 
+        |\mathbb{E}_{\nu} f -\mathbb{E}_{\nu'} f| .
+\end{array} \)</td>
+        <td align="right">(5.8)</td>
+      </tr>
+    </table>
+    <p>
+      Consequently it suffices to make the left side tend to zero in the lower
+      limit in \(m\) followed by \(s \downarrow 0\), for each probe and
+      arbitrarily large fixed \(J\). Neither this estimate nor
+      differentiability for these sources follows from the strict convexity in
+      the scalar mass in <a href="abelian-higgs-3d.html#pressurelimit">C(22.1)</a>.
+    </p>
+    <h3 id="auto-16">5.2<span style="margin-left: 1em"></span>Why finitely many scales can give a false
+    positive<span style="margin-left: 1em"></span></h3>
+    <p>
+      Even the exact zero-mean link constraint permits opposite connections in
+      two macroscopic slabs. The next calculation shows that testing
+      differentiability at any one finite upper index \(m\) can detect this
+      effect even if the normalized periodic laws have a unique limit.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em; margin-bottom: 1em">
+        <strong class="enunciation-name">Proposition <class style="font-style: normal">5.4</class>. </strong><i><a
+        id="slabs"></a>On joint sequences with \(N_i L_i\) even and \(N_i^2 / L_i \to
+        0\) there is a single real gauge probe \(f\) such that, for every
+        sufficiently large \(J\) and each fixed \(m \geqslant J\), the
+        function \(\limsup_i q_{i, J, m}\) has a corner at zero. The same
+        holds without any restrictions <class style="font-style: normal">(<a href="#exclude">5.5</a>)</class>.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Use \(f = \cos (\alpha \langle \psi, A_1
+      \rangle)\) with \(\alpha > 0\) small and fixed. At fixed \(m\), under
+      \(P_i\) the event \(H_i\) defined by replacing the thresholds in <class
+      style="font-style: normal">(<a href="#exclude">5.5</a>)</class> by one quarter of their values has
+      probability at least \(3 / 4\) for large \(i\) and \(J\) sufficiently
+      large. Indeed <a href="abelian-higgs-3d.html#gauss">C(2.2)</a> and frequency summation give
+      \(\limsup_i \mathbb{E}_{P_i} \overline{D_{2^j}}_i \leqslant C 2^{- j}\)
+      at each fixed \(j\). Sum the Markov bounds. The conditional law \(Q_i =
+      P_i (\cdot \mid H_i)\) has \(\mathbb{E}_{Q_i}  \bar{f}_i \geqslant 1 /
+      2\), by the same variance bound at radius one and \(1 - \cos x \leqslant
+      x^2 / 2\).
+    </p>
+    <p>
+      Put \(\epsilon (x_2) = 1\) on half of the periodic rows in the second
+      coordinate and \(- 1\) on the other half, with two interfaces. Add the
+      field \(a (x) = c_i \epsilon (x_2) \textbf{e}_1\) to the connection, and
+      multiply the scalar by \(\exp (- \mathrm{i} ec_i \epsilon (x_2) x_1)\),
+      where \(ec_i L_i \in 2 \pi \mathbb{Z}\) and \(c_i \to c > 0\). Also use
+      the opposite transformation. Both preserve the Coulomb slice, its zero
+      mean and the integration volume. Only bonds crossing an interface have a
+      matter cost. There are \(2 (N_i L_i)^2\) of them. At each such bond the
+      difference of the squared covariant gradients, including the cell
+      volume, is bounded by \(CN_i^{- 1}  (| \phi (x) |^2 + | \phi (x +
+      \textbf{e}_2 / N_i) |^2)\). The expected total cost in absolute value is
+      \(O (N_i^2 L_i^2)\) by <a href="abelian-higgs-3d.html#drift">C(9.1)</a> at the endpoint and the
+      probability of \(H_i\). Averaging the two signs cancels the cross term
+      in the gauge energy and leaves \(O (c_i^2 N_i L_i^2)\). Thus for the
+      equal mixture \(\tilde{Q}_i\) of the two images,
+    </p>
+    <center>
+      \(\displaystyle \textsf{D} (\tilde{Q}_i \mid P_i) \leqslant \log (1 /
+      P_i (H_i)) + C (N_i^2 +
+c_i^2 N_i) L_i^2 = o (V_i) .\)
+    </center>
+    <p>
+      Here we used convexity of entropy and the exact density change on the
+      translated variables.
+    </p>
+    <p>
+      For each fixed \(m\) choose \(c\) small enough that both images of
+      \(H_i\) lie inside \(E_{i, J, m}\) for all large \(i\). Indeed \(1 -
+      \exp (- (y + z)^2 / 2) \leqslant 2 (1 - \exp (- y^2 / 2)) + z^2\) by the
+      Gaussian characteristic function and the triangle inequality in \(L^2\).
+      The added averages are bounded by \(C_{\psi} |c_i |\) uniformly at these
+      scales. This leaves room for \(C_{\psi}^2 c_i^2 < 2^{- m / 2} / 2\). On
+      averaging the two signs,
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E}_{\tilde{Q}_i}  \bar{f}_i = \cos (\alpha c)
+      \mathbb{E}_{Q_i} 
+\bar{f}_i + o (1) .\)
+    </center>
+    <p>
+      In fact the convolution of the added field with \(\psi\) approaches the
+      corresponding constant away from the interfaces. Truncate at a fixed
+      distance first, discard a vanishing boundary fraction and then use the
+      Schwartz tail. Choose \(0 < \alpha c < \pi\).
+    </p>
+    <p style="margin-bottom: 1em">
+      Any trial supported on \(E_{i, J, m}\) gives a lower bound on \(q_{i, J,
+      m} (t)\) by its mean of \(t \bar{f}_i\) minus its entropy per volume, by
+      Jensen. Along a subsequence where \(\mathbb{E}_{Q_i}  \bar{f}_i \to b
+      \geqslant 1 / 2\) this gives two supporting slopes \(b\) and \(b \cos
+      (\alpha c)\) for the upper limit at zero. Both trials are also
+      admissible without a restriction. The discrepancy produced here can
+      shrink to zero as \(m\) grows. It supplies no pair of distinct
+      normalized limiting states.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The normalized uniqueness question remains open for the periodic limits
+      and for arbitrary solutions of <class style="font-style: normal">(<a href="#ds">1.1</a>)</class>
+      with <class style="font-style: normal">(<a href="#maxwell">1.2</a>)</class>. The estimates above
+      distinguish a local obstruction, an additional ultraviolet condition on
+      the torus, and a remaining question of spatial fluctuations.
+    </p>
+    <h2 id="auto-17">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[C]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-C"></a><a href="abelian-higgs-3d.html#main">The three-dimensional Abelian Higgs field</a>.
+            Covariant links, mass renormalization and a joint scale FBSDE.
+            Stochfieldsopedia, 16 December 2026.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[PW]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-PW"></a>B. Brandolini, F. Chiacchio, A. Henrot and C.
+            Trombetti, <em>An optimal Poincar&eacute;&ndash;Wirtinger
+            inequality in Gauss space</em>, Math. Res. Lett. <b>20</b> (2013),
+            449&ndash;457.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>

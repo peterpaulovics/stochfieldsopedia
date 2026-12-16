@@ -1,0 +1,84 @@
+Abelian Higgs and the Dyson–Schwinger equations
+Edition verification, 16 December 2026
+
+The first record is historical. The correction and current digests follow it.
+
+Native source in the Stochfieldsopedia article style, with the title theorem
+framed, a two-column table of contents, TeX Gyre Pagella 11 pt on A4 and 26 mm
+margins. Three independent typesetting passes in GNU TeXmacs 2.1.5. The text
+of passes two and three is identical. Both PDF copies agree. MuPDF rendered
+all 16 pages. Contact sheets and selected enlarged pages were inspected, and
+the text extents checked. No unresolved reference markers in the final text.
+
+Checked all 78 instances of 39 distinct C references against the saved numbers
+and equation anchors of the companion construction. The letter C in these
+links identifies that account. Theorem 2.1 requires both displayed
+assumptions, Theorem 4.1 concerns the hierarchy without the full Maxwell bound
+and Corollary 5.3 is conditional. Repeated check_ds_uniqueness.py on a scratch
+copy. The resulting JSON record agrees byte for byte with the original.
+
+Checked the saved tree with scan.py, around_pairs.py and nbsp.py. All
+delimiter pairs are structured, inequality signs are slanted and reference
+spacing checks are clean. The saved source has 46 numbered labels, 100
+internal references, 9 explicit proof environments, 7 multiline displays in
+eq-table and 1 alignment with multiple numbers. Expository derivations outside
+proof environments are excluded from this count.
+
+The site exporter produced 606 formulas checked with MathJax 3.2.2. No
+rendering errors. Checked all 212 internal links and local resources,
+including 206 fragment links. No missing or duplicate targets. The index
+entry, theorem links and the dated notice were checked in the same build.
+These checks cover typesetting, navigation and reproducibility. Mathematical
+scope and open points are in the separate audit.
+
+First edition input SHA-256 digests in ai-stochfields/field-equations/abelian-yang-mills-higgs
+
+bc6c2c5f939bb8ccab75513b160422a6776ca12bd5956f8d6ca726881d5297a2  covariant-ds-uniqueness.tex
+d104b65b29a808b5a916140beb95bbf42519c7d70a53c121c760da241ef8efe4  covariant-ds-uniqueness.tm
+c4e35f77686babf2569d8327635885aa49dfca984c66ecc8ba0767fcf7681cf0  covariant-3d-construction.tex
+
+First edition output SHA-256 digests in stochfieldsopedia
+
+4b186b809b1c4d93af12c149482709b53d35a55bace10aeca65ef1a2d5722cbe  abelian-higgs-ds.tm
+ab1180b5f6582fc50a1948033e45c4b5fa2ed9b15fd9b4797614bf8060345558  abelian-higgs-ds.pdf
+01914866374b177aa30244e9147103180c665b7e37653202cfb3eedfa2621843  abelian-higgs-ds-audit.txt
+c5316749b7cb55470bcfc1fa381e453b0783c46963eea9ff6b8951a95a2024f4  html/abelian-higgs-ds.html
+ab1180b5f6582fc50a1948033e45c4b5fa2ed9b15fd9b4797614bf8060345558  html/abelian-higgs-ds.pdf
+
+16 December 2026 · Verification after the four-paper review
+
+The revised document was typeset three times with GNU TeXmacs. The last two
+text extractions agree and contain no unresolved markers. The two PDF copies
+agree. MuPDF rendered all 16 pages. Page extents were checked and changed
+pages were inspected. The saved source has 46 numbered labels, 100 internal
+references, 9 explicit proof environments and 7 displays using eq-table. The
+source labels, references, delimiters and reference spacing passed the
+checks.
+
+Checked both norms in (4.3) and all 78 links to the construction against its
+saved equation numbers. The finite tests reproduced the Dyson–Schwinger JSON
+record byte for byte.
+
+All 612 article formulas rendered with MathJax 3.2.2. Selected ordered
+tokens in 52 displays agree with the source and the editorial additions
+where applicable. Checked 212 local links and resources, including 206
+fragment links. All targets resolve and anchors are unique. The revised
+index and its links were checked in the same build. These checks cover the
+edition. External mathematical review remains outstanding.
+
+Input SHA-256 digests in ai-stochfields/field-equations/abelian-yang-mills-higgs
+
+d7503da09b87433d9955a55c76b18de0bb1ed8508bedbd68925be460719cecbc  covariant-ds-uniqueness.tex
+b9234e6d67cdac6f21217441bb5c8446fd26391327a560546bb4c7f68e5a3eea  covariant-ds-uniqueness.tm
+4c4b9a8bbff596cc30f13b4e9f11ca65e7d496f395a28136da05fb3dd06af394  covariant-3d-construction.tex
+40b8a626e71affe5ff0b8efabfd5656c17b9d74ff81cd86a594e12a32ac2ff28  abelian-higgs-paper-audit.md
+7a6f8209a0b7bfdc96fc23a4910803281a39dc800110c070671c73a8734ae813  abelian-higgs-paper-audit.patch
+626c233c786d364f1de415ef80c837e6b2c0be3bd9cadb30f0d6859d651b949a  check_paper_audit.py
+
+Output SHA-256 digests in stochfieldsopedia
+
+1fc1f6b5b18a0668fd19d3d947a8b3e24cd46f1b9699f6c7a7ef50b47ba717c4  abelian-higgs-ds.tm
+5f46ccc41bd1f9ae24efaf212fc26417a9c7901c12d04a8c6e50ec7038a71259  abelian-higgs-ds.pdf
+38e3a61b63983c87f368dbe02d707173bd6ed455f9e2b799b4d2b2a94b2e4e8b  abelian-higgs-ds-audit.txt
+1cb3b9771fd77353bbc1a1fe34697d820bb4cf931fbece6e5c2414dc7092c489  html/abelian-higgs-ds.html
+5f46ccc41bd1f9ae24efaf212fc26417a9c7901c12d04a8c6e50ec7038a71259  html/abelian-higgs-ds.pdf

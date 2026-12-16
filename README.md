@@ -23,6 +23,24 @@ the project, the common notation and the status of each account.
 | The massive exponential field in full space | `exponential-full-space.tm` | `exponential-full-space-audit.txt`, `exponential-full-space-verification.txt` |
 | Scalar Wilson–Fisher field at small ε | `scalar-wilson-fisher.tm` | `scalar-wilson-fisher-audit.txt`, `scalar-wilson-fisher-verification.txt` |
 | Long-range symplectic fermions | `long-range-symplectic-fermions.tm` | `long-range-symplectic-fermions-audit.txt`, `long-range-symplectic-fermions-verification.txt` |
+| The three-dimensional Abelian Higgs field | `abelian-higgs-3d.tm` | `abelian-higgs-3d-audit.txt`, `abelian-higgs-3d-verification.txt` |
+| Abelian Higgs and the Dyson–Schwinger equations | `abelian-higgs-ds.tm` | `abelian-higgs-ds-audit.txt`, `abelian-higgs-ds-verification.txt` |
+| The sharp scalar cutoff in the Abelian Higgs model | `abelian-higgs-sharp-cutoff.tm` | `abelian-higgs-sharp-cutoff-audit.txt`, `abelian-higgs-sharp-cutoff-verification.txt` |
+| The two-dimensional Abelian Higgs field | `abelian-higgs-2d.tm` | `abelian-higgs-2d-audit.txt`, `abelian-higgs-2d-verification.txt` |
+
+The four Abelian Higgs accounts form a series. Start with the
+[three-dimensional construction](html/abelian-higgs-3d.html). The companions
+separate the identification problem from the cutoff obstruction and the
+two-dimensional fixed-holonomy construction. These are internally reviewed
+research accounts. Uniqueness of the normalized full-space law in three
+dimensions remains open. The HTML build copies the review records alongside
+the articles.
+
+The 16 December 2026 revision corrects the reference noise, Fourier bounds
+and gauge arguments in two dimensions. It gives the derivative count for
+the Dyson–Schwinger exterior estimate and clarifies the likelihood and
+drift estimates in three dimensions. Each article's verification record
+ends with the digests of the corrected files.
 
 Other files:
 

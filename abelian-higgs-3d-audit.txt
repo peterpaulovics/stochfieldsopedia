@@ -1,0 +1,85 @@
+The three-dimensional Abelian Higgs field
+Mathematical audit, 16 December 2026
+
+Statement and conventions
+
+Theorem 1.1 and its eight clauses refer to the law (2.1). The Maxwell link
+field is real, transverse and has zero spatial average on the torus. Integrate
+both real components at every scalar site. The phase in every hopping term is
+exact. The finite scalar mass is specified with the profiles of Section 3 and
+the matching rule of Section 4. Subtracting a linear term from the measured
+current in Section 16 makes no change to the Maxwell energy.
+
+Where to check the construction
+
+1. In Section 2 the positive hopping expansion bounds the gauge marginal on
+every real link test. It gives no such domination after conditioning on the
+scalar. Equation (3.3) uses one innovation. Differentiating the mean in the
+source gives S + S DF S with the off-diagonal blocks included. The inverse in
+Section 23 is first handled on finite tests. In full space it is the inverse
+of the closed form on the active space.
+
+2. Check Sections 4–8 in order. The mass calculation uses the released scalar
+and the full link phase at the orders retained. Appendix A computes the
+logarithmic coefficient and the finite conversion separately. The gain for the
+differentiated current uses scalar oscillation in Section 7. The absorption
+coefficient is 5/12. The force error in (8.8) is obtained under the
+interacting law before comparing cutoff densities. The estimates are uniform
+in volume. This ordering avoids assuming stability at the step meant to
+establish it.
+
+3. In Sections 9–12 keep separate the tightness argument, the density
+comparison at fixed volume and the weak stationary observation. The
+common-innovation comparison in Theorem 19.1 is between cutoffs at the same
+volume in its specified growth range. Theorems 20.2 and 21.1 use couplings
+with convergent observations. Posterior convergence in Section 21 uses the
+strictly increasing clock. The full filtration can carry a martingale
+orthogonal to the innovation. The smaller exhausting observation has its own
+Brownian representation.
+
+4. In Sections 13–18 distinguish the local coupling statistics, the spatial
+average recovering the finite mass parameter, and the normalization of the
+quadratic fields. The limits of the rescaled third and fourth statistics
+detect e and λ. The resolvent conclusion in Section 15 uses dyadic radii. The
+convergence of exterior kernels is for exterior data sampled under the law.
+The proof of the boundary germ identity uses the collar estimate of Section
+17. The unique limit in Section 22 is the pressure. It gives no automatic
+identification of all limit laws.
+
+Review history
+
+This edition incorporates the two local repairs from the 16 December review.
+Equation (11.4) keeps the bridge decay above the mesh. In Section 12.3 the
+schedule uses the support of the original link test before continuum
+projection. The finite gauge examples in the review distinguish the exact
+cancellation from truncated phases and a regulator kept fixed. These checks
+complement the analytic proof.
+
+The original internal reviews covered matching, ultraviolet stability and
+passage to the spatial limit. The site review compared the opening statements
+with the proofs and checked the interfaces with the other three accounts.
+Priority questions for external review are the gauge cancellation, the uniform
+estimate in Section 8 and the conditioning argument in Sections 12 and 17.
+
+The source material is in the ai-stochfields project under
+field-equations/abelian-yang-mills-higgs. The companion verification record
+identifies the files by digest. This is an internal mathematical review.
+External peer review is outstanding.
+
+16 December 2026 · Corrections following the four-paper review
+
+Section 5 uses the unit modulus of the link phase for real connections. The
+bare-force estimate requires no deterministic uniform bound on the real link
+potential.
+
+Section 16 now gives the drift cost in the ordinary-past version of (16.10).
+The v^{−10} force bound and at most v^{3/2} from the differentiated kernel
+give (v/κ)^{3/4} v^{−17/2} up to the stated logarithm. The martingale row
+bound is unchanged. For arbitrary smooth periodic tests on a fixed torus the
+constants may depend on its side length. The argument keeps the full mixed
+propagator. It gives no additional full-space uniqueness conclusion.
+
+Corrected article SHA-256 digests
+
+66183ef06e50268495a3f51bda86e85a451bec808b7b9982e65df827b71ffb0f  abelian-higgs-3d.tm
+c45edc4ac835ddf92c4f0720bf3dcfa389bbd48b85d88dc9ff321b90bb9241d1  abelian-higgs-3d.pdf

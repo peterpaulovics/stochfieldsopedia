@@ -1,0 +1,72 @@
+Abelian Higgs and the Dyson–Schwinger equations
+Mathematical audit, 16 December 2026
+
+Which uniqueness claim is being made
+
+The candidate law is given before the observation is introduced. The terminal
+equation in Section 1 acts on fixed cylinders. The observation creates tests
+with a growing number of coordinates. Torus identification requires the moment
+bound (2.4) and the integrated drift error (2.5). No derivation of those two
+assumptions from the fixed-test equation is claimed.
+
+Proof dependencies
+
+1. Section 2 uses the same torus slice, reference covariance, scalar mass and
+force polynomial as the covariant account. C followed by an equation number
+refers to that account. The two output constants of the ordinary force remain
+fixed. The reconstruction estimate passes from terminal tests to tests at the
+current resolution, with the dimension factor in (2.5). The ordinary
+prescription uses the transported insertion.
+
+2. Section 3 compares the densities on a convex set of free paths and uses a
+Gaussian Poincaré inequality there. The small error is needed at high
+resolution. The second-moment test of Corollary 3.2 still assumes (2.4). The
+constructed law satisfies the conditions through the force and forward
+estimates in the construction.
+
+3. For Theorem 4.1 check the simultaneous translation of the connection and
+rotation of the scalar. The periodic affine slices approximate a fixed
+constant shift in full space. The resulting laws agree on gauge invariant
+observables and differ as laws of the representative. Symmetric mixtures can
+be centred. Compact curls cannot detect the constant. General vector tests in
+C(12.1) exclude it.
+
+4. Theorem 5.1 transfers prescribed empirical means for periodic accumulation
+laws at subexponential cost in the volume. It uses observation blocks,
+concentration conditional on the endpoint and binary entropy. Corollary 5.3
+gives a sufficient criterion. In (5.8) first take the joint limit at fixed
+lower and upper infrared indices, then remove the upper index, finally shrink
+the source interval. The slab example explains why stopping at a fixed upper
+index can mislead. The criterion remains unproved. Treating arbitrary
+Maxwell-normalized solutions would also require a replacement for the periodic
+comparison.
+
+Review history
+
+Internal source reviews addressed force reconstruction, transport on free
+paths, the twist, the entropy comparison and the slab argument. The site
+review checked the two additional hypotheses, the distinction between local
+equations and normalization and the equation targets in the construction.
+
+The source material is in the ai-stochfields project under
+field-equations/abelian-yang-mills-higgs. The companion verification record
+identifies the files by digest. This is an internal mathematical review.
+External peer review is outstanding.
+
+16 December 2026 · Corrections following the four-paper review
+
+In the proof of (4.3), the discarded row T′ tested against the exterior
+field K m^D requires the test K T′ in C(12.14). Its bound contains the L¹
+norms of both K T′ and B K T′, where B is the lattice Laplacian in the
+construction. Four differences of the row are needed. The kernel estimate in
+the proof of C(12.13) supplies all four with arbitrary polynomial decay.
+This preserves the stated remainder and absorption.
+
+The correction leaves the hypotheses of Theorem 2.1, the unnormalized
+ambiguity in Theorem 4.1 and the conditional nature of Corollary 5.3
+unchanged. The shrinking-source estimate (5.8) remains open.
+
+Corrected article SHA-256 digests
+
+1fc1f6b5b18a0668fd19d3d947a8b3e24cd46f1b9699f6c7a7ef50b47ba717c4  abelian-higgs-ds.tm
+5f46ccc41bd1f9ae24efaf212fc26417a9c7901c12d04a8c6e50ec7038a71259  abelian-higgs-ds.pdf

@@ -1,0 +1,66 @@
+The sharp scalar cutoff in the Abelian Higgs model
+Mathematical audit, 16 December 2026
+
+Finite law and comparison
+
+The covariance in (1.1) is the compression of the full inverse magnetic
+operator. The scalar determinant is the full proper-time expression. The
+leading mass condition is (1.2). The projection is taken after magnetic
+propagation. The proof uses no identification with the link action in the
+separate three-dimensional construction.
+
+Scope of the two arguments
+
+1. Sections 1–6 give a sufficient range λ > (1 + √3)e² and an explicit
+example. Check the per-real-component variance at zero connection, the layer
+decomposition at the Fourier edge, the Gaussian likelihood split, the
+symmetric determinant translation, the shear with two plateaux and the
+retained mixed gauge row. For the dyadic comparison the output projections and
+comparison cost are given in Section 6.
+
+2. Sections 7–12 recover the leading magnetic cost through clipping. The extra
+cost outside the Fourier ball is essential in the second minimization. A
+missing variance d in the interior contributes 2e²cd − 2λd² after
+minimization. The limiting gain at the edge is c²(λ/2 − e²) before the
+transition and Maxwell costs. Theorem 7.1 proves escape at order n on
+sufficiently large fixed tori for λ > 2e². For 0 < λ ≤ 2e² the Maxwell tail
+excludes this escape, including the equality case.
+
+3. Sections 13 and 14 retain all inputs of the observation. The scalar
+estimate and the high gauge estimate are in the range 0 < λ ≤ 2e². In Theorem
+14.1 low gauge outputs are removed. A comparison on one shared high annulus
+does not give a summable estimate down to fixed frequencies. Even tightness of
+a single unscaled gauge mode in this regime is left open.
+
+Review history
+
+Two independent internal reviews covered the first comparison with the
+interface to the threshold statement, and the magnetic cost through the common
+annulus. The joined account states the reference variance at zero background,
+normalizes the low Gaussian coordinates, specifies the coupling range again
+for Theorem 14.1 and records charge conjugation in the forecast argument.
+References between the two calculations are internal. The stronger theorem
+supersedes only the coupling restriction of the first comparison.
+
+The source material is in the ai-stochfields project under
+field-equations/abelian-yang-mills-higgs. The companion verification record
+identifies the files by digest. This is an internal mathematical review.
+External peer review is outstanding.
+
+16 December 2026 · Corrections following the four-paper review
+
+In the proof of (13.3) the lower-tail estimate is conditional on the
+connection, gauge noise and observed scalar data. First integrate over these
+variables under the reference law. The observation kernel is unchanged on
+passing to the physical joint law. The likelihood ratio is bounded by exp(C
+n²), so the probability is at most exp(C n² − c n³). Comparing separately
+normalized conditional laws would require an extra random normalizer.
+
+The threshold for escape at order n and the scope of the high-frequency
+comparison are unchanged. The argument concerns the sharp scalar projection,
+separately from the covariant family.
+
+Corrected article SHA-256 digests
+
+ab215b62cc43f1dafa3656538f301c36e8fd0f425acf5dbbe451ba86f33fec09  abelian-higgs-sharp-cutoff.tm
+e24b2258b56cfe22be79d37310eb9fec731d24bf16ac2912d153d002fedd0923  abelian-higgs-sharp-cutoff.pdf

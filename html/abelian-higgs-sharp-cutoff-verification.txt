@@ -1,0 +1,83 @@
+The sharp scalar cutoff in the Abelian Higgs model
+Edition verification, 16 December 2026
+
+The first record is historical. The correction and current digests follow it.
+
+Native source in the Stochfieldsopedia article style, with the title theorem
+framed, a two-column table of contents, TeX Gyre Pagella 11 pt on A4 and 26 mm
+margins. Three independent typesetting passes in GNU TeXmacs 2.1.5. The text
+of passes two and three is identical. Both PDF copies agree. MuPDF rendered
+all 18 pages. Contact sheets and selected enlarged pages were inspected, and
+the text extents checked. No unresolved reference markers in the final text.
+
+The two working papers are joined in order. Section-based numbering separates
+the first sufficient comparison (Theorem 1.1) from the threshold (Theorem 7.1)
+and the annulus comparison (Theorem 14.1). Checked the labels against a
+combined LaTeX source. Ten numbered alignments were compared row by row with
+that source and five unintended numbers suppressed. The auxiliary comparison
+quantity in Section 6 is included explicitly.
+
+Checked the saved tree with scan.py, around_pairs.py and nbsp.py. All
+delimiter pairs are structured, inequality signs are slanted and reference
+spacing checks are clean. The saved source has 50 numbered labels, 116
+internal references, 5 explicit proof environments, 11 multiline displays in
+eq-table and 1 alignment with multiple numbers. Expository derivations outside
+proof environments are excluded from this count.
+
+The site exporter produced 912 formulas checked with MathJax 3.2.2. No
+rendering errors. Checked all 155 internal links and local resources,
+including 149 fragment links. No missing or duplicate targets. The index
+entry, theorem links and the dated notice were checked in the same build.
+These checks cover typesetting, navigation and reproducibility. Mathematical
+scope and open points are in the separate audit.
+
+First edition input SHA-256 digests in ai-stochfields/field-equations/abelian-yang-mills-higgs
+
+c2462f774647805195a9b1515b3c10d88f6a8d38c3bbaa54d1b58c33b8a1f5a9  sharp-cutoff-instability.tex
+7d36f485a299a8aa9c68426f4e4fd8eccba0fb5f990997dc5b959b17a10e13a0  magnetic-cost-threshold.tex
+36ff75b4d224365076211f905df85d547b09150fda5e4c8e261d2887cc008c89  joint-forecast-comparison.tex
+
+First edition output SHA-256 digests in stochfieldsopedia
+
+7e8be87bbe087b0a9767a80d843cf64e995c02b407a914bddffca8fb17ab6580  abelian-higgs-sharp-cutoff.tm
+bac37a5ab4c956cab23611364d8041836316ad02edf12079d267b836460e7ffd  abelian-higgs-sharp-cutoff.pdf
+2b3448b8d1edab394fadc316293f78d8f4d9cdcdc2fbee13a0d058b1d4cf4e4d  abelian-higgs-sharp-cutoff-audit.txt
+8abdb5aa8f62a0e961ac53f7d99642b056b1357c860d2f04406d8aa459b32be0  html/abelian-higgs-sharp-cutoff.html
+bac37a5ab4c956cab23611364d8041836316ad02edf12079d267b836460e7ffd  html/abelian-higgs-sharp-cutoff.pdf
+
+16 December 2026 · Verification after the four-paper review
+
+The revised document was typeset three times with GNU TeXmacs. The last two
+text extractions agree and contain no unresolved markers. The two PDF copies
+agree. MuPDF rendered all 18 pages. Page extents were checked and changed
+pages were inspected. The saved source has 50 numbered labels, 116 internal
+references, 5 explicit proof environments and 11 displays using eq-table.
+The source labels, references, delimiters and reference spacing passed the
+checks.
+
+Checked the input manuscripts in their joined order, the joint likelihood
+ratio and the physical exceptional probability in the proof of (13.3).
+
+All 914 article formulas rendered with MathJax 3.2.2. Selected ordered
+tokens in 89 displays agree with the source and the editorial additions
+where applicable. Checked 155 local links and resources, including 149
+fragment links. All targets resolve and anchors are unique. The revised
+index and its links were checked in the same build. These checks cover the
+edition. External mathematical review remains outstanding.
+
+Input SHA-256 digests in ai-stochfields/field-equations/abelian-yang-mills-higgs
+
+c2462f774647805195a9b1515b3c10d88f6a8d38c3bbaa54d1b58c33b8a1f5a9  sharp-cutoff-instability.tex
+50dd63363613a0f53afe72c58998ae91988583766a4977281f54baf44b869966  magnetic-cost-threshold.tex
+36ff75b4d224365076211f905df85d547b09150fda5e4c8e261d2887cc008c89  joint-forecast-comparison.tex
+40b8a626e71affe5ff0b8efabfd5656c17b9d74ff81cd86a594e12a32ac2ff28  abelian-higgs-paper-audit.md
+7a6f8209a0b7bfdc96fc23a4910803281a39dc800110c070671c73a8734ae813  abelian-higgs-paper-audit.patch
+626c233c786d364f1de415ef80c837e6b2c0be3bd9cadb30f0d6859d651b949a  check_paper_audit.py
+
+Output SHA-256 digests in stochfieldsopedia
+
+ab215b62cc43f1dafa3656538f301c36e8fd0f425acf5dbbe451ba86f33fec09  abelian-higgs-sharp-cutoff.tm
+e24b2258b56cfe22be79d37310eb9fec731d24bf16ac2912d153d002fedd0923  abelian-higgs-sharp-cutoff.pdf
+59edec7968aa42036da9e083a475271b2a76837e3d61c18f702fce47f0439001  abelian-higgs-sharp-cutoff-audit.txt
+275cd2707ebcf0cc1aca67e6eba7d3607084392042b468ab5a13a16b8743edfe  html/abelian-higgs-sharp-cutoff.html
+e24b2258b56cfe22be79d37310eb9fec731d24bf16ac2912d153d002fedd0923  html/abelian-higgs-sharp-cutoff.pdf

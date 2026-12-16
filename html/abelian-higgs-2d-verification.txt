@@ -1,0 +1,83 @@
+The two-dimensional Abelian Higgs field
+Edition verification, 16 December 2026
+
+The first record is historical. The correction and current digests follow it.
+
+Native source in the Stochfieldsopedia article style, with the title theorem
+framed, a two-column table of contents, TeX Gyre Pagella 11 pt on A4 and 26 mm
+margins. Three independent typesetting passes in GNU TeXmacs 2.1.5. The text
+of passes two and three is identical. Both PDF copies agree. MuPDF rendered
+all 37 pages. Contact sheets and selected enlarged pages were inspected, and
+the text extents checked. No unresolved reference markers in the final text.
+
+Compared all 119 source labels to the earlier native text, including the two
+appendices. The two references to related work and the links to the
+three-dimensional model have been added to the introduction. Magnetic
+derivatives are upright. Symbols for auxiliary operators, coefficient
+differences and error processes retain their own notation.
+
+Checked the saved tree with scan.py, around_pairs.py and nbsp.py. All
+delimiter pairs are structured, inequality signs are slanted and reference
+spacing checks are clean. The saved source has 119 numbered labels, 170
+internal references, 13 explicit proof environments, 20 multiline displays in
+eq-table and 7 alignments with multiple numbers. Expository derivations
+outside proof environments are excluded from this count.
+
+The site exporter produced 1,422 formulas checked with MathJax 3.2.2. No
+rendering errors. Checked all 228 internal links and local resources,
+including 222 fragment links. No missing or duplicate targets. The index
+entry, theorem links and the dated notice were checked in the same build.
+These checks cover typesetting, navigation and reproducibility. Mathematical
+scope and open points are in the separate audit.
+
+First edition input SHA-256 digests in ai-stochfields/field-equations/abelian-yang-mills-higgs
+
+1cc950132747320d2cd4455d3247f1e10fefa59eba453a23b1f146f82d53fc7f  abelian-higgs-2d-construction.tex
+0bd8fe9dbbf0dacc5413a825f47f69cb7fde938b209094bca23f4a2d642d1d9e  abelian-higgs-2d-construction.tm
+6193b1d4a4ee0de0b2e5e9286ac415f2e05d51b61ca083ed2145e67d58ab51d9  abelian-higgs-2d-audit.txt
+
+First edition output SHA-256 digests in stochfieldsopedia
+
+67ad9c9cb8e8dac2a4eff0bc6d68869358684defcc470d06b3cc330f21829c97  abelian-higgs-2d.tm
+8fc6e53556d63dedadfc338f7a9c3b51fe6a985b61615b584c465f24a5c0470e  abelian-higgs-2d.pdf
+70a9353c7d71457be394b5ce3990a46cbaaebdac4ea0f603a9a6bc0a8da7e27a  abelian-higgs-2d-audit.txt
+7cfe95e692ec4d6c0cf71ec575949e226fc5ae6b8fee298a78ab926307a02a57  html/abelian-higgs-2d.html
+8fc6e53556d63dedadfc338f7a9c3b51fe6a985b61615b584c465f24a5c0470e  html/abelian-higgs-2d.pdf
+
+16 December 2026 · Verification after the four-paper review
+
+The revised document was typeset three times with GNU TeXmacs. The last two
+text extractions agree and contain no unresolved markers. The two PDF copies
+agree. MuPDF rendered all 38 pages. Page extents were checked and changed
+pages were inspected. The saved source has 119 numbered labels, 172 internal
+references, 13 explicit proof environments and 20 displays using eq-table.
+The source labels, references, delimiters and reference spacing passed the
+checks.
+
+Checked both stochastic integrals, the two lowest-block estimates and the
+periodic gauge reduction against the revised source. The two examples in
+check_paper_audit.py still detect the original low-mode failures.
+
+All 1,431 article formulas rendered with MathJax 3.2.2. Selected ordered
+tokens in 196 displays agree with the source and the editorial additions
+where applicable. Checked 230 local links and resources, including 224
+fragment links. All targets resolve and anchors are unique. The revised
+index and its links were checked in the same build. These checks cover the
+edition. External mathematical review remains outstanding.
+
+Input SHA-256 digests in ai-stochfields/field-equations/abelian-yang-mills-higgs
+
+77f2def466a5078b61aae2b86be4dfef434e6c0612eb28a0975eeeb05db6ec81  abelian-higgs-2d-construction.tex
+1beacdc4323e348a7f8df3fcff4b6fd28a033dcadda889f181146dfb7f38b55e  abelian-higgs-2d-construction.tm
+df2421b25f4eea4f1e8adeb38c3115b2748cc8484e551ff25bc5b8bf9ae413c3  abelian-higgs-2d-audit.txt
+40b8a626e71affe5ff0b8efabfd5656c17b9d74ff81cd86a594e12a32ac2ff28  abelian-higgs-paper-audit.md
+7a6f8209a0b7bfdc96fc23a4910803281a39dc800110c070671c73a8734ae813  abelian-higgs-paper-audit.patch
+626c233c786d364f1de415ef80c837e6b2c0be3bd9cadb30f0d6859d651b949a  check_paper_audit.py
+
+Output SHA-256 digests in stochfieldsopedia
+
+e4b80a75615cf100c0b94e93670ceedd10cc804e7506662ec07cc2aff85508f1  abelian-higgs-2d.tm
+ee9130c82051df9653c66f2f3a9b155ae2d27eb90dac538350a30fa99b1da9ca  abelian-higgs-2d.pdf
+35125eb6f17f01e502f521a0c51ad96d577daf65e8a3d87d60bbd7e277e8a814  abelian-higgs-2d-audit.txt
+fa0e9f2c32aa566071f83c9709bc388733adcb8164a7fd128b31d4ff3f0a3998  html/abelian-higgs-2d.html
+ee9130c82051df9653c66f2f3a9b155ae2d27eb90dac538350a30fa99b1da9ca  html/abelian-higgs-2d.pdf

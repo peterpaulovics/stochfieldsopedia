@@ -1,0 +1,68 @@
+The two-dimensional Abelian Higgs field
+Mathematical audit, 16 December 2026
+
+Model and normalization
+
+Theorem 1.1 concerns the unit torus in the trivial bundle, a fixed Coulomb
+chart, prescribed holonomy, unit charge, positive quartic coupling and
+specified finite mass. The cutoffs are matched nested circular Fourier
+projections. The scalar is complex with two real coordinates. For the Schur
+precision first invert the full magnetic operator, compress the covariance and
+invert on the retained modes.
+
+Proof dependencies
+
+1. Sections 2–5 specify the terminal law and the moving shifted Wick magnetic
+inverse. The transport of the Gaussian reference includes variation of the
+connection. The compensating density is needed for equality at finite cutoff.
+The deterministic form and determinant estimates used in this step are proved
+in Appendices A and B.
+
+2. Sections 6–9 pass from the density martingale and joint entropy to kinetic
+bounds and control tails, then compare the reference laws. The translated
+coercivity estimate precedes the comparison. Convergence on the reference
+space alone would not give the coupling in the theorem.
+
+3. Sections 10–13 compute the conditional scalar and gauge responses and
+compare local feedback on adaptive neighbourhoods. The final conclusion
+concerns one interacting innovation, controls on the entire time interval,
+terminal fields in the stated negative Sobolev spaces and convergence in
+probability of the paths on compact intervals.
+
+Review history
+
+The 4 December internal audit examined the analytic estimates and the
+stability proof separately. The site review rechecked the assumptions of
+Theorem 1.1 and clarified the order of the covariance compression in Section
+2. The discussion of other dimensions in Section 1 is for comparison. No
+infinite-volume assertion in two dimensions or equivalence of regulators is
+used.
+
+The source material is in the ai-stochfields project under
+field-equations/abelian-yang-mills-higgs. The companion verification record
+identifies the files by digest. This is an internal mathematical review.
+External peer review is outstanding.
+
+16 December 2026 · Corrections following the four-paper review
+
+Section 11 now uses the reference Brownian motion W^{0,A} in the
+Cameron–Martin density and the mixed score (11.5). Given the initial state
+and future gauge, the two Gaussian terms are centered under the reference
+kernel. The normalized tilted response still uses the interacting law. The
+direct heat insertion is for divergence-free directions. The independent
+analytic argument in Section 12 covers general bounded directions.
+
+In Appendix A the constant complex mode alone gives variance 4 to the
+quadratic Wick mean. The bound following (A.4) now uses (2+l)^{i+j-1} for
+positive degree, including l = −1. For a constant scalar and zero connection
+the derivative vanishes while the lowest density block can be nonzero. After
+(A.9) the low block costs C U² and the minimum using a derivative applies on
+annuli only. In Lemma A.5 the periodic gradient is removed by a unitary
+phase before applying the Coulomb calculation. The harmonic part and the
+heat kernel diagonal are preserved. The summability exponents and the
+statement of Theorem 1.1 are unchanged.
+
+Corrected article SHA-256 digests
+
+e4b80a75615cf100c0b94e93670ceedd10cc804e7506662ec07cc2aff85508f1  abelian-higgs-2d.tm
+ee9130c82051df9653c66f2f3a9b155ae2d27eb90dac538350a30fa99b1da9ca  abelian-higgs-2d.pdf

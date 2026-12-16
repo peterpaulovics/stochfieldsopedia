@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|british|preview-ref|stochfieldsopedia>>
 
@@ -149,6 +149,32 @@
   <math|N\<gtr\>8>, small <math|\<sigma\>\<gtr\>0>>|<\cell>
     <with|par-mode|left|Global critical Polchinski trajectory; infrared limit
     at a scale-invariant fixed point; scaling limit of the field law>
+  </cell>>>>>>>
+
+  <padded-centered|1fn|1fn|<with|font-size|0.84|par-mode|left|<data-table|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|-1|cell-hmode|exact>|<cwith|1|-1|1|1|cell-width|0.26par>|<cwith|1|-1|2|2|cell-width|0.21par>|<cwith|1|-1|3|3|cell-width|0.53par>|<table|<row|<cell|Abelian
+  Higgs accounts>|<cell|Setting>|<cell|Main
+  results>>|<row|<cell|<hlink|Abelian Higgs field in three
+  dimensions|abelian-higgs-3d.tm>>|<cell|<math|d=3>, Coulomb gauge,
+  <math|e\<ne\>0>, <math|\<lambda\>\<gtr\>0>>|<\cell>
+    <with|par-mode|left|Covariant lattice construction, unique ultraviolet
+    limit in a periodic box, stationary accumulation laws and a unique
+    pressure>
+  </cell>>|<row|<cell|<hlink|Abelian Higgs field and the Dyson\USchwinger
+  equations|abelian-higgs-ds.tm>>|<cell|<math|d=3>, torus and full
+  space>|<\cell>
+    <with|par-mode|left|Conditional identification on a torus, constant
+    connections in full space and a criterion for uniqueness of periodic
+    limits>
+  </cell>>|<row|<cell|<hlink|Abelian Higgs field with a sharp scalar
+  cutoff|abelian-higgs-sharp-cutoff.tm>>|<cell|<math|d=3>, periodic
+  box>|<\cell>
+    <with|par-mode|left|Threshold for linear escape of a gauge projection
+    after an ordinary Fourier cutoff on the scalar>
+  </cell>>|<row|<cell|<hlink|Abelian Higgs field in two
+  dimensions|abelian-higgs-2d.tm>>|<cell|<math|d=2>, unit torus, fixed
+  holonomy>|<\cell>
+    <with|par-mode|left|Moving magnetic covariance, exact compensation and
+    convergence on one joint innovation>
   </cell>>>>>>>
 
   <subsection*|The massive fractional quartic field in full space>
@@ -369,9 +395,86 @@
   fermionic correlation functionals converge to a dilation-invariant field
   law (<hlink|Theorem<nbsp>2.1|long-range-symplectic-fermions.tm#thm:global>).
 
+  <subsection*|The three-dimensional Abelian Higgs field>
+
+  The <hlink|construction|abelian-higgs-3d.tm#sec:main> follows the
+  connection and the charged scalar in one forward\Ubackward system. An
+  oscillation estimate controls the derivative in the current. With covariant
+  links and a matched scalar mass the ultraviolet limit is unique at fixed
+  volume. The stationary full-space law is obtained along subsequences
+  (<hlink|Theorem<nbsp>1.1|abelian-higgs-3d.tm#main>). The account proves the
+  local field and Ward identities, gives statistics recovering the physical
+  parameters and establishes a joint limit for the renormalized pressure. The
+  Maxwell upper bound leaves screening open. <hlink|Mathematical
+  audit|abelian-higgs-3d-audit.txt> and <hlink|verification
+  record|abelian-higgs-3d-verification.txt>.
+
+  <subsection*|The Abelian Higgs field and the Dyson\USchwinger equations>
+
+  The <hlink|identification argument|abelian-higgs-ds.tm#classes> recovers
+  the torus law from either terminal prescription under moment and integrated
+  drift bounds (<hlink|Theorem<nbsp>2.1|abelian-higgs-ds.tm#torus>). Constant
+  connections produce distinct stationary gauge representatives solving the
+  local equations on <math|\<bbb-R\><rsup|3>>
+  (<hlink|Theorem<nbsp>4.1|abelian-higgs-ds.tm#nonunique>). The full Maxwell
+  bound excludes this example. Uniqueness with that normalization remains
+  open. <hlink|Mathematical audit|abelian-higgs-ds-audit.txt> and
+  <hlink|verification record|abelian-higgs-ds-verification.txt>.
+
+  <subsection*|The sharp scalar cutoff in three dimensions>
+
+  The <hlink|cutoff comparison|abelian-higgs-sharp-cutoff.tm#model> treats an
+  ordinary Fourier projection after magnetic propagation. For
+  <math|\<lambda\>\<gtr\>2*e<rsup|2>> a finite gauge projection escapes at
+  order of the cutoff on sufficiently large fixed tori. At and below the
+  threshold the account excludes linear escape
+  (<hlink|Theorem<nbsp>7.1|abelian-higgs-sharp-cutoff.tm#main>). Tightness of
+  the unscaled modes in this range remains open. <hlink|Mathematical
+  audit|abelian-higgs-sharp-cutoff-audit.txt> and <hlink|verification
+  record|abelian-higgs-sharp-cutoff-verification.txt>.
+
+  <subsection*|The two-dimensional Abelian Higgs field>
+
+  The <hlink|two-dimensional construction|abelian-higgs-2d.tm#ex:theorem>
+  uses a moving magnetic covariance. The compensating density preserves the
+  specified finite law. At unit charge and fixed holonomy on the unit torus,
+  matched circular cutoffs converge on one innovation
+  (<hlink|Theorem<nbsp>1.1|abelian-higgs-2d.tm#ex:theorem>). The account
+  includes the form and determinant estimates. <hlink|Mathematical
+  audit|abelian-higgs-2d-audit.txt> and <hlink|verification
+  record|abelian-higgs-2d-verification.txt>.
+
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <strong|16 December 2026> \<cdot\> <with|font-shape|italic|corrections to
+    the proofs><next-line><strong|<hlink|The Abelian Higgs
+    field|abelian-higgs-2d.tm#ex:theorem>>
+
+    The <hlink|two-dimensional account|abelian-higgs-2d.tm#ex:horizontal-kernel-score>
+    distinguishes the reference Brownian motion from the innovation and
+    treats the lowest Fourier block separately. The <hlink|three-dimensional
+    construction|abelian-higgs-3d.tm#readout>, the <hlink|Dyson\USchwinger
+    companion|abelian-higgs-ds.tm#shiftpin> and the <hlink|sharp cutoff
+    argument|abelian-higgs-sharp-cutoff.tm#risk> now give further details of
+    the force and likelihood estimates. The theorem statements are unchanged.
+  </news-item>
+
+  <\news-item>
+    <strong|16 December 2026> \<cdot\> <with|font-shape|italic|four new
+    accounts><next-line><strong|<hlink|The Abelian Higgs
+    field|abelian-higgs-3d.tm#main>>
+
+    A covariant construction in three dimensions, the <hlink|Dyson\USchwinger
+    equations|abelian-higgs-ds.tm#classes>, the <hlink|sharp cutoff
+    obstruction|abelian-higgs-sharp-cutoff.tm#main> and the
+    <hlink|two-dimensional model|abelian-higgs-2d.tm#ex:theorem>. The
+    three-dimensional full-space limits are subsequential. These research
+    accounts have undergone internal review. External mathematical review is
+    pending.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|15 December 2026> \<cdot\>
@@ -677,23 +780,27 @@
     <associate|auto-1|<tuple|?|1>>
     <associate|auto-10|<tuple|?|4>>
     <associate|auto-11|<tuple|?|4>>
-    <associate|auto-12|<tuple|?|4>>
+    <associate|auto-12|<tuple|?|5>>
     <associate|auto-13|<tuple|?|5>>
     <associate|auto-14|<tuple|?|5>>
     <associate|auto-15|<tuple|?|5>>
     <associate|auto-16|<tuple|?|6>>
     <associate|auto-17|<tuple|?|6>>
-    <associate|auto-18|<tuple|?|9>>
+    <associate|auto-18|<tuple|?|6>>
+    <associate|auto-19|<tuple|?|6>>
     <associate|auto-2|<tuple|?|1>>
+    <associate|auto-20|<tuple|?|6>>
+    <associate|auto-21|<tuple|?|6>>
+    <associate|auto-22|<tuple|?|10>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|3>>
     <associate|auto-5|<tuple|?|3>>
     <associate|auto-6|<tuple|?|3>>
     <associate|auto-7|<tuple|?|3>>
-    <associate|auto-8|<tuple|?|3>>
+    <associate|auto-8|<tuple|?|4>>
     <associate|auto-9|<tuple|?|4>>
-    <associate|bib-BCG26|<tuple|BCG26|9>>
-    <associate|bib-Gub26|<tuple|Gub26|9>>
+    <associate|bib-BCG26|<tuple|BCG26|10>>
+    <associate|bib-Gub26|<tuple|Gub26|10>>
   </collection>
 </references>
 
@@ -769,13 +876,29 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
+      <with|par-left|<quote|1tab>|The three-dimensional Abelian Higgs field
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-17>>
+
+      <with|par-left|<quote|1tab>|The Abelian Higgs field and the
+      Dyson\USchwinger equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-18>>
+
+      <with|par-left|<quote|1tab>|The sharp scalar cutoff in three dimensions
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-19>>
+
+      <with|par-left|<quote|1tab>|The two-dimensional Abelian Higgs field
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-20>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.2fn>
+      <no-break><pageref|auto-21><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.2fn>
+      <no-break><pageref|auto-22><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

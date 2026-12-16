@@ -1,0 +1,2217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>The sharp scalar cutoff in the Abelian Higgs model</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.5" name="generator"></meta>
+    <style type="text/css">
+      body { text-align: justify } h5 { display: inline; padding-right: 1em }
+      h6 { display: inline; padding-right: 1em } table { border-collapse:
+      collapse } td { padding: 0.2em; vertical-align: baseline } dt { float:
+      left; min-width: 1.75em; text-align: right; padding-right: 0.75em;
+      font-weight: bold; } dd { margin-left: 2.75em; padding-bottom: 0.25em; }
+      dd p { padding-top: 0em; } .subsup { display: inline; vertical-align:
+      -0.2em } .subsup td { padding: 0px; text-align: left} .fraction {
+      display: inline; vertical-align: -0.8em } .fraction td { padding: 0px;
+      text-align: center } .wide { position: relative; margin-left: -0.4em }
+      .accent { position: relative; margin-left: -0.4em; top: -0.1em }
+      .title-block { width: 100%; text-align: center } .title-block p {
+      margin: 0px } .compact-block p { margin-top: 0px; margin-bottom: 0px }
+      .left-tab { text-align: left } .center-tab { text-align: center }
+      .balloon-anchor { border-bottom: 1px dotted #000000; outline: none;
+      cursor: help; position: relative; } .balloon-anchor [hidden] {
+      margin-left: -999em; position: absolute; display: none; }
+      .balloon-anchor: hover [hidden] { position: absolute; left: 1em; top:
+      2em; z-index: 99; margin-left: 0; width: 500px; display: inline-block; }
+      .balloon-body { } .ornament { border-width: 1px; border-style: solid;
+      border-color: black; display: inline-block; padding: 0.2em; } .right-tab
+      { float: right; position: relative; top: -1em; } .no-breaks {
+      white-space: nowrap; } .underline { text-decoration: underline; }
+      .overline { text-decoration: overline; } .strike-through {
+      text-decoration: line-through; } del { text-decoration: line-through
+      wavy red; } .fill-out { text-decoration: underline dotted; } 
+    </style>
+    <link href="favicon-32x32.png" rel="icon"></link>
+    <link href="max-html.css" type="text/css" rel="stylesheet"></link>
+    <link href="stochfieldsopedia.css" type="text/css" rel="stylesheet"></link>
+    <script src="max-html.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="sfo-back">
+      <a href="index.html">Stochfieldsopedia</a><a class="sfo-pdf" href="abelian-higgs-sharp-cutoff.pdf">PDF</a>
+    </div>
+    <table class="title-block" style="margin-bottom: 2em">
+      <tr>
+        <td><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 168.2%"><strong>The sharp scalar cutoff in the Abelian
+            Higgs model</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.25em; margin-bottom: 0.5em">
+          <tr>
+            <td><font style="font-size: 129.7%"><strong>Magnetic cost and the threshold for
+            linear escape in three dimensions</strong></font></td>
+          </tr>
+        </table><table class="title-block" style="margin-top: 0.5em; margin-bottom: 0.5em">
+          <tr>
+            <td><i>16 December 2026</i></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+    <div style="margin-top: 2em; margin-bottom: 0.5em; margin-left: 60px; margin-right: 60px">
+      <p style="margin-bottom: 0.5em">
+        <font style="font-size: 84.1%"><strong>Abstract</strong></font>
+      </p>
+    </div>
+    <div style="margin-bottom: 1em; margin-left: 60px; margin-right: 60px">
+      <p>
+        <font style="font-size: 84.1%">A sharp Fourier projection after magnetic propagation
+        changes the large-field behaviour of the three-dimensional Abelian
+        Higgs model. On sufficiently large fixed tori, a finite projection of
+        the connection escapes at order \(n\) when \(\lambda > 2 e^2\), where
+        \(n\) is the cutoff. For \(0 < \lambda \leqslant 2 e^2\) an
+        exponential estimate excludes escape at that order on every fixed
+        torus. We prove both claims, trace their consequences through the
+        joint observation and compare the mixed response on common
+        high-frequency annuli. Tightness on smaller scales in the second
+        regime remains open.</font>
+      </p>
+    </div>
+    <div class="max-toc">
+      <div class="max-toc-title">
+        Contents
+      </div>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">1<span style="margin-left: 1em"></span>The projected covariance and the
+        mechanism of escape</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-1">1</a>
+      </p>
+      <p>
+        Two finite laws <span style="margin-left: 5mm"></span> <a href="#auto-2">1</a>
+      </p>
+      <p>
+        How to read the threshold <span style="margin-left: 5mm"></span> <a href="#auto-3">2</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">2<span style="margin-left: 1em"></span>The variance at a large
+        transverse background</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-4">3</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">3<span style="margin-left: 1em"></span>Two scalar estimates at the
+        physical coupling</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-5">4</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">4<span style="margin-left: 1em"></span>The connection reference and
+        translations</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-6">5</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>A transverse shear and a charged
+        test field</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-7">6</a>
+      </p>
+      <p>
+        An explicit choice of parameters <span style="margin-left: 5mm"></span> <a href="#auto-8">7</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">6<span style="margin-left: 1em"></span>From the gap to the joint scale
+        process</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-9">8</a>
+      </p>
+      <p>
+        Consequence for the two-cutoff comparison <span style="margin-left: 5mm"></span> <a
+        href="#auto-10">8</a>
+      </p>
+      <p>
+        Scope <span style="margin-left: 5mm"></span> <a href="#auto-11">9</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">7<span style="margin-left: 1em"></span>The threshold for escape at the
+        cutoff scale</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-12">9</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>Maxwell fluctuations with an
+        arbitrary bounded cost shift</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-13">9</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">9<span style="margin-left: 1em"></span>A kinetic inequality after
+        clipping the modulus</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-14">10</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">10<span style="margin-left: 1em"></span>How the ordinary Fourier ball
+        charges the lost mass</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-15">11</a>
+      </p>
+      <p>
+        The region outside the ball <span style="margin-left: 5mm"></span> <a href="#auto-16">11</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">11<span style="margin-left: 1em"></span>A uniform upper estimate on the
+        scalar likelihood</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">12</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">12<span style="margin-left: 1em"></span>Comparison of the two
+        regimes</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-18">13</a>
+      </p>
+      <p>
+        12.1<span style="margin-left: 1em"></span>The side with linear escape <span style="margin-left: 5mm"></span>
+        <a href="#auto-19">13</a>
+      </p>
+      <p>
+        12.2<span style="margin-left: 1em"></span>The side without linear escape <span style="margin-left: 5mm"></span>
+        <a href="#auto-20">14</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">13<span style="margin-left: 1em"></span>The whole scalar row on the
+        original innovation</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-21">14</a>
+      </p>
+      <p>
+        13.1<span style="margin-left: 1em"></span>A lower bound on the mixed forecast error
+        <span style="margin-left: 5mm"></span> <a href="#auto-22">15</a>
+      </p>
+      <p>
+        13.2<span style="margin-left: 1em"></span>Recovering the full row, including the gauge
+        columns <span style="margin-left: 5mm"></span> <a href="#auto-23">15</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">14<span style="margin-left: 1em"></span>High gauge outputs and
+        comparison on a common annulus</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-24">16</a>
+      </p>
+      <p>
+        Lower risk on the high gauge outputs <span style="margin-left: 5mm"></span> <a href="#auto-25">17</a>
+      </p>
+      <p>
+        Upper terminal second moment <span style="margin-left: 5mm"></span> <a href="#auto-26">17</a>
+      </p>
+      <p>
+        Fourth moments and the cutoff shell <span style="margin-left: 5mm"></span> <a href="#auto-27">18</a>
+      </p>
+      <p>
+        Remaining problem <span style="margin-left: 5mm"></span> <a href="#auto-28">18</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-29">18</a>
+      </p>
+    </div>
+    <h2 id="auto-1"><a id="model"></a>1<span style="margin-left: 1em"></span>The projected covariance and the
+    mechanism of escape<span style="margin-left: 1em"></span></h2>
+    <p>
+      <div style="display: inline">
+        <a id="auto-2"></a>
+      </div>
+      <h5>Two finite laws.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The <a href="abelian-higgs-3d.html#sec:law">covariant construction</a> keeps a field at every site
+        and uses exact parallel transport along every link. Here we first
+        propagate on the full scalar space and project the resulting field
+        onto ordinary Fourier modes. The scalar precision on that ball is the
+        inverse of the compressed covariance. This order of operations is
+        essential throughout the proof.
+      </div>
+    </p>
+    <p>
+      We first construct a transverse shear and a charged test field. Their
+      free-energy comparison gives a concrete counterexample. A sharper
+      estimate for the cost of the missing variance gives Theorem <a href="#main">7.1</a>.
+      The last two sections measure how much of the joint response is still
+      controlled when linear escape is excluded.
+    </p>
+    <p>
+      The ordinary Fourier ball is fixed in a chosen Coulomb chart.
+      Multiplication by a local phase can move a scalar mode across its
+      boundary. We give a counterexample to ultraviolet stability at fixed
+      volume and fixed couplings. The mechanism is a change in the variance of
+      the projected scalar near a connection of order the cutoff. A scalar of
+      opposite phase can occupy the missing variance at low covariant kinetic
+      cost. The gain occurs in the interacting law itself.
+    </p>
+    <p>
+      On \(\mathbb{T}_L^3\) write \(V = L^3\), \(\langle f \rangle = V^{- 1} 
+      \int f\) and use Lebesgue measure in the Hilbert norms unless indicated
+      otherwise. Take \(e \ne 0\), \(\mu > 0\) and \(\lambda > 0\). The cutoff
+      \(n\) is a physical frequency. The Maxwell Gaussian \(\gamma_n\) has
+      covariance \((- \Delta)^{- 1}\) on the transverse real modes \(0 < |p|
+      \leqslant n\), \(p \in (2 \pi / L) \mathbb{Z}^3\). Write
+    </p>
+    <center>
+      \(\displaystyle \mathrm{D}_A = \nabla + ieA, \quad H_A =
+      \mathrm{D}_A^{\ast} \mathrm{D}_A +
+\mu, \qquad P = P_n =
+      \textbf{1}_{\{|p| \leqslant n\}}, \quad C_A = PH_A^{- 1}
+P.\)
+    </center>
+    <p>
+      The inverse acts on the full scalar space. The two real coordinates per
+      complex coefficient use the realification of \(C_A\). The law is
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="law"></a>\(\displaystyle \nu_n (\mathrm{d} A,
+        \mathrm{d} \phi) \propto e^{- Q (A) - U_n (\phi)}
+\gamma_n (\mathrm{d}
+        A) \gamma_{C_A} (\mathrm{d} \phi), \qquad U_n (\phi) =
+\int \left(
+        \frac{\lambda}{4} | \phi |^4 + \beta_n | \phi |^2 \right), \)</td>
+        <td align="right">(1.1)</td>
+      </tr>
+    </table>
+    <p>
+      where \(Q (A) = \int_0^{\infty} e^{- \mu t} \text{Tr} (e^{t \Delta} -
+      e^{- t
+\mathrm{D}_A^{\ast} \mathrm{D}_A}) \mathrm{d} t / t\) is kept in
+      full. A field-independent vacuum term cancels. For the scalar mass we
+      use only
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="mass"></a>\(\displaystyle c = \frac{1}{2 \pi^2},
+        \qquad - \beta_n / n \longrightarrow b = (2 \lambda +
+e^2) c. \)</td>
+        <td align="right">(1.2)</td>
+      </tr>
+    </table>
+    <p>
+      At \(A = 0\) the free scalar variance per real component divided by
+      \(n\) tends to \(c\). The free transverse polarizations contribute \(2
+      c\). Condition <class style="font-style: normal">(<a href="#mass">1.2</a>)</class> allows any \(o
+      (n)\) correction, including a logarithmic subtraction and a fixed finite
+      mass. The first comparison displays the instability in an explicit
+      example. Theorem <a href="#main">7.1</a> will locate the threshold for escape
+      at order \(n\).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-3"></a>
+      </div>
+      <h5>How to read the threshold.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        A nearly constant connection of size \(n\) shifts the preferred
+        scalar momentum by a distance comparable with the radius of the
+        Fourier ball. At its edge the variance profile drops from \(c\) to \(c
+        / 2\). A compensating wave can occupy the missing variance. The
+        limiting gain per \(Vn^2\) from the two plateaux of the shear is \(c^2
+        (\lambda / 2 - e^2)\) before the transition and Maxwell costs. To
+        exclude escape when this gain is nonpositive one must also charge
+        modes pushed outside the ball. The separate minima are computed in
+        <class style="font-style: normal">(<a href="#inside">12.1</a>)</class> and <class style="font-style: normal">(<a href="#far">12.2</a>)</class>.
+      </div>
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">1.1</class>. </strong><i><a id="firstmain"></a>Suppose
+        \(\lambda > (1 + \sqrt{3}) e^2\). For every sufficiently large
+        <em>fixed</em> \(L\), there exist a finite frequency \(m\) and
+        constants \(\delta, \kappa > 0\), independent of \(n\), such that for
+        all large \(n\),</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="firstescape"></a>\(\displaystyle \nu_n  \{\|P_m A\|_2
+          \leqslant \delta n\} \leqslant e^{- \kappa n^2} . \)</td>
+          <td align="right">(1.3)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>Here \(P_m\) acts on the transverse modes. In particular the
+        terminal laws are not tight even on this finite-dimensional
+        projection. For \(\Theta = (A, \phi)\) use the joint SISSA observation
+        and covariance</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle j_t = t \Theta +\mathcal{B}_t = W_t + \int_0^t Y_s
+          \mathrm{d} s, \qquad Y_t
+=\mathbb{E} [\Theta \mid j_t], \quad G_t =
+          \text{Cov} (\Theta \mid j_t), \quad
+\mathrm{d} Y_t = G_t \mathrm{d}
+          W_t,\)
+        </center></i>
+      </p>
+      <p>
+        <i>where \(\mathcal{B}\) is standard Brownian motion in the retained
+        real Hilbert space, independent of \(\Theta\), and \(W\) is the
+        innovation. At every fixed \(t > 0\),</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="forecast"></a>\(\displaystyle \Pr \{\|P_m Y_t^A
+            \|_2 > \delta n / 2\} \longrightarrow 1, \qquad \liminf_{n
+\to
+            \infty} n^{- 2} \mathbb{E} \int_0^t \|P_m G_s^{A, \cdot}
+            \|_{\text{HS}}^2
+\mathrm{d} s > 0. \)</td>
+            <td align="right">(1.4)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p>
+      For example \(e = 1, \lambda = 4\) works at \(L = 10^4\) by the explicit
+      bounds in the shear calculation below. The first comparison drops a
+      positive kinetic cost. Restoring it in the second comparison gives the
+      threshold \(\lambda = 2 e^2\) for escape at order \(n\). We first prove
+      the local variance estimate needed for the comparison.
+    </p>
+    <h2 id="auto-4">2<span style="margin-left: 1em"></span>The variance at a large transverse
+    background<span style="margin-left: 1em"></span></h2>
+    <p>
+      For a positive operator \(T\) denote its complex diagonal by \(\rho
+      (T)\). Define
+    </p>
+    <center>
+      \(\displaystyle R (v) = \frac{1}{(2 \pi)^3}  \int_{| \xi | \leqslant 1}
+      \frac{\mathrm{d}
+\xi}{| \xi + v|^2} .\)
+    </center>
+    <p>
+      This radial function is continuous, \(R (0) = c\), \(R (v) \leqslant c\)
+      by intersection of balls in the layer-cake representation, and \(R (v) =
+      c / 2\) at \(|v| = 1\). Indeed at tangency, in spherical coordinates
+      about the singularity, the radial length in an inward direction of
+      cosine \(z\) is \(2 z\), \(0 < z < 1\).
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">2.1</class>. </strong><i><a id="variance"></a>Let
+        \(a\) be a fixed smooth transverse vector field. If the smooth
+        transverse \(A_n\) satisfy \(\|A_n / n - a\|_2 \to 0\), put \(K = n^{3
+        / 5}\) and</i>
+      </p>
+      <p>
+        <i><center>
+          \(\displaystyle C_n^{>} = PH_{A_n}^{- 1}  \textbf{1}_{\{H_{A_n} >
+          K^2 \}} P, \qquad r_n = n^{-
+1} \rho (C_n^{>}) .\)
+        </center></i>
+      </p>
+      <p style="margin-bottom: 1em">
+        <i>Then \(r_n \to R (ea (\cdot))\) in \(L^2 (\mathbb{T}_L^3)\). No
+        derivative estimate on \(A_n / n - a\) is needed.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>First insert a fixed rescaled mass
+      \(\alpha > 0\) and set \(S = (H_{A_n} / n^2 + \alpha^2)^{- 1}\). We
+      claim
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="smooth"></a>\(\displaystyle n^{- 3} \rho (PSP)
+        \longrightarrow R_{\alpha}  (ea (x)) = \frac{1}{(2 \pi)^3} 
+\int_{|
+        \xi | \leqslant 1} \frac{\mathrm{d} \xi}{| \xi + ea (x) |^2
+        +
+\alpha^2}  \quad \text{in } L^2 . \)</td>
+        <td align="right">(2.1)</td>
+      </tr>
+    </table>
+    <p>
+      On the normalized wave \(u_p = V^{- 1 / 2} e^{ipx}\) the approximation
+      to \(Su_p\) is \(v_p = u_p / (|p / n + ea (x) |^2 + \alpha^2)\). For
+      \(H_{na}\) the \(L^2\) residual is \(O_{\alpha, a, L} (1 / n)\)
+      uniformly over \(|p| \leqslant n\), by differentiating the smooth
+      amplitude. Let \(\mathrm{D} = n^{- 1} \mathrm{D}_{A_n}\), \(\mathrm{D}_0
+      = n^{- 1} \mathrm{D}_{na}\). The additional form error against \(w\) is
+    </p>
+    <center>
+      \(\displaystyle \langle \mathrm{D} w, (\mathrm{D} - \mathrm{D}_0) v_p
+      \rangle + \langle
+(\mathrm{D} - \mathrm{D}_0) w, \mathrm{D}_0 v_p
+      \rangle .\)
+    </center>
+    <p>
+      Its absolute value is at most \(C_{\alpha, a, L} \|A_n / n - a\|_2 (\|
+      \mathrm{D} w\|_2 +\|w\|_2)\), since \(v_p, \mathrm{D}_0 v_p\) are
+      uniformly bounded. Coercivity with \(\alpha^2\) gives \(\sup_{|p|
+      \leqslant n} \|Su_p - v_p \|_2 = o (1)\). The extra \(P\) on the output
+      changes \(v_p\) by \(o (1)\) in \(L^2\) uniformly for \(|p| \leqslant n
+      - \sqrt{n}\) by the amplitude derivative bound. The remaining strip
+      contains \(o_L (n^3)\) modes. Sum \(\overline{u_p} PSu_p\) and use the
+      Riemann sum to get <class style="font-style: normal">(<a href="#smooth">2.1</a>)</class>.
+    </p>
+    <p>
+      Here are details for removing the regularization at a sharp projection.
+      They also explain the role of \(K\). For a spectral block \(T =
+      H_{A_n}^{- 1}  \textbf{1}_{\{r^2 < H_{A_n} \leqslant 4 r^2 \}}\) or a
+      subinterval, \(K \leqslant r \leqslant n\), write \(X = (n / r)^{1 /
+      4}\). We use
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="block"></a>\(\displaystyle n^{- 1} \| \rho
+        (PTP)\|_{L^2_{\text{av}}} \leqslant C_L  [r^{- 1 / 2} + (1 +
+\log X)^2
+        X^{- 1 / 2}] . \)</td>
+        <td align="right">(2.2)</td>
+      </tr>
+    </table>
+    <p>
+      We give the estimate including the contribution from the sharp edge.
+      Heat domination gives \(\rho (T) \leqslant C_L r\) by majorizing the
+      spectral projection by \(e^4 e^{- H_{A_n} / r^2}\). Thus \(\text{Tr} T^2
+      \leqslant C_L / r\), \(\|T\|_{\text{op}} \leqslant r^{- 2}\). Decompose
+      \(P\) into a sharp outer strip of thickness \(O (1)\) and smooth dyadic
+      inner layers \(D_d\) of thickness \(d\) through a smooth core at \(d
+      \asymp n\). Telescope smooth interior cutoffs at distances \(d, 2 d\)
+      from the boundary. Their symbol derivatives of order \(j\) are \(O_j
+      (d^{- j})\). For \(f = \rho (D_d TD_d^{\ast})\),
+    </p>
+    <center>
+      \(\displaystyle \langle f \rangle \leqslant C_L r, \qquad
+      \|f\|_{L^2_{\text{av}}}^2 \leqslant
+C_L \min (n^2 d / r, r^2 (n / d)^2)
+      .\)
+    </center>
+    <p>
+      The first bound in the minimum uses the evaluation norm on \(O_L (n^2
+      d)\) frequencies and holds for the sharp strip at \(d = 1\). The second
+      uses the smooth kernel \(L^1\) estimate \(Cn / d\) on the rows of \(T^{1
+      / 2}\). Radial Fourier inversion bounds the Euclidean kernel by \(C_j nd
+      \hspace{0.17em} |x|^{- 1}  (1 + d|x|)^{- j}\), followed by
+      periodization.
+    </p>
+    <p>
+      For \(J \geqslant d\), the smooth layer also satisfies
+    </p>
+    <center>
+      \(\displaystyle \sum_{|k| > J} | \hat{f} (k) |^2 \leqslant C_L n^2 d^2 /
+      (Jr), \qquad
+\sum_{|k| \leqslant J} | \hat{f} (k) |^2 \leqslant C_L r^2 
+      (J / d)^3\)
+    </center>
+    <p>
+      with averaged Fourier coefficients. For the first estimate each
+      coefficient sums matrix entries \(T_{p, p - k}\) over at most \(C_L n^2
+      d^2 / |k|\) indices. Thicken lattice cells and integrate in the radii
+      \(|p|, |p - k|\) with Jacobian \(2 \pi |p|  |p - k| / |k|\).
+      Cauchy&ndash;Schwarz and the bound on \(\text{Tr} T^2\) give the
+      assertion. For the second, on each cube of side \(d^{- 1}\) one has
+      \(\int_{\text{cube}} f \leqslant C_L rd^{- 3}\). Indeed on the periodic
+      lift let \(w = (1 + d^2 |x - x_0 |^2)^2\) about its centre. The
+      Euclidean operators \(wD_d w^{- 1}\) and \(w^{- 1} D_d w\) are bounded
+      in \(L^2\) uniformly, by expanding the polynomial commutators using the
+      symbol derivatives and taking adjoints. Apply the latter to the weighted
+      rows \(w^{- 1} T^{1 / 2}  (x, \cdot)\), using \(\rho (T) \leqslant C_L
+      r\). This proves the cube estimate. A smooth low pass at \(J\) applied
+      to \(f\) therefore has supremum at most \(C_L r (J / d)^3\) by summing
+      its rapidly decreasing kernel over cubes, and \(L^1\) norm at most \(C_L
+      r\). This proves the second estimate by Parseval.
+    </p>
+    <p>
+      For \(r / X \leqslant d \leqslant rX\) use \(J = dX^2\), giving
+      \(\|f\|_{L^2_{\text{av}}}^2 \leqslant C_L n^2 / X\). For smaller and
+      larger \(d\) use respectively the first and second elementary layer
+      bounds. Sum \(\|f\|_{L^2_{\text{av}}}^{1 / 2}\) by the triangle
+      inequality on the rows in \(L^4_x (L^2_y)\), including the sharp strip
+      separately. The outer sums are geometric, and there are \(O (1 + \log
+      X)\) intermediate layers. Squaring proves <class style="font-style: normal">(<a href="#block">2.2</a>)</class>.
+    </p>
+    <p style="margin-bottom: 1em">
+      For \(0 < \eta < 1\) the contribution of \(K^2 < H_{A_n} \leqslant
+      \eta^2 n^2\) to \(r_n\) is thus bounded in \(L^2\) by \(C_L  [K^{- 1 /
+      2} + (1 + | \log \eta |)^2 \eta^{1 / 8}]\). The regularized inverse on
+      this interval is smaller. The part of \(n^{- 3} \rho (PSP)\) below
+      \(K^2\) tends to zero at fixed \(\alpha\), since its \(L^1\) norm is
+      \(O_L (\alpha^{- 2} K^3 / n^3)\) by heat counting, and its supremum is
+      \(O_L (\alpha^{- 2})\) by the rank density of \(P\). Above \(\eta^2
+      n^2\) the difference of rescaled inverse multipliers is at most
+      \(\alpha^2 / \eta^4\), so the normalized diagonal difference is at most
+      \(C_L \alpha^2 / \eta^4\). First take \(n \to \infty\), then \(\alpha
+      \downarrow 0\), then \(\eta \downarrow 0\). The convergence \(R_{\alpha}
+      \to R\) is uniform by integrating the radial difference over all of
+      \(\mathbb{R}^3\). This proves the lemma.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h2 id="auto-5">3<span style="margin-left: 1em"></span>Two scalar estimates at the physical
+    coupling<span style="margin-left: 1em"></span></h2>
+    <p>
+      Set \(b_n = - \beta_n / n\), \(F_n (A) =\mathbb{E}_{\gamma_{C_A}} e^{-
+      U_n}\) and
+    </p>
+    <center>
+      \(\displaystyle f (r, z) = \frac{\lambda}{4} z^2 + (2 \lambda r - b) z +
+      2 \lambda r^2 - 2 br,
+\qquad f_0 = f (c, 0) .\)
+    </center>
+    <p>
+      Indeed, if \(g\) has two independent centred real Gaussian components of
+      variance \(r\), and \(|u|^2 = z\), then \(\mathbb{E} |u + g|^4 = z^2 + 8
+      rz + 8 r^2\) and \(\mathbb{E} |u + g|^2 = z + 2 r\). Write \(f_n\) for
+      the same polynomial with \(b_n\). All likelihoods below are scalar
+      expectations at a given connection.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">3.1</class>. </strong><i><a id="small"></a>For
+        any sequence with \(A_n / n \to 0\) in \(L^2\),</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="upper"></a>\(\displaystyle \limsup_{n \to
+            \infty}  \frac{\log F_n (A_n)}{Vn^2} \leqslant - f_0 +
+\frac{e^4
+            c^2}{\lambda} = : u_{\ast} . \)</td>
+            <td align="right">(3.1)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Split the reference Gaussian into
+      independent magnetic spectral parts, then project by \(P\). In the field
+      divided by \(\sqrt{n}\), condition on the low part \(u\), allowing any
+      value. The high part \(g\) has covariance \(C_n^{>} / n\) with operator
+      norm at most \(1 / (nK^2)\) and pointwise component variance \(r_n\).
+      Put
+    </p>
+    <center>
+      \(\displaystyle V_{n, M} (v) = \min \{\lambda |v|^4 / 4 - b_n |v|^2,
+      M\}, \qquad J (g) = \int
+V_{n, M}  (u + g) .\)
+    </center>
+    <p>
+      For fixed \(M > 0\) the potentials have a common Lipschitz constant
+      \(C_M\), hence \(J\) is \(C_M  \sqrt{V}\)-Lipschitz. The elementary
+      Gaussian exponential bound gives
+    </p>
+    <center>
+      \(\displaystyle \log \mathbb{E}_g e^{- n^2 J (g)} \leqslant - n^2
+      \mathbb{E}_g J (g) + C_M^2
+Vn^3 / (2 K^2) .\)
+    </center>
+    <p>
+      For instance, realize \(g\) by the covariance square root times a
+      standard Brownian endpoint at time one. The martingale of \(J\) has
+      gradient bounded by \(C_M  \sqrt{V / (nK^2)}\) by Gaussian smoothing.
+      The exponential martingale proves the estimate. It bounds the uncapped
+      likelihood from above. The error divided by \(Vn^2\) vanishes since
+      \(K^2 / n \to \infty\).
+    </p>
+    <p>
+      For \(N\) a standard real two-dimensional Gaussian the pointwise
+      expectation is at least \(\inf_v \mathbb{E}V_{n, M}  (v + \sqrt{r_n (x)}
+      N)\). Its spatial average converges to \(\inf_v \mathbb{E}V_M  (v +
+      \sqrt{c}  \hspace{0.17em} N)\), where \(V_M\) uses \(b\). Indeed the
+      potentials converge uniformly for fixed cap and the Lipschitz error is
+      at most \(C_M \mathbb{E} |N|  \hspace{0.17em} | \sqrt{r_n (x)} -
+      \sqrt{c} |\). Use Lemma <a href="#variance">2.1</a>. The bound is uniform in the
+      low part and hence survives integration over it.
+    </p>
+    <p style="margin-bottom: 1em">
+      As \(M \to \infty\) the infima converge to \(\min_{z \geqslant 0} f (c,
+      z)\). To see compactness of minimizing sequences, along any \(M_j \to
+      \infty\), \(|v_j | \to \infty\) the capped values tend to infinity for
+      each fixed \(N\), with a common lower bound. Fatou excludes escape, and
+      on bounded sets Gaussian moments give uniform convergence. Finally \(2
+      \lambda c - b = - e^2 c\), so the minimum is \(f_0 - e^4 c^2 /
+      \lambda\).<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Lemma <class style="font-style: normal">3.2</class>. </strong><i><a id="large"></a>Suppose
+        \(A_n / n \to a\) as in Lemma <a href="#variance">2.1</a>. For any smooth complex
+        \(h_n\) such that \(Ph_n / \sqrt{n}\) is bounded uniformly in supremum
+        norm, one has</i>
+      </p>
+      <div style="margin-bottom: 1em">
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="lower"></a>\(\displaystyle \begin{array}{rl}
+ 
+            \frac{\log F_n (A_n)}{Vn^2} \geqslant & - \langle f (R (ea), |Ph_n
+            |^2 / n)
+  \rangle - \frac{\| \mathrm{D}_{A_n} h_n \|_2^2 + \mu
+            \|h_n \|_2^2}{2 Vn^2} -
+  o (1) .
+\end{array} \)</td>
+            <td align="right">(3.2)</td>
+          </tr>
+        </table></i>
+      </div>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>Use the full magnetic Gaussian before
+      projection. Equivalently work with its finitely many coordinates below
+      \(K^2\), its projected high part and the single Gaussian linear
+      functional for shifting by \(h_n\). Restrict every real standard normal
+      coefficient in the low spectral subspace to \([- n^{- 10}, n^{- 10}]\),
+      an event \(D\). The heat trace bounds the number by \(C_L K^3\). Thus
+      \(- \log \Pr (D) \leqslant C_L K^3 \log n = o (n^2)\). On \(D\) the
+      projected low field divided by \(\sqrt{n}\) has supremum at most \(C_{L,
+      \mu} nK^{3 / 2} n^{- 10}\) by the evaluation norm of \(P\) and \(H_{A_n}
+      \geqslant \mu\).
+    </p>
+    <p>
+      For clarity, write \(X\) for the full centred magnetic Gaussian and
+      \(Z_h\) for its real Cameron&ndash;Martin linear functional of variance
+      \(\mathcal{E}_A (h) = \| \mathrm{D}_A h\|_2^2 + \mu \|h\|_2^2\).
+      Translation gives
+    </p>
+    <center>
+      \(\displaystyle F_n (A_n) =\mathbb{E} \exp \{- U_n (PX + Ph_n) - Z_{h_n}
+      -\mathcal{E}_{A_n}
+(h_n) / 2\} .\)
+    </center>
+    <p style="margin-bottom: 1em">
+      This identity follows also by the finite-dimensional joint Gaussian
+      formula for \(PX, Z_{h_n}\), with cross covariance \(Ph_n\). Restrict
+      the expectation to \(D\) and use Jensen. Symmetry gives \(\mathbb{E}
+      [Z_{h_n} \mid D] = 0\). The high part is independent of \(D\). The
+      conditional expectation of \(U_n / (Vn^2)\) is therefore the average of
+      \(f_n (r_n, |Ph_n |^2 / n)\) up to \(o (1)\), by the uniform low-field
+      bound and bounded \(L^2\) norms of \(r_n\). Apply Lemma <a href="#variance">2.1</a>
+      to the linear and quadratic variance terms.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      The two inequalities use both \(n \ll K^2\) and \(K^3 \log n \ll n^2\).
+      The low variables in the upper bound can have an arbitrary phase and
+      arbitrarily large amplitude. The lower bound keeps the complementary
+      magnetic modes in the cost of the chosen translation.
+    </p>
+    <h2 id="auto-6">4<span style="margin-left: 1em"></span>The connection reference and
+    translations<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let \(\sigma_n\) be the probability proportional to \(e^{- Q (A)}
+      \gamma_n (\mathrm{d} A)\). The physical connection marginal is \(F_n
+      \mathrm{d} \sigma_n / \int F_n \mathrm{d} \sigma_n\). We need the
+      following two properties of this reference.
+    </p>
+    <center>
+      <a id="subg"></a><a id="qshift"></a>\(\displaystyle \begin{array}{rl}
+ 
+      \mathbb{E}_{\sigma_n} e^{\langle v, A \rangle} & \leqslant \exp (\langle
+      v,
+  (- \Delta)^{- 1} v \rangle / 2), \hspace{3cm}   \text{(4.1)} \\
+  Q
+      (A + H) + Q (A - H) - 2 Q (A) & \leqslant 2 Q (H), \qquad Q (nP_n a) =
+ 
+      O_{L, a} (n^{3 / 2}) \hspace{3cm}   \text{(4.2)} 
+\end{array}\)
+    </center>
+    <p>
+      for fixed smooth transverse mean-zero \(a\). All vectors in <class
+      style="font-style: normal">(<a href="#subg">4.1</a>)</class> are in the retained transverse space.
+    </p>
+    <p>
+      Here are the details. The magnetic heat kernel bridge formula used in
+      [<a href="#bib-BG">BG</a>] writes \(Q (A)\) as the integral of \(1 - \cos (e
+      \ell_A)\) against the free rooted loop measure with mass \(\mu\),
+      including all windings, with \(\ell_A\) the line integral of the
+      one-form. With a lower duration cutoff the measure is finite.
+      Symmetrizing loop orientation and taking a Poisson sum \(Z\) of the
+      charge-weighted loop functionals gives \(e^{- Q_{\text{cut}} (A)}
+      =\mathbb{E}_Z e^{i \langle Z, A \rangle}\). Integrating the Maxwell
+      Gaussian after a real linear tilt therefore gives the free exponential
+      in <class style="font-style: normal">(<a href="#subg">4.1</a>)</class> multiplied by
+    </p>
+    <center>
+      \(\displaystyle \frac{\mathbb{E}_Z e^{- \langle Z, (- \Delta)^{- 1} Z
+      \rangle / 2} \cos
+\langle Z, (- \Delta)^{- 1} v \rangle}{\mathbb{E}_Z
+      e^{- \langle Z, (-
+\Delta)^{- 1} Z \rangle / 2}} \leqslant 1.\)
+    </center>
+    <p>
+      Remove the duration cutoff by dominated convergence. The cosine addition
+      law gives the first inequality in <class style="font-style: normal">(<a href="#qshift">4.2</a>)</class>
+      loop by loop, since \(\cos (e \ell_A) \leqslant 1\).
+    </p>
+    <p>
+      For the last bound, the derivatives and values of \(P_n a\) are
+      uniformly bounded. On a contractible bridge of length \(t \leqslant 1\)
+      the mean square of its circulation is \(O_a (t^2)\). Indeed subtract the
+      constant value at the root and use the bridge drift \(- (X_s - X_0) / (t
+      - s)\) and diffusion \(\sqrt{2}\). The It&ocirc; correction vanishes by
+      transversality. The stochastic integral has second moment bounded by \(C
+      \int_0^t s (t - s) / t \mathrm{d} s\), and the drift has \(L^2\) norm
+      bounded by \(C \int_0^t [s (t - s) / t] / (t - s) \mathrm{d} s\).
+      Nonzero windings have exponentially small heat weight at zero and can
+      use \(1 - \cos \leqslant 2\). Hence the short-time contribution is
+      bounded by \(C_{L, a}  (1 + \int_0^1 t^{- 5 / 2} \min (1, n^2 t^2)
+      \mathrm{d} t)\). Long times have finite mass. This proves <class style="font-style: normal">(<a
+      href="#qshift">4.2</a>)</class>.
+    </p>
+    <p>
+      If \(E\) is any symmetric event in the connection space and \(H\) is
+      retained, symmetry and the arithmetic&ndash;geometric mean give the
+      useful comparison
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="translate"></a>\(\displaystyle \sigma_n  (H + E)
+        \geqslant \exp \{-\| \nabla H\|_2^2 / 2 - Q (H)\} 
+\hspace{0.17em}
+        \sigma_n (E) . \)</td>
+        <td align="right">(4.3)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed at \(A \in E\) average the reference densities at \(H + A\) and
+      \(H - A\). The Maxwell cross terms cancel in their geometric mean and
+      <class style="font-style: normal">(<a href="#qshift">4.2</a>)</class> controls the remaining
+      determinant. Only the reference enjoys <class style="font-style: normal">(<a href="#subg">4.1</a>)</class>.
+      We use both scalar estimates to handle the physical marginal.
+    </p>
+    <h2 id="auto-7">5<span style="margin-left: 1em"></span>A transverse shear and a charged test
+    field<span style="margin-left: 1em"></span></h2>
+    <p>
+      Choose \(0 < q < 1\) close to one, set \(d = c - R (q \textbf{e}_2)\)
+      and \(z = 4 d\). On the unit circle choose a smooth real function \(s\)
+      which equals \(+ 1\) and \(- 1\) on two plateaux, with \(s (y + 1 / 2) =
+      - s (y)\), \(|s| \leqslant 1\). Choose smooth \(0 \leqslant \chi_{\pm}
+      \leqslant 1\) supported in the interiors of the respective plateaux,
+      with \(\chi_+ + \chi_- = 1\) except on a set of length at most \(\tau\).
+      This is possible for any \(\tau > 0\) by smoothing a square wave and
+      leaving space for both transitions. Use \(y = x_1 / L\) and define
+    </p>
+    <center>
+      \(\displaystyle a (x) = \frac{q}{e} s (y) \textbf{e}_2, \qquad H_n =
+      nP_n a, \qquad h_n (x) =
+\sqrt{nz}  (\chi_+ (y) e^{- ip_n x_2} + \chi_-
+      (y) e^{ip_n x_2})\)
+    </center>
+    <p>
+      where \(p_n\) is the nearest frequency in \((2 \pi / L) \mathbb{Z}\) to
+      \(qn\). The connection is transverse and has no harmonic mode. For fixed
+      \(q < 1\), fixed profiles and fixed \(L\), smooth Fourier tails give
+    </p>
+    <center>
+      \(\displaystyle \|P_n a - a\|_{\infty} = O_N (n^{- N}), \qquad \|Ph_n -
+      h_n \|_{\infty} = O_N
+(n^{- N})  \quad \text{for every } N.\)
+    </center>
+    <p>
+      Indeed each envelope has frequencies in the first direction and the
+      retained width there grows as \(n \sqrt{1 - q^2}\). On the support of
+      each charged wave its phase derivative cancels \(iena\) up to the
+      bounded rounding error. Hence \(\| \mathrm{D}_{H_n} h_n \|_2 = O_{L, q,
+      \tau} (\sqrt{n})\).
+    </p>
+    <p>
+      For a small fixed \(\eta > 0\) consider the symmetric reference event
+    </p>
+    <center>
+      \(\displaystyle E_n = \{B : \|B\|_2^2 \leqslant (2 c + \eta) Vn\} .\)
+    </center>
+    <p>
+      Expanding <class style="font-style: normal">(<a href="#subg">4.1</a>)</class> at zero shows
+      \(\mathbb{E}_{\sigma_n} \|B\|_2^2 \leqslant 2 \sum_{0 < |p| \leqslant n}
+      |p|^{-
+2} = (2 c + o (1)) Vn\), so \(\liminf_n \sigma_n (E_n) > 0\). For
+      \(A = H_n + B\), \(B \in E_n\), the estimate \(|h_n |^2 \leqslant nz\)
+      gives
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="kinetic"></a>\(\displaystyle \frac{\| \mathrm{D}_A h_n
+        \|_2^2 + \mu \|h_n \|_2^2}{2 Vn^2} \leqslant e^2  (c
++ \eta / 2) z + o
+        (1) . \)</td>
+        <td align="right">(5.1)</td>
+      </tr>
+    </table>
+    <p>
+      The cross term costs \(O_L (n^{3 / 2})\) before division. Also \(A / n
+      \to a\) in \(L^2\) uniformly on this event. Lemma <a href="#large">3.2</a>
+      applies uniformly, since otherwise one can select a contradicting
+      sequence \(B_n \in E_n\).
+    </p>
+    <p>
+      On the part of relative volume at least \(1 - \tau\) where an envelope
+      equals one we have \(R (ea) = c - d\) and \(|h_n |^2 / n = z\).
+      Elsewhere the polynomial is uniformly bounded for \(0 \leqslant R
+      \leqslant c\), \(0 \leqslant |h_n |^2 / n \leqslant 4 c\). Thus
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="gain"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \liminf_n \inf_{B \in E_n}  \frac{\log F_n  (H_n + B)}{Vn^2} &
+        \geqslant - f
+  (c - d, 4 d) - 4 e^2 cd - C_{\lambda, e}  (\eta +
+        \tau)\\
+  & = - f_0 + 2 \lambda d^2 - 2 e^2 cd - C_{\lambda, e}  (\eta
+        + \tau) .
+\end{array} \)</td>
+        <td align="right">(5.2)</td>
+      </tr>
+    </table>
+    <p>
+      In the second line the kinetic cost from the Maxwell fluctuations has
+      been included. In particular the gain is not inferred merely from a
+      variance deficit in a prescribed deterministic background.
+    </p>
+    <p>
+      Write \(Z_n = \int F_n \mathrm{d} \sigma_n\). Restrict to \(H_n + E_n\)
+      and use <class style="font-style: normal">(<a href="#translate">4.3</a>)</class>. The Maxwell cost
+      satisfies
+    </p>
+    <center>
+      \(\displaystyle \frac{\| \nabla H_n \|_2^2}{2 Vn^2} \leqslant
+      \frac{q^2}{2 e^2 L^2}  \int_0^1
+|s' (y) |^2 \mathrm{d} y.\)
+    </center>
+    <p>
+      Combining this with <class style="font-style: normal">(<a href="#qshift">4.2</a>)</class> and <class
+      style="font-style: normal">(<a href="#gain">5.2</a>)</class> gives
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="gap"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \liminf_n  \frac{\log Z_n}{Vn^2} - u_{\ast} & \geqslant 2 \lambda d^2
+        - 2
+  e^2 cd - \frac{e^4 c^2}{\lambda} - C_{\lambda, e}  (\eta + \tau)
+        -
+  \frac{q^2}{2 e^2 L^2}  \int_0^1 |s' (y) |^2 \mathrm{d}
+        y.
+\end{array} \)</td>
+        <td align="right">(5.3)</td>
+      </tr>
+    </table>
+    <p>
+      The first three terms tend as \(q \uparrow 1\) to
+    </p>
+    <center>
+      \(\displaystyle c^2  \left( \frac{\lambda}{2} - e^2 -
+      \frac{e^4}{\lambda} \right) > 0.\)
+    </center>
+    <p>
+      Choose \(q < 1\) first, then \(\eta, \tau\) and the profiles, then \(L\)
+      sufficiently large, all independently of \(n\). Thus the right side of
+      <class style="font-style: normal">(<a href="#gap">5.3</a>)</class> exceeds \(3 g\) for some \(g >
+      0\). The large volume is used only to choose a single allowed torus with
+      small Maxwell cost for its shear.
+    </p>
+    <h3 id="auto-8">An explicit choice of parameters<span style="margin-left: 1em"></span></h3>
+    <p>
+      Take \(e = 1\), \(\lambda = 4\), \(q = 99 / 100\), \(\tau = 10^{- 3}\),
+      \(\eta = c / 100\), \(L = 10^4\). For \(0 < q < 1\), integrating the
+      exit length \(- qv + \sqrt{1 - q^2 + q^2 v^2}\) against \(\mathrm{d} v /
+      2\) on \([- 1, 1]\) gives
+    </p>
+    <center>
+      \(\displaystyle \frac{R (q \textbf{e}_2)}{c} = \frac{1}{2} + \frac{1 -
+      q^2}{4 q} \log \frac{1
++ q}{1 - q} .\)
+    </center>
+    <p>
+      Hence \(0.46 < d / c < 1 / 2\) since \(\log 199 < 6\). The first three
+      terms in <class style="font-style: normal">(<a href="#gap">5.3</a>)</class>, divided by \(c^2\),
+      exceed \(8 (0.46)^2 - 2 (0.46) - 1 / 4 > 0.52\).
+    </p>
+    <p>
+      For the transition estimate \(|f (r, z') | \leqslant 48 c^2\) on \(0
+      \leqslant r \leqslant c\), \(0 \leqslant z' \leqslant 2 c\), by the
+      triangle inequality. So the lost fraction costs at most \(96 \tau c^2\),
+      and the kinetic excess in <class style="font-style: normal">(<a href="#kinetic">5.1</a>)</class> is at
+      most \(\eta c\). Use two linear ramps each of width \(\tau / 4\) between
+      opposite plateaux and convolve on the circle with a smooth probability
+      kernel supported in \([- \tau / 32, \tau / 32]\). Then \(\int |s' |^2
+      \leqslant 32 / \tau\), and the sum of the envelopes can be chosen equal
+      to one outside the two transition neighbourhoods of width \(\tau / 2\)
+      each. The Maxwell cost divided by \(c^2\) is at most \(16 / (\tau L^2
+      c^2) < 0.064\) since \(\pi^2 < 10\). The resulting gap exceeds \(0.35
+      c^2\). This fixes the torus before the cutoff is taken to infinity.
+    </p>
+    <h2 id="auto-9">6<span style="margin-left: 1em"></span>From the gap to the joint scale process<span
+    style="margin-left: 1em"></span></h2>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof of Theorem <a href="#firstmain">1.1</a>. </strong>By Lemma <a
+      href="#small">3.1</a> there exists \(\varepsilon > 0\) such that for all
+      sufficiently large \(n\)
+    </p>
+    <center>
+      \(\displaystyle \sup_{\|A\|_2 \leqslant \varepsilon n}  \frac{\log F_n
+      (A)}{Vn^2} \leqslant
+u_{\ast} + g.\)
+    </center>
+    <p>
+      Otherwise take successively radii \(n / j\) at increasing cutoffs and
+      apply the lemma. Equation <class style="font-style: normal">(<a href="#gap">5.3</a>)</class>
+      implies \(Z_n \geqslant \exp ((u_{\ast} + 2 g) Vn^2)\) eventually.
+      Consequently
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="largeA"></a>\(\displaystyle \nu_n  \{\|A\|_2
+        \leqslant \varepsilon n\} \leqslant e^{- gVn^2} . \)</td>
+        <td align="right">(6.1)</td>
+      </tr>
+    </table>
+    <p>
+      It matters that this mass cannot escape into frequencies tending to
+      infinity. Let \(D = I - P_m\) on the gauge space. From <class style="font-style: normal">(<a
+      href="#subg">4.1</a>)</class> by testing with \(\sqrt{2 t} DN\) for an
+      independent standard Gaussian vector \(N\), at \(t = m^2 / 4\) we get
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E}_{\sigma_n} e^{t \|DA\|_2^2} \leqslant
+      \prod_{j : \hspace{0.17em}
+|p_j | > m} (1 - 2 t / |p_j |^2)^{- 1 / 2}
+      \leqslant \exp (C_L m^2 n) .\)
+    </center>
+    <p>
+      The product runs over real transverse coordinates through \(n\). The
+      bound uses \(2 t / |p_j |^2 \leqslant 1 / 2\). Completing the square in
+      \(U_n\) gives \(F_n \leqslant \exp (Vn^2 b_n^2 / \lambda)\). Thus
+    </p>
+    <center>
+      \(\displaystyle \begin{array}{rl}
+  \nu_n  \{\|DA\|_2 > \varepsilon n /
+      2\} & \leqslant \exp [Vn^2 (b_n^2 /
+  \lambda - u_{\ast} - 2 g) - m^2
+      \varepsilon^2 n^2 / 16 + C_L m^2 n] .
+\end{array}\)
+    </center>
+    <p>
+      Choose \(m\) finite and large enough to make the coefficient of \(n^2\)
+      strictly negative for large \(n\), and then let \(n\) increase at this
+      fixed \(m\). Together with <class style="font-style: normal">(<a href="#largeA">6.1</a>)</class> this
+      proves <class style="font-style: normal">(<a href="#firstescape">1.3</a>)</class> with \(\delta =
+      \varepsilon / 2\), decreasing \(\kappa\) to absorb the sum.
+    </p>
+    <p>
+      For the SISSA observation [<a href="#bib-G">G</a>], \(Y_t\) is the conditional
+      mean given the entire joint observation through \(t\). The estimator
+      \(P_m j_t^A / t\) has squared risk \(\text{rank} (P_m^A) / t\) because
+      the observation noise is independent of the terminal field. By
+      optimality,
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \|P_m (A - Y_t^A)\|_2^2 \leqslant \text{rank}
+      (P_m^A) / t.\)
+    </center>
+    <p style="margin-bottom: 1em">
+      This and <class style="font-style: normal">(<a href="#firstescape">1.3</a>)</class> prove the probability
+      statement in <class style="font-style: normal">(<a href="#forecast">1.4</a>)</class>. Symmetry under
+      \((A, \phi) \mapsto (- A, \bar{\phi})\) gives \(\mathbb{E}A = 0\).
+      Isometry gives \(\mathbb{E} \int_0^t \|P_m G_s^{A, \cdot}
+      \|_{\text{HS}}^2 \mathrm{d} s
+=\mathbb{E} \|P_m Y_t^A \|_2^2\), which
+      proves the second assertion. All incoming scalar and gauge columns are
+      retained.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-10"></a>
+      </div>
+      <h5>Consequence for the two-cutoff comparison.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        On this torus fix \(s > 1 / 2\). Along dyadic cutoffs \(n = 2^j\),
+        the norm \(\|P_m Y_t^A \|_{L^2  (\Omega ; H^{- s})}\) is bounded below
+        by \(c_{m, s} n\) for large \(j\). If the successive differences on
+        any common innovation were \(o (2^j)\) in this norm, telescoping and
+        geometric summation would give \(o (2^j)\) for the forecasts
+        themselves. Consequently the limsup of the successive difference norm
+        divided by \(2^j\) is strictly positive. For \(s = 1 / 2 +
+        \varepsilon\), \(0 < \varepsilon \leqslant 1 / 8\), write
+      </div>
+    </p>
+    <center>
+      \(\displaystyle P^{\text{out}}_n = \text{diag} (P_{n^{2 / 3}}, P_{n^{(1
+      + 4 \varepsilon / 3) /
+(1 + 2 \varepsilon)}}),\)
+    </center>
+    <center>
+      \(\displaystyle B_{n, l} = \left\| \int_0^{n^{19 / 10}}
+      \|P^{\text{out}}_n (G_u^n -
+G_u^l)\|_{\text{HS} (L^2, H^{- s})}^2
+      \mathrm{d} u \right\|_{L^2 (\Omega)} .\)
+    </center>
+    <p>
+      The superscripts on \(G\) denote the cutoffs. Pad missing input columns
+      and output rows with zeros. Then
+    </p>
+    <center>
+      \(\displaystyle \limsup_{j \to \infty} 2^{- 2 j} B_{2^j, 2^{j + 1}} >
+      0.\)
+    </center>
+    <p>
+      Indeed the retained gauge outputs eventually contain \(P_m\) and the
+      horizon contains \([0, t]\). Isometry bounds the squared difference norm
+      by the expected integrated squared Hilbert&ndash;Schmidt difference,
+      hence by \(B_{2^j, 2^{j + 1}}\). Corrections with bounded fixed-mode
+      second moments cannot remove the escape by subtraction.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-11"></a>
+      </div>
+      <h5>Scope.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The obstruction concerns the fixed ordinary Fourier ball applied to
+        the charged field, the full proper-time determinant, the Schur
+        compression and the specified leading scalar mass. The argument is
+        insensitive to \(o (n)\) changes in \(\beta_n\). The argument uses
+        projection after inversion. The construction with covariant links has
+        its own mass prescription.
+      </div>
+    </p>
+    <h2 id="auto-12"><a id="threshold"></a>7<span style="margin-left: 1em"></span>The threshold for escape at the
+    cutoff scale<span style="margin-left: 1em"></span></h2>
+    <p>
+      Retain the law <class style="font-style: normal">(<a href="#law">1.1</a>)</class>, the asymptotic
+      condition <class style="font-style: normal">(<a href="#mass">1.2</a>)</class> and the same
+      observation. From now on write \(b_n = - \beta_n / n\), \(F_n (A)
+      =\mathbb{E}_{\gamma_{C_A}} e^{- U_n}\) and \(Z_n =\mathbb{E}_{\sigma_n}
+      F_n\). We recover the kinetic cost of the missing variance and the extra
+      loss when the preferred momentum lies outside the Fourier ball.
+    </p>
+    <div class="key-result">
+      <div class="theorem">
+        <p style="margin-top: 1em">
+          <strong class="enunciation-name">Theorem <class style="font-style: normal">7.1</class>. </strong><i><a id="main"></a>If
+          \(\lambda > 2 e^2\), on each sufficiently large fixed torus there
+          are \(m, \delta, \kappa > 0\) independent of \(n\) such that for all
+          sufficiently large \(n\) the following bound holds, with the limit
+          taken at each fixed \(t > 0\).</i>
+        </p>
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="escape"></a>\(\displaystyle \nu_n  \{\|P_m A\|_2
+            \leqslant \delta n\} \leqslant e^{- \kappa n^2}, \qquad
+\Pr
+            \{\|P_m Y_t^A \|_2 > \delta n / 2\} \to 1 \quad (t > 0) . \)</td>
+            <td align="right">(7.1)</td>
+          </tr>
+        </table></i>
+        <p>
+          <i>If \(0 < \lambda \leqslant 2 e^2\), on every fixed torus and for
+          every \(\delta > 0\) there is \(\kappa > 0\) such that</i>
+        </p>
+        <i><table width="100%">
+          <tr>
+            <td width="100%" align="center"><a id="noescape"></a>\(\displaystyle \nu_n  \{\|A\|_2 >
+            \delta n\} \leqslant e^{- \kappa n^2}  \quad \text{for all
+large }
+            n. \)</td>
+            <td align="right">(7.2)</td>
+          </tr>
+        </table></i>
+        <p>
+          <i>In this latter range the full gauge forecast divided by \(n\)
+          tends to zero in maximal \(L^p  (\Omega ; L^2)\) on \([0, \infty]\)
+          for every finite \(p > 1\). For the scalar put \(\textbf{S}_t = (0,
+          (- \Delta + \mu + t)^{- 1})\) on retained inputs and \(X_t^{\phi} =
+          \int_0^t \textbf{S}_s \mathrm{d} W_s\). Then</i>
+        </p>
+        <div style="margin-bottom: 1em">
+          <i><table width="100%">
+            <tr>
+              <td width="100%" align="center"><a id="scalar"></a>\(\displaystyle \frac{1}{n}
+              \mathbb{E} \sup_{t \geqslant 0} \|Y_t^{\phi} - X_t^{\phi} \|_2^2
+              +
+\frac{1}{n} \mathbb{E} \int_0^{\infty} \|G_t^{\phi, \cdot} -
+              \textbf{S}_t
+\|_{\text{HS}}^2 \mathrm{d} t \to 0. \)</td>
+              <td align="right">(7.3)</td>
+            </tr>
+          </table></i>
+        </div>
+      </div>
+    </div>
+    <p>
+      In particular the unrestricted fixed-torus UV assertion fails. The
+      second part concerns the leading scale. It leaves open tightness and
+      convergence of the unscaled fields when \(0 < \lambda \leqslant 2 e^2\),
+      including \(e = \lambda = 1\). Theorem <a href="#gthm">14.1</a> below also
+      gives common-innovation convergence in the critical norm on any shared
+      annulus of radii proportional to the cutoff.
+    </p>
+    <h2 id="auto-13">8<span style="margin-left: 1em"></span>Maxwell fluctuations with an arbitrary
+    bounded cost shift<span style="margin-left: 1em"></span></h2>
+    <p>
+      Fix any \(D > 0\). We construct a set \(\mathcal{A}_n\) of connections
+      such that
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="good"></a>\(\displaystyle \sigma_n
+        (\mathcal{A}_n^c) \leqslant e^{- Dn^2}, \qquad A \in
+        \mathcal{A}_n
+\Longrightarrow A = B + C + h, \qquad \| \nabla h\|_2
+        \leqslant C_D n. \)</td>
+        <td align="right">(8.1)</td>
+      </tr>
+    </table>
+    <p>
+      Here \(B + C\) is a typical Maxwell realization, \(B\) its part above
+      \(r = n^{19 / 20}\) and \(C\) the rest. The decomposition need not be
+      unique. All constants may depend on \(L\). Put \(\ell = \log (2 + n)\),
+      \(\Xi = \text{curl} (- \Delta)^{- 1} B\), \(M_n =\mathbb{E}_{\gamma_n}
+      |B (x) |^2 = (2 c + o (1)) n\), and \(F = |B|^2 - M_n\). We require
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="typ"></a>\(\displaystyle \begin{array}{rl}
+  & \|B
+        + C\|_{\infty} + \|B\|_{\infty} \lesssim \sqrt{n}  \hspace{0.17em}
+ 
+        \ell, \quad \| \Xi \|_{\infty} \lesssim r^{- 1 / 2} \ell, \quad \|
+ 
+        \text{curl} C\|_{\infty} \lesssim r^{3 / 2} \ell,\\
+  & | \langle F
+        \rangle | + \| \nabla (- \Delta)^{- 1} (F - \langle F
+ 
+        \rangle)\|_{\infty} \lesssim \ell^2 .
+\end{array} \)</td>
+        <td align="right">(8.2)</td>
+      </tr>
+    </table>
+    <p>
+      These bounds have simultaneous free probability at least \(1 / 2\) for
+      large \(n\). Indeed the first line follows from the pointwise variance
+      sums \(O_L (n), O_L (1 / r), O_L (r^3)\) respectively, and Gaussian
+      tails on a grid of mesh \(\eta / n\) for small fixed \(\eta\).
+      Bernstein's inequality passes to the supremum. For the second line the
+      averaged Fourier coefficients obey
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} | \hat{F} (k) |^2 \leqslant C_L  \sum_{p \ne
+      0, k} \frac{1}{|p|^2 
+|k - p|^2} \leqslant C_L  (1 + |k|)^{- 1} .\)
+    </center>
+    <p>
+      The first inequality follows by the two Gaussian pairings after
+      centering. For the second split off the balls of radius \(|k| / 2\)
+      around \(0, k\), the rest through \(2 |k|\), and the summable outer
+      tail. At zero use \(\sum_{p \ne 0} |p|^{- 4} < \infty\). Stationarity
+      makes distinct Fourier coefficients orthogonal. The primitive therefore
+      has pointwise variance \(O_L (\ell)\). A centred quadratic Gaussian
+      polynomial has \(L^p\) norm at most \(Cp\) times its standard deviation
+      for \(p \geqslant 2\), by diagonalizing and using the Gaussian square
+      exponential moment. Take \(p\) of order \(\ell\) on the same grid for
+      this degree-\(2 n\) field.
+    </p>
+    <p>
+      To transfer the set, first note that \(\mathbb{E}_{\gamma_n} Q \leqslant
+      C_L n^2\). In the bridge formula of [<a href="#bib-BG">BG</a>] a contractible
+      loop of duration \(t \leqslant 1\) has Maxwell-averaged squared
+      circulation bounded by \(C_L \min (t^2 n^3, tn)\). In fact a transverse
+      plane wave \(ve^{ipx}\) has circulation second moment at most \(C |v|^2
+      \min (t^2 |p|^2, t)\). Condition on the longitudinal bridge. The
+      perpendicular integral is against an independent bridge, with variance
+      bounded by twice the time integral of the squared integrand. One may
+      also subtract the value at the root. Use \(\mathbb{E} |X_s - X_0 |^2
+      \lesssim t\) and sum the free variances. Integrate against \(C_L t^{- 5
+      / 2} \mathrm{d} t\) splitting at \(n^{- 2}\). Nonzero windings at zero
+      and all long times cost \(O_L (1)\) by \(1 - \cos \leqslant 2\) and the
+      mass. Thus \(\mathrm{d} \sigma_n / \mathrm{d} \gamma_n \leqslant e^{C_L
+      n^2}\) by Jensen and \(Q \geqslant 0\).
+    </p>
+    <p>
+      In standard Gaussian coordinates the distance to the closed typical set
+      is 1-Lipschitz, with median zero. Its upper tail at \(u\) is at most
+      \(Ce^{- c' u^2}\) by Gaussian concentration. For clarity the exponential
+      martingale argument of Lemma <a href="#small">3.1</a> gives both tails about the
+      mean, which is bounded since the distance vanishes with probability at
+      least \(1 / 2\). Take the \(C_D n\) neighbourhood for a sufficiently
+      large constant. This gives <class style="font-style: normal">(<a href="#good">8.1</a>)</class>,
+      since the Gaussian coordinate distance is the Maxwell gradient norm. In
+      particular every sequence \(A_n \in \mathcal{A}_n\) has a subsequence
+      with \(A_n / n \to a\) strongly in \(L^4\) by the compact embedding of
+      \(H^1\) on the fixed torus and the first bound of <class style="font-style: normal">(<a
+      href="#typ">8.2</a>)</class>.
+    </p>
+    <h2 id="auto-14">9<span style="margin-left: 1em"></span>A kinetic inequality after clipping the
+    modulus<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let \(u\) be any smooth complex function with \(\mathcal{E}_A (u) = \|
+      \mathrm{D}_A u\|_2^2 + \mu \|u\|_2^2 \leqslant C_0 n\). Write \(v\) for
+      its radial projection onto the disk of radius \(R_n = n^{9 / 20}\).
+      Uniformly on <class style="font-style: normal">(<a href="#good">8.1</a>)</class> we claim
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="clip"></a>\(\displaystyle \mathcal{E}_A (u)
+        \geqslant (2 e^2 c - o (1)) n \|v\|_2^2 - o (n), \qquad
+\|v\|_2 = O
+        (1), \qquad \|u - v\|_{4 / 3} = o (1) . \)</td>
+        <td align="right">(9.1)</td>
+      </tr>
+    </table>
+    <p>
+      Radial projection commutes with phase multiplication and is contractive,
+      hence \(| \mathrm{D}_A v| \leqslant | \mathrm{D}_A u|\) almost
+      everywhere. This follows also from the polar expression for the kinetic
+      energy. Put \(A' = C + h\) and \(j' = \text{Im} (\bar{v} \mathrm{D}_{A'}
+      v)\). Expansion gives
+    </p>
+    <center>
+      \(\displaystyle \| \mathrm{D}_A v\|_2^2 = \| \mathrm{D}_{A'} v\|_2^2 +
+      e^2  \int |B|^2 |v|^2 +
+2 e \int B \cdot j' .\)
+    </center>
+    <p>
+      Since \(\text{curl} \Xi = B\), integration by parts gives
+    </p>
+    <center>
+      \(\displaystyle \begin{array}{rl}
+  \left| \int B \cdot j' \right| &
+      \leqslant C_e \| \Xi \|_{\infty} [\|
+  \mathrm{D}_{A'} v\|_2^2 +\|
+      \text{curl} C\|_{\infty} \|v\|_2^2 +\| \nabla
+  h\|_2 R_n \|v\|_2]
+      .
+\end{array}\)
+    </center>
+    <p>
+      Indeed the exterior derivative of \(j'\) consists of the alternating
+      product of two covariant derivatives and \(e |v|^2 \mathrm{d} A'\). Use
+      smooth approximation for the clipped function. The first term has
+      coefficient \(o (1)\), and the others together are \(o (n)  (1
+      +\|v\|_2^2)\) since \(r \ell^2 = o (n)\) and \(R_n r^{- 1 / 2} \ell = o
+      (1)\). Also
+    </p>
+    <center>
+      \(\displaystyle \left| \int F|v|^2 \right| \leqslant C_L \ell^2 
+      (\|v\|_2^2 + 2\|v\|_2 \|
+\mathrm{D}_A v\|_2) = o (n)  (1 +\|v\|_2^2)\)
+    </center>
+    <p>
+      by <class style="font-style: normal">(<a href="#typ">8.2</a>)</class> and the diamagnetic
+      inequality. Absorbing the first current term proves the energy bound and
+      hence the \(L^2\) bound on \(v\). The set where \(u \ne v\) has measure
+      \(O (R_n^{- 2})\). Diamagnetism and Sobolev give \(\|u\|_6 \leqslant
+      C_{L, \mu, C_0}  \sqrt{n}\). Consequently \(\|u - v\|_{4 / 3} \leqslant
+      C \sqrt{n} R_n^{- 7 / 6} = O (n^{- 1 / 40})\). This proves <class style="font-style: normal">(<a
+      href="#clip">9.1</a>)</class> without a spectral gap assumption on the whole
+      magnetic operator.
+    </p>
+    <h2 id="auto-15">10<span style="margin-left: 1em"></span>How the ordinary Fourier ball charges the
+    lost mass<span style="margin-left: 1em"></span></h2>
+    <p>
+      Split the scalar reference at magnetic frequency \(K = n^{3 / 5}\). In
+      the field divided by \(\sqrt{n}\) write \(u\) for the unprojected low
+      Gaussian with covariance \(n^{- 1} H_A^{- 1}  \textbf{1}_{\{H_A
+      \leqslant K^2 \}}\), \(w = Pu\) and \(g\) for the independent projected
+      high Gaussian. Thus \(\phi / \sqrt{n} = w + g\) under the reference.
+      Write
+    </p>
+    <center>
+      \(\displaystyle r_n (x) =\mathbb{E}_g (\text{Re} g (x))^2, \quad R (y) =
+      (2 \pi)^{- 3} 
+\int_{| \xi | \leqslant 1} | \xi + y|^{- 2} \mathrm{d}
+      \xi, \quad d (x) = c -
+R (ea (x)) .\)
+    </center>
+    <p>
+      For \(A_n / n \to a\) in \(L^4\) we have \(r_n \to R (ea)\) in \(L^2\),
+      including for nonsmooth \(a\). Indeed the proof of Lemma <a href="#variance">2.1</a>
+      gives the same conclusion for smooth \(a\). In its regularized resolvent
+      estimate use smooth approximations \(a_j \to a\) in \(L^2\). For fixed
+      rescaled mass \(\alpha > 0\), the plane-wave amplitudes and their
+      covariant derivatives scaled by \(1 / n\) have bounds independent of
+      \(j\) after taking \(\limsup_n\). This follows from boundedness of \((|
+      \xi + ea_j |^2 + \alpha^2)^{- 1}\) and \((\xi + ea_j) / (| \xi + ea_j
+      |^2 + \alpha^2)\), with derivatives of the amplitude multiplied by \(1 /
+      n\) at fixed \(j\). The resulting error is at most \(C_{\alpha, L} \|a -
+      a_j \|_2\) in that limit. The remaining estimates in that lemma are
+      uniform in the connection. The bounded continuous profile passes by
+      dominated convergence along a subsequence. In particular \(\mathbb{E}_g
+      \|g\|_4^4 = 8 \int r_n^2 \leqslant C_D'\) uniformly on \(\mathcal{A}_n\)
+      by subsequential compactness. Moreover \(\| \text{Cov} (g)\|_{\text{op}}
+      \leqslant (nK^2)^{- 1}\).
+    </p>
+    <p>
+      For fixed \(u\) let \(v\) be as in <class style="font-style: normal">(<a href="#clip">9.1</a>)</class>,
+      and require
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="typg"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \text{dist}_{L^2} (g, \{f : \|f\|_4 \leqslant C_1 \}) & \leqslant n^{-
+        1 /
+  20},\\
+  | \langle g, P (u - v) \rangle_{\mathbb{R}} | &
+        \leqslant n^{- 1 / 20} \|P
+  (u - v)\|_2 .
+\end{array} \)</td>
+        <td align="right">(10.1)</td>
+      </tr>
+    </table>
+    <p>
+      These conditions fail with conditional probability at most \(C \exp (-
+      c' n^{21 / 10})\), uniformly in \(u\). For the first, take \(C_1\) large
+      enough that the distance is zero with probability at least \(1 / 2\) and
+      apply Gaussian concentration with Lipschitz constant \((nK^2)^{- 1 /
+      2}\) in the standard coordinates. The second uses a single real Gaussian
+      test independent of the high noise once \(A, u\) are fixed.
+    </p>
+    <p>
+      Suppose that \(\mathcal{E}_A (u) \leqslant C_0 n\), \(\|w + g\|_4
+      \leqslant C_2\) and <class style="font-style: normal">(<a href="#typg">10.1</a>)</class> holds.
+      Then \(w = w_4 + o_{L^2} (1)\) with \(\|w_4 \|_4 \leqslant C_1 + C_2 +
+      1\). In particular \(\|P (u - v)\|_2 \leqslant \|w\|_2 + \|v\|_2 = O
+      (1)\). Hence
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="ortho"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \langle w, u - v \rangle_{\mathbb{R}} & = \langle w + g, u - v
+ 
+        \rangle_{\mathbb{R}} - \langle g, P (u - v) \rangle_{\mathbb{R}} = o
+        (1),\\
+  \|v\|_2^2 & = \|w\|_2^2 + \|v - w\|_2^2 + o (1) .
+\end{array}
+        \)</td>
+        <td align="right">(10.2)</td>
+      </tr>
+    </table>
+    <p>
+      The first line uses the last assertion of <class style="font-style: normal">(<a href="#clip">9.1</a>)</class>.
+      In the second use \(\langle w, u \rangle_{\mathbb{R}} = \|w\|_2^2\).
+      This step avoids any \(L^4\) multiplier assertion for \(P\).
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-16"></a>
+      </div>
+      <h5>The region outside the ball.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Along a sequence \(A_n / n \to a\) in \(L^4\) put \(S = \{|ea| >
+        1\}\). We claim
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="outside"></a>\(\displaystyle \langle \textbf{1}_S v, w
+        \rangle_{\mathbb{R}} \to 0, \qquad \|v\|_2^2
+\geqslant \|w\|_2^2 +
+        \int_S |w|^2 - o (1) . \)</td>
+        <td align="right">(10.3)</td>
+      </tr>
+    </table>
+    <p>
+      Here all fields except \(a\) can vary with \(n\). To see the first
+      assertion, fix \(\epsilon > 0\), put \(S_{\epsilon} = \{|ea| \geqslant 1
+      + \epsilon\}\) and let \(J_n\) be a smooth real even multiplier with
+      symbol \(J (p / n)\) equal to one through radius one and zero from \(1 +
+      \epsilon\) on. For fixed \(z \in \mathbb{R}^3\),
+    </p>
+    <center>
+      \(\displaystyle \|v (\cdot - z / n) - e^{iea (\cdot) \cdot z} v
+      (\cdot)\|_{4 / 3}
+\longrightarrow 0.\)
+    </center>
+    <p>
+      In fact differentiate \(e^{- itea (x) \cdot z} v (x - tz / n)\) in \(t\)
+      from zero to one. The \(\mathrm{D}_A v\) term costs \(O_L (|z| /
+      \sqrt{n})\). The rest is bounded by
+    </p>
+    <center>
+      \(\displaystyle |ez| \|v\|_2 \sup_{0 \leqslant t \leqslant 1} \|A_n
+      (\cdot - tz / n) / n - a
+(\cdot)\|_4 = o (1)\)
+    </center>
+    <p>
+      by translation continuity. Multiplying by the translated indicator of
+      \(S_{\epsilon}\) costs another \(o (1)\) by its \(L^4\) translation
+      continuity. Integrate against the rescaled Schwartz kernel of \(J_n\) on
+      the periodic lift. Dominated convergence follows from the uniform
+      \(L^2\) bound on \(v\). The main term is \(J (- ea) 
+      \textbf{1}_{S_{\epsilon}} v = 0\). Thus \(\|J_n
+      (\textbf{1}_{S_{\epsilon}} v)\|_{4 / 3} \to 0\), while its \(L^2\) norm
+      stays bounded. Pair with \(w = w_4 + o_{L^2} (1)\) using \(J_n w = w\).
+      The part \(S \setminus S_{\epsilon}\) costs \(C |S \setminus
+      S_{\epsilon} |^{1 / 4} + o (1)\) by the same decomposition. Send
+      \(\epsilon \downarrow 0\). The second assertion follows from <class
+      style="font-style: normal">(<a href="#ortho">10.2</a>)</class> by restricting the squared difference
+      to \(S\). In particular no claim of spatial locality of the sharp
+      projection is needed, even at tangency.
+    </p>
+    <h2 id="auto-17">11<span style="margin-left: 1em"></span>A uniform upper estimate on the scalar
+    likelihood<span style="margin-left: 1em"></span></h2>
+    <p>
+      Write \(f (r, z) = \lambda z^2 / 4 + (2 \lambda r - b) z + 2 \lambda r^2
+      - 2 br\), \(f_0 = f (c, 0)\) and define
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="price"></a>\(\displaystyle \mathcal{P}_a (x, z) = f
+        (c - d (x), z) + e^2 c (1 + \textbf{1}_S (x)) z. \)</td>
+        <td align="right">(11.1)</td>
+      </tr>
+    </table>
+    <p>
+      For each sequence in \(\mathcal{A}_n\) converging after scaling to \(a\)
+      in \(L^4\), we prove
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="bound"></a>\(\displaystyle \limsup_n  \frac{\log F_n
+        (A_n)}{Vn^2} \leqslant - \langle \min_{z \geqslant
+0} \mathcal{P}_a
+        (x, z) \rangle . \)</td>
+        <td align="right">(11.2)</td>
+      </tr>
+    </table>
+    <p>
+      We detail the exponential scale and the order of truncations.
+    </p>
+    <p>
+      Independently of \(A\), \(e^{- U_n} \leqslant \exp (CVn^2)\). The event
+      \(\mathcal{E}_A (u) > C_0 n\) has reference probability at most \(\exp
+      (- C_0 n^2 / 4 + O_L (K^3))\) since \(n\mathcal{E}_A (u)\) is a sum of
+      at most \(C_L K^3\) squared standard normals by heat counting. Also
+      \(U_n / n^2 \geqslant (\lambda / 8) \|w + g\|_4^4 - CV\). Consequently
+      the discarded likelihood from the two restrictions preceding <class
+      style="font-style: normal">(<a href="#ortho">10.2</a>)</class> is at most \(\exp (- D' n^2)\) for an
+      arbitrarily prescribed fixed \(D'\) by taking \(C_0, C_2\) large. The
+      cost of failing <class style="font-style: normal">(<a href="#typg">10.1</a>)</class> is smaller
+      than every such bound. We fix \(D'\) larger than needed for the bounded
+      right side of <class style="font-style: normal">(<a href="#bound">11.2</a>)</class>.
+    </p>
+    <p>
+      For \(M > 0\) put \(V_{n, M} (y) = \min (\lambda |y|^4 / 4 - b_n |y|^2,
+      M)\). Conditional on \(A, u\) the integral of \(V_{n, M}  (w + g)\)
+      differs from its high Gaussian expectation by at most \(n^{- 1 / 20}\)
+      outside a set of probability \(O_M (\exp (- c_M n^{21 / 10}))\), by the
+      Lipschitz estimate in Lemma <a href="#small">3.1</a>. For fixed \(M\) the
+      expectation differs by \(o (1)\), uniformly in \(w\), from \(\int
+      \mathbb{E}V_M  (w (x) + \sqrt{R (ea (x))} N) \mathrm{d} x\) with \(N\)
+      standard in \(\mathbb{R}^2\) and \(V_M\) using \(b\). This uses \(L^2\)
+      convergence of \(r_n\).
+    </p>
+    <p>
+      Fix \(Z > 4 b / \lambda + 1\) and write \(z_w = \min (|w|^2, Z)\).
+      Uniformly in all \(y\) and \(0 \leqslant r \leqslant c\) one has
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E}V_M  (y + \sqrt{r}  \hspace{0.17em} N)
+      \geqslant f (r, \min (|y|^2,
+Z)) - \epsilon_M, \qquad \epsilon_M \to
+      0.\)
+    </center>
+    <p>
+      Indeed the uncapped polynomial is increasing in \(|y|^2\) above \(Z\),
+      convergence is uniform on bounded sets, and along any escaping sequence
+      of \(y\) with \(M \to \infty\) Fatou gives divergence of the left side.
+      Thus on the retained set,
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="action"></a>\(\displaystyle \begin{array}{rl}
+ 
+        \frac{U_n}{n^2} + \frac{\mathcal{E}_A (u)}{2 n} \geqslant & \int
+ 
+        \mathcal{P}_a (x, z_w) \mathrm{d} x + e^2 c \int (|w|^2 - z_w)
+        \mathrm{d} x
+  - V \epsilon_M - o (1) .
+\end{array} \)</td>
+        <td align="right">(11.3)</td>
+      </tr>
+    </table>
+    <p>
+      This follows by <class style="font-style: normal">(<a href="#clip">9.1</a>)</class> and <class
+      style="font-style: normal">(<a href="#outside">10.3</a>)</class>. The errors are uniform over
+      admissible \(u, g\) along the chosen connection sequence since the
+      estimates hold for every such sequence.
+    </p>
+    <p>
+      Integrate in the real standard normal coordinates of the low field.
+      Their squared Euclidean norm is \(n\mathcal{E}_A (u)\). Their density
+      contributes \(\exp (- n\mathcal{E}_A (u) / 2)\) times the normalizing
+      constant. On the energy restriction the coordinates lie in a ball of
+      radius \(\sqrt{C_0} n\), of volume at most \((Cn)^{C_L K^3} = \exp (o
+      (n^2))\). The remaining high Gaussian probability is at most one. Use
+      <class style="font-style: normal">(<a href="#action">11.3</a>)</class>, then send \(M\) to infinity.
+      This proves <class style="font-style: normal">(<a href="#bound">11.2</a>)</class>, including the
+      cost of the low variables.
+    </p>
+    <h2 id="auto-18">12<span style="margin-left: 1em"></span>Comparison of the two regimes<span style="margin-left: 1em"></span></h2>
+    <p>
+      Put \(x_{\ast} = \lambda / e^2\) and \(y = d / c\). The profile \(R\) is
+      decreasing in radius by the layer-cake representation and \(R
+      (\textbf{e}_1) = c / 2\). Thus \(0 \leqslant y \leqslant 1 / 2\) off
+      \(S\) and \(1 / 2 \leqslant y \leqslant 1\) on \(S\). On the first
+      region,
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="inside"></a>\(\displaystyle \min_{z \geqslant 0}
+        \mathcal{P}_a (x, z) - f_0 = 2 e^2 cd - 2 \lambda d^2,
+\qquad z_{\min}
+        = 4 d. \)</td>
+        <td align="right">(12.1)</td>
+      </tr>
+    </table>
+    <p>
+      On \(S\) the same minimum difference divided by \(e^2 c^2\) is
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="far"></a>\(\displaystyle 2 x_{\ast} y^2 + 2 y -
+        \frac{(2 x_{\ast} y - 1)_+^2}{x_{\ast}} . \)</td>
+        <td align="right">(12.2)</td>
+      </tr>
+    </table>
+    <p>
+      For \(0 < x_{\ast} \leqslant 2\) both differences are nonnegative. In
+      <class style="font-style: normal">(<a href="#far">12.2</a>)</class> the active branch is \(- 2
+      x_{\ast} y^2 + 6 y - 1 / x_{\ast}\). On \(2 x_{\ast} y \geqslant 1\) it
+      is at least \(4 y - 2 x_{\ast} y^2 \geqslant 0\) because \(1 / x_{\ast}
+      \leqslant 2 y\). At \(a = 0\) in either coupling regime, \(\mathcal{P}_0
+      (x, z) = f_0 + \lambda z^2 / 4\). In particular the upper exponent there
+      is \(- f_0\), with the full \(e^4 c^2 / \lambda\) loss of the earlier
+      upper estimate removed.
+    </p>
+    <h3 id="auto-19">12.1<span style="margin-left: 1em"></span>The side with linear escape<span style="margin-left: 1em"></span></h3>
+    <p>
+      Let \(\lambda > 2 e^2\). Recall the translation leading to <class style="font-style: normal">(<a
+      href="#gain">5.2</a>)</class>. It gives, for \(q < 1\) close to one and \(d_q =
+      c - R (q \textbf{e}_2)\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="trial"></a>\(\displaystyle \liminf_n (Vn^2)^{- 1}
+        \log Z_n \geqslant - f_0 + 2 \lambda d_q^2 - 2 e^2 cd_q
+- C_{\lambda,
+        e}  (\eta + \tau) - \frac{q^2}{2 e^2 L^2}  \int_0^1 |s' |^2 . \)</td>
+        <td align="right">(12.3)</td>
+      </tr>
+    </table>
+    <p>
+      For clarity, the connection shift is \(nP_n a\) for the transverse shear
+      \(a = (q / e) s (x_1 / L) \textbf{e}_2\). The two plateaux have signs
+      \(\pm 1\), with smooth mean-zero profile. On them the trial charged
+      field has squared modulus \(4 nd_q\) and opposite plane-wave momentum of
+      magnitude \(qn\) rounded to the lattice. The envelopes and transitions
+      cost relative volume \(\tau\). Translation of the symmetric reference
+      set \(\|B\|_2^2 \leqslant (2 c + \eta) Vn\) costs the displayed Maxwell
+      term and \(o (1)\) from \(Q\). Gaussian translation of the full scalar
+      costs at most \(4 e^2  (c + \eta / 2) d_q + o (1)\) on the same scale.
+      These are <class style="font-style: normal">(<a href="#translate">4.3</a>)</class>, <class style="font-style: normal">(<a
+      href="#kinetic">5.1</a>)</class> and <class style="font-style: normal">(<a href="#gain">5.2</a>)</class>,
+      which use no coupling restriction. As \(q \uparrow 1\), \(d_q \to c /
+      2\), so the gain before errors tends to \(c^2  (\lambda / 2 - e^2) >
+      0\). Choose \(q\), then \(\eta, \tau\) and the profile, then \(L\)
+      large, all fixed before \(n\). Thus \(Z_n \geqslant \exp [(- f_0 + 3
+      g_{\ast}) Vn^2]\) eventually for some \(g_{\ast} > 0\).
+    </p>
+    <p>
+      Choose \(D\) in <class style="font-style: normal">(<a href="#good">8.1</a>)</class> so large that
+      even after the pointwise bound \(F_n \leqslant \exp (Vn^2 b_n^2 /
+      \lambda)\) and division by \(Z_n\), the exceptional probability is
+      exponentially small at speed \(n^2\). On \(\mathcal{A}_n\) the bound
+      <class style="font-style: normal">(<a href="#bound">11.2</a>)</class> implies
+    </p>
+    <center>
+      \(\displaystyle \sup_{A \in \mathcal{A}_n, \hspace{0.17em} \|A\|_2
+      \leqslant \varepsilon n}
+(Vn^2)^{- 1} \log F_n (A) \leqslant - f_0 +
+      g_{\ast}\)
+    </center>
+    <p>
+      for some \(\varepsilon > 0\) and all large \(n\). Otherwise compactness
+      gives a sequence converging after scaling to zero in \(L^4\),
+      contradicting <class style="font-style: normal">(<a href="#bound">11.2</a>)</class>. The probability
+      of \(\|A\|_2 \leqslant \varepsilon n\) is therefore exponentially small.
+      On \(\mathcal{A}_n\), <class style="font-style: normal">(<a href="#good">8.1</a>)</class> gives
+    </p>
+    <center>
+      \(\displaystyle n^{- 1} \|(I - P_m) A\|_2 \leqslant C_D / m + O_L (n^{-
+      1 / 2} \ell) .\)
+    </center>
+    <p>
+      Take \(m\) fixed large enough. This proves the first part of <class
+      style="font-style: normal">(<a href="#escape">7.1</a>)</class>. The second follows from the estimator
+      \(P_m j_t^A / t\), whose mean squared error is \(\text{rank} (P_m^A) /
+      t\). As in the proof of <class style="font-style: normal">(<a href="#forecast">1.4</a>)</class>,
+      isometry gives a lower bound of order \(n^2\) on the expected integrated
+      squared mixed gauge row through each positive time, and dyadic
+      telescoping rules out decay of \(B_{n, 2 n}\) along the dyadic sequence.
+    </p>
+    <h3 id="auto-20">12.2<span style="margin-left: 1em"></span>The side without linear escape<span style="margin-left: 1em"></span></h3>
+    <p>
+      First, for all couplings,
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="baseline"></a>\(\displaystyle \liminf_n (Vn^2)^{- 1}
+        \log Z_n \geqslant - f_0 . \)</td>
+        <td align="right">(12.4)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed take the unshifted reference set \(\|A\|_2^2 \leqslant (2 c + 1)
+      Vn\), whose \(\sigma_n\) probability stays bounded below by the
+      reference second moment. Lemma <a href="#large">3.2</a> with zero scalar
+      translation gives the bound uniformly there, using \(A / n \to 0\) in
+      \(L^2\). Now let \(0 < \lambda \leqslant 2 e^2\). Choose \(D\) large as
+      before using <class style="font-style: normal">(<a href="#baseline">12.4</a>)</class>. Compactness,
+      <class style="font-style: normal">(<a href="#bound">11.2</a>)</class> and <class style="font-style: normal">(<a href="#inside">12.1</a>)</class>&ndash;<class
+      style="font-style: normal">(<a href="#far">12.2</a>)</class> give
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="zero"></a>\(\displaystyle \sup_{A \in
+        \mathcal{A}_n} \log F_n (A) \leqslant (- f_0 + o (1)) Vn^2 . \)</td>
+        <td align="right">(12.5)</td>
+      </tr>
+    </table>
+    <p>
+      In particular \((Vn^2)^{- 1} \log Z_n \to - f_0\). For \(t > 0\) smaller
+      than one quarter of the first nonzero Maxwell eigenvalue, the linear
+      sub-Gaussian bound <class style="font-style: normal">(<a href="#subg">4.1</a>)</class> integrated
+      against a standard normal test gives
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E}_{\sigma_n} e^{t \|A\|_2^2} \leqslant \prod_j
+      (1 - 2 t / |p_j
+|^2)^{- 1 / 2} \leqslant e^{C_{L, t} n} .\)
+    </center>
+    <p>
+      Here \(j\) runs over real transverse coordinates. Combining this tail
+      with <class style="font-style: normal">(<a href="#zero">12.5</a>)</class> and <class style="font-style: normal">(<a
+      href="#baseline">12.4</a>)</class> proves <class style="font-style: normal">(<a href="#noescape">7.2</a>)</class>,
+      even at \(x_{\ast} = 2\) where the first minimum difference can also
+      vanish at tangency. For arbitrarily large \(R\) the same tail with the
+      crude pointwise bound on \(F_n\) gives \(\nu_n  (\|A\|_2 > Rn) \leqslant
+      \exp (- tR^2 n^2 / 2)\) once \(R\) is sufficiently large. Integration
+      and Doob's inequality prove the maximal assertion of Theorem <a href="#main">7.1</a>.
+    </p>
+    <h2 id="auto-21">13<span style="margin-left: 1em"></span>The whole scalar row on the original
+    innovation<span style="margin-left: 1em"></span></h2>
+    <p>
+      Keep \(0 < \lambda \leqslant 2 e^2\). Extend the actual law by retaining
+      the Gaussian variables \(u, g\) of the split preceding <class style="font-style: normal">(<a
+      href="#typg">10.1</a>)</class>, weighted by the original \(e^{- U_n  (\sqrt{n}
+      (w + g))}\). We first show that for every \(\delta > 0\)
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="wsmall"></a>\(\displaystyle \Pr_{\nu_n} \{\|w\|_2 >
+        \delta\} \leqslant e^{- \kappa_{\delta} n^2}  \quad
+\text{for all
+        sufficiently large } n. \)</td>
+        <td align="right">(13.1)</td>
+      </tr>
+    </table>
+    <p>
+      By <class style="font-style: normal">(<a href="#noescape">7.2</a>)</class> and <class style="font-style: normal">(<a href="#good">8.1</a>)</class>
+      it suffices to obtain a strict improvement in <class style="font-style: normal">(<a href="#zero">12.5</a>)</class>
+      for the likelihood restricted to \(\|w\|_2 > \delta\) on \(\mathcal{A}_n
+      \cap \{\|A\|_2 \leqslant \varepsilon n\}\) for some \(\varepsilon > 0\).
+      For sequences tending after scaling to zero in \(L^4\), <class style="font-style: normal">(<a
+      href="#action">11.3</a>)</class> gives the additional positive cost
+    </p>
+    <center>
+      \(\displaystyle \frac{\lambda}{4}  \int z_w^2 + e^2 c \int (|w|^2 - z_w)
+      \geqslant \min
+\{\lambda \delta^4 / (16 V), e^2 c \delta^2 / 2\}\)
+    </center>
+    <p>
+      by splitting at \(\int z_w = \delta^2 / 2\). Choose the cap large and
+      the discarded likelihood negligible as in the proof of <class style="font-style: normal">(<a
+      href="#bound">11.2</a>)</class>. Compactness then gives the stated strict
+      improvement by contradiction, and <class style="font-style: normal">(<a href="#baseline">12.4</a>)</class>
+      proves <class style="font-style: normal">(<a href="#wsmall">13.1</a>)</class>.
+    </p>
+    <p>
+      We obtain the terminal second moment
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="trace"></a>\(\displaystyle \lim_n n^{- 1}
+        \mathbb{E}_{\nu_n} \| \phi \|_2^2 = 2 cV. \)</td>
+        <td align="right">(13.2)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed \(\|g\|_2\) under the reference at fixed \(A\) is Lipschitz in
+      standard Gaussian coordinates with constant \((nK^2)^{- 1 / 2}\). Its
+      variance is \(O (1 / (nK^2))\) by concentration, and its second moment
+      is \(2 \int r_n\). Deviations by any fixed amount from \((2 \int r_n)^{1
+      / 2}\) therefore have probability at most \(C_{\delta} \exp (-
+      c_{\delta} nK^2)\). This survives the change of law since \(nK^2 = n^{11
+      / 5}\) and \(e^{- U_n} / Z_n \leqslant \exp (Cn^2)\). By <class style="font-style: normal">(<a
+      href="#noescape">7.2</a>)</class> and Lemma <a href="#variance">2.1</a>, \(\int r_n \to cV\)
+      in probability. Use <class style="font-style: normal">(<a href="#wsmall">13.1</a>)</class> to
+      conclude convergence in probability of the squared norm of \(w + g\).
+      The bound \(\Pr_{\nu_n} (\| \phi / \sqrt{n} \|_4 > r) \leqslant \exp [(C
+      - \lambda r^4 /
+8) n^2]\) for large \(r\) gives uniform integrability.
+    </p>
+    <h3 id="auto-22">13.1<span style="margin-left: 1em"></span>A lower bound on the mixed forecast
+    error<span style="margin-left: 1em"></span></h3>
+    <p>
+      On the retained scalar space put \(S_t = (- \Delta + \mu + t)^{- 1}\).
+      Write \(C^{>} = PH_A^{- 1}  \textbf{1}_{\{H_A > K^2 \}} P\) and \(R_t =
+      C^{>}  (I + tC^{>})^{- 1}\). Fix \(\tau > 0\) and set \(t = \tau n^2\).
+      We prove
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="risk"></a>\(\displaystyle \liminf_n n
+        \hspace{0.17em} \mathbb{E}_{\nu_n} \text{Tr}_{\mathbb{R}}
+        (S_t
+G_t^{\phi, \phi}) \geqslant I (\tau) := \frac{2 V}{(2 \pi)^3} 
+        \int_{| \xi |
+\leqslant 1} \frac{\mathrm{d} \xi}{(| \xi |^2 + \tau)^2}
+        . \)</td>
+        <td align="right">(13.3)</td>
+      </tr>
+    </table>
+    <p>
+      Take the reference \(\sigma_n\) with the original conditional Gaussian
+      scalar, augmented by the same independent observation noise as the
+      physical law. Given \(A, u, j_t\), under this reference the conditional
+      covariance of \(\phi\) is \(R_t\), by Gaussian regression of the high
+      part. Use the <em>physical</em> posterior mean \(Y_t^{\phi}\) as a
+      deterministic function of this observation. The vector \(\sqrt{nS_t} 
+      (\phi - Y_t^{\phi})\) under the conditional reference is Gaussian with
+      an arbitrary mean and covariance \(D_t = nS_t^{1 / 2} R_t S_t^{1 / 2}\).
+      Its operator norm is at most \(\tau^{- 2} n^{- 3}\) and its trace is
+      bounded by \(C_{L, \tau}\).
+    </p>
+    <p>
+      For any fixed \(\delta > 0\) the probability that its squared norm is
+      smaller than \(\text{Tr}_{\mathbb{R}} D_t - \delta\) is at most \(\exp
+      (- c_{L, \tau, \delta} n^3)\) uniformly in the mean. Indeed the Laplace
+      transform at \(- s < 0\) is largest for zero mean and is bounded by
+      \(\exp (- s \text{Tr}_{\mathbb{R}} D_t + s^2 \text{Tr}_{\mathbb{R}}
+      D_t^2)\) by the Gaussian formula. Use \(\text{Tr}_{\mathbb{R}} D_t^2
+      \leqslant C_{L, \tau} n^{- 3}\) and optimize \(s\). Integrate this
+      uniform conditional bound over \((A, u, j_t)\) under the reference law.
+      On the augmented space the joint density ratio is \(e^{- U_n (\phi)} /
+      Z_n \leqslant \exp (Cn^2)\), with the observation kernel unchanged. Thus
+      the same event has physical probability at most \(\exp (Cn^2 - c_{L,
+      \tau, \delta} n^3)\). Since the physical expected squared norm equals
+      \(n \hspace{0.17em} \mathbb{E}_{\nu_n} \text{Tr}_{\mathbb{R}} (S_t
+      G_t^{\phi,
+\phi})\), it remains to bound the trace of \(D_t\) from below
+      under the physical connection marginal.
+    </p>
+    <p>
+      Put \(C = PH_A^{- 1} P\). The difference \(C - C^{>}\) is positive of
+      real rank \(O_L (K^3)\). The increasing map \(X \mapsto X (I + tX)^{- 1}
+      = t^{- 1}  (I - (I + tX)^{- 1})\) preserves this rank bound for the
+      difference by the resolvent identity. Each transformed matrix is at most
+      \(t^{- 1} I\). The cost of replacing \(R_t\) by \(C (I + tC)^{- 1}\) in
+      the trace is therefore at most \(C_L nK^3 / t^2 = o (1)\). The Schur
+      inequality \(C^{- 1} \leqslant PH_A P\) now gives
+    </p>
+    <center>
+      \(\displaystyle C (I + tC)^{- 1} \geqslant (PH_A P + t)^{- 1} .\)
+    </center>
+    <p>
+      For each normalized Fourier wave, the diagonal of the right side is at
+      least the reciprocal of the corresponding diagonal of \(PH_A P + t\) by
+      Cauchy&ndash;Schwarz. Since \(\langle A \rangle = 0\),
+    </p>
+    <center>
+      \(\displaystyle \text{Tr}_{\mathbb{R}} D_t \geqslant 2 n \sum_{|p|
+      \leqslant n}
+\frac{1}{(|p|^2 + \mu + t)  (|p|^2 + \mu + t + e^2 \langle
+      |A|^2 \rangle)} - o
+(1) .\)
+    </center>
+    <p>
+      This bounded sum converges in probability to \(I (\tau)\) by <class
+      style="font-style: normal">(<a href="#noescape">7.2</a>)</class> and Riemann summation. Taking
+      expectations and then letting \(\delta \downarrow 0\) proves <class
+      style="font-style: normal">(<a href="#risk">13.3</a>)</class>.
+    </p>
+    <h3 id="auto-23">13.2<span style="margin-left: 1em"></span>Recovering the full row, including the
+    gauge columns<span style="margin-left: 1em"></span></h3>
+    <p>
+      Denote by \(\textbf{S}_t = (0, S_t)\) the scalar row on the joint input
+      and put \(X_t^{\phi} = \int_0^t \textbf{S}_s \mathrm{d} W_s\).
+      Nonnegativity of the trace pairing, the substitution \(t = n^2 \tau\)
+      and Fatou applied to <class style="font-style: normal">(<a href="#risk">13.3</a>)</class> give
+    </p>
+    <center>
+      \(\displaystyle \liminf_n  \frac{1}{n} \mathbb{E} \int_0^{\infty}
+      \text{Tr}_{\mathbb{R}} (S_t
+G_t^{\phi, \phi}) \mathrm{d} t \geqslant
+      \int_0^{\infty} I (\tau) \mathrm{d}
+\tau = 2 cV.\)
+    </center>
+    <p>
+      On the same innovation, isometry and vanishing initial scalar mean give
+    </p>
+    <center>
+      \(\displaystyle \mathbb{E} \int_0^{\infty} \|G_t^{\phi, \cdot}
+      \|_{\text{HS}}^2 \mathrm{d} t
+=\mathbb{E} \| \phi \|_2^2, \qquad
+      \int_0^{\infty} \| \textbf{S}_t
+\|_{\text{HS}}^2 \mathrm{d} t = 2
+      \sum_{|p| \leqslant n} (|p|^2 + \mu)^{- 1} .\)
+    </center>
+    <p>
+      After division by \(n\) both converge to \(2 cV\) by <class style="font-style: normal">(<a
+      href="#trace">13.2</a>)</class> and the free mode sum. Expanding the square
+      proves the bracket claim in <class style="font-style: normal">(<a href="#scalar">7.3</a>)</class>.
+      The maximal claim follows by Doob. The left side includes the full
+      squared norm of the gauge-to-scalar response. The revealed Gaussian
+      covariance \(R_t\) entered only in a lower bound on the risk of a test
+      and has never replaced the physical propagator.
+    </p>
+    <p>
+      For example, at each fixed \(\tau \geqslant 0\) we obtain
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="profile"></a>\(\displaystyle \frac{1}{n} \mathbb{E}
+        \|Y^{\phi}_{\tau n^2} \|_2^2 \longrightarrow 2 cV
+\sqrt{\tau} \arctan
+        (1 / \sqrt{\tau}) \)</td>
+        <td align="right">(13.4)</td>
+      </tr>
+    </table>
+    <p>
+      with value zero at \(\tau = 0\). Indeed the free integral has variance
+      \(2 \sum_{|p| \leqslant n} [(|p|^2 + \mu)^{- 1} - (|p|^2 + \mu + \tau
+      n^2)^{-
+1}]\). At any horizon \(o (n^2)\) the maximal scalar squared
+      norm is \(o (n)\) in expectation by the same comparison and
+      monotonicity. This completes the proof of Theorem <a href="#main">7.1</a>.
+    </p>
+    <h2 id="auto-24">14<span style="margin-left: 1em"></span>High gauge outputs and comparison on a
+    common annulus<span style="margin-left: 1em"></span></h2>
+    <p>
+      In the range \(0 < \lambda \leqslant 2 e^2\) a parallel statement holds
+      for the gauge row after removing outputs below \(\sqrt{n}\). The main
+      issue is that the scalar observations carry information about the
+      connection. We keep all those observations.
+    </p>
+    <div class="theorem">
+      <p style="margin-top: 1em">
+        <strong class="enunciation-name">Theorem <class style="font-style: normal">14.1</class>. </strong><i><a id="gthm"></a>Suppose
+        \(0 < \lambda \leqslant 2 e^2\). Let \(\Pi_n = \textbf{1}_{\{|p| >
+        \sqrt{n} \}}\) on gauge outputs, \(\textbf{T}_t = ((- \Delta + t)^{-
+        1}, 0)\) on the retained joint input and \(X_t^A = \int_0^t
+        \textbf{T}_s \mathrm{d} W_s\). Then</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="gauge"></a>\(\displaystyle \frac{1}{n} \mathbb{E}
+          \sup_{t \geqslant 0} \| \Pi_n (Y_t^A - X_t^A)\|_2^2 +
+\frac{1}{n}
+          \mathbb{E} \int_0^{\infty} \| \Pi_n (G_t^{A, \cdot}
+          -
+\textbf{T}_t)\|_{\text{HS}}^2 \mathrm{d} t \to 0. \)</td>
+          <td align="right">(14.1)</td>
+        </tr>
+      </table></i>
+      <p>
+        <i>In particular, take two cutoffs \(n \leqslant l \leqslant 2 n\) on
+        one innovation with missing columns padded by zeros. For \(0 < \eta <
+        1\) let \(J_n\) project both rows onto \(\eta n \leqslant |p|
+        \leqslant n\). Then</i>
+      </p>
+      <i><table width="100%">
+        <tr>
+          <td width="100%" align="center"><a id="annulus"></a>\(\displaystyle \begin{array}{rl}
+  &
+          \mathbb{E} \sup_{t \geqslant 0} \|J_n (Y_t^n - Y_t^l)\|_{H^{- 1 /
+          2}}^2
+  +\mathbb{E} \int_0^{\infty} \|J_n (G_t^n -
+          G_t^l)\|_{\text{HS} (L^2, H^{- 1
+  / 2})}^2 \mathrm{d} t
+          \longrightarrow 0
+\end{array} \)</td>
+          <td align="right">(14.2)</td>
+        </tr>
+      </table></i>
+      <p style="margin-bottom: 1em">
+        <i>uniformly in \(l\). Here the superscripts \(n, l\) refer to
+        cutoffs.</i>
+      </p>
+    </div>
+    <p style="margin-top: 1em">
+      <strong class="enunciation-name">Proof. </strong>We first give a transfer estimate at the
+      scale of the number of modes. Let \(\textsf{P}_0\) be the product of the
+      Maxwell law and the independent free scalar Gaussian of precision \(B_0
+      = - \Delta + \mu\) on the ball. Let \(\textsf{P}\) be the physical law.
+      Attach to both the same conditional observation kernel. We claim that
+      any event of \(\textsf{P}_0\) probability \(\leqslant e^{- \delta n^3}\)
+      for some fixed \(\delta > 0\) has \(\textsf{P}\) probability tending to
+      zero. Only this coarse scale is used here.
+    </p>
+    <p>
+      Write \(B_A = (PH_A^{- 1} P)^{- 1}\). The logarithm of the scalar
+      Gaussian density ratio is
+    </p>
+    <center>
+      \(\displaystyle \log \det_{\mathbb{C}} (B_A B_0^{- 1}) + \tfrac{1}{2}
+      \langle \phi, (B_0 -
+B_A) \phi \rangle_{\mathbb{R}} .\)
+    </center>
+    <p>
+      The other density factors have logarithm bounded above by \(C_L n^2\) by
+      the estimates on \(Q, U_n, Z_n\) above. By \(B_A \leqslant PH_A P\) and
+      Hadamard's inequality, the determinant term is at most
+    </p>
+    <center>
+      \(\displaystyle \sum_{|p| \leqslant n} \log \left( 1 + \frac{e^2 \langle
+      |A|^2 \rangle}{|p|^2
++ \mu} \right) \leqslant C_L n \langle |A|^2
+      \rangle = o_{\Pr_{\textsf{P}}}
+(n^3)\)
+    </center>
+    <p>
+      in the sense of an upper bound, by <class style="font-style: normal">(<a href="#noescape">7.2</a>)</class>.
+      Put \(N_n = 2 \text{rank}_{\mathbb{C}} P\). The ratio \(\langle \phi,
+      B_A \phi \rangle_{\mathbb{R}} / N_n\) tends to one in physical
+      probability. Under the reference conditional on \(A\) the numerator has
+      the chi-square law with \(N_n\) degrees of freedom. Its fixed relative
+      tails are exponentially small at speed \(n^3\) by the Gaussian square
+      formula. Changing from \(\sigma_n \gamma_{PH_A^{- 1} P}\) to
+      \(\textsf{P}\) costs at most \(\exp (C_L n^2)\).
+    </p>
+    <p>
+      To treat \(B_0\) use the split \(w + g\) preceding <class style="font-style: normal">(<a
+      href="#typg">10.1</a>)</class>. Consider any sequence \(A_n / n \to 0\) in
+      \(L^2\). Write \(b_p = |p|^2 + \mu\), \(a_p = \langle u_p, C^{>} u_p
+      \rangle\) for the normalized Fourier waves. Then
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="diagclose"></a>\(\displaystyle \sum_{|p| \leqslant n}
+        |a_p - b_p^{- 1} | = o (n) . \)</td>
+        <td align="right">(14.3)</td>
+      </tr>
+    </table>
+    <p>
+      In fact by the Schur and reciprocal inequalities the total deficit
+      \(\sum (b_p^{- 1} - a_p)_+\) is bounded by
+    </p>
+    <center>
+      \(\displaystyle \sum_{|p| \leqslant n} (b_p^{- 1} - (b_p + e^2 \langle
+      |A_n |^2 \rangle)^{-
+1}) + \text{Tr}_{\mathbb{C}} (C - C^{>}) .\)
+    </center>
+    <p>
+      The sum is \(o (n)\) by first splitting at \(|p| = \epsilon n\) and then
+      letting \(\epsilon \downarrow 0\). The trace is \(O_L (K)\) by heat
+      counting on dyadic energy bands. The signed difference of the two sums
+      in <class style="font-style: normal">(<a href="#diagclose">14.3</a>)</class> is \(o (n)\) by Lemma <a
+      href="#variance">2.1</a> and the free sum. This proves <class style="font-style: normal">(<a href="#diagclose">14.3</a>)</class>.
+    </p>
+    <p>
+      It follows that the conditional reference mean of \(\|B_0^{1 / 2} 
+      \sqrt{n}  \hspace{0.17em} g\|_2^2\) is \(2 \sum b_p a_p = N_n + o
+      (n^3)\) on such sequences. On \(\mathcal{A}_n\) this mean is bounded by
+      \(C_L n^3\) with a constant allowed to depend on \(D\), by the uniform
+      variance estimate preceding <class style="font-style: normal">(<a href="#typg">10.1</a>)</class>.
+      The norm itself has Gaussian Lipschitz constant at most \(Cn / K\) since
+      \(C^{>} \leqslant K^{- 2} I\). Thus deviations of the norm from its root
+      mean square by \(\epsilon n^{3 / 2}\) have probability at most
+      \(C_{\epsilon} \exp (- c_{\epsilon} nK^2)\), also allowing for the
+      variance around the mean. This tail survives the scalar tilt as in
+      <class style="font-style: normal">(<a href="#trace">13.2</a>)</class>. Apply <class style="font-style: normal">(<a href="#noescape">7.2</a>)</class>
+      and <class style="font-style: normal">(<a href="#wsmall">13.1</a>)</class>, using \(\|B_0^{1 / 2} 
+      \sqrt{n}  \hspace{0.17em} w\|_2 \leqslant Cn^{3 / 2} \|w\|_2\). We
+      obtain \(\langle \phi, B_0 \phi \rangle_{\mathbb{R}} / N_n \to 1\) in
+      physical probability. Together the estimates show
+    </p>
+    <center>
+      \(\displaystyle \textsf{P} \{\log (\mathrm{d} \textsf{P} / \mathrm{d}
+      \textsf{P}_0) > \epsilon
+n^3 \} \to 0 \quad \text{for every } \epsilon >
+      0.\)
+    </center>
+    <p>
+      Splitting the event of interest at \(\epsilon = \delta / 2\) proves the
+      transfer. This comparison only concerns fixed-volume events on the scale
+      \(n^3\). It gives no transfer at fixed resolution.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-25"></a>
+      </div>
+      <h5>Lower risk on the high gauge outputs.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        At \(t = \tau n^2\) for fixed \(\tau > 0\), let \(T_t = (- \Delta +
+        t)^{- 1}\) on the transverse space. Under \(\textsf{P}_0\), given the
+        entire joint source \(j_t\), the law of \(A\) is Gaussian of
+        covariance \(T_t\). Use \(Y_t^A\) from the physical law as the test
+        predictor. The conditional squared error in the metric \(n \Pi_n T_t\)
+        is below \(n \text{Tr} (\Pi_n T_t^2) - \delta\) with probability at
+        most \(\exp (- c_{\tau, L, \delta} n^3)\) by the noncentral Gaussian
+        estimate used in <class style="font-style: normal">(<a href="#risk">13.3</a>)</class>. By the
+        transfer just proved, this probability tends to zero under
+        \(\textsf{P}\). Consequently
+      </div>
+    </p>
+    <center>
+      \(\displaystyle \liminf_n n \hspace{0.17em} \mathbb{E} \text{Tr} (\Pi_n
+      T_t G_t^{A, A})
+\geqslant I (\tau) .\)
+    </center>
+    <p>
+      Indeed there are two transverse polarizations, and removing \(|p|
+      \leqslant \sqrt{n}\) does not affect the Riemann sum for \(\tau > 0\).
+      The physical predictor still uses the observed scalar.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-26"></a>
+      </div>
+      <h5>Upper terminal second moment.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        We need
+      </div>
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="gtrace"></a>\(\displaystyle \limsup_n n^{- 1}
+        \mathbb{E} \| \Pi_n A\|_2^2 \leqslant 2 cV. \)</td>
+        <td align="right">(14.4)</td>
+      </tr>
+    </table>
+    <p>
+      Under \(\sigma_n\), apply the linear sub-Gaussian comparison to the high
+      block with \(s = n / 4\) to get
+    </p>
+    <center>
+      \(\displaystyle \log \mathbb{E}_{\sigma_n} \exp (s\| \Pi_n A\|_2^2)
+      \leqslant s \sum_{j :
+\hspace{0.17em} |p_j | > \sqrt{n}} |p_j |^{- 2} +
+      Cs^2  \sum_{j :
+\hspace{0.17em} |p_j | > \sqrt{n}} |p_j |^{- 4} = s (2
+      cV + o (1)) n + O_L
+(n^{3 / 2}) .\)
+    </center>
+    <p>
+      Both sums run over retained real coordinates. This uses \(- \log (1 - x)
+      \leqslant x + Cx^2\) for \(0 \leqslant x \leqslant 1 / 2\). Every fixed
+      upward deviation on the scale \(n\) thus has probability at most \(\exp
+      (- c_{\delta} n^2)\) for large \(n\). By <class style="font-style: normal">(<a href="#zero">12.5</a>)</class>
+      and <class style="font-style: normal">(<a href="#baseline">12.4</a>)</class> the density on
+      \(\mathcal{A}_n\) is at most \(\exp (o (n^2))\), and its complement has
+      exponentially small physical probability. For large levels \(\| \Pi_n
+      A\|_2^2 > Rn\) the same exponential test with the crude density bound
+      \(\exp (C_L n^2)\) relative to \(\sigma_n\) gives \(\exp (- Rn^2 / 8)\)
+      for \(R\) sufficiently large. This proves <class style="font-style: normal">(<a href="#gtrace">14.4</a>)</class>
+      by integration.
+    </p>
+    <p style="margin-bottom: 1em">
+      Charge conjugation \((A, \phi) \mapsto (- A, \bar{\phi})\) gives \(Y_0^A
+      = 0\). Finally apply Fatou in \(\tau\), isometry, expansion of the
+      square and Doob as in the proof of <class style="font-style: normal">(<a href="#scalar">7.3</a>)</class>.
+      The lower cross term \(2 cV\) and upper moment <class style="font-style: normal">(<a href="#gtrace">14.4</a>)</class>
+      match the free trace. This proves <class style="font-style: normal">(<a href="#gauge">14.1</a>)</class>.
+      On the common annulus both free integrands agree exactly. For large
+      \(n\), \(\eta n > \sqrt{2 n}\), and the squared \(H^{- 1 / 2}\) norm
+      there is bounded by \((\eta n)^{- 1}\) times the squared \(L^2\) norm.
+      Equations <class style="font-style: normal">(<a href="#scalar">7.3</a>)</class> and <class style="font-style: normal">(<a
+      href="#gauge">14.1</a>)</class> at both cutoffs give <class style="font-style: normal">(<a href="#annulus">14.2</a>)</class>.
+      The bounds tend to zero for every sequence \(l \in [n, 2 n]\), proving
+      uniformity.<span style="margin-left: 1em"></span>\(\Box\)
+    </p>
+    <h3 id="auto-27">Fourth moments and the cutoff shell<span style="margin-left: 1em"></span></h3>
+    <p>
+      We also obtain the fourth-moment comparison
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="fourth"></a>\(\displaystyle \begin{array}{rl}
+  &
+        \mathbb{E} \sup_{t \geqslant 0} \|J_n (Y_t^n - Y_t^l)\|_{H^{- 1 /
+        2}}^4\\
+  & \quad +\mathbb{E} \left( \int_0^{\infty} \|J_n (G_t^n -
+ 
+        G_t^l)\|_{\text{HS} (L^2, H^{- 1 / 2})}^2 \mathrm{d} t \right)^2
+ 
+        \longrightarrow 0.
+\end{array} \)</td>
+        <td align="right">(14.5)</td>
+      </tr>
+    </table>
+    <p>
+      In fact the scalar quartic tail following <class style="font-style: normal">(<a href="#trace">13.2</a>)</class>
+      and the large-\(R\) estimate following <class style="font-style: normal">(<a href="#gtrace">14.4</a>)</class>
+      give uniform bounds of every finite moment of \(\| \phi \|_2 /
+      \sqrt{n}\) and \(\| \Pi_n A\|_2 / \sqrt{n}\). The corresponding free
+      fields have the same moment bounds by their Gaussian traces. The
+      terminal differences in <class style="font-style: normal">(<a href="#scalar">7.3</a>)</class> and
+      <class style="font-style: normal">(<a href="#gauge">14.1</a>)</class>, divided by \(\sqrt{n}\),
+      therefore tend to zero in fourth mean by interpolation. Apply Doob and
+      reverse Burkholder&ndash;Davis&ndash;Gundy and then the same annulus
+      argument.
+    </p>
+    <p>
+      For completeness take the larger annulus \(\eta n \leqslant |p|
+      \leqslant l\) and write \(\tilde{J}_{n, l}\) for its projection. Here
+      one must keep the additional free shell. Uniformly in \(n \leqslant l
+      \leqslant 2 n\),
+    </p>
+    <table width="100%">
+      <tr>
+        <td width="100%" align="center"><a id="shell"></a>\(\displaystyle \mathbb{E} \|
+        \tilde{J}_{n, l} (\Theta_l - \Theta_n)\|_{H^{- 1 / 2}}^2 = 4 cV
+\log
+        (l / n) + o (1) . \)</td>
+        <td align="right">(14.6)</td>
+      </tr>
+    </table>
+    <p>
+      Indeed the errors relative to the free fields vanish as before, and the
+      free difference consists of two scalar and two transverse coordinates on
+      \(n < |p| \leqslant l\). Its weighted trace is
+    </p>
+    <center>
+      \(\displaystyle 2 \sum_{n < |p| \leqslant l} (1 + |p|^2)^{- 1 / 2} 
+      (|p|^{- 2} + (|p|^2 +
+\mu)^{- 1}) = 4 cV \log (l / n) + o (1)\)
+    </center>
+    <p>
+      by Riemann summation, with a uniform boundary error by thickening the
+      two spheres by one lattice cell. The free norm is bounded in second
+      mean, so Cauchy&ndash;Schwarz pays the cross term. For \(s = 1 / 2 +
+      \epsilon\), \(\epsilon > 0\), the corresponding \(L^4  (\Omega ; H^{-
+      s})\) maximal path difference on this larger annulus is \(O_{L, \eta, s}
+      (n^{- \epsilon})\) by the extra multiplier and the uniform fourth
+      moments. Thus a critical comparison on the shared modes is compatible
+      with a nonvanishing critical cost of the added modes.
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-28"></a>
+      </div>
+      <h5>Remaining problem.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The estimates for \(\lambda \leqslant 2 e^2\) exclude the specific
+        order-\(n\) obstruction. The shared annulus in <class style="font-style: normal">(<a href="#fourth">14.5</a>)</class>
+        starts at \(\eta n\) with \(\eta > 0\) fixed. No estimate here sums
+        the errors over annuli down to fixed frequencies. In particular they
+        do not prove tightness of even one unscaled gauge mode, vanishing
+        fixed-time Fourier tails in negative Sobolev norms, or convergence of
+        the renormalized nonlinear products.
+      </div>
+    </p>
+    <h2 id="auto-29">References<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          <strong>[BG]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BG"></a>S. Boldt and B. G&uuml;neysu, <a href="https://doi.org/10.1007/s40072-022-00269-3">Feynman&ndash;Kac
+            formula for perturbations of order \(\leqslant 1\), and
+            noncommutative geometry</a>, Corollary 2.7, with time rescaled for
+            generator \(\Delta\).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[G]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-G"></a>M. Gubinelli, <a href="https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_4.html">Forward&ndash;backward
+            equations</a>, <a href="https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_7.html">A priori estimates, UV stability and the
+            limiting FBSDE</a>, SISSA Lectures 4 and 7, 2026.
+          </p>
+        </dd>
+      </p>
+    </dl>
+  </body>
+</html>
