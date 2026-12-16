@@ -17,6 +17,7 @@ the project, the common notation and the status of each account.
 | Uniqueness of the fractional quartic field at large mass | `fractional-phi4-uniqueness.tm` | `fractional-phi4-uniqueness-audit.txt`, `fractional-phi4-uniqueness-verification.txt` |
 | Massive sine-Gordon field in full space | `sine-gordon-full-space.tm` | `sine-gordon-audit.txt`, `sine-gordon-verification.txt` |
 | Fractional quartic field: uniqueness from the Dyson–Schwinger equation | `fractional-phi4-ds-uniqueness.tm` | `fractional-phi4-ds-uniqueness-audit.txt`, `fractional-phi4-ds-uniqueness-verification.txt` |
+| The fractional quartic field from its field equations | `fractional-phi4-ds-fbsde.tm` | `fractional-phi4-ds-fbsde-audit.txt`, `fractional-phi4-ds-fbsde-verification.txt` |
 | Sine-Gordon: from the Dyson–Schwinger equation to the FBSDE | `sine-gordon-ds-fbsde.tm` | `sine-gordon-ds-fbsde-audit.txt`, `sine-gordon-ds-fbsde-verification.txt` |
 | Exponential interaction: uniqueness | `exponential-interaction-uniqueness.tm` | `exponential-interaction-uniqueness-audit.txt`, `exponential-interaction-uniqueness-verification.txt` |
 | The massive exponential field in full space | `exponential-full-space.tm` | `exponential-full-space-audit.txt`, `exponential-full-space-verification.txt` |

@@ -79,6 +79,13 @@
     <with|par-mode|left|Gaussian filtering and a martingale force. A
     quantitative Dyson\USchwinger equation characterizes the law at large
     mass.>
+  </cell>>|<row|<cell|<hlink|Fractional quartic field by stochastic
+  observables|fractional-phi4-ds-fbsde.tm>>|<cell|<math|d=3>,
+  <math|3/4\<less\>\<sigma\>\<leqslant\>1>,
+  <math|\<lambda\>,m\<gtr\>0>>|<\cell>
+    <with|par-mode|left|Construction from a quantitative field equation at
+    all couplings, rotation Ward identities, uniqueness and reflection
+    positivity at small coupling>
   </cell>>|<row|<cell|<hlink|Massive sine-Gordon
   field|sine-gordon-full-space.tm>>|<cell|<math|d=2>,
   <math|0\<less\>\<beta\><rsup|2>\<less\>8*\<pi\>>, <math|m\<gtr\>0>>|<\cell>
@@ -190,6 +197,22 @@
   Legendre reference force must hold up to <math|o<around|(|1/T|)>> uniformly
   over tests of resolution <math|T> (<hlink|Theorem<nbsp>1.1|fractional-phi4-ds-uniqueness.tm#fu:thm:main>).
   Whether a mollified cubic suffices remains open.
+
+  <subsection*|The fractional quartic field by stochastic observables>
+
+  <hlink|The account|fractional-phi4-ds-fbsde.tm> starts with the measured
+  Dyson\USchwinger equation and a finite mass convention. It constructs a
+  filtered forward\Ubackward solution for all couplings and derives the
+  rotation Ward identities for an orientation-averaged limit. For
+  <math|\<epsilon\>=2-3/<around|(|2*\<sigma\>|)>>,
+  <math|g=3*\<lambda\>*m<rsup|-2*\<epsilon\>>> sufficiently small and
+  <math|<around|\||r|\|>\<leqslant\>g*m<rsup|2>>, the quantitative equation
+  has a unique solution and the unaveraged limit is reflection positive in
+  every plane (<hlink|Theorem<nbsp>1.2|fractional-phi4-ds-fbsde.tm#thm:main>).
+  A separate continuum deformation criterion identifies the missing estimate
+  for a lattice-free positivity proof. See the <hlink|mathematical
+  audit|fractional-phi4-ds-fbsde-audit.txt> and <hlink|verification
+  record|fractional-phi4-ds-fbsde-verification.txt>.
 
   <subsection*|The massive sine-Gordon field in full space>
 
@@ -349,6 +372,17 @@
   <section*|What's new>
 
   Important events of the collection, most recent first.
+
+  <\news-item>
+    <with|font-series|bold|15 December 2026> \<cdot\>
+    <with|font-shape|italic|new account><next-line><with|font-series|bold|<hlink|The
+    fractional quartic field from its field
+    equations|fractional-phi4-ds-fbsde.tm#thm:main>>
+
+    The Gaussian observation experiment gives a construction without a
+    density formula. One scale controls tightness. A contraction on the
+    innovation space gives uniqueness at small coupling.
+  </news-item>
 
   <\news-item>
     <with|font-series|bold|14 December 2026> \<cdot\>
@@ -643,12 +677,13 @@
     <associate|auto-1|<tuple|?|1>>
     <associate|auto-10|<tuple|?|4>>
     <associate|auto-11|<tuple|?|4>>
-    <associate|auto-12|<tuple|?|5>>
+    <associate|auto-12|<tuple|?|4>>
     <associate|auto-13|<tuple|?|5>>
     <associate|auto-14|<tuple|?|5>>
     <associate|auto-15|<tuple|?|5>>
-    <associate|auto-16|<tuple|?|5>>
-    <associate|auto-17|<tuple|?|8>>
+    <associate|auto-16|<tuple|?|6>>
+    <associate|auto-17|<tuple|?|6>>
+    <associate|auto-18|<tuple|?|9>>
     <associate|auto-2|<tuple|?|1>>
     <associate|auto-3|<tuple|?|2>>
     <associate|auto-4|<tuple|?|3>>
@@ -657,8 +692,8 @@
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
     <associate|auto-9|<tuple|?|4>>
-    <associate|bib-BCG26|<tuple|BCG26|8>>
-    <associate|bib-Gub26|<tuple|Gub26|8>>
+    <associate|bib-BCG26|<tuple|BCG26|9>>
+    <associate|bib-Gub26|<tuple|Gub26|9>>
   </collection>
 </references>
 
@@ -694,49 +729,53 @@
       Dyson\USchwinger equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
+      <with|par-left|<quote|1tab>|The fractional quartic field by stochastic
+      observables <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-7>>
+
       <with|par-left|<quote|1tab>|The massive sine-Gordon field in full space
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <no-break><pageref|auto-8>>
 
       <with|par-left|<quote|1tab>|Sine-Gordon: from the Dyson\USchwinger
       equation to the FBSDE <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8>>
+      <no-break><pageref|auto-9>>
 
       <with|par-left|<quote|1tab>|A regularity theory for Euclidean fields
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9>>
+      <no-break><pageref|auto-10>>
 
       <with|par-left|<quote|1tab>|Theory space and tangent observables
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10>>
+      <no-break><pageref|auto-11>>
 
       <with|par-left|<quote|1tab>|The sine\UGordon curve in force coordinates
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11>>
+      <no-break><pageref|auto-12>>
 
       <with|par-left|<quote|1tab>|Uniqueness for the exponential interaction
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12>>
+      <no-break><pageref|auto-13>>
 
       <with|par-left|<quote|1tab>|The massive exponential field in full space
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13>>
+      <no-break><pageref|auto-14>>
 
       <with|par-left|<quote|1tab>|The scalar Wilson\UFisher field at small
       epsilon <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14>>
+      <no-break><pageref|auto-15>>
 
       <with|par-left|<quote|1tab>|Long-range symplectic fermions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15>>
+      <no-break><pageref|auto-16>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|What's
       new> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.2fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.2fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -1,0 +1,101 @@
+The fractional quartic field from its field equations
+Mathematical audit of the 15 December 2026 manuscript
+16 December 2026
+
+Scope
+
+Theorem 1.2 concerns a probability law on n-component distributions on
+R^3 with the local moment bound (1.2). The model is massive, with m and
+lambda positive and 3/4 < sigma <= 1. The finite mass parameter r is real.
+Definition 1.1 fixes the class of equations before constructing the law.
+The regulator is deterministic, including the zero-mode prescription in
+Section 4. There is a uniform test over past measurements at resolution T
+and a sequence on which T times the residual goes to zero. Theorem 15.4
+promotes this boundary condition to the full backward equation. The
+endpoint identity on ordinary cylinders is Proposition 15.5.
+
+Sources and review
+
+The account follows the observation experiment in the SISSA lectures
+4-6 in ai-stochfields/field-equations/lectures-L4-L6. The three local
+accounts fractional-phi4-full-space.tm, fractional-phi4-uniqueness.tm and
+fractional-phi4-ds-uniqueness.tm supply the model, deterministic estimates
+and measured-equation argument. Part II and the path derivative in
+Section 17 incorporate substantial parts of the Legendre proof in the
+uniqueness account, including its loop diagram and table. The present
+account includes the estimates used in the stochastic proof. Standard
+probability, Fourier analysis and stochastic calculus are prerequisites.
+
+Three independent agent reviews covered the kernel estimates, the passage
+to infinite volume and the continuum, and the stochastic argument in the
+working drafts. The changes below combine their findings with the
+authoring pass. This was a review of arguments and selected derivations.
+It gives no independent certification of the whole theorem.
+
+* Sections 3-12. The proof uses the heat kernel with the zero mode
+  retained. The subordination density estimate, short-time jump bound
+  and the passage of a mark to the external root are made explicit. The
+  centred two-leg kernel is composed with a free line before taking its
+  absolute row bound. Expanding G - C as -G H C allows exactly that order
+  in a difference. The truncation order obeys ell epsilon > 3/2.
+
+* Sections 13-14. The infinite-lattice barrier proves uniqueness of the
+  periodic lift. For the square of a killed resolvent the two differences
+  are expanded from opposite ends so that the inner pair has the free
+  diagonal bound. All factors evaluated along the interpolation of a
+  field use the killing at that intermediate field. Orthogonal covariance
+  is checked on limiting contractions. At large coupling the argument
+  moves the starting scale of the final inverse while keeping the original
+  zero-mode conditions.
+
+* Sections 1-2 and 15. With independent measurement noise the Gaussian
+  integration by parts has the sign in (2.4). The residual is precisely
+  the paired forecast error. A cylindrical approximation of a finite
+  maximiser gives the expected dual norm. Lemma 15.3 obtains the tested
+  drift by keeping the innovation fixed while smoothing the forecast and
+  taking the trace on finite systems. The ordered propagator enters by
+  iterated conditioning. Its growth T/q explains the factor T in (1.7).
+
+* Sections 16-18. The finite states evolve by the covariance equation
+  (16.2). The proof checks positivity, the DS residual and removal of
+  bounded truncations before taking any spatial limit. Terminal matching
+  is used at each fixed cutoff. The row Cauchy-Schwarz estimate in (16.5)
+  uses the killing lambda |y|^2/3 on the segment from zero. It controls
+  the signal with one measurement even when a linear absorption argument
+  would fail. The limit passes through the linear identity (16.7).
+  The contraction acts on the part of the backward ball at finite
+  distance from its first iterate. A common innovation compares solutions
+  in different compatible filtrations. The shift estimate in Section 18
+  excludes a deterministic direction and a Gaussian field. Exponential
+  tilting plus the same row bound gives quartic tails in the constructed
+  limits.
+
+* Sections 19-20. Left differentiation of the random frame gives the
+  rotation Ward identity. Averaging commutes with (16.7) before
+  conditioning. For reflection positivity the continuum Gaussian form
+  follows from a Stieltjes mixture. Transport of the two half-space
+  factors cancels the split deformation rate in the derivative of the
+  reflection form. The same calculation on a periodic grid includes half
+  the rate at a fixed site on each side.
+
+Limits on the conclusions
+
+1. For epsilon = 2 - 3/(2 sigma), uniqueness uses g = 3 lambda m^(-2 epsilon)
+   sufficiently small and |r| <= g m^2. Uniqueness for a weak equation
+   specified by a mollified cubic alone remains open.
+2. For arbitrary coupling the rotation-invariant solution is obtained by
+   averaging orientations. A fixed unaveraged subsequential limit has
+   reflection positivity in a coordinate plane. The two laws need not have
+   been identified. In the uniqueness region the unaveraged limit exists
+   and has reflection positivity across all affine planes.
+3. Proposition 20.3 is conditional. Uniform moments and the matching
+   estimate (20.4) for the continuum split deformations remain to be
+   proved. Equation (20.5) gives a sufficient error estimate. The
+   individual innovation covariance C_q^2 fails reflection positivity
+   by a two-time determinant. Theorem 20.4 uses the grid approximations
+   and does not rely on Proposition 20.3.
+
+SHA256 of the reviewed edition
+
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  fractional-phi4-ds-fbsde.tm
+df4d7767e9ed2a1ba7800dbc85aba287db814f39db6473db44978ec709200769  fractional-phi4-ds-fbsde.pdf

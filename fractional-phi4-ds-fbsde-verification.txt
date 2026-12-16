@@ -1,0 +1,68 @@
+The fractional quartic field from its field equations
+Typesetting and publication checks
+16 December 2026
+
+GNU TeXmacs 2.1.4, native Cork source. The account uses the collection's
+article, number-long-article, british, preview-ref and stochfieldsopedia
+styles. The index keeps its original article style. The manuscript and
+the news item carry the drafting date of 15 December 2026.
+
+PDF
+
+Three successive native tm-typeset runs per document, each to a fresh
+pass file, saved generated references and contents. The text extracted
+with pdftotext -layout from passes two and three agreed byte for byte for
+each document. Neither text contains ?? or [?]. The account has 59 pages.
+Theorem 1.2 is on page 3. The construction is Theorem 16.4, uniqueness
+is Theorem 17.5, and the symmetry and positivity statements are Theorems
+19.1 and 20.4. The revised index has 9 pages and links to thm:main.
+
+All pages were rendered with pdftoppm and inspected in contact sheets.
+The contents list was shortened to parts, sections and subsections.
+The first page was also inspected at higher resolution. The PDF word
+bounding boxes passed a horizontal overflow check. The embedded fonts
+were inspected with pdffonts. A temporary build copy used the installed
+Source Sans Pro name for the index header. The source style package in
+the repository is unchanged. The PDF embeds Source Sans Pro and the
+Pagella fonts despite font lookup warnings in this installation.
+
+Source
+
+The stree dumps were checked with scan.py, around_pairs.py, nbsp.py -n
+and the native tag check from the generic TeXmacs skill. No unmatched
+pairs or missing reference spaces were reported. The tag check lists
+built-in tree primitives as undefined. The remaining plain d multiplying
+an argument in the kernel estimates denotes distance. There are no plain
+leq or geq symbols in the account. All 188 explicit labels are unique
+and all internal references resolve.
+
+HTML
+
+The local max-html plugin was unavailable. Copies of the documents were
+prepared with the transformations in build-html.sh, including script
+letters, the backlink and PDF links. The native MathJax exporter ran with
+temporary definitions for theorem frames and the contents panel and a
+Scheme hook to retain display labels. The published CSS and JavaScript
+are the collection's existing resources. No user-level style or plugin
+was installed. Rebuilding with a different TeXmacs or plugin version can
+change the markup.
+
+The skill's mathjax-check compiled 3,744 formulae in the account and 48
+in the index without diagnostics. The account HTML has 221 distinct
+anchors, a contents panel, 91 framed statements and the loop illustration.
+The generated index has 20 distinct anchors. Local links, fragments and
+image targets in the two documents and incoming links from the collection
+were checked. The review records are also placed beside the HTML for the
+relative links from the index.
+
+SHA256 of the native documents and final PDFs
+
+b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  fractional-phi4-ds-fbsde.tm
+df4d7767e9ed2a1ba7800dbc85aba287db814f39db6473db44978ec709200769  fractional-phi4-ds-fbsde.pdf
+f3d34b31f29fee728be96f871f96092bd1f8afbc65ed568c66746a4f990dfff8  index.tm
+2750d85d907efd70538209a91b8f72b7e370d02ee6191af011d94e67275a4f74  index.pdf
+
+SHA256 of the stable extracted text
+
+f68bf6c3ac1a66d0cda2c65682e5695d7fa925bde732f7e0ae14475b526b8a6b  account
+c2c343fdfa956402e8c9b9daf21d19fc2ab925be83613a8effa06754b855eec6  index
