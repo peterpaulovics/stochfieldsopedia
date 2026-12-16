@@ -73,11 +73,17 @@ each account) is the "Stochfieldsopedia" section of
     `paragraph-post-sep` adds it in the text.
 - **Entry document `index.tm`:** the introduction to the collection and
   the entry point of the HTML edition (exported as `index.html`) and of the
-  website. It links every account, its headline theorem
+  website. It is organised by model: one `section*` per model, which opens
+  with a short statement of the model and its range of parameters, then one
+  `subsection*` per account, `<subsection*|<hlink|Title|file.tm>>` (in this
+  form: `build-html.sh` adds the PDF link after it), with one description.
+  A table of contents (`index-toc`) follows the section "The project"; keep
+  the titles short enough for one line of its two columns.
+  There is no general list or recap table: everything about an account is
+  said once, in its entry. The entry links the headline theorem
   (`file.tm#label`, with the number written out: check it after any
-  renumbering) and its review records. When an account is added, renamed
-  or renumbered, update its row in the recap `data-table`, its entry and
-  the theorem number there.
+  renumbering) and the published review records. When an account is added,
+  renamed or renumbered, update its entry and the theorem number there.
   The curated bibliography for the scalar critical model is
   `../ai-stochfields/complete_proofs/05_scalar_critical/main.tex`; verify
   new entries against arXiv or the publisher.
@@ -105,12 +111,12 @@ each account) is the "Stochfieldsopedia" section of
   font for TeXmacs and rebuild its font database if the PDF falls back to
   a serif). The page title of the HTML is `html-title` in its initial
   environment. The support of the project is a `framed-note`.
-- **What's new:** the last section of `index.tm` lists the important
-  events of the collection, most recent first, as `news-item`s (bold date,
+- **What's new:** the separate page `whats-new.tm`, linked from the top of
+  `index.tm` (`news-highlight`), lists the important events of the collection, most recent first, as `news-item`s (bold date,
   a dot, the kind in italics, the title on a new line, a short
   description), like the author's website. **Keep it updated:** when an
   account is added, substantially extended or corrected, or the edition
-  changes, add an item at the top, retypeset `index.tm` and rebuild the
+  changes, add an item at the top, retypeset `whats-new.tm` and rebuild the
   HTML. Routine fixes need no item.
 - Every digest has an audit record and a verification record
   (`*audit.txt`, `*verification.txt`; `audit.txt` and `verification.txt`

@@ -43,17 +43,17 @@ for f in glob.glob(sys.argv[1] + '/*.tm'):
                r'<with|math-font|cal*|\1>', t)
     # at the top of each account: links to the entry page and to the PDF;
     # on the entry page: a link to its PDF, and one to the PDF of each
-    # account in the contents table
+    # account after its title (a subsection* linked to the account)
     name = f.rsplit('/', 1)[1][:-3]
     top = '<sfo-pdflink|index>' if name == 'index' else '<sfo-backlink|%s>' % name
     t, n = re.subn(r'(<\\body>\n)', lambda m: m.group(1) + '  ' + top + '\n\n', t, count=1)
     if n != 1:
         sys.exit('no body in ' + f)
     if name == 'index':
-        t, n = re.subn(r'(<row\|<cell\|<hlink\|[^|<>]*\|([\w-]+)\.tm>)>',
+        t, n = re.subn(r'(<subsection\*\|<hlink\|[^|<>]*\|([\w-]+)\.tm>)>',
                        r'\1 <sfo-pdf|\2>>', t)
         if n == 0:
-            sys.exit('no account rows in index.tm')
+            sys.exit('no account titles in index.tm')
     open(f, 'w', encoding='latin-1', newline='').write(t)
 EOF
 

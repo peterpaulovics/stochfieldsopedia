@@ -52,8 +52,8 @@ table { border-collapse: collapse; }
 /* Link back to the entry page, at the top of each account. */
 .sfo-back { font-size: .9em; margin: 0 0 1.5em; }
 .sfo-back > a:first-child::before { content: "\2190\00a0"; }
-/* PDF links: after the back link of an account, after each account in
-   the contents table, and at the top of the entry page. */
+/* PDF links: after the back link of an account, after the title
+   of each account on the entry page, and at the top of the entry page. */
 a.sfo-pdf { font-size: .9em; white-space: nowrap; }
 .sfo-back a.sfo-pdf { font-size: 1em; }
 a.sfo-pdf::before { content: "\00b7"; display: inline-block; margin: 0 .4em 0 .25em; color: var(--muted); }
@@ -62,6 +62,28 @@ a.sfo-pdf::before { content: "\00b7"; display: inline-block; margin: 0 .4em 0 .2
 /* Framed note: ragged right, so that the grant number is not split. */
 .framed-note p { text-align: left; }
 
-/* What's new: as on the author's website, a thin grey rule on the left. */
+/* What's new (whats-new.html), as on the author's website: the line under
+   the title, the items with a thin grey rule on the left, and the link from
+   the entry page. */
+.news-abstract { font-size: .9em; font-style: italic; margin-bottom: 2em; }
+.news-highlight { font-family: 'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif;
+                  margin: 1.5em 0; }
+.news-highlight p { margin: 0; text-align: left; }
 .whats-new-item { margin: 1.2em 0; padding-left: .9em; border-left: 2px solid var(--muted); }
 .whats-new-item p { margin: .25em 0; }
+
+/* Table of contents of the entry page: in the page, in two columns, instead
+   of the side panel of the accounts (max-html.css). */
+.sfo-index-toc .max-toc { position: static; width: auto; overflow: visible; background: none;
+                          border: 1px solid var(--rule); border-radius: 6px;
+                          margin: 2em 0; padding: 1em 1.2em; columns: 2; column-gap: 2em; }
+.sfo-index-toc .max-toc-title { column-span: all; color: var(--strong); }
+.sfo-index-toc .max-toc p { break-inside: avoid; }
+.sfo-index-toc .max-toc-title + p { margin-top: 0 !important; }
+.sfo-index-toc .max-toc p:not(:has(> b)) { padding-left: 3.35em; }
+.sfo-index-toc .max-toc p:has(> b) { break-after: avoid; }
+.sfo-index-toc .max-toc p a { color: inherit; }
+.sfo-index-toc .max-toc p.toc-current { background: none; color: inherit; box-shadow: none; }
+.sfo-index-toc .max-toc p.toc-current-section { color: inherit; }
+.sfo-index-toc .max-toc p:hover { background: var(--hover); }
+@media (max-width: 600px) { .sfo-index-toc .max-toc { columns: 1; } }

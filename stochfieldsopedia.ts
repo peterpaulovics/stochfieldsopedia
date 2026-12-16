@@ -104,7 +104,7 @@
 
   <\active*>
     <\src-comment>
-      News items of the What's new section of the entry page, as on the
+      News items of the page whats-new.tm, as on the
       author's website: a thin grey rule on the left of each item. An item
       starts with a bold date, a dot and the kind of event in italics, then
       the title on a new line and a short description.
@@ -125,6 +125,44 @@
 
   <assign|tmhtml-news-item|<macro|body|<html-div-class|whats-new-item|<arg|body>>>>
 
+  <\active*>
+    <\src-comment>
+      news-abstract: the line in italics under the title of the What's new
+      page. news-highlight: the link to that page on the entry page. On
+      export they become blocks of the same class names (styled in
+      stochfieldsopedia.css).
+    </src-comment>
+  </active*>
+
+  <assign|news-abstract|<macro|body|<with|font-shape|italic|<arg|body>>>>
+
+  <assign|tmhtml-news-abstract|<macro|body|<html-div-class|news-abstract|<arg|body>>>>
+
+  <assign|news-highlight|<\macro|body>
+    <surround|<no-indent>|<vspace|0.5fn>|<arg|body>>
+  </macro>>
+
+  <assign|tmhtml-news-highlight|<macro|body|<html-div-class|news-highlight|<arg|body>>>>
+
+  <\active*>
+    <\src-comment>
+      index-toc: wrapper of the table of contents of the entry page. On
+      export it becomes a block of class sfo-index-toc, which keeps the
+      contents in the page instead of the side panel of the accounts.
+      In the PDF it is slightly smaller and starts a page.
+    </src-comment>
+  </active*>
+
+  <assign|index-toc|<\macro|body>
+    <new-page*>
+
+    <\with|toc-size|0.78|index-toc-old|<value|principal-section*>|principal-section*|<macro|name|<index-toc-old|<resize|<arg|name>||<minus|1b|0.7em>||>>>>
+      <arg|body>
+    </with>
+  </macro>>
+
+  <assign|tmhtml-index-toc|<macro|body|<html-div-class|sfo-index-toc|<arg|body>>>>
+
   <assign|index-logo-width|4.2cm>
 
   <assign|index-logo|<macro|file|<image|<arg|file>|<value|index-logo-width>|||>>>
@@ -133,7 +171,7 @@
 
   <assign|index-header-font|Source Sans 3>
 
-  <assign|index-header|<macro|logo|title|subtitle|authors|affiliation|<surround|<no-indent><assign|page-this-header|>|<vspace|2fn>|<with|font|<value|index-header-font>|par-mode|left|par-first|0fn|<tabular|<tformat|<twith|table-width|1par>|<cwith|1|1|1|-1|cell-valign|c>|<cwith|1|1|2|2|cell-hpart|1>|<cwith|1|1|2|2|cell-lsep|1.5em>|<cwith|1|1|2|2|cell-hyphen|t>|<table|<row|<cell|<arg|logo>>|<cell|<document|<with|font-size|2.38|font-series|bold|color|<value|palette-accent>|<arg|title>>|<with|font-size|1.19|color|<value|palette-muted>|<arg|subtitle>>|<surround|<vspace*|0.6fn>||<with|font-series|bold|<arg|authors>>>|<arg|affiliation>>>>>>>>>>>
+  <assign|index-header|<macro|logo|title|subtitle|authors|affiliation|<surround|<no-indent><assign|page-this-header|>|<vspace|2fn>|<with|font|<value|index-header-font>|par-mode|left|par-first|0fn|<tabular|<tformat|<twith|table-width|1par>|<cwith|1|1|1|-1|cell-valign|c>|<cwith|1|1|2|2|cell-hpart|1>|<cwith|1|1|2|2|cell-lsep|1.5em>|<cwith|1|1|2|2|cell-hyphen|t>|<table|<row|<cell|<arg|logo>>|<cell|<document|<with|font-size|2.38|font-series|bold|color|<value|palette-accent>|<arg|title>>|<with|font-size|1.09|color|<value|palette-muted>|<arg|subtitle>>|<surround|<vspace*|0.6fn>||<with|font-series|bold|<arg|authors>>>|<arg|affiliation>>>>>>>>>>>
 
   <assign|tmhtml-index-header|<macro|logo|title|subtitle|authors|affiliation|<html-div-class|sfo-header|<concat|<html-div-class|sfo-logo|<arg|logo>>|<html-div-class|sfo-head-text|<concat|<html-div-class|sfo-title|<arg|title>>|<html-div-class|sfo-subtitle|<arg|subtitle>>|<html-div-class|sfo-authors|<arg|authors>>|<html-div-class|sfo-affiliation|<arg|affiliation>>>>>>>>
 

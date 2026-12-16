@@ -48,7 +48,7 @@
       account: back to the entry page of the collection (index.html), and
       to the PDF of the account (name.pdf, copied next to the pages).
       sfo-pdflink, at the top of the entry page: its PDF. sfo-pdf, after
-      each account in the contents table of the entry page: its PDF.
+      the title of each account on the entry page: its PDF.
     </src-comment>
   </active*>
 

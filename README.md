@@ -1,13 +1,25 @@
 # Stochfieldsopedia
 
-Euclidean field theories constructed in one stochastic framework. Each model
-has a self-contained account with complete proofs, an explicit statement of
+Euclidean field theories constructed in a unified stochastic framework. Each
+model has a self-contained account with complete proofs, an explicit statement of
 the scope of its results, and review records. Authors: Massimiliano
-Gubinelli and Sarah-Jean Meyer.
+Gubinelli and Sarah-Jean Meyer. The collection is part of
+[StochFields](https://stochfields.github.io/docs/main.html).
+
+**Work in progress.** Stochfieldsopedia is an experiment: we use AI technology
+to explore new ways of doing mathematics, and we do so in the open. The
+accounts are made public while they are still evolving. Many of them have not
+yet been completely reviewed, and their notation and style are not yet
+uniform. Please read them with this in mind.
+
+Contributions are very welcome: report errors, ask questions or suggest
+improvements by opening an [issue](https://github.com/stochfields/stochfieldsopedia/issues), or propose changes with a
+[pull request](https://github.com/stochfields/stochfieldsopedia/pulls).
 
 The accounts are [GNU TeXmacs](https://www.texmacs.org) documents (`.tm`).
 Start with `index.tm`, the entry document of the collection: it introduces
-the project, the common notation and the status of each account.
+the project and the common notation, and lists the accounts by model.
+`whats-new.tm` lists the news of the collection.
 
 ## Contents
 
@@ -123,7 +135,7 @@ The script, for each document:
    which the MathJax export writes as `\mathscr{X}`;
 4. puts a link back to the entry page (`index.html`) and a link to the PDF
    at the top of each account; on the entry page, a link to its PDF at the
-   top and one after each account in the contents table;
+   top and one after the title of each account;
 5. exports it with MathJax to `html/<name>.html`. Links `x.tm#label`
    between the documents become `x.html#label`.
 
