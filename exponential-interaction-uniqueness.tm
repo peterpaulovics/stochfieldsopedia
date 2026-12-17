@@ -397,7 +397,7 @@
   (<hlink|[SG]|sine-gordon-full-space.tm>,
   <hlink|[REG]|sine-gordon-regularity.tm>). Here the force
   <math|-\<lambda\>*\<alpha\>*e<rsup|\<alpha\>*\<varphi\>>> has a sign and
-  the interaction is convex, and three consequences replace both. From the
+  the interaction is convex, and three consequences replace both. The sign can fail for a mixture of positive and negative charges, as in the weighted torus equation of Kusuoka and Nagoji<nbsp><cite|KN25>. The draft<nbsp><cite|Web26> explores the symmetric sinh\UGordon interaction at and beyond criticality, outside the range considered here. From the
   sign of the force: the force of the measure is a nonpositive measure (a
   maximum principle), and the forecasts of the bare germ converge
   monotonically, so no coherent germ beyond the bare one is needed. From
@@ -853,7 +853,7 @@
   </hypothesis>
 
   The limit is taken after the average, and no random measure
-  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. For every <math|\<nu\>>
+  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. De Vecchi, Gubinelli and Turra<nbsp><cite|DGT22> also take the limit after testing against cylindrical functions, under a coupling hypothesis on the law. For every <math|\<nu\>>
   with Hypothesis<nbsp><reference|xp:hyp:M> write
 
   <\equation>
@@ -1197,7 +1197,7 @@
   product of a measure with a continuous function. Here only continuity is
   needed, because the chaos is a positive measure. Unlike in the Da
   Prato\UDebussche argument, where the regularity of the remainder is proved
-  from the equation by a fixed point, here it is assumed.
+  from the equation by a fixed point, here it is assumed. For the Liouville and sinh\UGordon fields on the torus, Hofstetter<nbsp><cite|Hof25> constructs couplings whose remainders have Sobolev regularity above one in the second-moment range.
 
   <\theorem>
     <dueto|From the Dyson\USchwinger equation to the
@@ -2482,7 +2482,7 @@
   With <math|\<theta\>=1>, which is the first moment, the condition is
   <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>: this is where the threshold of
   Lemma<nbsp><reference|xp:lem:L2> comes from, and a fractional moment
-  removes it.
+  removes it. In the next theorem the upper bound on the gradient of the effective potential has a lattice counterpart. Hofstetter and Zeitouni<nbsp><cite|HZ25>, Lemma<nbsp>2.1, obtain it by Gaussian association.
 
   <\theorem>
     <dueto|The force in the observation coordinate><label|xp:thm:sandwich>Let

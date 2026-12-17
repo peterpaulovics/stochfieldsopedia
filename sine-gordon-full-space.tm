@@ -744,6 +744,9 @@
   convergence of an infinite perturbation series is required. For the
   multipole expansion of the potential order by order in the full subcritical
   range, see Meyer<nbsp><cite|Meyer>.
+  Bonnefont, Rajamäki and Vargas<nbsp><cite|BRV26> use martingales and charge
+  conjugation to control the interaction on bounded convex domains. Here
+  the spatial domain is periodic.
 
   For a configuration <math|\<xi\>=<around|(|<around|(|\<sigma\><rsub|i>,x<rsub|i>|)>|)><rsub|i=1><rsup|n>>
   write <math|S<rsub|\<xi\>>*\<phi\>=<big|sum><rsub|i>\<sigma\><rsub|i>*\<phi\><around|(|x<rsub|i>|)>>
@@ -4582,6 +4585,11 @@
   only for the relative coercivity of the difference of two selected
   solutions in Part<nbsp><reference|part:uniqueness>. Therefore the
   uniqueness statement removes subsequences precisely in its stated regime.
+  At zero Gaussian mass and the free fermion point, Bauerschmidt and
+  Webb<nbsp><cite|BW24> obtain exponential decay at nonzero activity from
+  the fermionic representation. The draft<nbsp><cite|SG26> compares orders
+  of the infrared limits under additional assumptions on height covariances
+  and susceptibility. We keep the Gaussian mass fixed throughout.
 
   The construction does not require a global density with respect to the
   whole-plane Gaussian field. Finite-volume changes of measure are used

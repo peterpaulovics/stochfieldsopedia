@@ -467,8 +467,10 @@
         alone depends on the choice of gauge. In the action <class style="font-style: normal">(<a
         href="#law">2.1</a>)</class> one first transports the value at the far end
         of each link back to its starting point. The squared difference then
-        has an invariant meaning. We choose a divergence-free representative
-        and fix its spatial average on the torus.
+        has an invariant meaning. King uses this covariant difference in
+      equation (2.1) of [<a href="#bib-K86a">K86a</a>]. We choose a divergence-free representative
+        and fix its spatial average on the torus. The partial Lean formalisation of Goldstein and Guevara [<a href="#bib-GG26">GG26</a>]
+      uses unitary gauge and a Villain action.
       </div>
     </p>
     <p>
@@ -518,7 +520,10 @@ X) \rangle \right) .\)
       response. When the precision increases, the forecast is a martingale and
       the drift of \(X\) involves the same conditional force. Equation <class
       style="font-style: normal">(<a href="#joint">3.3</a>)</class> gives the forward and backward
-      stochastic differential equations (FBSDE) in the resolution variable.
+      stochastic differential equations (FBSDE) in the resolution variable. Chandra, Chevyrev, Hairer and Shen [<a href="#bib-CCHS24">CCHS24</a>] study a
+      local Langevin evolution on gauge orbits. The uniqueness result of
+      Chevyrev and Shen [<a href="#bib-CS26">CS26</a>] concerns the
+      gauge-field mass counterterm for that evolution.
       The recursion in Section <a href="#sec:power">4</a> approximates this force, and
       Theorem <a href="#close">8.2</a> controls its error under the interacting law.
     </p>
@@ -4026,7 +4031,9 @@ Kc_k, X_t
     <p>
       Let \(L_j \to \infty\) and take a weakly convergent subsequence of the
       periodic lifts of \(\mu_{L_j}\) using Section <a href="#sec:tails">9</a>. Write
-      \(\mu\) for its limit. Use a countable diagonal family of weights and
+      \(\mu\) for its limit. As King observes [<a href="#bib-K86b">K86b</a>],
+      the correlation inequalities used for expanding cubes fail for periodic
+      boundary conditions. Use a countable diagonal family of weights and
       Sobolev exponents. The bounds pass by lower semicontinuity, with all
       finite moments. The fixed-torus UV limits are translation invariant
       since lattice translations become dense and the interpolation commutes

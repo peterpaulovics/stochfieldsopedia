@@ -227,7 +227,7 @@
   through a renormalized correlation insertion <hlink|[FQ,
   Proposition<nbsp>10.5]|fractional-phi4-full-space.tm#prop:tested-eom>, and
   a Dyson\USchwinger equation with a mollified cubic defines the interaction
-  only after averaging. This is the situation of the sine\UGordon field above
+  only after averaging. For the ordinary Laplacian, Gubinelli and Hofmanová<nbsp><cite|GH21> treat the cubic as a distribution on field space. This is the situation of the sine\UGordon field above
   <math|4*\<pi\>> <hlink|[DS, Section<nbsp>10]|sine-gordon-ds-fbsde.tm#ds:sec:renorm>,
   and the remedy is the same: the closing hypothesis regularizes the
   interaction by the reference force of <hlink|[FQU]|fractional-phi4-uniqueness.tm>
@@ -342,7 +342,7 @@
   </definition>
 
   This is the realization of <hlink|[FQ, Section<nbsp>5]|fractional-phi4-full-space.tm#sec:exact-flow>,
-  used there for the lattice laws, here for an arbitrary endpoint law. In
+  used there for the lattice laws, here for an arbitrary endpoint law. For the relation between the finite-dimensional Polchinski process and stochastic localisation see Section<nbsp>4.5 of<nbsp><cite|BBD24>. In
   particular <math|\<Phi\><rsub|q<rsub|0>>=0>, and the noise
   <math|C<rsub|q>*B<rsub|\<cal-R\><rsub|q>>> has covariance
   <math|\<cal-R\><rsub|q>*C<rsub|q><rsup|2>>, which is the conditional
@@ -832,7 +832,7 @@
   <math|T>, whose norms grow at most like <math|T/q>
   (Lemma<nbsp><reference|fu:lem:propagator>). We therefore state the field
   equation at scale <math|T> in the forecast norm, with an error that beats
-  this growth. For <math|T\<geqslant\> q<rsub|0>> let
+  this growth. Duboeuf and Ruehle<nbsp><cite|DR26> use discrepancies in Schwinger\UDyson identities to test samples of a two-dimensional quartic field at fixed Fourier cutoff. Here the bound must hold uniformly over the test class as the resolution increases. For <math|T\<geqslant\> q<rsub|0>> let
   <math|\<cal-K\><rsub|T>> be the set of random tests
   <math|k=<big|sum><rsub|i\<leqslant\> N>\<xi\><rsub|i>*h<rsub|i>>, with
   <math|\<xi\><rsub|i>> cylindrical functions of

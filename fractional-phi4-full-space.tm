@@ -240,7 +240,7 @@
   their pointwise fourth power is unavailable, and the infinite-volume energy
   would be extensive even for regular fields. The construction therefore
   starts with finite lattice probability measures, chooses their
-  counterterms, and removes the cutoffs using uniform local estimates.
+  counterterms, and removes the cutoffs using uniform local estimates. Duch, Gubinelli and Rinaldi<nbsp><cite|DGR26> also start from periodic lattice laws for the fractional model and obtain local bounds through the stochastic quantisation equation.
 
   Let <math|\<Lambda\><rsub|N>> be the periodic lattice of spacing
   <math|N<rsup|-1>> on the unit torus, with integration
@@ -924,6 +924,8 @@
   <subsection|Renormalization by integrable transport
   remainders><label|sec:recursion>
 
+  For the analogous choice of boundary conditions in a flow for singular stochastic PDEs, see Duch<nbsp><cite|D25>. There the coefficients describe the coarse-grained dynamics.
+
   Set <math|M<rsub|0>=0>, <math|W<rsub|0>=U<rsup|0>> and <math|v<rsub|0>=0>.
   At order <math|j\<geqslant\>1> write
 
@@ -1412,6 +1414,8 @@
   <subsection|Posterior estimates and uniqueness on a fixed
   torus><label|sec:finite-uniqueness>
 
+  For the dynamics on a fixed torus, Esquivel and Weber<nbsp><cite|EW24> derive a priori bounds in the fractional case under assumptions on the regularity structure model. Armstrong's Lean formalisation<nbsp><cite|A26> treats convergence of the dynamics and existence of an invariant measure for the ordinary Laplacian.
+
   <\lemma>
     <dueto|Restarted posterior field equation><label|lem:posterior-restart>
     Fix <math|q\<geqslant\>q<rsub|\<ast\>>> and a deterministic lattice field
@@ -1854,7 +1858,7 @@
 
   <section|Field equations><label|sec:field-equations>
 
-  We first work at finite cutoff, with the physical lattice pairing.
+  We first work at finite cutoff, with the physical lattice pairing. For the integration by parts identity and the resulting Dyson\USchwinger hierarchy in the continuum model with the ordinary Laplacian, see Gubinelli and Hofmanová<nbsp><cite|GH21>.
   Directions and tests are real and vector-valued. A cylinder function is a
   smooth function of finitely many pairings with deterministic tests.
   Initially it and its first derivatives are bounded; polynomial growth is

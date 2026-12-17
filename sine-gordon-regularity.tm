@@ -1045,6 +1045,11 @@
 
   <section|Germs of the force><label|rg:sec:germs>
 
+  In the dynamical sine\UGordon equation, cancellations between charges enter
+  the construction of the model for the regularity structure on the
+  torus<nbsp><cite|CHS18>. Here we seek a local approximation along the
+  filtration of a fixed law.
+
   A function of the observation at scale <math|t> is a candidate for the
   force at that scale. We call such families germs, in a loose analogy with
   the germs of distributions of the reconstruction theorem, where germs are

@@ -158,7 +158,9 @@
   uses exact parallel transport along every link. Here we first propagate on
   the full scalar space and project the resulting field onto ordinary Fourier
   modes. The scalar precision on that ball is the inverse of the compressed
-  covariance. This order of operations is essential throughout the proof.
+  covariance. This order of operations is essential throughout the proof. In the two-dimensional regularisation of<nbsp><cite|BCCKM26>,
+  equation<nbsp>(6), the cutoff instead limits the range of integration over
+  resolvents of the covariant operator.
 
   We first construct a transverse shear and a charged test field. Their
   free-energy comparison gives a concrete counterexample. A sharper estimate
@@ -560,7 +562,9 @@
   <around|(|<around|\<langle\>|v,<around|(|-\<Delta\>|)><rsup|-1>*v|\<rangle\>>/2|)>,<eq-number><label|subg>>>|<row|<cell|Q*<around|(|A+H|)>+Q*<around|(|A-H|)>-2*Q<around|(|A|)>>|<cell|\<leqslant\>2*Q<around|(|H|)>,<space|2em>Q*<around|(|n*P<rsub|n>*a|)>=O<rsub|L,a><around|(|n<rsup|3/2>|)><eq-number><label|qshift>>>>>>
 
   for fixed smooth transverse mean-zero <math|a>. All vectors
-  in<nbsp><eqref|subg> are in the retained transverse space.
+  in<nbsp><eqref|subg> are in the retained transverse space. The use of positive loop weights to bound the gauge marginal has a lattice
+  counterpart in Section<nbsp>4 of Chandra and Chevyrev<nbsp><cite|CC24>. Here
+  the bound applies to the reference before the scalar likelihood is included.
 
   Here are the details. The magnetic heat kernel bridge formula used
   in<nbsp><cite|BG> writes <math|Q<around|(|A|)>> as the integral of
@@ -611,7 +615,8 @@
   <math|H-A>. The Maxwell cross terms cancel in their geometric mean
   and<nbsp><eqref|qshift> controls the remaining determinant. Only the
   reference enjoys<nbsp><eqref|subg>. We use both scalar estimates to handle
-  the physical marginal.
+  the physical marginal. For diamagnetic inequalities on the physical lattice gauge marginal with
+  minimally coupled matter see Brydges, Fröhlich and Seiler<nbsp><cite|BFS79>.
 
   <section|A transverse shear and a charged test field>
 
@@ -850,7 +855,8 @@
   compression and the specified leading scalar mass. The argument is
   insensitive to <math|o<around|(|n|)>> changes in <math|\<beta\><rsub|n>>.
   The argument uses projection after inversion. The construction with
-  covariant links has its own mass prescription.
+  covariant links has its own mass prescription. In two dimensions He<nbsp><cite|He26> exploits the lattice diamagnetic
+  estimate to control low gauge frequencies as the volume grows.
 
   <section|The threshold for escape at the cutoff scale><label|threshold>
 

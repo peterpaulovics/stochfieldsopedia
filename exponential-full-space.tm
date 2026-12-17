@@ -793,7 +793,7 @@
   nonnegative test <math|h>; it is then a nonpositive Radon measure, and we
   write <math|<around|\||\<mu\>|\|>=-\<mu\>>.
 
-  The only external input is the theory of Gaussian multiplicative chaos. For
+  The only external input is the theory of Gaussian multiplicative chaos. For a Lean formalisation of the chaos construction and moment estimates for the free field pinned on the equator of the sphere, see Armstrong and Loher<nbsp><cite|AL26>. For
   a field <math|\<cal-W\>> of law <math|\<mu\><rsup|C>> its covariance is
   <math|<around|(|2*\<pi\>|)><rsup|-1>*log <around|(|1/<around|\||x-y|\|>|)>>
   plus a continuous function near the diagonal, so <math|\<alpha\>*\<cal-W\>>
@@ -1315,7 +1315,7 @@
   </hypothesis>
 
   The limit is taken after the average, and no random measure
-  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. For every <math|\<nu\>>
+  <math|:e<rsup|\<alpha\>*\<varphi\>>:> is assumed. De Vecchi, Gubinelli and Turra<nbsp><cite|DGT22> also take the limit after testing against cylindrical functions, under a coupling hypothesis on the law. For every <math|\<nu\>>
   with Hypothesis<nbsp><reference|ef:hyp:M> write
 
   <\equation>
@@ -2425,7 +2425,7 @@
   <math|<around|(|-\<infty\>,0|]>>. The last is the damping: for
   <math|\<nu\>\<in\><with|mode|text|font|cal*|O>> and bounded Borel <math|A>,
   <math|\<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*\<mathd\><around|\||\<frak-F\>|\|>=\<lambda\>*\<alpha\>*\<bbb-E\><big|int><rsub|A><around|\||\<Xi\>|\|>*e<rsup|\<alpha\>*\<Xi\>>*\<mathd\>\<cal-M\>\<leqslant\>\<lambda\>*<around|\||A|\|>/e>:
-  the scale potential is always integrable against the terminal force. No
+  the scale potential is always integrable against the terminal force. Barashkov and Gubinelli<nbsp><cite|BG23> use the same lower bound on <math|x*e<rsup|\<alpha\>*x>> to estimate the energy of the variational minimiser in the proof of Lemma<nbsp>35 of the arXiv version. No
   regularity of <math|\<Xi\>> is used, and no rate is needed, since
   <math|\<cal-J\><rsub|T>> is monotone. In the sine\UGordon account none of
   these three facts is available, which is why a small coupling is needed
@@ -2572,7 +2572,7 @@
   measure is defined directly through the chaos on the torus
   (Fact<nbsp><reference|ef:fact:gmc>, applied on
   <math|\<bbb-T\><rsup|2><rsub|L>>; Section<nbsp><reference|ef:sec:torus-input>,
-  input (I1)), and no cutoff is used in this part. On the torus we write
+  input (I1)), and no cutoff is used in this part. Hoshino, Kawabi and Kusuoka<nbsp><cite|HKK23> use this chaos to construct the parabolic dynamics on a fixed torus throughout the subcritical range. On the torus we write
   <math|Q<rsup|L><rsub|t>>, <math|a<rsup|L><rsub|t>=e<rsup|-\<alpha\><rsup|2>*Q<rsup|L><rsub|t><around|(|0|)>/2>>,
   <math|g<rsup|L><rsub|t>> and so on, and
   <math|\<cal-P\><rsub|L>*h=<big|sum><rsub|n\<in\>\<bbb-Z\><rsup|2>>h<around|(|\<cdot\>+n*L|)>>
@@ -3179,7 +3179,7 @@
   Lemma<nbsp><reference|ef:lem:rooting> and the mass identity of
   Proposition<nbsp><reference|ef:prop:variational>, item 3. The mollifier and
   Pitt's theorem enter only qualitatively: the inequalities have constant
-  <math|1> and pass to the limit. Pitt's theorem is used only here.
+  <math|1> and pass to the limit. Pitt's theorem is used only here. For the corresponding upper bound on the gradient of the effective potential on the lattice torus, see Hofstetter and Zeitouni<nbsp><cite|HZ25>, Lemma<nbsp>2.1.
 
   <\corollary>
     <dueto|Comparison on the torus><label|ef:cor:torus-comparison>Almost

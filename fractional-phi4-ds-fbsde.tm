@@ -468,7 +468,7 @@
   </equation>
 
   The right side depends on the future. Conditioning it is the backward half
-  of the system.
+  of the system. Related backward equations describe the optimal control in the sine\UGordon model<nbsp><cite|GM24> and the forecast error for the scalar quartic field on the torus<nbsp><cite|G26>. In finite volume Meyer<nbsp><cite|M26> uses a weak forward\Ubackward system for sine\UGordon and a multipole expansion to control the effective potential.
 
   <\definition>
     <dueto|The filtered FBSDE><label|def:fb> Use the bridge
@@ -5166,6 +5166,8 @@
   </proof>
 
   <section|Construction without a density formula><label|sec:exist>
+
+  Barashkov and Gubinelli<nbsp><cite|BG20> construct the finite-volume quartic measure by renormalising a stochastic control problem for its Laplace transform. Here the deformation acts directly on expectations.
 
   The uniform bound on the backward term permits a particularly short
   construction. At finite dimension we solve an evolution of observables. In

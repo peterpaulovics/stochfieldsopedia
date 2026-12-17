@@ -512,6 +512,10 @@
 
   <section|Scale filtering of a measure><label|ds:sec:filtering>
 
+  Bailleul, Chevyrev and Gubinelli<nbsp><cite|BCG23> describe an interacting
+  field by a diffusion in scale. Here the starting point is the law at the
+  endpoint. Gaussian bridges supply the intermediate scales.
+
   Let <math|B<rsup|0>> be a cylindrical Brownian motion on
   <math|L<rsup|2><around|(|\<bbb-R\><rsup|2>|)>>,
   <math|\<cal-W\><rsup|0><rsub|t>=<big|int><rsub|0><rsup|t>\<Sigma\><rsub|r>*\<mathd\>
@@ -1653,6 +1657,10 @@
   In a scalar Gaussian observation, Tweedie's formula expresses the posterior
   mean in terms of the score of the observation density<nbsp><cite|Efr11>.
   Here the score is relative to the free field at the observed scale.
+  For a lattice application, Shukla, Jayakumar and Lokhov<nbsp><cite|SJL25>
+  use score matching to infer the couplings before and after coarse
+  graining. The estimate below compares scores across resolutions for a
+  given law.
 
   <\lemma>
     <dueto|Tweedie's formula><label|ds:lem:tweedie>Assume

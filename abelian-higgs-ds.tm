@@ -126,7 +126,9 @@
   <math|\<bbb-R\><rsup|3>> require <math|<math-up|div>A=0>.
 
   Let <math|g> be a smooth cylinder on smooth tests, with derivatives of
-  polynomial growth. Use Schwartz tests on the full space. The terminal
+  polynomial growth. Use Schwartz tests on the full space. The lattice
+  identities of Shen, Smith and Zhu<nbsp><cite|SSZ26> use a different class of
+  tests, built from Wilson loops and open lines. The terminal
   equation for a law <math|\<nu\>> is
 
   <\equation>
@@ -263,7 +265,9 @@
   The second condition allows, for example, decay of the drift error as
   <math|k<rsup|-3/2-\<epsilon\>>>. It imposes no smallness on the drift at
   low resolution. It is an extra UV hypothesis. We do not deduce it from
-  fixed cylinder identities.
+  fixed cylinder identities. For the planar exponential field, De Vecchi, Gubinelli and
+  Turra<nbsp><cite|DGT22> supplement the field equation with a Wasserstein
+  bound relative to the free field.
 
   <\key-result>
     <\theorem>
@@ -1031,7 +1035,9 @@
   <section|A uniqueness test for normalized periodic limits><label|response>
 
   The remaining question concerns the actual zero-mean periodic
-  approximation. A bound on the pressure as a function of the mass controls a
+  approximation. King's infinite-volume argument<nbsp><cite|K86b> uses Neumann
+  conditions on the connection and Dirichlet conditions on the scalar, so it
+  leaves this periodic selection problem open. A bound on the pressure as a function of the mass controls a
   single composite density. We give a criterion involving bounded probes that
   determine the whole law. In particular, failure of uniqueness would have a
   consequence along <em|every> joint cutoff sequence, even one whose laws

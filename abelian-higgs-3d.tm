@@ -443,8 +443,10 @@
   neighbouring points. A phase difference of the scalar alone depends on the
   choice of gauge. In the action<nbsp><eqref|law> one first transports the
   value at the far end of each link back to its starting point. The squared
-  difference then has an invariant meaning. We choose a divergence-free
-  representative and fix its spatial average on the torus.
+  difference then has an invariant meaning. King uses this covariant
+  difference in equation<nbsp>(2.1) of<nbsp><cite|K86a>. We choose a divergence-free
+  representative and fix its spatial average on the torus. The partial Lean formalisation of Goldstein and Guevara<nbsp><cite|GG26> uses
+  unitary gauge and a Villain action.
 
   There are two limits to take. Decreasing the lattice spacing <math|1/N>
   reveals new local fluctuations. Increasing the side <math|L> introduces
@@ -483,7 +485,10 @@
   the precision increases, the forecast is a martingale and the drift of
   <math|X> involves the same conditional force. Equation<nbsp><eqref|joint>
   gives the forward and backward stochastic differential equations (FBSDE) in
-  the resolution variable. The recursion in
+  the resolution variable. Chandra, Chevyrev, Hairer and
+  Shen<nbsp><cite|CCHS24> study a local Langevin evolution on gauge orbits.
+  The uniqueness result of Chevyrev and Shen<nbsp><cite|CS26> concerns the
+  gauge-field mass counterterm for that evolution. The recursion in
   Section<nbsp><reference|sec:power> approximates this force, and
   Theorem<nbsp><reference|close> controls its error under the interacting
   law.
@@ -3299,7 +3304,9 @@
 
   Let <math|L<rsub|j>\<to\>\<infty\>> and take a weakly convergent
   subsequence of the periodic lifts of <math|\<mu\><rsub|L<rsub|j>>> using
-  Section<nbsp><reference|sec:tails>. Write <math|\<mu\>> for its limit. Use
+  Section<nbsp><reference|sec:tails>. Write <math|\<mu\>> for its limit. As
+  King observes<nbsp><cite|K86b>, the correlation inequalities used for
+  expanding cubes fail for periodic boundary conditions. Use
   a countable diagonal family of weights and Sobolev exponents. The bounds
   pass by lower semicontinuity, with all finite moments. The fixed-torus UV
   limits are translation invariant since lattice translations become dense

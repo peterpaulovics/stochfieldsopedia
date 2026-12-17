@@ -236,7 +236,8 @@
   a fixed Coulomb chart with fixed holonomy, unit charge, an arbitrary
   positive quartic coupling and the prescribed finite mass. We use matched
   nested circular Fourier cutoffs. The time parameter measures the resolution
-  of the observation.
+  of the observation. In the stochastic quantisation equations of Bringmann and
+  Cao<nbsp><cite|BC24>, time instead parametrises the Langevin evolution.
 
   <\key-result>
     <\theorem>
@@ -280,7 +281,8 @@
 
   The theorem asserts existence and convergence for this approximation. It
   does not include uniqueness among all continuum solutions, integration over
-  holonomy, other cutoff prescriptions or a three-dimensional construction.
+  holonomy, other cutoff prescriptions or a three-dimensional construction. For the infinite-volume construction in terms of gauge-invariant local fields
+  see Brydges, Fröhlich and Seiler<nbsp><cite|BFS81>.
 
   The proof has four steps. First, a linear scalar source equation gives an
   exact moving Gaussian reference. An explicit determinant and Schur
@@ -318,7 +320,8 @@
   parameter <math|m<rsup|2>\<in\>\<bbb-R\>>. The harmonic part
   <math|h\<in\>\<bbb-R\><rsup|2>> of the connection is fixed. Coulomb gauge
   writes the remaining connection as a mean-zero divergence-free field
-  <math|b>, so <math|a=h+b>. We use nested circular Fourier balls of radius
+  <math|b>, so <math|a=h+b>. For the action of large gauge transformations on
+  the harmonic part see Appendix<nbsp>C of<nbsp><cite|BCCKM26>. We use nested circular Fourier balls of radius
   <math|N>, retaining the nonzero transverse gauge frequencies and all scalar
   frequencies, including the scalar constant mode. The scalar projection is
   <math|P<rsub|N>> and the gauge projection is <math|P<rsub|N><rsup|A>>.
@@ -2757,7 +2760,8 @@
   <appendix|Determinant estimates><label|sec:determinant>
 
   All traces in this appendix are complex traces. The resolvent expansion
-  keeps the current and seagull contractions together.
+  keeps the current and seagull contractions together. For the role of the centred vacuum polarisation in the determinant ratio see
+  Sections<nbsp>4.1 and<nbsp>6.2 of<nbsp><cite|BCCKM26>.
 
   Throughout this section <math|0\<less\>\<epsilon\>\<less\>1/32>,
   <math|<around|(|a,v|)>> is the enhanced real Coulomb connection of
