@@ -597,7 +597,9 @@
   Its terminal law is precisely the finite-cutoff Gibbs measure.
   Differentiating the scalar flow and applying Itô again shows that
   <math|F<rsub|t><around|(|\<Phi\><rsub|t>|)>> is a martingale. This is the
-  exact backward equation.
+  exact backward equation. The change of measure relating the Polchinski flow
+  to a scale diffusion is also used in the Wilson\UItô
+  formulation<nbsp><cite|BCG23>.
 
   Gaussian integration by parts in the conditional increment <math|\<zeta\>>
   gives <math|\<bbb-E\><around|[|\<Phi\><rsub|T>\<mid\>\<cal-F\><rsub|t>|]>=\<Phi\><rsub|t>+C<rsub|t,T>*F<rsub|t><around|(|\<Phi\><rsub|t>|)>>.
@@ -623,7 +625,9 @@
   Neutral clusters create further scalar divergences; those are the vacuum
   normalizations constructed in the next part. They affect
   <math|\<cal-Z\><rsub|T>> and cancel from the normalized law
-  <math|\<nu\><rsub|T>>.
+  <math|\<nu\><rsub|T>>. For the role of these subtractions in finite-volume
+  ultraviolet stability from <math|4*\<pi\>> up to <math|8*\<pi\>>, see
+  Nicolò, Renn and Steinmann<nbsp><cite|NRS86>.
 
   <section|The proof as a sequence of estimates><label|sec:proof-map>
 
@@ -737,7 +741,9 @@
 
   We first state what the finite expansion must accomplish, then give its
   construction and estimates. Only finitely many orders are used; no
-  convergence of an infinite perturbation series is required.
+  convergence of an infinite perturbation series is required. For the
+  multipole expansion of the potential order by order in the full subcritical
+  range, see Meyer<nbsp><cite|Meyer>.
 
   For a configuration <math|\<xi\>=<around|(|<around|(|\<sigma\><rsub|i>,x<rsub|i>|)>|)><rsub|i=1><rsup|n>>
   write <math|S<rsub|\<xi\>>*\<phi\>=<big|sum><rsub|i>\<sigma\><rsub|i>*\<phi\><around|(|x<rsub|i>|)>>
@@ -1118,22 +1124,25 @@
   inequalities remain valid for the geodesic metric. Thus the source
   estimates and their powers of <math|t> are unchanged.
 
-  For the screening estimate, write the periodic covariance increment as the
-  planar increment evaluated at a nearest lift, plus the contribution of
-  other lifts. The latter is uniformly bounded for
-  <math|s\<geqslant\>t\<geqslant\>1>, because every other lift stays a fixed
-  positive distance from zero. The nearest-lift term is radially decreasing.
-  Consequently, the closest-neutral-pair screening argument applies: in its
-  distance-ordered case the logarithm of the interaction changes by at most a
-  constant, and in the other case the low-scale gradient bound and the
-  high-scale Gaussian bound control the cross interaction. There are only
-  finitely many charges. The diagonal increment is
-  <math|<around|(|4*\<pi\>|)><rsup|-1>*log <around|(|s/t|)>+O<around|(|1|)>>,
-  with a uniform remainder. This gives the same charged propagator decay, up
-  to a constant depending on the finite order. Use time <math|1> as the base
-  point for vacuum coefficients; the nonconstant coefficients are propagated
-  backwards from <math|T>. These observations specify the periodic version of
-  the coefficient input, with arbitrary fixed <math|m\<gtr\>0>.
+  On the plane, Lemma<nbsp>3.6 of Gubinelli and Paulovics<nbsp><cite|GP26>
+  bounds the propagator in terms of the net charge by successively removing
+  closest pairs of opposite signs. For the screening estimate, write the
+  periodic covariance increment as the planar increment evaluated at a
+  nearest lift, plus the contribution of other lifts. The latter is uniformly
+  bounded for <math|s\<geqslant\>t\<geqslant\>1>, because every other lift
+  stays a fixed positive distance from zero. The nearest-lift term is
+  radially decreasing. Consequently, the closest-neutral-pair screening
+  argument applies: in its distance-ordered case the logarithm of the
+  interaction changes by at most a constant, and in the other case the
+  low-scale gradient bound and the high-scale Gaussian bound control the
+  cross interaction. There are only finitely many charges. The diagonal
+  increment is <math|<around|(|4*\<pi\>|)><rsup|-1>*log
+  <around|(|s/t|)>+O<around|(|1|)>>, with a uniform remainder. This gives the
+  same charged propagator decay, up to a constant depending on the finite
+  order. Use time <math|1> as the base point for vacuum coefficients; the
+  nonconstant coefficients are propagated backwards from <math|T>. These
+  observations specify the periodic version of the coefficient input, with
+  arbitrary fixed <math|m\<gtr\>0>.
 
   <subsubsection*|Detailed periodic screening argument>
 
@@ -2143,10 +2152,13 @@
 
   <section|Application and removal of the heat cutoff>
 
-  We first assemble the uniform estimates. Since the expansion is finite,
-  choose one <math|M\<less\>\<infty\>> larger than every polynomial exponent
-  appearing in the clipped force, the mask commutators, and the high-order
-  remainder. Enlarge it to be positive if necessary. Choose
+  For a different cutoff on the unit torus, Pelai£<nbsp><cite|Pel25> proves
+  convergence by controlling the Laplace transforms of the mollified model
+  (Proposition<nbsp>1.1). Here we remove the heat cutoff. We first assemble
+  the uniform estimates. Since the expansion is finite, choose one
+  <math|M\<less\>\<infty\>> larger than every polynomial exponent appearing
+  in the clipped force, the mask commutators, and the high-order remainder.
+  Enlarge it to be positive if necessary. Choose
 
   <\equation*>
     0\<less\>\<varepsilon\>*M\<less\>min <around|{|\<delta\><rsub|0>,\<delta\><rsub|0>*L<rsub|\<ast\>>-1|}>,<space|1em>a=\<delta\><rsub|0>-\<varepsilon\>*M\<gtr\>0,<space|1em>\<kappa\><rsub|\<cal-H\>>=\<delta\><rsub|0>*L<rsub|\<ast\>>-\<varepsilon\>*M-1\<gtr\>0.
@@ -3068,7 +3080,11 @@
   <subsection|Passing the forward and backward equations>
 
   The construction so far gives tight terminal fields. We now retain the
-  equations that select their scale processes.
+  equations that select their scale processes. For
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>, Theorem<nbsp>4.4 of Gubinelli and
+  Paulovics<nbsp><cite|GP26> identifies a limiting FBSDE along subsequences
+  with a spatial cutoff on the plane. Here the spatial approximation uses
+  periodic lifts.
 
   <paragraph|Local convergence of the reference coefficients> On every
   compact heat-time interval in <math|<around|(|0,\<infty\>|)>>, the
@@ -3213,7 +3229,9 @@
   of<nbsp><eqref|ex:eq:plane-remainder-smoothed> is local: <math|g> is
   defined by differentiating the rooted defect terms against smoothed test
   directions, and <math|\<cal-K\>> by the rooted Hessian kernels. The
-  infinite scalar integral of the potential or defect is never used.
+  infinite scalar integral of the potential or defect is never used. For the
+  decomposition into an approximate force and a backward remainder, compare
+  equation<nbsp>(1.7) of Gubinelli and Meyer<nbsp><cite|GM>.
 
   These derivatives are well defined on compact time intervals away from
   zero. Each functional derivative of a neutral numerator in a smoothed
@@ -4640,6 +4658,15 @@
     <hlink|<em|The Coleman correspondence at the free fermion
     point>|https://doi.org/10.4171/JEMS/1329>, J. Eur. Math. Soc. 26 (2024),
     3137\U3241.
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine\UGordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026).
   </bib-list>
 </body>
 
@@ -4690,7 +4717,7 @@
     <associate|auto-33|<tuple|1|19>>
     <associate|auto-34|<tuple|2|19>>
     <associate|auto-35|<tuple|3|19>>
-    <associate|auto-36|<tuple|4|19>>
+    <associate|auto-36|<tuple|4|20>>
     <associate|auto-37|<tuple|9|20>>
     <associate|auto-38|<tuple|9|20>>
     <associate|auto-39|<tuple|10|21>>
@@ -4703,7 +4730,7 @@
     <associate|auto-45|<tuple|12|26>>
     <associate|auto-46|<tuple|12.1|26>>
     <associate|auto-47|<tuple|12.2|27>>
-    <associate|auto-48|<tuple|1|27>>
+    <associate|auto-48|<tuple|1|28>>
     <associate|auto-49|<tuple|12.3|28>>
     <associate|auto-5|<tuple|3|4>>
     <associate|auto-50|<tuple|1|28>>
@@ -4718,36 +4745,38 @@
     <associate|auto-59|<tuple|1|34>>
     <associate|auto-6|<tuple|2|4>>
     <associate|auto-60|<tuple|2|35>>
-    <associate|auto-61|<tuple|3|35>>
+    <associate|auto-61|<tuple|3|36>>
     <associate|auto-62|<tuple|4|36>>
     <associate|auto-63|<tuple|13.7|37>>
     <associate|auto-64|<tuple|1|38>>
-    <associate|auto-65|<tuple|V|39>>
-    <associate|auto-66|<tuple|14|39>>
-    <associate|auto-67|<tuple|15|40>>
-    <associate|auto-68|<tuple|15.1|41>>
-    <associate|auto-69|<tuple|16|43>>
+    <associate|auto-65|<tuple|V|40>>
+    <associate|auto-66|<tuple|14|40>>
+    <associate|auto-67|<tuple|15|41>>
+    <associate|auto-68|<tuple|15.1|42>>
+    <associate|auto-69|<tuple|16|44>>
     <associate|auto-7|<tuple|3|5>>
-    <associate|auto-70|<tuple|17|47>>
-    <associate|auto-71|<tuple|18|48>>
-    <associate|auto-72|<tuple|19|49>>
-    <associate|auto-73|<tuple|20|50>>
-    <associate|auto-74|<tuple|21|52>>
-    <associate|auto-75|<tuple|21|52>>
-    <associate|auto-76|<tuple|21|52>>
+    <associate|auto-70|<tuple|17|48>>
+    <associate|auto-71|<tuple|18|49>>
+    <associate|auto-72|<tuple|19|50>>
+    <associate|auto-73|<tuple|20|51>>
+    <associate|auto-74|<tuple|21|53>>
+    <associate|auto-75|<tuple|21|53>>
+    <associate|auto-76|<tuple|21|53>>
     <associate|auto-8|<tuple|4|6>>
     <associate|auto-9|<tuple|II|7>>
-    <associate|bib-BRV26|<tuple|BRV26|52>>
-    <associate|bib-BW24|<tuple|BW24|52>>
-    <associate|bib-GM|<tuple|GM|52>>
-    <associate|bib-Meyer|<tuple|Meyer|52>>
-    <associate|bib-NRS86|<tuple|NRS86|52>>
-    <associate|bib-Pel25|<tuple|Pel25|52>>
-    <associate|bib-SG26|<tuple|SG26|52>>
+    <associate|bib-BCG23|<tuple|BCG23|54>>
+    <associate|bib-BRV26|<tuple|BRV26|53>>
+    <associate|bib-BW24|<tuple|BW24|54>>
+    <associate|bib-GM|<tuple|GM|53>>
+    <associate|bib-GP26|<tuple|GP26|54>>
+    <associate|bib-Meyer|<tuple|Meyer|53>>
+    <associate|bib-NRS86|<tuple|NRS86|53>>
+    <associate|bib-Pel25|<tuple|Pel25|53>>
+    <associate|bib-SG26|<tuple|SG26|53>>
     <associate|ex:eq:bilinear-rooted-power|<tuple|8.3|18>>
     <associate|ex:eq:clipped-force-candidate|<tuple|8.6|19>>
     <associate|ex:eq:clipping-commutator|<tuple|8.1|16>>
-    <associate|ex:eq:concrete-local-defect|<tuple|8.7|19>>
+    <associate|ex:eq:concrete-local-defect|<tuple|8.7|20>>
     <associate|ex:eq:controlled-full-field|<tuple|10.4|23>>
     <associate|ex:eq:defect-energy|<tuple|10.2|21>>
     <associate|ex:eq:defect-limit|<tuple|11.2|24>>
@@ -4756,7 +4785,7 @@
     <associate|ex:eq:exact-field-terminal-tail|<tuple|12.3|26>>
     <associate|ex:eq:field-tail|<tuple|11.4|25>>
     <associate|ex:eq:force-limit|<tuple|11.1|24>>
-    <associate|ex:eq:linear-rooted-power|<tuple|8.2|17>>
+    <associate|ex:eq:linear-rooted-power|<tuple|8.2|18>>
     <associate|ex:eq:local-D|<tuple|7.1|14>>
     <associate|ex:eq:local-control-integrated|<tuple|7.2|14>>
     <associate|ex:eq:local-defect-hypothesis|<tuple|10.1|21>>
@@ -4779,7 +4808,7 @@
     <associate|ex:eq:plane-eta-gaussian|<tuple|13.12|30>>
     <associate|ex:eq:plane-extensive|<tuple|13.3|29>>
     <associate|ex:eq:plane-extensive-absorption|<tuple|13.16|31>>
-    <associate|ex:eq:plane-field-bound|<tuple|13.6|29>>
+    <associate|ex:eq:plane-field-bound|<tuple|13.6|30>>
     <associate|ex:eq:plane-field-equation|<tuple|13.10|30>>
     <associate|ex:eq:plane-forward|<tuple|13.7|30>>
     <associate|ex:eq:plane-forward-finite|<tuple|13.1|29>>
@@ -4791,7 +4820,7 @@
     <associate|ex:eq:plane-smooth-noise|<tuple|13.13|30>>
     <associate|ex:eq:plane-tail-absorption|<tuple|13.18|32>>
     <associate|ex:eq:plane-transversality|<tuple|13.30|36>>
-    <associate|ex:eq:plane-weak-martingale|<tuple|13.27|35>>
+    <associate|ex:eq:plane-weak-martingale|<tuple|13.27|36>>
     <associate|ex:eq:plane-weighted-bad-set|<tuple|13.23|33>>
     <associate|ex:eq:plane-weighted-energy|<tuple|13.4|29>>
     <associate|ex:eq:plane-weighted-energy-tail|<tuple|13.5|29>>
@@ -4807,9 +4836,9 @@
     <associate|ex:sec:uv-exact-control|<tuple|12|26>>
     <associate|ex:thm:main|<tuple|5.1|7>>
     <associate|ex:thm:plane|<tuple|13.1|29>>
-    <associate|literature-review|<tuple|21|52>>
+    <associate|literature-review|<tuple|21|53>>
     <associate|part:existence|<tuple|II|7>>
-    <associate|part:uniqueness|<tuple|V|39>>
+    <associate|part:uniqueness|<tuple|V|40>>
     <associate|prop:finite-input|<tuple|6.1|8>>
     <associate|sec:clipping|<tuple|8|16>>
     <associate|sec:coercive|<tuple|10|21>>
@@ -4820,29 +4849,29 @@
     <associate|sec:overview|<tuple|1|3>>
     <associate|sec:proof-map|<tuple|4|6>>
     <associate|thm:consolidated|<tuple|1.1|3>>
-    <associate|un:eq:R|<tuple|18.1|48>>
-    <associate|un:eq:absorb|<tuple|18.2|49>>
-    <associate|un:eq:block|<tuple|15.4|42>>
-    <associate|un:eq:coeff|<tuple|15.2|41>>
-    <associate|un:eq:curvature|<tuple|17.2|48>>
-    <associate|un:eq:edge|<tuple|16.2|43>>
-    <associate|un:eq:fbsde|<tuple|14.2|39>>
-    <associate|un:eq:kernel|<tuple|15.1|40>>
-    <associate|un:eq:legendre-flow|<tuple|15.3|41>>
-    <associate|un:eq:moment|<tuple|16.1|43>>
-    <associate|un:eq:order|<tuple|14.1|39>>
-    <associate|un:eq:selected|<tuple|14.3|40>>
-    <associate|un:eq:tail|<tuple|17.1|47>>
-    <associate|un:eq:terminal|<tuple|20.1|50>>
-    <associate|un:eq:weightedB|<tuple|16.4|46>>
-    <associate|un:eq:weightedH|<tuple|16.3|46>>
-    <associate|un:lem:atoms|<tuple|15.1|42>>
-    <associate|un:lem:gaussian|<tuple|16.3|45>>
-    <associate|un:lem:moments|<tuple|16.2|43>>
-    <associate|un:lem:sectors|<tuple|16.1|43>>
-    <associate|un:lem:weights|<tuple|16.4|46>>
-    <associate|un:sec:coupling|<tuple|19|49>>
-    <associate|un:thm:main|<tuple|14.1|40>>
+    <associate|un:eq:R|<tuple|18.1|49>>
+    <associate|un:eq:absorb|<tuple|18.2|50>>
+    <associate|un:eq:block|<tuple|15.4|43>>
+    <associate|un:eq:coeff|<tuple|15.2|42>>
+    <associate|un:eq:curvature|<tuple|17.2|49>>
+    <associate|un:eq:edge|<tuple|16.2|44>>
+    <associate|un:eq:fbsde|<tuple|14.2|40>>
+    <associate|un:eq:kernel|<tuple|15.1|41>>
+    <associate|un:eq:legendre-flow|<tuple|15.3|42>>
+    <associate|un:eq:moment|<tuple|16.1|44>>
+    <associate|un:eq:order|<tuple|14.1|40>>
+    <associate|un:eq:selected|<tuple|14.3|41>>
+    <associate|un:eq:tail|<tuple|17.1|48>>
+    <associate|un:eq:terminal|<tuple|20.1|51>>
+    <associate|un:eq:weightedB|<tuple|16.4|47>>
+    <associate|un:eq:weightedH|<tuple|16.3|47>>
+    <associate|un:lem:atoms|<tuple|15.1|43>>
+    <associate|un:lem:gaussian|<tuple|16.3|46>>
+    <associate|un:lem:moments|<tuple|16.2|44>>
+    <associate|un:lem:sectors|<tuple|16.1|44>>
+    <associate|un:lem:weights|<tuple|16.4|47>>
+    <associate|un:sec:coupling|<tuple|19|50>>
+    <associate|un:thm:main|<tuple|14.1|41>>
   </collection>
 </references>
 
@@ -4852,6 +4881,20 @@
       GM
 
       Meyer
+
+      BCG23
+
+      NRS86
+
+      Meyer
+
+      GP26
+
+      Pel25
+
+      GP26
+
+      GM
 
       NRS86
 

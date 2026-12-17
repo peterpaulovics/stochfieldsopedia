@@ -200,20 +200,20 @@
     </p>
     <p>
       This note writes the same geometry in the framework of stochastic
-      observables [<a href="#bib-BCG26">BCG26</a>], as presented in Lectures 4&ndash;5 of
-      the notes [<a href="#bib-CQFT">CQFT</a>] and used in the <a href="sine-gordon-regularity.html">regularity
-      account</a> of this collection, cited as <a href="sine-gordon-regularity.html">[REG]</a>. A measure
-      is filtered along the heat scales; its observables are the martingales
-      of the filtration, and a local observable is specified by a germ, a
-      functional of the field at each resolution, without a terminal value. In
-      the dictionary of the regularity account, where the filtering is the
-      caloric extension of a measure, observables are caloric functions, and
-      the observables that are not closed correspond to caloric extensions of
-      distributions. The tangent vectors are the tangent observables of the
-      couplings, which solve the same backward equation. This removes the
-      short-distance problem from the definitions: a tangent vector acts on
-      observables of the past through covariances at finite resolution, and
-      the metric becomes a family indexed by the resolution.
+      observables [<a href="#bib-BCG23">BCG23</a>, <a href="#bib-BCG26">BCG26</a>], as presented in
+      Lectures 4&ndash;5 of the notes [<a href="#bib-CQFT">CQFT</a>] and used in the <a
+      href="sine-gordon-regularity.html">regularity account</a> of this collection, cited as <a href="sine-gordon-regularity.html">[REG]</a>.
+      A measure is filtered along the heat scales; its observables are the
+      martingales of the filtration, and a local observable is specified by a
+      germ, a functional of the field at each resolution, without a terminal
+      value. In the dictionary of the regularity account, where the filtering
+      is the caloric extension of a measure, observables are caloric
+      functions, and the observables that are not closed correspond to caloric
+      extensions of distributions. The tangent vectors are the tangent
+      observables of the couplings, which solve the same backward equation.
+      This removes the short-distance problem from the definitions: a tangent
+      vector acts on observables of the past through covariances at finite
+      resolution, and the metric becomes a family indexed by the resolution.
     </p>
     <p>
       <font style="font-size: 84.0%"><table style="display: inline-table; vertical-align: middle">
@@ -324,6 +324,9 @@ G_t) -
       At finite cutoff all statements below are made in a finite-dimensional
       approximation (a Fourier truncation of the field), where the functionals
       are smooth and It&ocirc;'s formula applies, as in [<a href="#bib-CQFT">CQFT</a>].
+      For the martingale definition of an observable and its approximation by
+      a germ in \(L^1\), see Definitions 2.1 and 2.2 of Gubinelli and
+      Paulovics [<a href="#bib-GP26">GP26</a>].
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
@@ -458,7 +461,9 @@ e^{\beta^2 Q_t (x - y)} \mathrm{d}
     <p>
       A local observable that is not closed is specified by a germ. The
       following criterion is the one of [<a href="#bib-BCG26">BCG26</a>], in the form of
-      the coherent germs of <a href="sine-gordon-regularity.html#rg:sec:germs">[REG, Section 6]</a>.
+      the coherent germs of <a href="sine-gordon-regularity.html#rg:sec:germs">[REG, Section 6]</a>. For an It&ocirc;
+      diffusion, Definition 2.5 and Lemma 2.6 of [<a href="#bib-GP26">GP26</a>] give this
+      reconstruction with the generator applied to the germ as drift.
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -671,6 +676,12 @@ W_r \rangle\), and
       observable is defined at every resolution.
     </p>
     <h2 id="auto-5"><a id="ts:sec:metric"></a>4<span style="margin-left: 1em"></span>The metric<span style="margin-left: 1em"></span></h2>
+    <p>
+      For the Fisher metric obtained by varying the field law, see
+      Balasubramanian, Heckman and Maloney [<a href="#bib-BHM15">BHM15</a>] and
+      Floerchinger [<a href="#bib-Flo24">Flo24</a>]. Here we first restrict the law to
+      observations up to resolution \(s\).
+    </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Definition <class style="font-style: normal">4.1</class>. </strong><i><a
@@ -958,14 +969,21 @@ U_t) -
       0\).<span style="margin-left: 1em"></span>\(\Box\)
     </p>
     <p>
-      The vertex observables \(e^{i \gamma \varphi}\) of the working draft on
-      infinite-volume sine&ndash;Gordon measures in the <a href="https://github.com/mgubi/ai-stochfields">ai-stochfields</a>
-      repository are constructed by the same mechanism, with explicit marked
-      germs and a clipped reference, for \(| \gamma | \beta < 4 \pi\) and
-      further conditions. The cosine \(\gamma = \beta\) is excluded there
-      above \(4 \pi\), since it mixes with the identity; in the germ
-      \(\mathcal{U}^f\) this mixing is the neutral-pair term of the Legendre
-      coefficients, with its vacuum subtraction.
+      For \(\beta^2 < 6 \pi\), Theorem 1.1 of Gubinelli and Paulovics [<a
+      href="#bib-GP26">GP26</a>] constructs vertex observables \(e^{i \gamma \varphi}\)
+      on the plane for real charges satisfying \(| \gamma | \beta < 4 \pi\).
+      For the two charges of the cosine, this bound becomes \(\beta^2 < 4
+      \pi\).
+    </p>
+    <p>
+      The vertex observables of the working draft on infinite-volume
+      sine&ndash;Gordon measures in the <a href="https://github.com/mgubi/ai-stochfields">ai-stochfields</a> repository
+      are constructed by the same mechanism, with explicit marked germs and a
+      clipped reference, for \(| \gamma | \beta < 4 \pi\) and further
+      conditions. The cosine \(\gamma = \beta\) is excluded there above \(4
+      \pi\), since it mixes with the identity; in the germ \(\mathcal{U}^f\)
+      this mixing is the neutral-pair term of the Legendre coefficients, with
+      its vacuum subtraction.
     </p>
     <h2 id="auto-7"><a id="ts:sec:curve"></a>6<span style="margin-left: 1em"></span>Curves of theories<span style="margin-left: 1em"></span></h2>
     <p>

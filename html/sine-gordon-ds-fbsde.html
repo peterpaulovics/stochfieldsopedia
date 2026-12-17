@@ -153,7 +153,7 @@
       </p>
       <p>
         No bound uniform in the field above \(4 \pi\) <span style="margin-left: 5mm"></span> <a
-        href="#auto-12">13</a>
+        href="#auto-12">12</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">8<span style="margin-left: 1em"></span>Below \(4 \pi\): a regularity
@@ -561,12 +561,14 @@ C_t^{- 1} =
       </p>
     </div>
     <p>
-      The window is nonempty exactly when \(\beta^2 < 4 \pi\). The
-      sine&ndash;Gordon measure satisfies the hypothesis for every \(\alpha <
-      1\): by <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a> and <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, (20.1)]</a>,
-      its terminal field is \(\mathcal{W}+ \Xi\) with \(\Xi\) having
-      stationary local \(H^{\alpha}\) second moments for every \(\alpha < 2
-      \delta\), and \(2 \delta > 1\) below \(4 \pi\).
+      The window is nonempty exactly when \(\beta^2 < 4 \pi\). For comparison,
+      Theorem 1.2 of Bauerschmidt and Hofstetter [<a href="#bib-BH22">BH22</a>] gives a
+      coupling on the torus whose difference has a H&ouml;lder continuous
+      gradient in this range. The sine&ndash;Gordon measure satisfies the
+      hypothesis for every \(\alpha < 1\): by <a href="sine-gordon-full-space.html#un:thm:main">[SG, Theorem 14.1]</a>
+      and <a href="sine-gordon-full-space.html#un:eq:terminal">[SG, (20.1)]</a>, its terminal field is \(\mathcal{W}+
+      \Xi\) with \(\Xi\) having stationary local \(H^{\alpha}\) second moments
+      for every \(\alpha < 2 \delta\), and \(2 \delta > 1\) below \(4 \pi\).
     </p>
     <div class="theorem">
       <p style="margin-top: 1em">
@@ -639,7 +641,9 @@ C_t^{- 1} =
       bridges ending at \(\varphi\). For \(\nu = \mu_C\) it is the Gaussian
       scale process itself, and for the finite-terminal Gibbs measures of <a
       href="sine-gordon-full-space.html">[SG]</a> the analogous construction with terminal time \(T\) is
-      the exact tilted law.
+      the exact tilted law. For the finite-dimensional Brownian bridge with a
+      prescribed endpoint density, see Section 2.5 of Lehec [<a href="#bib-Leh13">Leh13</a>].
+      Here the mixture also makes sense for a singular endpoint law.
     </p>
     <div class="theorem">
       <p style="margin-top: 1em; margin-bottom: 1em">
@@ -871,7 +875,9 @@ Q_t) C_t^{- 1}  (\psi_t - \Phi_t) = C_T C_t^{- 1}
       Nothing in this section uses the interaction: the forward equation and
       the martingale property of the force hold for every measure with second
       moments. The model enters only through the terminal value of the
-      martingale.
+      martingale. In the terminology of Definition 2.1 of Gubinelli and
+      Paulovics [<a href="#bib-GP26">GP26</a>], the force tested against any fixed
+      Schwartz function is therefore a stochastic observable.
     </p>
     <h2 id="auto-8"><a id="ds:sec:terminal"></a>5<span style="margin-left: 1em"></span>The Dyson&ndash;Schwinger equation
     as a terminal condition<span style="margin-left: 1em"></span></h2>
@@ -1708,6 +1714,13 @@ C\mathfrak{k}_u e^c  (\sum_x
     </p>
     <h2 id="auto-13"><a id="ds:sec:below"></a>8<span style="margin-left: 1em"></span>Below \(4 \pi\): a regularity
     property<span style="margin-left: 1em"></span></h2>
+    <p>
+      Gubinelli and Paulovics [<a href="#bib-GP26">GP26</a>] treat interacting vertex
+      insertions by a flow equation. For either charge of the sine, the Wick
+      condition in their Proposition 5.9 reduces to \(\beta^2 < 4 \pi\). Here
+      we start with a candidate law and use its coupling to the free field to
+      compare two regularizations.
+    </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Lemma <class style="font-style: normal">8.1</class>. </strong><i><class
@@ -1875,6 +1888,12 @@ C\mathbb{E} \| \tilde{\chi}_0 (F (\varphi) -
     </p>
     <h2 id="auto-14"><a id="ds:sec:fisher"></a>9<span style="margin-left: 1em"></span>The full subcritical range: a
     Fisher-information tail<span style="margin-left: 1em"></span></h2>
+    <p>
+      In a scalar Gaussian observation, Tweedie's formula expresses the
+      posterior mean in terms of the score of the observation density [<a
+      href="#bib-Efr11">Efr11</a>]. Here the score is relative to the free field at the
+      observed scale.
+    </p>
     <div class="theorem">
       <p style="margin-top: 1em">
         <strong class="enunciation-name">Lemma <class style="font-style: normal">9.1</class>. </strong><i><class
@@ -2962,13 +2981,17 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
       we study \(\nu\) through the random fields it induces at each resolution
       \(t\) (the observation \(\Phi_t\), the forecast \(\psi_t\), the force
       \(F_t\)), together with the filtration \((\mathcal{F}_t)\) of the
-      observer. This section reinterprets the previous results in that
-      language. Apart from the classical entropy identity <class style="font-style: normal">(<a
-      href="#ds:eq:follmer">12.1</a>)</class>, whose proof is sketched, and an explicitly
-      heuristic remark, every statement below is proved in Sections <a href="#ds:sec:forward">4</a>&ndash;<a
-      href="#ds:sec:renorm">10</a>; the analogies are interpretations, not theorems. The
-      entropy identity <class style="font-style: normal">(<a href="#ds:eq:follmer">12.1</a>)</class> is a
-      statement on a torus.
+      observer. For the interacting sine&ndash;Gordon process at \(\beta^2 < 6
+      \pi\), Proposition 4.7 of Gubinelli and Paulovics [<a href="#bib-GP26">GP26</a>]
+      reconstructs the effective force from a sufficiently high order
+      truncation of its expansion. Here we recover the force from the
+      conditional mean of a given law. This section reinterprets the previous
+      results in that language. Apart from the classical entropy identity
+      <class style="font-style: normal">(<a href="#ds:eq:follmer">12.1</a>)</class>, whose proof is sketched, and
+      an explicitly heuristic remark, every statement below is proved in
+      Sections <a href="#ds:sec:forward">4</a>&ndash;<a href="#ds:sec:renorm">10</a>; the analogies are
+      interpretations, not theorems. The entropy identity <class style="font-style: normal">(<a
+      href="#ds:eq:follmer">12.1</a>)</class> is a statement on a torus.
     </p>
     <p>
       <div style="display: inline">
@@ -3367,6 +3390,30 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
             of statistical field theories</em>, <a href="https://arxiv.org/abs/2511.09859">arXiv:2511.09859</a>
             (2025). Julia notebooks for the two-dimensional lattice model in
             <a href="https://github.com/lanl-ansi/LearningFieldTheories/tree/4e2c310de1589e1e228cf180831596251f4c9db0/2D%20Sine-Gordon">lanl-ansi/LearningFieldTheories</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Leh13]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Leh13"></a> J. Lehec, <a href="https://doi.org/10.1214/11-AIHP464"><em>Representation formula for the
+            entropy and functional inequalities</em></a>, Ann. Inst. Henri
+            Poincar&eacute; Probab. Stat. 49 (2013), 885&ndash;899.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Efr11]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Efr11"></a> B. Efron, <a href="https://doi.org/10.1198/jasa.2011.tm11181"><em>Tweedie's formula and selection
+            bias</em></a>, J. Amer. Statist. Assoc. 106 (2011),
+            1602&ndash;1614.
           </p>
         </dd>
       </p>

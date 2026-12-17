@@ -103,10 +103,11 @@
   by a Gaussian filtering: the measure is observed along the heat scales
   through Gaussian bridges, as a function is observed through its caloric
   extension, and the observation solves a forward equation whose drift, the
-  force, is a martingale. The companion note<nbsp><cite|TSF> to the
-  paper<nbsp><cite|BCG26> organizes this structure, for a general field
-  theory, as a geometry on the space of theories in which the force is the
-  coordinate:
+  force, is a martingale. Bailleul, Chevyrev and Gubinelli<nbsp><cite|BCG23>
+  use a local force to specify the evolution of a Wilson\UItô diffusion in
+  scale. The companion note<nbsp><cite|TSF> to the paper<nbsp><cite|BCG26>
+  organizes this structure, for a general field theory, as a geometry on the
+  space of theories in which the force is the coordinate:
 
   <\itemize>
     <item>a theory is a measure, and its coordinate is its force, a
@@ -174,15 +175,17 @@
   <math|C<rsub|t>=C-Q<rsub|t>>, <math|J<rsub|t>=e<rsup|-K/t>>,
   <math|\<frak-C\><rsub|t>=Q<rsub|t>*<around|(|1-J<rsub|t>|)>>, and the Wick
   factor <math|a<rsub|t>=e<rsup|\<beta\><rsup|2>*Q<rsub|t><around|(|0|)>/2>>.
-  The heat time is <math|1/t>: fine scales are <math|t\<to\>\<infty\>>. At a
-  finite terminal resolution <math|T>, <math|C<rsub|t>> is replaced by
-  <math|C<rsub|t,T>=Q<rsub|T>-Q<rsub|t>>. The letter <math|g> denotes the
-  coupling constant of the cosine, and with a superscript or subscript a
-  metric; the curves below multiply it by <math|\<lambda\>>, so that the
-  coupling of the cosine is <math|\<lambda\>*g>. We write
-  <math|\<delta\>=1-\<beta\><rsup|2>/8*\<pi\>>, <math|t<rsub|\<lambda\>*g>>
-  for the scale above which the effective coupling is small (<hlink|[REG,
-  (14.1)]|sine-gordon-regularity.tm#rg:eq:tg>),
+  The heat time is <math|1/t>: fine scales are <math|t\<to\>\<infty\>>. In
+  the heat kernel decomposition of Gubinelli and Paulovics<nbsp><cite|GP26>,
+  equation<nbsp>(2.7), the operator denoted by <math|Q<rsub|t>> is our
+  <math|\<Sigma\><rsub|t>>. At a finite terminal resolution <math|T>,
+  <math|C<rsub|t>> is replaced by <math|C<rsub|t,T>=Q<rsub|T>-Q<rsub|t>>. The
+  letter <math|g> denotes the coupling constant of the cosine, and with a
+  superscript or subscript a metric; the curves below multiply it by
+  <math|\<lambda\>>, so that the coupling of the cosine is
+  <math|\<lambda\>*g>. We write <math|\<delta\>=1-\<beta\><rsup|2>/8*\<pi\>>,
+  <math|t<rsub|\<lambda\>*g>> for the scale above which the effective
+  coupling is small (<hlink|[REG, (14.1)]|sine-gordon-regularity.tm#rg:eq:tg>),
   <math|U<rsup|<math-up|ref>><rsub|t>> for the reference potential of [REG]
   (the Legendre reference of depth <math|N>, written <math|U<rsub|t>> there)
   and <math|R> for the remainder of the force relative to its germ
@@ -275,8 +278,10 @@
 
   <paragraph|Observables>Observables, germs and local observables are those
   of<nbsp><cite|BCG26> (Definitions<nbsp>1 and<nbsp>14), recalled
-  in<nbsp><cite|TSF>, Section<nbsp>2. The free field has exactly caloric
-  germs (<cite|TSF>, Example<nbsp>2.2), among which the one we need.
+  in<nbsp><cite|TSF>, Section<nbsp>2. For the martingale definition and
+  approximation by a germ in <math|L<rsup|1>>, see also Definitions<nbsp>2.1
+  and<nbsp>2.2 of<nbsp><cite|GP26>. The free field has exactly caloric germs
+  (<cite|TSF>, Example<nbsp>2.2), among which the one we need.
 
   <\example>
     <dueto|The sine observable><label|sgc:ex:sine>For
@@ -418,7 +423,10 @@
     with explicit corrections of this type, of first and second order in the
     coupling and truncated (clipped) at large field values, for
     <math|<around|\||\<gamma\>|\|>*\<beta\>\<less\>4*\<pi\>> and further
-    conditions.
+    conditions. For <math|\<beta\><rsup|2>\<less\>6*\<pi\>>,
+    Theorems<nbsp>1.1 and<nbsp>1.2 of<nbsp><cite|GP26> construct the vertices
+    in this charge range and their products at distinct points along a
+    possibly subsequential limit.
 
     <item><em|The sine at every coupling.> The same draft constructs, for
     every coupling and all <math|\<beta\><rsup|2>\<less\>8*\<pi\>>, the sine
@@ -430,7 +438,10 @@
     conditional on inputs from another work, which the draft does not prove.
     For <math|\<beta\><rsup|2>\<geqslant\>4*\<pi\>> the Wick sine alone is
     not a germ: a correction of second order in the coupling (a dipole term),
-    which the bounds do not show to vanish at fine scales, is part of it.
+    which the bounds do not show to vanish at fine scales, is part of it. For
+    the treatment of neutral pairs in the force expansion below
+    <math|6*\<pi\>>, see Section<nbsp>3.2 and Proposition<nbsp>4.7
+    of<nbsp><cite|GP26>.
   </enumerate>
 
   The labelling is not canonical. When the correction is not integrable at
@@ -648,6 +659,8 @@
   <math|U=\<partial\><rsub|\<lambda\>>V>, at the level of the potential, and
   on the plane localizes the perturbation to make them random variables. That
   description is exact at finite volume and is the shadow of the present one.
+  For the passage from a Gibbs density to the corresponding Polchinski FBSDE,
+  see equations<nbsp>(9)\U(11) of<nbsp><cite|BCG23>.
 
   <paragraph|Infinite volume>On the plane the law of <math|\<Phi\><rsub|t>>
   is, for ergodic <math|\<nu\>\<neq\>\<mu\><rsub|C>>, mutually singular with
@@ -831,39 +844,7 @@
 
       BCG26
 
-      TSF
-
-      BCG26
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      TSF
-
-      BCG26
-
-      TSF
-
-      TSF
-
-      TSF
-
-      BCG26
-
-      TSF
+      BCG23
 
       TSF
 
@@ -882,6 +863,48 @@
       TSF
 
       TSF
+
+      TSF
+
+      GP26
+
+      TSF
+
+      BCG26
+
+      TSF
+
+      TSF
+
+      TSF
+
+      BCG26
+
+      TSF
+
+      TSF
+
+      BCG26
+
+      TSF
+
+      GP26
+
+      TSF
+
+      TSF
+
+      TSF
+
+      TSF
+
+      TSF
+
+      TSF
+
+      GP26
+
+      GP26
 
       Kut89
 
@@ -900,6 +923,8 @@
       CQFT
 
       TSF
+
+      BCG23
 
       TSF
 

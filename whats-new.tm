@@ -18,7 +18,11 @@
     limit of the fractional quartic field|fractional-phi4-full-space.tm#literature-review>,
     <hlink|local sine\UGordon observables|sine-gordon-regularity.tm#literature-review>
     and <hlink|boundary conditions in the Abelian Higgs
-    model|abelian-higgs-3d.tm#literature-review>.
+    model|abelian-higgs-3d.tm#literature-review>. The accounts also cite
+    sources where definitions and results enter the argument. For instance,
+    the <hlink|reconstruction of an observable from a
+    germ|theory-space-tangent-observables.tm#ts:lem:coherent> points to the
+    criterion in <hlink|Gubinelli and Paulovics|https://arxiv.org/abs/2611.14296>.
   </news-item>
 
   <\news-item>

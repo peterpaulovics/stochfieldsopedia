@@ -165,8 +165,10 @@
       analyse the sine&ndash;Gordon measure by a Gaussian filtering: the
       measure is observed along the heat scales through Gaussian bridges, as a
       function is observed through its caloric extension, and the observation
-      solves a forward equation whose drift, the force, is a martingale. The
-      companion note [<a href="#bib-TSF">TSF</a>] to the paper [<a href="#bib-BCG26">BCG26</a>]
+      solves a forward equation whose drift, the force, is a martingale.
+      Bailleul, Chevyrev and Gubinelli [<a href="#bib-BCG23">BCG23</a>] use a local force
+      to specify the evolution of a Wilson&ndash;It&ocirc; diffusion in scale.
+      The companion note [<a href="#bib-TSF">TSF</a>] to the paper [<a href="#bib-BCG26">BCG26</a>]
       organizes this structure, for a general field theory, as a geometry on
       the space of theories in which the force is the coordinate:
     </p>
@@ -261,12 +263,14 @@
         = \partial_t Q_t\), \(C_t = C - Q_t\), \(J_t = e^{- K / t}\),
         \(\mathfrak{C}_t = Q_t  (1 - J_t)\), and the Wick factor \(a_t =
         e^{\beta^2 Q_t (0) / 2}\). The heat time is \(1 / t\): fine scales are
-        \(t \to \infty\). At a finite terminal resolution \(T\), \(C_t\) is
-        replaced by \(C_{t, T} = Q_T - Q_t\). The letter \(g\) denotes the
-        coupling constant of the cosine, and with a superscript or subscript a
-        metric; the curves below multiply it by \(\lambda\), so that the
-        coupling of the cosine is \(\lambda g\). We write \(\delta = 1 -
-        \beta^2 / 8 \pi\), \(t_{\lambda g}\) for the scale above which the
+        \(t \to \infty\). In the heat kernel decomposition of Gubinelli and
+        Paulovics [<a href="#bib-GP26">GP26</a>], equation (2.7), the operator denoted by
+        \(Q_t\) is our \(\Sigma_t\). At a finite terminal resolution \(T\),
+        \(C_t\) is replaced by \(C_{t, T} = Q_T - Q_t\). The letter \(g\)
+        denotes the coupling constant of the cosine, and with a superscript or
+        subscript a metric; the curves below multiply it by \(\lambda\), so
+        that the coupling of the cosine is \(\lambda g\). We write \(\delta =
+        1 - \beta^2 / 8 \pi\), \(t_{\lambda g}\) for the scale above which the
         effective coupling is small (<a href="sine-gordon-regularity.html#rg:eq:tg">[REG, (14.1)]</a>),
         \(U^{\text{ref}}_t\) for the reference potential of [REG] (the
         Legendre reference of depth \(N\), written \(U_t\) there) and \(R\)
@@ -416,9 +420,11 @@ C_t^{- 1} - C_t^{-
       <h5>Observables.<span style="margin-left: 1em"></span></h5>
       <div style="display: inline">
         Observables, germs and local observables are those of [<a href="#bib-BCG26">BCG26</a>]
-        (Definitions 1 and 14), recalled in [<a href="#bib-TSF">TSF</a>], Section 2. The
-        free field has exactly caloric germs ([<a href="#bib-TSF">TSF</a>], Example
-        2.2), among which the one we need.
+        (Definitions 1 and 14), recalled in [<a href="#bib-TSF">TSF</a>], Section 2. For
+        the martingale definition and approximation by a germ in \(L^1\), see
+        also Definitions 2.1 and 2.2 of [<a href="#bib-GP26">GP26</a>]. The free field
+        has exactly caloric germs ([<a href="#bib-TSF">TSF</a>], Example 2.2), among
+        which the one we need.
       </div>
     </p>
     <p style="margin-top: 1em">
@@ -572,7 +578,10 @@ F_t, \mathrm{D} O^0_t \rangle,\)
           \(a^{(\gamma)}_t e^{i \gamma \Phi_t}\) with explicit corrections of
           this type, of first and second order in the coupling and truncated
           (clipped) at large field values, for \(| \gamma | \beta < 4 \pi\)
-          and further conditions.
+          and further conditions. For \(\beta^2 < 6 \pi\), Theorems 1.1 and
+          1.2 of [<a href="#bib-GP26">GP26</a>] construct the vertices in this charge
+          range and their products at distinct points along a possibly
+          subsequential limit.
         </p>
       </li>
       <li>
@@ -587,7 +596,9 @@ F_t, \mathrm{D} O^0_t \rangle,\)
           which the draft does not prove. For \(\beta^2 \geqslant 4 \pi\) the
           Wick sine alone is not a germ: a correction of second order in the
           coupling (a dipole term), which the bounds do not show to vanish at
-          fine scales, is part of it.
+          fine scales, is part of it. For the treatment of neutral pairs in
+          the force expansion below \(6 \pi\), see Section 3.2 and Proposition
+          4.7 of [<a href="#bib-GP26">GP26</a>].
         </p>
       </li>
     </ol>
@@ -831,7 +842,9 @@ F_t, \mathrm{D} O^0_t \rangle,\)
         observables \(U = \partial_{\lambda} V\), at the level of the
         potential, and on the plane localizes the perturbation to make them
         random variables. That description is exact at finite volume and is
-        the shadow of the present one.
+        the shadow of the present one. For the passage from a Gibbs density to
+        the corresponding Polchinski FBSDE, see equations (9)&ndash;(11) of
+        [<a href="#bib-BCG23">BCG23</a>].
       </div>
     </p>
     <p>

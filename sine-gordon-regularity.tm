@@ -690,11 +690,12 @@
   <section|Stochastic observables and the intrinsic
   force><label|rg:sec:forward>
 
-  Following the point of view of stochastic observables<nbsp><cite|BCG26>, we
-  study <math|\<nu\>> through the random fields it induces at each resolution
-  <math|t>, the observation <math|\<Phi\><rsub|t>>, the forecast
-  <math|\<psi\><rsub|t>> and the force <math|F<rsub|t>>, together with the
-  filtration <math|<around|(|\<cal-F\><rsub|t>|)>> of the observer.
+  Following the point of view of stochastic
+  observables<nbsp><cite|BCG23|BCG26>, we study <math|\<nu\>> through the
+  random fields it induces at each resolution <math|t>, the observation
+  <math|\<Phi\><rsub|t>>, the forecast <math|\<psi\><rsub|t>> and the force
+  <math|F<rsub|t>>, together with the filtration
+  <math|<around|(|\<cal-F\><rsub|t>|)>> of the observer.
 
   <\definition>
     <label|rg:def:force>The <em|forecast> and the <em|force> of the filtered
@@ -1050,7 +1051,10 @@
   indexed by base points rather than by scales<nbsp><cite|Hai14|CZ20>: a germ
   assigns to each scale a local approximation, and the problem is whether a
   single object, here the intrinsic force, is approximated by all of them
-  coherently.
+  coherently. In Definition<nbsp>2.2 of Gubinelli and
+  Paulovics<nbsp><cite|GP26> the approximation must already converge in
+  <math|L<rsup|1>> along the scale process. Here we also call a candidate a
+  germ before proving any matching.
 
   <\definition>
     <label|rg:def:germ>A <em|germ of the force> is a family
@@ -1135,14 +1139,17 @@
   <math|L*\<delta\>\<gtr\>1> of <hlink|[SG,
   (14.1)]|sine-gordon-full-space.tm#un:eq:order> if and only if
   <math|\<beta\><rsup|2>\<less\>8*\<pi\>*<around|(|1-1/L|)>>, so deeper germs
-  are needed as <math|\<beta\><rsup|2>> approaches <math|8*\<pi\>>. The bare
-  potential <math|V> solves the scale equation without its quadratic term;
-  its defect is <math|-<tfrac|1|2>\<mathD\>V*\<Gamma\>*\<mathD\>V>, of the
-  size of the depth-one defect, and the bound<nbsp><eqref|rg:eq:coherence>
-  with <math|L=2> is integrable exactly when <math|2*\<delta\>\<gtr\>1>, that
-  is <math|\<beta\><rsup|2>\<less\>4*\<pi\>>. Below <math|4*\<pi\>> the bare
-  and the coherent germ are uniformly close
-  (Lemma<nbsp><reference|rg:lem:bare>).
+  are needed as <math|\<beta\><rsup|2>> approaches <math|8*\<pi\>>. For
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>, Proposition<nbsp>4.7
+  of<nbsp><cite|GP26> gives coherence of the truncated force along the
+  process constructed there under the same order condition, written here as
+  <math|N\<gtr\>\<delta\><rsup|-1>-1>. The bare potential <math|V> solves the
+  scale equation without its quadratic term; its defect is
+  <math|-<tfrac|1|2>\<mathD\>V*\<Gamma\>*\<mathD\>V>, of the size of the
+  depth-one defect, and the bound<nbsp><eqref|rg:eq:coherence> with
+  <math|L=2> is integrable exactly when <math|2*\<delta\>\<gtr\>1>, that is
+  <math|\<beta\><rsup|2>\<less\>4*\<pi\>>. Below <math|4*\<pi\>> the bare and
+  the coherent germ are uniformly close (Lemma<nbsp><reference|rg:lem:bare>).
 
   <subsection|Estimates for the coherent germ><label|rg:sec:reference>
 
@@ -1913,7 +1920,11 @@
 
   <paragraph|Reconstruction>The decomposition
   <math|R=R<rsup|<math-up|sel>>+\<Lambda\>> is that of a linear equation into
-  a particular solution and a homogeneous one. The particular solution
+  a particular solution and a homogeneous one. For a given diffusion,
+  Definition<nbsp>2.5 and Lemma<nbsp>2.6 of<nbsp><cite|GP26> reconstruct a
+  martingale by adding to the germ the conditional expectation of its
+  integrated generator defect. Here the defect must also be transported by
+  the curvature of the reference potential. The particular solution
   <math|R<rsup|<math-up|sel>>>, driven by the
   defect<nbsp><eqref|rg:eq:coherence>, is of order
   <math|t<rsup|1-L*\<delta\>>=t<rsup|-\<gamma\>>> in the scale-adapted dual
@@ -2807,11 +2818,13 @@
   Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main>. Since
   <math|\<Phi\><rsub|\<infty\>>=\<varphi\>>, the Euclidean field is then the
   terminal value of a solution of the FBSDE in its selected class. This is
-  the strong form of the equation, and uniqueness is studied there. For
-  <math|<around|\||g|\|>\<less\> g<rsub|\<ast\>><around|(|\<beta\>|)>> the
-  selected class has a single law (<hlink|[SG,
-  Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main>, recalled in
-  Section<nbsp><reference|rg:sec:results>), whose terminal law is
+  the strong form of the equation, and uniqueness is studied there. Gubinelli
+  and Meyer<nbsp><cite|GM> use the FBSDE in the other direction, constructing
+  the interacting field as the terminal value of the scale process for
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>. For <math|<around|\||g|\|>\<less\>
+  g<rsub|\<ast\>><around|(|\<beta\>|)>> the selected class has a single law
+  (<hlink|[SG, Theorem<nbsp>14.1]|sine-gordon-full-space.tm#un:thm:main>,
+  recalled in Section<nbsp><reference|rg:sec:results>), whose terminal law is
   <math|\<nu\><rsub|<math-up|SG>>>. The uniqueness threshold
   <math|g<rsub|\<ast\>>> enters only here; the regularity statements of
   Sections<nbsp><reference|rg:sec:germs>\U<reference|rg:sec:fisher> need
@@ -3481,11 +3494,15 @@
   <hlink|[SG]|sine-gordon-full-space.tm> through the absorption of the
   uniqueness argument, which integrates over all scales. The effective
   coupling at scale <math|u> is <math|<around|\||g|\|>*u<rsup|-\<delta\>>>,
-  small at fine scales for every <math|g>. This section separates the two
-  roles: the fine-scale theory holds at every coupling once the reference is
-  started at a scale that depends on <math|g>, and the measures constructed
-  at arbitrary coupling in <hlink|[SG, Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane>
-  belong to it. Only the coarse scales, and uniqueness, need small coupling.
+  small at fine scales for every <math|g>. On the lattice torus,
+  Proposition<nbsp>2.1 of Radu<nbsp><cite|Rad26> likewise requires smallness
+  of the coupling at the scale of the Hessian estimate. The
+  draft<nbsp><cite|LSI26> proposes an alternative proof of that estimate.
+  This section separates the two roles: the fine-scale theory holds at every
+  coupling once the reference is started at a scale that depends on <math|g>,
+  and the measures constructed at arbitrary coupling in <hlink|[SG,
+  Theorem<nbsp>13.1]|sine-gordon-full-space.tm#ex:thm:plane> belong to it.
+  Only the coarse scales, and uniqueness, need small coupling.
 
   <paragraph|The threshold scale>Fix <math|0\<less\><wide|g|^>\<leqslant\>g<rsub|1>>,
   depending on <math|\<beta\>> and <math|N> only and decreased once more in
@@ -3992,6 +4009,15 @@
     potential for the sine\UGordon model>, unverified draft,
     <hlink|bauerscr/sg-slop, lsisg.tex|https://github.com/bauerscr/sg-slop/blob/093b3ca05ac20f2340afabb18c821b264213b334/lsisg.tex>,
     16 December 2026.
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine\UGordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026).
   </bib-list>
 </body>
 
@@ -4020,149 +4046,151 @@
     <associate|auto-13|<tuple|6|10>>
     <associate|auto-14|<tuple|8|10>>
     <associate|auto-15|<tuple|6.1|11>>
-    <associate|auto-16|<tuple|1|14>>
+    <associate|auto-16|<tuple|1|15>>
     <associate|auto-17|<tuple|7|15>>
-    <associate|auto-18|<tuple|2|16>>
-    <associate|auto-19|<tuple|3|16>>
+    <associate|auto-18|<tuple|2|17>>
+    <associate|auto-19|<tuple|3|17>>
     <associate|auto-2|<tuple|1|3>>
-    <associate|auto-20|<tuple|4|17>>
-    <associate|auto-21|<tuple|8|17>>
-    <associate|auto-22|<tuple|8.1|17>>
-    <associate|auto-23|<tuple|8.2|18>>
-    <associate|auto-24|<tuple|8.3|19>>
+    <associate|auto-20|<tuple|4|18>>
+    <associate|auto-21|<tuple|8|18>>
+    <associate|auto-22|<tuple|8.1|18>>
+    <associate|auto-23|<tuple|8.2|19>>
+    <associate|auto-24|<tuple|8.3|20>>
     <associate|auto-25|<tuple|1|21>>
     <associate|auto-26|<tuple|2|21>>
-    <associate|auto-27|<tuple|9|21>>
-    <associate|auto-28|<tuple|10|23>>
-    <associate|auto-29|<tuple|11|24>>
+    <associate|auto-27|<tuple|9|22>>
+    <associate|auto-28|<tuple|10|24>>
+    <associate|auto-29|<tuple|11|25>>
     <associate|auto-3|<tuple|2|4>>
-    <associate|auto-30|<tuple|11.1|26>>
-    <associate|auto-31|<tuple|1|27>>
-    <associate|auto-32|<tuple|2|27>>
-    <associate|auto-33|<tuple|12|28>>
-    <associate|auto-34|<tuple|3|28>>
-    <associate|auto-35|<tuple|4|28>>
-    <associate|auto-36|<tuple|13|29>>
-    <associate|auto-37|<tuple|5|29>>
-    <associate|auto-38|<tuple|14|30>>
-    <associate|auto-39|<tuple|6|31>>
+    <associate|auto-30|<tuple|11.1|27>>
+    <associate|auto-31|<tuple|1|28>>
+    <associate|auto-32|<tuple|2|28>>
+    <associate|auto-33|<tuple|12|29>>
+    <associate|auto-34|<tuple|3|29>>
+    <associate|auto-35|<tuple|4|29>>
+    <associate|auto-36|<tuple|13|30>>
+    <associate|auto-37|<tuple|5|30>>
+    <associate|auto-38|<tuple|14|31>>
+    <associate|auto-39|<tuple|6|32>>
     <associate|auto-4|<tuple|3|5>>
-    <associate|auto-40|<tuple|15|34>>
-    <associate|auto-41|<tuple|3|34>>
-    <associate|auto-42|<tuple|3|35>>
+    <associate|auto-40|<tuple|15|35>>
+    <associate|auto-41|<tuple|3|35>>
+    <associate|auto-42|<tuple|3|36>>
     <associate|auto-5|<tuple|2|5>>
     <associate|auto-6|<tuple|3|5>>
     <associate|auto-7|<tuple|4|6>>
     <associate|auto-8|<tuple|4|6>>
     <associate|auto-9|<tuple|5|8>>
-    <associate|bib-BCD11|<tuple|BCD11|35>>
-    <associate|bib-BCG26|<tuple|BCG26|35>>
-    <associate|bib-CHS18|<tuple|CHS18|35>>
-    <associate|bib-CZ20|<tuple|CZ20|35>>
-    <associate|bib-DPD03|<tuple|DPD03|35>>
-    <associate|bib-Fol85|<tuple|Fol85|35>>
-    <associate|bib-GM|<tuple|GM|35>>
-    <associate|bib-Hai14|<tuple|Hai14|35>>
-    <associate|bib-JSW|<tuple|JSW|35>>
-    <associate|bib-LSI26|<tuple|LSI26|35>>
-    <associate|bib-Rad26|<tuple|Rad26|35>>
-    <associate|bib-SG|<tuple|SG|35>>
-    <associate|literature-review|<tuple|3|34>>
-    <associate|rg:cor:bare|<tuple|9.4|23>>
-    <associate|rg:cor:characterization|<tuple|11.2|25>>
-    <associate|rg:cor:matching|<tuple|11.3|25>>
+    <associate|bib-BCD11|<tuple|BCD11|36>>
+    <associate|bib-BCG23|<tuple|BCG23|36>>
+    <associate|bib-BCG26|<tuple|BCG26|36>>
+    <associate|bib-CHS18|<tuple|CHS18|36>>
+    <associate|bib-CZ20|<tuple|CZ20|36>>
+    <associate|bib-DPD03|<tuple|DPD03|36>>
+    <associate|bib-Fol85|<tuple|Fol85|36>>
+    <associate|bib-GM|<tuple|GM|36>>
+    <associate|bib-GP26|<tuple|GP26|36>>
+    <associate|bib-Hai14|<tuple|Hai14|36>>
+    <associate|bib-JSW|<tuple|JSW|36>>
+    <associate|bib-LSI26|<tuple|LSI26|36>>
+    <associate|bib-Rad26|<tuple|Rad26|36>>
+    <associate|bib-SG|<tuple|SG|36>>
+    <associate|literature-review|<tuple|3|35>>
+    <associate|rg:cor:bare|<tuple|9.4|24>>
+    <associate|rg:cor:characterization|<tuple|11.2|26>>
+    <associate|rg:cor:matching|<tuple|11.3|26>>
     <associate|rg:cor:propagator|<tuple|6.4|12>>
-    <associate|rg:cor:renorm|<tuple|11.5|26>>
+    <associate|rg:cor:renorm|<tuple|11.5|27>>
     <associate|rg:def:filtering|<tuple|3.1|5>>
     <associate|rg:def:force|<tuple|4.1|6>>
     <associate|rg:def:germ|<tuple|6.1|10>>
-    <associate|rg:def:matching|<tuple|8.3|18>>
-    <associate|rg:eq:DA|<tuple|6.4|13>>
+    <associate|rg:def:matching|<tuple|8.3|19>>
+    <associate|rg:eq:DA|<tuple|6.4|14>>
     <associate|rg:eq:DS|<tuple|5.1|9>>
     <associate|rg:eq:DSU|<tuple|8.3|20>>
-    <associate|rg:eq:DU-local|<tuple|6.5|13>>
+    <associate|rg:eq:DU-local|<tuple|6.5|14>>
     <associate|rg:eq:R|<tuple|7.1|15>>
     <associate|rg:eq:RI|<tuple|8.4|21>>
-    <associate|rg:eq:Rsel|<tuple|7.3|16>>
+    <associate|rg:eq:Rsel|<tuple|7.3|17>>
     <associate|rg:eq:backward|<tuple|4.3|7>>
-    <associate|rg:eq:coherence|<tuple|6.2|10>>
-    <associate|rg:eq:coupling|<tuple|11.1|26>>
-    <associate|rg:eq:defect-T|<tuple|8.1|17>>
+    <associate|rg:eq:coherence|<tuple|6.2|11>>
+    <associate|rg:eq:coupling|<tuple|11.1|27>>
+    <associate|rg:eq:defect-T|<tuple|8.1|18>>
     <associate|rg:eq:ell-nu|<tuple|5.2|9>>
     <associate|rg:eq:filtering|<tuple|3.1|5>>
-    <associate|rg:eq:fisher-tail|<tuple|10.1|23>>
+    <associate|rg:eq:fisher-tail|<tuple|10.1|24>>
     <associate|rg:eq:follmer|<tuple|4.4|8>>
     <associate|rg:eq:force|<tuple|4.1|6>>
     <associate|rg:eq:forward|<tuple|4.2|7>>
     <associate|rg:eq:germ-DS|<tuple|6.1|10>>
-    <associate|rg:eq:homogeneous|<tuple|7.4|16>>
+    <associate|rg:eq:homogeneous|<tuple|7.4|17>>
     <associate|rg:eq:identities|<tuple|2.1|5>>
-    <associate|rg:eq:large-finite|<tuple|14.4|33>>
-    <associate|rg:eq:large-tail|<tuple|14.3|32>>
+    <associate|rg:eq:large-finite|<tuple|14.4|34>>
+    <associate|rg:eq:large-tail|<tuple|14.3|33>>
     <associate|rg:eq:localize|<tuple|7.5|17>>
-    <associate|rg:eq:matching|<tuple|8.2|18>>
+    <associate|rg:eq:matching|<tuple|8.2|19>>
     <associate|rg:eq:reconstruction|<tuple|6.3|11>>
-    <associate|rg:eq:scalar-defect|<tuple|14.2|31>>
-    <associate|rg:eq:selection-defect|<tuple|7.2|15>>
+    <associate|rg:eq:scalar-defect|<tuple|14.2|32>>
+    <associate|rg:eq:selection-defect|<tuple|7.2|16>>
     <associate|rg:eq:terminal-DS|<tuple|5.4|9>>
     <associate|rg:eq:terminal-any|<tuple|5.3|9>>
-    <associate|rg:eq:tg|<tuple|14.1|31>>
+    <associate|rg:eq:tg|<tuple|14.1|32>>
     <associate|rg:hyp:B|<tuple|8.6|20>>
     <associate|rg:hyp:DS|<tuple|5.1|9>>
     <associate|rg:hyp:DSU|<tuple|8.5|20>>
-    <associate|rg:hyp:F|<tuple|10.1|23>>
-    <associate|rg:hyp:H|<tuple|9.1|21>>
+    <associate|rg:hyp:F|<tuple|10.1|24>>
+    <associate|rg:hyp:H|<tuple|9.1|22>>
     <associate|rg:hyp:M|<tuple|2.1|5>>
     <associate|rg:hyp:QDS|<tuple|8.1|18>>
     <associate|rg:lem:bare|<tuple|6.6|13>>
     <associate|rg:lem:conditional|<tuple|3.2|6>>
     <associate|rg:lem:curvature|<tuple|6.3|12>>
-    <associate|rg:lem:filt-moments|<tuple|6.8|14>>
-    <associate|rg:lem:fixed|<tuple|6.7|13>>
-    <associate|rg:lem:inverse|<tuple|6.2|11>>
-    <associate|rg:lem:moment|<tuple|6.5|12>>
-    <associate|rg:lem:scalar-defect|<tuple|14.2|31>>
-    <associate|rg:lem:size|<tuple|10.2|23>>
+    <associate|rg:lem:filt-moments|<tuple|6.8|15>>
+    <associate|rg:lem:fixed|<tuple|6.7|14>>
+    <associate|rg:lem:inverse|<tuple|6.2|12>>
+    <associate|rg:lem:moment|<tuple|6.5|13>>
+    <associate|rg:lem:scalar-defect|<tuple|14.2|32>>
+    <associate|rg:lem:size|<tuple|10.2|24>>
     <associate|rg:lem:tweedie|<tuple|4.4|8>>
     <associate|rg:lem:vertex|<tuple|9.2|22>>
-    <associate|rg:prop:SG-DS|<tuple|11.4|25>>
+    <associate|rg:prop:SG-DS|<tuple|11.4|26>>
     <associate|rg:prop:SG-tail|<tuple|11.1|25>>
-    <associate|rg:prop:coupling|<tuple|11.6|26>>
+    <associate|rg:prop:coupling|<tuple|11.6|27>>
     <associate|rg:prop:forward|<tuple|4.2|7>>
-    <associate|rg:prop:large-uv|<tuple|14.1|31>>
+    <associate|rg:prop:large-uv|<tuple|14.1|32>>
     <associate|rg:prop:martingale|<tuple|4.3|7>>
-    <associate|rg:prop:reduction|<tuple|7.1|15>>
-    <associate|rg:prop:tail-selection|<tuple|10.4|24>>
-    <associate|rg:rem:path|<tuple|14.4|34>>
-    <associate|rg:sec:below|<tuple|9|21>>
-    <associate|rg:sec:coupling|<tuple|11.1|26>>
+    <associate|rg:prop:reduction|<tuple|7.1|16>>
+    <associate|rg:prop:tail-selection|<tuple|10.4|25>>
+    <associate|rg:rem:path|<tuple|14.4|35>>
+    <associate|rg:sec:below|<tuple|9|22>>
+    <associate|rg:sec:coupling|<tuple|11.1|27>>
     <associate|rg:sec:filtering|<tuple|3|5>>
-    <associate|rg:sec:fisher|<tuple|10|23>>
+    <associate|rg:sec:fisher|<tuple|10|24>>
     <associate|rg:sec:forward|<tuple|4|6>>
     <associate|rg:sec:germs|<tuple|6|10>>
-    <associate|rg:sec:large|<tuple|14|30>>
-    <associate|rg:sec:match|<tuple|8.2|18>>
-    <associate|rg:sec:matching|<tuple|8|17>>
+    <associate|rg:sec:large|<tuple|14|31>>
+    <associate|rg:sec:match|<tuple|8.2|19>>
+    <associate|rg:sec:matching|<tuple|8|18>>
     <associate|rg:sec:notation|<tuple|2|5>>
-    <associate|rg:sec:open|<tuple|15|34>>
-    <associate|rg:sec:qds|<tuple|8.1|17>>
+    <associate|rg:sec:open|<tuple|15|35>>
+    <associate|rg:sec:qds|<tuple|8.1|18>>
     <associate|rg:sec:reduction|<tuple|7|15>>
     <associate|rg:sec:reference|<tuple|6.1|11>>
-    <associate|rg:sec:renorm|<tuple|8.3|19>>
+    <associate|rg:sec:renorm|<tuple|8.3|20>>
     <associate|rg:sec:results|<tuple|1|2>>
-    <associate|rg:sec:scale|<tuple|13|29>>
+    <associate|rg:sec:scale|<tuple|13|30>>
     <associate|rg:sec:terminal|<tuple|5|9>>
-    <associate|rg:sec:torus|<tuple|12|28>>
-    <associate|rg:sec:uniqueness|<tuple|11|24>>
-    <associate|rg:thm:below|<tuple|9.3|22>>
-    <associate|rg:thm:fisher|<tuple|10.3|24>>
-    <associate|rg:thm:large|<tuple|14.3|32>>
+    <associate|rg:sec:torus|<tuple|12|29>>
+    <associate|rg:sec:uniqueness|<tuple|11|25>>
+    <associate|rg:thm:below|<tuple|9.3|23>>
+    <associate|rg:thm:fisher|<tuple|10.3|25>>
+    <associate|rg:thm:large|<tuple|14.3|33>>
     <associate|rg:thm:main|<tuple|1.1|4>>
     <associate|rg:thm:matching|<tuple|8.4|19>>
     <associate|rg:thm:qds|<tuple|8.2|18>>
-    <associate|rg:thm:renorm|<tuple|8.7|20>>
+    <associate|rg:thm:renorm|<tuple|8.7|21>>
     <associate|rg:thm:terminal|<tuple|5.2|9>>
-    <associate|rg:thm:torus|<tuple|12.1|28>>
+    <associate|rg:thm:torus|<tuple|12.1|29>>
   </collection>
 </references>
 
@@ -4181,6 +4209,8 @@
 
       BCD11
 
+      BCG23
+
       BCG26
 
       Fol85
@@ -4189,13 +4219,25 @@
 
       CZ20
 
+      GP26
+
       CZ20
+
+      GP26
+
+      GP26
 
       CZ20
 
       DPD03
 
       JSW
+
+      GM
+
+      Rad26
+
+      LSI26
 
       Hai14
 
