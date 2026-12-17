@@ -1,0 +1,58 @@
+diff --git a/scalar-wilson-fisher.tm b/scalar-wilson-fisher.tm
+--- a/scalar-wilson-fisher.tm
++++ b/scalar-wilson-fisher.tm
+@@ -921,5 +921,9 @@
+   <math|3-5*\<Delta\>\<less\>0>. The last inequality is the finite-derivative
+   margin used in Theorem<nbsp><reference|thm:intrinsic-gaussian-stability>.
+-  It does not by itself give a nonlinear estimate.
++  It does not by itself give a nonlinear estimate. Setting the small
++  parameter to zero would give kinetic order three halves. Park's GitHub
++  manuscript<nbsp><cite|Par26> studies this borderline order in three
++  dimensions for the spread-out Ising model, with the critical two-point
++  function as the observable.
+
+   <paragraph|Target> We construct a mass-tuned entire continuous RG
+@@ -1968,5 +1972,7 @@
+   Sun<nbsp><cite|DSS23>; an extension to a class of even ferromagnets is
+   given in<nbsp><cite|ABBD26>. Neither result is imported: the theorem below
+-  is proved directly for the quartic densities used here. Its first step,
++  is proved directly for the quartic densities used here.
++  Ho<nbsp><cite|Ho26> proves the comparison by a maximum principle for a
++  class of continuous spins that includes these quartic densities. Its first step,
+   association, is the classical consequence of the lattice
+   condition<nbsp><cite|FKG71>.
+diff --git a/fractional-phi4-uniqueness.tm b/fractional-phi4-uniqueness.tm
+--- a/fractional-phi4-uniqueness.tm
++++ b/fractional-phi4-uniqueness.tm
+@@ -680,5 +680,11 @@
+   <part|The Legendre reference><label|part:legendre>
+
+-  <section|Legendre coordinates><label|sec:legendre>
++  <section|Legendre coordinates><label|sec:legendre>
++
++  For the scalar model with the ordinary Laplacian, Bauerschmidt and
++  Dagallier<nbsp><cite|BD24> use the Polchinski flow and a susceptibility
++  bound to obtain a log-Sobolev inequality uniform in the lattice spacing.
++  Here we need bounds on derivatives of the effective action that are
++  uniform in the background field.
+
+   Recall from <hlink|[FQ, Section<nbsp>5]|fractional-phi4-full-space.tm#sec:exact-flow>
+@@ -739,5 +745,6 @@
+
+   The exact flow <math|\<cal-H\><rsub|q><around|(|V<rsub|q>|)>=0> is
+-  therefore Wetterich's equation <math|\<partial\><rsub|q>*\<cal-A\>=<frac|1|2><math-up|Tr><around|[|<around|(|K<rsub|q>+\<mathD\><rsup|2>\<cal-A\>|)><rsup|-1>-C<rsub|q>|]>>
++  therefore Wetterich's equation<nbsp><cite|W93>
++  <math|\<partial\><rsub|q>*\<cal-A\>=<frac|1|2><math-up|Tr><around|[|<around|(|K<rsub|q>+\<mathD\><rsup|2>\<cal-A\>|)><rsup|-1>-C<rsub|q>|]>>
+   with the identity regulator <math|\<partial\><rsub|q>*K<rsub|q>=I>. The
+   tree level <math|\<cal-A\><rsup|<around|(|0|)>><around|(|y|)>=<frac|\<lambda\>|4>*<big|int><around|\||y|\|><rsup|4>>
+@@ -5345,5 +5352,9 @@
+   locally in <math|H<rsup|-\<rho\>>>.
+
+-  <section|Synchronous coupling><label|sec:coupling>
++  <section|Synchronous coupling><label|sec:coupling>
++
++  Duch, Hairer, Yi and Zhao<nbsp><cite|DHYZ25> use synchronous coupling in
++  the time variable of the scalar stochastic quantisation equation with the
++  ordinary Laplacian. Here we couple the observations along the mass scale.
+
+   In this section <math|<around|\<\|\|\>|\<cdummy\>|\<\|\|\>>> is the

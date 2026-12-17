@@ -34,9 +34,12 @@ those of the account. The bibliographies link to published papers, recent
 preprints and specific revisions of research repositories. The reviews
 distinguish draft arguments, numerical checks and formal proofs.
 
-The TeXmacs sources and HTML pages contain the latest in-text citations.
-Some linked PDFs are from the preceding edition. The verification record
-for each account identifies the PDF by its checksum.
+The HTML pages include the latest in-text citations. For the two largest
+TeXmacs sources, the five corresponding edits are in
+[in-text-citations.patch](in-text-citations.patch). Apply them with
+`git apply in-text-citations.patch` before rebuilding the fractional
+quartic uniqueness and scalar Wilson–Fisher accounts. Some linked PDFs
+are from the preceding edition.
 
 ## Contents
 
