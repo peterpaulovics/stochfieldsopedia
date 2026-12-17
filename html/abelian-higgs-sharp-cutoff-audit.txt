@@ -64,3 +64,8 @@ Corrected article SHA-256 digests
 
 ab215b62cc43f1dafa3656538f301c36e8fd0f425acf5dbbe451ba86f33fec09  abelian-higgs-sharp-cutoff.tm
 e24b2258b56cfe22be79d37310eb9fec731d24bf16ac2912d153d002fedd0923  abelian-higgs-sharp-cutoff.pdf
+
+17 December 2026 — Literature review
+Compares covariant regularisations with the sharp Fourier projection and
+limits the escape threshold to the latter. The statements and proofs are
+unchanged. This editorial update does not extend the mathematical audit.

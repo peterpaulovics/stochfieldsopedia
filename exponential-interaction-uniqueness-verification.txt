@@ -100,3 +100,15 @@ Addendum (11 November 2026, after A7).
 SHA256:
   exponential-interaction-uniqueness.tm  f04f6edc025ca35dd1c3b641e2fcc92a7b78638694ab62d6983cb4f9bc9e7042
   exponential-interaction-uniqueness.pdf a54292ddd4bd04221c0e50af19a95f197860e3ec32388b0dd1c6ec4400d7d5e7
+
+17 December 2026 — Literature review
+Added 5 bibliography entries. Checked the 5 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (pages 37–38). Checked internal HTML links
+and rendered all 2199 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  cc4cfc3a1270c2fbb5d52cf263d17338092463e6fc794e2166f7e2862188bb68  exponential-interaction-uniqueness.tm
+  50b6ba8ec7ac6a134c5a3bc027befbef004a13ccb81d047ed8d890d57c2beaa0  exponential-interaction-uniqueness.pdf

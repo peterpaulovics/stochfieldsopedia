@@ -349,7 +349,11 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-67">56</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-68">58</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-68">58</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-69">58</a>
       </p>
     </div>
     <p>
@@ -7875,7 +7879,38 @@ Y^{\natural})}\), the error <class
         </p>
       </li>
     </ol>
-    <h2 id="auto-68">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-68"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      On a fixed torus, Hoshino, Kawabi and Kusuoka [<a href="#bib-HKK21">HKK21</a>, <a
+      href="#bib-HKK23">HKK23</a>] extended global well-posedness of the parabolic
+      stochastic quantisation equation from the second-moment range to the
+      full subcritical range. Hofstetter and Zeitouni [<a href="#bib-HZ25">HZ25</a>] use
+      the Polchinski flow and the FKG inequality to couple the massive
+      Liouville field to a Gaussian free field on the torus. The difference is
+      nonpositive and H&ouml;lder continuous. Their parameter \(\beta\) is our
+      \(\alpha^2\).
+    </p>
+    <p>
+      Removing the spatial cutoff poses a separate question. Barashkov and
+      Gubinelli [<a href="#bib-BG23">BG23</a>] use convexity and a weak
+      forward&ndash;backward equation to prove uniqueness of the
+      infinite-volume limit and give a variational characterisation throughout
+      the subcritical range. De Vecchi, Gubinelli and Turra [<a href="#bib-DGT22">DGT22</a>]
+      obtain existence along subsequences of tori in this range. Here the
+      bounds on the filtered force are uniform in the volume. They put every
+      periodic limit in the observable class, where uniqueness gives
+      convergence of the whole sequence. Identification with the Dirichlet-box
+      construction of Albeverio and H&oslash;egh-Krohn [<a href="#bib-AHK74">AHK74</a>]
+      remains open.
+    </p>
+    <p>
+      For the Gaussian multiplicative chaos used in the Wick exponential, see
+      Berestycki [<a href="#bib-Ber17">Ber17</a>]. Armstrong and Loher's Lean library [<a
+      href="#bib-AL26">AL26</a>] formalises the construction and moment estimates in
+      Liouville conformal field theory on the sphere, where the free field is
+      pinned on the equator.
+    </p>
+    <h2 id="auto-69">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -8082,6 +8117,69 @@ Y^{\natural})}\), the error <class
             <a id="bib-RV14"></a> R. Rhodes and V. Vargas, <em>Gaussian multiplicative
             chaos and applications: a review</em>, Probab. Surv. 11 (2014),
             315&ndash;392. <a href="https://arxiv.org/abs/1305.6221"><tt>https://arxiv.org/abs/1305.6221</tt></a>
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[AL26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-AL26"></a> S. Armstrong and A. Loher, <em>DOZZ: a Lean 4
+            formalization of the Kupiainen&ndash;Rhodes&ndash;Vargas proof of
+            the DOZZ formula</em>, version 1.0.0, 2026. <a href="https://github.com/scottnarmstrong/DOZZ/tree/5d770d1a6d69fac6dbb63060e8a89861bf3ee330">GitHub:
+            scottnarmstrong/DOZZ</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BG23]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BG23"></a> N. Barashkov and M. Gubinelli, <em>On the variational
+            method for Euclidean quantum fields in infinite volume</em>,
+            Probab. Math. Phys. 4 (2023), 761&ndash;801. <a href="https://arxiv.org/abs/2112.05562">arXiv:2112.05562</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DGT22]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DGT22"></a> F. C. De Vecchi, M. Gubinelli and M. Turra, <em>A
+            singular integration by parts formula for the exponential
+            Euclidean QFT on the plane</em>, preprint, 2022. <a href="https://arxiv.org/abs/2212.05584">arXiv:2212.05584</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[HKK23]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-HKK23"></a> M. Hoshino, H. Kawabi and S. Kusuoka, <em>Stochastic
+            quantization associated with the \(\exp (\Phi)_2\)-quantum field
+            model driven by space-time white noise on the torus in the full
+            \(L^1\)-regime</em>, Probab. Theory Related Fields 185 (2023),
+            391&ndash;447. <a href="https://arxiv.org/abs/2007.08171">arXiv:2007.08171</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[HZ25]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-HZ25"></a> M. Hofstetter and O. Zeitouni, <em>The Liouville model
+            in the \(L^1\) phase: coupling and extreme values</em>, preprint,
+            2025. <a href="https://arxiv.org/abs/2508.15689">arXiv:2508.15689</a>.
           </p>
         </dd>
       </p>

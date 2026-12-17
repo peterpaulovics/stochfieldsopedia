@@ -278,3 +278,9 @@ without Hypothesis 7.2 are proved (its audit A2). Updated: abstract,
 "What is proved and what is imported", the paragraph after Conjecture
 11.16 (the conjecture is now a regularity statement), open items 1 and 3.
 No change to the mathematics of this account.
+
+17 December 2026 — Literature review
+Compares the assumptions on the coupling to a free field, the integrability
+condition and the change of sign for a two-sided interaction. The statements
+and proofs are unchanged. This editorial update does not extend the
+mathematical audit.

@@ -156,3 +156,15 @@ final stop (the TeXmacs convention); the package adds it in the text
 typesetting passes, text stable, no unresolved references; 174 pages.
 8596d8d4c31a8c5623ca02889e8730e2d1492b26dc7b8d890c9e89f15660b3e7  scalar-wilson-fisher.tm
 d9b03e13a55206da0b6b9d12b97d0219e892117410273577c381cebe056a3f41  scalar-wilson-fisher.pdf (not committed)
+
+17 December 2026 — Literature review
+Added 2 bibliography entries. Checked the 5 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (pages 172–174). Checked internal HTML links
+and rendered all 5724 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  c61026db3ca1c46514b297ce415d268ebcf5c9325eb11521e37540c21eb359bd  scalar-wilson-fisher.tm
+  2856c86d65515df2d0574f3f12b4501ffe7e29ad11ff8a90d3a665ddd6faf694  scalar-wilson-fisher.pdf

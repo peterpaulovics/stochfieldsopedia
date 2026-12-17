@@ -87,9 +87,13 @@
     false positive <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-16>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17><vspace|0.2fn>
+    <no-break><pageref|auto-18><vspace|0.2fn>
   </table-of-contents>
 
   <paragraph*|How to read the equations> The
@@ -1437,9 +1441,32 @@
   estimates above distinguish a local obstruction, an additional ultraviolet
   condition on the torus, and a remaining question of spatial fluctuations.
 
+  <section*|Literature review><label|literature-review>
+
+  Which observables suffice to determine the law? For lattice
+  Yang\UMills\UHiggs, Shen, Smith and Zhu<nbsp><cite|SSZ26> derive identities
+  for Wilson loops. The Higgs interaction produces open Wilson lines with
+  scalar fields at their endpoints, so both types of observable enter the
+  recursion. Here we test the joint field in Coulomb gauge against smooth
+  cylinder functions and ask whether a candidate law satisfying the
+  identities must coincide with the law constructed in<nbsp><cite|C>.
+
+  An example of this inverse problem is the planar exponential field. De
+  Vecchi, Gubinelli and Turra<nbsp><cite|DGT22> require control of a coupling
+  to the Gaussian free field in their integration by parts characterisation.
+  Our torus argument uses moment bounds at each scale and an integrable error
+  in the observation drift.
+
+  On expanding cubes, King's boundary conditions enter the correlation
+  inequalities that give the infinite-volume limit<nbsp><cite|K86b>. The
+  local identities alone allow a constant shift of the connection accompanied
+  by a phase change of the scalar. Even a symmetric mixture of opposite
+  shifts can preserve the mean. The Maxwell bound excludes this example,
+  while uniqueness among normalised periodic limits remains open.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|SSZ26>
     <bibitem*|C><label|bib-C><hlink|The three-dimensional Abelian Higgs
     field|abelian-higgs-3d.tm#main>. Covariant links, mass renormalization
     and a joint scale FBSDE. Stochfieldsopedia, 16 December 2026.
@@ -1448,6 +1475,21 @@
     A.<nbsp>Henrot and C.<nbsp>Trombetti, <em|An optimal Poincaré\UWirtinger
     inequality in Gauss space>, Math. Res. Lett. <with|font-series|bold|20>
     (2013), 449\U457.
+
+    <bibitem*|SSZ26><label|bib-SSZ26> H.<nbsp>Shen, S.<nbsp>A.<nbsp>Smith and
+    R.<nbsp>Zhu. <hlink|<em|Makeenko\UMigdal equations for lattice
+    Yang\UMills\UHiggs>|https://doi.org/10.1515/ans-2023-0226>. Adv.
+    Nonlinear Stud. <strong|26> (2026), 1053\U1085.
+    <hlink|arXiv:2512.00570|https://arxiv.org/abs/2512.00570>.
+
+    <bibitem*|DGT22><label|bib-DGT22> F.<nbsp>C.<nbsp>De Vecchi,
+    M.<nbsp>Gubinelli and M.<nbsp>Turra. <em|A singular integration by parts
+    formula for the exponential Euclidean QFT on the plane>.
+    <hlink|arXiv:2212.05584|https://arxiv.org/abs/2212.05584>, 2022.
+
+    <bibitem*|K86b><label|bib-K86b> C.<nbsp>King. <hlink|<em|The U(1) Higgs
+    model. II. The infinite volume limit>|https://doi.org/10.1007/BF01206942>.
+    Commun. Math. Phys. <strong|103> (1986), 323\U349.
   </bib-list>
 </body>
 
@@ -1478,6 +1520,7 @@
     <associate|auto-15|<tuple|5.1|14>>
     <associate|auto-16|<tuple|5.2|15>>
     <associate|auto-17|<tuple|5.4|16>>
+    <associate|auto-18|<tuple|5.4|17>>
     <associate|auto-2|<tuple|1|1>>
     <associate|auto-3|<tuple|2|2>>
     <associate|auto-4|<tuple|2.1|4>>
@@ -1485,9 +1528,12 @@
     <associate|auto-6|<tuple|3.1|5>>
     <associate|auto-7|<tuple|3.3|6>>
     <associate|auto-8|<tuple|3.4|6>>
-    <associate|auto-9|<tuple|3.6|6>>
-    <associate|bib-C|<tuple|C|16>>
-    <associate|bib-PW|<tuple|PW|16>>
+    <associate|auto-9|<tuple|3.6|7>>
+    <associate|bib-C|<tuple|C|17>>
+    <associate|bib-DGT22|<tuple|DGT22|17>>
+    <associate|bib-K86b|<tuple|K86b|17>>
+    <associate|bib-PW|<tuple|PW|17>>
+    <associate|bib-SSZ26|<tuple|SSZ26|17>>
     <associate|blockmean|<tuple|5.3|13>>
     <associate|bridge|<tuple|2.1|2>>
     <associate|budget|<tuple|2.5|3>>
@@ -1506,13 +1552,14 @@
     <associate|gaussian|<tuple|5.4|13>>
     <associate|gaussprobes|<tuple|5.2|14>>
     <associate|interval|<tuple|5.7|15>>
+    <associate|literature-review|<tuple|5.4|16>>
     <associate|maxwell|<tuple|1.2|2>>
     <associate|mom|<tuple|2.4|3>>
     <associate|nonunique|<tuple|4.1|8>>
     <associate|observations|<tuple|2|2>>
     <associate|ord|<tuple|2.1|4>>
     <associate|ordlemma|<tuple|2.3|4>>
-    <associate|poincare|<tuple|3.7|6>>
+    <associate|poincare|<tuple|3.7|7>>
     <associate|prob|<tuple|5.1|12>>
     <associate|reconstruct|<tuple|2.2|3>>
     <associate|residual|<tuple|2.6|3>>
@@ -1553,6 +1600,14 @@
       C
 
       C
+
+      SSZ26
+
+      C
+
+      DGT22
+
+      K86b
     </associate>
     <\associate|toc>
       <with|par-left|<quote|2tab>|How to read the equations
@@ -1621,9 +1676,13 @@
       give a false positive <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-17><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.2fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

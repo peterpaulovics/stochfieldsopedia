@@ -226,7 +226,11 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-31">25</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-32">25</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-32">26</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-33">26</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="ds:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
@@ -3223,7 +3227,38 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
         </p>
       </li>
     </ol>
-    <h2 id="auto-32">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-32"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      Wilson&ndash;It&ocirc; diffusions [<a href="#bib-BCG23">BCG23</a>] describe a field
+      by its evolution in scale. Gubinelli and Meyer [<a href="#bib-GM">GM</a>] use
+      such an evolution to construct the sine&ndash;Gordon law. Here we start
+      with a candidate law and use Gaussian bridges to recover a force
+      martingale. The Dyson&ndash;Schwinger equation identifies its averages
+      against fixed past tests. Terminal selection also requires control of
+      tests that vary with the resolution.
+    </p>
+    <p>
+      Bauerschmidt and Hofstetter [<a href="#bib-BH22">BH22</a>] couple the
+      sine&ndash;Gordon and free fields on the torus for \(\beta^2 < 6 \pi\)
+      in our notation. The restriction \(\beta^2 < 4 \pi\) in our coupling
+      argument comes from multiplying imaginary chaos by a function of the
+      remainder [<a href="#bib-JSW">JSW</a>]. Gubinelli and Paulovics [<a href="#bib-GP26">GP26</a>]
+      construct local observables on the plane for \(\beta^2 < 6 \pi\). For a
+      real vertex charge \(\alpha\) their Wick condition is \(| \alpha \beta |
+      < 4 \pi\). For the sine, the charges \(\pm \beta\) reduce this condition
+      to \(\beta^2 < 4 \pi\).
+    </p>
+    <p>
+      For a finite lattice, Shukla, Jayakumar and Lokhov [<a href="#bib-SJL25">SJL25</a>]
+      use score matching to estimate couplings from samples before and after
+      coarse graining. Here the Fisher condition requires the mean square
+      difference of the smoothed force and its reference to decay over
+      successive scale intervals. At small rescaled coupling it characterizes
+      the law throughout the subcritical range. Whether the mollified
+      Dyson&ndash;Schwinger equation alone gives this decay from \(4 \pi\)
+      onwards remains open.
+    </p>
+    <h2 id="auto-33">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -3283,6 +3318,55 @@ G_{\xi}] =\mathbb{E} [\xi \langle h, F_T \rangle]\), so
           <p>
             <a id="bib-SG"></a> <a href="sine-gordon-full-space.html"><em>The massive sine&ndash;Gordon field in
             full space</em></a>, the companion account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BCG23]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BCG23"></a> I. Bailleul, I. Chevyrev and M. Gubinelli,
+            <em>Wilson&ndash;It&ocirc; diffusions</em>, <a href="https://arxiv.org/abs/2307.11580">arXiv:2307.11580</a>
+            (2023).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BH22]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BH22"></a> R. Bauerschmidt and M. Hofstetter, <a href="https://doi.org/10.1214/21-AOP1537"><em>Maximum
+            and coupling of the sine&ndash;Gordon field</em></a>, Ann. Probab.
+            50 (2022), 455&ndash;508.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[GP26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-GP26"></a> M. Gubinelli and P. Paulovics, <em>Composite local
+            observables of sine&ndash;Gordon via stochastic analysis</em>,
+            preprint, <a href="https://arxiv.org/abs/2611.14296">arXiv:2611.14296</a> (2026).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[SJL25]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-SJL25"></a> S. Shukla, A. Jayakumar and A. Y. Lokhov, <em>Learning
+            of statistical field theories</em>, <a href="https://arxiv.org/abs/2511.09859">arXiv:2511.09859</a>
+            (2025). Julia notebooks for the two-dimensional lattice model in
+            <a href="https://github.com/lanl-ansi/LearningFieldTheories/tree/4e2c310de1589e1e228cf180831596251f4c9db0/2D%20Sine-Gordon">lanl-ansi/LearningFieldTheories</a>.
           </p>
         </dd>
       </p>

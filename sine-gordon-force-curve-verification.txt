@@ -38,3 +38,15 @@ Verification record: sine-gordon-force-curve.tm
 SHA256:
   0e0d5982d0219aa5e08e2574a308c15da2dc1a2506c6cdaf0434eb6f87681da0  sine-gordon-force-curve.tm
   2193c5a7e8828e4a8e1e31309c8f9635ded3d90d9633cc566afa5e1719fe38f1  sine-gordon-force-curve.pdf
+
+17 December 2026 — Literature review
+Added 2 bibliography entries. Checked the 3 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (pages 8–9). Checked internal HTML links
+and rendered all 232 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  8482010db9b1c4fba5dabcef5c911d531637941f431c4e63d548ec1f9609f4b3  sine-gordon-force-curve.tm
+  420f6b278b010999dbffdaa0d2d9572c929f2c87ae9410f145e81639670153fe  sine-gordon-force-curve.pdf

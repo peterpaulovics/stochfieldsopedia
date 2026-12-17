@@ -209,7 +209,7 @@
       </p>
       <p>
         6.3<span style="margin-left: 1em"></span>A common field bound for the whole family <span
-        style="margin-left: 5mm"></span> <a href="#auto-28">67</a>
+        style="margin-left: 5mm"></span> <a href="#auto-28">66</a>
       </p>
       <p>
         6.4<span style="margin-left: 1em"></span>Continuity of the solution map on compact scale
@@ -217,15 +217,15 @@
       </p>
       <p>
         6.5<span style="margin-left: 1em"></span>Passing continuity through the ultraviolet
-        endpoint <span style="margin-left: 5mm"></span> <a href="#auto-30">68</a>
+        endpoint <span style="margin-left: 5mm"></span> <a href="#auto-30">67</a>
       </p>
       <p>
         6.6<span style="margin-left: 1em"></span>Dilation covariance of the field equation <span
-        style="margin-left: 5mm"></span> <a href="#auto-31">68</a>
+        style="margin-left: 5mm"></span> <a href="#auto-31">67</a>
       </p>
       <p>
         6.7<span style="margin-left: 1em"></span>Proof of the field-law scaling limit <span
-        style="margin-left: 5mm"></span> <a href="#auto-32">69</a>
+        style="margin-left: 5mm"></span> <a href="#auto-32">68</a>
       </p>
       <p>
         6.8<span style="margin-left: 1em"></span>What is, and is not, a measure assertion <span
@@ -233,10 +233,14 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">7<span style="margin-left: 1em"></span>Scope</font></b> <span style="margin-left: 5mm"></span>
-        <a href="#auto-34">70</a>
+        <a href="#auto-34">69</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-35">71</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-35">70</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-36">71</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="sec:model"></a>1<span style="margin-left: 1em"></span>The model<span style="margin-left: 1em"></span></h2>
@@ -9612,7 +9616,37 @@ e^{V_{\text{bare}} (\psi)} \mathrm{d} \mu_G
       style="font-style: normal">(<a href="#eq:exact-flow">4.7</a>)</class> through the map <class style="font-style: normal">(<a
       href="#eq:global-map">5.24</a>)</class>.
     </p>
-    <h2 id="auto-35">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-35"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      Giuliani, Mastropietro and Rychkov [<a href="#bib-GMR">GMR</a>] construct a fixed
+      point analytic in the long-range parameter in dimensions one to three.
+      Greenblatt [<a href="#bib-Gre24">Gre24</a>] constructs a fixed point directly for a
+      continuous fermionic Polchinski flow. In four dimensions the local
+      quadratic term with two derivatives has positive scaling exponent
+      \(\sigma\). Its coefficient therefore needs an infrared boundary
+      condition alongside the mass.
+    </p>
+    <p>
+      To pass from interactions to observables, Giuliani, Mastropietro,
+      Rychkov and Scola [<a href="#bib-GMRS25">GMRS25</a>] introduce external sources at
+      fixed ultraviolet cutoff. They find the engineering exponent for the
+      field response and an anomalous exponent for the density response. De
+      Vecchi, Fresta and Gubinelli [<a href="#bib-DFG25">DFG25</a>] construct weakly
+      coupled subcritical fields by a Grassmann forward&ndash;backward
+      equation. Duch's 2026 revision [<a href="#bib-Duch">Duch</a>] obtains cutoff
+      convergence of Schwinger functions for the two-dimensional
+      Gross&ndash;Neveu model. Here the limit concerns dilations of the
+      elementary field. Scaling of composite densities and identification with
+      a Berezin cutoff limit remain separate questions.
+    </p>
+    <p>
+      For a finite check of the signs in the free noise moments, one can
+      evaluate the Pfaffian of the covariance matrix in the order of the test
+      functions. The Python package <tt>pfapack</tt> implements Wimmer's
+      algorithms [<a href="#bib-Wim12">Wim12</a>]. Interchanging two tests reverses the
+      Pfaffian while leaving the determinant unchanged.
+    </p>
+    <h2 id="auto-36">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -9633,8 +9667,8 @@ e^{V_{\text{bare}} (\psi)} \mathrm{d} \mu_G
         <dd>
           <p>
             <a id="bib-Duch"></a>P. Duch, <em>Construction of Gross&ndash;Neveu model
-            using Polchinski flow equation</em>, arXiv:2403.18562v3 (2026
-            revision).
+            using Polchinski flow equation</em>, <a href="https://arxiv.org/abs/2403.18562v3">arXiv:2403.18562v3</a>
+            (2026 revision).
           </p>
         </dd>
       </p>
@@ -9646,7 +9680,60 @@ e^{V_{\text{bare}} (\psi)} \mathrm{d} \mu_G
           <p>
             <a id="bib-GMR"></a>A. Giuliani, V. Mastropietro and S. Rychkov, <em>Gentle
             introduction to rigorous Renormalization Group: a worked fermionic
-            example</em>, JHEP 2021, 026, arXiv:2008.04361v4.
+            example</em>, JHEP 2021, 026, <a href="https://arxiv.org/abs/2008.04361v4">arXiv:2008.04361v4</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Gre24]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Gre24"></a> R. L. Greenblatt, <em>Constructing a
+            weakly-interacting fixed point of the fermionic Polchinski
+            equation</em>, J. Math. Phys. <strong>65</strong> (2024), 112301.
+            <a href="https://arxiv.org/abs/2401.04462">arXiv:2401.04462</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[GMRS25]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-GMRS25"></a> A. Giuliani, V. Mastropietro, S. Rychkov and G. Scola,
+            <em>Non-trivial fixed point of a \(\psi^4_d\) fermionic theory,
+            II. Anomalous exponent and scaling operators</em>, Commun. Math.
+            Phys. <strong>406</strong> (2025), 257. <a href="https://arxiv.org/abs/2404.14904">arXiv:2404.14904</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DFG25]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DFG25"></a> F. C. De Vecchi, L. Fresta and M. Gubinelli, <em>A
+            stochastic analysis of subcritical Euclidean fermionic field
+            theories</em>, Ann. Probab. <strong>53</strong> (2025),
+            906&ndash;966. <a href="https://arxiv.org/abs/2210.15047">arXiv:2210.15047</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Wim12]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Wim12"></a> M. Wimmer, <em>Algorithm 923: Efficient numerical
+            computation of the Pfaffian for dense and banded skew-symmetric
+            matrices</em>, ACM Trans. Math. Softw. <strong>38</strong> (2012),
+            30. <a href="https://arxiv.org/abs/1102.3440">arXiv:1102.3440</a>. Python implementation, <a href="https://github.com/basnijholt/pfapack/tree/v1.1.1">basnijholt/pfapack
+            1.1.1</a>.
           </p>
         </dd>
       </p>

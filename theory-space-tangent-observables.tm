@@ -114,9 +114,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-18><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-19><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19><vspace|0.2fn>
+    <no-break><pageref|auto-20><vspace|0.2fn>
   </table-of-contents>
 
   <section|Introduction><label|ts:sec:intro>
@@ -1363,6 +1367,33 @@
     proved.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  How much can an observation at a given resolution tell us about the
+  coupling? Balasubramanian, Heckman and Maloney<nbsp><cite|BHM15> compare
+  field laws by relative entropy. Its second variation gives the Fisher
+  metric. Floerchinger<nbsp><cite|Flo24> derives this metric and a pair of
+  connections using sources and field expectations as dual coordinates. Here
+  we first restrict the laws to the observations up to a scale <math|s>. The
+  information gained between two scales is the expected increment of the
+  quadratic variation of the tangent martingale.
+
+  Wilson\UItô diffusions<nbsp><cite|BCG23> allow an observable to be
+  specified at every finite scale even when it has no terminal value. The
+  free cosine gives a sharp example. Its metric per unit area grows
+  logarithmically at <math|\<beta\><rsup|2>=4*\<pi\>> and as a power above it
+  (Proposition<nbsp><reference|ts:prop:cos-metric>). The finite-scale
+  response still makes sense in both cases.
+
+  The 2026 preprint of Gubinelli and Paulovics<nbsp><cite|GP26> constructs
+  local insertions in the interacting sine\UGordon model for
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>. Their Wick condition on a vertex
+  of real charge <math|\<alpha\>> is <math|<around|\||\<alpha\>*\<beta\>|\|>\<less\>4*\<pi\>>.
+  For the two charges of the cosine this recovers the first threshold.
+  Identifying the derivative of an interacting family with an integrated
+  insertion requires the additional ultraviolet and large-distance estimates
+  discussed in Section<nbsp><reference|ts:sec:curve>.
+
   <section*|References>
 
   <\bib-list|BHM15>
@@ -1398,6 +1429,20 @@
     <bibitem*|Zam86><label|bib-Zam86> A. B. Zamolodchikov,
     <em|\PIrreversibility\Q of the flux of the renormalization group in a 2D
     field theory>, JETP Lett. 43 (1986), 730\U732.
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
+
+    <bibitem*|Flo24><label|bib-Flo24> S. Floerchinger, <hlink|<em|Functional
+    information geometry of Euclidean quantum
+    fields>|https://doi.org/10.1103/PhysRevD.110.125027>, Phys. Rev. D 110
+    (2024), 125027.
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine\UGordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026).
   </bib-list>
 </body>
 
@@ -1431,6 +1476,7 @@
     <associate|auto-18|<tuple|8|13>>
     <associate|auto-19|<tuple|5|14>>
     <associate|auto-2|<tuple|2|2>>
+    <associate|auto-20|<tuple|5|14>>
     <associate|auto-3|<tuple|1|2>>
     <associate|auto-4|<tuple|3|4>>
     <associate|auto-5|<tuple|4|5>>
@@ -1438,14 +1484,18 @@
     <associate|auto-7|<tuple|6|8>>
     <associate|auto-8|<tuple|2|8>>
     <associate|auto-9|<tuple|3|8>>
+    <associate|bib-BCG23|<tuple|BCG23|14>>
     <associate|bib-BCG26|<tuple|BCG26|14>>
     <associate|bib-BHM15|<tuple|BHM15|14>>
     <associate|bib-CQFT|<tuple|CQFT|14>>
+    <associate|bib-Flo24|<tuple|Flo24|14>>
+    <associate|bib-GP26|<tuple|GP26|14>>
     <associate|bib-JSW|<tuple|JSW|14>>
     <associate|bib-Kut89|<tuple|Kut89|14>>
     <associate|bib-REG|<tuple|REG|14>>
     <associate|bib-SG|<tuple|SG|14>>
     <associate|bib-Zam86|<tuple|Zam86|14>>
+    <associate|literature-review|<tuple|5|14>>
     <associate|ts:def:curve|<tuple|6.1|8>>
     <associate|ts:def:metric|<tuple|4.1|5>>
     <associate|ts:def:obs|<tuple|2.1|3>>
@@ -1535,6 +1585,14 @@
       CQFT
 
       Kut89
+
+      BHM15
+
+      Flo24
+
+      BCG23
+
+      GP26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Introduction>
@@ -1610,9 +1668,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-19><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19><vspace|0.2fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

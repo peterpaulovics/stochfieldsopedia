@@ -205,9 +205,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-40><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-41><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-41><vspace|0.2fn>
+    <no-break><pageref|auto-42><vspace|0.2fn>
   </table-of-contents>
 
   <section|A regularity theory for Euclidean fields><label|rg:sec:results>
@@ -3912,6 +3916,28 @@
     by the Dobrushin\ULanford\URuelle equations.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  In Hairer's reconstruction theorem<nbsp><cite|Hai14>, a coherent family of
+  local approximations determines a unique distribution when the order of
+  approximation is positive. Caravenna and Zambotti<nbsp><cite|CZ20>
+  formulate this result directly in terms of germs. For the dynamical
+  sine\UGordon equation on the two-dimensional torus, Chandra, Hairer and
+  Shen<nbsp><cite|CHS18> exploit cancellations between charges to prove local
+  well-posedness throughout the subcritical range. Here the parameter of the
+  martingale is the resolution of a fixed law. The object reconstructed from
+  its germ is the force of that law.
+
+  A related estimate occurs in Radu's preprint<nbsp><cite|Rad26> on the
+  massive lattice torus. A bound on the Hessian of the renormalised potential
+  at fine scales enters the proof of a logarithmic Sobolev inequality uniform
+  in the mesh, and at small coupling also in the volume. The GitHub
+  draft<nbsp><cite|LSI26> proposes another proof of Proposition<nbsp>2.1 of
+  that preprint via the Polchinski equation. Both arguments start with a
+  prescribed Gibbs measure. For a candidate law on the plane the open step at
+  <math|4*\<pi\>\<leqslant\>\<beta\><rsup|2>\<less\>8*\<pi\>> is to deduce
+  ultraviolet matching from the mollified Dyson\USchwinger equation alone.
+
   <section*|References>
 
   <\bib-list|BCG26>
@@ -3953,6 +3979,19 @@
     <bibitem*|SG><label|bib-SG> <hlink|<em|The massive sine\UGordon field in
     full space>|sine-gordon-full-space.tm>, the companion account of this
     collection.
+
+    <bibitem*|CHS18><label|bib-CHS18> A. Chandra, M. Hairer and H. Shen,
+    <em|The dynamical sine\UGordon model in the full subcritical regime>,
+    <hlink|arXiv:1808.02594|https://arxiv.org/abs/1808.02594> (2018).
+
+    <bibitem*|Rad26><label|bib-Rad26> A. F. Radu, <em|Log-Sobolev inequality
+    for the sine\UGordon model in the subcritical regime>, preprint,
+    <hlink|arXiv:2611.01403v2|https://arxiv.org/abs/2611.01403v2> (2026).
+
+    <bibitem*|LSI26><label|bib-LSI26> <em|Estimates on the renormalised
+    potential for the sine\UGordon model>, unverified draft,
+    <hlink|bauerscr/sg-slop, lsisg.tex|https://github.com/bauerscr/sg-slop/blob/093b3ca05ac20f2340afabb18c821b264213b334/lsisg.tex>,
+    16 December 2026.
   </bib-list>
 </body>
 
@@ -3976,7 +4015,7 @@
   <\collection>
     <associate|auto-1|<tuple|1|2>>
     <associate|auto-10|<tuple|6|8>>
-    <associate|auto-11|<tuple|5|8>>
+    <associate|auto-11|<tuple|5|9>>
     <associate|auto-12|<tuple|7|9>>
     <associate|auto-13|<tuple|6|10>>
     <associate|auto-14|<tuple|8|10>>
@@ -4010,20 +4049,25 @@
     <associate|auto-4|<tuple|3|5>>
     <associate|auto-40|<tuple|15|34>>
     <associate|auto-41|<tuple|3|34>>
+    <associate|auto-42|<tuple|3|35>>
     <associate|auto-5|<tuple|2|5>>
     <associate|auto-6|<tuple|3|5>>
     <associate|auto-7|<tuple|4|6>>
     <associate|auto-8|<tuple|4|6>>
     <associate|auto-9|<tuple|5|8>>
-    <associate|bib-BCD11|<tuple|BCD11|34>>
-    <associate|bib-BCG26|<tuple|BCG26|34>>
-    <associate|bib-CZ20|<tuple|CZ20|34>>
+    <associate|bib-BCD11|<tuple|BCD11|35>>
+    <associate|bib-BCG26|<tuple|BCG26|35>>
+    <associate|bib-CHS18|<tuple|CHS18|35>>
+    <associate|bib-CZ20|<tuple|CZ20|35>>
     <associate|bib-DPD03|<tuple|DPD03|35>>
     <associate|bib-Fol85|<tuple|Fol85|35>>
     <associate|bib-GM|<tuple|GM|35>>
     <associate|bib-Hai14|<tuple|Hai14|35>>
     <associate|bib-JSW|<tuple|JSW|35>>
+    <associate|bib-LSI26|<tuple|LSI26|35>>
+    <associate|bib-Rad26|<tuple|Rad26|35>>
     <associate|bib-SG|<tuple|SG|35>>
+    <associate|literature-review|<tuple|3|34>>
     <associate|rg:cor:bare|<tuple|9.4|23>>
     <associate|rg:cor:characterization|<tuple|11.2|25>>
     <associate|rg:cor:matching|<tuple|11.3|25>>
@@ -4034,7 +4078,7 @@
     <associate|rg:def:germ|<tuple|6.1|10>>
     <associate|rg:def:matching|<tuple|8.3|18>>
     <associate|rg:eq:DA|<tuple|6.4|13>>
-    <associate|rg:eq:DS|<tuple|5.1|8>>
+    <associate|rg:eq:DS|<tuple|5.1|9>>
     <associate|rg:eq:DSU|<tuple|8.3|20>>
     <associate|rg:eq:DU-local|<tuple|6.5|13>>
     <associate|rg:eq:R|<tuple|7.1|15>>
@@ -4064,7 +4108,7 @@
     <associate|rg:eq:terminal-any|<tuple|5.3|9>>
     <associate|rg:eq:tg|<tuple|14.1|31>>
     <associate|rg:hyp:B|<tuple|8.6|20>>
-    <associate|rg:hyp:DS|<tuple|5.1|8>>
+    <associate|rg:hyp:DS|<tuple|5.1|9>>
     <associate|rg:hyp:DSU|<tuple|8.5|20>>
     <associate|rg:hyp:F|<tuple|10.1|23>>
     <associate|rg:hyp:H|<tuple|9.1|21>>
@@ -4107,7 +4151,7 @@
     <associate|rg:sec:renorm|<tuple|8.3|19>>
     <associate|rg:sec:results|<tuple|1|2>>
     <associate|rg:sec:scale|<tuple|13|29>>
-    <associate|rg:sec:terminal|<tuple|5|8>>
+    <associate|rg:sec:terminal|<tuple|5|9>>
     <associate|rg:sec:torus|<tuple|12|28>>
     <associate|rg:sec:uniqueness|<tuple|11|24>>
     <associate|rg:thm:below|<tuple|9.3|22>>
@@ -4152,6 +4196,16 @@
       DPD03
 
       JSW
+
+      Hai14
+
+      CZ20
+
+      CHS18
+
+      Rad26
+
+      LSI26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>A
@@ -4324,9 +4378,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-40><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-41><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-41><vspace|0.2fn>
+      <no-break><pageref|auto-42><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -142,7 +142,7 @@
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
         <b><font color="#8c1c13">5<span style="margin-left: 1em"></span>The Dyson&ndash;Schwinger
-        equation in the observables</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">8</a>
+        equation in the observables</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-11">9</a>
       </p>
       <p>
         From the approximate equation to the exact one <span style="margin-left: 5mm"></span> <a
@@ -252,7 +252,11 @@
         <span style="margin-left: 5mm"></span> <a href="#auto-40">34</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-41">34</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-41">34</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-42">35</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="rg:sec:results"></a>1<span style="margin-left: 1em"></span>A regularity theory for Euclidean
@@ -4320,7 +4324,31 @@ v_u \rangle -\mathbb{E} \int k^2 / \omega
         </p>
       </li>
     </ol>
-    <h2 id="auto-41">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-41"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      In Hairer's reconstruction theorem [<a href="#bib-Hai14">Hai14</a>], a coherent
+      family of local approximations determines a unique distribution when the
+      order of approximation is positive. Caravenna and Zambotti [<a href="#bib-CZ20">CZ20</a>]
+      formulate this result directly in terms of germs. For the dynamical
+      sine&ndash;Gordon equation on the two-dimensional torus, Chandra, Hairer
+      and Shen [<a href="#bib-CHS18">CHS18</a>] exploit cancellations between charges to
+      prove local well-posedness throughout the subcritical range. Here the
+      parameter of the martingale is the resolution of a fixed law. The object
+      reconstructed from its germ is the force of that law.
+    </p>
+    <p>
+      A related estimate occurs in Radu's preprint [<a href="#bib-Rad26">Rad26</a>] on the
+      massive lattice torus. A bound on the Hessian of the renormalised
+      potential at fine scales enters the proof of a logarithmic Sobolev
+      inequality uniform in the mesh, and at small coupling also in the
+      volume. The GitHub draft [<a href="#bib-LSI26">LSI26</a>] proposes another proof of
+      Proposition 2.1 of that preprint via the Polchinski equation. Both
+      arguments start with a prescribed Gibbs measure. For a candidate law on
+      the plane the open step at \(4 \pi \leqslant \beta^2 < 8 \pi\) is to
+      deduce ultraviolet matching from the mollified Dyson&ndash;Schwinger
+      equation alone.
+    </p>
+    <h2 id="auto-42">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -4427,6 +4455,42 @@ v_u \rangle -\mathbb{E} \int k^2 / \omega
           <p>
             <a id="bib-SG"></a> <a href="sine-gordon-full-space.html"><em>The massive sine&ndash;Gordon field in
             full space</em></a>, the companion account of this collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[CHS18]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-CHS18"></a> A. Chandra, M. Hairer and H. Shen, <em>The dynamical
+            sine&ndash;Gordon model in the full subcritical regime</em>, <a
+            href="https://arxiv.org/abs/1808.02594">arXiv:1808.02594</a> (2018).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[Rad26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-Rad26"></a> A. F. Radu, <em>Log-Sobolev inequality for the
+            sine&ndash;Gordon model in the subcritical regime</em>, preprint,
+            <a href="https://arxiv.org/abs/2611.01403v2">arXiv:2611.01403v2</a> (2026).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[LSI26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-LSI26"></a> <em>Estimates on the renormalised potential for the
+            sine&ndash;Gordon model</em>, unverified draft, <a href="https://github.com/bauerscr/sg-slop/blob/093b3ca05ac20f2340afabb18c821b264213b334/lsisg.tex">bauerscr/sg-slop,
+            lsisg.tex</a>, 16 December 2026.
           </p>
         </dd>
       </p>

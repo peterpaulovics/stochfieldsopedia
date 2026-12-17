@@ -142,9 +142,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-28>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29><vspace|0.2fn>
+    <no-break><pageref|auto-30><vspace|0.2fn>
   </table-of-contents>
 
   <section|The projected covariance and the mechanism of escape><label|model>
@@ -1747,9 +1751,32 @@
   fixed-time Fourier tails in negative Sobolev norms, or convergence of the
   renormalized nonlinear products.
 
+  <section*|Literature review><label|literature-review>
+
+  The diamagnetic inequalities of Brydges, Fröhlich and
+  Seiler<nbsp><cite|BFS79> control the effect of coupling lattice matter to a
+  gauge field. For a two-dimensional Villain lattice, Chandra and
+  Chevyrev<nbsp><cite|CC24> expand the scalar integral in loops and obtain
+  bounds on the gauge marginal uniform in the mesh. He<nbsp><cite|He26>
+  adapts this quantitative estimate to control low frequencies as the volume
+  grows. These arguments use the way the link phases enter the scalar
+  integral.
+
+  The order of operations also matters for continuum regularisations. In two
+  dimensions Barashkov and coauthors<nbsp><cite|BCCKM26> truncate a
+  stochastic integral of resolvents of a shifted covariant Laplacian. Here we
+  apply an ordinary Fourier projection after inverting the magnetic operator.
+  A change of phase can carry a scalar mode outside the retained ball even
+  when its covariant kinetic energy is small.
+
+  The threshold in this account concerns escape of the connection at the
+  cutoff scale for this particular projection. Below the threshold and at
+  equality, the estimate still allows growth on smaller scales. It gives no
+  phase boundary for the covariant lattice model.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|BCCKM26>
     <bibitem*|BG><label|bib-BG>S. Boldt and B. Güneysu, <hlink|Feynman\UKac
     formula for perturbations of order <math|\<leqslant\>1>, and
     noncommutative geometry|https://doi.org/10.1007/s40072-022-00269-3>,
@@ -1760,6 +1787,25 @@
     <hlink|A priori estimates, UV stability and the limiting
     FBSDE|https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_7.html>,
     SISSA Lectures<nbsp>4 and 7, 2026.
+
+    <bibitem*|BFS79><label|bib-BFS79> D.<nbsp>C.<nbsp>Brydges,
+    J.<nbsp>Fröhlich and E.<nbsp>Seiler. <hlink|<em|On the construction of
+    quantized gauge fields. I. General results>|https://doi.org/10.1016/0003-4916(79)90098-8>.
+    Ann. Phys. <strong|121> (1979), 227\U284.
+
+    <bibitem*|CC24><label|bib-CC24> A.<nbsp>Chandra and I.<nbsp>Chevyrev.
+    <hlink|<em|Gauge field marginal of an Abelian Higgs
+    model>|https://doi.org/10.1007/s00220-024-05008-4>. Commun. Math. Phys.
+    <strong|405> (2024), article<nbsp>143.
+
+    <bibitem*|He26><label|bib-He26> Z.<nbsp>He. <em|An FBSDE approach to the
+    two-dimensional Abelian-Higgs model>. Preprint,
+    <hlink|arXiv:2611.16875|https://arxiv.org/abs/2611.16875>, 2026.
+
+    <bibitem*|BCCKM26><label|bib-BCCKM26> N.<nbsp>Barashkov, A.<nbsp>Chandra,
+    I.<nbsp>Chevyrev, A.<nbsp>Koller and A.<nbsp>Mohamed. <em|A variational
+    approach for the 2D Abelian Yang\UMills\UHiggs measure>. Preprint,
+    <hlink|arXiv:2609.21972|https://arxiv.org/abs/2609.21972>, 2026.
   </bib-list>
 </body>
 
@@ -1806,6 +1852,7 @@
     <associate|auto-28|<tuple|14.6|18>>
     <associate|auto-29|<tuple|14.6|18>>
     <associate|auto-3|<tuple|1.2|2>>
+    <associate|auto-30|<tuple|14.6|19>>
     <associate|auto-4|<tuple|2|3>>
     <associate|auto-5|<tuple|3|4>>
     <associate|auto-6|<tuple|4|5>>
@@ -1813,8 +1860,12 @@
     <associate|auto-8|<tuple|5.3|7>>
     <associate|auto-9|<tuple|6|8>>
     <associate|baseline|<tuple|12.4|14>>
-    <associate|bib-BG|<tuple|BG|18>>
-    <associate|bib-G|<tuple|G|18>>
+    <associate|bib-BCCKM26|<tuple|BCCKM26|19>>
+    <associate|bib-BFS79|<tuple|BFS79|19>>
+    <associate|bib-BG|<tuple|BG|19>>
+    <associate|bib-CC24|<tuple|CC24|19>>
+    <associate|bib-G|<tuple|G|19>>
+    <associate|bib-He26|<tuple|He26|19>>
     <associate|block|<tuple|2.2|3>>
     <associate|bound|<tuple|11.2|12>>
     <associate|clip|<tuple|9.1|10>>
@@ -1836,6 +1887,7 @@
     <associate|large|<tuple|3.2|5>>
     <associate|largeA|<tuple|6.1|8>>
     <associate|law|<tuple|1.1|2>>
+    <associate|literature-review|<tuple|14.6|18>>
     <associate|lower|<tuple|3.2|5>>
     <associate|main|<tuple|7.1|9>>
     <associate|mass|<tuple|1.2|2>>
@@ -1873,6 +1925,14 @@
       G
 
       BG
+
+      BFS79
+
+      CC24
+
+      He26
+
+      BCCKM26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
@@ -1999,9 +2059,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.2fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

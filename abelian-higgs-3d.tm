@@ -426,9 +426,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-95>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-96><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-96><vspace|0.2fn>
+    <no-break><pageref|auto-97><vspace|0.2fn>
   </table-of-contents>
 
   <section|Statement and structure of the proof><label|sec:main>
@@ -11046,9 +11050,33 @@
     specification of the bare numbers in this convention.
   </proof>
 
-  <new-page*><section*|References>
+  <new-page*><section*|Literature review><label|literature-review>
 
-  <\bib-list|99>
+  King<nbsp><cite|K86a|K86b> used convergence of the effective action to take
+  the continuum limit in a fixed periodic volume. For the infinite-volume
+  limit he used correlation inequalities on cubes with Neumann conditions on
+  the connection and Dirichlet conditions on the scalar. Here we retain
+  periodic boundary conditions as the volume grows, fix the constant mode of
+  the connection and obtain accumulation laws of the joint field in Coulomb
+  gauge. Uniqueness of this full-space limit remains open.
+
+  Chandra, Chevyrev, Hairer and Shen<nbsp><cite|CCHS24> constructed a local
+  Langevin evolution on gauge orbits in three dimensions. Chevyrev and
+  Shen<nbsp><cite|CS26> proved that gauge covariance selects the Yang\UMills
+  mass counterterm for that evolution. Here the stochastic parameter measures
+  resolution. We tune the scalar mass of a lattice law with exact link phases
+  and recover the law at the endpoint of the observation.
+
+  Goldstein and Guevara's project<nbsp><cite|GG26> revisits King's
+  construction and studies the Osterwalder\USchrader axioms for curvature
+  observables. The authors flag the manuscripts as largely AI-generated and
+  under revision. The accompanying Lean development treats the Higgs-phase
+  Villain model in unitary gauge. It covers the rotations of the cube.
+  Invariance under arbitrary rotations remains to be formalised.
+
+  <section*|References>
+
+  <\bib-list|CCHS24>
     <bibitem*|G><label|bib-G>M.<nbsp>Gubinelli, <em|A Constructive
     Introduction to Quantum Field Theory>, SISSA lectures, November 2026.
     <hlink|Lecture 4, Forward\Ubackward equations|https://mgubi.org/docs/teaching/sissa-2026/cqft_lecture_4.html>,
@@ -11093,6 +11121,31 @@
     <bibitem*|AH><label|bib-AH><em|The three-dimensional full-space Abelian
     Higgs problem>. Working notes on magnetic propagation and the mass
     calculation, equations (86)\U(95).
+
+    <bibitem*|K86a><label|bib-K86a> C.<nbsp>King. <hlink|<em|The U(1) Higgs
+    model. I. The continuum limit>|https://doi.org/10.1007/BF01221651>.
+    Commun. Math. Phys. <strong|102> (1986), 649\U677.
+
+    <bibitem*|K86b><label|bib-K86b> C.<nbsp>King. <hlink|<em|The U(1) Higgs
+    model. II. The infinite volume limit>|https://doi.org/10.1007/BF01206942>.
+    Commun. Math. Phys. <strong|103> (1986), 323\U349.
+
+    <bibitem*|CCHS24><label|bib-CCHS24> A.<nbsp>Chandra, I.<nbsp>Chevyrev,
+    M.<nbsp>Hairer and H.<nbsp>Shen. <hlink|<em|Stochastic quantisation of
+    Yang\UMills\UHiggs in 3D>|https://doi.org/10.1007/s00222-024-01264-2>.
+    Invent. Math. <strong|237> (2024), 541\U696.
+
+    <bibitem*|CS26><label|bib-CS26> I.<nbsp>Chevyrev and H.<nbsp>Shen.
+    <hlink|<em|Uniqueness of gauge covariant renormalisation of stochastic 3D
+    Yang\UMills\UHiggs>|https://doi.org/10.1007/s00205-025-02163-3>. Arch.
+    Ration. Mech. Anal. <strong|250> (2026), article<nbsp>11.
+
+    <bibitem*|GG26><label|bib-GG26> M.<nbsp>Goldstein and A.<nbsp>Guevara.
+    <hlink|<em|Existence of scalar QED>|https://github.com/marikgoldstein/scalar-qed-existence>.
+    GitHub, <hlink|HiggsOS at c044af7|https://github.com/marikgoldstein/scalar-qed-existence/tree/c044af76283dea1c25e73384d60150d367a8a832/Lean-proof-code>,
+    26 November 2026. Project preprints on the <hlink|Coulomb
+    phase|https://hexagonmath.org/2611.00369v2> and the <hlink|Higgs
+    phase|https://hexagonmath.org/2611.00321v2>, Hexagon, 2026.
   </bib-list>
 </body>
 
@@ -11115,7 +11168,7 @@
 <\references>
   <\collection>
     <associate|actualpost|<tuple|21.1|99>>
-    <associate|altmass|<tuple|A.3|123>>
+    <associate|altmass|<tuple|A.3|122>>
     <associate|auto-1|<tuple|1|2>>
     <associate|auto-10|<tuple|3.2|8>>
     <associate|auto-11|<tuple|4|9>>
@@ -11176,68 +11229,74 @@
     <associate|auto-61|<tuple|17.9|72>>
     <associate|auto-62|<tuple|17.12|73>>
     <associate|auto-63|<tuple|17.2|74>>
-    <associate|auto-64|<tuple|17.15|75>>
+    <associate|auto-64|<tuple|17.15|74>>
     <associate|auto-65|<tuple|17.17|75>>
     <associate|auto-66|<tuple|17.19|76>>
-    <associate|auto-67|<tuple|17.3|78>>
+    <associate|auto-67|<tuple|17.3|77>>
     <associate|auto-68|<tuple|17.4|80>>
     <associate|auto-69|<tuple|18|81>>
     <associate|auto-7|<tuple|2|6>>
     <associate|auto-70|<tuple|19|85>>
     <associate|auto-71|<tuple|19.1|85>>
-    <associate|auto-72|<tuple|19.5|88>>
-    <associate|auto-73|<tuple|19.7|89>>
+    <associate|auto-72|<tuple|19.5|87>>
+    <associate|auto-73|<tuple|19.7|88>>
     <associate|auto-74|<tuple|20|89>>
-    <associate|auto-75|<tuple|20.1|90>>
-    <associate|auto-76|<tuple|20.2|92>>
+    <associate|auto-75|<tuple|20.1|89>>
+    <associate|auto-76|<tuple|20.2|91>>
     <associate|auto-77|<tuple|20.3|93>>
-    <associate|auto-78|<tuple|20.4|95>>
-    <associate|auto-79|<tuple|20.5|98>>
+    <associate|auto-78|<tuple|20.4|94>>
+    <associate|auto-79|<tuple|20.5|97>>
     <associate|auto-8|<tuple|3|7>>
-    <associate|auto-80|<tuple|21|99>>
-    <associate|auto-81|<tuple|22|103>>
+    <associate|auto-80|<tuple|21|98>>
+    <associate|auto-81|<tuple|22|102>>
     <associate|auto-82|<tuple|22.1|103>>
-    <associate|auto-83|<tuple|22.2|106>>
-    <associate|auto-84|<tuple|22.3|108>>
-    <associate|auto-85|<tuple|23|109>>
-    <associate|auto-86|<tuple|23.1|109>>
-    <associate|auto-87|<tuple|23.2|111>>
-    <associate|auto-88|<tuple|23.3|114>>
-    <associate|auto-89|<tuple|23.4|115>>
+    <associate|auto-83|<tuple|22.2|105>>
+    <associate|auto-84|<tuple|22.3|107>>
+    <associate|auto-85|<tuple|23|108>>
+    <associate|auto-86|<tuple|23.1|108>>
+    <associate|auto-87|<tuple|23.2|110>>
+    <associate|auto-88|<tuple|23.3|113>>
+    <associate|auto-89|<tuple|23.4|114>>
     <associate|auto-9|<tuple|3.1|7>>
-    <associate|auto-90|<tuple|23.13|118>>
-    <associate|auto-91|<tuple|A|119>>
-    <associate|auto-92|<tuple|A.1|119>>
-    <associate|auto-93|<tuple|A.1|120>>
-    <associate|auto-94|<tuple|A.3|121>>
-    <associate|auto-95|<tuple|A.4|121>>
-    <associate|auto-96|<tuple|A.8|125>>
+    <associate|auto-90|<tuple|23.13|117>>
+    <associate|auto-91|<tuple|A|118>>
+    <associate|auto-92|<tuple|A.1|118>>
+    <associate|auto-93|<tuple|A.1|119>>
+    <associate|auto-94|<tuple|A.3|120>>
+    <associate|auto-95|<tuple|A.4|120>>
+    <associate|auto-96|<tuple|A.8|124>>
+    <associate|auto-97|<tuple|A.8|124>>
     <associate|back|<tuple|12.3|36>>
     <associate|band|<tuple|3.7|9>>
     <associate|basic|<tuple|2.1|6>>
-    <associate|bib-AH|<tuple|AH|125>>
-    <associate|bib-CC|<tuple|CC|125>>
-    <associate|bib-FC|<tuple|FC|125>>
-    <associate|bib-G|<tuple|G|125>>
-    <associate|bib-He|<tuple|He|125>>
-    <associate|bib-L|<tuple|L|125>>
-    <associate|bib-MT|<tuple|MT|125>>
-    <associate|bib-Q|<tuple|Q|125>>
-    <associate|bib-SG|<tuple|SG|125>>
-    <associate|bib-SI|<tuple|SI|125>>
+    <associate|bib-AH|<tuple|AH|124>>
+    <associate|bib-CC|<tuple|CC|124>>
+    <associate|bib-CCHS24|<tuple|CCHS24|124>>
+    <associate|bib-CS26|<tuple|CS26|124>>
+    <associate|bib-FC|<tuple|FC|124>>
+    <associate|bib-G|<tuple|G|124>>
+    <associate|bib-GG26|<tuple|GG26|125>>
+    <associate|bib-He|<tuple|He|124>>
+    <associate|bib-K86a|<tuple|K86a|124>>
+    <associate|bib-K86b|<tuple|K86b|124>>
+    <associate|bib-L|<tuple|L|124>>
+    <associate|bib-MT|<tuple|MT|124>>
+    <associate|bib-Q|<tuple|Q|124>>
+    <associate|bib-SG|<tuple|SG|124>>
+    <associate|bib-SI|<tuple|SI|124>>
     <associate|blip|<tuple|17.8|71>>
     <associate|blocal|<tuple|17.9|71>>
     <associate|blockcost|<tuple|20.9|95>>
     <associate|blockentropy|<tuple|20.6|93>>
     <associate|blocklaw|<tuple|20.3|93>>
-    <associate|blockloss|<tuple|20.8|95>>
-    <associate|blockprediction|<tuple|20.7|95>>
+    <associate|blockloss|<tuple|20.8|94>>
+    <associate|blockprediction|<tuple|20.7|94>>
     <associate|blocks|<tuple|9.3|23>>
-    <associate|blocktransfer|<tuple|22.5|106>>
-    <associate|blocktrial|<tuple|20.12|96>>
+    <associate|blocktransfer|<tuple|22.5|105>>
+    <associate|blocktrial|<tuple|20.12|95>>
     <associate|brackettail|<tuple|12.9|37>>
     <associate|bridge|<tuple|3.4|8>>
-    <associate|bubble|<tuple|A.4|121>>
+    <associate|bubble|<tuple|A.4|120>>
     <associate|cap|<tuple|7.1|16>>
     <associate|capder|<tuple|8.3|18>>
     <associate|capdot|<tuple|8.5|19>>
@@ -11245,14 +11304,14 @@
     <associate|channel|<tuple|12.2|35>>
     <associate|chaos4|<tuple|15.5|59>>
     <associate|char|<tuple|18.2|82>>
-    <associate|clock|<tuple|20.1|90>>
-    <associate|clockbounds|<tuple|20.1|90>>
-    <associate|clockcontrol|<tuple|20.2|90>>
+    <associate|clock|<tuple|20.1|89>>
+    <associate|clockbounds|<tuple|20.1|89>>
+    <associate|clockcontrol|<tuple|20.2|89>>
     <associate|close|<tuple|8.2|20>>
     <associate|closed|<tuple|8.7|20>>
     <associate|coarse|<tuple|10.4|25>>
     <associate|collarclose|<tuple|17.21|77>>
-    <associate|collartail|<tuple|17.20|77>>
+    <associate|collartail|<tuple|17.20|76>>
     <associate|commutator|<tuple|15.10|62>>
     <associate|condeq|<tuple|12.21|44>>
     <associate|conditional|<tuple|12.20|44>>
@@ -11264,17 +11323,17 @@
     <associate|def|<tuple|8.1|18>>
     <associate|defP|<tuple|4.8|13>>
     <associate|defect|<tuple|8.1|18>>
-    <associate|denscost|<tuple|18.4|83>>
+    <associate|denscost|<tuple|18.4|82>>
     <associate|densities|<tuple|18.1|81>>
-    <associate|densityibp|<tuple|18.3|83>>
+    <associate|densityibp|<tuple|18.3|82>>
     <associate|dilation|<tuple|17.3|74>>
     <associate|dilcost|<tuple|17.19|76>>
-    <associate|dildrift|<tuple|17.16|75>>
+    <associate|dildrift|<tuple|17.16|74>>
     <associate|dilerr|<tuple|17.17|75>>
     <associate|diltest|<tuple|17.15|74>>
     <associate|drift|<tuple|9.1|21>>
     <associate|driftcompare|<tuple|19.7|88>>
-    <associate|driftstrong|<tuple|20.5|93>>
+    <associate|driftstrong|<tuple|20.5|92>>
     <associate|ds|<tuple|3.6|8>>
     <associate|dsend|<tuple|11.2|34>>
     <associate|ell|<tuple|7.5|17>>
@@ -11284,57 +11343,58 @@
     <associate|exhaust|<tuple|12.1|39>>
     <associate|explicit|<tuple|10.1|24>>
     <associate|explicitbound|<tuple|10.2|25>>
-    <associate|explicitmass|<tuple|A.1|119>>
+    <associate|explicitmass|<tuple|A.1|118>>
     <associate|explicitoutput|<tuple|16.13|68>>
     <associate|forward|<tuple|9.1|21>>
     <associate|four|<tuple|13.4|46>>
-    <associate|fourintegrals|<tuple|A.2|120>>
-    <associate|fourmass|<tuple|A.3|120>>
+    <associate|fourintegrals|<tuple|A.2|119>>
+    <associate|fourmass|<tuple|A.3|119>>
     <associate|fourth|<tuple|13.1|46>>
-    <associate|freshcost|<tuple|23.11|117>>
-    <associate|freshinverse|<tuple|23.12|117>>
+    <associate|freshcost|<tuple|23.11|116>>
+    <associate|freshinverse|<tuple|23.12|116>>
     <associate|fullerror|<tuple|12.4|36>>
     <associate|fullfbsde|<tuple|12.6|37>>
     <associate|fullfield|<tuple|12.5|36>>
     <associate|gain|<tuple|15.1|57>>
     <associate|gauss|<tuple|2.2|6>>
-    <associate|germ|<tuple|17.4|79>>
+    <associate|germ|<tuple|17.4|78>>
     <associate|germid|<tuple|17.1|69>>
     <associate|germtest|<tuple|17.22|79>>
     <associate|gradient|<tuple|7.4|17>>
     <associate|gres|<tuple|6.2|15>>
-    <associate|growbracket|<tuple|19.2|86>>
+    <associate|growbracket|<tuple|19.2|85>>
     <associate|growcoef|<tuple|19.3|86>>
     <associate|growing|<tuple|19.1|85>>
     <associate|growprior|<tuple|19.1|85>>
-    <associate|growremainder|<tuple|19.5|87>>
+    <associate|growremainder|<tuple|19.5|86>>
     <associate|growth|<tuple|15.8|61>>
-    <associate|hiddenmark|<tuple|22.7|107>>
-    <associate|highaccuracy|<tuple|18.1|82>>
+    <associate|hiddenmark|<tuple|22.7|106>>
+    <associate|highaccuracy|<tuple|18.1|81>>
     <associate|hj|<tuple|6.3|15>>
     <associate|infGauss|<tuple|12.1|35>>
     <associate|inner|<tuple|8.6|19>>
     <associate|intfield|<tuple|12.12|41>>
-    <associate|invactive|<tuple|21.2|100>>
-    <associate|inversebound|<tuple|23.3|112>>
+    <associate|invactive|<tuple|21.2|99>>
+    <associate|inversebound|<tuple|23.3|111>>
     <associate|joint|<tuple|3.3|8>>
     <associate|kato|<tuple|6.1|15>>
     <associate|kern|<tuple|3.1|9>>
     <associate|kernelwasser|<tuple|17.3|70>>
     <associate|lastcontrol|<tuple|17.13|73>>
-    <associate|laterP|<tuple|21.5|102>>
-    <associate|laterscale|<tuple|21.6|102>>
+    <associate|laterP|<tuple|21.5|101>>
+    <associate|laterscale|<tuple|21.6|101>>
     <associate|law|<tuple|2.1|6>>
-    <associate|linearbound|<tuple|23.1|109>>
+    <associate|linearbound|<tuple|23.1|108>>
+    <associate|literature-review|<tuple|A.8|124>>
     <associate|localDS|<tuple|12.3|43>>
-    <associate|localdrift|<tuple|20.2|93>>
+    <associate|localdrift|<tuple|20.2|92>>
     <associate|localforce|<tuple|16.1|63>>
     <associate|localmass|<tuple|18.8|84>>
     <associate|localreference|<tuple|17.4|70>>
-    <associate|localtransition|<tuple|17.2|71>>
-    <associate|localtv|<tuple|17.5|71>>
+    <associate|localtransition|<tuple|17.2|70>>
+    <associate|localtv|<tuple|17.5|70>>
     <associate|localtv2|<tuple|17.7|71>>
-    <associate|log|<tuple|A.1|119>>
+    <associate|log|<tuple|A.1|118>>
     <associate|loop|<tuple|4.2|10>>
     <associate|lowcurrent|<tuple|13.12|49>>
     <associate|lowtail|<tuple|9.4|23>>
@@ -11343,23 +11403,23 @@
     <associate|main|<tuple|1.1|3>>
     <associate|mass|<tuple|4.4|10>>
     <associate|masschange|<tuple|14.6|53>>
-    <associate|massestimate|<tuple|18.6|84>>
-    <associate|massmodulus|<tuple|A.8|123>>
+    <associate|massestimate|<tuple|18.6|83>>
+    <associate|massmodulus|<tuple|A.8|122>>
     <associate|massoutput|<tuple|18.7|84>>
-    <associate|massrate|<tuple|A.2|122>>
-    <associate|masssample|<tuple|18.5|84>>
-    <associate|massstat|<tuple|18.2|84>>
+    <associate|massrate|<tuple|A.2|121>>
+    <associate|masssample|<tuple|18.5|83>>
+    <associate|massstat|<tuple|18.2|83>>
     <associate|match|<tuple|4.3|10>>
     <associate|meshdual|<tuple|12.14|41>>
     <associate|mixed|<tuple|12.7|37>>
     <associate|mixed3|<tuple|13.3|46>>
     <associate|monomial|<tuple|4.7|13>>
     <associate|nelson|<tuple|3.5|8>>
-    <associate|newbridge|<tuple|23.4|112>>
+    <associate|newbridge|<tuple|23.4|111>>
     <associate|noise|<tuple|3.9|9>>
-    <associate|noiseform|<tuple|23.8|115>>
+    <associate|noiseform|<tuple|23.8|114>>
     <associate|normal|<tuple|11.2|34>>
-    <associate|obscov|<tuple|23.4|115>>
+    <associate|obscov|<tuple|23.4|114>>
     <associate|one|<tuple|4.6|13>>
     <associate|op|<tuple|15.6|60>>
     <associate|operator|<tuple|15.3|60>>
@@ -11378,31 +11438,31 @@
     <associate|outputmatch|<tuple|16.7|64>>
     <associate|outweak|<tuple|16.12|66>>
     <associate|path|<tuple|10.3|27>>
-    <associate|phasepressure|<tuple|22.8|108>>
+    <associate|phasepressure|<tuple|22.8|107>>
     <associate|pinned|<tuple|12.2|41>>
     <associate|pinnedF|<tuple|12.11|41>>
     <associate|pinnedV|<tuple|12.13|41>>
     <associate|pinprod|<tuple|12.16|42>>
     <associate|pinvol|<tuple|12.17|42>>
     <associate|postaylor|<tuple|19.4|86>>
-    <associate|posteriorinverse|<tuple|23.2|112>>
+    <associate|posteriorinverse|<tuple|23.2|111>>
     <associate|posteriorlimit|<tuple|21.1|99>>
-    <associate|posteriorone|<tuple|21.2|100>>
-    <associate|postibp|<tuple|23.5|112>>
+    <associate|posteriorone|<tuple|21.2|99>>
+    <associate|postibp|<tuple|23.5|111>>
     <associate|postshift|<tuple|21.3|100>>
     <associate|poweruv|<tuple|10.8|29>>
     <associate|premoll|<tuple|16.5|64>>
-    <associate|pressure|<tuple|22.1|103>>
+    <associate|pressure|<tuple|22.1|102>>
     <associate|pressurebounds|<tuple|22.4|104>>
     <associate|pressuredata|<tuple|22.3|103>>
-    <associate|pressurelimit|<tuple|22.1|103>>
-    <associate|pressurevar|<tuple|22.6|106>>
-    <associate|productfield|<tuple|20.10|96>>
-    <associate|productpotential|<tuple|20.11|96>>
+    <associate|pressurelimit|<tuple|22.1|102>>
+    <associate|pressurevar|<tuple|22.6|105>>
+    <associate|productfield|<tuple|20.10|95>>
+    <associate|productpotential|<tuple|20.11|95>>
     <associate|profile|<tuple|3.2|7>>
     <associate|qinsertion|<tuple|14.1|51>>
     <associate|rapidpath|<tuple|10.10|32>>
-    <associate|rapidraw|<tuple|19.6|88>>
+    <associate|rapidraw|<tuple|19.6|87>>
     <associate|rare|<tuple|7.3|17>>
     <associate|rates|<tuple|10.4|29>>
     <associate|raw|<tuple|5.1|14>>
@@ -11411,11 +11471,11 @@
     <associate|rec|<tuple|4.1|10>>
     <associate|removeJ|<tuple|11.5|35>>
     <associate|rescalebridge|<tuple|17.14|74>>
-    <associate|resestimate|<tuple|23.9|115>>
+    <associate|resestimate|<tuple|23.9|114>>
     <associate|rowcurl|<tuple|12.15|41>>
-    <associate|scalarforce|<tuple|23.10|116>>
+    <associate|scalarforce|<tuple|23.10|115>>
     <associate|scaledops|<tuple|6.4|16>>
-    <associate|sec:allmodes|<tuple|21|99>>
+    <associate|sec:allmodes|<tuple|21|98>>
     <associate|sec:close|<tuple|8|18>>
     <associate|sec:conditional|<tuple|12.5|44>>
     <associate|sec:densities|<tuple|18|81>>
@@ -11425,22 +11485,22 @@
     <associate|sec:law|<tuple|2|6>>
     <associate|sec:local|<tuple|7|16>>
     <associate|sec:localprediction|<tuple|20|89>>
-    <associate|sec:log|<tuple|A|119>>
+    <associate|sec:log|<tuple|A|118>>
     <associate|sec:magnetic|<tuple|15|55>>
     <associate|sec:main|<tuple|1|2>>
     <associate|sec:markov|<tuple|17|69>>
     <associate|sec:nonzero|<tuple|13|44>>
-    <associate|sec:obscov|<tuple|23.4|115>>
+    <associate|sec:obscov|<tuple|23.4|114>>
     <associate|sec:physical|<tuple|16|63>>
     <associate|sec:pinned|<tuple|12.4|40>>
     <associate|sec:polynomial|<tuple|4.2|13>>
     <associate|sec:power|<tuple|4|9>>
-    <associate|sec:pressure|<tuple|22|103>>
+    <associate|sec:pressure|<tuple|22|102>>
     <associate|sec:quadratic|<tuple|14|51>>
     <associate|sec:rates|<tuple|10.4|29>>
     <associate|sec:scale|<tuple|3|7>>
     <associate|sec:singular|<tuple|13.2|48>>
-    <associate|sec:sources|<tuple|23|109>>
+    <associate|sec:sources|<tuple|23|108>>
     <associate|sec:strong|<tuple|19|85>>
     <associate|sec:tails|<tuple|9|21>>
     <associate|sec:terminal|<tuple|11|33>>
@@ -11456,9 +11516,9 @@
     <associate|singular|<tuple|13.3|49>>
     <associate|smallhigh|<tuple|3.8|9>>
     <associate|smootherror|<tuple|11.4|34>>
-    <associate|sourceasym|<tuple|A.6|122>>
-    <associate|sourced|<tuple|23.2|110>>
-    <associate|sources|<tuple|23.1|109>>
+    <associate|sourceasym|<tuple|A.6|121>>
+    <associate|sourced|<tuple|23.2|109>>
+    <associate|sources|<tuple|23.1|108>>
     <associate|split|<tuple|3.1|7>>
     <associate|splitQ|<tuple|15.2|55>>
     <associate|splitfinal|<tuple|13.10|49>>
@@ -11471,19 +11531,19 @@
     <associate|stepbound|<tuple|17.11|72>>
     <associate|stepcontrol|<tuple|17.12|72>>
     <associate|strongboundary|<tuple|17.2|69>>
-    <associate|stronginverse|<tuple|23.13|118>>
+    <associate|stronginverse|<tuple|23.13|117>>
     <associate|symbol|<tuple|4.5|10>>
     <associate|symbolrate|<tuple|10.9|29>>
     <associate|symbols|<tuple|4.1|10>>
     <associate|tailX|<tuple|9.2|23>>
     <associate|tangent|<tuple|13.1|44>>
-    <associate|tensor|<tuple|A.5|121>>
+    <associate|tensor|<tuple|A.5|120>>
     <associate|terminalDS|<tuple|11.3|34>>
-    <associate|testeaa|<tuple|23.6|114>>
+    <associate|testeaa|<tuple|23.6|113>>
     <associate|tested|<tuple|11.1|33>>
     <associate|testedF|<tuple|11.1|33>>
-    <associate|testwet|<tuple|23.7|114>>
-    <associate|thermodensity|<tuple|22.2|103>>
+    <associate|testwet|<tuple|23.7|113>>
+    <associate|thermodensity|<tuple|22.2|102>>
     <associate|tilt|<tuple|14.2|53>>
     <associate|tiltbound|<tuple|14.7|53>>
     <associate|timefour|<tuple|16.14|68>>
@@ -11494,8 +11554,8 @@
     <associate|tree2|<tuple|6.5|16>>
     <associate|treeTrace|<tuple|6.6|16>>
     <associate|trialdrift|<tuple|20.13|96>>
-    <associate|trialidentity|<tuple|20.14|97>>
-    <associate|twosides|<tuple|A.7|123>>
+    <associate|trialidentity|<tuple|20.14|96>>
+    <associate|twosides|<tuple|A.7|122>>
     <associate|upper|<tuple|5.1|14>>
     <associate|uvlaw|<tuple|10.1|26>>
     <associate|vacerr|<tuple|10.6|26>>
@@ -11504,10 +11564,10 @@
     <associate|w0|<tuple|15.3|57>>
     <associate|wbounds|<tuple|7.6|17>>
     <associate|weight|<tuple|10.3|25>>
-    <associate|wetterich|<tuple|23.3|114>>
-    <associate|whiteconditional|<tuple|20.4|92>>
-    <associate|whitepath|<tuple|20.3|92>>
-    <associate|whiteshift|<tuple|21.4|101>>
+    <associate|wetterich|<tuple|23.3|113>>
+    <associate|whiteconditional|<tuple|20.4|91>>
+    <associate|whitepath|<tuple|20.3|91>>
+    <associate|whiteshift|<tuple|21.4|100>>
     <associate|wickds|<tuple|13.6|46>>
     <associate|wicklocal|<tuple|13.9|47>>
     <associate|wickobservable|<tuple|13.2|45>>
@@ -11550,6 +11610,16 @@
       L
 
       AH
+
+      K86a
+
+      K86b
+
+      CCHS24
+
+      CS26
+
+      GG26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Statement
@@ -11949,9 +12019,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-95>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-96><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-96><vspace|0.2fn>
+      <no-break><pageref|auto-97><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

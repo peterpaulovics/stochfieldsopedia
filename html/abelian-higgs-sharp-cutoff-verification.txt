@@ -81,3 +81,15 @@ e24b2258b56cfe22be79d37310eb9fec731d24bf16ac2912d153d002fedd0923  abelian-higgs-
 59edec7968aa42036da9e083a475271b2a76837e3d61c18f702fce47f0439001  abelian-higgs-sharp-cutoff-audit.txt
 275cd2707ebcf0cc1aca67e6eba7d3607084392042b468ab5a13a16b8743edfe  html/abelian-higgs-sharp-cutoff.html
 e24b2258b56cfe22be79d37310eb9fec731d24bf16ac2912d153d002fedd0923  html/abelian-higgs-sharp-cutoff.pdf
+
+17 December 2026 — Literature review
+Added 4 bibliography entries. Checked the 4 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (pages 18–19). Checked internal HTML links
+and rendered all 914 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  48a4e71b5db339714cf9b0de6f5941ff35de4a3c18b4747c7150c1745e0aa1dd  abelian-higgs-sharp-cutoff.tm
+  4a04f60ce3dbfa14c05ebe4f81e2f1c6bc62e8f51f30fe2656e63b9eb6e4359f  abelian-higgs-sharp-cutoff.pdf

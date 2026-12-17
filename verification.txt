@@ -297,3 +297,15 @@ verification records now refer to the revised proofs.
 
 34ebd4b0eae3d882be251402993b8d6c26d285e8eec466dabfd828bdf0ffe4fa  index.tm
 9714c94a388ad07b23033004e5acc171de9f571cad2e3b433bdafea792d12e90  index.pdf
+
+17 December 2026 — Literature review
+Added 5 bibliography entries. Checked the 6 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (page 52). Checked internal HTML links
+and rendered all 2052 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  4fc8a21ef03283a39fa163cdaa4638bd9a5b34caee905e683a18bbf2f610137b  fractional-phi4-full-space.tm
+  ac3f6c0a5216465d52c0eb5b23bd28543984b46ea320cba3c8cf40171e7a7eda  fractional-phi4-full-space.pdf

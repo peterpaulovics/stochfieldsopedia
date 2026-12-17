@@ -66,3 +66,9 @@ Corrected article SHA-256 digests
 
 e4b80a75615cf100c0b94e93670ceedd10cc804e7506662ec07cc2aff85508f1  abelian-higgs-2d.tm
 ee9130c82051df9653c66f2f3a9b155ae2d27eb90dac538350a30fa99b1da9ca  abelian-higgs-2d.pdf
+
+17 December 2026 — Literature review
+Compares fixed holonomy with integration over the harmonic mode and
+separates convergence under a common noise from tightness. The statements
+and proofs are unchanged. This editorial update does not extend the
+mathematical audit.

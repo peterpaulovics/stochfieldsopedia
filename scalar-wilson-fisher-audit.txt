@@ -242,3 +242,9 @@ Bakry-Gentil-Ledoux reference checked, 4 November 2026: Grundlehren der
 mathematischen Wissenschaften 348, Springer 2014, DOI
 10.1007/978-3-319-00227-9 (added to the entry). All 27 references are now
 checked against arXiv, publishers or library records.
+
+17 December 2026 — Literature review
+Compares critical decay at different kinetic orders and the assumptions
+behind the covariance estimates for continuous spins. The statements and
+proofs are unchanged. This editorial update does not extend the mathematical
+audit.

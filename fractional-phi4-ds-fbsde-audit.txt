@@ -99,3 +99,9 @@ SHA256 of the reviewed edition
 
 b844a40d3aa62598e56319ccdd80778d20137d0a27e45ceb17be8b65e8bdea86  fractional-phi4-ds-fbsde.tm
 df4d7767e9ed2a1ba7800dbc85aba287db814f39db6473db44978ec709200769  fractional-phi4-ds-fbsde.pdf
+
+17 December 2026 — Literature review
+Compares variational control and noisy observations, distinguishing the
+orientation average from the small-coupling uniqueness argument. The
+statements and proofs are unchanged. This editorial update does not extend
+the mathematical audit.

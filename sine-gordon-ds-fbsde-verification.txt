@@ -125,3 +125,15 @@ Addendum (9 November 2026, after audit A10): bound on the reference force.
 SHA256:
   sine-gordon-ds-fbsde.tm  9f56eeebf548d9664bfdd0c7e6d1845dadae271a18c75f67a254aa7fe3d1d200
   sine-gordon-ds-fbsde.pdf ea68519937314689ed2f9df6f659ab10c65060464f16d657666bf9a8669203e9
+
+17 December 2026 — Literature review
+Added 4 bibliography entries. Checked the 6 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (page 26). Checked internal HTML links
+and rendered all 1635 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  d5a7b0c8a7bec663a03557fd56431aeefc524d1abee212b9fd0de0ccd6cc0d20  sine-gordon-ds-fbsde.tm
+  cd6c66d401ed683da192f7a38f27f93a944ddc319f44769df6328b1c05fd25c6  sine-gordon-ds-fbsde.pdf

@@ -167,7 +167,11 @@
         Scope <span style="margin-left: 5mm"></span> <a href="#auto-15">15</a>
       </p>
       <p style="margin-top: 0.6em; margin-bottom: 0.2em">
-        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-16">15</a>
+        <b><font color="#8c1c13">Literature review</font></b> <span style="margin-left: 5mm"></span> <a
+        href="#auto-16">15</a>
+      </p>
+      <p style="margin-top: 0.6em; margin-bottom: 0.2em">
+        <b><font color="#8c1c13">References</font></b> <span style="margin-left: 5mm"></span> <a href="#auto-17">15</a>
       </p>
     </div>
     <h2 id="auto-1"><a id="fu:sec:results"></a>1<span style="margin-left: 1em"></span>Question and results<span style="margin-left: 1em"></span></h2>
@@ -1794,7 +1798,34 @@ h\|_{L^1}) cr_T \varkappa_T \to 0\), hence (WRI). The
         transported tests in \(L^2\) rather than in a weighted supremum norm.
       </div>
     </p>
-    <h2 id="auto-16">References<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-16"><a id="literature-review"></a>Literature review<span style="margin-left: 1em"></span></h2>
+    <p>
+      In the construction of Gubinelli and Hofmanov&aacute; [<a href="#bib-GH21">GH21</a>],
+      the renormalised cube acts as a distribution on field space. Integration
+      by parts then gives a hierarchy of identities for the correlation
+      functions of a limiting law. The converse problem is to recognise the
+      law from such identities. The link between Polchinski flow and
+      stochastic localisation, described in Section 4.5 of [<a href="#bib-BBD24">BBD24</a>],
+      suggests how to choose the tests. One observes the candidate field in
+      Gaussian noise and lets the tests depend on what the observation
+      resolves.
+    </p>
+    <p>
+      Duboeuf and Ruehle [<a href="#bib-DR26">DR26</a>] use the identities themselves as
+      numerical diagnostics. For a two-dimensional quartic field with a
+      Fourier cutoff, they train a generator using Schwinger&ndash;Dyson
+      identities, then test the same identities with explicit probes to detect
+      discrepancies in the samples.
+    </p>
+    <p>
+      For identification in three dimensions the order of the quantifiers
+      matters. At each resolution \(T\) one first takes the supremum of the
+      defect over the whole weighted test class. Along a sequence tending to
+      infinity this supremum must be \(o (1 / T)\). Whether an equation with a
+      mollified cube and a prescribed finite mass implies that estimate
+      remains open.
+    </p>
+    <h2 id="auto-17">References<span style="margin-left: 1em"></span></h2>
     <dl>
       <p>
         <dt>
@@ -1828,6 +1859,45 @@ h\|_{L^1}) cr_T \varkappa_T \to 0\), hence (WRI). The
             <a id="bib-FQU"></a> <a href="fractional-phi4-uniqueness.html"><em>Uniqueness of the massive fractional
             quartic field at large mass</em></a>, companion account of this
             collection.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[BBD24]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-BBD24"></a> R. Bauerschmidt, T. Bodineau and B. Dagallier,
+            <em>Stochastic dynamics and the Polchinski equation: an
+            introduction</em>. <a href="https://doi.org/10.1214/24-PS27">Probab. Surv. 21</a>, 200&ndash;290
+            (2024).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[DR26]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-DR26"></a> B. Duboeuf and F. Ruehle, <em>Numerical neural network
+            field theory from Schwinger&ndash;Dyson identities</em>. Preprint,
+            <a href="https://arxiv.org/abs/2612.13464">arXiv:2612.13464</a>, 2026. <a href="https://github.com/BastD/NNFT_moment_matching/tree/57cd5ccaa4222d374851e0bdadd801d3b9800ffd">Training code,
+            diagnostics and data</a>.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          <strong>[GH21]  </strong>
+        </dt>
+        <dd>
+          <p>
+            <a id="bib-GH21"></a> M. Gubinelli and M. Hofmanov&aacute;, <em>A PDE
+            construction of the Euclidean \(\Phi^4_3\) quantum field
+            theory</em>. <a href="https://doi.org/10.1007/s00220-021-04022-0">Comm. Math. Phys. 384</a>, 1&ndash;75
+            (2021).
           </p>
         </dd>
       </p>

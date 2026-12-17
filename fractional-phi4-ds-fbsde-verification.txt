@@ -66,3 +66,15 @@ SHA256 of the stable extracted text
 
 f68bf6c3ac1a66d0cda2c65682e5695d7fa925bde732f7e0ae14475b526b8a6b  account
 c2c343fdfa956402e8c9b9daf21d19fc2ab925be83613a8effa06754b855eec6  index
+
+17 December 2026 — Literature review
+Added 4 bibliography entries. Checked the 4 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (pages 60–61). Checked internal HTML links
+and rendered all 3748 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  b084d57feccf3798e7f5dc3a936ee6fbbf4ddc40b9a6663bac61be3d140cefc7  fractional-phi4-ds-fbsde.tm
+  9646265744a8bc5aaf5769f05e102fb6d7df31d792c2bab74b2221de5099e9f1  fractional-phi4-ds-fbsde.pdf

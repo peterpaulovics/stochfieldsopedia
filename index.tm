@@ -75,19 +75,19 @@
       quartic field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A73680>|<link|hyperlink|<id|%139619820-4A73680>|<url|fractional-phi4-full-space.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E6FC0>|<link|hyperlink|<id|%302FD6C8-2F6E6FC0>|<url|fractional-phi4-full-space.tm>>|Construction
       in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A70420>|<link|hyperlink|<id|%139619820-4A70420>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E74C8>|<link|hyperlink|<id|%302FD6C8-2F6E74C8>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
       at large mass> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A72200>|<link|hyperlink|<id|%139619820-4A72200>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E7A58>|<link|hyperlink|<id|%302FD6C8-2F6E7A58>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
       from Dyson\USchwinger> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A70F80>|<link|hyperlink|<id|%139619820-4A70F80>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E80C0>|<link|hyperlink|<id|%302FD6C8-2F6E80C0>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
       from the field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
@@ -95,24 +95,24 @@
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A72B60>|<link|hyperlink|<id|%139619820-4A72B60>|<url|sine-gordon-full-space.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6CA338>|<link|hyperlink|<id|%302FD6C8-2F6CA338>|<url|sine-gordon-full-space.tm>>|Construction
       in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A734C0>|<link|hyperlink|<id|%139619820-4A734C0>|<url|sine-gordon-ds-fbsde.tm>>|From
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E91D8>|<link|hyperlink|<id|%302FD6C8-2F6E91D8>|<url|sine-gordon-ds-fbsde.tm>>|From
       Dyson\USchwinger to the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4B9A7A0>|<link|hyperlink|<id|%139619820-4B9A7A0>|<url|sine-gordon-regularity.tm>>|A
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E9800>|<link|hyperlink|<id|%302FD6C8-2F6E9800>|<url|sine-gordon-regularity.tm>>|A
       regularity theory for Euclidean fields>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4BAB040>|<link|hyperlink|<id|%139619820-4BAB040>|<url|theory-space-tangent-observables.tm>>|Theory
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6E9E78>|<link|hyperlink|<id|%302FD6C8-2F6E9E78>|<url|theory-space-tangent-observables.tm>>|Theory
       space and tangent observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A42020>|<link|hyperlink|<id|%139619820-4A42020>|<url|sine-gordon-force-curve.tm>>|The
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6EA3A8>|<link|hyperlink|<id|%302FD6C8-2F6EA3A8>|<url|sine-gordon-force-curve.tm>>|The
       sine-Gordon curve in force coordinates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
@@ -121,11 +121,11 @@
       interaction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A432E0>|<link|hyperlink|<id|%139619820-4A432E0>|<url|exponential-full-space.tm>>|Existence
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6EAC68>|<link|hyperlink|<id|%302FD6C8-2F6EAC68>|<url|exponential-full-space.tm>>|Existence
       and uniqueness in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A41520>|<link|hyperlink|<id|%139619820-4A41520>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6EB368>|<link|hyperlink|<id|%302FD6C8-2F6EB368>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
       by monotone coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
@@ -133,7 +133,7 @@
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A40800>|<link|hyperlink|<id|%139619820-4A40800>|<url|scalar-wilson-fisher.tm>>|The
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6EB7D0>|<link|hyperlink|<id|%302FD6C8-2F6EB7D0>|<url|scalar-wilson-fisher.tm>>|The
       critical trajectory and its massless fields>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
@@ -142,7 +142,7 @@
       symplectic fermions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-19><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A7DA40>|<link|hyperlink|<id|%139619820-4A7DA40>|<url|long-range-symplectic-fermions.tm>>|Critical
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6EC5F0>|<link|hyperlink|<id|%302FD6C8-2F6EC5F0>|<url|long-range-symplectic-fermions.tm>>|Critical
       trajectory and scaling limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
@@ -150,20 +150,20 @@
       Higgs field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21><vspace|0.2fn>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A7CB00>|<link|hyperlink|<id|%139619820-4A7CB00>|<url|abelian-higgs-3d.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6CAAB8>|<link|hyperlink|<id|%302FD6C8-2F6CAAB8>|<url|abelian-higgs-3d.tm>>|Construction
       in three dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A7D4A0>|<link|hyperlink|<id|%139619820-4A7D4A0>|<url|abelian-higgs-ds.tm>>|The
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6ED0A8>|<link|hyperlink|<id|%302FD6C8-2F6ED0A8>|<url|abelian-higgs-ds.tm>>|The
       Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-23>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A7E9C0>|<link|hyperlink|<id|%139619820-4A7E9C0>|<url|abelian-higgs-sharp-cutoff.tm>>|The
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6ED778>|<link|hyperlink|<id|%302FD6C8-2F6ED778>|<url|abelian-higgs-sharp-cutoff.tm>>|The
       sharp scalar cutoff in three dimensions>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24>>
 
-      <with|par-left|1tab|<locus|<id|%139619820-4A7F900>|<link|hyperlink|<id|%139619820-4A7F900>|<url|abelian-higgs-2d.tm>>|Construction
+      <with|par-left|1tab|<locus|<id|%302FD6C8-2F6EDCC8>|<link|hyperlink|<id|%302FD6C8-2F6EDCC8>|<url|abelian-higgs-2d.tm>>|Construction
       in two dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 
@@ -190,6 +190,19 @@
   Bailleul, Chevyrev and Gubinelli on stochastic observables and Wilson\UItô
   diffusions<nbsp><cite|BCG26>.
 
+  Two starting points for the literature are the survey of Bauerschmidt,
+  Bodineau and Dagallier<nbsp><cite|BBD24>, which relates the Polchinski
+  equation to stochastic localisation and functional inequalities, and the
+  paper of Bailleul, Chevyrev and Gubinelli<nbsp><cite|BCG23>, which takes
+  the evolution in scale as the definition of the field. The latter
+  introduces Wilson\UItô diffusions. The later work<nbsp><cite|BCG26> is in
+  preparation.
+
+  Each account ends with a literature review and references. The reviews
+  compare the hypotheses and conclusions of the different constructions.
+  Links to GitHub identify the calculation, manuscript or formalisation under
+  discussion. Drafts are cited for comparison and play no role in the proofs.
+
   <section*|Fractional quartic field>
 
   The massive field with interaction <math|<around|(|\<lambda\>/4|)>*<around|\||\<varphi\>|\|><rsup|4>>
@@ -215,6 +228,7 @@
   covariance gives positive variance on every nonzero compact smooth test
   (<hlink|Proposition<nbsp>10.6|fractional-phi4-full-space.tm#prop:nondegeneracy>).
   Together with the quartic exponential bounds this excludes Gaussian limits.
+  <hlink|Literature review|fractional-phi4-full-space.tm#literature-review>.
 
   <subsection*|<hlink|Uniqueness at large
   mass|fractional-phi4-uniqueness.tm>>
@@ -231,6 +245,7 @@
   locally in their rows. This gives the reference used in the synchronous
   coupling and identifies the full-space limit at large mass under the
   hypotheses of <hlink|Theorem<nbsp>1.1|fractional-phi4-uniqueness.tm#thm:main>.
+  <hlink|Literature review|fractional-phi4-uniqueness.tm#literature-review>.
 
   <subsection*|<hlink|Uniqueness from Dyson\USchwinger|fractional-phi4-ds-uniqueness.tm>>
 
@@ -246,7 +261,8 @@
   <math|T\<to\>\<infty\>>, the Dyson\USchwinger equation regularized by the
   Legendre reference force must hold up to <math|o<around|(|1/T|)>> uniformly
   over tests of resolution <math|T> (<hlink|Theorem<nbsp>1.1|fractional-phi4-ds-uniqueness.tm#fu:thm:main>).
-  Whether a mollified cubic suffices remains open.
+  Whether a mollified cubic suffices remains open. <hlink|Literature
+  review|fractional-phi4-ds-uniqueness.tm#literature-review>.
 
   <subsection*|<hlink|Construction from the field
   equations|fractional-phi4-ds-fbsde.tm>>
@@ -262,7 +278,8 @@
   A separate continuum deformation criterion identifies the missing estimate
   for a lattice-free positivity proof. See the <hlink|mathematical
   audit|fractional-phi4-ds-fbsde-audit.txt> and <hlink|verification
-  record|fractional-phi4-ds-fbsde-verification.txt>.
+  record|fractional-phi4-ds-fbsde-verification.txt>. <hlink|Literature
+  review|fractional-phi4-ds-fbsde.tm#literature-review>.
 
   <section*|Sine-Gordon field>
 
@@ -278,7 +295,8 @@
   plane at every coupling (<hlink|Theorem<nbsp>1.1|sine-gordon-full-space.tm#thm:consolidated>).
   The finite multipole renormalization is given by explicit rules. At small
   rescaled coupling a terminal selection argument gives uniqueness and the
-  convergence of the whole family.
+  convergence of the whole family. <hlink|Literature
+  review|sine-gordon-full-space.tm#literature-review>.
 
   <subsection*|<hlink|From Dyson\USchwinger to the
   FBSDE|sine-gordon-ds-fbsde.tm>>
@@ -300,6 +318,7 @@
   reference potential, with a bounded renormalized force, characterizes the
   sine-Gordon measure in the whole subcritical range
   (<hlink|Theorem<nbsp>1.1|sine-gordon-ds-fbsde.tm#ds:thm:main>).
+  <hlink|Literature review|sine-gordon-ds-fbsde.tm#literature-review>.
 
   <subsection*|<hlink|A regularity theory for Euclidean
   fields|sine-gordon-regularity.tm>>
@@ -320,7 +339,8 @@
   started at a scale that depends on the coupling, and the measures
   constructed at arbitrary coupling satisfy it
   (<hlink|Theorem<nbsp>14.3|sine-gordon-regularity.tm#rg:thm:large>); only
-  the coarse scales, and uniqueness, need small coupling.
+  the coarse scales, and uniqueness, need small coupling. <hlink|Literature
+  review|sine-gordon-regularity.tm#literature-review>.
 
   <subsection*|<hlink|Theory space and tangent
   observables|theory-space-tangent-observables.tm>>
@@ -343,7 +363,7 @@
   potentials, which on the plane needs a localized perturbation, with the
   intensive one by force variations, natural in the setting of Wilson\UItô
   diffusions, where the force of a filtered measure always has a symmetric
-  Jacobian.
+  Jacobian. <hlink|Literature review|theory-space-tangent-observables.tm#literature-review>.
 
   <subsection*|<hlink|The sine-Gordon curve in force
   coordinates|sine-gordon-force-curve.tm>>
@@ -366,7 +386,8 @@
   (<hlink|Proposition<nbsp>5.1|sine-gordon-force-curve.tm#sgc:prop:parallel>).
   On the plane the account states what is needed to construct this curve
   without potentials, which appear only as finite-volume or formal objects,
-  and compares each ingredient with the available results.
+  and compares each ingredient with the available results. <hlink|Literature
+  review|sine-gordon-force-curve.tm#literature-review>.
 
   <section*|Exponential interaction>
 
@@ -398,6 +419,7 @@
   earlier uniqueness theorem is not needed
   (<hlink|Theorem<nbsp>1.1|exponential-full-space.tm#ef:thm:main>).
   Identification with the measure of Albeverio and Høegh-Krohn is open.
+  <hlink|Literature review|exponential-full-space.tm#literature-review>.
 
   <subsection*|<hlink|Uniqueness by monotone
   coupling|exponential-interaction-uniqueness.tm>>
@@ -413,6 +435,7 @@
   two solutions driven by the same innovation, under an integrability
   condition of the scale potential against the chaos
   (<hlink|Theorem<nbsp>1.1|exponential-interaction-uniqueness.tm#xp:thm:main>).
+  <hlink|Literature review|exponential-interaction-uniqueness.tm#literature-review>.
 
   <section*|Wilson\UFisher field>
 
@@ -431,7 +454,8 @@
   It selects the bare mass, proves uniqueness in an explicit admitted class,
   removes the infrared regulator, and identifies the massless fields through
   a heat-precision field\Uforce FBSDE. Non-Gaussianity follows from the
-  fluctuations of the posterior covariance.
+  fluctuations of the posterior covariance. <hlink|Literature
+  review|scalar-wilson-fisher.tm#literature-review>.
 
   <section*|Long-range symplectic fermions>
 
@@ -451,6 +475,7 @@
   the potentials to the fields: the forward\Ubackward field equation and the
   fermionic correlation functionals converge to a dilation-invariant field
   law (<hlink|Theorem<nbsp>2.1|long-range-symplectic-fermions.tm#thm:global>).
+  <hlink|Literature review|long-range-symplectic-fermions.tm#literature-review>.
 
   <section*|Abelian Higgs field>
 
@@ -471,7 +496,8 @@
   parameters and establishes a joint limit for the renormalized pressure. The
   Maxwell upper bound leaves screening open. <hlink|Mathematical
   audit|abelian-higgs-3d-audit.txt> and <hlink|verification
-  record|abelian-higgs-3d-verification.txt>.
+  record|abelian-higgs-3d-verification.txt>. <hlink|Literature
+  review|abelian-higgs-3d.tm#literature-review>.
 
   <subsection*|<hlink|The Dyson\USchwinger equations|abelian-higgs-ds.tm>>
 
@@ -484,6 +510,7 @@
   bound excludes this example. Uniqueness with that normalization remains
   open. <hlink|Mathematical audit|abelian-higgs-ds-audit.txt> and
   <hlink|verification record|abelian-higgs-ds-verification.txt>.
+  <hlink|Literature review|abelian-higgs-ds.tm#literature-review>.
 
   <subsection*|<hlink|The sharp scalar cutoff in three
   dimensions|abelian-higgs-sharp-cutoff.tm>>
@@ -496,7 +523,8 @@
   (<hlink|Theorem<nbsp>7.1|abelian-higgs-sharp-cutoff.tm#main>). Tightness of
   the unscaled modes in this range remains open. <hlink|Mathematical
   audit|abelian-higgs-sharp-cutoff-audit.txt> and <hlink|verification
-  record|abelian-higgs-sharp-cutoff-verification.txt>.
+  record|abelian-higgs-sharp-cutoff-verification.txt>. <hlink|Literature
+  review|abelian-higgs-sharp-cutoff.tm#literature-review>.
 
   <subsection*|<hlink|Construction in two dimensions|abelian-higgs-2d.tm>>
 
@@ -507,11 +535,12 @@
   (<hlink|Theorem<nbsp>1.1|abelian-higgs-2d.tm#ex:theorem>). The account
   includes the form and determinant estimates. <hlink|Mathematical
   audit|abelian-higgs-2d-audit.txt> and <hlink|verification
-  record|abelian-higgs-2d-verification.txt>.
+  record|abelian-higgs-2d-verification.txt>. <hlink|Literature
+  review|abelian-higgs-2d.tm#literature-review>.
 
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|BCG26>
     <bibitem*|BCG26><label|bib-BCG26>I.<nbsp>Bailleul, I.<nbsp>Chevyrev,
     M.<nbsp>Gubinelli. Stochastic observables and Wilson\UItô diffusions. In
     preparation.
@@ -519,6 +548,15 @@
     <bibitem*|Gub26><label|bib-Gub26>M.<nbsp>Gubinelli. A constructive
     introduction to quantum field theory. Lecture notes, SISSA, Trieste,
     2026. <hlink|https://mgubi.github.io/docs/teaching/lectures-constructive-qft-sissa-2026.html|https://mgubi.github.io/docs/teaching/lectures-constructive-qft-sissa-2026.html>.
+
+    <bibitem*|BBD24><label|bib-BBD24> R. Bauerschmidt, T. Bodineau and B.
+    Dagallier, <em|Stochastic dynamics and the Polchinski equation: an
+    introduction>. <hlink|Probab. Surv. 21|https://doi.org/10.1214/24-PS27>,
+    200\U290 (2024).
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
   </bib-list>
 </body>
 
@@ -542,33 +580,35 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|?|1>>
-    <associate|auto-10|<tuple|?|3>>
+    <associate|auto-10|<tuple|?|4>>
     <associate|auto-11|<tuple|?|4>>
     <associate|auto-12|<tuple|?|4>>
-    <associate|auto-13|<tuple|?|4>>
+    <associate|auto-13|<tuple|?|5>>
     <associate|auto-14|<tuple|?|5>>
     <associate|auto-15|<tuple|?|5>>
     <associate|auto-16|<tuple|?|5>>
-    <associate|auto-17|<tuple|?|5>>
-    <associate|auto-18|<tuple|?|5>>
-    <associate|auto-19|<tuple|?|5>>
+    <associate|auto-17|<tuple|?|6>>
+    <associate|auto-18|<tuple|?|6>>
+    <associate|auto-19|<tuple|?|6>>
     <associate|auto-2|<tuple|?|2>>
     <associate|auto-20|<tuple|?|6>>
     <associate|auto-21|<tuple|?|6>>
     <associate|auto-22|<tuple|?|6>>
     <associate|auto-23|<tuple|?|6>>
-    <associate|auto-24|<tuple|?|6>>
-    <associate|auto-25|<tuple|?|6>>
-    <associate|auto-26|<tuple|?|6>>
+    <associate|auto-24|<tuple|?|7>>
+    <associate|auto-25|<tuple|?|7>>
+    <associate|auto-26|<tuple|?|7>>
     <associate|auto-3|<tuple|?|2>>
-    <associate|auto-4|<tuple|?|2>>
+    <associate|auto-4|<tuple|?|3>>
     <associate|auto-5|<tuple|?|3>>
     <associate|auto-6|<tuple|?|3>>
     <associate|auto-7|<tuple|?|3>>
     <associate|auto-8|<tuple|?|3>>
-    <associate|auto-9|<tuple|?|3>>
-    <associate|bib-BCG26|<tuple|BCG26|6>>
-    <associate|bib-Gub26|<tuple|Gub26|6>>
+    <associate|auto-9|<tuple|?|4>>
+    <associate|bib-BBD24|<tuple|BBD24|7>>
+    <associate|bib-BCG23|<tuple|BCG23|7>>
+    <associate|bib-BCG26|<tuple|BCG26|7>>
+    <associate|bib-Gub26|<tuple|Gub26|7>>
   </collection>
 </references>
 
@@ -576,6 +616,12 @@
   <\collection>
     <\associate|bib>
       Gub26
+
+      BCG26
+
+      BBD24
+
+      BCG23
 
       BCG26
     </associate>
@@ -592,19 +638,19 @@
       quartic field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A73680>|<link|hyperlink|<id|%139619820-4A73680>|<url|fractional-phi4-full-space.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E6FC0>|<link|hyperlink|<id|%302FD6C8-2F6E6FC0>|<url|fractional-phi4-full-space.tm>>|Construction
       in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A70420>|<link|hyperlink|<id|%139619820-4A70420>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E74C8>|<link|hyperlink|<id|%302FD6C8-2F6E74C8>|<url|fractional-phi4-uniqueness.tm>>|Uniqueness
       at large mass> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A72200>|<link|hyperlink|<id|%139619820-4A72200>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E7A58>|<link|hyperlink|<id|%302FD6C8-2F6E7A58>|<url|fractional-phi4-ds-uniqueness.tm>>|Uniqueness
       from Dyson\USchwinger> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A70F80>|<link|hyperlink|<id|%139619820-4A70F80>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E80C0>|<link|hyperlink|<id|%302FD6C8-2F6E80C0>|<url|fractional-phi4-ds-fbsde.tm>>|Construction
       from the field equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
@@ -612,24 +658,24 @@
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A72B60>|<link|hyperlink|<id|%139619820-4A72B60>|<url|sine-gordon-full-space.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6CA338>|<link|hyperlink|<id|%302FD6C8-2F6CA338>|<url|sine-gordon-full-space.tm>>|Construction
       in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A734C0>|<link|hyperlink|<id|%139619820-4A734C0>|<url|sine-gordon-ds-fbsde.tm>>|From
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E91D8>|<link|hyperlink|<id|%302FD6C8-2F6E91D8>|<url|sine-gordon-ds-fbsde.tm>>|From
       Dyson\USchwinger to the FBSDE> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4B9A7A0>|<link|hyperlink|<id|%139619820-4B9A7A0>|<url|sine-gordon-regularity.tm>>|A
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E9800>|<link|hyperlink|<id|%302FD6C8-2F6E9800>|<url|sine-gordon-regularity.tm>>|A
       regularity theory for Euclidean fields>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4BAB040>|<link|hyperlink|<id|%139619820-4BAB040>|<url|theory-space-tangent-observables.tm>>|Theory
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6E9E78>|<link|hyperlink|<id|%302FD6C8-2F6E9E78>|<url|theory-space-tangent-observables.tm>>|Theory
       space and tangent observables> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A42020>|<link|hyperlink|<id|%139619820-4A42020>|<url|sine-gordon-force-curve.tm>>|The
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6EA3A8>|<link|hyperlink|<id|%302FD6C8-2F6EA3A8>|<url|sine-gordon-force-curve.tm>>|The
       sine-Gordon curve in force coordinates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
@@ -638,11 +684,11 @@
       interaction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A432E0>|<link|hyperlink|<id|%139619820-4A432E0>|<url|exponential-full-space.tm>>|Existence
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6EAC68>|<link|hyperlink|<id|%302FD6C8-2F6EAC68>|<url|exponential-full-space.tm>>|Existence
       and uniqueness in full space> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A41520>|<link|hyperlink|<id|%139619820-4A41520>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6EB368>|<link|hyperlink|<id|%302FD6C8-2F6EB368>|<url|exponential-interaction-uniqueness.tm>>|Uniqueness
       by monotone coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
@@ -650,7 +696,7 @@
       field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A40800>|<link|hyperlink|<id|%139619820-4A40800>|<url|scalar-wilson-fisher.tm>>|The
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6EB7D0>|<link|hyperlink|<id|%302FD6C8-2F6EB7D0>|<url|scalar-wilson-fisher.tm>>|The
       critical trajectory and its massless fields>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
@@ -659,7 +705,7 @@
       symplectic fermions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-19><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A7DA40>|<link|hyperlink|<id|%139619820-4A7DA40>|<url|long-range-symplectic-fermions.tm>>|Critical
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6EC5F0>|<link|hyperlink|<id|%302FD6C8-2F6EC5F0>|<url|long-range-symplectic-fermions.tm>>|Critical
       trajectory and scaling limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
@@ -667,20 +713,20 @@
       Higgs field> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A7CB00>|<link|hyperlink|<id|%139619820-4A7CB00>|<url|abelian-higgs-3d.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6CAAB8>|<link|hyperlink|<id|%302FD6C8-2F6CAAB8>|<url|abelian-higgs-3d.tm>>|Construction
       in three dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A7D4A0>|<link|hyperlink|<id|%139619820-4A7D4A0>|<url|abelian-higgs-ds.tm>>|The
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6ED0A8>|<link|hyperlink|<id|%302FD6C8-2F6ED0A8>|<url|abelian-higgs-ds.tm>>|The
       Dyson\USchwinger equations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-23>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A7E9C0>|<link|hyperlink|<id|%139619820-4A7E9C0>|<url|abelian-higgs-sharp-cutoff.tm>>|The
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6ED778>|<link|hyperlink|<id|%302FD6C8-2F6ED778>|<url|abelian-higgs-sharp-cutoff.tm>>|The
       sharp scalar cutoff in three dimensions>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24>>
 
-      <with|par-left|<quote|1tab>|<locus|<id|%139619820-4A7F900>|<link|hyperlink|<id|%139619820-4A7F900>|<url|abelian-higgs-2d.tm>>|Construction
+      <with|par-left|<quote|1tab>|<locus|<id|%302FD6C8-2F6EDCC8>|<link|hyperlink|<id|%302FD6C8-2F6EDCC8>|<url|abelian-higgs-2d.tm>>|Construction
       in two dimensions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 

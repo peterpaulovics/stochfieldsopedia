@@ -86,9 +86,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-14><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15><vspace|0.2fn>
+    <no-break><pageref|auto-16><vspace|0.2fn>
   </table-of-contents>
 
   <section|Introduction><label|sgc:sec:intro>
@@ -687,6 +691,28 @@
     Jacobian<nbsp><eqref|sgc:eq:jacobian> separates them.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  Kutasov<nbsp><cite|Kut89> reads the connection on a family of conformal
+  field theories from contact terms in products of local fields. For the
+  massive sine\UGordon family a related choice arises when one transports a
+  free observable to nonzero coupling. The Wilson\UItô formulation of
+  Bailleul, Chevyrev and Gubinelli<nbsp><cite|BCG23> describes an observable
+  by a martingale in the resolution. Its germ specifies the fine-scale
+  behaviour, so that one can ask which counterterms to include in the germ
+  even when the martingale has no terminal random variable.
+
+  The preprint of Gubinelli and Paulovics<nbsp><cite|GP26> gives a concrete
+  test of this distinction. For <math|\<beta\><rsup|2>\<less\>6*\<pi\>> and
+  arbitrary coupling, their Proposition<nbsp>4.7 constructs the effective
+  force along a limiting scale process on the plane. Their Theorem<nbsp>1.1
+  also constructs vertex fields of real charge <math|\<gamma\>> for
+  <math|<around|\||\<gamma\>|\|>*\<beta\>\<less\>4*\<pi\>>. The limit may be
+  taken along a subsequence. To obtain the curve of
+  Section<nbsp><reference|sgc:sec:existence> one would still have to select
+  the laws jointly in the coupling and control their derivatives under a
+  common innovation.
+
   <section*|References>
 
   <\bib-list|BCG26>
@@ -721,6 +747,15 @@
     <bibitem*|TSF><label|bib-TSF> <em|Theory space in force coordinates:
     filtering, tangent observables, metrics and connection>, companion note
     to<nbsp><cite|BCG26>, in preparation.
+
+    <bibitem*|BCG23><label|bib-BCG23> I. Bailleul, I. Chevyrev and M.
+    Gubinelli, <em|Wilson\UItô diffusions>,
+    <hlink|arXiv:2307.11580|https://arxiv.org/abs/2307.11580> (2023).
+
+    <bibitem*|GP26><label|bib-GP26> M. Gubinelli and P. Paulovics,
+    <em|Composite local observables of sine\UGordon via stochastic analysis>,
+    preprint, <hlink|arXiv:2611.14296|https://arxiv.org/abs/2611.14296>
+    (2026). <hlink|TeXmacs source in mgubi/papers|https://github.com/mgubi/papers/blob/1ac6db65e997671cec62b9bd8378a1de47300ef8/ocfl/em4v3kp5btra7jlggxhvl5y6uluymzk2ezcdjg4pnptnk5tygora/xfvnn4spmhht2q6rhk6ietyogwb2het7auiakc22c33nyj7sdpnq/v1/content/sine-gordon-composite-observables.tm>.
   </bib-list>
 </body>
 
@@ -749,6 +784,7 @@
     <associate|auto-13|<tuple|6|8>>
     <associate|auto-14|<tuple|8|8>>
     <associate|auto-15|<tuple|4|8>>
+    <associate|auto-16|<tuple|4|8>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-3|<tuple|2|2>>
     <associate|auto-4|<tuple|2|2>>
@@ -757,14 +793,17 @@
     <associate|auto-7|<tuple|3|4>>
     <associate|auto-8|<tuple|4|4>>
     <associate|auto-9|<tuple|5|5>>
+    <associate|bib-BCG23|<tuple|BCG23|9>>
     <associate|bib-BCG26|<tuple|BCG26|8>>
-    <associate|bib-CQFT|<tuple|CQFT|8>>
-    <associate|bib-DS|<tuple|DS|8>>
-    <associate|bib-Kut89|<tuple|Kut89|8>>
-    <associate|bib-REG|<tuple|REG|8>>
-    <associate|bib-SG|<tuple|SG|8>>
-    <associate|bib-TS|<tuple|TS|8>>
-    <associate|bib-TSF|<tuple|TSF|8>>
+    <associate|bib-CQFT|<tuple|CQFT|9>>
+    <associate|bib-DS|<tuple|DS|9>>
+    <associate|bib-GP26|<tuple|GP26|9>>
+    <associate|bib-Kut89|<tuple|Kut89|9>>
+    <associate|bib-REG|<tuple|REG|9>>
+    <associate|bib-SG|<tuple|SG|9>>
+    <associate|bib-TS|<tuple|TS|9>>
+    <associate|bib-TSF|<tuple|TSF|9>>
+    <associate|literature-review|<tuple|4|8>>
     <associate|sgc:eq:forward|<tuple|2.1|3>>
     <associate|sgc:eq:jacobian|<tuple|2.2|3>>
     <associate|sgc:eq:parallel|<tuple|5.1|5>>
@@ -868,6 +907,12 @@
 
       TSF
 
+      Kut89
+
+      BCG23
+
+      GP26
+
       BCG26
     </associate>
     <\associate|toc>
@@ -927,9 +972,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-15><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15><vspace|0.2fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

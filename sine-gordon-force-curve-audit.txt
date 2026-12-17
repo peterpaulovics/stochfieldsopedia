@@ -145,3 +145,9 @@ applied:
   ultraviolet items open at every coupling.
 Not verified: the SG estimates behind REG Lemma 6.6, Prop 14.1, Thm
 14.3; the working draft and its external inputs.
+
+17 December 2026 — Literature review
+Distinguishes the construction of insertions at fixed coupling from
+differentiability of a family under a common innovation. The statements and
+proofs are unchanged. This editorial update does not extend the mathematical
+audit.

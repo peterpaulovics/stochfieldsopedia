@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
@@ -108,9 +108,13 @@
     <with|par-left|2tab|Scope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-15>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-16><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16><vspace|0.2fn>
+    <no-break><pageref|auto-17><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|fu:sec:results>
@@ -1560,9 +1564,33 @@
   pattern but needs a pairing of <math|Z<rsub|T>> with the transported tests
   in <math|L<rsup|2>> rather than in a weighted supremum norm.
 
+  <section*|Literature review><label|literature-review>
+
+  In the construction of Gubinelli and Hofmanová<nbsp><cite|GH21>, the
+  renormalised cube acts as a distribution on field space. Integration by
+  parts then gives a hierarchy of identities for the correlation functions of
+  a limiting law. The converse problem is to recognise the law from such
+  identities. The link between Polchinski flow and stochastic localisation,
+  described in Section<nbsp>4.5 of<nbsp><cite|BBD24>, suggests how to choose
+  the tests. One observes the candidate field in Gaussian noise and lets the
+  tests depend on what the observation resolves.
+
+  Duboeuf and Ruehle<nbsp><cite|DR26> use the identities themselves as
+  numerical diagnostics. For a two-dimensional quartic field with a Fourier
+  cutoff, they train a generator using Schwinger\UDyson identities, then test
+  the same identities with explicit probes to detect discrepancies in the
+  samples.
+
+  For identification in three dimensions the order of the quantifiers
+  matters. At each resolution <math|T> one first takes the supremum of the
+  defect over the whole weighted test class. Along a sequence tending to
+  infinity this supremum must be <math|o<around|(|1/T|)>>. Whether an
+  equation with a mollified cube and a prescribed finite mass implies that
+  estimate remains open.
+
   <section*|References>
 
-  <\bib-list|FQU>
+  <\bib-list|BBD24>
     <bibitem*|DS><label|bib-DS> <hlink|<em|From the Dyson\USchwinger equation
     to the sine\UGordon FBSDE>|sine-gordon-ds-fbsde.tm>, companion account of
     this collection.
@@ -1574,6 +1602,22 @@
     <bibitem*|FQU><label|bib-FQU> <hlink|<em|Uniqueness of the massive
     fractional quartic field at large mass>|fractional-phi4-uniqueness.tm>,
     companion account of this collection.
+
+    <bibitem*|BBD24><label|bib-BBD24> R. Bauerschmidt, T. Bodineau and B.
+    Dagallier, <em|Stochastic dynamics and the Polchinski equation: an
+    introduction>. <hlink|Probab. Surv. 21|https://doi.org/10.1214/24-PS27>,
+    200\U290 (2024).
+
+    <bibitem*|DR26><label|bib-DR26> B. Duboeuf and F. Ruehle, <em|Numerical
+    neural network field theory from Schwinger\UDyson identities>. Preprint,
+    <hlink|arXiv:2612.13464|https://arxiv.org/abs/2612.13464>, 2026.
+    <hlink|Training code, diagnostics and
+    data|https://github.com/BastD/NNFT_moment_matching/tree/57cd5ccaa4222d374851e0bdadd801d3b9800ffd>.
+
+    <bibitem*|GH21><label|bib-GH21> M. Gubinelli and M. Hofmanová, <em|A PDE
+    construction of the Euclidean <math|\<Phi\><rsup|4><rsub|3>> quantum
+    field theory>. <hlink|Comm. Math. Phys.
+    384|https://doi.org/10.1007/s00220-021-04022-0>, 1\U75 (2021).
   </bib-list>
 </body>
 
@@ -1603,6 +1647,7 @@
     <associate|auto-14|<tuple|8|14>>
     <associate|auto-15|<tuple|9|15>>
     <associate|auto-16|<tuple|9|15>>
+    <associate|auto-17|<tuple|9|15>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-3|<tuple|2|2>>
     <associate|auto-4|<tuple|3|2>>
@@ -1611,9 +1656,12 @@
     <associate|auto-7|<tuple|4|5>>
     <associate|auto-8|<tuple|4|5>>
     <associate|auto-9|<tuple|5|8>>
+    <associate|bib-BBD24|<tuple|BBD24|15>>
+    <associate|bib-DR26|<tuple|DR26|15>>
     <associate|bib-DS|<tuple|DS|15>>
     <associate|bib-FQ|<tuple|FQ|15>>
     <associate|bib-FQU|<tuple|FQU|15>>
+    <associate|bib-GH21|<tuple|GH21|15>>
     <associate|fu:conj:wri|<tuple|6.6|13>>
     <associate|fu:cor:sobolev|<tuple|5.4|10>>
     <associate|fu:def:filtering|<tuple|3.1|3>>
@@ -1657,11 +1705,19 @@
     <associate|fu:thm:main|<tuple|1.1|2>>
     <associate|fu:thm:qds|<tuple|5.3|9>>
     <associate|fu:thm:scale|<tuple|3.6|4>>
+    <associate|literature-review|<tuple|9|15>>
   </collection>
 </references>
 
 <\auxiliary>
   <\collection>
+    <\associate|bib>
+      GH21
+
+      BBD24
+
+      DR26
+    </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Question
       and results> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1724,9 +1780,13 @@
       <with|par-left|<quote|2tab>|Scope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-16><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.2fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -668,9 +668,13 @@
     and relevant forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-145>>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-146><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-146><vspace|0.2fn>
+    <no-break><pageref|auto-147><vspace|0.2fn>
   </table-of-contents>
 
   <new-page*>
@@ -15881,9 +15885,33 @@
   coupling. Sections<nbsp><reference|sec:physical-nonlinear-limits>\U<reference|sec:physical-connecting-trajectory>
   pass the nonlinear limits and close the entire-trajectory phase.
 
+  <section*|Literature review><label|literature-review>
+
+  The critical two-point function can have the same decay exponent as the
+  free field even when the limiting law is non-Gaussian. For weakly coupled
+  long-range lattice spins, Lohmann, Slade and Wallace<nbsp><cite|LSW17>
+  prove this decay below the upper critical dimension. In three dimensions
+  their exponent is <math|2*\<Delta\>> in our notation. At the borderline
+  kinetic order <math|3/2>, Park's GitHub manuscript<nbsp><cite|Par26>
+  proposes a two-point asymptotic for the spread-out Ising model at
+  sufficiently large fixed spread radius. Our kinetic order is slightly
+  larger. Here fluctuations of the conditional covariance distinguish the
+  massless law from a Gaussian law with the same two-point function.
+
+  The covariance also enters at a different stage. For ferromagnetic Ising
+  spins, Ding, Song and Sun<nbsp><cite|DSS23> show that each covariance is
+  largest at zero external field, even when the applied field changes sign.
+  Two 2026 preprints extend this comparison to continuous spins. Abdelghani
+  and collaborators<nbsp><cite|ABBD26> assume a single-site GHS condition.
+  Ho<nbsp><cite|Ho26> uses a parabolic maximum principle for even potentials
+  whose derivatives are convex on the positive half-line. The quartic
+  potential meets this last condition even with a negative quadratic
+  coefficient. The entrywise bound controls the response of the finite
+  systems throughout the mass tuning.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|Duc25a>
     <bibitem*|WF72><label|bib-WF72> K. G. Wilson and M. E. Fisher,
     <em|Critical exponents in 3.99 dimensions>, Phys. Rev. Lett. <strong|28>
     (1972), 240\U243. <slink|https://doi.org/10.1103/PhysRevLett.28.240>
@@ -16002,6 +16030,15 @@
 
     <bibitem*|Kal21><label|bib-Kal21> O. Kallenberg, <em|Foundations of
     Modern Probability>, third edition, Springer, 2021.
+
+    <bibitem*|Par26><label|bib-Par26> J. Park, <em|Correlation function of
+    the fractional spread-out Ising models at their upper critical dimension
+    and critical temperature>, manuscript (2026). <hlink|GitHub,
+    jiwoonGit/ising_phi4, revision 18de825|https://github.com/jiwoonGit/ising_phi4/blob/18de8251b3c0af0ecfe2fb05a303dc57e8ede228/fractional_spread_out_ising_rg/spread_out_ising_rg.tex>.
+
+    <bibitem*|Ho26><label|bib-Ho26> F.-H. Ho, <em|The Ding\USong\USun
+    inequality via a maximum principle>, preprint (2026).
+    <hlink|arXiv:2609.10528|https://arxiv.org/abs/2609.10528>.
   </bib-list>
 </body>
 
@@ -16076,6 +16113,7 @@
     <associate|auto-144|<tuple|50.5|169>>
     <associate|auto-145|<tuple|50.6|171>>
     <associate|auto-146|<tuple|50.18|172>>
+    <associate|auto-147|<tuple|50.18|173>>
     <associate|auto-15|<tuple|4.2|14>>
     <associate|auto-16|<tuple|4.3|14>>
     <associate|auto-17|<tuple|4.4|15>>
@@ -16178,23 +16216,25 @@
     <associate|bib-BG23|<tuple|BG23|173>>
     <associate|bib-BGL14|<tuple|BGL14|174>>
     <associate|bib-BGM04|<tuple|BGM04|173>>
-    <associate|bib-BMS03|<tuple|BMS03|172>>
+    <associate|bib-BMS03|<tuple|BMS03|173>>
     <associate|bib-CJN23|<tuple|CJN23|174>>
     <associate|bib-DFG25|<tuple|DFG25|173>>
-    <associate|bib-DGR23|<tuple|DGR23|173>>
-    <associate|bib-DSS23|<tuple|DSS23|173>>
-    <associate|bib-Duc25a|<tuple|Duc25a|173>>
-    <associate|bib-Duc25b|<tuple|Duc25b|173>>
-    <associate|bib-Eld13|<tuple|Eld13|173>>
-    <associate|bib-FKG71|<tuple|FKG71|173>>
+    <associate|bib-DGR23|<tuple|DGR23|174>>
+    <associate|bib-DSS23|<tuple|DSS23|174>>
+    <associate|bib-Duc25a|<tuple|Duc25a|174>>
+    <associate|bib-Duc25b|<tuple|Duc25b|174>>
+    <associate|bib-Eld13|<tuple|Eld13|174>>
+    <associate|bib-FKG71|<tuple|FKG71|174>>
     <associate|bib-GM24|<tuple|GM24|173>>
+    <associate|bib-Ho26|<tuple|Ho26|174>>
     <associate|bib-Kal21|<tuple|Kal21|174>>
     <associate|bib-LSW17|<tuple|LSW17|173>>
+    <associate|bib-Par26|<tuple|Par26|174>>
     <associate|bib-Pol84|<tuple|Pol84|173>>
     <associate|bib-RY99|<tuple|RY99|174>>
     <associate|bib-Sla18|<tuple|Sla18|173>>
-    <associate|bib-WF72|<tuple|WF72|172>>
-    <associate|bib-WK74|<tuple|WK74|172>>
+    <associate|bib-WF72|<tuple|WF72|173>>
+    <associate|bib-WK74|<tuple|WK74|173>>
     <associate|bib-Wet93|<tuple|Wet93|173>>
     <associate|cor:causal-profile|<tuple|22.4|73>>
     <associate|cor:continuum-wilson-fisher-fixed-point|<tuple|13.5|43>>
@@ -16665,6 +16705,7 @@
     <associate|lem:startup-window-bounds|<tuple|48.2|155>>
     <associate|lem:stationary-increments|<tuple|22.1|71>>
     <associate|lem:unit-entry-parameter-trees|<tuple|47.1|150>>
+    <associate|literature-review|<tuple|50.18|172>>
     <associate|part:cutoffs|<tuple|VII|133>>
     <associate|part:intrinsic|<tuple|VI|95>>
     <associate|part:massless|<tuple|IV|50>>
@@ -16861,6 +16902,16 @@
       FKG71
 
       BGL14
+
+      LSW17
+
+      Par26
+
+      DSS23
+
+      ABBD26
+
+      Ho26
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>Results
@@ -17497,9 +17548,13 @@
       histories and relevant forcing <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-145>>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-146><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-146><vspace|0.2fn>
+      <no-break><pageref|auto-147><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

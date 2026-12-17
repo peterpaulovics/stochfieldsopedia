@@ -293,3 +293,8 @@ Old -> new numbering (earlier addenda A1 and A2 use the old numbers):
   `ef:sec:scale`                                   19 -> 22
   `ef:sec:open`                                    20 -> 23
   `ef:conj:damping`                              11.5 -> 2
+
+17 December 2026 — Literature review
+Separates torus results from infinite-volume constructions and records the
+open identification with the Dirichlet-box limit. The statements and proofs
+are unchanged. This editorial update does not extend the mathematical audit.

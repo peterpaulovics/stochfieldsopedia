@@ -265,3 +265,9 @@ Files
   SHA256 06cf24444f690a2d8c47b995a2822034cbd4eb378cca252aa70972985a84662a
 - long-range-symplectic-fermions.pdf (not committed)
   SHA256 45dab3115e410d0adf735968eb27358f14fa908618ad519fae5f57fcb13c8316
+
+17 December 2026 — Literature review
+Compares the fixed point, the scaling limit of elementary fields and the
+treatment of composite densities. A Pfaffian sign check is described
+separately. The statements and proofs are unchanged. This editorial update
+does not extend the mathematical audit.

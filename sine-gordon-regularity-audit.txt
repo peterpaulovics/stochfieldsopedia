@@ -143,3 +143,8 @@ revisions. Findings applied:
   chosen depth in the identification with nu_SG; ell^nu vs torus side.
 Not re-verified: the multi-cluster proof of [SG, (16.1)], used as a black
 box as before.
+
+17 December 2026 — Literature review
+Contrasts reconstruction of the force of a candidate law with potential
+estimates for a prescribed Gibbs measure. The statements and proofs are
+unchanged. This editorial update does not extend the mathematical audit.

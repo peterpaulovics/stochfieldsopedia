@@ -190,3 +190,15 @@ Text unchanged; three typesetting passes, text stable, no unresolved
 references; 52 pages.
 3cafac180adfda0bfa45b0f2fbaa48a31a07b6876332405606f1c19ccba9c5fc  sine-gordon-full-space.tm
 4f6b0fb4203d27adbfb505257474e23f0aae73c6e433141208d1c537cb9a3b21  sine-gordon-full-space.pdf (not committed)
+
+17 December 2026 — Literature review
+Added 5 bibliography entries. Checked the 7 citation keys in the review
+and the link from the index. Existing result numbers are unchanged.
+Three TeXmacs 2.1.5 passes gave identical text on the last two passes
+with no unresolved references. Inspected the rendered contents and
+review through the bibliography (page 52). Checked internal HTML links
+and rendered all 1780 formulas on the page with MathJax 3.2.2.
+
+SHA256
+  0192cba87efbe810d252c6ef4a76214f22196ecb61507656ddb8679a96690f9a  sine-gordon-full-space.tm
+  3035af05cfa16656ae1aabccc14119dfbfa7c3910fdf4a97062271fb77a3b0aa  sine-gordon-full-space.pdf

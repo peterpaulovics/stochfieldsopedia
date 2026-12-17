@@ -171,9 +171,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-25><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-27><vspace|0.2fn>
   </table-of-contents>
 
   <section|Question and results><label|xp:sec:results>
@@ -3960,6 +3964,34 @@
     localized form of the energy identity.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  Which measures on the plane does the integration by parts formula
+  determine? De Vecchi, Gubinelli and Turra<nbsp><cite|DGT22> require a
+  coupling to the Gaussian free field with a nonpositive remainder controlled
+  in a weighted Besov space. Their Theorem<nbsp>2.13 gives uniqueness in this
+  class for <math|\<alpha\><rsup|2>\<less\>4*\<pi\>*<around|(|3-2*<sqrt|2>|)>>.
+  Here filtering produces the free field from the innovation of each
+  candidate law. The Dyson\USchwinger equation then gives the sign of the
+  remainder.
+
+  The distinction between sign and regularity matters. Hofstetter and
+  Zeitouni<nbsp><cite|HZ25> obtain a Hölder continuous remainder for a
+  particular torus coupling. On the plane we need to identify the terminal
+  force for the intrinsic coupling. Continuity of its scale potential
+  suffices for this step. The monotone comparison also requires integrability
+  against the innovation chaos. This follows for
+  <math|\<alpha\><rsup|2>\<less\>4*\<pi\>>. The <hlink|full-space
+  account|exponential-full-space.tm#ef:thm:main> removes the integrability
+  hypothesis throughout the subcritical range.
+
+  With charges of both signs the force can change sign even for a convex
+  interaction. In the <math|L<rsup|2>> regime Hofstetter<nbsp><cite|Hof25>
+  treats the sinh\UGordon coupling by stochastic control, and Kusuoka and
+  Nagoji<nbsp><cite|KN25> study the weighted parabolic equation on the torus.
+  The draft in<nbsp><cite|Web26> explores critical and supercritical
+  sinh\UGordon, beyond the range of this comparison.
+
   <section*|References>
 
   <\bib-list|DPD03>
@@ -4036,6 +4068,28 @@
 
     <bibitem*|SG><label|bib-SG> <hlink|<em|The massive sine\UGordon field in
     full space>|sine-gordon-full-space.tm>, an account of this collection.
+
+    <bibitem*|DGT22><label|bib-DGT22> F. C. De Vecchi, M. Gubinelli and M.
+    Turra, <em|A singular integration by parts formula for the exponential
+    Euclidean QFT on the plane>, preprint, 2022.
+    <hlink|arXiv:2212.05584|https://arxiv.org/abs/2212.05584>.
+
+    <bibitem*|Hof25><label|bib-Hof25> M. Hofstetter, <em|A coupling for the
+    Liouville and the sinh-Gordon model in the <math|L<rsup|2>> phase>,
+    preprint, 2025. <hlink|arXiv:2510.21563|https://arxiv.org/abs/2510.21563>.
+
+    <bibitem*|HZ25><label|bib-HZ25> M. Hofstetter and O. Zeitouni, <em|The
+    Liouville model in the <math|L<rsup|1>> phase: coupling and extreme
+    values>, preprint, 2025. <hlink|arXiv:2508.15689|https://arxiv.org/abs/2508.15689>.
+
+    <bibitem*|KN25><label|bib-KN25> S. Kusuoka and H. Nagoji, <em|Stochastic
+    quantization of the weighted exponential QFT>, preprint, 2025, revised
+    December 2026. <hlink|arXiv:2512.18927v2|https://arxiv.org/abs/2512.18927v2>.
+
+    <bibitem*|Web26><label|bib-Web26> <em|Construction and freezing of the
+    sinh-Gordon model in the critical and supercritical regimes>, draft
+    outline, 9 December 2026. <hlink|GitHub:
+    chrjuwebb/criticalshG|https://github.com/chrjuwebb/criticalshG/blob/b7b8929a6ad015c620c61f21448dd5cc515f1acb/digestion_new.tex>.
   </bib-list>
 </body>
 
@@ -4076,6 +4130,7 @@
     <associate|auto-24|<tuple|12|35>>
     <associate|auto-25|<tuple|13|36>>
     <associate|auto-26|<tuple|5|37>>
+    <associate|auto-27|<tuple|5|37>>
     <associate|auto-3|<tuple|2|5>>
     <associate|auto-4|<tuple|2|5>>
     <associate|auto-5|<tuple|3|6>>
@@ -4089,18 +4144,24 @@
     <associate|bib-BCG26|<tuple|BCG26|37>>
     <associate|bib-BL76|<tuple|BL76|37>>
     <associate|bib-Ber17|<tuple|Ber17|37>>
+    <associate|bib-DGT22|<tuple|DGT22|38>>
     <associate|bib-DPD03|<tuple|DPD03|37>>
     <associate|bib-HKK21|<tuple|HKK21|37>>
     <associate|bib-HP95|<tuple|HP95|37>>
+    <associate|bib-HZ25|<tuple|HZ25|38>>
+    <associate|bib-Hof25|<tuple|Hof25|38>>
+    <associate|bib-KN25|<tuple|KN25|38>>
     <associate|bib-L4|<tuple|L4|37>>
     <associate|bib-L5|<tuple|L5|37>>
     <associate|bib-Mos71|<tuple|Mos71|37>>
     <associate|bib-PW99|<tuple|PW99|37>>
-    <associate|bib-Pit82|<tuple|Pit82|37>>
-    <associate|bib-Pre73|<tuple|Pre73|37>>
-    <associate|bib-REG|<tuple|REG|37>>
-    <associate|bib-RV14|<tuple|RV14|37>>
-    <associate|bib-SG|<tuple|SG|37>>
+    <associate|bib-Pit82|<tuple|Pit82|38>>
+    <associate|bib-Pre73|<tuple|Pre73|38>>
+    <associate|bib-REG|<tuple|REG|38>>
+    <associate|bib-RV14|<tuple|RV14|38>>
+    <associate|bib-SG|<tuple|SG|38>>
+    <associate|bib-Web26|<tuple|Web26|38>>
+    <associate|literature-review|<tuple|5|37>>
     <associate|xp:conj:damping|<tuple|11.16|34>>
     <associate|xp:cor:flow|<tuple|11.4|29>>
     <associate|xp:cor:unique|<tuple|7.6|14>>
@@ -4164,9 +4225,9 @@
     <associate|xp:lem:kernel-facts|<tuple|11.1|28>>
     <associate|xp:lem:kernels|<tuple|10.1|21>>
     <associate|xp:lem:local-resolution|<tuple|11.15|34>>
-    <associate|xp:lem:pathwise|<tuple|10.13|27>>
+    <associate|xp:lem:pathwise|<tuple|10.13|26>>
     <associate|xp:lem:qv|<tuple|11.11|31>>
-    <associate|xp:lem:rooted-moment|<tuple|10.4|23>>
+    <associate|xp:lem:rooted-moment|<tuple|10.4|22>>
     <associate|xp:lem:rooting|<tuple|10.3|22>>
     <associate|xp:lem:smooth|<tuple|10.8|24>>
     <associate|xp:lem:tail|<tuple|11.10|31>>
@@ -4174,7 +4235,7 @@
     <associate|xp:prop:coupling|<tuple|7.1|12>>
     <associate|xp:prop:defect|<tuple|10.11|26>>
     <associate|xp:prop:effective|<tuple|8.1|15>>
-    <associate|xp:prop:error-defect|<tuple|11.13|33>>
+    <associate|xp:prop:error-defect|<tuple|11.13|32>>
     <associate|xp:prop:forward|<tuple|4.2|7>>
     <associate|xp:prop:innovation|<tuple|4.4|8>>
     <associate|xp:prop:martingale|<tuple|4.3|7>>
@@ -4202,7 +4263,7 @@
     <associate|xp:thm:dynamic|<tuple|11.9|31>>
     <associate|xp:thm:finite|<tuple|9.3|19>>
     <associate|xp:thm:fk|<tuple|11.3|29>>
-    <associate|xp:thm:forecast|<tuple|10.6|24>>
+    <associate|xp:thm:forecast|<tuple|10.6|23>>
     <associate|xp:thm:forecast-rep|<tuple|11.12|32>>
     <associate|xp:thm:legendre|<tuple|8.2|16>>
     <associate|xp:thm:main|<tuple|1.1|4>>
@@ -4297,6 +4358,16 @@
       L5
 
       AHK74
+
+      DGT22
+
+      HZ25
+
+      Hof25
+
+      KN25
+
+      Web26
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Question
@@ -4404,9 +4475,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-26><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

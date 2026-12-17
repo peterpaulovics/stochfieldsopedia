@@ -9,6 +9,19 @@
   recent first.>
 
   <\news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\>
+    <with|font-shape|italic|edition><next-line><with|font-series|bold|<hlink|Literature
+    reviews for all seventeen accounts|index.tm>>
+
+    The reviews compare earlier constructions with recent preprints and
+    public research repositories. Examples include the <hlink|infinite-volume
+    limit of the fractional quartic field|fractional-phi4-full-space.tm#literature-review>,
+    <hlink|local sine\UGordon observables|sine-gordon-regularity.tm#literature-review>
+    and <hlink|boundary conditions in the Abelian Higgs
+    model|abelian-higgs-3d.tm#literature-review>.
+  </news-item>
+
+  <\news-item>
     <with|font-series|bold|16 December 2026> \<cdot\>
     <with|font-shape|italic|edition><next-line><with|font-series|bold|<hlink|The
     entry page by model|index.tm>>

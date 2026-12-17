@@ -332,3 +332,9 @@ garbled sentences, torus tests, imported torus uniqueness declared, fixed
 mollifier). The detailed write-up of the proof is kept in the session
 scratchpad (sg-gradient-bound.md); not re-verified: the multi-cluster proof
 of [SG, (16.1)] itself, used as a black box.
+
+17 December 2026 — Literature review
+Separates the charge restriction for Wick vertices from the range for other
+insertions and contrasts lattice score matching with the continuum Fisher
+condition. The statements and proofs are unchanged. This editorial update
+does not extend the mathematical audit.

@@ -1,4 +1,4 @@
-<TeXmacs|2.1.4>
+<TeXmacs|2.1.5>
 
 <style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
@@ -216,9 +216,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-47><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-48><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-48><vspace|0.2fn>
+    <no-break><pageref|auto-49><vspace|0.2fn>
   </table-of-contents>>
 
   <part|The model and the main theorem><label|part:strategy>
@@ -4731,13 +4735,66 @@
   mixture; the bounded-tilt normalization of Hairer\USteele is recorded there
   as a remark.
 
+  <section*|Literature review><label|literature-review>
+
+  Gubinelli and Hofmanová<nbsp><cite|GH21> obtained tightness on expanding
+  periodic lattices by weighted energy estimates for the stochastic
+  quantisation equation. For the ordinary Laplacian, Hairer and
+  Steele<nbsp><cite|HS> established quartic exponential tails. Duch,
+  Gubinelli and Rinaldi<nbsp><cite|DGR26> obtained such tails and reflection
+  positivity in full space throughout the strictly subcritical fractional
+  range. They use a truncated flow to describe the small scales and the
+  coercivity of the parabolic equation to control large fields. Duch's
+  lecture notes<nbsp><cite|D25> explain the choice of boundary conditions for
+  this flow.
+
+  On the torus, Esquivel and Weber<nbsp><cite|EW24> derive a priori bounds
+  for the fractional dynamics using regularity structures. Their conclusions
+  on global existence and an invariant measure assume the requisite model
+  bounds. For the ordinary Laplacian, Armstrong's Lean
+  development<nbsp><cite|A26> treats convergence of the regularised dynamics
+  on the three-torus and existence of an invariant measure.
+
+  Here we follow the field along the mass scale. Keeping the cubic in the
+  reference force gives estimates under the interacting law itself. On a
+  fixed torus they give convergence of the entire lattice sequence. When the
+  volume grows as well, the conclusion at arbitrary positive coupling is
+  subsequential.
+
   <section*|References>
 
-  <\bib-list|9>
+  <\bib-list|DGR26>
     <bibitem*|HS><label|bib-HS> M. Hairer and R. Steele, <em|The
     <math|\<Phi\><rsup|4><rsub|3>> measure has sub-Gaussian tails>, Journal
     of Statistical Physics 186, 38 (2022), doi:10.1007/s10955-021-02866-3,
     arXiv:2102.11685.
+
+    <bibitem*|A26><label|bib-A26> S. Armstrong, <em|RegularityStructures: a
+    Lean 4 formalization of the dynamical <math|\<Phi\><rsup|4><rsub|3>>
+    model via regularity structures>. <hlink|GitHub, version
+    1.1.0|https://github.com/scottnarmstrong/RegularityStructures/tree/280380b2cd1323a557c76c2b7483bd234ff4b651>,
+    2026.
+
+    <bibitem*|D25><label|bib-D25> P. Duch, <em|Lecture notes on the flow
+    equation approach to singular stochastic PDEs>.
+    <hlink|arXiv:2511.07120|https://arxiv.org/abs/2511.07120>, 2025, revised
+    May 2026.
+
+    <bibitem*|DGR26><label|bib-DGR26> P. Duch, M. Gubinelli and P. Rinaldi,
+    <em|Parabolic stochastic quantisation of the fractional
+    <math|\<Phi\><rsup|4><rsub|3>> model in the full subcritical regime>.
+    <hlink|J. Eur. Math. Soc.|https://doi.org/10.4171/JEMS/1816>, published
+    online (2026), <hlink|arXiv:2303.18112|https://arxiv.org/abs/2303.18112>.
+
+    <bibitem*|EW24><label|bib-EW24> S. Esquivel and H. Weber, <em|A priori
+    bounds for the dynamic fractional <math|\<Phi\><rsup|4>> model on
+    <math|\<bbb-T\><rsup|3>> in the full subcritical regime>.
+    <hlink|arXiv:2411.16536|https://arxiv.org/abs/2411.16536>, 2024.
+
+    <bibitem*|GH21><label|bib-GH21> M. Gubinelli and M. Hofmanová, <em|A PDE
+    construction of the Euclidean <math|\<Phi\><rsup|4><rsub|3>> quantum
+    field theory>. <hlink|Comm. Math. Phys.
+    384|https://doi.org/10.1007/s00220-021-04022-0>, 1\U75 (2021).
   </bib-list>
 </body>
 
@@ -4760,262 +4817,268 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|I|2>>
-    <associate|auto-10|<tuple|5.2|6>>
-    <associate|auto-11|<tuple|6|7>>
-    <associate|auto-12|<tuple|6.1|7>>
-    <associate|auto-13|<tuple|1|8>>
-    <associate|auto-14|<tuple|6.2|8>>
-    <associate|auto-15|<tuple|6.3|10>>
-    <associate|auto-16|<tuple|6.4|11>>
-    <associate|auto-17|<tuple|7|12>>
-    <associate|auto-18|<tuple|7.1|12>>
-    <associate|auto-19|<tuple|1|12>>
-    <associate|auto-2|<tuple|1|2>>
-    <associate|auto-20|<tuple|7.2|13>>
-    <associate|auto-21|<tuple|7.3|13>>
-    <associate|auto-22|<tuple|7.4|14>>
-    <associate|auto-23|<tuple|7.5|15>>
-    <associate|auto-24|<tuple|8|15>>
-    <associate|auto-25|<tuple|8.1|15>>
-    <associate|auto-26|<tuple|8.2|15>>
-    <associate|auto-27|<tuple|8.3|16>>
-    <associate|auto-28|<tuple|9|17>>
-    <associate|auto-29|<tuple|9.1|17>>
-    <associate|auto-3|<tuple|1|2>>
-    <associate|auto-30|<tuple|9.2|18>>
-    <associate|auto-31|<tuple|9.3|18>>
-    <associate|auto-32|<tuple|10|20>>
-    <associate|auto-33|<tuple|1|20>>
-    <associate|auto-34|<tuple|2|21>>
-    <associate|auto-35|<tuple|3|21>>
-    <associate|auto-36|<tuple|III|23>>
-    <associate|auto-37|<tuple|11|23>>
-    <associate|auto-38|<tuple|12|23>>
-    <associate|auto-39|<tuple|13|27>>
-    <associate|auto-4|<tuple|2|3>>
-    <associate|auto-40|<tuple|14|34>>
-    <associate|auto-41|<tuple|15|39>>
-    <associate|auto-42|<tuple|15.1|39>>
-    <associate|auto-43|<tuple|15.2|40>>
-    <associate|auto-44|<tuple|15.3|40>>
-    <associate|auto-45|<tuple|15.4|42>>
-    <associate|auto-46|<tuple|16|45>>
-    <associate|auto-47|<tuple|16.1|50>>
-    <associate|auto-48|<tuple|16.1|50>>
-    <associate|auto-49|<tuple|17.2|53>>
-    <associate|auto-5|<tuple|3|3>>
+    <associate|auto-1|<tuple|I|3>>
+    <associate|auto-10|<tuple|5.2|7>>
+    <associate|auto-11|<tuple|6|8>>
+    <associate|auto-12|<tuple|6.1|8>>
+    <associate|auto-13|<tuple|1|9>>
+    <associate|auto-14|<tuple|6.2|9>>
+    <associate|auto-15|<tuple|6.3|11>>
+    <associate|auto-16|<tuple|6.4|12>>
+    <associate|auto-17|<tuple|7|13>>
+    <associate|auto-18|<tuple|7.1|13>>
+    <associate|auto-19|<tuple|1|13>>
+    <associate|auto-2|<tuple|1|3>>
+    <associate|auto-20|<tuple|7.2|14>>
+    <associate|auto-21|<tuple|7.3|14>>
+    <associate|auto-22|<tuple|7.4|15>>
+    <associate|auto-23|<tuple|7.5|16>>
+    <associate|auto-24|<tuple|8|16>>
+    <associate|auto-25|<tuple|8.1|16>>
+    <associate|auto-26|<tuple|8.2|16>>
+    <associate|auto-27|<tuple|8.3|17>>
+    <associate|auto-28|<tuple|9|18>>
+    <associate|auto-29|<tuple|9.1|18>>
+    <associate|auto-3|<tuple|1|3>>
+    <associate|auto-30|<tuple|9.2|19>>
+    <associate|auto-31|<tuple|9.3|19>>
+    <associate|auto-32|<tuple|10|21>>
+    <associate|auto-33|<tuple|1|21>>
+    <associate|auto-34|<tuple|2|22>>
+    <associate|auto-35|<tuple|3|22>>
+    <associate|auto-36|<tuple|III|24>>
+    <associate|auto-37|<tuple|11|24>>
+    <associate|auto-38|<tuple|12|24>>
+    <associate|auto-39|<tuple|13|28>>
+    <associate|auto-4|<tuple|2|4>>
+    <associate|auto-40|<tuple|14|35>>
+    <associate|auto-41|<tuple|15|40>>
+    <associate|auto-42|<tuple|15.1|40>>
+    <associate|auto-43|<tuple|15.2|41>>
+    <associate|auto-44|<tuple|15.3|41>>
+    <associate|auto-45|<tuple|15.4|43>>
+    <associate|auto-46|<tuple|16|46>>
+    <associate|auto-47|<tuple|16.1|51>>
+    <associate|auto-48|<tuple|16.1|52>>
+    <associate|auto-49|<tuple|16.1|52>>
+    <associate|auto-5|<tuple|3|4>>
     <associate|auto-50|<tuple|17.2|53>>
-    <associate|auto-6|<tuple|II|5>>
-    <associate|auto-7|<tuple|4|5>>
-    <associate|auto-8|<tuple|5|5>>
-    <associate|auto-9|<tuple|5.1|6>>
-    <associate|bib-HS|<tuple|HS|50>>
-    <associate|eq:Kbounds|<tuple|6.28|11>>
-    <associate|eq:Kfourier|<tuple|13.7|33>>
-    <associate|eq:Mdot-bound|<tuple|6.23|10>>
-    <associate|eq:Wsol|<tuple|6.21|10>>
-    <associate|eq:Wsource|<tuple|6.20|10>>
-    <associate|eq:ZU|<tuple|13.8|33>>
-    <associate|eq:averaged-remainder-trace|<tuple|15.12|45>>
-    <associate|eq:b-bound|<tuple|7.16|15>>
-    <associate|eq:bilinear|<tuple|6.12|9>>
-    <associate|eq:bridge-approximation|<tuple|14.2|38>>
-    <associate|eq:bsde-new|<tuple|7.11|14>>
-    <associate|eq:cap|<tuple|6.27|11>>
-    <associate|eq:centered|<tuple|6.9|9>>
-    <associate|eq:coercive-bound|<tuple|7.3|14>>
-    <associate|eq:combined-weighted-defect|<tuple|13.3|32>>
-    <associate|eq:compose|<tuple|6.13|10>>
-    <associate|eq:counterterms|<tuple|6.16|10>>
-    <associate|eq:defect-global-derivative|<tuple|15.8|43>>
-    <associate|eq:defect-small-derivative|<tuple|15.7|43>>
-    <associate|eq:depth|<tuple|4.1|5>>
-    <associate|eq:ds-clipping-error|<tuple|10.9|21>>
-    <associate|eq:ds-common-bridge|<tuple|10.4|20>>
-    <associate|eq:ds-continuum-definition|<tuple|10.10|21>>
-    <associate|eq:ds-cubic-exact|<tuple|10.7|21>>
-    <associate|eq:ds-endpoint-limit|<tuple|10.11|21>>
-    <associate|eq:ds-force-insertion-limit|<tuple|16.1|46>>
+    <associate|auto-6|<tuple|II|6>>
+    <associate|auto-7|<tuple|4|6>>
+    <associate|auto-8|<tuple|5|6>>
+    <associate|auto-9|<tuple|5.1|7>>
+    <associate|bib-A26|<tuple|A26|52>>
+    <associate|bib-D25|<tuple|D25|52>>
+    <associate|bib-DGR26|<tuple|DGR26|52>>
+    <associate|bib-EW24|<tuple|EW24|52>>
+    <associate|bib-GH21|<tuple|GH21|52>>
+    <associate|bib-HS|<tuple|HS|52>>
+    <associate|eq:Kbounds|<tuple|6.28|12>>
+    <associate|eq:Kfourier|<tuple|13.7|34>>
+    <associate|eq:Mdot-bound|<tuple|6.23|11>>
+    <associate|eq:Wsol|<tuple|6.21|11>>
+    <associate|eq:Wsource|<tuple|6.20|11>>
+    <associate|eq:ZU|<tuple|13.8|34>>
+    <associate|eq:averaged-remainder-trace|<tuple|15.12|46>>
+    <associate|eq:b-bound|<tuple|7.16|16>>
+    <associate|eq:bilinear|<tuple|6.12|10>>
+    <associate|eq:bridge-approximation|<tuple|14.2|39>>
+    <associate|eq:bsde-new|<tuple|7.11|15>>
+    <associate|eq:cap|<tuple|6.27|12>>
+    <associate|eq:centered|<tuple|6.9|10>>
+    <associate|eq:coercive-bound|<tuple|7.3|15>>
+    <associate|eq:combined-weighted-defect|<tuple|13.3|33>>
+    <associate|eq:compose|<tuple|6.13|11>>
+    <associate|eq:counterterms|<tuple|6.16|11>>
+    <associate|eq:defect-global-derivative|<tuple|15.8|44>>
+    <associate|eq:defect-small-derivative|<tuple|15.7|44>>
+    <associate|eq:depth|<tuple|4.1|6>>
+    <associate|eq:ds-clipping-error|<tuple|10.9|22>>
+    <associate|eq:ds-common-bridge|<tuple|10.4|21>>
+    <associate|eq:ds-continuum-definition|<tuple|10.10|22>>
+    <associate|eq:ds-cubic-exact|<tuple|10.7|22>>
+    <associate|eq:ds-endpoint-limit|<tuple|10.11|22>>
+    <associate|eq:ds-force-insertion-limit|<tuple|16.1|47>>
     <associate|eq:ds-martingale-integrand|<tuple|17.1|49>>
-    <associate|eq:ds-noise-bound|<tuple|10.6|21>>
-    <associate|eq:elliptic-new|<tuple|7.2|13>>
-    <associate|eq:endpoint|<tuple|8.1|15>>
-    <associate|eq:entropy|<tuple|13.9|34>>
-    <associate|eq:eta|<tuple|5.2|6>>
-    <associate|eq:exact|<tuple|5.1|5>>
-    <associate|eq:force-defect|<tuple|7.10|14>>
-    <associate|eq:free|<tuple|6.7|9>>
-    <associate|eq:free-difference|<tuple|6.8|9>>
+    <associate|eq:ds-noise-bound|<tuple|10.6|22>>
+    <associate|eq:elliptic-new|<tuple|7.2|14>>
+    <associate|eq:endpoint|<tuple|8.1|16>>
+    <associate|eq:entropy|<tuple|13.9|35>>
+    <associate|eq:eta|<tuple|5.2|7>>
+    <associate|eq:exact|<tuple|5.1|6>>
+    <associate|eq:force-defect|<tuple|7.10|15>>
+    <associate|eq:free|<tuple|6.7|10>>
+    <associate|eq:free-difference|<tuple|6.8|10>>
     <associate|eq:future-noise-reconstruction|<tuple|10.18|21>>
-    <associate|eq:grad|<tuple|6.11|9>>
-    <associate|eq:hder|<tuple|6.30|11>>
-    <associate|eq:hess|<tuple|6.29|11>>
-    <associate|eq:hierarchy|<tuple|6.26|11>>
-    <associate|eq:holder-propagator|<tuple|15.10|44>>
-    <associate|eq:induction|<tuple|6.22|10>>
+    <associate|eq:grad|<tuple|6.11|10>>
+    <associate|eq:hder|<tuple|6.30|12>>
+    <associate|eq:hess|<tuple|6.29|12>>
+    <associate|eq:hierarchy|<tuple|6.26|12>>
+    <associate|eq:holder-propagator|<tuple|15.10|45>>
+    <associate|eq:induction|<tuple|6.22|11>>
     <associate|eq:innovation-centered|<tuple|10.13|20>>
-    <associate|eq:innovation-correction-form|<tuple|9.13|19>>
-    <associate|eq:innovation-covariance|<tuple|9.12|19>>
+    <associate|eq:innovation-correction-form|<tuple|9.13|20>>
+    <associate|eq:innovation-covariance|<tuple|9.12|20>>
     <associate|eq:innovation-missing-hessian|<tuple|10.17|20>>
     <associate|eq:localized-coercivity|<tuple|8.1|15>>
-    <associate|eq:localized-noise|<tuple|7.7|14>>
-    <associate|eq:localized-outer|<tuple|7.4|14>>
-    <associate|eq:localized-rem-final|<tuple|7.13|15>>
-    <associate|eq:marked-local-defect|<tuple|7.9|14>>
-    <associate|eq:multiscale-ds|<tuple|10.5|21>>
-    <associate|eq:nelson-noise|<tuple|5.3|7>>
-    <associate|eq:noise-tail|<tuple|7.8|14>>
-    <associate|eq:normal-bound|<tuple|13.6|33>>
-    <associate|eq:normal-constant|<tuple|13.5|33>>
-    <associate|eq:outer-reduction|<tuple|7.5|14>>
-    <associate|eq:outer-square|<tuple|7.6|14>>
-    <associate|eq:posterior-cubic|<tuple|8.3|16>>
-    <associate|eq:posterior-field|<tuple|8.2|15>>
-    <associate|eq:posterior-value|<tuple|8.4|16>>
-    <associate|eq:propagator|<tuple|7.12|14>>
-    <associate|eq:quadratic-closure|<tuple|9.15|19>>
-    <associate|eq:quadratic-field|<tuple|9.14|19>>
-    <associate|eq:quadratic-norm-laplace|<tuple|9.20|20>>
-    <associate|eq:quadratic-rare-fields|<tuple|9.16|19>>
-    <associate|eq:quartic-dyadic-point|<tuple|15.6|41>>
-    <associate|eq:quartic-holder|<tuple|9.10|18>>
-    <associate|eq:quartic-mixture|<tuple|15.3|40>>
-    <associate|eq:quartic-sharp-sobolev|<tuple|9.19|20>>
-    <associate|eq:quartic-sobolev-improved|<tuple|9.11|18>>
-    <associate|eq:quartic-test|<tuple|9.7|17>>
+    <associate|eq:localized-noise|<tuple|7.7|15>>
+    <associate|eq:localized-outer|<tuple|7.4|15>>
+    <associate|eq:localized-rem-final|<tuple|7.13|16>>
+    <associate|eq:marked-local-defect|<tuple|7.9|15>>
+    <associate|eq:multiscale-ds|<tuple|10.5|22>>
+    <associate|eq:nelson-noise|<tuple|5.3|8>>
+    <associate|eq:noise-tail|<tuple|7.8|15>>
+    <associate|eq:normal-bound|<tuple|13.6|34>>
+    <associate|eq:normal-constant|<tuple|13.5|34>>
+    <associate|eq:outer-reduction|<tuple|7.5|15>>
+    <associate|eq:outer-square|<tuple|7.6|15>>
+    <associate|eq:posterior-cubic|<tuple|8.3|17>>
+    <associate|eq:posterior-field|<tuple|8.2|16>>
+    <associate|eq:posterior-value|<tuple|8.4|17>>
+    <associate|eq:propagator|<tuple|7.12|15>>
+    <associate|eq:quadratic-closure|<tuple|9.15|20>>
+    <associate|eq:quadratic-field|<tuple|9.14|20>>
+    <associate|eq:quadratic-norm-laplace|<tuple|9.20|21>>
+    <associate|eq:quadratic-rare-fields|<tuple|9.16|20>>
+    <associate|eq:quartic-dyadic-point|<tuple|15.6|42>>
+    <associate|eq:quartic-holder|<tuple|9.10|19>>
+    <associate|eq:quartic-mixture|<tuple|15.3|41>>
+    <associate|eq:quartic-sharp-sobolev|<tuple|9.19|21>>
+    <associate|eq:quartic-sobolev-improved|<tuple|9.11|19>>
+    <associate|eq:quartic-test|<tuple|9.7|18>>
     <associate|eq:quartic-weak-norm|<tuple|10.8|19>>
-    <associate|eq:reference-TV|<tuple|14.1|37>>
-    <associate|eq:remainder-final|<tuple|7.14|15>>
-    <associate|eq:residual|<tuple|12.1|26>>
-    <associate|eq:scalar-defect|<tuple|6.32|11>>
-    <associate|eq:scalar-ito|<tuple|7.15|15>>
-    <associate|eq:scale-ds|<tuple|10.1|20>>
-    <associate|eq:scale-ds-force|<tuple|10.2|20>>
-    <associate|eq:scale-ds-hierarchy|<tuple|10.3|20>>
-    <associate|eq:small-defect|<tuple|6.31|11>>
-    <associate|eq:source|<tuple|6.14|10>>
-    <associate|eq:source-centered-response|<tuple|15.5|41>>
-    <associate|eq:source-cubic|<tuple|9.2|17>>
-    <associate|eq:source-endpoint|<tuple|15.1|39>>
-    <associate|eq:source-field|<tuple|9.1|17>>
-    <associate|eq:source-free-scale|<tuple|15.4|40>>
-    <associate|eq:source-laplace|<tuple|15.2|40>>
-    <associate|eq:source-moment|<tuple|9.5|17>>
-    <associate|eq:source-orlicz|<tuple|9.9|18>>
-    <associate|eq:source-rem|<tuple|9.4|17>>
-    <associate|eq:source-response|<tuple|9.6|17>>
-    <associate|eq:source-scale|<tuple|9.3|17>>
-    <associate|eq:source-test-norms|<tuple|9.8|18>>
-    <associate|eq:terminal-bounds|<tuple|7.1|13>>
-    <associate|eq:tilted-covariance-trace|<tuple|15.11|44>>
-    <associate|eq:tilted-defect-holder|<tuple|15.9|44>>
-    <associate|eq:tilted-field-holder|<tuple|9.17|19>>
-    <associate|eq:tilted-remainder-holder|<tuple|9.18|19>>
-    <associate|eq:trace|<tuple|6.10|9>>
-    <associate|eq:tree|<tuple|6.1|7>>
-    <associate|eq:tree-defect|<tuple|6.4|8>>
-    <associate|eq:tree-defect-weighted-Lip|<tuple|13.2|31>>
-    <associate|eq:tree-derivatives|<tuple|6.2|8>>
-    <associate|eq:tree-global|<tuple|6.3|8>>
-    <associate|eq:tree-scalar|<tuple|6.5|8>>
-    <associate|eq:uniform-tail-pairing|<tuple|10.13|22>>
-    <associate|eq:uniform-test-tails|<tuple|10.12|22>>
-    <associate|eq:vac-cancel|<tuple|12.2|27>>
-    <associate|eq:vac-init|<tuple|6.19|10>>
-    <associate|eq:volterra|<tuple|13.4|32>>
-    <associate|eq:weighted-killing|<tuple|13.1|31>>
-    <associate|eq:zeta|<tuple|6.6|8>>
-    <associate|intro:construction|<tuple|1|2>>
-    <associate|intro:main|<tuple|2.1|3>>
-    <associate|intro:strategy|<tuple|3|3>>
+    <associate|eq:reference-TV|<tuple|14.1|38>>
+    <associate|eq:remainder-final|<tuple|7.14|16>>
+    <associate|eq:residual|<tuple|12.1|27>>
+    <associate|eq:scalar-defect|<tuple|6.32|12>>
+    <associate|eq:scalar-ito|<tuple|7.15|16>>
+    <associate|eq:scale-ds|<tuple|10.1|21>>
+    <associate|eq:scale-ds-force|<tuple|10.2|21>>
+    <associate|eq:scale-ds-hierarchy|<tuple|10.3|21>>
+    <associate|eq:small-defect|<tuple|6.31|12>>
+    <associate|eq:source|<tuple|6.14|11>>
+    <associate|eq:source-centered-response|<tuple|15.5|42>>
+    <associate|eq:source-cubic|<tuple|9.2|18>>
+    <associate|eq:source-endpoint|<tuple|15.1|40>>
+    <associate|eq:source-field|<tuple|9.1|18>>
+    <associate|eq:source-free-scale|<tuple|15.4|41>>
+    <associate|eq:source-laplace|<tuple|15.2|41>>
+    <associate|eq:source-moment|<tuple|9.5|18>>
+    <associate|eq:source-orlicz|<tuple|9.9|19>>
+    <associate|eq:source-rem|<tuple|9.4|18>>
+    <associate|eq:source-response|<tuple|9.6|18>>
+    <associate|eq:source-scale|<tuple|9.3|18>>
+    <associate|eq:source-test-norms|<tuple|9.8|19>>
+    <associate|eq:terminal-bounds|<tuple|7.1|14>>
+    <associate|eq:tilted-covariance-trace|<tuple|15.11|45>>
+    <associate|eq:tilted-defect-holder|<tuple|15.9|45>>
+    <associate|eq:tilted-field-holder|<tuple|9.17|20>>
+    <associate|eq:tilted-remainder-holder|<tuple|9.18|20>>
+    <associate|eq:trace|<tuple|6.10|10>>
+    <associate|eq:tree|<tuple|6.1|8>>
+    <associate|eq:tree-defect|<tuple|6.4|9>>
+    <associate|eq:tree-defect-weighted-Lip|<tuple|13.2|32>>
+    <associate|eq:tree-derivatives|<tuple|6.2|9>>
+    <associate|eq:tree-global|<tuple|6.3|9>>
+    <associate|eq:tree-scalar|<tuple|6.5|9>>
+    <associate|eq:uniform-tail-pairing|<tuple|10.13|23>>
+    <associate|eq:uniform-test-tails|<tuple|10.12|23>>
+    <associate|eq:vac-cancel|<tuple|12.2|28>>
+    <associate|eq:vac-init|<tuple|6.19|11>>
+    <associate|eq:volterra|<tuple|13.4|33>>
+    <associate|eq:weighted-killing|<tuple|13.1|32>>
+    <associate|eq:zeta|<tuple|6.6|9>>
+    <associate|intro:construction|<tuple|1|3>>
+    <associate|intro:main|<tuple|2.1|4>>
+    <associate|intro:strategy|<tuple|3|4>>
     <associate|lem:HS-normalization|<tuple|15.1|39>>
-    <associate|lem:algebra|<tuple|6.3|9>>
-    <associate|lem:coeff|<tuple|6.6|11>>
-    <associate|lem:entropy|<tuple|13.1|33>>
-    <associate|lem:free|<tuple|6.2|9>>
+    <associate|lem:algebra|<tuple|6.3|10>>
+    <associate|lem:coeff|<tuple|6.6|12>>
+    <associate|lem:entropy|<tuple|13.1|34>>
+    <associate|lem:free|<tuple|6.2|10>>
     <associate|lem:localized-noise|<tuple|8.3|15>>
-    <associate|lem:noise|<tuple|7.4|14>>
-    <associate|lem:posterior-covariance|<tuple|9.6|19>>
-    <associate|lem:posterior-restart|<tuple|8.2|15>>
-    <associate|lem:quadratic-closure|<tuple|9.8|19>>
-    <associate|lem:quadratic-source|<tuple|9.7|19>>
-    <associate|lem:reference-consistency|<tuple|8.4|16>>
-    <associate|lem:remainder-holder-tilt|<tuple|9.9|19>>
-    <associate|lem:source-identity|<tuple|9.1|17>>
-    <associate|lem:source-test-norms|<tuple|9.4|18>>
-    <associate|lem:terminal|<tuple|7.2|13>>
-    <associate|lem:transport|<tuple|6.4|9>>
-    <associate|lem:tree|<tuple|6.1|7>>
-    <associate|lem:uniform-test-tails|<tuple|10.4|22>>
-    <associate|lem:weighted-resolvents|<tuple|7.1|12>>
-    <associate|part:model|<tuple|II|5>>
-    <associate|part:proofs|<tuple|III|23>>
-    <associate|part:strategy|<tuple|I|2>>
-    <associate|prop:coercive|<tuple|7.3|14>>
+    <associate|lem:noise|<tuple|7.4|15>>
+    <associate|lem:posterior-covariance|<tuple|9.6|20>>
+    <associate|lem:posterior-restart|<tuple|8.2|16>>
+    <associate|lem:quadratic-closure|<tuple|9.8|20>>
+    <associate|lem:quadratic-source|<tuple|9.7|20>>
+    <associate|lem:reference-consistency|<tuple|8.4|17>>
+    <associate|lem:remainder-holder-tilt|<tuple|9.9|20>>
+    <associate|lem:source-identity|<tuple|9.1|18>>
+    <associate|lem:source-test-norms|<tuple|9.4|19>>
+    <associate|lem:terminal|<tuple|7.2|14>>
+    <associate|lem:transport|<tuple|6.4|10>>
+    <associate|lem:tree|<tuple|6.1|8>>
+    <associate|lem:uniform-test-tails|<tuple|10.4|23>>
+    <associate|lem:weighted-resolvents|<tuple|7.1|13>>
+    <associate|literature-review|<tuple|16.1|52>>
+    <associate|part:model|<tuple|II|6>>
+    <associate|part:proofs|<tuple|III|24>>
+    <associate|part:strategy|<tuple|I|3>>
+    <associate|prop:coercive|<tuple|7.3|15>>
     <associate|prop:continuum-clipped|<tuple|10.15|24>>
-    <associate|prop:defects|<tuple|6.7|11>>
+    <associate|prop:defects|<tuple|6.7|12>>
     <associate|prop:elliptic-innovation|<tuple|10.7|20>>
     <associate|prop:endpoint|<tuple|10.17|24>>
-    <associate|prop:induction|<tuple|6.5|10>>
-    <associate|prop:local-quartic-norm|<tuple|8.7|16>>
+    <associate|prop:induction|<tuple|6.5|11>>
+    <associate|prop:local-quartic-norm|<tuple|8.7|17>>
     <associate|prop:local-testing|<tuple|10.16|24>>
     <associate|prop:localized-coercivity|<tuple|8.2|15>>
-    <associate|prop:marked-local-defect|<tuple|7.5|14>>
-    <associate|prop:nondegeneracy|<tuple|10.6|22>>
-    <associate|prop:normalization|<tuple|7.7|15>>
-    <associate|prop:posterior-potential|<tuple|8.3|16>>
-    <associate|prop:reconstruction|<tuple|8.1|15>>
-    <associate|prop:scale-ds|<tuple|10.1|20>>
-    <associate|prop:source-response|<tuple|9.2|17>>
-    <associate|prop:tested-eom|<tuple|10.5|22>>
-    <associate|sec:approx-force|<tuple|6|7>>
-    <associate|sec:apriori|<tuple|7|12>>
-    <associate|sec:clipping|<tuple|6.4|11>>
-    <associate|sec:coercivity|<tuple|7.3|13>>
-    <associate|sec:convergence|<tuple|8|15>>
+    <associate|prop:marked-local-defect|<tuple|7.5|15>>
+    <associate|prop:nondegeneracy|<tuple|10.6|23>>
+    <associate|prop:normalization|<tuple|7.7|16>>
+    <associate|prop:posterior-potential|<tuple|8.3|17>>
+    <associate|prop:reconstruction|<tuple|8.1|16>>
+    <associate|prop:scale-ds|<tuple|10.1|21>>
+    <associate|prop:source-response|<tuple|9.2|18>>
+    <associate|prop:tested-eom|<tuple|10.5|23>>
+    <associate|sec:approx-force|<tuple|6|8>>
+    <associate|sec:apriori|<tuple|7|13>>
+    <associate|sec:clipping|<tuple|6.4|12>>
+    <associate|sec:coercivity|<tuple|7.3|14>>
+    <associate|sec:convergence|<tuple|8|16>>
     <associate|sec:elliptic-innovation|<tuple|10.3|20>>
-    <associate|sec:elliptic-norm-tilt|<tuple|9.3|18>>
-    <associate|sec:exact-flow|<tuple|5|5>>
-    <associate|sec:field-equations|<tuple|10|20>>
-    <associate|sec:finite-uniqueness|<tuple|8.2|15>>
-    <associate|sec:flowing-cubic|<tuple|6.1|7>>
-    <associate|sec:full-space-limit|<tuple|8.3|16>>
-    <associate|sec:integrability|<tuple|9|17>>
-    <associate|sec:kernels|<tuple|6.2|8>>
+    <associate|sec:elliptic-norm-tilt|<tuple|9.3|19>>
+    <associate|sec:exact-flow|<tuple|5|6>>
+    <associate|sec:field-equations|<tuple|10|21>>
+    <associate|sec:finite-uniqueness|<tuple|8.2|16>>
+    <associate|sec:flowing-cubic|<tuple|6.1|8>>
+    <associate|sec:full-space-limit|<tuple|8.3|17>>
+    <associate|sec:integrability|<tuple|9|18>>
+    <associate|sec:kernels|<tuple|6.2|9>>
     <associate|sec:localized-extension|<tuple|8|14>>
-    <associate|sec:main-theorem|<tuple|2|3>>
-    <associate|sec:nelson-noise|<tuple|5.2|6>>
-    <associate|sec:partition|<tuple|7.5|15>>
-    <associate|sec:proof-main|<tuple|11|23>>
-    <associate|sec:proofs-apriori|<tuple|13|27>>
-    <associate|sec:proofs-convergence|<tuple|14|34>>
-    <associate|sec:proofs-ds|<tuple|16|45>>
-    <associate|sec:proofs-force|<tuple|12|23>>
-    <associate|sec:proofs-integrability|<tuple|15|39>>
+    <associate|sec:main-theorem|<tuple|2|4>>
+    <associate|sec:nelson-noise|<tuple|5.2|7>>
+    <associate|sec:partition|<tuple|7.5|16>>
+    <associate|sec:proof-main|<tuple|11|24>>
+    <associate|sec:proofs-apriori|<tuple|13|28>>
+    <associate|sec:proofs-convergence|<tuple|14|35>>
+    <associate|sec:proofs-ds|<tuple|16|46>>
+    <associate|sec:proofs-force|<tuple|12|24>>
+    <associate|sec:proofs-integrability|<tuple|15|40>>
     <associate|sec:proofs-localized|<tuple|14|34>>
-    <associate|sec:proofs-quartic-tails|<tuple|15.2|40>>
-    <associate|sec:proofs-sources|<tuple|15.1|39>>
-    <associate|sec:proofs-spatial|<tuple|15.3|40>>
-    <associate|sec:proofs-tilts|<tuple|15.4|42>>
-    <associate|sec:quartic-spatial|<tuple|9.2|18>>
-    <associate|sec:reconstruction|<tuple|8.1|15>>
-    <associate|sec:recursion|<tuple|6.3|10>>
-    <associate|sec:remainder|<tuple|7.4|14>>
+    <associate|sec:proofs-quartic-tails|<tuple|15.2|41>>
+    <associate|sec:proofs-sources|<tuple|15.1|40>>
+    <associate|sec:proofs-spatial|<tuple|15.3|41>>
+    <associate|sec:proofs-tilts|<tuple|15.4|43>>
+    <associate|sec:quartic-spatial|<tuple|9.2|19>>
+    <associate|sec:reconstruction|<tuple|8.1|16>>
+    <associate|sec:recursion|<tuple|6.3|11>>
+    <associate|sec:remainder|<tuple|7.4|15>>
     <associate|sec:scale-ds|<tuple|10.5|22>>
-    <associate|sec:scales|<tuple|4|5>>
-    <associate|sec:source-extension|<tuple|9.1|17>>
-    <associate|sec:terminal|<tuple|7.2|13>>
-    <associate|sec:weights|<tuple|7.1|12>>
-    <associate|thm:closure|<tuple|7.6|14>>
-    <associate|thm:continuum-scale-ds|<tuple|10.3|21>>
-    <associate|thm:finite-unique|<tuple|8.5|16>>
-    <associate|thm:infinite-extension|<tuple|8.6|16>>
-    <associate|thm:main|<tuple|2.2|3>>
-    <associate|thm:multiscale-ds|<tuple|10.2|21>>
-    <associate|thm:quartic-extension|<tuple|9.3|17>>
-    <associate|thm:quartic-sharp-sobolev|<tuple|9.10|20>>
-    <associate|thm:quartic-spatial|<tuple|9.5|18>>
+    <associate|sec:scales|<tuple|4|6>>
+    <associate|sec:source-extension|<tuple|9.1|18>>
+    <associate|sec:terminal|<tuple|7.2|14>>
+    <associate|sec:weights|<tuple|7.1|13>>
+    <associate|thm:closure|<tuple|7.6|15>>
+    <associate|thm:continuum-scale-ds|<tuple|10.3|22>>
+    <associate|thm:finite-unique|<tuple|8.5|17>>
+    <associate|thm:infinite-extension|<tuple|8.6|17>>
+    <associate|thm:main|<tuple|2.2|4>>
+    <associate|thm:multiscale-ds|<tuple|10.2|22>>
+    <associate|thm:quartic-extension|<tuple|9.3|18>>
+    <associate|thm:quartic-sharp-sobolev|<tuple|9.10|21>>
+    <associate|thm:quartic-spatial|<tuple|9.5|19>>
   </collection>
 </references>
 
@@ -5025,6 +5088,18 @@
       HS
 
       HS
+
+      GH21
+
+      HS
+
+      DGR26
+
+      D25
+
+      EW24
+
+      A26
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>The
@@ -5218,9 +5293,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-47><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-48><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-48><vspace|0.2fn>
+      <no-break><pageref|auto-49><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

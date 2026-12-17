@@ -367,3 +367,9 @@ redundant thin space before each converted differential was dropped. Labels,
 references and equation numbers are unchanged. Three genuine typesetting
 passes, text stable, no unresolved references or citations, no undefined
 non-primitive tags; sample pages rendered and inspected.
+
+17 December 2026 — Literature review
+Compares stability, construction and uniqueness. The discussion of the order
+of the infrared limits identifies the assumptions in the cited draft. The
+statements and proofs are unchanged. This editorial update does not extend
+the mathematical audit.

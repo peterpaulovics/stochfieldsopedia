@@ -327,9 +327,13 @@
     and limits of the construction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-74><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-75><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-75><vspace|0.2fn>
+    <no-break><pageref|auto-76><vspace|0.2fn>
   </table-of-contents>>
 
   <part|The construction: statement and proof strategy>
@@ -4572,9 +4576,38 @@
   arbitrary DLR states with the selected class are separate problems. They
   are not used in either proof above.
 
+  <section*|Literature review><label|literature-review>
+
+  Ultraviolet stability controls the renormalized partition function.
+  Convergence of the field law requires further estimates. Nicolò, Renn and
+  Steinmann<nbsp><cite|NRS86> proved stability in finite volume throughout
+  <math|4*\<pi\>\<leqslant\>\<beta\><rsup|2>\<less\>8*\<pi\>> in our
+  convention. Pelai£<nbsp><cite|Pel25> constructs the massive law on the
+  torus by a renormalization group argument and obtains reflection
+  positivity. Bonnefont, Rajamäki and Vargas<nbsp><cite|BRV26> use
+  martingales and charge conjugation on bounded convex domains for a class of
+  logarithmic covariances.
+
+  Gubinelli and Meyer<nbsp><cite|GM> use an FBSDE in the plane for
+  <math|\<beta\><rsup|2>\<less\>6*\<pi\>>. Meyer's multipole
+  expansion<nbsp><cite|Meyer> gives a finite-volume construction for
+  <math|\<beta\><rsup|2>\<less\>48*\<pi\>/7> and order-by-order
+  renormalization throughout the subcritical range. Here the control energy
+  per unit area gives subsequential plane limits throughout that range at
+  arbitrary real coupling. Small rescaled coupling enters when identifying a
+  unique terminally selected law.
+
+  Here the Gaussian mass remains positive. At zero Gaussian mass and
+  <math|\<beta\><rsup|2>=4*\<pi\>>, Bauerschmidt and Webb<nbsp><cite|BW24>
+  use the free fermion correspondence to prove exponential decay of
+  correlations for nonzero activity. The unverified draft<nbsp><cite|SG26>
+  compares different orders of the infrared limits for positive activity. Its
+  argument assumes equality of height covariances and a bound on the height
+  susceptibility. Neither input enters the fixed-mass construction.
+
   <section*|References>
 
-  <\bib-list|9>
+  <\bib-list|Meyer>
     <bibitem*|GM><label|bib-GM> M. Gubinelli and S.-J. Meyer, <em|The FBSDE
     approach to sine\UGordon up to <math|6*\<pi\>>>, arXiv:2401.13648.
     <slink|https://arxiv.org/abs/2401.13648>
@@ -4583,6 +4616,30 @@
     of the Sine\UGordon EQFT for <math|\<beta\><rsup|2>\<less\><frac|6|7>*<space|0.17em>8*\<pi\>>
     and Perturbative Renormalization in the Full Subcritical Regime>,
     arXiv:2607.20632v1. <slink|https://arxiv.org/abs/2607.20632>
+
+    <bibitem*|NRS86><label|bib-NRS86> F. Nicolò, J. Renn and A. Steinmann,
+    <hlink|<em|On the massive sine\UGordon equation in all regions of
+    collapse>|https://doi.org/10.1007/BF01211104>, Comm. Math. Phys. 105
+    (1986), 291\U326.
+
+    <bibitem*|Pel25><label|bib-Pel25> J. Pelai£, <em|The subcritical
+    finite-volume massive sine\UGordon model>, preprint,
+    <hlink|arXiv:2508.13778|https://arxiv.org/abs/2508.13778> (2025).
+
+    <bibitem*|BRV26><label|bib-BRV26> B. Bonnefont, H. Rajamäki and V.
+    Vargas, <em|Probabilistic ultraviolet renormalization of the
+    two-dimensional Sine\UGordon model>, preprint,
+    <hlink|arXiv:2610.32927|https://arxiv.org/abs/2610.32927> (2026).
+
+    <bibitem*|SG26><label|bib-SG26> <hlink|bauerscr/sg-slop|https://github.com/bauerscr/sg-slop/tree/093b3ca05ac20f2340afabb18c821b264213b334>,
+    <hlink|<em|The order of the infrared limits for the plane sine\UGordon
+    field>|https://github.com/bauerscr/sg-slop/blob/093b3ca05ac20f2340afabb18c821b264213b334/sgequivalence.tex>.
+    Unverified GitHub draft, snapshot of 16 December 2026.
+
+    <bibitem*|BW24><label|bib-BW24> R. Bauerschmidt and C. Webb,
+    <hlink|<em|The Coleman correspondence at the free fermion
+    point>|https://doi.org/10.4171/JEMS/1329>, J. Eur. Math. Soc. 26 (2024),
+    3137\U3241.
   </bib-list>
 </body>
 
@@ -4677,10 +4734,16 @@
     <associate|auto-73|<tuple|20|50>>
     <associate|auto-74|<tuple|21|52>>
     <associate|auto-75|<tuple|21|52>>
+    <associate|auto-76|<tuple|21|52>>
     <associate|auto-8|<tuple|4|6>>
     <associate|auto-9|<tuple|II|7>>
+    <associate|bib-BRV26|<tuple|BRV26|52>>
+    <associate|bib-BW24|<tuple|BW24|52>>
     <associate|bib-GM|<tuple|GM|52>>
     <associate|bib-Meyer|<tuple|Meyer|52>>
+    <associate|bib-NRS86|<tuple|NRS86|52>>
+    <associate|bib-Pel25|<tuple|Pel25|52>>
+    <associate|bib-SG26|<tuple|SG26|52>>
     <associate|ex:eq:bilinear-rooted-power|<tuple|8.3|18>>
     <associate|ex:eq:clipped-force-candidate|<tuple|8.6|19>>
     <associate|ex:eq:clipping-commutator|<tuple|8.1|16>>
@@ -4744,6 +4807,7 @@
     <associate|ex:sec:uv-exact-control|<tuple|12|26>>
     <associate|ex:thm:main|<tuple|5.1|7>>
     <associate|ex:thm:plane|<tuple|13.1|29>>
+    <associate|literature-review|<tuple|21|52>>
     <associate|part:existence|<tuple|II|7>>
     <associate|part:uniqueness|<tuple|V|39>>
     <associate|prop:finite-input|<tuple|6.1|8>>
@@ -4788,6 +4852,20 @@
       GM
 
       Meyer
+
+      NRS86
+
+      Pel25
+
+      BRV26
+
+      GM
+
+      Meyer
+
+      BW24
+
+      SG26
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>The
@@ -5097,9 +5175,13 @@
       and limits of the construction> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-74><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-75><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-75><vspace|0.2fn>
+      <no-break><pageref|auto-76><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

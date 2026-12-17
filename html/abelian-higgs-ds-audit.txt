@@ -70,3 +70,9 @@ Corrected article SHA-256 digests
 
 1fc1f6b5b18a0668fd19d3d947a8b3e24cd46f1b9699f6c7a7ef50b47ba717c4  abelian-higgs-ds.tm
 5f46ccc41bd1f9ae24efaf212fc26417a9c7901c12d04a8c6e50ec7038a71259  abelian-higgs-ds.pdf
+
+17 December 2026 — Literature review
+Contrasts Wilson loop and line identities with the test functions used here.
+The uniqueness question for normalised periodic limits remains open. The
+statements and proofs are unchanged. This editorial update does not extend
+the mathematical audit.

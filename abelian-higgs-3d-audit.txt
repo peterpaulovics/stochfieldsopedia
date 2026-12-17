@@ -83,3 +83,9 @@ Corrected article SHA-256 digests
 
 66183ef06e50268495a3f51bda86e85a451bec808b7b9982e65df827b71ffb0f  abelian-higgs-3d.tm
 c45edc4ac835ddf92c4f0720bf3dcfa389bbd48b85d88dc9ff321b90bb9241d1  abelian-higgs-3d.pdf
+
+17 December 2026 — Literature review
+Distinguishes King’s boundary conditions from the periodic construction and
+identifies the scope of the partial Lean development for the Higgs phase.
+The statements and proofs are unchanged. This editorial update does not
+extend the mathematical audit.

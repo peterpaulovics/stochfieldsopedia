@@ -172,9 +172,13 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-34><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-35><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-35><vspace|0.2fn>
+    <no-break><pageref|auto-36><vspace|0.2fn>
   </table-of-contents>
 
   <section|The model><label|sec:model>
@@ -7688,21 +7692,72 @@
   flows<nbsp><eqref|eq:exact-flow> through the
   map<nbsp><eqref|eq:global-map>.
 
+  <section*|Literature review><label|literature-review>
+
+  Giuliani, Mastropietro and Rychkov<nbsp><cite|GMR> construct a fixed point
+  analytic in the long-range parameter in dimensions one to three.
+  Greenblatt<nbsp><cite|Gre24> constructs a fixed point directly for a
+  continuous fermionic Polchinski flow. In four dimensions the local
+  quadratic term with two derivatives has positive scaling exponent
+  <math|\<sigma\>>. Its coefficient therefore needs an infrared boundary
+  condition alongside the mass.
+
+  To pass from interactions to observables, Giuliani, Mastropietro, Rychkov
+  and Scola<nbsp><cite|GMRS25> introduce external sources at fixed
+  ultraviolet cutoff. They find the engineering exponent for the field
+  response and an anomalous exponent for the density response. De Vecchi,
+  Fresta and Gubinelli<nbsp><cite|DFG25> construct weakly coupled subcritical
+  fields by a Grassmann forward\Ubackward equation. Duch's 2026
+  revision<nbsp><cite|Duch> obtains cutoff convergence of Schwinger functions
+  for the two-dimensional Gross\UNeveu model. Here the limit concerns
+  dilations of the elementary field. Scaling of composite densities and
+  identification with a Berezin cutoff limit remain separate questions.
+
+  For a finite check of the signs in the free noise moments, one can evaluate
+  the Pfaffian of the covariance matrix in the order of the test functions.
+  The Python package <with|font-family|tt|pfapack> implements Wimmer's
+  algorithms<nbsp><cite|Wim12>. Interchanging two tests reverses the Pfaffian
+  while leaving the determinant unchanged.
+
   <section*|References>
 
-  <\bib-list|99>
+  <\bib-list|GMRS25>
     <bibitem*|CF><label|bib-CF>Terinuva, <em|Conformal-Fermions>,
     <with|font-family|tt|IR_Polchinski.tex>, revision
     29482591b28e23051a311f03885096f3fbd5c9ac,
     <slink|https://github.com/Terinuva/Conformal-Fermions>.
 
     <bibitem*|Duch><label|bib-Duch>P. Duch, <em|Construction of Gross\UNeveu
-    model using Polchinski flow equation>, arXiv:2403.18562v3 (2026
+    model using Polchinski flow equation>,
+    <hlink|arXiv:2403.18562v3|https://arxiv.org/abs/2403.18562v3> (2026
     revision).
 
     <bibitem*|GMR><label|bib-GMR>A. Giuliani, V. Mastropietro and S. Rychkov,
     <em|Gentle introduction to rigorous Renormalization Group: a worked
-    fermionic example>, JHEP 2021, 026, arXiv:2008.04361v4.
+    fermionic example>, JHEP 2021, 026, <hlink|arXiv:2008.04361v4|https://arxiv.org/abs/2008.04361v4>.
+
+    <bibitem*|Gre24><label|bib-Gre24> R. L. Greenblatt, <em|Constructing a
+    weakly-interacting fixed point of the fermionic Polchinski equation>, J.
+    Math. Phys. <strong|65> (2024), 112301.
+    <hlink|arXiv:2401.04462|https://arxiv.org/abs/2401.04462>.
+
+    <bibitem*|GMRS25><label|bib-GMRS25> A. Giuliani, V. Mastropietro, S.
+    Rychkov and G. Scola, <em|Non-trivial fixed point of a
+    <math|\<psi\><rsup|4><rsub|d>> fermionic theory, II. Anomalous exponent
+    and scaling operators>, Commun. Math. Phys. <strong|406> (2025), 257.
+    <hlink|arXiv:2404.14904|https://arxiv.org/abs/2404.14904>.
+
+    <bibitem*|DFG25><label|bib-DFG25> F. C. De Vecchi, L. Fresta and M.
+    Gubinelli, <em|A stochastic analysis of subcritical Euclidean fermionic
+    field theories>, Ann. Probab. <strong|53> (2025), 906\U966.
+    <hlink|arXiv:2210.15047|https://arxiv.org/abs/2210.15047>.
+
+    <bibitem*|Wim12><label|bib-Wim12> M. Wimmer, <em|Algorithm 923: Efficient
+    numerical computation of the Pfaffian for dense and banded skew-symmetric
+    matrices>, ACM Trans. Math. Softw. <strong|38> (2012), 30.
+    <hlink|arXiv:1102.3440|https://arxiv.org/abs/1102.3440>. Python
+    implementation, <hlink|basnijholt/pfapack
+    1.1.1|https://github.com/basnijholt/pfapack/tree/v1.1.1>.
   </bib-list>
 </body>
 
@@ -7744,16 +7799,16 @@
     <associate|auto-25|<tuple|6|63>>
     <associate|auto-26|<tuple|6.1|63>>
     <associate|auto-27|<tuple|6.2|65>>
-    <associate|auto-28|<tuple|6.3|67>>
+    <associate|auto-28|<tuple|6.3|66>>
     <associate|auto-29|<tuple|6.4|67>>
     <associate|auto-3|<tuple|1.2|3>>
-    <associate|auto-30|<tuple|6.5|68>>
-    <associate|auto-31|<tuple|6.6|68>>
-    <associate|auto-32|<tuple|6.7|69>>
+    <associate|auto-30|<tuple|6.5|67>>
+    <associate|auto-31|<tuple|6.6|67>>
+    <associate|auto-32|<tuple|6.7|68>>
     <associate|auto-33|<tuple|6.8|69>>
-    <associate|auto-34|<tuple|7|70>>
-    <associate|auto-35|<tuple|<with|mode|<quote|math>|\<bullet\>>|71>>
-    <associate|auto-36|<tuple|6|33>>
+    <associate|auto-34|<tuple|7|69>>
+    <associate|auto-35|<tuple|<with|mode|<quote|math>|\<bullet\>>|70>>
+    <associate|auto-36|<tuple|<with|mode|<quote|math>|\<bullet\>>|71>>
     <associate|auto-37|<tuple|7|33>>
     <associate|auto-38|<tuple|8|33>>
     <associate|auto-39|<tuple|9|35>>
@@ -7804,11 +7859,15 @@
     <associate|auto-8|<tuple|3|12>>
     <associate|auto-9|<tuple|4|13>>
     <associate|bib-CF|<tuple|CF|71>>
+    <associate|bib-DFG25|<tuple|DFG25|71>>
     <associate|bib-Duch|<tuple|Duch|71>>
     <associate|bib-GMR|<tuple|GMR|71>>
+    <associate|bib-GMRS25|<tuple|GMRS25|71>>
+    <associate|bib-Gre24|<tuple|Gre24|71>>
+    <associate|bib-Wim12|<tuple|Wim12|71>>
     <associate|eq:A-master|<tuple|5.13|40>>
     <associate|eq:B-master|<tuple|5.14|41>>
-    <associate|eq:beta-g|<tuple|4.8|21>>
+    <associate|eq:beta-g|<tuple|4.8|20>>
     <associate|eq:bilinear-bound|<tuple|5.16|42>>
     <associate|eq:exact-flow|<tuple|4.7|20>>
     <associate|eq:field|<tuple|1.5|10>>
@@ -7816,7 +7875,7 @@
     <associate|eq:full-jet-target|<tuple|5.22|47>>
     <associate|eq:global-map|<tuple|5.24|54>>
     <associate|eq:jet-count|<tuple|5.21|45>>
-    <associate|eq:law-covariance|<tuple|6.2|69>>
+    <associate|eq:law-covariance|<tuple|6.2|68>>
     <associate|eq:one-loop|<tuple|4.4|15>>
     <associate|eq:one-loop-flavour|<tuple|4.3|15>>
     <associate|eq:polchinski|<tuple|1.3|8>>
@@ -7831,6 +7890,7 @@
     <associate|lem:shell|<tuple|5.2|25>>
     <associate|lem:taylor|<tuple|5.12|37>>
     <associate|lem:terminal|<tuple|5.15|40>>
+    <associate|literature-review|<tuple|<with|mode|<quote|math>|\<bullet\>>|70>>
     <associate|p1:eq:B-kernel|<tuple|1.2|8>>
     <associate|p1:eq:Ctheta|<tuple|2.1|11>>
     <associate|p1:eq:S|<tuple|4.2|14>>
@@ -7901,30 +7961,30 @@
     <associate|p2b:summed-jet|<tuple|5.23|48>>
     <associate|p3:PW|<tuple|5.31|55>>
     <associate|p3:centers|<tuple|5.28|54>>
-    <associate|p3:common|<tuple|6.8|67>>
+    <associate|p3:common|<tuple|6.8|66>>
     <associate|p3:compact-continuity|<tuple|6.9|67>>
-    <associate|p3:coupling|<tuple|6.13|69>>
+    <associate|p3:coupling|<tuple|6.13|68>>
     <associate|p3:domination|<tuple|5.42|62>>
     <associate|p3:drift|<tuple|6.3|64>>
-    <associate|p3:drift-scaling|<tuple|6.11|68>>
-    <associate|p3:dyadic|<tuple|6.6|66>>
+    <associate|p3:drift-scaling|<tuple|6.11|67>>
+    <associate|p3:dyadic|<tuple|6.6|65>>
     <associate|p3:endpoint|<tuple|6.7|66>>
-    <associate|p3:endpoint-continuity|<tuple|6.10|68>>
+    <associate|p3:endpoint-continuity|<tuple|6.10|67>>
     <associate|p3:field-covariance|<tuple|6.12|68>>
     <associate|p3:flows|<tuple|5.30|55>>
-    <associate|p3:free|<tuple|6.2|64>>
-    <associate|p3:kernel-dilation|<tuple|5.40|61>>
-    <associate|p3:local-V|<tuple|5.43|63>>
-    <associate|p3:map-dilation|<tuple|5.41|62>>
+    <associate|p3:free|<tuple|6.2|63>>
+    <associate|p3:kernel-dilation|<tuple|5.40|60>>
+    <associate|p3:local-V|<tuple|5.43|62>>
+    <associate|p3:map-dilation|<tuple|5.41|61>>
     <associate|p3:noise-dilation|<tuple|5.39|60>>
-    <associate|p3:nontrivial|<tuple|6.14|69>>
-    <associate|p3:norm-to-input|<tuple|6.1|64>>
+    <associate|p3:nontrivial|<tuple|6.14|68>>
+    <associate|p3:norm-to-input|<tuple|6.1|63>>
     <associate|p3:polchinski|<tuple|5.32|56>>
     <associate|p3:profile-dilation|<tuple|5.38|60>>
     <associate|p3:stabilization|<tuple|6.5|65>>
     <associate|p3:supercommutative|<tuple|1.5|5>>
     <associate|p3b:J-bound|<tuple|5.17|42>>
-    <associate|p3b:compat|<tuple|5.35|58>>
+    <associate|p3b:compat|<tuple|5.35|57>>
     <associate|p3b:converse|<tuple|5.37|59>>
     <associate|p3b:def:renormalized|<tuple|5.34|57>>
     <associate|p3b:effective|<tuple|5.26|58>>
@@ -7934,7 +7994,7 @@
     <associate|p3b:read-off|<tuple|5.25|57>>
     <associate|p3b:sec:converse|<tuple|5.9|56>>
     <associate|p3b:sol-fixed|<tuple|5.36|58>>
-    <associate|p3b:unweighted|<tuple|5.27|59>>
+    <associate|p3b:unweighted|<tuple|5.27|58>>
     <associate|prop:completed-integration|<tuple|5.23|46>>
     <associate|prop:contraction|<tuple|5.29|54>>
     <associate|prop:local-closure|<tuple|5.25|48>>
@@ -7951,10 +8011,10 @@
     <associate|sec:package|<tuple|5.6|44>>
     <associate|sec:polchinski|<tuple|5|24>>
     <associate|sec:reconstruction|<tuple|5.8|55>>
-    <associate|sec:scope|<tuple|7|70>>
+    <associate|sec:scope|<tuple|7|69>>
     <associate|sec:strategy|<tuple|3|12>>
     <associate|sec:taylor|<tuple|5.3|36>>
-    <associate|thm:field|<tuple|6.4|65>>
+    <associate|thm:field|<tuple|6.4|64>>
     <associate|thm:field-law|<tuple|2.3|12>>
     <associate|thm:field-main|<tuple|2.2|11>>
     <associate|thm:global|<tuple|2.1|11>>
@@ -7974,6 +8034,18 @@
       CF
 
       CF
+
+      GMR
+
+      Gre24
+
+      GMRS25
+
+      DFG25
+
+      Duch
+
+      Wim12
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
@@ -8113,9 +8185,13 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-35><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-35><vspace|0.2fn>
+      <no-break><pageref|auto-36><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

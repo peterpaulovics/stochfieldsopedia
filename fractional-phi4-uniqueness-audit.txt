@@ -349,3 +349,8 @@ solutions of a weak cubic field equation.
 
 8f006154e5f97c23290377a10610edd59d076794e89bd2e359c020e35e7e783e  fractional-phi4-uniqueness.tm
 93bcd5356b806c7188e862a4eb06b44a83408248d7a114c9b8539b278365b178  fractional-phi4-uniqueness.pdf
+
+17 December 2026 — Literature review
+Compares couplings in time and in scale. The two-loop numerical example is a
+finite-dimensional check. The statements and proofs are unchanged. This
+editorial update does not extend the mathematical audit.

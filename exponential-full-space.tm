@@ -304,9 +304,13 @@
     remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-67><vspace|0.2fn>
 
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Literature
+    review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-68><vspace|0.2fn>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-68><vspace|0.2fn>
+    <no-break><pageref|auto-69><vspace|0.2fn>
   </table-of-contents>
 
   <part|Statement and strategy><label|part:statement>
@@ -6349,6 +6353,33 @@
     of the energy identity.
   </enumerate>
 
+  <section*|Literature review><label|literature-review>
+
+  On a fixed torus, Hoshino, Kawabi and Kusuoka<nbsp><cite|HKK21|HKK23>
+  extended global well-posedness of the parabolic stochastic quantisation
+  equation from the second-moment range to the full subcritical range.
+  Hofstetter and Zeitouni<nbsp><cite|HZ25> use the Polchinski flow and the
+  FKG inequality to couple the massive Liouville field to a Gaussian free
+  field on the torus. The difference is nonpositive and Hölder continuous.
+  Their parameter <math|\<beta\>> is our <math|\<alpha\><rsup|2>>.
+
+  Removing the spatial cutoff poses a separate question. Barashkov and
+  Gubinelli<nbsp><cite|BG23> use convexity and a weak forward\Ubackward
+  equation to prove uniqueness of the infinite-volume limit and give a
+  variational characterisation throughout the subcritical range. De Vecchi,
+  Gubinelli and Turra<nbsp><cite|DGT22> obtain existence along subsequences
+  of tori in this range. Here the bounds on the filtered force are uniform in
+  the volume. They put every periodic limit in the observable class, where
+  uniqueness gives convergence of the whole sequence. Identification with the
+  Dirichlet-box construction of Albeverio and Høegh-Krohn<nbsp><cite|AHK74>
+  remains open.
+
+  For the Gaussian multiplicative chaos used in the Wick exponential, see
+  Berestycki<nbsp><cite|Ber17>. Armstrong and Loher's Lean
+  library<nbsp><cite|AL26> formalises the construction and moment estimates
+  in Liouville conformal field theory on the sphere, where the free field is
+  pinned on the equator.
+
   <section*|References>
 
   <\bib-list|DPD03>
@@ -6423,6 +6454,32 @@
     <bibitem*|RV14><label|bib-RV14> R. Rhodes and V. Vargas, <em|Gaussian
     multiplicative chaos and applications: a review>, Probab. Surv. 11
     (2014), 315\U392. <slink|https://arxiv.org/abs/1305.6221>
+
+    <bibitem*|AL26><label|bib-AL26> S. Armstrong and A. Loher, <em|DOZZ: a
+    Lean 4 formalization of the Kupiainen\URhodes\UVargas proof of the DOZZ
+    formula>, version 1.0.0, 2026. <hlink|GitHub:
+    scottnarmstrong/DOZZ|https://github.com/scottnarmstrong/DOZZ/tree/5d770d1a6d69fac6dbb63060e8a89861bf3ee330>.
+
+    <bibitem*|BG23><label|bib-BG23> N. Barashkov and M. Gubinelli, <em|On the
+    variational method for Euclidean quantum fields in infinite volume>,
+    Probab. Math. Phys. 4 (2023), 761\U801.
+    <hlink|arXiv:2112.05562|https://arxiv.org/abs/2112.05562>.
+
+    <bibitem*|DGT22><label|bib-DGT22> F. C. De Vecchi, M. Gubinelli and M.
+    Turra, <em|A singular integration by parts formula for the exponential
+    Euclidean QFT on the plane>, preprint, 2022.
+    <hlink|arXiv:2212.05584|https://arxiv.org/abs/2212.05584>.
+
+    <bibitem*|HKK23><label|bib-HKK23> M. Hoshino, H. Kawabi and S. Kusuoka,
+    <em|Stochastic quantization associated with the <math|exp
+    <around|(|\<Phi\>|)><rsub|2>>-quantum field model driven by space-time
+    white noise on the torus in the full <math|L<rsup|1>>-regime>, Probab.
+    Theory Related Fields 185 (2023), 391\U447.
+    <hlink|arXiv:2007.08171|https://arxiv.org/abs/2007.08171>.
+
+    <bibitem*|HZ25><label|bib-HZ25> M. Hofstetter and O. Zeitouni, <em|The
+    Liouville model in the <math|L<rsup|1>> phase: coupling and extreme
+    values>, preprint, 2025. <hlink|arXiv:2508.15689|https://arxiv.org/abs/2508.15689>.
   </bib-list>
 </body>
 
@@ -6509,26 +6566,32 @@
     <associate|auto-66|<tuple|22|55>>
     <associate|auto-67|<tuple|23|56>>
     <associate|auto-68|<tuple|8|58>>
+    <associate|auto-69|<tuple|8|58>>
     <associate|auto-7|<tuple|2|5>>
     <associate|auto-8|<tuple|3|6>>
     <associate|auto-9|<tuple|5|6>>
     <associate|bib-AHK74|<tuple|AHK74|58>>
+    <associate|bib-AL26|<tuple|AL26|59>>
     <associate|bib-AT07|<tuple|AT07|58>>
     <associate|bib-BC17|<tuple|BC17|58>>
     <associate|bib-BCG26|<tuple|BCG26|58>>
+    <associate|bib-BG23|<tuple|BG23|59>>
     <associate|bib-BL76|<tuple|BL76|58>>
     <associate|bib-Ber17|<tuple|Ber17|58>>
+    <associate|bib-DGT22|<tuple|DGT22|59>>
     <associate|bib-DPD03|<tuple|DPD03|58>>
     <associate|bib-EXP|<tuple|EXP|58>>
     <associate|bib-HKK21|<tuple|HKK21|58>>
+    <associate|bib-HKK23|<tuple|HKK23|59>>
     <associate|bib-HP95|<tuple|HP95|58>>
+    <associate|bib-HZ25|<tuple|HZ25|59>>
     <associate|bib-L4|<tuple|L4|58>>
     <associate|bib-L5|<tuple|L5|58>>
-    <associate|bib-Mos71|<tuple|Mos71|58>>
-    <associate|bib-PW99|<tuple|PW99|58>>
-    <associate|bib-Pit82|<tuple|Pit82|58>>
-    <associate|bib-Pre73|<tuple|Pre73|58>>
-    <associate|bib-RV14|<tuple|RV14|58>>
+    <associate|bib-Mos71|<tuple|Mos71|59>>
+    <associate|bib-PW99|<tuple|PW99|59>>
+    <associate|bib-Pit82|<tuple|Pit82|59>>
+    <associate|bib-Pre73|<tuple|Pre73|59>>
+    <associate|bib-RV14|<tuple|RV14|59>>
     <associate|ef:conj:damping|<tuple|2|57>>
     <associate|ef:cor:flow|<tuple|17.5|42>>
     <associate|ef:cor:local|<tuple|18.4|45>>
@@ -6715,6 +6778,7 @@
     <associate|ef:thm:uvs|<tuple|21.9|53>>
     <associate|ef:thm:wetterich-int|<tuple|21.7|52>>
     <associate|ef:thm:wick|<tuple|21.8|53>>
+    <associate|literature-review|<tuple|8|58>>
     <associate|part:existence|<tuple|V|23>>
     <associate|part:fbsde|<tuple|III|12>>
     <associate|part:finite|<tuple|VII|45>>
@@ -6828,6 +6892,22 @@
       L5
 
       AHK74
+
+      HKK21
+
+      HKK23
+
+      HZ25
+
+      BG23
+
+      DGT22
+
+      AHK74
+
+      Ber17
+
+      AL26
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|font-size|<quote|1.19>|color|<quote|#8c1c13>|I<space|2spc>Statement
@@ -7102,9 +7182,13 @@
       remains open> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-67><vspace|0.2fn>
 
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Literature
+      review> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-68><vspace|0.2fn>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-68><vspace|0.2fn>
+      <no-break><pageref|auto-69><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

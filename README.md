@@ -21,6 +21,13 @@ Start with `index.tm`, the entry document of the collection: it introduces
 the project and the common notation, and lists the accounts by model.
 `whats-new.tm` lists the news of the collection.
 
+Each account has a **Literature review** just before its references. The
+[entry page](html/index.html) links directly to the reviews. They compare
+the models, cutoffs and limiting procedures used in the cited work with
+those of the account. The bibliographies link to published papers, recent
+preprints and specific revisions of research repositories. The reviews
+distinguish draft arguments, numerical checks and formal proofs.
+
 ## Contents
 
 | Account | Document | Review records |
@@ -31,6 +38,9 @@ the project and the common notation, and lists the accounts by model.
 | Fractional quartic field: uniqueness from the Dyson–Schwinger equation | `fractional-phi4-ds-uniqueness.tm` | `fractional-phi4-ds-uniqueness-audit.txt`, `fractional-phi4-ds-uniqueness-verification.txt` |
 | The fractional quartic field from its field equations | `fractional-phi4-ds-fbsde.tm` | `fractional-phi4-ds-fbsde-audit.txt`, `fractional-phi4-ds-fbsde-verification.txt` |
 | Sine-Gordon: from the Dyson–Schwinger equation to the FBSDE | `sine-gordon-ds-fbsde.tm` | `sine-gordon-ds-fbsde-audit.txt`, `sine-gordon-ds-fbsde-verification.txt` |
+| A regularity theory for Euclidean fields | `sine-gordon-regularity.tm` | `sine-gordon-regularity-audit.txt`, `sine-gordon-regularity-verification.txt` |
+| Theory space and tangent observables | `theory-space-tangent-observables.tm` | `theory-space-tangent-observables-audit.txt`, `theory-space-tangent-observables-verification.txt` |
+| The sine-Gordon curve in force coordinates | `sine-gordon-force-curve.tm` | `sine-gordon-force-curve-audit.txt`, `sine-gordon-force-curve-verification.txt` |
 | Exponential interaction: uniqueness | `exponential-interaction-uniqueness.tm` | `exponential-interaction-uniqueness-audit.txt`, `exponential-interaction-uniqueness-verification.txt` |
 | The massive exponential field in full space | `exponential-full-space.tm` | `exponential-full-space-audit.txt`, `exponential-full-space-verification.txt` |
 | Scalar Wilson–Fisher field at small ε | `scalar-wilson-fisher.tm` | `scalar-wilson-fisher-audit.txt`, `scalar-wilson-fisher-verification.txt` |

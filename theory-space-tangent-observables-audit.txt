@@ -86,3 +86,9 @@ by the curvature, response and metric), the drift formula of Proposition
 - 9 table: hypothesis, propagator citations, large-distance conditions,
   metric hedged; "expected to" for the infinite-volume objects.
 Not verified: Hypotheses 5.1 and 7.3 themselves.
+
+17 December 2026 — Literature review
+Relates information geometry to the finite-resolution metric and compares
+local insertions with the derivative in the coupling. The statements and
+proofs are unchanged. This editorial update does not extend the mathematical
+audit.
