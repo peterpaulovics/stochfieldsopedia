@@ -85,3 +85,14 @@ and rendered all 2154 formulas on the page with MathJax 3.2.2.
 SHA256
   b6bc39fe3e47b7b4af600be6412ba0bdb7fe98931789793e30b4e7641e2c7454  sine-gordon-regularity.tm
   54f824ba157b6a85feb488df76ca5455b646197753c78094bbf644e0aed0ec6c  sine-gordon-regularity.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. CHS18, Rad26, LSI26, BCG23,
+GP26.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  ff62068be746688a0b804037fecacbac3af002e7b60b52aa726c582554f6f8d1  sine-gordon-regularity.tm
+  31248f052d3c902fc7cfb119d8690606a40d430e5eae2406e46ce78fc3a16c79  sine-gordon-regularity.pdf

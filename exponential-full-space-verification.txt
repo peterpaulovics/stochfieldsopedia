@@ -53,3 +53,14 @@ and rendered all 3521 formulas on the page with MathJax 3.2.2.
 SHA256
   ca686c952cd021ec9655a9e4a44855ee260689f90615ada292a22c06e22d50aa  exponential-full-space.tm
   af1270d8d61b14d65fdf123ff61a095db4bac7c5409df2bbd4445869476bda4a  exponential-full-space.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. AL26, BG23, DGT22, HKK23,
+HZ25.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  6b71b02032da090871006f471c1b16ba49683c802704eccf9b41dc1b8a1f5fcd  exponential-full-space.tm
+  af1270d8d61b14d65fdf123ff61a095db4bac7c5409df2bbd4445869476bda4a  exponential-full-space.pdf

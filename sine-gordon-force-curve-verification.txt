@@ -50,3 +50,13 @@ and rendered all 232 formulas on the page with MathJax 3.2.2.
 SHA256
   8482010db9b1c4fba5dabcef5c911d531637941f431c4e63d548ec1f9609f4b3  sine-gordon-force-curve.tm
   420f6b278b010999dbffdaa0d2d9572c929f2c87ae9410f145e81639670153fe  sine-gordon-force-curve.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. BCG23, GP26.
+The PDF includes the in-text citations. The final two of three TeXmacs
+passes produced identical text with no unresolved references.
+
+SHA256
+  c7473cdba26825261c07f10740c451187b36de2854aa6bd9da866ce9758de6b3  sine-gordon-force-curve.tm
+  fc0063ecbadce75b6f153ab997b97d33951d7dbaf3fe5a40b7a0d1907d3d65f3  sine-gordon-force-curve.pdf

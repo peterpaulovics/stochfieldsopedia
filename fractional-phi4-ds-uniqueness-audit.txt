@@ -284,3 +284,7 @@ Distinguishes the numerical tests of the identities at fixed cutoff from the
 uniform defect estimate used in the identification theorem. The statements
 and proofs are unchanged. This editorial update does not extend the
 mathematical audit.
+
+17 December 2026 — In-text citations
+Cited earlier work alongside the relevant definitions, results and
+methods. This editorial check leaves the mathematical audit unchanged.

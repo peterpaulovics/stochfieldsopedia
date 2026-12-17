@@ -330,3 +330,7 @@ fe6543b85f83c9a45ba08c977465afb22e4670e2ba24f9ae6836779326ee3813  fractional-phi
 Distinguishes parabolic and mass-flow constructions and separates results on
 the torus from subsequential full-space limits. The statements and proofs
 are unchanged. This editorial update does not extend the mathematical audit.
+
+17 December 2026 — In-text citations
+Cited earlier work alongside the relevant definitions, results and
+methods. This editorial check leaves the mathematical audit unchanged.

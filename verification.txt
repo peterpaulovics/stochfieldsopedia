@@ -309,3 +309,13 @@ and rendered all 2052 formulas on the page with MathJax 3.2.2.
 SHA256
   4fc8a21ef03283a39fa163cdaa4638bd9a5b34caee905e683a18bbf2f610137b  fractional-phi4-full-space.tm
   ac3f6c0a5216465d52c0eb5b23bd28543984b46ea320cba3c8cf40171e7a7eda  fractional-phi4-full-space.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. A26, D25, DGR26, EW24, GH21.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  591ebc3f0148d29d3e9767136dc9a68dffea324a9a15e12cc7a29e540ae994b2  fractional-phi4-full-space.tm
+  ac3f6c0a5216465d52c0eb5b23bd28543984b46ea320cba3c8cf40171e7a7eda  fractional-phi4-full-space.pdf

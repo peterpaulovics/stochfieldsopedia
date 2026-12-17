@@ -78,3 +78,13 @@ and rendered all 3748 formulas on the page with MathJax 3.2.2.
 SHA256
   b084d57feccf3798e7f5dc3a936ee6fbbf4ddc40b9a6663bac61be3d140cefc7  fractional-phi4-ds-fbsde.tm
   9646265744a8bc5aaf5769f05e102fb6d7df31d792c2bab74b2221de5099e9f1  fractional-phi4-ds-fbsde.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. BG20, G26, GM24, M26.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  c29c00ab6eb0f952404c383622b7e859f5c4944dc50181dde60f5253498de819  fractional-phi4-ds-fbsde.tm
+  9646265744a8bc5aaf5769f05e102fb6d7df31d792c2bab74b2221de5099e9f1  fractional-phi4-ds-fbsde.pdf

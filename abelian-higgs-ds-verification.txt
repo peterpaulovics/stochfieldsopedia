@@ -94,3 +94,13 @@ and rendered all 612 formulas on the page with MathJax 3.2.2.
 SHA256
   e3ba3207304aaef036bfe0a3877920ca7e6c608e0de2d4e7b77023ffed8eed6c  abelian-higgs-ds.tm
   b53a8f86abe1b53fe0c400ff28c4a3cef38c98ab36f10d1aeeac30d9f7e74ac8  abelian-higgs-ds.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. SSZ26, DGT22, K86b.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  a0cdc71fc5998acad3ed105106a24f24a0673f91a87352344bccb8ac573c6345  abelian-higgs-ds.tm
+  b53a8f86abe1b53fe0c400ff28c4a3cef38c98ab36f10d1aeeac30d9f7e74ac8  abelian-higgs-ds.pdf

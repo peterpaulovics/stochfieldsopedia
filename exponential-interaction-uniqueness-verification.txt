@@ -112,3 +112,14 @@ and rendered all 2199 formulas on the page with MathJax 3.2.2.
 SHA256
   cc4cfc3a1270c2fbb5d52cf263d17338092463e6fc794e2166f7e2862188bb68  exponential-interaction-uniqueness.tm
   50b6ba8ec7ac6a134c5a3bc027befbef004a13ccb81d047ed8d890d57c2beaa0  exponential-interaction-uniqueness.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. DGT22, Hof25, HZ25, KN25,
+Web26.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  4f26b31f544be3083efe69604ef6a22cd9d5c6b6113ad2693d2212a1c7f89246  exponential-interaction-uniqueness.tm
+  50b6ba8ec7ac6a134c5a3bc027befbef004a13ccb81d047ed8d890d57c2beaa0  exponential-interaction-uniqueness.pdf

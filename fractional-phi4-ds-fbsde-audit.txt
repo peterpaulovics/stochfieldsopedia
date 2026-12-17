@@ -105,3 +105,7 @@ Compares variational control and noisy observations, distinguishing the
 orientation average from the small-coupling uniqueness argument. The
 statements and proofs are unchanged. This editorial update does not extend
 the mathematical audit.
+
+17 December 2026 — In-text citations
+Cited earlier work alongside the relevant definitions, results and
+methods. This editorial check leaves the mathematical audit unchanged.

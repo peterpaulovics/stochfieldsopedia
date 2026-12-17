@@ -137,3 +137,14 @@ and rendered all 1635 formulas on the page with MathJax 3.2.2.
 SHA256
   d5a7b0c8a7bec663a03557fd56431aeefc524d1abee212b9fd0de0ccd6cc0d20  sine-gordon-ds-fbsde.tm
   cd6c66d401ed683da192f7a38f27f93a944ddc319f44769df6328b1c05fd25c6  sine-gordon-ds-fbsde.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. BCG23, BH22, GP26, SJL25,
+Leh13, Efr11.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  cae551a970b57e5c88ff411298507c961a31bba2c733e34ace5e334b7b8330c0  sine-gordon-ds-fbsde.tm
+  68a0f11b69c26fc82cc18e03667b224a6f313a5d718541fa86c9db1fb7bd784d  sine-gordon-ds-fbsde.pdf

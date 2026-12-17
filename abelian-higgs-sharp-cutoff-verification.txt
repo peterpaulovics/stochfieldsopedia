@@ -93,3 +93,13 @@ and rendered all 914 formulas on the page with MathJax 3.2.2.
 SHA256
   48a4e71b5db339714cf9b0de6f5941ff35de4a3c18b4747c7150c1745e0aa1dd  abelian-higgs-sharp-cutoff.tm
   4a04f60ce3dbfa14c05ebe4f81e2f1c6bc62e8f51f30fe2656e63b9eb6e4359f  abelian-higgs-sharp-cutoff.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. BFS79, CC24, He26, BCCKM26.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  e3b18e873fb9672c3b501b4a9ac33cba2765140f4056c8b1971b03d64cfa48ba  abelian-higgs-sharp-cutoff.tm
+  4a04f60ce3dbfa14c05ebe4f81e2f1c6bc62e8f51f30fe2656e63b9eb6e4359f  abelian-higgs-sharp-cutoff.pdf

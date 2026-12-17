@@ -338,3 +338,7 @@ Separates the charge restriction for Wick vertices from the range for other
 insertions and contrasts lattice score matching with the continuum Fisher
 condition. The statements and proofs are unchanged. This editorial update
 does not extend the mathematical audit.
+
+17 December 2026 — In-text citations
+Cited earlier work alongside the relevant definitions, results and
+methods. This editorial check leaves the mathematical audit unchanged.

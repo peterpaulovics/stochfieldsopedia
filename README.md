@@ -21,12 +21,22 @@ Start with `index.tm`, the entry document of the collection: it introduces
 the project and the common notation, and lists the accounts by model.
 `whats-new.tm` lists the news of the collection.
 
+The accounts cite prior work where they introduce definitions, use earlier
+estimates or compare constructions. For example, the [account of tangent
+observables](html/theory-space-tangent-observables.html#ts:lem:coherent)
+cites the reconstruction criterion of Gubinelli and Paulovics
+([arXiv:2611.14296](https://arxiv.org/abs/2611.14296)).
+
 Each account has a **Literature review** just before its references. The
 [entry page](html/index.html) links directly to the reviews. They compare
 the models, cutoffs and limiting procedures used in the cited work with
 those of the account. The bibliographies link to published papers, recent
 preprints and specific revisions of research repositories. The reviews
 distinguish draft arguments, numerical checks and formal proofs.
+
+The TeXmacs sources and HTML pages contain the latest in-text citations.
+Some linked PDFs are from the preceding edition. The verification record
+for each account identifies the PDF by its checksum.
 
 ## Contents
 

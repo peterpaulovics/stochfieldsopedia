@@ -163,3 +163,13 @@ and rendered all 5509 formulas on the page with MathJax 3.2.2.
 SHA256
   971b7d1c391d93bb27a56559b7d47d79248614ee2a1bbf9ade9649d4fb4534bf  long-range-symplectic-fermions.tm
   0c2660a0d828b409860699e9f9552c8deb50f0be6bc987cdb860705ded057b18  long-range-symplectic-fermions.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. Gre24, GMRS25, DFG25, Wim12.
+The PDF below predates the latest in-text citations. Typesetting and page
+inspection for the latest source are pending.
+
+SHA256
+  d63b4f35e8797bebec0bddda303b6b368a7dd3d5a434dbe5f70687e85336c9b1  long-range-symplectic-fermions.tm
+  0c2660a0d828b409860699e9f9552c8deb50f0be6bc987cdb860705ded057b18  long-range-symplectic-fermions.pdf

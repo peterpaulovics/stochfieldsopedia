@@ -57,3 +57,13 @@ and rendered all 607 formulas on the page with MathJax 3.2.2.
 SHA256
   616e4c9cf23bfa0ff2075c6a162d59a432bae2c8d8e64e6f9a9f9c95c63d1b4d  theory-space-tangent-observables.tm
   63b7180a1871027a37500d94d4e3050685c7e188b9fe06f24bf8e3b35c87f797  theory-space-tangent-observables.pdf
+
+17 December 2026 — In-text citations
+Checked the following additions to the bibliography against citations in
+the main text and links in the HTML edition. BCG23, Flo24, GP26.
+The PDF includes the in-text citations. The final two of three TeXmacs
+passes produced identical text with no unresolved references.
+
+SHA256
+  1de37ae3b22ee97c9b90a9ed5def38eb0733f7f6d9c58b566d13f2d16c9ec93a  theory-space-tangent-observables.tm
+  38ea5de85e5dd88f4ce2ff34f184713436b7c15de72cba9a0e079fe01fa04729  theory-space-tangent-observables.pdf
